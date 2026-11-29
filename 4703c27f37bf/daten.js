@@ -484,6 +484,121 @@ window.HEFT = {
           muster: "Letztes Jahr wollte mich ein Freund zu einer dummen Idee anstiften: Wir sollten uns ohne Ticket in ein Konzert einschleichen. Er hat mir suggeriert, dass das alle machen, aber das stimmte nicht. Ich habe vorgeschlagen, lieber günstige Tickets zu suchen. Meinen Freunden gegenüber bin ich loyal, aber auch ehrlich. Wem seine Freunde am Herzen liegen, der sagt auch einmal Nein. Am Ende haben wir Tickets gekauft und hatten einen tollen Abend."
         }
       ]
+    },
+    {
+      id: "2026-11-29",
+      titel: "Raub, Lüge und suggerieren",
+      vokabeln: [
+        { de: "der Räuber / die Räuberin", en: "the robber", fr: "le voleur / la voleuse (avec violence)", beispiel: "Die Räuberin hat einen Raub begangen." },
+        { de: "der Raub", en: "the robbery", fr: "le vol avec violence, le braquage", beispiel: "Der Raub war am Abend." },
+        { de: "eine Straftat begehen", en: "to commit a crime", fr: "commettre un délit", beispiel: "Er hat eine Straftat begangen." },
+        { de: "die Lüge", en: "the lie", fr: "le mensonge", beispiel: "Das ist eine Lüge!" },
+        { de: "lügen", en: "to lie", fr: "mentir", beispiel: "Er hat gelogen." },
+        { de: "der Lügner / die Lügnerin", en: "the liar", fr: "le menteur / la menteuse", beispiel: "Niemand mag Lügner." },
+        { de: "suggerieren", en: "to make sb believe sth, to imply", fr: "suggérer, faire croire", beispiel: "Influencer suggerieren, dass Sport unwichtig ist." },
+        { de: "gegenüber (+ Dativ)", en: "opposite; towards", fr: "en face de ; envers", beispiel: "Der Laden liegt dem Bahnhof gegenüber." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["der Raub", "the robbery"], ["begehen", "to commit"], ["die Lüge", "the lie"], ["lügen", "to lie"], ["suggerieren", "to make sb believe sth"]],
+          regel: "Neue Wörter der Stunde."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Die Räuberin hat einen Raub ___.",
+          optionen: ["begangen", "begeht", "begehen"], richtig: 0,
+          regel: "begehen – beging – hat begangen (unregelmäßig)."
+        },
+        {
+          typ: "mc", stufe: 3,
+          frage: "Was passt NICHT zu „begehen“?",
+          optionen: ["eine Lüge", "eine Straftat", "einen Mord"], richtig: 0,
+          regel: "begehen passt zu Taten: eine Straftat, einen Mord, einen Fehler (gehoben). Eine Lüge erzählt man: Er lügt / Er erzählt eine Lüge."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Er hat gestern schon wieder ___. (lügen)",
+          antworten: ["gelogen"],
+          regel: "lügen – log – hat gelogen (unregelmäßig)."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Eine Frau, die oft lügt, ist eine ___.",
+          optionen: ["Lügnerin", "Lügerin", "Lügenin"], richtig: 0,
+          regel: "lügen → der Lügner → die Lügnerin (feminine Form mit -in)."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wer einen Raub begeht, ist ein ___.",
+          optionen: ["Räuber", "Raub", "Rauber"], richtig: 0,
+          regel: "der Raub (die Tat) → der Räuber / die Räuberin (die Person), mit Umlaut."
+        },
+        {
+          typ: "satz", stufe: 1,
+          woerter: ["Influencer", "suggerieren,", "dass", "Sport", "unwichtig", "ist."],
+          loesung: "Influencer suggerieren, dass Sport unwichtig ist.",
+          regel: "dass-Satz: Das konjugierte Verb (ist) steht am Ende."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "„Die Werbung suggeriert, dass man mit diesem Auto glücklich wird.“ – suggerieren bedeutet hier:",
+          optionen: ["etwas indirekt glauben lassen", "etwas offen als Idee vorschlagen", "etwas verbieten"], richtig: 0,
+          regel: "suggerieren = jemanden (oft unbemerkt) etwas glauben lassen. Eine Idee offen vorschlagen = vorschlagen."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Der Laden liegt ___ Bahnhof gegenüber.",
+          antworten: ["dem"],
+          regel: "gegenüber + Dativ: der Bahnhof → dem Bahnhof. Bei Pronomen steht gegenüber immer hinten (mir gegenüber)."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ein Freund hat ihn zu einem dummen Streich ___.",
+          optionen: ["angestiftet", "gestiftet an", "anstiften"], richtig: 0,
+          regel: "Wiederholung (14.11.): jemanden zu etwas anstiften, trennbar: hat … angestiftet."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Wir haben uns ohne Ticket ins Konzert ___. (sich einschleichen, Perfekt)",
+          antworten: ["eingeschlichen"],
+          regel: "Wiederholung (14.11.): sich einschleichen – schlich sich ein – hat sich eingeschlichen."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Der Arzt hat mir Auskunft ___ meine Gesundheit gegeben.",
+          optionen: ["über", "von", "an"], richtig: 0,
+          regel: "Wiederholung (14.11.): Auskunft geben über + Akkusativ."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "___ seine Mutter am Herzen liegt, der passt gut auf sie auf.",
+          antworten: ["Wem"],
+          regel: "Wiederholung (14.11.): etwas liegt jemandem (Dativ) am Herzen → Wem …, der …"
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Nur Ärzte dürfen ___ die Patientendaten zugreifen.",
+          optionen: ["auf", "an", "zu"], richtig: 0,
+          regel: "Wiederholung (07.11.): auf etwas zugreifen / Zugriff haben auf + Akkusativ."
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Lügen im Alltag: Ist eine kleine Lüge manchmal in Ordnung? Was suggerieren uns Werbung und Social Media? Sprich 1–2 Minuten. Nimm dich auf und höre dich an.",
+          hinweis: "Ich finde, eine kleine Lüge ist … / Wer oft lügt, … / Werbung suggeriert uns, dass … / Ehrlichkeit ist mir wichtig, weil …"
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Ein kurzer Zeitungsbericht: ein Raub in einer Stadt. Schreibe 6–8 Sätze.",
+          checkliste: [
+            "Ich habe der Räuber / die Räuberin und der Raub benutzt.",
+            "Ich habe eine Straftat begehen im Perfekt benutzt (hat … begangen).",
+            "Ich habe lügen oder die Lüge benutzt.",
+            "Ich habe gegenüber + Dativ benutzt."
+          ],
+          muster: "Gestern Abend hat ein Räuber in der Innenstadt eine Straftat begangen. Er hat eine kleine Bäckerei überfallen und Geld gestohlen. Nach dem Raub ist er zu Fuß geflohen. Die Polizei hat ihn eine Stunde später gefunden. Zuerst hat er gelogen und gesagt, er sei den ganzen Abend zu Hause gewesen. Aber eine Kamera hatte ihn gefilmt, und die Lüge war schnell klar. Der Polizei gegenüber war er am Ende ehrlich."
+        }
+      ]
     }
   ]
 };

@@ -1775,6 +1775,141 @@ window.HEFT = {
           muster: "Für die Reise brauche ich meinen Ausweis und meinen Führerschein. An der Grenze gibt es manchmal eine Kontrolle. Im Winter schneit es in den Alpen üblicherweise viel. Deshalb fahre ich sehr vorsichtig. Ich hoffe, dass die Straßen frei sind."
         }
       ]
+    },
+    {
+      id: "2026-11-29",
+      titel: "Bilder beschreiben, Partizipien, sich ausweisen, dabei sein",
+      vokabeln: [
+        { de: "im Vordergrund / im Hintergrund", fr: "au premier plan / à l'arrière-plan", en: "in the foreground / in the background", beispiel: "Im Vordergrund steht ein Mann, im Hintergrund sieht man Berge." },
+        { de: "sich kleiden", fr: "s'habiller", en: "to dress", beispiel: "Ich habe mich wegen des Wetters warm gekleidet." },
+        { de: "erkennen (hat erkannt)", fr: "reconnaître", en: "to recognise", beispiel: "Ich habe dich sofort erkannt." },
+        { de: "der Bart", fr: "la barbe", en: "the beard", beispiel: "Mein Onkel hat einen langen Bart." },
+        { de: "sich ausweisen (bei + Dat.)", fr: "justifier de son identité", en: "to show one's ID", beispiel: "Ich muss mich bei der Polizei ausweisen." },
+        { de: "die Stiefel (Pl.)", fr: "les bottes", en: "the boots", beispiel: "Im Winter brauche ich Schneestiefel." },
+        { de: "bekommen (hat bekommen)", fr: "recevoir", en: "to get, to receive", beispiel: "Ich habe einen Brief bekommen." },
+        { de: "staatlich / privat", fr: "public, d'État / privé", en: "state, public / private", beispiel: "Das ist eine staatliche Schule." },
+        { de: "die Haltestelle", fr: "l'arrêt", en: "the stop", beispiel: "Ich warte an der Bushaltestelle." },
+        { de: "der Bleistift / der Kuli", fr: "le crayon / le stylo", en: "the pencil / the pen", beispiel: "Hast du einen Kuli für mich?" }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["im Vordergrund", "au premier plan"], ["im Hintergrund", "à l'arrière-plan"], ["der Bart", "la barbe"], ["die Haltestelle", "l'arrêt"], ["der Bleistift", "le crayon"]],
+          regel: "Neue Wörter der Stunde."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Die Berge sind ganz hinten auf dem Foto, also im ___.",
+          optionen: ["Hintergrund", "Vordergrund", "Untergrund"], richtig: 0,
+          regel: "vorne = im Vordergrund, hinten = im Hintergrund (in + dem = im)."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ich habe ___ wegen des Wetters warm gekleidet.",
+          optionen: ["mich", "mir", "sich"], richtig: 0,
+          regel: "sich kleiden ist reflexiv (Akkusativ): ich kleide mich, du kleidest dich. Perfekt mit haben."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich habe dich sofort ___.",
+          optionen: ["erkannt", "erkennt", "geerkannt"], richtig: 0,
+          regel: "Verben mit er-, be-, ver- bekommen im Partizip kein ge-: erkennen → erkannt."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Letztes Jahr hast du deinen Führerschein ___.",
+          optionen: ["bekommen", "gebekommen", "bekommt"], richtig: 0,
+          regel: "bekommen → hat bekommen (kein ge-, weil be-). Achtung: bekommen = recevoir, nicht « devenir » (= werden)."
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Du hast mir die Altstadt ___. (zeigen)",
+          antworten: ["gezeigt"],
+          regel: "zeigen ist regelmäßig: ge- + zeig + -t → gezeigt."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Hast du ___ einen Pass als auch einen Ausweis?",
+          optionen: ["sowohl", "weder", "entweder"], richtig: 0,
+          regel: "sowohl … als auch = à la fois … et (beides). weder … noch = ni … ni. entweder … oder = soit … soit."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ich muss mich ___ der Polizei ausweisen.",
+          antworten: ["bei"],
+          regel: "sich ausweisen bei + Dativ: bei der Polizei, beim Zoll."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "___ meiner Freunde wohnt in Deutschland.",
+          optionen: ["Einer", "Ein", "Eines"], richtig: 0,
+          regel: "einer meiner Freunde = un de mes amis (meiner = Genitiv Plural). Feminin: eine meiner Freundinnen."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ich warte ___ der Bushaltestelle auf den Bus.",
+          optionen: ["an", "auf", "in"], richtig: 0,
+          regel: "an der Haltestelle (wo? → Dativ). warten auf + Akkusativ: auf den Bus."
+        },
+        {
+          typ: "luecke", stufe: 3,
+          text: "Ich bin gerade ___, Deutsch zu lernen. (en train de)",
+          antworten: ["dabei"],
+          regel: "dabei sein, etwas zu tun = être en train de faire quelque chose."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Eine Schule, die der Staat bezahlt, ist eine ___ Schule.",
+          optionen: ["staatliche", "private", "staatlicher"], richtig: 0,
+          regel: "staatlich ≠ privat. Nach eine + feminines Nomen (Nominativ): eine staatliche Schule."
+        },
+        {
+          typ: "satz", stufe: 1,
+          woerter: ["Üblicherweise", "gehe", "ich", "zu", "Fuß", "zur", "Uni."],
+          loesung: "Üblicherweise gehe ich zu Fuß zur Uni.",
+          regel: "Wiederholung (27.11.): Nach üblicherweise am Satzanfang steht das Verb auf Position 2 (Inversion)."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Im Winter fährt sie sehr ___.",
+          optionen: ["vorsichtig", "Vorsicht", "vorsichtlich"], richtig: 0,
+          regel: "Wiederholung (27.11.): vorsichtig (Adjektiv/Adverb), die Vorsicht (Nomen)."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Kinder ahmen ihre Eltern oft ___.",
+          optionen: ["nach", "vor", "an"], richtig: 0,
+          regel: "Wiederholung (26.11.): nachahmen ist trennbar: Kinder ahmen ihre Eltern nach."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "___ Schiedsrichter muss ich neutral bleiben.",
+          antworten: ["Als"],
+          regel: "Wiederholung (26.11.): als + Beruf/Rolle = en tant que: Als Schiedsrichter …"
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Nach dem Turnier muss ich mich gut ___.",
+          optionen: ["erholen", "erholt", "erhole"], richtig: 0,
+          regel: "Wiederholung (25.11.): sich erholen = se reposer. Mit müssen steht der Infinitiv am Ende."
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Nimm ein Foto aus deinem Handy (z. B. Urlaub oder Winter) und beschreibe es: Was siehst du im Vordergrund und im Hintergrund, was rechts und links? Wie sind die Leute gekleidet? Sprich etwa 1 Minute. Nimm dich auf und höre dich an.",
+          hinweis: "Im Vordergrund sieht man … / Im Hintergrund … / Auf der rechten Seite … / Die Leute haben sich warm gekleidet …"
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Ein Wintertag: Was ist gestern passiert? Schreibe 5–6 Sätze im Perfekt.",
+          checkliste: [
+            "Ich habe mindestens drei Partizipien benutzt (erkannt, bekommen, gezeigt, geschneit …).",
+            "Ich habe sich kleiden benutzt.",
+            "Ich habe sowohl … als auch benutzt.",
+            "Ich habe einer meiner Freunde (oder einen meiner Freunde) benutzt."
+          ],
+          muster: "Gestern hat es den ganzen Abend geschneit. Ich habe mich warm gekleidet und meine Schneestiefel angezogen. An der Bushaltestelle habe ich einen meiner Freunde getroffen. Zuerst habe ich ihn nicht erkannt, weil er jetzt einen Bart hat. Er hat mir Fotos von seiner Reise gezeigt. Er hat sowohl Berge als auch Seen gesehen."
+        }
+      ]
     }
   ]
 };

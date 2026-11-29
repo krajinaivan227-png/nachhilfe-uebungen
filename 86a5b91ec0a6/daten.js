@@ -1248,6 +1248,160 @@ window.HEFT = {
           uebers: { fr: "Ta journée avec des prépositions : écris 4–5 phrases." }
         }
       ]
+    },
+    {
+      id: "2026-11-29",
+      titel: "Sport, Futur mit „werden“ und neue Wörter",
+      vokabeln: [
+        { de: "die Bewegung", en: "movement, exercise", fr: "le mouvement", beispiel: "Bewegung ist gut für die Gesundheit." },
+        { de: "sich bewegen", en: "to move", fr: "bouger", beispiel: "Ich bewege mich jeden Tag." },
+        { de: "die Ausdauer", en: "endurance, stamina", fr: "l'endurance", beispiel: "Laufen ist gut für die Ausdauer." },
+        { de: "sich dehnen", en: "to stretch", fr: "s'étirer", beispiel: "Ich dehne mich nach dem Lauf." },
+        { de: "die Bäckerei", en: "the bakery", fr: "la boulangerie", beispiel: "Ich kaufe Brot in der Bäckerei." },
+        { de: "der See", en: "the lake", fr: "le lac", beispiel: "Im Sommer schwimmen wir im See." },
+        { de: "die Veranstaltung", en: "the event", fr: "l'événement, la manifestation", beispiel: "Die Veranstaltung beginnt um 19 Uhr." },
+        { de: "erwarten", en: "to expect", fr: "s'attendre à, attendre", beispiel: "Ich erwarte, dass es Schnee geben wird." },
+        { de: "der Zufall", en: "the coincidence, chance", fr: "le hasard, la coïncidence", beispiel: "Das ist ein Zufall!" },
+        { de: "die Heimat", en: "home, homeland", fr: "la patrie, le pays d'origine", beispiel: "Meine Heimat ist Belgien." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["die Bewegung", "le mouvement"], ["die Ausdauer", "l'endurance"], ["sich dehnen", "s'étirer"], ["die Bäckerei", "la boulangerie"], ["der Zufall", "le hasard"]],
+          regel: "Neue Wörter der Stunde.",
+          uebers: { fr: "Relie les mots à leur traduction." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Gestern ___ ich fünf Kilometer gelaufen.",
+          optionen: ["bin", "habe", "war"], richtig: 0,
+          regel: "laufen = Bewegung von A nach B → Perfekt mit sein: Ich bin gelaufen.",
+          uebers: { fr: "Choisis le bon auxiliaire (passé composé)." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Nach dem Lauf ___ ich mich. (s'étirer)",
+          antworten: ["dehne"],
+          regel: "sich dehnen ist reflexiv: ich dehne mich, du dehnst dich.",
+          uebers: { fr: "Complète avec le verbe « sich dehnen »." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Meine Tante arbeitet als ___. (boulangère)",
+          optionen: ["Bäckerin", "Bäcker", "Bäckerei"], richtig: 0,
+          regel: "der Bäcker (Mann), die Bäckerin (Frau, Endung -in), die Bäckerei (das Geschäft).",
+          uebers: { fr: "Choisis le bon mot (« boulangère »)." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Du ___ morgen Fußball spielen.",
+          antworten: ["wirst"],
+          regel: "werden: ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden.",
+          uebers: { fr: "Complète avec « werden » (futur)." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Im Sommer ___ wir ans Meer fahren.",
+          optionen: ["werden", "wird", "werdet"], richtig: 0,
+          regel: "Futur: werden (konjugiert) + Infinitiv am Ende. wir werden … fahren.",
+          uebers: { fr: "Choisis la bonne forme de « werden »." }
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Morgen", "wird", "es", "Schnee", "geben."],
+          loesung: "Morgen wird es Schnee geben.",
+          regel: "Zeitangabe am Anfang → werden auf Position 2, der Infinitiv (geben) steht am Ende.",
+          uebers: { fr: "Mets les mots dans le bon ordre." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich schaue auf ___ Uhr.",
+          optionen: ["die", "der", "dem"], richtig: 0,
+          regel: "schauen auf + Akkusativ: auf die Uhr, auf das Handy (= aufs Handy).",
+          uebers: { fr: "Choisis le bon article (accusatif)." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Der Mann ___ ein Festival.",
+          optionen: ["veranstaltet", "Veranstaltung", "veranstalten"], richtig: 0,
+          regel: "veranstalten = organiser (Verb). der Veranstalter = l'organisateur, die Veranstaltung = l'événement.",
+          uebers: { fr: "Choisis la bonne forme (verbe)." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ich ___, dass es morgen kalt wird. (s'attendre à)",
+          antworten: ["erwarte"],
+          regel: "erwarten = s'attendre à. Achtung: espérer = hoffen.",
+          uebers: { fr: "Complète avec le verbe « erwarten »." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Wir haben uns ___ im Supermarkt getroffen. (par hasard)",
+          optionen: ["zufällig", "Zufall", "zufällige"], richtig: 0,
+          regel: "zufällig = par hasard (Adverb). der Zufall = le hasard (Nomen): Das ist ein Zufall!",
+          uebers: { fr: "Choisis le bon mot (« par hasard »)." }
+        },
+        {
+          typ: "mc", stufe: 3,
+          frage: "Belgien ist mein ___. (pays natal)",
+          optionen: ["Heimatland", "Heimatsland", "Heimat Land"], richtig: 0,
+          regel: "die Heimat + das Land = das Heimatland (zusammen, ohne s). Das letzte Wort bestimmt den Artikel.",
+          uebers: { fr: "Choisis la bonne forme (mot composé)." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Ich wohne dem Park ___. (en face)",
+          antworten: ["gegenüber"],
+          regel: "Wiederholung (26.11.): gegenüber + Dativ, oft nach dem Nomen: dem Park gegenüber.",
+          uebers: { fr: "Complète avec la préposition (« en face »)." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ich helfe ___ Bruder.",
+          optionen: ["meinem", "meinen", "mein"], richtig: 0,
+          regel: "Wiederholung (26.11.): helfen + Dativ: meinem Bruder, meiner Schwester.",
+          uebers: { fr: "Choisis la bonne forme (datif)." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Das Lied ___ mir sehr.",
+          optionen: ["gefällt", "gefalle", "gefallen"], richtig: 0,
+          regel: "Wiederholung (24.11.): gefallen + Dativ. Das Lied (es) gefällt mir. Die Person steht im Dativ (mir).",
+          uebers: { fr: "Choisis la bonne forme de « gefallen »." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ich spaziere mit ___ Schwester.",
+          optionen: ["meiner", "meine", "meinen"], richtig: 0,
+          regel: "Wiederholung (24.11.): mit + Dativ: mit meiner Schwester, mit meinem Bruder.",
+          uebers: { fr: "Choisis la bonne forme (datif)." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ich habe ___ gedreht. (je me suis tourné)",
+          antworten: ["mich"],
+          regel: "Wiederholung (24.11.): sich drehen ist reflexiv, Perfekt mit haben: Ich habe mich gedreht.",
+          uebers: { fr: "Complète avec le pronom réfléchi." }
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Sport und Bewegung: Wie bewegst du dich im Alltag? Läufst du oder schwimmst du? Was wirst du am Wochenende machen? Sprich 4 Sätze. Nimm dich auf und höre dich an.",
+          hinweis: "Ich bewege mich … / Ich bin letzte Woche … gelaufen. / Nach dem Sport dehne ich mich. / Am Wochenende werde ich …",
+          uebers: { fr: "Sport et mouvement : dis 4 phrases. Enregistre-toi et écoute-toi." }
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Dein nächstes Wochenende: Schreibe 4–5 Sätze mit „werden“.",
+          checkliste: [
+            "Ich habe werden richtig konjugiert (ich werde, wir werden …).",
+            "Der Infinitiv steht am Satzende.",
+            "Ein Satz beginnt mit einer Zeitangabe (Am Samstag werde ich …).",
+            "Ich habe ein neues Wort benutzt (Bäckerei, See, sich dehnen, erwarten …)."
+          ],
+          muster: "Am Samstag werde ich früh aufstehen. Zuerst werde ich im Park laufen, danach dehne ich mich. Dann werde ich zur Bäckerei gehen und Brötchen kaufen. Am Nachmittag werden wir an einen See fahren. Ich erwarte, dass es kalt wird.",
+          uebers: { fr: "Ton week-end prochain : écris 4–5 phrases avec « werden »." }
+        }
+      ]
     }
   ]
 };
