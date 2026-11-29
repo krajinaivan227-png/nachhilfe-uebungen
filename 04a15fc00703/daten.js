@@ -642,6 +642,181 @@ window.HEFT = {
           uebers: { en: "A trip: where would you like to go – north, south, east or west? Write 4–5 sentences." }
         }
       ]
+    },
+    {
+      id: "2026-11-29",
+      titel: "wo oder wohin, Gehalt, Unterkunft, ähnlich wie",
+      vokabeln: [
+        { de: "wo / wohin", en: "where / where … to", fr: "où / où (direction)", beispiel: "Wo bist du? – Wohin gehst du?" },
+        { de: "die Unterkunft", en: "the accommodation", fr: "l'hébergement", beispiel: "Sie zahlt wenig Geld für die Unterkunft." },
+        { de: "teilen", en: "to share, to split", fr: "partager, diviser", beispiel: "Wir teilen die Rechnung." },
+        { de: "das Gehalt", en: "the salary", fr: "le salaire", beispiel: "Ihr Gehalt ist 15.000 Franken." },
+        { de: "der Bildschirm", en: "the screen", fr: "l'écran", beispiel: "Mein Bildschirm ist sehr groß." },
+        { de: "der Regenschirm", en: "the umbrella", fr: "le parapluie", beispiel: "Es regnet, ich brauche einen Regenschirm." },
+        { de: "glücklich", en: "happy", fr: "heureux", beispiel: "Ich bin glücklich, wenn die Sonne scheint." },
+        { de: "die Schlange", en: "the snake; the queue", fr: "le serpent ; la file d'attente", beispiel: "Schau in deine Schuhe, vielleicht ist eine Schlange drin!" },
+        { de: "ähnlich (wie)", en: "similar (to)", fr: "semblable (à)", beispiel: "Mein Bruder ist ähnlich alt wie ich." },
+        { de: "die Ähnlichkeit", en: "the similarity", fr: "la ressemblance", beispiel: "Es gibt eine große Ähnlichkeit zwischen den zwei Wörtern." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["die Unterkunft", "the accommodation"], ["das Gehalt", "the salary"], ["der Bildschirm", "the screen"], ["der Regenschirm", "the umbrella"]],
+          regel: "Neue Wörter der Stunde.",
+          uebers: { en: "Match the words with their translation." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "___ gehst du?",
+          optionen: ["Wohin", "Wo"], richtig: 0,
+          regel: "Bewegung zu einem Ziel (gehen, fahren) → wohin.",
+          uebers: { en: "Choose: wo or wohin?" }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "___ bist du?",
+          optionen: ["Wo", "Wohin"], richtig: 0,
+          regel: "Ort, keine Bewegung (sein, wohnen) → wo.",
+          uebers: { en: "Choose: wo or wohin?" }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "___ fährt dieser Zug? – Nach Wien.",
+          antworten: ["Wohin"],
+          regel: "Die Antwort ist ein Ziel (nach Wien), also fragt man: Wohin?",
+          uebers: { en: "Fill in the question word." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich wohne in Wien. ___ wohnst du?",
+          optionen: ["Wo", "Wohin"], richtig: 0,
+          regel: "wohnen = an einem Ort sein → wo.",
+          uebers: { en: "Choose: wo or wohin?" }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Wir ___ die Pizza. Jeder bekommt die Hälfte. (teilen)",
+          antworten: ["teilen"],
+          regel: "teilen = to share / to split: ich teile, du teilst, wir teilen.",
+          uebers: { en: "Fill in the right form of „teilen“." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Es regnet. Ich brauche einen ___.",
+          optionen: ["Regenschirm", "Bildschirm", "Gehalt"], richtig: 0,
+          regel: "der Regenschirm = umbrella. der Bildschirm = screen.",
+          uebers: { en: "Choose the right word." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "der Regen + der Schirm = der ___",
+          antworten: ["Regenschirm"],
+          regel: "Zusammengesetzte Nomen: Das letzte Wort bestimmt den Artikel (der Schirm → der Regenschirm).",
+          uebers: { en: "Make one word (umbrella)." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Sie verdient viel Geld. Ihr ___ ist hoch.",
+          optionen: ["Gehalt", "Unterkunft", "Ruf"], richtig: 0,
+          regel: "das Gehalt = the salary (Geld für die Arbeit).",
+          uebers: { en: "Choose the right word." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Ich bin ___, wenn ich Zeit mit Freunden habe. (happy)",
+          antworten: ["glücklich"],
+          regel: "glücklich = happy. Das Glück = luck / happiness.",
+          uebers: { en: "Fill in the word for „happy“." }
+        },
+        {
+          typ: "satz", stufe: 3,
+          woerter: ["Ich", "bin", "glücklich,", "wenn", "ich", "frei", "habe"],
+          loesung: "Ich bin glücklich, wenn ich frei habe",
+          regel: "Nach wenn steht das Verb am Ende (… wenn ich frei habe).",
+          uebers: { en: "Put the words in the right order." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Mein Bruder ist ähnlich groß ___ ich.",
+          optionen: ["wie", "als", "dann"], richtig: 0,
+          regel: "ähnlich wie = similar to (wie bei so … wie).",
+          uebers: { en: "Choose the right word." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "ähnlich → die ___",
+          antworten: ["Ähnlichkeit"],
+          regel: "Adjektiv auf -lich + keit → Nomen, immer feminin: die Ähnlichkeit.",
+          uebers: { en: "Make the noun from „ähnlich“." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich habe meinen Job ___. (I quit my job.)",
+          optionen: ["gekündigt", "bestochen", "geteilt"], richtig: 0,
+          regel: "Ich habe gekündigt = I quit. Aber: Mir wurde gekündigt = I was fired.",
+          uebers: { en: "Choose the right past participle." }
+        },
+        {
+          typ: "mc", stufe: 3,
+          frage: "Im Supermarkt warten viele Leute in der ___.",
+          optionen: ["Schlange", "Unterkunft", "Ähnlichkeit"], richtig: 0,
+          regel: "die Schlange = the snake, aber auch: the queue (Leute warten in einer Reihe).",
+          uebers: { en: "Choose the right word (queue)." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Er wollte den Kontrolleur ___. (bestechen, Infinitiv)",
+          antworten: ["bestechen"],
+          regel: "Wiederholung (15.11.): wollen + Infinitiv am Ende. Perfekt: hat bestochen.",
+          uebers: { en: "Fill in the infinitive." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich kann heute nicht kommen, weil ich krank ___.",
+          optionen: ["bin", "bin ich", "ich bin"], richtig: 0,
+          regel: "Wiederholung (15.11.): Nach weil steht das Verb am Ende.",
+          uebers: { en: "Choose the right ending." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Die Sonne geht im ___ unter. (west)",
+          antworten: ["Westen"],
+          regel: "Wiederholung (15.11.): im Norden, im Osten, im Süden, im Westen.",
+          uebers: { en: "Fill in the direction (west)." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ich habe viel Arbeit, deswegen ___ müde.",
+          optionen: ["bin ich", "ich bin", "ich sein"], richtig: 0,
+          regel: "Wiederholung (14.11.): deswegen + Verb + Subjekt.",
+          uebers: { en: "Choose the right word order." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ihr ___ bald fertig. (werden)",
+          antworten: ["werdet"],
+          regel: "Wiederholung (14.11.): ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden.",
+          uebers: { en: "Conjugate „werden“ (ihr)." }
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Was macht dich glücklich? Und wem in deiner Familie bist du ähnlich? Sprich 4 Sätze. Nimm dich auf und höre dich an.",
+          hinweis: "Ich bin glücklich, wenn … / Ich bin ähnlich wie … / Wir haben eine Ähnlichkeit: … / Wohin fährst du gern?",
+          uebers: { en: "What makes you happy? Who in your family are you similar to? Say 4 sentences. Record yourself and listen." }
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Dein Traumjob im Ausland: Wohin gehst du? Wie sind das Gehalt und die Unterkunft? Schreibe 4–5 Sätze.",
+          checkliste: [
+            "Ich habe wo oder wohin richtig benutzt.",
+            "Ich habe das Gehalt und die Unterkunft benutzt.",
+            "Ich habe einen Satz mit weil oder wenn geschrieben (Verb am Ende).",
+            "Ich habe ähnlich wie oder glücklich benutzt."
+          ],
+          muster: "Ich gehe nach Zürich, weil das Gehalt dort hoch ist. Die Unterkunft ist teuer, deswegen teile ich eine Wohnung mit einem Freund. Ich arbeite den ganzen Tag am Bildschirm. Das Leben dort ist ähnlich wie in Wien. Ich bin glücklich, wenn ich am Wochenende in die Berge fahre.",
+          uebers: { en: "Your dream job abroad: where do you go? How are the salary and the accommodation? Write 4–5 sentences." }
+        }
+      ]
     }
   ]
 };
