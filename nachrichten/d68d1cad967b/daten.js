@@ -4,6 +4,893 @@ window.NACHRICHTEN = {
  "spiel": true,
  "tage": [
   {
+   "datum": "2026-11-30",
+   "nachrichten": [
+    {
+     "kategorie": "Sport",
+     "titel": "Italien gewinnt im Tennis",
+     "text": "Italien hat im Tennis den Davis Cup gewonnen. Das Finale war am Sonntag in Bologna. Italien hat gegen Spanien gespielt.\n\nDer Spanier Carlos Alcaraz ist ein großer Star. Er hat ein Spiel gewonnen. Aber Italien hat zwei Spiele gewonnen. Das Ergebnis ist 2:1. Italien hat den Pokal jetzt viermal hintereinander gewonnen!",
+     "vokabeln": [
+      {
+       "de": "das Tennis",
+       "im_text": "Tennis",
+       "erkl": "ein Sport mit einem kleinen Ball und einem Schläger"
+      },
+      {
+       "de": "das Finale",
+       "im_text": "Finale",
+       "erkl": "das letzte Spiel"
+      },
+      {
+       "de": "der Star",
+       "im_text": "Star",
+       "erkl": "eine sehr bekannte Person"
+      },
+      {
+       "de": "gewinnen",
+       "im_text": "gewonnen",
+       "erkl": "Nummer 1 sein"
+      },
+      {
+       "de": "das Ergebnis",
+       "im_text": "Ergebnis",
+       "erkl": "Wie viele Punkte hat jedes Team?"
+      },
+      {
+       "de": "der Pokal",
+       "im_text": "Pokal",
+       "erkl": "ein großer Becher für den Sieger"
+      },
+      {
+       "de": "hintereinander",
+       "im_text": "hintereinander",
+       "erkl": "ohne Pause, eins nach dem anderen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer hat gewonnen?",
+       "optionen": [
+        "Spanien",
+        "Italien",
+        "Österreich"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Finale war am Samstag.",
+       "richtig": false,
+       "erkl": "Es war am Sonntag."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Carlos Alcaraz kommt aus Spanien.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wo war das Finale?",
+         "in Bologna"
+        ],
+        [
+         "Wie ist das Ergebnis?",
+         "2:1"
+        ],
+        [
+         "Wie oft hintereinander hat Italien gewonnen?",
+         "viermal"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Wochentage",
+       "anweisung": "Wähle den richtigen Tag.",
+       "items": [
+        {
+         "text": "Das Finale war am Sonntag. Der Tag danach ist ___.",
+         "optionen": [
+          "Samstag",
+          "Montag",
+          "Freitag"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Heute ist Montag. Morgen ist ___.",
+         "optionen": [
+          "Dienstag",
+          "Sonntag",
+          "Mittwoch"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Vor Sonntag kommt ___.",
+         "optionen": [
+          "Montag",
+          "Freitag",
+          "Samstag"
+         ],
+         "richtig": 2
+        }
+       ],
+       "regel": "Wiederholung: Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "empfehlen",
+       "anweisung": "Setze die richtige Form von „empfehlen“ ein.",
+       "items": [
+        {
+         "text": "Ich ___ dir Tennis!",
+         "loesung": [
+          "empfehle"
+         ]
+        },
+        {
+         "text": "Evan ___ Olga ein Tennisspiel im Fernsehen.",
+         "loesung": [
+          "empfiehlt"
+         ]
+        },
+        {
+         "text": "Was ___ du mir?",
+         "loesung": [
+          "empfiehlst"
+         ]
+        }
+       ],
+       "regel": "Wiederholung: ich empfehle, du empfiehlst, er/sie/es empfiehlt, wir empfehlen."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Finde die Paare.",
+       "paare": [
+        [
+         "gewinnen",
+         "verlieren"
+        ],
+        [
+         "groß",
+         "klein"
+        ],
+        [
+         "der erste",
+         "der letzte"
+        ],
+        [
+         "hier",
+         "dort"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Spielst du gern Tennis oder einen anderen Sport mit Ball?",
+      "Wer ist dein Lieblingssportler?"
+     ]
+    },
+    {
+     "kategorie": "Natur",
+     "titel": "Die Erde wackelt in Los Angeles",
+     "text": "In Los Angeles in den USA hat am Wochenende die Erde gewackelt. Das war ein Erdbeben. Es war mittelstark, und viele Menschen haben es gespürt.\n\nAm Flughafen sind Fenster kaputtgegangen. Zum Glück gibt es keine Verletzten. Ein Flugzeug ist noch eine Runde geflogen und dann gut gelandet. Nach dem Beben hat die Erde noch ein paar Mal leicht gewackelt.",
+     "vokabeln": [
+      {
+       "de": "die Erde",
+       "im_text": "Erde",
+       "erkl": "unser Planet; hier: der Boden"
+      },
+      {
+       "de": "wackeln",
+       "im_text": "gewackelt",
+       "erkl": "sich schnell hin und her bewegen"
+      },
+      {
+       "de": "das Erdbeben",
+       "im_text": "Erdbeben",
+       "erkl": "Die Erde bewegt sich plötzlich."
+      },
+      {
+       "de": "spüren",
+       "im_text": "gespürt",
+       "erkl": "mit dem Körper merken"
+      },
+      {
+       "de": "der Flughafen",
+       "im_text": "Flughafen",
+       "erkl": "Hier starten und landen Flugzeuge."
+      },
+      {
+       "de": "kaputtgehen",
+       "im_text": "kaputtgegangen",
+       "erkl": "nicht mehr ganz sein"
+      },
+      {
+       "de": "landen",
+       "im_text": "gelandet",
+       "erkl": "wieder auf den Boden kommen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was ist am Flughafen kaputtgegangen?",
+       "optionen": [
+        "Fenster",
+        "Flugzeuge",
+        "Autos"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Viele Menschen haben das Erdbeben gespürt.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Viele Menschen sind verletzt.",
+       "richtig": false,
+       "erkl": "Es gibt keine Verletzten."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wo war das Erdbeben?",
+         "in Los Angeles"
+        ],
+        [
+         "Wann war das Erdbeben?",
+         "am Wochenende"
+        ],
+        [
+         "Was hat das Flugzeug gemacht?",
+         "Es ist eine Runde geflogen."
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "nah oder weit?",
+       "anweisung": "Wähle das richtige Wort.",
+       "items": [
+        {
+         "text": "Los Angeles ist sehr ___ weg von Wien.",
+         "optionen": [
+          "nah",
+          "weit"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Bushaltestelle ist ___: nur eine Minute zu Fuß.",
+         "optionen": [
+          "nah",
+          "weit weg"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Das Meer ist ___ beim Flughafen: nur ein paar Kilometer.",
+         "optionen": [
+          "weit weg",
+          "nah"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "nah ↔ weit (weg). Wiederholung (23.11.): die Bushaltestelle."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "verbieten",
+       "anweisung": "Setze die richtige Form ein.",
+       "items": [
+        {
+         "text": "Im Flugzeug ist Rauchen ___.",
+         "loesung": [
+          "verboten"
+         ]
+        },
+        {
+         "text": "Mama ___ das Handy beim Essen.",
+         "loesung": [
+          "verbietet"
+         ]
+        },
+        {
+         "text": "Ich ___ meinem Bruder mein Zimmer.",
+         "loesung": [
+          "verbiete"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (02.11.): ich verbiete, du verbietest, er/sie verbietet. Es ist verboten."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Finde die Paare.",
+       "paare": [
+        [
+         "starten",
+         "landen"
+        ],
+        [
+         "stark",
+         "schwach"
+        ],
+        [
+         "kaputt",
+         "ganz"
+        ],
+        [
+         "laut",
+         "leise"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was machst du, wenn du Angst hast?",
+      "Möchtest du einmal nach Los Angeles fliegen?"
+     ]
+    },
+    {
+     "kategorie": "Sport",
+     "titel": "Skirennen in den USA",
+     "text": "Im Skisport gibt es jetzt wieder Rennen. Am Samstag war in den Bergen in den USA aber zu viel Schnee und Wind. Das Rennen hat nicht stattgefunden.\n\nAm Sonntag sind die Männer gefahren. Der Österreicher Stefan Brennsteiner ist Zweiter geworden. Er war nur ein kleines bisschen langsamer als der Sieger. Der Sieger heißt Lucas Pinheiro Braathen. Er fährt für Brasilien.",
+     "vokabeln": [
+      {
+       "de": "der Skisport",
+       "im_text": "Skisport",
+       "erkl": "Sport mit Skiern im Schnee"
+      },
+      {
+       "de": "das Rennen",
+       "im_text": "Rennen",
+       "erkl": "Wer ist am schnellsten?"
+      },
+      {
+       "de": "der Berg",
+       "im_text": "Bergen",
+       "erkl": "sehr hohes Land, oft mit Schnee"
+      },
+      {
+       "de": "der Wind",
+       "im_text": "Wind",
+       "erkl": "Luft, die sich schnell bewegt"
+      },
+      {
+       "de": "stattfinden",
+       "im_text": "stattgefunden",
+       "erkl": "passieren"
+      },
+      {
+       "de": "langsam",
+       "im_text": "langsamer",
+       "erkl": "nicht schnell; langsamer = nicht so schnell wie"
+      },
+      {
+       "de": "der Sieger",
+       "im_text": "Sieger",
+       "erkl": "Er hat gewonnen."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Warum war am Samstag kein Rennen?",
+       "optionen": [
+        "zu viel Sonne",
+        "zu viel Schnee und Wind",
+        "zu wenig Schnee"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Brennsteiner hat gewonnen.",
+       "richtig": false,
+       "erkl": "Er ist Zweiter geworden."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Lucas Pinheiro Braathen fährt für Brasilien.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wo waren die Rennen?",
+         "in den USA"
+        ],
+        [
+         "Woher kommt Stefan Brennsteiner?",
+         "aus Österreich"
+        ],
+        [
+         "Wann sind die Männer gefahren?",
+         "am Sonntag"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "sich entspannen",
+       "anweisung": "Setze die richtige Form ein.",
+       "items": [
+        {
+         "text": "Nach dem Rennen ___ ich mich.",
+         "loesung": [
+          "entspanne"
+         ]
+        },
+        {
+         "text": "Evan ___ sich im Hotel.",
+         "loesung": [
+          "entspannt"
+         ]
+        },
+        {
+         "text": "Wir ___ uns in den Bergen.",
+         "loesung": [
+          "entspannen"
+         ]
+        }
+       ],
+       "regel": "Wiederholung: ich entspanne mich, du entspannst dich, er/sie entspannt sich, wir entspannen uns."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Welches Verb passt?",
+       "anweisung": "Wähle das richtige Wort.",
+       "items": [
+        {
+         "text": "Im Skigebiet kann man Skier ___.",
+         "optionen": [
+          "schicken",
+          "ausleihen",
+          "beenden"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Brennsteiner hat das Rennen auf Platz zwei ___.",
+         "optionen": [
+          "beendet",
+          "bestellt",
+          "ausgeliehen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich ___ mir eine warme Mütze aus.",
+         "optionen": [
+          "schicke",
+          "leihe",
+          "suche"
+         ],
+         "richtig": 2
+        }
+       ],
+       "regel": "Wiederholung (23.11.): ausleihen, beenden, aussuchen."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Finde die Paare.",
+       "paare": [
+        [
+         "schnell",
+         "langsam"
+        ],
+        [
+         "warm",
+         "kalt"
+        ],
+        [
+         "oben",
+         "unten"
+        ],
+        [
+         "der Sieger",
+         "der Verlierer"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Fährst du gern Ski oder Schlitten?",
+      "Was machst du gern im Winter in den Bergen?"
+     ]
+    },
+    {
+     "kategorie": "Feste",
+     "titel": "Ein Weihnachtsbaum vor Notre-Dame",
+     "text": "In Paris ist jetzt Weihnachtszeit. Vor der Kirche Notre-Dame steht ein großer Weihnachtsbaum. Er hat viele Lichter. Auch die Kirche ist am Abend hell.\n\nMan kann den Baum bis zum 6. Januar sehen. Das kostet nichts. Viele Familien machen am Abend einen Spaziergang und schauen die Lichter an.",
+     "vokabeln": [
+      {
+       "de": "die Weihnachtszeit",
+       "im_text": "Weihnachtszeit",
+       "erkl": "die Wochen vor Weihnachten"
+      },
+      {
+       "de": "die Kirche",
+       "im_text": "Kirche",
+       "erkl": "ein großes Haus für Gott, oft mit einem Turm"
+      },
+      {
+       "de": "der Weihnachtsbaum",
+       "im_text": "Weihnachtsbaum",
+       "erkl": "ein Tannenbaum mit Lichtern und Kugeln"
+      },
+      {
+       "de": "das Licht",
+       "im_text": "Lichter",
+       "erkl": "Es macht hell."
+      },
+      {
+       "de": "hell",
+       "im_text": "hell",
+       "erkl": "nicht dunkel"
+      },
+      {
+       "de": "kosten",
+       "im_text": "kostet",
+       "erkl": "Wie viel Geld muss man bezahlen?"
+      },
+      {
+       "de": "der Spaziergang",
+       "im_text": "Spaziergang",
+       "erkl": "langsam zu Fuß gehen, zum Spaß"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was steht vor Notre-Dame?",
+       "optionen": [
+        "ein Weihnachtsbaum",
+        "ein Schneemann",
+        "ein Riesenrad"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Man muss für die Lichter bezahlen.",
+       "richtig": false,
+       "erkl": "Das kostet nichts."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Am Abend ist die Kirche hell.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wo ist Notre-Dame?",
+         "in Paris"
+        ],
+        [
+         "Bis wann kann man den Baum sehen?",
+         "bis zum 6. Januar"
+        ],
+        [
+         "Was machen viele Familien am Abend?",
+         "einen Spaziergang"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Welches Wort passt?",
+       "anweisung": "Wähle das richtige Wort.",
+       "items": [
+        {
+         "text": "Paris ist eine große ___.",
+         "optionen": [
+          "Dorf",
+          "Stadt"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ich wohne in einem kleinen ___.",
+         "optionen": [
+          "Dorf",
+          "Stadt"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich ___ meiner Oma eine Weihnachtskarte.",
+         "optionen": [
+          "bestelle",
+          "schicke",
+          "beende"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Wir ___ heute Pizza.",
+         "optionen": [
+          "bestellen",
+          "schicken",
+          "leihen"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (23.11.): die Stadt, das Dorf, schicken, bestellen."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wochentage",
+       "anweisung": "Wähle den richtigen Tag.",
+       "items": [
+        {
+         "text": "Heute ist Mittwoch. Gestern war ___.",
+         "optionen": [
+          "Donnerstag",
+          "Dienstag",
+          "Montag"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Am ___ und am Sonntag ist Wochenende.",
+         "optionen": [
+          "Samstag",
+          "Freitag",
+          "Montag"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Nach Donnerstag kommt ___.",
+         "optionen": [
+          "Mittwoch",
+          "Samstag",
+          "Freitag"
+         ],
+         "richtig": 2
+        }
+       ],
+       "regel": "Wiederholung: Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Finde die Paare.",
+       "paare": [
+        [
+         "hell",
+         "dunkel"
+        ],
+        [
+         "groß",
+         "klein"
+        ],
+        [
+         "der Abend",
+         "der Morgen"
+        ],
+        [
+         "viel",
+         "wenig"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Habt ihr zu Hause einen Weihnachtsbaum?",
+      "Was gefällt euch in der Weihnachtszeit am besten?"
+     ]
+    },
+    {
+     "kategorie": "Weltall",
+     "titel": "Zurück aus dem Weltall",
+     "text": "Ein Mann aus Pakistan war im Weltall. Er heißt Muhammad Zeeshan Ali. Er war fünf Tage auf einer Raumstation von China.\n\nJetzt ist er wieder auf der Erde. Zwei Astronauten aus China sind mit ihm geflogen. Die Reise nach Hause hat nur fünfeinhalb Stunden gedauert. Die Kapsel ist in China gelandet. Er ist der erste Astronaut aus Pakistan.",
+     "vokabeln": [
+      {
+       "de": "das Weltall",
+       "im_text": "Weltall",
+       "erkl": "der Raum mit Sternen und Planeten"
+      },
+      {
+       "de": "die Raumstation",
+       "im_text": "Raumstation",
+       "erkl": "ein Haus im Weltall"
+      },
+      {
+       "de": "die Erde",
+       "im_text": "Erde",
+       "erkl": "unser Planet"
+      },
+      {
+       "de": "der Astronaut",
+       "im_text": "Astronauten",
+       "erkl": "eine Person, die ins Weltall fliegt"
+      },
+      {
+       "de": "die Reise",
+       "im_text": "Reise",
+       "erkl": "von einem Ort zu einem anderen Ort fahren oder fliegen"
+      },
+      {
+       "de": "dauern",
+       "im_text": "gedauert",
+       "erkl": "Zeit brauchen"
+      },
+      {
+       "de": "die Kapsel",
+       "im_text": "Kapsel",
+       "erkl": "ein kleines Raumschiff"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Woher kommt Muhammad Zeeshan Ali?",
+       "optionen": [
+        "aus China",
+        "aus Pakistan",
+        "aus Österreich"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Er war fünf Wochen auf der Raumstation.",
+       "richtig": false,
+       "erkl": "Er war fünf Tage dort."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Kapsel ist in China gelandet.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wer ist mit ihm geflogen?",
+         "zwei Astronauten aus China"
+        ],
+        [
+         "Wie lange hat die Reise gedauert?",
+         "fünfeinhalb Stunden"
+        ],
+        [
+         "Wem gehört die Raumstation?",
+         "China"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "nah oder weit?",
+       "anweisung": "Wähle das richtige Wort.",
+       "items": [
+        {
+         "text": "Der Mond ist sehr ___ weg von der Erde.",
+         "optionen": [
+          "nah",
+          "weit"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Raumstation ist ___ an der Erde als der Mond.",
+         "optionen": [
+          "näher",
+          "weiter"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Mein Freund wohnt ___: im Haus neben mir.",
+         "optionen": [
+          "weit weg",
+          "nah"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "nah ↔ weit (weg). näher = nicht so weit weg."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Welche Wissenschaft?",
+       "anweisung": "Schreib die Wissenschaft.",
+       "items": [
+        {
+         "text": "Tiere und Pflanzen: ___",
+         "loesung": [
+          "Biologie"
+         ]
+        },
+        {
+         "text": "Zahlen und Rechnen: ___",
+         "loesung": [
+          "Mathematik",
+          "Mathe"
+         ]
+        },
+        {
+         "text": "Licht, Strom und Sterne: ___",
+         "loesung": [
+          "Physik"
+         ]
+        },
+        {
+         "text": "Stoffe mischen im Labor: ___",
+         "loesung": [
+          "Chemie"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (23.11.): die Wissenschaften – Biologie, Mathematik, Physik, Chemie."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Finde die Paare.",
+       "paare": [
+        [
+         "oben",
+         "unten"
+        ],
+        [
+         "fliegen",
+         "landen"
+        ],
+        [
+         "kurz",
+         "lang"
+        ],
+        [
+         "schnell",
+         "langsam"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Möchtest du einmal ins Weltall fliegen?",
+      "Was möchtest du im Weltall sehen?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-11-28",
    "nachrichten": [
     {
@@ -4569,1625 +5456,6 @@ window.NACHRICHTEN = {
         ]
        ]
       }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-23",
-   "nachrichten": [
-    {
-     "kategorie": "Sport",
-     "titel": "Alcaraz gewinnt ein großes Tennisturnier",
-     "text": "Carlos Alcaraz ist ein Tennisspieler aus Spanien. Am Sonntag hat er in Turin ein großes Turnier gewonnen: die ATP Finals. Dort spielen nur die acht besten Spieler des Jahres.\n\nIm Finale hat Alcaraz gegen Alexander Zverev aus Deutschland gespielt. Zverev ist die Nummer eins der Welt. Alcaraz hat 6:2 und 7:6 gewonnen. Er ist sehr glücklich.",
-     "vokabeln": [
-      {
-       "de": "der Tennisspieler",
-       "im_text": "Tennisspieler",
-       "erkl": "ein Mann, der Tennis spielt"
-      },
-      {
-       "de": "das Turnier",
-       "im_text": "Turnier",
-       "erkl": "viele Spiele hintereinander; am Ende gibt es einen Sieger"
-      },
-      {
-       "de": "gewinnen",
-       "im_text": "gewonnen",
-       "erkl": "Platz 1 machen"
-      },
-      {
-       "de": "das Finale",
-       "im_text": "Finale",
-       "erkl": "das letzte Spiel"
-      },
-      {
-       "de": "die Nummer eins",
-       "im_text": "Nummer eins",
-       "erkl": "der Beste, Platz 1"
-      },
-      {
-       "de": "glücklich",
-       "im_text": "glücklich",
-       "erkl": "sehr froh"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Woher kommt Carlos Alcaraz?",
-       "optionen": [
-        "aus Deutschland",
-        "aus Spanien",
-        "aus Italien"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Alcaraz hat das Finale verloren.",
-       "richtig": false,
-       "erkl": "Er hat gewonnen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Zverev ist die Nummer eins der Welt.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer hat gewonnen?",
-         "Carlos Alcaraz"
-        ],
-        [
-         "Wo?",
-         "in Turin"
-        ],
-        [
-         "Wann?",
-         "am Sonntag"
-        ],
-        [
-         "Gegen wen?",
-         "gegen Alexander Zverev"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Spielst du gern Tennis oder einen anderen Sport?",
-      "Wer ist dein Lieblingssportler oder deine Lieblingssportlerin?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Wochentage",
-       "anweisung": "Wähle den richtigen Tag.",
-       "regel": "Wiederholung (02.11.): vor und nach.",
-       "items": [
-        {
-         "text": "Das Finale war am ___.",
-         "optionen": [
-          "Sonntag",
-          "Dienstag",
-          "Freitag"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Nach Sonntag kommt ___.",
-         "optionen": [
-          "Samstag",
-          "Montag",
-          "Mittwoch"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Vor Sonntag kommt ___.",
-         "optionen": [
-          "Montag",
-          "Donnerstag",
-          "Samstag"
-         ],
-         "richtig": 2
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wörter aus der Stunde",
-       "anweisung": "Ergänze das Wort.",
-       "regel": "Wiederholung (02.11.): beeindruckt sein, bewundern, sich entspannen.",
-       "items": [
-        {
-         "text": "Alcaraz spielt super. Ich bin ___!",
-         "loesung": [
-          "beeindruckt"
-         ],
-         "hinweis": "beein…"
-        },
-        {
-         "text": "Ich ___ Alcaraz. (bewundern)",
-         "loesung": [
-          "bewundere"
-         ]
-        },
-        {
-         "text": "Nach dem Finale macht Alcaraz Pause. Er ___ sich. (entspannen)",
-         "loesung": [
-          "entspannt"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "gewinnen",
-         "verlieren"
-        ],
-        [
-         "groß",
-         "klein"
-        ],
-        [
-         "nah",
-         "weit"
-        ],
-        [
-         "vor",
-         "nach"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Schule & Welt",
-     "titel": "Südkorea: Nur Bleistifte in der Prüfung",
-     "text": "In Südkorea haben am Donnerstag viele Menschen eine wichtige Prüfung geschrieben. Mit dieser Prüfung können sie an die Universität gehen.\n\nEs gibt neue Regeln: Man darf nur Bleistifte mitnehmen. Auf die Knöpfe von der Kleidung kommen Sticker. Warum? Niemand soll mit einer kleinen Kamera und KI schummeln.\n\nViele Leute finden die Regeln schlecht. Am Sonntag ist der Bildungsminister zurückgetreten.",
-     "vokabeln": [
-      {
-       "de": "die Prüfung",
-       "im_text": "Prüfung",
-       "erkl": "ein Test in der Schule oder an der Universität"
-      },
-      {
-       "de": "die Regel",
-       "im_text": "Regeln",
-       "erkl": "das sagt, was man darf und was man nicht darf"
-      },
-      {
-       "de": "der Bleistift",
-       "im_text": "Bleistifte",
-       "erkl": "damit schreibt man; man kann es wegradieren"
-      },
-      {
-       "de": "der Knopf",
-       "im_text": "Knöpfe",
-       "erkl": "ein kleines rundes Ding an Hemd oder Jacke"
-      },
-      {
-       "de": "schummeln",
-       "im_text": "schummeln",
-       "erkl": "im Test heimlich Hilfe benutzen; das ist nicht fair"
-      },
-      {
-       "de": "zurücktreten",
-       "im_text": "zurückgetreten",
-       "erkl": "seine Arbeit als Chef oder Minister aufgeben"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was darf man in die Prüfung mitnehmen?",
-       "optionen": [
-        "ein Handy",
-        "nur Bleistifte",
-        "Kugelschreiber und Bücher"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Prüfung ist für die Universität.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Alle Leute finden die Regeln super.",
-       "richtig": false,
-       "erkl": "Viele Leute finden die Regeln schlecht."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo?",
-         "in Südkorea"
-        ],
-        [
-         "Wann war die Prüfung?",
-         "am Donnerstag"
-        ],
-        [
-         "Was kommt auf die Knöpfe?",
-         "Sticker"
-        ],
-        [
-         "Wer ist zurückgetreten?",
-         "der Bildungsminister"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Was ist in deiner Schule bei Tests verboten?",
-      "Findest du die Regeln in Südkorea gut oder schlecht? Warum?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Was ist verboten?",
-       "anweisung": "Ergänze verboten oder erlaubt.",
-       "regel": "Wiederholung (02.11.): verbieten → verboten. Handy spielen ist verboten.",
-       "items": [
-        {
-         "text": "In der Prüfung ist das Handy ___.",
-         "loesung": [
-          "verboten"
-         ]
-        },
-        {
-         "text": "Schummeln ist ___.",
-         "loesung": [
-          "verboten"
-         ]
-        },
-        {
-         "text": "Bleistifte sind ___.",
-         "loesung": [
-          "erlaubt"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "empfehlen",
-       "anweisung": "Wähle die richtige Form.",
-       "regel": "ich empfehle, du empfiehlst, er/sie empfiehlt.",
-       "items": [
-        {
-         "text": "Ich ___ dir: Lern viel!",
-         "optionen": [
-          "empfehle",
-          "empfiehlst",
-          "empfiehlt"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der Lehrer ___ einen Bleistift.",
-         "optionen": [
-          "empfehle",
-          "empfiehlt",
-          "empfiehlst"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Was ___ du mir?",
-         "optionen": [
-          "empfiehlt",
-          "empfehle",
-          "empfiehlst"
-         ],
-         "richtig": 2
-        }
-       ]
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Was passt?",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "der Bleistift",
-         "damit schreibt man"
-        ],
-        [
-         "der Knopf",
-         "an der Jacke"
-        ],
-        [
-         "die Prüfung",
-         "ein Test"
-        ],
-        [
-         "die Universität",
-         "dort studiert man"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Wetter",
-     "titel": "Bald kommt der Schnee!",
-     "text": "In Österreich wird es kalt. Am Sonntag hat es in den Bergen im Westen schon geschneit. Dort gibt es bis zu 20 Zentimeter Schnee.\n\nAb Mittwoch kann es auch weiter unten schneien. Vielleicht schneit es am Donnerstag sogar in Wien! Bleibt der Schnee liegen? Das weiß man noch nicht. Zieh eine warme Jacke an!",
-     "vokabeln": [
-      {
-       "de": "kalt",
-       "im_text": "kalt",
-       "erkl": "Gegenteil von warm"
-      },
-      {
-       "de": "der Berg",
-       "im_text": "Bergen",
-       "erkl": "sehr hoch, z. B. der Großglockner"
-      },
-      {
-       "de": "schneien",
-       "im_text": "geschneit",
-       "erkl": "Schnee fällt vom Himmel"
-      },
-      {
-       "de": "der Zentimeter",
-       "im_text": "Zentimeter",
-       "erkl": "1 Meter hat 100 davon"
-      },
-      {
-       "de": "liegen bleiben",
-       "im_text": "Bleibt",
-       "erkl": "auf dem Boden bleiben, nicht schmelzen"
-      },
-      {
-       "de": "die Jacke",
-       "im_text": "Jacke",
-       "erkl": "man trägt sie über dem Pullover, wenn es kalt ist"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo hat es am Sonntag geschneit?",
-       "optionen": [
-        "in Wien",
-        "in den Bergen im Westen",
-        "am Meer"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Vielleicht schneit es am Donnerstag in Wien.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Man weiß schon, dass der Schnee liegen bleibt.",
-       "richtig": false,
-       "erkl": "Das weiß man noch nicht."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie viel Schnee?",
-         "bis zu 20 Zentimeter"
-        ],
-        [
-         "Ab wann schneit es weiter unten?",
-         "ab Mittwoch"
-        ],
-        [
-         "Wann vielleicht in Wien?",
-         "am Donnerstag"
-        ],
-        [
-         "Was soll man anziehen?",
-         "eine warme Jacke"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Was machst du gern im Schnee?",
-      "Magst du den Winter oder lieber den Sommer?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "regel": "Wiederholung: nah ↔ weit.",
-       "paare": [
-        [
-         "kalt",
-         "warm"
-        ],
-        [
-         "nah",
-         "weit"
-        ],
-        [
-         "oben",
-         "unten"
-        ],
-        [
-         "der Sommer",
-         "der Winter"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wörter aus der Stunde",
-       "anweisung": "Ergänze das Wort.",
-       "regel": "Wiederholung (02.11.): einen Berg besteigen, zu Hause bleiben, Rast machen, prächtig.",
-       "items": [
-        {
-         "text": "Im Winter ___ ich keinen Berg. (besteigen)",
-         "loesung": [
-          "besteige"
-         ]
-        },
-        {
-         "text": "Bei Schnee ___ wir zu Hause. (bleiben)",
-         "loesung": [
-          "bleiben"
-         ]
-        },
-        {
-         "text": "Auf dem Berg machen wir eine Pause = wir machen ___.",
-         "loesung": [
-          "Rast"
-         ]
-        },
-        {
-         "text": "Der Schnee auf den Bergen ist wunderschön, er ist ___.",
-         "loesung": [
-          "prächtig"
-         ],
-         "hinweis": "prä…"
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wochentage",
-       "anweisung": "Wähle den richtigen Tag (aus dem Text).",
-       "items": [
-        {
-         "text": "Ab ___ kann es weiter unten schneien.",
-         "optionen": [
-          "Mittwoch",
-          "Sonntag",
-          "Samstag"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Vielleicht schneit es am ___ in Wien.",
-         "optionen": [
-          "Montag",
-          "Donnerstag",
-          "Dienstag"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Am ___ hat es in den Bergen geschneit.",
-         "optionen": [
-          "Freitag",
-          "Mittwoch",
-          "Sonntag"
-         ],
-         "richtig": 2
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Verstappen gewinnt in Las Vegas",
-     "text": "Am Wochenende hat es in Las Vegas in den USA ein Formel-1-Rennen gegeben. Das Rennen ist in der Nacht. Die Stadt hat viele bunte Lichter.\n\nMax Verstappen aus den Niederlanden hat gewonnen. Er ist ganz vorne gestartet. Das Rennen war sehr spannend: Mehr als 30 Mal hat ein anderes Auto geführt. Für Verstappen ist es der dritte Sieg in Las Vegas.",
-     "vokabeln": [
-      {
-       "de": "das Rennen",
-       "im_text": "Rennen",
-       "erkl": "ein Wettkampf: Wer ist am schnellsten?"
-      },
-      {
-       "de": "die Nacht",
-       "im_text": "Nacht",
-       "erkl": "die Zeit, wenn es dunkel ist"
-      },
-      {
-       "de": "bunt",
-       "im_text": "bunte",
-       "erkl": "mit vielen Farben"
-      },
-      {
-       "de": "starten",
-       "im_text": "gestartet",
-       "erkl": "beginnen, losfahren"
-      },
-      {
-       "de": "führen",
-       "im_text": "geführt",
-       "erkl": "auf Platz 1 sein"
-      },
-      {
-       "de": "der Sieg",
-       "im_text": "Sieg",
-       "erkl": "wenn man gewinnt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo war das Rennen?",
-       "optionen": [
-        "in Las Vegas",
-        "in Wien",
-        "in Paris"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Rennen ist am Vormittag.",
-       "richtig": false,
-       "erkl": "Das Rennen ist in der Nacht."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Verstappen hat schon dreimal in Las Vegas gewonnen.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer hat gewonnen?",
-         "Max Verstappen"
-        ],
-        [
-         "Woher kommt er?",
-         "aus den Niederlanden"
-        ],
-        [
-         "Wo ist Las Vegas?",
-         "in den USA"
-        ],
-        [
-         "Wie oft hat ein anderes Auto geführt?",
-         "mehr als 30 Mal"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Möchtest du einmal ein Autorennen sehen? Warum (nicht)?",
-      "Was ist dein Lieblingssport?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "sich entspannen",
-       "anweisung": "Wähle die richtige Form.",
-       "regel": "Wiederholung (02.11.): Ich entspanne mich zu Hause.",
-       "items": [
-        {
-         "text": "Nach dem Rennen ___ sich Verstappen.",
-         "optionen": [
-          "entspannt",
-          "entspannst",
-          "entspanne"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich entspanne ___ zu Hause.",
-         "optionen": [
-          "dich",
-          "mich",
-          "sich"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Wir entspannen ___ im Park.",
-         "optionen": [
-          "euch",
-          "mich",
-          "uns"
-         ],
-         "richtig": 2
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Lückentext",
-       "anweisung": "Ergänze ein Wort aus dem Text.",
-       "items": [
-        {
-         "text": "Das Rennen ist in der ___.",
-         "loesung": [
-          "Nacht"
-         ]
-        },
-        {
-         "text": "Die Stadt hat viele bunte ___.",
-         "loesung": [
-          "Lichter"
-         ]
-        },
-        {
-         "text": "Verstappen ist ganz vorne ___.",
-         "loesung": [
-          "gestartet"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Bunte Farben",
-       "anweisung": "Welche Farbe passt?",
-       "paare": [
-        [
-         "die Sonne",
-         "gelb"
-        ],
-        [
-         "das Gras",
-         "grün"
-        ],
-        [
-         "der Himmel",
-         "blau"
-        ],
-        [
-         "der Schnee",
-         "weiß"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Rapid Wien: so viele Punkte wie nie",
-     "text": "Rapid ist ein Fußballklub aus Wien. Am Samstag hat Rapid in Graz gespielt und 3:0 gewonnen.\n\nRapid hat jetzt 36 Punkte. Das ist ein Rekord! Noch nie hat eine Mannschaft nach 13 Spielen so viele Punkte gehabt. Rapid hat zwölf Spiele gewonnen und nur ein Spiel verloren. Die Fans in Wien sind sehr froh.",
-     "vokabeln": [
-      {
-       "de": "der Fußballklub",
-       "im_text": "Fußballklub",
-       "erkl": "ein Verein, in dem man Fußball spielt"
-      },
-      {
-       "de": "der Punkt",
-       "im_text": "Punkte",
-       "erkl": "für einen Sieg bekommt man im Fußball 3 davon"
-      },
-      {
-       "de": "der Rekord",
-       "im_text": "Rekord",
-       "erkl": "das Beste, was es je gegeben hat"
-      },
-      {
-       "de": "die Mannschaft",
-       "im_text": "Mannschaft",
-       "erkl": "das Team"
-      },
-      {
-       "de": "verlieren",
-       "im_text": "verloren",
-       "erkl": "nicht gewinnen"
-      },
-      {
-       "de": "der Fan",
-       "im_text": "Fans",
-       "erkl": "eine Person, die ein Team sehr liebt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Punkte hat Rapid?",
-       "optionen": [
-        "13",
-        "36",
-        "3"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Rapid hat in Graz 3:0 gewonnen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Rapid hat fünf Spiele verloren.",
-       "richtig": false,
-       "erkl": "Rapid hat nur ein Spiel verloren."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Woher kommt Rapid?",
-         "aus Wien"
-        ],
-        [
-         "Wann war das Spiel?",
-         "am Samstag"
-        ],
-        [
-         "Wo war das Spiel?",
-         "in Graz"
-        ],
-        [
-         "Wie viele Spiele hat Rapid gewonnen?",
-         "zwölf"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Magst du Fußball? Hast du ein Lieblingsteam?",
-      "Warst du schon einmal in einem Stadion?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "verboten und empfehlen",
-       "anweisung": "Ergänze das Wort.",
-       "regel": "Wiederholung (02.11.): verboten; ich empfehle, du empfiehlst.",
-       "items": [
-        {
-         "text": "Im Stadion ist Feuer ___.",
-         "loesung": [
-          "verboten"
-         ]
-        },
-        {
-         "text": "Ich ___ dir Rapid! (empfehlen)",
-         "loesung": [
-          "empfehle"
-         ]
-        },
-        {
-         "text": "Welches Team ___ du mir? (empfehlen)",
-         "loesung": [
-          "empfiehlst"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Zahlen",
-       "anweisung": "Wie schreibt man die Zahl?",
-       "items": [
-        {
-         "text": "36",
-         "optionen": [
-          "sechsunddreißig",
-          "dreiundsechzig",
-          "sechzehn"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "13",
-         "optionen": [
-          "dreißig",
-          "dreizehn",
-          "dreiunddreißig"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "12",
-         "optionen": [
-          "zwanzig",
-          "elf",
-          "zwölf"
-         ],
-         "richtig": 2
-        }
-       ]
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Was passt?",
-       "anweisung": "Finde die Paare.",
-       "regel": "Wiederholung (02.11.): der Nachbar.",
-       "paare": [
-        [
-         "der Fan",
-         "liebt ein Team"
-        ],
-        [
-         "der Nachbar",
-         "wohnt nah bei mir"
-        ],
-        [
-         "die Mannschaft",
-         "das Team"
-        ],
-        [
-         "das Stadion",
-         "dort spielt man Fußball"
-        ]
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-22",
-   "nachrichten": [
-    {
-     "kategorie": "Tiere",
-     "titel": "Ein Baby im Zoo: eine kleine Giraffe!",
-     "text": "In einem Zoo in den USA gibt es ein Baby. Es ist eine kleine Giraffe! Die Mutter heißt Tessa. Das Baby ist ein Mädchen. Es ist am 16. November auf die Welt gekommen. Es wiegt 45 Kilo. Das ist schwer! Die kleine Giraffe hat noch keinen Namen. Bald bekommt sie einen Namen.",
-     "vokabeln": [
-      {
-       "de": "die Giraffe",
-       "im_text": "Giraffe",
-       "erkl": "ein Tier mit einem sehr langen Hals"
-      },
-      {
-       "de": "das Baby",
-       "im_text": "Baby",
-       "erkl": "ein sehr junges Kind oder Tier"
-      },
-      {
-       "de": "die Mutter",
-       "im_text": "Mutter",
-       "erkl": "die Mama"
-      },
-      {
-       "de": "wiegen",
-       "im_text": "wiegt",
-       "erkl": "so viele Kilo hat man"
-      },
-      {
-       "de": "schwer",
-       "im_text": "schwer",
-       "erkl": "viele Kilo"
-      },
-      {
-       "de": "der Name",
-       "im_text": "Namen",
-       "erkl": "so heißt man"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie heißt die Mutter?",
-       "optionen": [
-        "Tessa",
-        "Anna",
-        "Lisa"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Baby ist ein Junge.",
-       "richtig": false,
-       "erkl": "Es ist ein Mädchen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die kleine Giraffe hat noch keinen Namen.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer ist die Mutter?",
-         "Tessa"
-        ],
-        [
-         "Wann ist das Baby gekommen?",
-         "am 16. November"
-        ],
-        [
-         "Wie schwer ist es?",
-         "45 Kilo"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Gegenteile",
-       "anweisung": "Schreib das Gegenteil.",
-       "items": [
-        {
-         "text": "klein ↔ ___",
-         "loesung": [
-          "groß"
-         ]
-        },
-        {
-         "text": "das Mädchen ↔ der ___",
-         "loesung": [
-          "Junge"
-         ]
-        },
-        {
-         "text": "schwer ↔ ___",
-         "loesung": [
-          "leicht"
-         ]
-        },
-        {
-         "text": "die Mutter ↔ der ___",
-         "loesung": [
-          "Vater"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "sein oder haben?",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Das Baby ___ ein Mädchen.",
-         "optionen": [
-          "ist",
-          "hat",
-          "bin"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Giraffe ___ keinen Namen.",
-         "optionen": [
-          "hat",
-          "ist",
-          "habe"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich ___ eine Katze.",
-         "optionen": [
-          "habe",
-          "bin",
-          "hat"
-         ],
-         "richtig": 0
-        }
-       ]
-      }
-     ],
-     "diskussion": [
-      "Magst du Giraffen? Welches Tier magst du am liebsten?",
-      "Welchen Namen möchtest du der kleinen Giraffe geben?"
-     ]
-    },
-    {
-     "kategorie": "Wien",
-     "titel": "Der Christkindlmarkt in Wien ist offen",
-     "text": "In Wien gibt es jetzt wieder den Christkindlmarkt. Er ist auf dem Rathausplatz. Dort kann man Geschenke kaufen und Punsch trinken. Es gibt auch Punsch für Kinder. Auf dem Platz steht ein großer Baum. Er ist 31 Meter hoch! Der Markt ist jeden Tag von 10 bis 22 Uhr offen.",
-     "vokabeln": [
-      {
-       "de": "der Markt",
-       "im_text": "Christkindlmarkt",
-       "erkl": "viele kleine Geschäfte draußen"
-      },
-      {
-       "de": "das Geschenk",
-       "im_text": "Geschenke",
-       "erkl": "etwas, das man jemandem gibt"
-      },
-      {
-       "de": "der Baum",
-       "im_text": "Baum",
-       "erkl": "eine große Pflanze, z. B. der Weihnachtsbaum"
-      },
-      {
-       "de": "hoch",
-       "im_text": "hoch",
-       "erkl": "nach oben sehr groß"
-      },
-      {
-       "de": "offen",
-       "im_text": "offen",
-       "erkl": "man kann hineingehen"
-      },
-      {
-       "de": "jeden Tag",
-       "im_text": "Tag",
-       "erkl": "Montag bis Sonntag"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo ist der Markt?",
-       "optionen": [
-        "in Wien",
-        "in Paris",
-        "in Berlin"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Baum ist 31 Meter hoch.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Markt ist nur am Sonntag offen.",
-       "richtig": false,
-       "erkl": "Er ist jeden Tag offen."
-      },
-      {
-       "typ": "offen",
-       "frage": "Was kann man auf dem Markt machen?",
-       "loesung": "Man kann Geschenke kaufen und Punsch trinken."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Plural",
-       "anweisung": "Schreib den Plural.",
-       "items": [
-        {
-         "text": "das Geschenk → die ___",
-         "loesung": [
-          "Geschenke"
-         ]
-        },
-        {
-         "text": "der Baum → die ___",
-         "loesung": [
-          "Bäume"
-         ]
-        },
-        {
-         "text": "das Kind → die ___",
-         "loesung": [
-          "Kinder"
-         ]
-        },
-        {
-         "text": "der Tag → die ___",
-         "loesung": [
-          "Tage"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Gegenteile",
-       "anweisung": "Schreib das Gegenteil.",
-       "items": [
-        {
-         "text": "groß ↔ ___",
-         "loesung": [
-          "klein"
-         ]
-        },
-        {
-         "text": "offen ↔ ___",
-         "loesung": [
-          "geschlossen",
-          "zu"
-         ]
-        },
-        {
-         "text": "kaufen ↔ ___",
-         "loesung": [
-          "verkaufen"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "empfehlen",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Ich ___ dir den Kinderpunsch.",
-         "optionen": [
-          "empfehle",
-          "empfiehlst",
-          "empfehlen"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (26.10.): ich empfehle, du empfiehlst."
-      }
-     ],
-     "diskussion": [
-      "Magst du Weihnachtsmärkte? Was machst du dort?",
-      "Was möchtest du zu Weihnachten bekommen?"
-     ]
-    },
-    {
-     "kategorie": "Wien",
-     "titel": "Eislaufen auf dem Rathausplatz",
-     "text": "Auf dem Rathausplatz in Wien gibt es jetzt eine große Eisfläche. Dort kann man eislaufen. Die Eisfläche ist jeden Tag von 10 bis 22 Uhr offen. Am Abend gibt es viele Lichter. Das ist sehr schön! Man kann bis zum 6. Jänner eislaufen. Kannst du eislaufen?",
-     "vokabeln": [
-      {
-       "de": "das Eis",
-       "im_text": "Eisfläche",
-       "erkl": "gefrorenes Wasser"
-      },
-      {
-       "de": "eislaufen",
-       "im_text": "eislaufen",
-       "erkl": "mit Schlittschuhen auf dem Eis fahren"
-      },
-      {
-       "de": "das Licht",
-       "im_text": "Lichter",
-       "erkl": "es macht hell"
-      },
-      {
-       "de": "der Abend",
-       "im_text": "Abend",
-       "erkl": "nach dem Tag, vor der Nacht"
-      },
-      {
-       "de": "schön",
-       "im_text": "schön",
-       "erkl": "toll anzusehen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo ist die Eisfläche?",
-       "optionen": [
-        "in Wien",
-        "in Paris",
-        "in Brüssel"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Man kann bis zum 6. Jänner eislaufen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Eisfläche ist nur am Wochenende offen.",
-       "richtig": false,
-       "erkl": "Sie ist jeden Tag offen."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo?",
-         "auf dem Rathausplatz"
-        ],
-        [
-         "Wann offen?",
-         "von 10 bis 22 Uhr"
-        ],
-        [
-         "Bis wann?",
-         "bis zum 6. Jänner"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "können",
-       "anweisung": "Ergänze die richtige Form von können.",
-       "items": [
-        {
-         "text": "Ich ___ eislaufen.",
-         "loesung": [
-          "kann"
-         ]
-        },
-        {
-         "text": "___ du eislaufen?",
-         "loesung": [
-          "Kannst"
-         ]
-        },
-        {
-         "text": "Wir ___ am Abend kommen.",
-         "loesung": [
-          "können"
-         ]
-        }
-       ],
-       "regel": "können: ich kann, du kannst, er/sie kann, wir können. Das zweite Verb steht am Ende."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Gegenteile",
-       "anweisung": "Schreib das Gegenteil.",
-       "items": [
-        {
-         "text": "der Abend ↔ der ___",
-         "loesung": [
-          "Morgen"
-         ]
-        },
-        {
-         "text": "viel ↔ ___",
-         "loesung": [
-          "wenig"
-         ]
-        },
-        {
-         "text": "groß ↔ ___",
-         "loesung": [
-          "klein"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "sich entspannen",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Nach dem Eislaufen ___ ich mich zu Hause.",
-         "optionen": [
-          "entspanne",
-          "entspannst",
-          "entspannt"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (26.10./02.11.): sich entspannen."
-      }
-     ],
-     "diskussion": [
-      "Kannst du eislaufen oder Ski fahren?",
-      "Was machst du gern im Winter draußen?"
-     ]
-    },
-    {
-     "kategorie": "Wetter",
-     "titel": "Es wird kalt!",
-     "text": "Es wird kalt! In der Nacht auf Montag sind es unter null Grad. Am Morgen ist es auf der Straße glatt. Das ist gefährlich. Man muss langsam gehen und langsam fahren. Zieh eine warme Jacke an! Auch eine Mütze und Handschuhe sind gut.",
-     "vokabeln": [
-      {
-       "de": "kalt",
-       "im_text": "kalt",
-       "erkl": "nicht warm"
-      },
-      {
-       "de": "die Nacht",
-       "im_text": "Nacht",
-       "erkl": "es ist dunkel, man schläft"
-      },
-      {
-       "de": "glatt",
-       "im_text": "glatt",
-       "erkl": "rutschig, z. B. wegen Eis"
-      },
-      {
-       "de": "gefährlich",
-       "im_text": "gefährlich",
-       "erkl": "man kann sich wehtun"
-      },
-      {
-       "de": "die Jacke",
-       "im_text": "Jacke",
-       "erkl": "warme Kleidung für draußen"
-      },
-      {
-       "de": "die Mütze",
-       "im_text": "Mütze",
-       "erkl": "warme Kleidung für den Kopf"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann wird es kalt?",
-       "optionen": [
-        "in der Nacht auf Montag",
-        "am Freitag",
-        "im Sommer"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Am Morgen ist die Straße glatt.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Man muss schnell fahren.",
-       "richtig": false,
-       "erkl": "Man muss langsam fahren."
-      },
-      {
-       "typ": "offen",
-       "frage": "Was ziehst du an, wenn es kalt ist?",
-       "loesung": "Ich ziehe eine warme Jacke, eine Mütze und Handschuhe an."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Gegenteile",
-       "anweisung": "Schreib das Gegenteil.",
-       "items": [
-        {
-         "text": "kalt ↔ ___",
-         "loesung": [
-          "warm"
-         ]
-        },
-        {
-         "text": "langsam ↔ ___",
-         "loesung": [
-          "schnell"
-         ]
-        },
-        {
-         "text": "die Nacht ↔ der ___",
-         "loesung": [
-          "Tag"
-         ]
-        },
-        {
-         "text": "der Morgen ↔ der ___",
-         "loesung": [
-          "Abend"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Kleidung",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Auf dem Kopf trage ich eine ___.",
-         "optionen": [
-          "Mütze",
-          "Jacke",
-          "Hose"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "An den Händen trage ich ___.",
-         "optionen": [
-          "Handschuhe",
-          "Schuhe",
-          "Socken"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "An den Füßen trage ich ___.",
-         "optionen": [
-          "Schuhe",
-          "Mützen",
-          "Handschuhe"
-         ],
-         "richtig": 0
-        }
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden",
-       "anweisung": "In jedem Satz ist ein Wort falsch.",
-       "items": [
-        {
-         "woerter": [
-          "Beim",
-          "Essen",
-          "ist",
-          "Handy",
-          "spielen",
-          "verbieten."
-         ],
-         "fehler": 5,
-         "korrektur": "Beim Essen ist Handy spielen verboten.",
-         "erkl": "Wiederholung (02.11.): verbieten → verboten."
-        }
-       ]
-      }
-     ],
-     "diskussion": [
-      "Magst du den Winter? Warum (nicht)?",
-      "Was machst du gern, wenn es kalt ist?"
-     ]
-    },
-    {
-     "kategorie": "Einkaufen",
-     "titel": "Black Friday: Vieles ist billiger",
-     "text": "Am Freitag, dem 27. November, ist Black Friday. An diesem Tag ist vieles billiger. Viele Menschen kaufen dann Kleidung, Handys oder Spielsachen. Manche kaufen im Geschäft, manche im Internet. Aber Achtung: Nicht alles ist ein gutes Angebot! Man soll die Preise vergleichen.",
-     "vokabeln": [
-      {
-       "de": "billig",
-       "im_text": "billiger",
-       "erkl": "kostet wenig Geld"
-      },
-      {
-       "de": "die Kleidung",
-       "im_text": "Kleidung",
-       "erkl": "T-Shirts, Hosen, Jacken …"
-      },
-      {
-       "de": "die Spielsachen",
-       "im_text": "Spielsachen",
-       "erkl": "Dinge zum Spielen"
-      },
-      {
-       "de": "das Geschäft",
-       "im_text": "Geschäft",
-       "erkl": "dort kauft man ein"
-      },
-      {
-       "de": "der Preis",
-       "im_text": "Preise",
-       "erkl": "so viel kostet etwas"
-      },
-      {
-       "de": "vergleichen",
-       "im_text": "vergleichen",
-       "erkl": "schauen, was billiger ist"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann ist Black Friday?",
-       "optionen": [
-        "am 27. November",
-        "am 31. Oktober",
-        "am 1. Jänner"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Am Black Friday ist vieles teurer.",
-       "richtig": false,
-       "erkl": "Vieles ist billiger."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Man kann auch im Internet kaufen.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was soll man vor dem Kaufen machen?",
-       "loesung": "Man soll die Preise vergleichen."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Gegenteile",
-       "anweisung": "Schreib das Gegenteil.",
-       "items": [
-        {
-         "text": "billig ↔ ___",
-         "loesung": [
-          "teuer"
-         ]
-        },
-        {
-         "text": "kaufen ↔ ___",
-         "loesung": [
-          "verkaufen"
-         ]
-        },
-        {
-         "text": "gut ↔ ___",
-         "loesung": [
-          "schlecht"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wochentage",
-       "anweisung": "Ergänze den Wochentag. (Wiederholung 26.10.)",
-       "items": [
-        {
-         "text": "Montag, Dienstag, ___",
-         "loesung": [
-          "Mittwoch"
-         ]
-        },
-        {
-         "text": "Donnerstag, ___, Samstag",
-         "loesung": [
-          "Freitag"
-         ]
-        },
-        {
-         "text": "Samstag, ___",
-         "loesung": [
-          "Sonntag"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "nah oder weit?",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Das Geschäft ist nur fünf Minuten weg. Es ist ___.",
-         "optionen": [
-          "nah",
-          "weit"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Paris ist ___ von Wien.",
-         "optionen": [
-          "weit",
-          "nah"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (20./26.10.): nah ↔ weit."
-      }
-     ],
-     "diskussion": [
-      "Was kaufst du gern?",
-      "Kaufst du lieber im Geschäft oder im Internet?"
      ]
     }
    ]
