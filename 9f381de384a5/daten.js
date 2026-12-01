@@ -1030,6 +1030,153 @@ window.HEFT = {
           uebers: { fr: "Un jour où tu étais malade : écris 4–5 phrases." }
         }
       ]
+    },
+    {
+      id: "2026-12-01",
+      titel: "stellen + Akkusativ, Schmerzen, Angst vor, hoch/die Höhe",
+      vokabeln: [
+        { de: "falls", en: "if, in case", fr: "si, au cas où", beispiel: "Falls es regnet, bleibe ich zu Hause." },
+        { de: "stellen", en: "to put (upright)", fr: "poser, mettre (debout)", beispiel: "Ich stelle das Glas auf den Tisch." },
+        { de: "die Halsschmerzen (Pl.)", en: "sore throat", fr: "le mal de gorge", beispiel: "Ich habe Halsschmerzen." },
+        { de: "die Bauchschmerzen (Pl.)", en: "stomach ache", fr: "le mal de ventre", beispiel: "Nach der Pizza habe ich Bauchschmerzen." },
+        { de: "die Kopfschmerzen (Pl.)", en: "headache", fr: "le mal de tête", beispiel: "Ich habe Kopfschmerzen." },
+        { de: "der Streik", en: "the strike", fr: "la grève", beispiel: "Heute gibt es einen Streik." },
+        { de: "die Abkürzung", en: "abbreviation; shortcut", fr: "l'abréviation ; le raccourci", beispiel: "„z. B.“ ist eine Abkürzung." },
+        { de: "die Höhe", en: "the height", fr: "la hauteur", beispiel: "Ich habe Angst vor der Höhe." },
+        { de: "hoch", en: "high, tall", fr: "haut", beispiel: "Der Burj Khalifa ist 828 Meter hoch." },
+        { de: "der Schlüssel", en: "the key", fr: "la clé", beispiel: "Wo ist mein Autoschlüssel?" },
+        { de: "die Beziehung", en: "the relationship", fr: "la relation", beispiel: "Ich habe eine gute Beziehung zu meiner Mutter." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["die Halsschmerzen", "le mal de gorge"], ["die Kopfschmerzen", "le mal de tête"], ["die Bauchschmerzen", "le mal de ventre"], ["die Höhe", "la hauteur"], ["die Beziehung", "la relation"]],
+          regel: "Neue Wörter der Stunde. Hals + Schmerzen = Halsschmerzen.",
+          uebers: { fr: "Relie les mots." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich stelle das Glas auf ___ Tisch.",
+          optionen: ["den", "dem", "der"], richtig: 0,
+          regel: "stellen: wohin? → Akkusativ. der Tisch → auf den Tisch.",
+          uebers: { fr: "Je pose le verre sur la table : choisis le bon article." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Mein Kopf tut weh. Ich habe ___.",
+          optionen: ["Kopfschmerzen", "Bauchschmerzen", "Halsschmerzen"], richtig: 0,
+          regel: "der Kopf + die Schmerzen = die Kopfschmerzen (le mal de tête).",
+          uebers: { fr: "J'ai mal à la tête : choisis le bon mot." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich habe Angst ___ der Höhe.",
+          optionen: ["vor", "von", "für"], richtig: 0,
+          regel: "Angst haben vor + Dativ: Angst vor der Höhe, vor dem Test.",
+          uebers: { fr: "J'ai peur de la hauteur : choisis la bonne préposition." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wie ___ ist der Burj Khalifa?",
+          optionen: ["hoch", "Höhe", "hohe"], richtig: 0,
+          regel: "hoch = Adjektiv (haut), die Höhe = Nomen (la hauteur).",
+          uebers: { fr: "Quelle est la hauteur du Burj Khalifa ? Choisis le bon mot." }
+        },
+        {
+          typ: "mc", stufe: 3,
+          frage: "Das ist ein sehr ___ Turm.",
+          optionen: ["hoher", "hocher", "hoch"], richtig: 0,
+          regel: "Vor einem Nomen verliert hoch das c: ein hoher Turm, ein hohes Haus.",
+          uebers: { fr: "C'est une très haute tour : choisis la bonne forme." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "___ GTA 6 für den Computer herauskommt, kaufe ich es.",
+          optionen: ["Falls", "Weil", "Dass"], richtig: 0,
+          regel: "falls = si, au cas où. Im falls-Satz steht das Verb am Ende.",
+          uebers: { fr: "Si GTA 6 sort pour l'ordinateur, je l'achète : choisis le bon mot." }
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Falls", "es", "regnet,", "bleibe", "ich", "zu", "Hause."],
+          loesung: "Falls es regnet, bleibe ich zu Hause.",
+          regel: "Nebensatz mit falls: Verb am Ende. Danach kommt sofort das Verb: bleibe ich.",
+          uebers: { fr: "Mets les mots dans le bon ordre." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Die Lehrer arbeiten heute nicht. Sie ___.",
+          optionen: ["streiken", "streikt", "Streik"], richtig: 0,
+          regel: "der Streik (la grève) → streiken (faire grève): sie streiken, sie haben gestreikt.",
+          uebers: { fr: "Les professeurs font grève : choisis la bonne forme." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ich habe eine gute ___ zu meiner Mutter.",
+          optionen: ["Beziehung", "Höhe", "Abkürzung"], richtig: 0,
+          regel: "die Beziehung = la relation.",
+          uebers: { fr: "J'ai une bonne relation avec ma mère : choisis le bon mot." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Wo ist mein ___? Ich kann die Tür nicht öffnen.",
+          antworten: ["Schlüssel"],
+          regel: "der Schlüssel = la clé. Plural: die Schlüssel.",
+          uebers: { fr: "Où est ma clé ? Complète avec le bon mot." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "„z. B.“ ist eine ___ für „zum Beispiel“.",
+          optionen: ["Abkürzung", "Beziehung", "Höhe"], richtig: 0,
+          regel: "die Abkürzung = l'abréviation (aussi : le raccourci).",
+          uebers: { fr: "« z. B. » est une abréviation : choisis le bon mot." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich war müde, ___ bin ich früh ins Bett gegangen.",
+          optionen: ["also", "weil", "dass"], richtig: 0,
+          regel: "Wiederholung (26.11.): also (= donc) + Verb direkt danach: also bin ich …",
+          uebers: { fr: "J'étais fatigué, donc je suis allé au lit tôt : choisis le bon mot." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ich habe meinen Schlüssel ___. (verlieren)",
+          antworten: ["verloren"],
+          regel: "Wiederholung (26.11.): verlieren → hat verloren (kein ge-, weil ver-).",
+          uebers: { fr: "Complète avec le participe passé de « verlieren »." }
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Ich", "hoffe,", "dass", "ich", "eine", "gute", "Note", "bekomme."],
+          loesung: "Ich hoffe, dass ich eine gute Note bekomme.",
+          regel: "Wiederholung (17.11.): Nach dass steht das Verb am Ende.",
+          uebers: { fr: "Mets les mots dans le bon ordre." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Welcher Satz ist richtig?",
+          optionen: ["Vielleicht gehe ich ins Kino.", "Vielleicht ich gehe ins Kino.", "Vielleicht ich ins Kino gehe."], richtig: 0,
+          regel: "Wiederholung (17.11.): Steht vielleicht vorne, kommt das Verb direkt danach.",
+          uebers: { fr: "Quelle phrase est correcte ?" }
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Wovor hast du Angst? Wovor hast du keine Angst? Sprich 4 Sätze. Nimm dich auf und höre dich an.",
+          hinweis: "Ich habe Angst vor der Höhe / vor Spinnen … / Ich habe keine Angst vor … / Falls …, dann …",
+          uebers: { fr: "De quoi as-tu peur ? De quoi n'as-tu pas peur ? Dis 4 phrases. Enregistre-toi et écoute-toi." }
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Dein Zimmer: Wohin stellst du deine Sachen? Schreibe 4–5 Sätze.",
+          checkliste: [
+            "Ich habe stellen mit Akkusativ benutzt (auf den Tisch, in das Regal).",
+            "Ich habe einen Satz mit falls geschrieben.",
+            "Ich habe mindestens ein neues Wort benutzt (Schlüssel, hoch, Höhe …)."
+          ],
+          muster: "Ich stelle meinen Computer auf den Schreibtisch. Meine Bücher stelle ich in das Regal. Den Schlüssel lege ich neben die Tür. Mein Regal ist zwei Meter hoch. Falls ich etwas nicht finde, frage ich meine Mutter.",
+          uebers: { fr: "Ta chambre : où ranges-tu tes affaires ? Écris 4–5 phrases." }
+        }
+      ]
     }
   ]
 };

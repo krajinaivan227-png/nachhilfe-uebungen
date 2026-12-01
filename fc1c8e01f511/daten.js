@@ -778,6 +778,140 @@ window.HEFT = {
           uebers: { fr: "Tu es au restaurant. Qu'est-ce que tu choisis ? Qu'est-ce que tu commandes ? Dis 3 phrases. Enregistre-toi et écoute-toi." }
         }
       ]
+    },
+    {
+      id: "2026-11-30",
+      titel: "Weihnachtsmarkt, König und Königin, Wetter und Himmelsrichtungen",
+      vokabeln: [
+        { de: "der Weihnachtsmarkt", en: "the Christmas market", fr: "le marché de Noël", beispiel: "Wir gehen auf den Weihnachtsmarkt." },
+        { de: "das Riesenrad", en: "the Ferris wheel", fr: "la grande roue", beispiel: "Ich habe ein Riesenrad gesehen." },
+        { de: "das Karussell", en: "the merry-go-round", fr: "le manège", beispiel: "Ich bin Karussell gefahren." },
+        { de: "der König / die Königin", en: "the king / the queen", fr: "le roi / la reine", beispiel: "Der König hat eine goldene Krone." },
+        { de: "die Farbe", en: "the colour", fr: "la couleur", beispiel: "Meine Lieblingsfarbe ist Blau." },
+        { de: "das Tal (die Täler)", en: "the valley", fr: "la vallée", beispiel: "Das Dorf liegt in einem Tal." },
+        { de: "der Nebel", en: "the fog", fr: "le brouillard", beispiel: "Heute ist viel Nebel." },
+        { de: "glatt", en: "slippery; smooth", fr: "glissant ; lisse", beispiel: "Vorsicht, das Eis ist glatt!" },
+        { de: "der Norden, der Süden, der Osten, der Westen", en: "north, south, east, west", fr: "le nord, le sud, l'est, l'ouest", beispiel: "Die Sonne geht im Osten auf." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["das Riesenrad", "la grande roue"], ["das Karussell", "le manège"], ["der König", "le roi"], ["der Nebel", "le brouillard"], ["das Tal", "la vallée"]],
+          regel: "Neue Wörter der Stunde.",
+          uebers: { fr: "Relie les mots." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "der König, die ___",
+          optionen: ["Königin", "Königen", "Könige"], richtig: 0,
+          regel: "Frauen bekommen oft -in: der König → die Königin, der Lehrer → die Lehrerin.",
+          uebers: { fr: "le roi, la reine : choisis le bon mot." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "ein Tal, zwei ___",
+          optionen: ["Täler", "Tals", "Tale"], richtig: 0,
+          regel: "das Tal → die Täler (a wird zu ä).",
+          uebers: { fr: "Choisis le pluriel de « das Tal » (la vallée)." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Auf dem Weihnachtsmarkt gibt es ein großes ___. Von oben sieht man die ganze Stadt.",
+          optionen: ["Riesenrad", "Karussell", "Tal"], richtig: 0,
+          regel: "das Riesenrad = la grande roue (sehr hoch).",
+          uebers: { fr: "Au marché de Noël, il y a une grande roue : choisis le bon mot." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Evan ___ immer mit dem Auto nach Hause.",
+          optionen: ["fährt", "fahrt", "fahren"], richtig: 0,
+          regel: "fahren: ich fahre, du fährst, er fährt (mit ä).",
+          uebers: { fr: "Evan rentre toujours en voiture : choisis la bonne forme de « fahren »." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich ___ nach Hause gefahren.",
+          optionen: ["bin", "habe", "ist"], richtig: 0,
+          regel: "fahren → ich bin gefahren (Perfekt mit sein).",
+          uebers: { fr: "Je suis rentré à la maison : choisis le bon verbe." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Wie ___ bist du?",
+          antworten: ["alt"],
+          regel: "Wie alt bist du? = Quel âge as-tu ? das Alter = l'âge.",
+          uebers: { fr: "Quel âge as-tu ? Complète la question." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Es ist sehr ___. Ich sehe nichts!",
+          optionen: ["nebelig", "glatt", "Nebel"], richtig: 0,
+          regel: "der Nebel → nebelig (oder neblig): Das Wetter ist nebelig.",
+          uebers: { fr: "Il y a beaucoup de brouillard, je ne vois rien : choisis le bon mot." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Vorsicht! Das Eis ist ___.",
+          optionen: ["glatt", "nebelig", "alt"], richtig: 0,
+          regel: "glatt = glissant, lisse.",
+          uebers: { fr: "Attention, la glace est glissante : choisis le bon mot." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Die Sonne geht im ___ auf.",
+          optionen: ["Osten", "Westen", "Norden"], richtig: 0,
+          regel: "Die Sonne geht im Osten auf und im Westen unter.",
+          uebers: { fr: "Le soleil se lève à l'est : choisis le bon mot." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Rot, Blau und Grün sind ___.",
+          optionen: ["Farben", "Farbe", "Färben"], richtig: 0,
+          regel: "die Farbe → die Farben (pluriel).",
+          uebers: { fr: "Rouge, bleu et vert sont des couleurs : choisis le pluriel." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Der König hat eine goldene ___.",
+          optionen: ["Krone", "Königin", "Farbe"], richtig: 0,
+          regel: "die Krone = la couronne.",
+          uebers: { fr: "Le roi a une couronne dorée : choisis le bon mot." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Wir wohnen in einer ___.",
+          optionen: ["Stadt", "Dorf", "Tal"], richtig: 0,
+          regel: "Wiederholung (23.11.): die Stadt → in einer Stadt. das Dorf → in einem Dorf.",
+          uebers: { fr: "Nous habitons dans une ville : choisis le mot qui va avec « einer »." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Wir ___ Pommes. (bestellen)",
+          antworten: ["bestellen"],
+          regel: "Wiederholung (23.11.): bestellen: ich bestelle, wir bestellen.",
+          uebers: { fr: "Conjugue « bestellen » (commander) avec « wir »." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Du ___ ein Geschenk aus.",
+          optionen: ["suchst", "suche", "sucht"], richtig: 0,
+          regel: "Wiederholung (23.11.): aussuchen ist trennbar: du suchst … aus.",
+          uebers: { fr: "Tu choisis un cadeau : choisis la bonne forme." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Im Park ___ ich mich.",
+          optionen: ["entspanne", "entspannst", "entspannt"], richtig: 0,
+          regel: "Wiederholung (02.11.): sich entspannen = se détendre. Ich entspanne mich.",
+          uebers: { fr: "Je me détends au parc : choisis la bonne forme." }
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Du bist auf dem Weihnachtsmarkt. Was siehst du? Was machst du? Sprich 3 Sätze. Nimm dich auf und höre dich an.",
+          hinweis: "Ich sehe ein Riesenrad. / Ich fahre Karussell. / Es ist kalt und nebelig.",
+          uebers: { fr: "Tu es au marché de Noël. Qu'est-ce que tu vois ? Qu'est-ce que tu fais ? Dis 3 phrases. Enregistre-toi et écoute-toi." }
+        }
+      ]
     }
   ]
 };

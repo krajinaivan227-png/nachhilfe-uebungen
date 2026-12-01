@@ -1910,6 +1910,141 @@ window.HEFT = {
           muster: "Gestern hat es den ganzen Abend geschneit. Ich habe mich warm gekleidet und meine Schneestiefel angezogen. An der Bushaltestelle habe ich einen meiner Freunde getroffen. Zuerst habe ich ihn nicht erkannt, weil er jetzt einen Bart hat. Er hat mir Fotos von seiner Reise gezeigt. Er hat sowohl Berge als auch Seen gesehen."
         }
       ]
+    },
+    {
+      id: "2026-11-30",
+      titel: "vertrauen + Dativ, bezüglich + Genitiv, einladen/aufladen",
+      vokabeln: [
+        { de: "der Lammbraten", fr: "le rôti d'agneau (gigot)", en: "roast lamb", beispiel: "Zu Ostern essen wir oft Lammbraten." },
+        { de: "vertrauen (+ Dativ)", fr: "faire confiance (à)", en: "to trust", beispiel: "Ich vertraue dir." },
+        { de: "nachahmen", fr: "imiter", en: "to imitate", beispiel: "Kinder ahmen ihre Eltern oft nach." },
+        { de: "die Tastatur", fr: "le clavier", en: "the keyboard", beispiel: "Ich schreibe mit der Tastatur." },
+        { de: "die Meinung", fr: "l'opinion", en: "the opinion", beispiel: "Wir haben dieselbe Meinung." },
+        { de: "bezüglich (+ Genitiv)", fr: "concernant", en: "regarding", beispiel: "Bezüglich des Weihnachtsmarktes haben wir dieselbe Meinung." },
+        { de: "der Gletscher", fr: "le glacier", en: "the glacier", beispiel: "In den Alpen gibt es viele Gletscher." },
+        { de: "Sport treiben", fr: "faire du sport", en: "to do sport", beispiel: "Ich treibe gern Sport, zum Beispiel Fußball." },
+        { de: "aufladen", fr: "recharger", en: "to charge", beispiel: "Ich muss meinen Akku aufladen." },
+        { de: "einladen", fr: "inviter", en: "to invite", beispiel: "Ich lade dich zum Essen ein." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["die Tastatur", "le clavier"], ["der Gletscher", "le glacier"], ["der Glühwein", "le vin chaud"], ["die Meinung", "l'opinion"], ["das Lamm", "l'agneau"]],
+          regel: "Neue Wörter der Stunde."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ich vertraue ___. (du)",
+          optionen: ["dir", "dich", "du"], richtig: 0,
+          regel: "vertrauen + Dativ: ich vertraue dir, ihm, ihr (faire confiance à quelqu'un)."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Vertraust du ___ Bruder? (dein)",
+          antworten: ["deinem"],
+          regel: "vertrauen + Dativ, der Bruder ist maskulin: deinem Bruder."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Die Franzosen versuchen, die Deutschen ___.",
+          optionen: ["nachzuahmen", "zu nachahmen", "nachahmen zu"], richtig: 0,
+          regel: "Trennbare Verben: zu steht zwischen Präfix und Verb: nach-zu-ahmen, auf-zu-laden."
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Ich lade meinen Akku jeden Abend ___.",
+          antworten: ["auf"],
+          regel: "aufladen ist trennbar: Ich lade … auf."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Mein Handy ist leer. Ich muss es ___.",
+          optionen: ["aufladen", "einladen", "ausladen"], richtig: 0,
+          regel: "aufladen = recharger, einladen = inviter. Ein Präfix ändert die Bedeutung."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Nächstes Jahr ___ ich dich in Paris zum Essen einladen.",
+          optionen: ["werde", "wird", "werden"], richtig: 0,
+          regel: "Futur: werden + Infinitiv am Ende. ich werde, du wirst, er wird."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Wir haben bezüglich ___ Weihnachtsmarktes dieselbe Meinung.",
+          optionen: ["des", "dem", "den"], richtig: 0,
+          regel: "bezüglich + Genitiv: der Markt → des Marktes, das Wort → des Wortes."
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Ich schreibe in der Uni mit ___ Tastatur.",
+          antworten: ["der"],
+          regel: "mit + Dativ, die Tastatur ist feminin: mit der Tastatur."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "___ drei Jahren bin ich nach Deutschland geflogen.",
+          optionen: ["Vor", "Seit", "In"], richtig: 0,
+          regel: "vor + Zeitraum = il y a (Vergangenheit). seit = depuis, in = dans (Zukunft)."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ich ___ gern Sport, zum Beispiel Fußball.",
+          optionen: ["treibe", "fahre", "gehe"], richtig: 0,
+          regel: "Sport treiben = faire du sport (umgangssprachlich auch: Sport machen). sportlich = sportif."
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Wenn", "es", "kalt", "ist,", "trinken", "wir", "Glühwein."],
+          loesung: "Wenn es kalt ist, trinken wir Glühwein.",
+          regel: "Im wenn-Satz steht das Verb am Ende. Danach kommt sofort das Verb des Hauptsatzes."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Hast du ___ einen Kuli als auch einen Bleistift?",
+          optionen: ["sowohl", "weder", "entweder"], richtig: 0,
+          regel: "Wiederholung (29.11.): sowohl … als auch = à la fois … et."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ich habe dich auf dem Foto sofort ___. (erkennen)",
+          antworten: ["erkannt"],
+          regel: "Wiederholung (29.11.): erkennen → hat erkannt (kein ge-, weil er-)."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Im Winter kleide ich ___ warm.",
+          optionen: ["mich", "mir", "sich"], richtig: 0,
+          regel: "Wiederholung (29.11.): sich kleiden ist reflexiv (Akkusativ): ich kleide mich."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "___ meiner Freundinnen wohnt in Paris.",
+          optionen: ["Eine", "Einer", "Ein"], richtig: 0,
+          regel: "Wiederholung (29.11.): eine meiner Freundinnen (feminin), einer meiner Freunde (maskulin)."
+        },
+        {
+          typ: "satz", stufe: 1,
+          woerter: ["Üblicherweise", "trinke", "ich", "im", "Winter", "Tee."],
+          loesung: "Üblicherweise trinke ich im Winter Tee.",
+          regel: "Wiederholung (27.11.): Nach üblicherweise am Satzanfang steht das Verb auf Position 2."
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Weihnachtsmärkte in Frankreich und in Deutschland oder Österreich: Was ist gleich, was ist anders? Was ist deine Meinung? Sprich etwa 1 Minute. Nimm dich auf und höre dich an.",
+          hinweis: "Bezüglich des Weihnachtsmarktes … / Meiner Meinung nach … / Dort trinkt man Glühwein … / Die Franzosen versuchen, … nachzuahmen."
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Du lädst einen Freund nach Paris ein. Schreibe ihm eine kurze Nachricht (5 Sätze).",
+          checkliste: [
+            "Ich habe einladen richtig benutzt (ich lade dich … ein / ich werde dich … einladen).",
+            "Ich habe einen Satz mit vor … Jahren geschrieben.",
+            "Ich habe bezüglich + Genitiv benutzt.",
+            "Ich habe vertrauen + Dativ benutzt."
+          ],
+          muster: "Hallo Paul, vor drei Jahren warst du zum letzten Mal in Paris. Deshalb lade ich dich im Dezember zu mir ein. Ich werde dich in ein gutes Restaurant einladen, dort gibt es einen tollen Lammbraten. Bezüglich des Hotels musst du dir keine Sorgen machen, du schläfst bei mir. Vertrau mir, es wird super!"
+        }
+      ]
     }
   ]
 };
