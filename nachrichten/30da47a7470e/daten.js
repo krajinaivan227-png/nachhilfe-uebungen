@@ -4,6 +4,1032 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-01",
+   "nachrichten": [
+    {
+     "kategorie": "Politik",
+     "titel": "Kim Jong-un besucht China",
+     "text": "Der nordkoreanische Machthaber Kim Jong-un ist am Dienstag in Peking angekommen. Er ist mit einem Sonderzug aus Nordkorea gefahren. Es ist schon sein siebter Besuch in China, aber zum ersten Mal ist es ein offizieller Staatsbesuch.\n\nChinas Präsident Xi Jinping empfängt Kim mit einer großen Zeremonie. Danach wollen die beiden Politiker miteinander sprechen, und am Abend gibt es ein Festessen. Xi hat Nordkorea schon im Juni besucht. Experten glauben, dass es bei den Gesprächen auch um die USA und um Wirtschaft geht.",
+     "vokabeln": [
+      {
+       "de": "der Machthaber",
+       "im_text": "Machthaber",
+       "erkl": "eine Person, die in einem Land die ganze Macht hat"
+      },
+      {
+       "de": "der Sonderzug",
+       "im_text": "Sonderzug",
+       "erkl": "ein Zug nur für eine wichtige Person oder eine Gruppe"
+      },
+      {
+       "de": "der Staatsbesuch",
+       "im_text": "Staatsbesuch",
+       "erkl": "ein offizieller Besuch von einem Präsidenten oder Regierungschef in einem anderen Land"
+      },
+      {
+       "de": "empfangen",
+       "im_text": "empfängt",
+       "erkl": "einen Gast begrüßen, wenn er ankommt"
+      },
+      {
+       "de": "die Zeremonie",
+       "im_text": "Zeremonie",
+       "erkl": "ein feierlicher, offizieller Moment mit festen Regeln"
+      },
+      {
+       "de": "das Festessen",
+       "im_text": "Festessen",
+       "erkl": "ein großes, feines Essen zu einem besonderen Anlass"
+      },
+      {
+       "de": "die Wirtschaft",
+       "im_text": "Wirtschaft",
+       "erkl": "alles, was mit Geld, Arbeit und Handel zu tun hat"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie ist Kim nach Peking gekommen?",
+       "optionen": [
+        "mit dem Flugzeug",
+        "mit einem Sonderzug",
+        "mit dem Auto"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Kim ist zum ersten Mal in China.",
+       "richtig": false,
+       "erkl": "Es ist schon sein siebter Besuch, aber sein erster Staatsbesuch."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Xi Jinping war im Juni in Nordkorea.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wann ist Kim in Peking angekommen?",
+         "am Dienstag"
+        ],
+        [
+         "Was gibt es am Abend?",
+         "ein Festessen"
+        ],
+        [
+         "Worum geht es vielleicht bei den Gesprächen?",
+         "um die USA und um Wirtschaft"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Warum fahren manche Politiker lieber mit dem Zug als mit dem Flugzeug?",
+      "Welches Land möchtest du gern einmal besuchen? Warum?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Wortstellung im dass-Satz",
+       "anweisung": "Welcher Satzteil ist richtig?",
+       "items": [
+        {
+         "text": "Experten glauben, ___",
+         "optionen": [
+          "dass es um die USA geht.",
+          "dass es geht um die USA.",
+          "dass geht es um die USA."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich weiß, ___",
+         "optionen": [
+          "dass Kim ist in Peking.",
+          "dass Kim in Peking ist.",
+          "dass in Peking Kim ist."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Man sagt, ___",
+         "optionen": [
+          "dass Xi hat Nordkorea im Juni besucht.",
+          "dass Xi Nordkorea hat im Juni besucht.",
+          "dass Xi Nordkorea im Juni besucht hat."
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "Ich finde es interessant, ___",
+         "optionen": [
+          "dass Kim mit dem Zug fährt.",
+          "dass fährt Kim mit dem Zug.",
+          "dass Kim fährt mit dem Zug."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "dass-Satz: Das Verb steht am Ende. Im Perfekt: … besucht hat."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Setze das Partizip II ein.",
+       "items": [
+        {
+         "text": "Kim ist mit dem Zug nach Peking ___. (fahren)",
+         "loesung": [
+          "gefahren"
+         ]
+        },
+        {
+         "text": "Kim ist am Dienstag in Peking ___. (ankommen)",
+         "loesung": [
+          "angekommen"
+         ]
+        },
+        {
+         "text": "Xi hat Nordkorea im Juni ___. (besuchen)",
+         "loesung": [
+          "besucht"
+         ]
+        },
+        {
+         "text": "Die beiden Politiker haben lange ___. (sprechen)",
+         "loesung": [
+          "gesprochen"
+         ]
+        },
+        {
+         "text": "Am Abend haben sie zusammen ___. (essen)",
+         "loesung": [
+          "gegessen"
+         ]
+        }
+       ],
+       "regel": "Perfekt: haben/sein + Partizip II. Bewegung (fahren, ankommen) → sein. Verben mit be- bekommen kein ge-: besucht."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wiederholung: also / vielleicht",
+       "anweisung": "Wähle die richtige Wortstellung.",
+       "items": [
+        {
+         "text": "Ich habe die Nachrichten gelesen. Also ___ jetzt viel über Kim.",
+         "optionen": [
+          "ich weiß",
+          "weiß ich",
+          "ich wissen"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Vielleicht ___ morgen mehr Informationen.",
+         "optionen": [
+          "gibt es",
+          "es gibt",
+          "geben es"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Der Zug ist langsam. Also ___ lange.",
+         "optionen": [
+          "die Reise dauert",
+          "die Reise dauern",
+          "dauert die Reise"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "Vielleicht ___ auch einmal nach China.",
+         "optionen": [
+          "ich fahre",
+          "fahre ich",
+          "ich fahren"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Wiederholung (26.11.): Nach „also“ und „vielleicht“ am Satzanfang kommt zuerst das Verb: Also weiß ich … / Vielleicht fahre ich …"
+      }
+     ]
+    },
+    {
+     "kategorie": "Politik",
+     "titel": "Estland macht die Grenze zu Russland zu",
+     "text": "Seit Dienstag, dem 1. Dezember, sind die Grenzübergänge zwischen Estland und Russland geschlossen. Autos und Fußgänger können nicht mehr über die Grenze fahren oder gehen. Die Regierung von Estland glaubt, dass Russland hinter einem Sabotageangriff steckt. Deshalb bleibt die Grenze jetzt bis auf Weiteres zu.\n\nDas ist besonders schwer für Familien in der Grenzstadt Narva. Viele haben Verwandte auf beiden Seiten der Grenze. Vorher waren die Übergänge nur am Tag offen. Auch Finnland hat seine Grenze zu Russland schon Ende 2023 geschlossen.",
+     "vokabeln": [
+      {
+       "de": "der Grenzübergang",
+       "im_text": "Grenzübergänge",
+       "erkl": "ein Ort, an dem man von einem Land in ein anderes Land kommt"
+      },
+      {
+       "de": "geschlossen",
+       "im_text": "geschlossen",
+       "erkl": "zu, nicht offen"
+      },
+      {
+       "de": "der Fußgänger",
+       "im_text": "Fußgänger",
+       "erkl": "eine Person, die zu Fuß geht"
+      },
+      {
+       "de": "der Sabotageangriff",
+       "im_text": "Sabotageangriff",
+       "erkl": "eine Tat, bei der jemand heimlich etwas kaputt macht"
+      },
+      {
+       "de": "bis auf Weiteres",
+       "im_text": "bis auf Weiteres",
+       "erkl": "so lange, bis es eine neue Entscheidung gibt"
+      },
+      {
+       "de": "der/die Verwandte",
+       "im_text": "Verwandte",
+       "erkl": "eine Person aus der eigenen Familie, zum Beispiel Onkel oder Cousine"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer kann nicht mehr über die Grenze?",
+       "optionen": [
+        "nur Lastwagen",
+        "Autos und Fußgänger",
+        "nur Touristen"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Grenze ist nur eine Woche zu.",
+       "richtig": false,
+       "erkl": "Sie bleibt bis auf Weiteres zu."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Finnland hat seine Grenze zu Russland schon früher geschlossen.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Seit wann ist die Grenze zu?",
+         "seit dem 1. Dezember"
+        ],
+        [
+         "Für wen ist das besonders schwer?",
+         "für Familien in Narva"
+        ],
+        [
+         "Wann waren die Übergänge vorher offen?",
+         "nur am Tag"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Wie wichtig sind offene Grenzen für dich?",
+      "Was ist schwer, wenn eine Familie in zwei Ländern lebt?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "weil-Sätze",
+       "anweisung": "Setze das Verb in der richtigen Form ein. Es steht am Ende.",
+       "items": [
+        {
+         "text": "Die Grenze ist zu, weil es einen Sabotageangriff gegeben ___. (haben)",
+         "loesung": [
+          "hat"
+         ]
+        },
+        {
+         "text": "Es ist schwer für Familien, weil sie Verwandte in Russland ___. (haben)",
+         "loesung": [
+          "haben"
+         ]
+        },
+        {
+         "text": "Man kann nicht nach Russland fahren, weil die Grenze geschlossen ___. (sein)",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Ich lese die Nachrichten, weil ich mehr wissen ___. (wollen)",
+         "loesung": [
+          "will"
+         ]
+        }
+       ],
+       "regel": "weil-Satz: Das Verb steht am Ende."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden: weil und dass",
+       "anweisung": "In jedem Satz ist ein Wort falsch.",
+       "items": [
+        {
+         "woerter": [
+          "Die",
+          "Grenze",
+          "ist",
+          "zu,",
+          "weil",
+          "es",
+          "hat",
+          "Sabotage",
+          "gegeben."
+         ],
+         "fehler": 6,
+         "korrektur": "Die Grenze ist zu, weil es Sabotage gegeben hat.",
+         "erkl": "weil: Das Verb (hat) steht ganz am Ende."
+        },
+        {
+         "woerter": [
+          "Viele",
+          "Familien",
+          "sagen,",
+          "dass",
+          "die",
+          "Situation",
+          "ist",
+          "schwer."
+         ],
+         "fehler": 6,
+         "korrektur": "Viele Familien sagen, dass die Situation schwer ist.",
+         "erkl": "dass: Das Verb steht am Ende."
+        },
+        {
+         "woerter": [
+          "Ich",
+          "habe",
+          "gelesen,",
+          "dass",
+          "Finnland",
+          "hat",
+          "die",
+          "Grenze",
+          "geschlossen."
+         ],
+         "fehler": 5,
+         "korrektur": "Ich habe gelesen, dass Finnland die Grenze geschlossen hat.",
+         "erkl": "dass + Perfekt: … geschlossen hat."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung: Perfekt",
+       "anweisung": "Setze das Partizip II ein.",
+       "items": [
+        {
+         "text": "Viele Familien haben fast den Kontakt ___. (verlieren)",
+         "loesung": [
+          "verloren"
+         ]
+        },
+        {
+         "text": "Ich habe die Information am Morgen ___. (bekommen)",
+         "loesung": [
+          "bekommen"
+         ]
+        },
+        {
+         "text": "Ich habe ___, die Nachricht zu verstehen. (versuchen)",
+         "loesung": [
+          "versucht"
+         ]
+        },
+        {
+         "text": "Wir sind am Abend mit dem Hund ___. (hinausgehen)",
+         "loesung": [
+          "hinausgegangen"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (26.11.): verlieren → verloren, bekommen → bekommen, versuchen → versucht, hinausgehen → ist hinausgegangen."
+      }
+     ]
+    },
+    {
+     "kategorie": "Gesellschaft",
+     "titel": "Frankreich: Großer Streik im öffentlichen Dienst",
+     "text": "Am Dienstag streiken in Frankreich viele Menschen im öffentlichen Dienst, zum Beispiel Lehrer, Krankenpfleger und Mitarbeiter im Rathaus. Acht Gewerkschaften haben zum Streik aufgerufen. In Paris und in anderen Städten gibt es auch Demonstrationen.\n\nDie Beschäftigten wollen mehr Geld. Der Grundwert für ihr Gehalt ist seit Juli 2023 nicht gestiegen, aber die Preise steigen. Die Gewerkschaften finden die Angebote der Regierung zu klein. Deshalb gibt es heute vielleicht Probleme in Schulen, Kantinen, Kitas und Krankenhäusern. Am 11. Dezember gibt es ein Treffen beim Premierminister.",
+     "vokabeln": [
+      {
+       "de": "streiken",
+       "im_text": "streiken",
+       "erkl": "nicht arbeiten, um mehr Geld oder bessere Bedingungen zu bekommen"
+      },
+      {
+       "de": "der öffentliche Dienst",
+       "im_text": "öffentlichen Dienst",
+       "erkl": "alle Menschen, die für den Staat arbeiten, zum Beispiel in Schulen oder Rathäusern"
+      },
+      {
+       "de": "die Gewerkschaft",
+       "im_text": "Gewerkschaften",
+       "erkl": "eine Gruppe, die für die Rechte von Arbeitnehmern kämpft"
+      },
+      {
+       "de": "die Demonstration",
+       "im_text": "Demonstrationen",
+       "erkl": "Viele Menschen gehen zusammen auf die Straße und zeigen ihre Meinung."
+      },
+      {
+       "de": "das Gehalt",
+       "im_text": "Gehalt",
+       "erkl": "das Geld, das man jeden Monat für die Arbeit bekommt"
+      },
+      {
+       "de": "das Angebot",
+       "im_text": "Angebote",
+       "erkl": "hier: ein Vorschlag, was man geben will"
+      },
+      {
+       "de": "die Kantine",
+       "im_text": "Kantinen",
+       "erkl": "ein Restaurant in der Schule oder in der Firma"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele Gewerkschaften haben zum Streik aufgerufen?",
+       "optionen": [
+        "drei",
+        "acht",
+        "zwölf"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Grundwert für das Gehalt ist seit 2023 stark gestiegen.",
+       "richtig": false,
+       "erkl": "Er ist seit Juli 2023 nicht gestiegen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Es gibt heute vielleicht Probleme in Schulen und Kantinen.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wer streikt?",
+         "viele Menschen im öffentlichen Dienst"
+        ],
+        [
+         "Was wollen die Beschäftigten?",
+         "mehr Geld"
+        ],
+        [
+         "Wann gibt es ein Treffen beim Premierminister?",
+         "am 11. Dezember"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "dass-Sätze",
+       "anweisung": "Setze das Verb in der richtigen Form ein. Es steht am Ende.",
+       "items": [
+        {
+         "text": "Die Gewerkschaften sagen, dass das Gehalt zu niedrig ___. (sein)",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Die Lehrer hoffen, dass sie mehr Geld ___. (bekommen)",
+         "loesung": [
+          "bekommen"
+         ]
+        },
+        {
+         "text": "Viele Eltern wissen nicht, dass die Kantine heute zu ___. (sein)",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Ich glaube, dass der Streik lange ___. (dauern)",
+         "loesung": [
+          "dauert"
+         ]
+        }
+       ],
+       "regel": "dass-Satz: Das Verb steht am Ende. Wiederholung (26.11.): bekommen = to get."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung: Verb → Nomen",
+       "anweisung": "Schreib das Nomen (ohne Artikel).",
+       "items": [
+        {
+         "text": "streiken → der ___",
+         "loesung": [
+          "Streik"
+         ]
+        },
+        {
+         "text": "versuchen → der ___",
+         "loesung": [
+          "Versuch"
+         ]
+        },
+        {
+         "text": "fordern → die ___",
+         "loesung": [
+          "Forderung"
+         ]
+        },
+        {
+         "text": "demonstrieren → die ___",
+         "loesung": [
+          "Demonstration"
+         ]
+        },
+        {
+         "text": "erhöhen → die ___",
+         "loesung": [
+          "Erhöhung"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (26.11.): der Streik, der Versuch. Viele Verben werden mit -ung zu Nomen: fordern → die Forderung. Nomen mit -ung sind immer feminin."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden: Wortstellung und Perfekt",
+       "anweisung": "In jedem Satz ist ein Wort falsch.",
+       "items": [
+        {
+         "woerter": [
+          "Die",
+          "Lehrer",
+          "streiken,",
+          "weil",
+          "sie",
+          "wollen",
+          "mehr",
+          "Geld."
+         ],
+         "fehler": 5,
+         "korrektur": "Die Lehrer streiken, weil sie mehr Geld wollen.",
+         "erkl": "weil: Das Verb steht am Ende."
+        },
+        {
+         "woerter": [
+          "Acht",
+          "Gewerkschaften",
+          "sind",
+          "zum",
+          "Streik",
+          "aufgerufen."
+         ],
+         "fehler": 2,
+         "korrektur": "Acht Gewerkschaften haben zum Streik aufgerufen.",
+         "erkl": "aufrufen → Perfekt mit haben."
+        },
+        {
+         "woerter": [
+          "Die",
+          "Kantine",
+          "war",
+          "zu,",
+          "also",
+          "ich",
+          "habe",
+          "zu",
+          "Hause",
+          "gegessen."
+         ],
+         "fehler": 5,
+         "korrektur": "Die Kantine war zu, also habe ich zu Hause gegessen.",
+         "erkl": "Wiederholung (26.11.): also + Inversion: also habe ich …"
+        }
+       ]
+      }
+     ],
+     "diskussion": [
+      "Gibt es an deiner Schule manchmal Streiks? Was passiert dann?",
+      "Findest du Streiks richtig? Warum (nicht)?"
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Fallen Raketenteile auf Belgien?",
+     "text": "Am Montag hat die belgische Behörde Belspo eine Warnung geschickt: Teile von einer chinesischen Rakete fallen vielleicht am Dienstagmorgen auf Belgien. Die Teile sind zusammen etwa fünf Tonnen schwer. Die Gefahr war aber sehr klein.\n\nBelspo hat gesagt: Wer ein Teil findet, soll es nicht anfassen, Abstand halten und die Nummer 112 anrufen. Am Ende ist nichts passiert. Die Raketenteile sind wahrscheinlich schon am Montagabend über Russland verglüht. Die Rakete ist schon vor dem Sommer gestartet.",
+     "vokabeln": [
+      {
+       "de": "die Behörde",
+       "im_text": "Behörde",
+       "erkl": "ein Amt vom Staat"
+      },
+      {
+       "de": "die Warnung",
+       "im_text": "Warnung",
+       "erkl": "eine Information: Vorsicht, es gibt eine Gefahr!"
+      },
+      {
+       "de": "die Rakete",
+       "im_text": "Rakete",
+       "erkl": "ein Fahrzeug, das in den Weltraum fliegt"
+      },
+      {
+       "de": "die Gefahr",
+       "im_text": "Gefahr",
+       "erkl": "Etwas Schlimmes kann passieren."
+      },
+      {
+       "de": "anfassen",
+       "im_text": "anfassen",
+       "erkl": "mit der Hand berühren"
+      },
+      {
+       "de": "der Abstand",
+       "im_text": "Abstand",
+       "erkl": "die Distanz zwischen zwei Dingen oder Personen"
+      },
+      {
+       "de": "verglühen",
+       "im_text": "verglüht",
+       "erkl": "in der Luft so heiß werden, dass fast nichts übrig bleibt"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Woher kommt die Rakete?",
+       "optionen": [
+        "aus Belgien",
+        "aus China",
+        "aus Russland"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Gefahr war sehr groß.",
+       "richtig": false,
+       "erkl": "Die Gefahr war sehr klein."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Am Ende ist nichts passiert.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie schwer sind die Teile zusammen?",
+         "etwa fünf Tonnen"
+        ],
+        [
+         "Welche Nummer soll man anrufen?",
+         "112"
+        ],
+        [
+         "Wo sind die Teile wahrscheinlich verglüht?",
+         "über Russland"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Gegenteile",
+       "anweisung": "Schreib das Gegenteil.",
+       "items": [
+        {
+         "text": "schnell ↔ ___",
+         "loesung": [
+          "langsam"
+         ]
+        },
+        {
+         "text": "klein ↔ ___",
+         "loesung": [
+          "groß"
+         ]
+        },
+        {
+         "text": "früh ↔ ___",
+         "loesung": [
+          "spät"
+         ]
+        },
+        {
+         "text": "leicht ↔ ___",
+         "loesung": [
+          "schwer",
+          "schwierig"
+         ]
+        },
+        {
+         "text": "starten ↔ ___",
+         "loesung": [
+          "landen"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (26.11.): langsam ↔ schnell."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Setze das Partizip II ein.",
+       "items": [
+        {
+         "text": "Belspo hat eine Warnung ___. (schicken)",
+         "loesung": [
+          "geschickt"
+         ]
+        },
+        {
+         "text": "Am Ende ist nichts ___. (passieren)",
+         "loesung": [
+          "passiert"
+         ]
+        },
+        {
+         "text": "Die Rakete ist vor dem Sommer ___. (starten)",
+         "loesung": [
+          "gestartet"
+         ]
+        },
+        {
+         "text": "Die Teile sind über Russland ___. (verglühen)",
+         "loesung": [
+          "verglüht"
+         ]
+        }
+       ],
+       "regel": "Perfekt: haben/sein + Partizip II. Verben auf -ieren und mit ver- bekommen kein ge-: passiert, verglüht."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wiederholung: also / vielleicht",
+       "anweisung": "Welcher Satz ist richtig?",
+       "items": [
+        {
+         "text": "Die Gefahr war klein. ___",
+         "optionen": [
+          "Also ich bin ruhig geblieben.",
+          "Also bin ich ruhig geblieben.",
+          "Also bin ruhig ich geblieben."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ich habe ein Teil gefunden. ___",
+         "optionen": [
+          "Also rufe ich 112 an.",
+          "Also ich rufe 112 an.",
+          "Also ich 112 anrufe."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich bin neugierig. ___",
+         "optionen": [
+          "Vielleicht ich lese mehr über Raketen.",
+          "Vielleicht lese mehr ich über Raketen.",
+          "Vielleicht lese ich mehr über Raketen."
+         ],
+         "richtig": 2
+        }
+       ],
+       "regel": "Wiederholung (26.11.): also / vielleicht am Satzanfang → dann kommt das Verb: Also bin ich …, Vielleicht lese ich …"
+      }
+     ],
+     "diskussion": [
+      "Hast du Angst, wenn du so eine Warnung hörst?",
+      "Möchtest du einmal einen Raketenstart sehen?"
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Machen Hunde und Katzen glücklich?",
+     "text": "Forscher aus den Niederlanden haben Menschen mit Hunden und Katzen untersucht. Die Menschen haben mehrere Tage lang eine App auf dem Handy benutzt. Bis zu zehnmal am Tag haben sie geschrieben: Wie geht es mir? Habe ich Stress? Hatte ich Kontakt mit meinem Tier?\n\nDas Ergebnis: Nach dem Kontakt mit dem Tier war die Stimmung besser, bei Hunden und bei Katzen. Aber die Tiere haben den Stress nicht kleiner gemacht. Die Forscher sagen auch: Hunde sind nicht bessere Haustiere als Katzen. Wichtig ist die Beziehung zum Tier.",
+     "vokabeln": [
+      {
+       "de": "der Forscher",
+       "im_text": "Forscher",
+       "erkl": "eine Person, die etwas wissenschaftlich untersucht"
+      },
+      {
+       "de": "untersuchen",
+       "im_text": "untersucht",
+       "erkl": "genau prüfen und analysieren"
+      },
+      {
+       "de": "der Kontakt",
+       "im_text": "Kontakt",
+       "erkl": "Man ist zusammen, man berührt sich oder spricht miteinander."
+      },
+      {
+       "de": "das Ergebnis",
+       "im_text": "Ergebnis",
+       "erkl": "das, was am Ende herauskommt"
+      },
+      {
+       "de": "die Stimmung",
+       "im_text": "Stimmung",
+       "erkl": "wie man sich gerade fühlt: gut oder schlecht"
+      },
+      {
+       "de": "das Haustier",
+       "im_text": "Haustiere",
+       "erkl": "ein Tier, das mit Menschen in der Wohnung oder im Haus lebt"
+      },
+      {
+       "de": "die Beziehung",
+       "im_text": "Beziehung",
+       "erkl": "die Verbindung zwischen zwei Personen oder zwischen Mensch und Tier"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Woher kommen die Forscher?",
+       "optionen": [
+        "aus Belgien",
+        "aus den Niederlanden",
+        "aus Deutschland"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Menschen haben einmal pro Woche geschrieben.",
+       "richtig": false,
+       "erkl": "Sie haben bis zu zehnmal am Tag geschrieben."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Nach dem Kontakt mit dem Tier war die Stimmung besser.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was ist laut den Forschern wichtig?",
+       "loesung": "die Beziehung zum Tier"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Wortstellung: dass und weil",
+       "anweisung": "Welcher Satzteil ist richtig?",
+       "items": [
+        {
+         "text": "Die Forscher sagen, ___",
+         "optionen": [
+          "dass Hunde nicht bessere Haustiere sind.",
+          "dass Hunde sind nicht bessere Haustiere.",
+          "dass sind Hunde nicht bessere Haustiere."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich mag meinen Hund, ___",
+         "optionen": [
+          "weil er ist lustig.",
+          "weil er lustig ist.",
+          "weil lustig er ist."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Stimmung war besser, ___",
+         "optionen": [
+          "weil die Menschen hatten Kontakt mit dem Tier.",
+          "weil hatten die Menschen Kontakt mit dem Tier.",
+          "weil die Menschen Kontakt mit dem Tier hatten."
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "Ich glaube, ___",
+         "optionen": [
+          "dass Tiere glücklich machen.",
+          "dass machen Tiere glücklich.",
+          "dass Tiere machen glücklich."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "dass / weil: Das Verb steht am Ende."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle das richtige Hilfsverb.",
+       "items": [
+        {
+         "text": "Die Forscher ___ Menschen mit Tieren untersucht.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich ___ mit meinem Hund hinausgegangen.",
+         "optionen": [
+          "habe",
+          "bin"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Stimmung ___ besser geworden.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Wir ___ lange mit der Katze gespielt.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Perfekt mit sein: Bewegung (gehen, fahren, hinausgehen) und Veränderung (werden). Sonst meistens haben. Wiederholung (26.11.): hinausgehen."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Nomen mit -heit / -keit",
+       "anweisung": "Schreib das Nomen (ohne Artikel).",
+       "items": [
+        {
+         "text": "gesund → die ___",
+         "loesung": [
+          "Gesundheit"
+         ]
+        },
+        {
+         "text": "zufrieden → die ___",
+         "loesung": [
+          "Zufriedenheit"
+         ]
+        },
+        {
+         "text": "traurig → die ___",
+         "loesung": [
+          "Traurigkeit"
+         ]
+        },
+        {
+         "text": "ehrlich → die ___",
+         "loesung": [
+          "Ehrlichkeit"
+         ]
+        },
+        {
+         "text": "möglich → die ___",
+         "loesung": [
+          "Möglichkeit"
+         ]
+        }
+       ],
+       "regel": "Viele Adjektive werden mit -heit oder -keit zu Nomen. Diese Nomen sind immer feminin (die). Nach -ig und -lich kommt -keit."
+      }
+     ],
+     "diskussion": [
+      "Wie geht es dir, wenn du mit deinem Hund hinausgehst?",
+      "Was ist besser für dich: ein Hund oder eine Katze? Warum?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-11-30",
    "nachrichten": [
     {
@@ -3763,910 +4789,6 @@ window.NACHRICHTEN = {
          "fehler": 6,
          "korrektur": "…, weil der Schnee so früh kommt.",
          "erkl": "Im weil-Satz steht das Verb am Ende."
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-24",
-   "nachrichten": [
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Nvidia: Der alte Chef kommt zurück",
-     "text": "Jensen Huang hat die Firma Nvidia gegründet. Nvidia baut Computerchips, zum Beispiel für künstliche Intelligenz. Vor etwa zwei Wochen ist Huang nach einem Skandal als Chef zurückgetreten.\n\nAm 17. November hat die Firmenleitung noch gesagt: Huang kommt nicht zurück. Aber am Montag hat Nvidia ihn doch wieder zum Chef gemacht. US-Präsident Donald Trump hat das öffentlich gefordert. Er sagt jetzt, dass er geholfen hat.\n\nViele Mitarbeiter haben Huang mit Jubel begrüßt. Auch die Aktie von Nvidia ist gestiegen. Aber es gibt noch Untersuchungen.",
-     "vokabeln": [
-      {
-       "de": "gründen",
-       "im_text": "gegründet",
-       "erkl": "eine Firma neu starten"
-      },
-      {
-       "de": "zurücktreten",
-       "im_text": "zurückgetreten",
-       "erkl": "seine Stelle freiwillig verlassen"
-      },
-      {
-       "de": "öffentlich",
-       "im_text": "öffentlich",
-       "erkl": "so, dass alle es hören oder sehen können"
-      },
-      {
-       "de": "fordern",
-       "im_text": "gefordert",
-       "erkl": "deutlich sagen, dass man etwas will"
-      },
-      {
-       "de": "der Jubel",
-       "im_text": "Jubel",
-       "erkl": "lautes, frohes Rufen"
-      },
-      {
-       "de": "die Aktie",
-       "im_text": "Aktie",
-       "erkl": "ein kleiner Teil einer Firma; man kann ihn kaufen"
-      },
-      {
-       "de": "die Untersuchung",
-       "im_text": "Untersuchungen",
-       "erkl": "man prüft genau, was passiert ist"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was baut Nvidia?",
-       "optionen": [
-        "Autos",
-        "Computerchips",
-        "Handys"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Huang ist am Montag zurückgetreten.",
-       "richtig": false,
-       "erkl": "Er ist vor zwei Wochen zurückgetreten. Am Montag ist er zurückgekommen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Aktie von Nvidia ist gestiegen.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer hat Nvidia gegründet?",
-         "Jensen Huang"
-        ],
-        [
-         "Wann ist Huang zurückgekommen?",
-         "am Montag"
-        ],
-        [
-         "Wer hat die Rückkehr öffentlich gefordert?",
-         "Donald Trump"
-        ],
-        [
-         "Wie haben die Mitarbeiter reagiert?",
-         "mit Jubel"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Darf ein Chef nach einem Skandal zurückkommen? Warum (nicht)?",
-      "Sollen Politiker bei Firmen mitreden?",
-      "Wärst du lieber Chef oder Mitarbeiter?"
-     ],
-     "uebungen": [
-      {
-       "typ": "fehler",
-       "titel": "Satzbau mit weil und dass",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Die",
-          "Mitarbeiter",
-          "jubeln,",
-          "weil",
-          "Huang",
-          "ist",
-          "zurück."
-         ],
-         "fehler": 5,
-         "korrektur": "…, weil Huang zurück ist.",
-         "erkl": "Nach weil steht das Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Trump",
-          "sagt,",
-          "dass",
-          "er",
-          "hat",
-          "geholfen."
-         ],
-         "fehler": 4,
-         "korrektur": "…, dass er geholfen hat.",
-         "erkl": "Nach dass steht das Verb am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Bilde das Partizip.",
-       "items": [
-        {
-         "text": "Huang hat Nvidia ___. (gründen)",
-         "loesung": [
-          "gegründet"
-         ]
-        },
-        {
-         "text": "Die Aktie ist ___. (steigen)",
-         "loesung": [
-          "gestiegen"
-         ]
-        },
-        {
-         "text": "Viele Mitarbeiter haben ___. (jubeln)",
-         "loesung": [
-          "gejubelt"
-         ]
-        },
-        {
-         "text": "Huang ist ___. (zurücktreten)",
-         "loesung": [
-          "zurückgetreten"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Adjektiv → Nomen",
-       "anweisung": "Bilde das Nomen.",
-       "regel": "Wiederholung (17.11.): schwierig → die Schwierigkeit, wahrscheinlich → die Wahrscheinlichkeit. Nomen auf -heit/-keit sind immer feminin (die).",
-       "items": [
-        {
-         "text": "möglich → die ___",
-         "loesung": [
-          "Möglichkeit"
-         ]
-        },
-        {
-         "text": "sicher → die ___",
-         "loesung": [
-          "Sicherheit"
-         ]
-        },
-        {
-         "text": "schwierig → die ___",
-         "loesung": [
-          "Schwierigkeit"
-         ]
-        },
-        {
-         "text": "wahrscheinlich → die ___",
-         "loesung": [
-          "Wahrscheinlichkeit"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Ariane 6: Der Start ist verschoben",
-     "text": "Die europäische Rakete Ariane 6 sollte am Montag starten. Sie sollte 36 Satelliten von Amazon ins All bringen. Mit diesen Satelliten will Amazon Internet aus dem Weltraum anbieten.\n\nDer Start war in Kourou in Französisch-Guayana geplant. Aber während des Countdowns gab es ein technisches Problem am Boden. Deswegen hat die Firma Arianespace den Countdown gestoppt. Die Rakete und die Satelliten sind sicher.\n\nDer neue Termin ist Dienstag. Es ist der zehnte Flug der Ariane 6.",
-     "vokabeln": [
-      {
-       "de": "die Rakete",
-       "im_text": "Rakete",
-       "erkl": "ein Fahrzeug, das ins All fliegt"
-      },
-      {
-       "de": "der Satellit",
-       "im_text": "Satelliten",
-       "erkl": "ein Gerät, das um die Erde fliegt"
-      },
-      {
-       "de": "der Weltraum",
-       "im_text": "Weltraum",
-       "erkl": "der Raum außerhalb der Erde, mit Sternen und Planeten"
-      },
-      {
-       "de": "anbieten",
-       "im_text": "anbieten",
-       "erkl": "etwas für andere Menschen bereitstellen"
-      },
-      {
-       "de": "der Countdown",
-       "im_text": "Countdown",
-       "erkl": "man zählt rückwärts bis zum Start"
-      },
-      {
-       "de": "stoppen",
-       "im_text": "gestoppt",
-       "erkl": "anhalten, beenden"
-      },
-      {
-       "de": "der Termin",
-       "im_text": "Termin",
-       "erkl": "ein fester Tag und eine feste Zeit"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Satelliten soll die Rakete ins All bringen?",
-       "optionen": [
-        "6",
-        "36",
-        "100"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Rakete ist am Montag gestartet.",
-       "richtig": false,
-       "erkl": "Arianespace hat den Countdown gestoppt."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Rakete ist kaputt.",
-       "richtig": false,
-       "erkl": "Die Rakete und die Satelliten sind sicher."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo sollte die Rakete starten?",
-         "in Kourou"
-        ],
-        [
-         "Was will Amazon anbieten?",
-         "Internet aus dem Weltraum"
-        ],
-        [
-         "Wann ist der neue Termin?",
-         "am Dienstag"
-        ],
-        [
-         "Wo gab es das Problem?",
-         "am Boden"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Brauchen wir Internet aus dem Weltraum? Wofür?",
-      "Würdest du gern einmal ins All fliegen?",
-      "Sollte Europa mehr Geld für Raumfahrt ausgeben?"
-     ],
-     "uebungen": [
-      {
-       "typ": "fehler",
-       "titel": "Satzbau mit weil und dass",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Ich",
-          "glaube,",
-          "dass",
-          "die",
-          "Rakete",
-          "startet",
-          "am",
-          "Dienstag."
-         ],
-         "fehler": 5,
-         "korrektur": "…, dass die Rakete am Dienstag startet.",
-         "erkl": "Nach dass steht das Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Der",
-          "Start",
-          "ist",
-          "später,",
-          "weil",
-          "es",
-          "gibt",
-          "ein",
-          "Problem."
-         ],
-         "fehler": 6,
-         "korrektur": "…, weil es ein Problem gibt.",
-         "erkl": "Nach weil steht das Verb am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Bilde das Partizip.",
-       "items": [
-        {
-         "text": "Arianespace hat den Countdown ___. (stoppen)",
-         "loesung": [
-          "gestoppt"
-         ]
-        },
-        {
-         "text": "Die Rakete ist nicht ___. (starten)",
-         "loesung": [
-          "gestartet"
-         ]
-        },
-        {
-         "text": "Es hat ein Problem ___. (geben)",
-         "loesung": [
-          "gegeben"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Verb → Nomen",
-       "anweisung": "Finde die Paare.",
-       "regel": "Wiederholung (17.11.): korrigieren → die Korrektur, bestellen → die Bestellung.",
-       "paare": [
-        [
-         "versuchen",
-         "der Versuch"
-        ],
-        [
-         "korrigieren",
-         "die Korrektur"
-        ],
-        [
-         "bestellen",
-         "die Bestellung"
-        ],
-        [
-         "starten",
-         "der Start"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Reisen",
-     "titel": "Thanksgiving: Millionen Amerikaner reisen",
-     "text": "In den USA ist am Donnerstag Thanksgiving. An diesem Feiertag essen viele Familien zusammen, oft gibt es Truthahn.\n\nViele Menschen fahren deshalb zu ihrer Familie. Der Autoklub AAA glaubt, dass vom 24. bis 30. November etwa 81,5 Millionen Amerikaner reisen. Das sind ein bisschen weniger als letztes Jahr.\n\nDie meisten fahren mit dem Auto: fast 73 Millionen. Etwa 6 Millionen Menschen fliegen. Fliegen ist aber teurer geworden: Ein Flug kostet im Durchschnitt 17 Prozent mehr. Auch das Benzin ist teurer als letztes Jahr.",
-     "vokabeln": [
-      {
-       "de": "der Feiertag",
-       "im_text": "Feiertag",
-       "erkl": "ein Tag, an dem viele nicht arbeiten, zum Beispiel Weihnachten"
-      },
-      {
-       "de": "der Truthahn",
-       "im_text": "Truthahn",
-       "erkl": "ein großer Vogel; man isst ihn zu Thanksgiving"
-      },
-      {
-       "de": "reisen",
-       "im_text": "reisen",
-       "erkl": "an einen anderen Ort fahren oder fliegen"
-      },
-      {
-       "de": "weniger",
-       "im_text": "weniger",
-       "erkl": "nicht so viel"
-      },
-      {
-       "de": "im Durchschnitt",
-       "im_text": "Durchschnitt",
-       "erkl": "normalerweise, wenn man alles zusammenrechnet"
-      },
-      {
-       "de": "das Benzin",
-       "im_text": "Benzin",
-       "erkl": "das braucht ein Auto zum Fahren"
-      },
-      {
-       "de": "teuer",
-       "im_text": "teurer",
-       "erkl": "es kostet viel Geld"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann ist Thanksgiving?",
-       "optionen": [
-        "am Montag",
-        "am Donnerstag",
-        "am Sonntag"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "mc",
-       "frage": "Wie reisen die meisten Menschen?",
-       "optionen": [
-        "mit dem Zug",
-        "mit dem Flugzeug",
-        "mit dem Auto"
-       ],
-       "richtig": 2
-      },
-      {
-       "typ": "rf",
-       "aussage": "Dieses Jahr reisen mehr Menschen als letztes Jahr.",
-       "richtig": false,
-       "erkl": "Es sind ein bisschen weniger."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Fliegen ist billiger geworden.",
-       "richtig": false,
-       "erkl": "Ein Flug kostet im Durchschnitt 17 Prozent mehr."
-      },
-      {
-       "typ": "offen",
-       "frage": "Was essen viele Familien zu Thanksgiving?",
-       "loesung": "Oft essen sie Truthahn."
-      }
-     ],
-     "diskussion": [
-      "Welcher Feiertag ist für deine Familie besonders wichtig?",
-      "Reist du an Feiertagen lieber mit dem Auto, mit dem Zug oder mit dem Flugzeug?",
-      "Warst du schon einmal in den USA? Was hat dich überrascht?"
-     ],
-     "uebungen": [
-      {
-       "typ": "fehler",
-       "titel": "Satzbau mit weil und dass",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Viele",
-          "fahren",
-          "mit",
-          "dem",
-          "Auto,",
-          "weil",
-          "Fliegen",
-          "ist",
-          "teuer."
-         ],
-         "fehler": 7,
-         "korrektur": "…, weil Fliegen teuer ist.",
-         "erkl": "Nach weil steht das Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Ich",
-          "weiß,",
-          "dass",
-          "Thanksgiving",
-          "ist",
-          "am",
-          "Donnerstag."
-         ],
-         "fehler": 4,
-         "korrektur": "…, dass Thanksgiving am Donnerstag ist.",
-         "erkl": "Nach dass steht das Verb am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "regel": "Wiederholung (17.11.): teuer ↔ billig.",
-       "paare": [
-        [
-         "teuer",
-         "billig"
-        ],
-        [
-         "mehr",
-         "weniger"
-        ],
-        [
-         "zusammen",
-         "allein"
-        ],
-        [
-         "schnell",
-         "langsam"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Bilde das Partizip.",
-       "items": [
-        {
-         "text": "Wir sind zu Oma ___. (fahren)",
-         "loesung": [
-          "gefahren"
-         ]
-        },
-        {
-         "text": "Ich habe Truthahn ___. (essen)",
-         "loesung": [
-          "gegessen"
-         ]
-        },
-        {
-         "text": "Mein Vater ist nach Chicago ___. (fliegen)",
-         "loesung": [
-          "geflogen"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Champions League: Arsenal gegen Dortmund",
-     "text": "Heute Abend geht die Champions League weiter. Es ist schon der fünfte Spieltag. Das größte Spiel ist Arsenal gegen Borussia Dortmund in London. Dortmund ist gerade Tabellenführer in der deutschen Bundesliga.\n\nAuch Real Madrid spielt heute, gegen PSV Eindhoven. Manchester City trifft auf Napoli aus Italien. Ein Team aus Österreich ist auch dabei: Der LASK aus Linz spielt in Norwegen gegen Bodø/Glimt.\n\nAm Mittwoch gibt es noch mehr Spiele. Viele Fans schauen die Spiele im Fernsehen oder im Stream.",
-     "vokabeln": [
-      {
-       "de": "der Spieltag",
-       "im_text": "Spieltag",
-       "erkl": "eine Runde, in der viele Teams spielen"
-      },
-      {
-       "de": "der Tabellenführer",
-       "im_text": "Tabellenführer",
-       "erkl": "das Team auf Platz 1"
-      },
-      {
-       "de": "auf jemanden treffen",
-       "im_text": "trifft",
-       "erkl": "gegen jemanden spielen"
-      },
-      {
-       "de": "dabei sein",
-       "im_text": "dabei",
-       "erkl": "mitmachen, auch da sein"
-      },
-      {
-       "de": "der Fan",
-       "im_text": "Fans",
-       "erkl": "eine Person, die ein Team sehr mag"
-      },
-      {
-       "de": "der Stream",
-       "im_text": "Stream",
-       "erkl": "ein Video, das man live im Internet sieht"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo spielt Dortmund heute?",
-       "optionen": [
-        "in Dortmund",
-        "in London",
-        "in Madrid"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der LASK spielt heute zu Hause in Linz.",
-       "richtig": false,
-       "erkl": "Er spielt in Norwegen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Real Madrid spielt gegen PSV Eindhoven.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Welcher Spieltag ist es?",
-         "der fünfte"
-        ],
-        [
-         "Gegen wen spielt Manchester City?",
-         "gegen Napoli"
-        ],
-        [
-         "Woher kommt der LASK?",
-         "aus Linz"
-        ],
-        [
-         "Wann gibt es noch mehr Spiele?",
-         "am Mittwoch"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Für welches Team bist du heute Abend?",
-      "Schaust du Fußball lieber im Stadion oder zu Hause?",
-      "Welches Spiel ist für dich diese Woche am spannendsten?"
-     ],
-     "uebungen": [
-      {
-       "typ": "fehler",
-       "titel": "Satzbau mit weil und dass",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Ich",
-          "glaube,",
-          "dass",
-          "Arsenal",
-          "wird",
-          "gewinnen."
-         ],
-         "fehler": 4,
-         "korrektur": "…, dass Arsenal gewinnen wird.",
-         "erkl": "Nach dass steht das Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Ich",
-          "schaue",
-          "das",
-          "Spiel,",
-          "weil",
-          "ich",
-          "mag",
-          "Fußball."
-         ],
-         "fehler": 6,
-         "korrektur": "…, weil ich Fußball mag.",
-         "erkl": "Nach weil steht das Verb am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Bilde das Partizip.",
-       "items": [
-        {
-         "text": "Dortmund hat am Wochenende ___. (gewinnen)",
-         "loesung": [
-          "gewonnen"
-         ]
-        },
-        {
-         "text": "Die Fans sind nach London ___. (fahren)",
-         "loesung": [
-          "gefahren"
-         ]
-        },
-        {
-         "text": "Ich habe das Spiel im Stream ___. (sehen)",
-         "loesung": [
-          "gesehen"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "regel": "Wiederholung (17.11.): langweilig.",
-       "paare": [
-        [
-         "gewinnen",
-         "verlieren"
-        ],
-        [
-         "zu Hause",
-         "auswärts"
-        ],
-        [
-         "spannend",
-         "langweilig"
-        ],
-        [
-         "stark",
-         "schwach"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Natur",
-     "titel": "Heute Nacht: der Bibermond",
-     "text": "Heute, am Dienstag, ist Vollmond. Dann sieht man den Mond als runde, helle Scheibe am Himmel. Im November nennt man den Vollmond in Nordamerika oft „Bibermond“. Viele erklären den Namen so: Im November bauen die Biber ihre Burgen für den Winter.\n\nVon einem Vollmond bis zum nächsten dauert es etwa 29,5 Tage. Deshalb gibt es ungefähr jeden Monat einen Vollmond. Der Mond leuchtet übrigens nicht selbst. Er reflektiert das Licht der Sonne.\n\nWenn der Himmel heute Nacht klar ist, kann man den Mond sehr gut sehen.",
-     "vokabeln": [
-      {
-       "de": "der Vollmond",
-       "im_text": "Vollmond",
-       "erkl": "man sieht den ganzen Mond, rund und hell"
-      },
-      {
-       "de": "die Scheibe",
-       "im_text": "Scheibe",
-       "erkl": "eine flache, runde Form"
-      },
-      {
-       "de": "der Biber",
-       "im_text": "Biber",
-       "erkl": "ein Tier mit großen Zähnen; es baut Häuser aus Holz im Wasser"
-      },
-      {
-       "de": "ungefähr",
-       "im_text": "ungefähr",
-       "erkl": "nicht genau, etwa"
-      },
-      {
-       "de": "leuchten",
-       "im_text": "leuchtet",
-       "erkl": "Licht geben"
-      },
-      {
-       "de": "reflektieren",
-       "im_text": "reflektiert",
-       "erkl": "Licht zurückschicken wie ein Spiegel"
-      },
-      {
-       "de": "klar",
-       "im_text": "klar",
-       "erkl": "hier: ohne Wolken"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann ist Vollmond?",
-       "optionen": [
-        "am Montag",
-        "am Dienstag",
-        "am Freitag"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Mond leuchtet selbst.",
-       "richtig": false,
-       "erkl": "Er reflektiert das Licht der Sonne."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Ungefähr jeden Monat gibt es einen Vollmond.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie heißt der Vollmond im November in Nordamerika?",
-         "Bibermond"
-        ],
-        [
-         "Wie lange dauert es bis zum nächsten Vollmond?",
-         "etwa 29,5 Tage"
-        ],
-        [
-         "Welches Licht reflektiert der Mond?",
-         "das Licht der Sonne"
-        ],
-        [
-         "Wann sieht man den Mond gut?",
-         "wenn der Himmel klar ist"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Schaust du manchmal in der Nacht den Mond oder die Sterne an?",
-      "Glaubst du, dass der Vollmond Menschen beeinflusst, zum Beispiel beim Schlafen?",
-      "Möchtest du einmal mit einem Teleskop den Mond ansehen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "fehler",
-       "titel": "Satzbau mit wenn und dass",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Man",
-          "sieht",
-          "den",
-          "Mond",
-          "gut,",
-          "wenn",
-          "der",
-          "Himmel",
-          "ist",
-          "klar."
-         ],
-         "fehler": 8,
-         "korrektur": "…, wenn der Himmel klar ist.",
-         "erkl": "Nach wenn steht das Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Ich",
-          "weiß,",
-          "dass",
-          "der",
-          "Mond",
-          "leuchtet",
-          "nicht",
-          "selbst."
-         ],
-         "fehler": 5,
-         "korrektur": "…, dass der Mond nicht selbst leuchtet.",
-         "erkl": "Nach dass steht das Verb am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Mathe mit dem Mond",
-       "anweisung": "Rechne und schreib die Zahl.",
-       "items": [
-        {
-         "text": "Von einem Vollmond bis zum übernächsten dauert es etwa ___ Tage. (2 × 29,5)",
-         "loesung": [
-          "59"
-         ]
-        },
-        {
-         "text": "365 Tage : 29,5 ≈ ___ – so viele Vollmonde gibt es meistens in einem Jahr.",
-         "loesung": [
-          "12",
-          "zwölf"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Bilde das Partizip.",
-       "regel": "Wiederholung (17.11.): mit dem Hund hinausgehen → wir sind hinausgegangen.",
-       "items": [
-        {
-         "text": "Ich habe den Mond ___. (sehen)",
-         "loesung": [
-          "gesehen"
-         ]
-        },
-        {
-         "text": "Der Biber hat ein Haus ___. (bauen)",
-         "loesung": [
-          "gebaut"
-         ]
-        },
-        {
-         "text": "Wir sind mit dem Hund ___. (hinausgehen)",
-         "loesung": [
-          "hinausgegangen"
-         ]
         }
        ]
       }

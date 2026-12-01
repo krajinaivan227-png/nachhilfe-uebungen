@@ -4,6 +4,984 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-01",
+   "nachrichten": [
+    {
+     "kategorie": "Politik",
+     "titel": "Kim Jong-un zum Staatsbesuch in Peking",
+     "text": "Nordkoreas Machthaber Kim Jong-un ist am Dienstag zu einem Staatsbesuch in Peking eingetroffen. Er reiste mit seinem Sonderzug, begleitet unter anderem von Außenministerin Choe Son-hui. Kim war zwar schon sechsmal in China, doch protokollarisch ist es sein erster offizieller Staatsbesuch.\n\nChinas Präsident Xi Jinping wird ihn mit einer feierlichen Zeremonie empfangen, anschließend sind Gespräche und ein Bankett geplant. Erst im Juni hatte Xi Nordkorea besucht. Beobachter erwarten, dass es um engere wirtschaftliche Beziehungen geht, etwa um chinesische Touristen in Nordkorea. Außerdem dürfte Xi wissen wollen, wie Kim zu den USA steht, denn er wird beim G20-Gipfel in Miami US-Präsident Donald Trump treffen.",
+     "vokabeln": [
+      {
+       "de": "eintreffen",
+       "im_text": "eingetroffen",
+       "erkl": "an einem Ort ankommen"
+      },
+      {
+       "de": "begleiten",
+       "im_text": "begleitet",
+       "erkl": "mit jemandem zusammen gehen oder reisen"
+      },
+      {
+       "de": "protokollarisch",
+       "im_text": "protokollarisch",
+       "erkl": "nach den offiziellen Regeln für Besuche und Feiern"
+      },
+      {
+       "de": "feierlich",
+       "im_text": "feierlichen",
+       "erkl": "festlich und ernst, für einen besonderen Moment"
+      },
+      {
+       "de": "das Bankett",
+       "im_text": "Bankett",
+       "erkl": "ein großes, festliches Essen mit vielen Gästen"
+      },
+      {
+       "de": "der Beobachter",
+       "im_text": "Beobachter",
+       "erkl": "eine Person, die die Politik genau verfolgt und kommentiert"
+      },
+      {
+       "de": "die Beziehung",
+       "im_text": "Beziehungen",
+       "erkl": "die Verbindung zwischen Ländern oder Personen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie oft war Kim vor diesem Besuch schon in China?",
+       "optionen": [
+        "noch nie",
+        "sechsmal",
+        "zweimal"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Es ist Kims erster offizieller Staatsbesuch in China.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Xi Jinping war noch nie in Nordkorea.",
+       "richtig": false,
+       "erkl": "Er hat Nordkorea im Juni besucht."
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum interessiert sich Xi wohl dafür, wie Kim zu den USA steht?",
+       "loesung": "Weil er bald beim G20-Gipfel in Miami Donald Trump treffen wird."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Futur mit werden",
+       "anweisung": "Setze die richtige Form von „werden“ ein.",
+       "items": [
+        {
+         "text": "Xi ___ Trump beim G20-Gipfel treffen.",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Die beiden Politiker ___ über die Wirtschaft sprechen.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "Ich ___ morgen lesen, was sie beschlossen haben.",
+         "loesung": [
+          "werde"
+         ]
+        },
+        {
+         "text": "___ ihr die Nachrichten heute Abend schauen?",
+         "loesung": [
+          "Werdet",
+          "werdet"
+         ]
+        }
+       ],
+       "regel": "Futur I: werden + Infinitiv am Satzende: Xi wird Trump treffen. Wiederholung (20.11.): ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Partizip II",
+       "anweisung": "Setze das Partizip II ein.",
+       "items": [
+        {
+         "text": "Kim ist am Dienstag in Peking ___. (eintreffen)",
+         "loesung": [
+          "eingetroffen"
+         ]
+        },
+        {
+         "text": "Er wurde von der Außenministerin ___. (begleiten)",
+         "loesung": [
+          "begleitet"
+         ]
+        },
+        {
+         "text": "Xi hatte Nordkorea im Juni ___. (besuchen)",
+         "loesung": [
+          "besucht"
+         ]
+        },
+        {
+         "text": "Für den Abend ist ein Bankett ___. (planen)",
+         "loesung": [
+          "geplant"
+         ]
+        }
+       ],
+       "regel": "Partizip II: trennbare Verben → ein-ge-troffen. Verben mit be- bekommen kein ge-: besucht, begleitet."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "wenn-Sätze",
+       "anweisung": "Wähle die richtige Lösung.",
+       "items": [
+        {
+         "text": "Wenn die Gespräche gut laufen, ___",
+         "optionen": [
+          "die Beziehungen werden enger.",
+          "werden die Beziehungen enger.",
+          "werden enger die Beziehungen."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "___ Xi Trump trifft, spricht er vielleicht auch über Nordkorea.",
+         "optionen": [
+          "Wenn",
+          "Wann",
+          "Als"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Wenn mehr chinesische Touristen kommen, ___",
+         "optionen": [
+          "Nordkorea bekommt mehr Geld.",
+          "Nordkorea mehr Geld bekommt.",
+          "bekommt Nordkorea mehr Geld."
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "Ich frage mich, ___ das Treffen mit Trump stattfindet.",
+         "optionen": [
+          "wenn",
+          "wann",
+          "als"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Steht der wenn-Satz vorne, beginnt der Hauptsatz mit dem Verb: Wenn …, werden die Beziehungen enger. Frage nach der Zeit: wann."
+      }
+     ],
+     "diskussion": [
+      "Was kann ein Staatsbesuch bringen – außer schönen Bildern?",
+      "Würden Sie zu einem wichtigen Termin lieber mit dem Zug oder mit dem Flugzeug reisen?"
+     ]
+    },
+    {
+     "kategorie": "Politik",
+     "titel": "Estland schließt die Grenze zu Russland",
+     "text": "Estland hat seine Grenzübergänge nach Russland seit dem 1. Dezember für Autos und Fußgänger geschlossen, und zwar bis auf Weiteres. Die Regierung in Tallinn begründet den Schritt mit einem Sabotageangriff, für den sie Moskau verantwortlich macht. Außerdem nennt das Außenministerium Versuche, Menschen anzuwerben, und die Umgehung von Sanktionen. Die Entscheidung hatte die Regierung bereits Mitte November getroffen.\n\nSchon vorher waren die Übergänge nur noch tagsüber geöffnet. Besonders betroffen ist die Grenzstadt Narva, wo viele Familien Verwandte auf der anderen Seite haben. Ausnahmen für Familienbesuche soll es nicht geben. Estland folgt damit dem Nachbarn Finnland, der seine Grenze zu Russland bereits Ende 2023 dichtgemacht hat.",
+     "vokabeln": [
+      {
+       "de": "der Grenzübergang",
+       "im_text": "Grenzübergänge",
+       "erkl": "ein Ort an der Grenze, an dem man von einem Land ins andere kommt"
+      },
+      {
+       "de": "begründen",
+       "im_text": "begründet",
+       "erkl": "einen Grund für etwas nennen"
+      },
+      {
+       "de": "jemanden für etwas verantwortlich machen",
+       "im_text": "verantwortlich",
+       "erkl": "sagen, dass jemand an etwas schuld ist"
+      },
+      {
+       "de": "anwerben",
+       "im_text": "anzuwerben",
+       "erkl": "Menschen suchen und überzeugen, für jemanden zu arbeiten"
+      },
+      {
+       "de": "die Umgehung",
+       "im_text": "Umgehung",
+       "erkl": "hier: Man findet einen Weg, eine Regel nicht zu befolgen."
+      },
+      {
+       "de": "betroffen",
+       "im_text": "betroffen",
+       "erkl": "Etwas hat direkte Folgen für jemanden."
+      },
+      {
+       "de": "dichtmachen",
+       "im_text": "dichtgemacht",
+       "erkl": "(umgangssprachlich) ganz schließen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Womit begründet Estland die Schließung vor allem?",
+       "optionen": [
+        "mit einer Krankheit",
+        "mit einem Sabotageangriff",
+        "mit zu viel Verkehr"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Für Familienbesuche gibt es Ausnahmen.",
+       "richtig": false,
+       "erkl": "Ausnahmen für Familienbesuche soll es nicht geben."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Vorher waren die Übergänge nur tagsüber geöffnet.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Seit wann sind die Übergänge geschlossen?",
+         "seit dem 1. Dezember"
+        ],
+        [
+         "Welche Stadt ist besonders betroffen?",
+         "Narva"
+        ],
+        [
+         "Welches Nachbarland hat seine Grenze schon 2023 geschlossen?",
+         "Finnland"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Partizip II",
+       "anweisung": "Setze das Partizip II ein.",
+       "items": [
+        {
+         "text": "Estland hat die Grenzübergänge ___. (schließen)",
+         "loesung": [
+          "geschlossen"
+         ]
+        },
+        {
+         "text": "Die Regierung hatte die Entscheidung im November ___. (treffen)",
+         "loesung": [
+          "getroffen"
+         ]
+        },
+        {
+         "text": "Finnland hat seine Grenze schon 2023 ___. (dichtmachen)",
+         "loesung": [
+          "dichtgemacht"
+         ]
+        },
+        {
+         "text": "Die Übergänge waren vorher nur tagsüber ___. (öffnen)",
+         "loesung": [
+          "geöffnet"
+         ]
+        }
+       ],
+       "regel": "Partizip II: unregelmäßig → geschlossen, getroffen. Trennbar → dicht-ge-macht. Regelmäßig → ge-öffnet."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Reflexive Verben",
+       "anweisung": "Wähle das richtige Pronomen.",
+       "items": [
+        {
+         "text": "Viele Familien fragen ___, wann sie ihre Verwandten wiedersehen.",
+         "optionen": [
+          "ihnen",
+          "sich",
+          "sie"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ich kann ___ kaum vorstellen, wie schwer das ist.",
+         "optionen": [
+          "mir",
+          "mich",
+          "sich"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Regierung hat ___ für eine harte Linie entschieden.",
+         "optionen": [
+          "ihr",
+          "sie",
+          "sich"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "Wir müssen ___ an die neue Situation gewöhnen.",
+         "optionen": [
+          "uns",
+          "unser",
+          "wir"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Reflexive Verben: sich fragen, sich entscheiden, sich gewöhnen (Akkusativ: mich, dich, sich, uns). Wiederholung (20.11.): sich etwas vorstellen → Dativ: Ich stelle mir etwas vor."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wiederholung (20.11.): Wortfamilien",
+       "anweisung": "Finde die Paare.",
+       "paare": [
+        [
+         "regieren",
+         "die Regierung"
+        ],
+        [
+         "wählen",
+         "die Wählerschaft"
+        ],
+        [
+         "enttäuscht",
+         "die Enttäuschung"
+        ],
+        [
+         "entscheiden",
+         "die Entscheidung"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Kann eine geschlossene Grenze ein Land sicherer machen?",
+      "Was bedeutet so eine Entscheidung für die Menschen in einer Grenzstadt?"
+     ]
+    },
+    {
+     "kategorie": "Frankreich",
+     "titel": "Frankreich: Streiktag im öffentlichen Dienst",
+     "text": "In Frankreich haben acht Gewerkschaften für Dienstag zu einem landesweiten Streik im öffentlichen Dienst aufgerufen. Betroffen sein können Schulen, Kantinen, Kitas, Rathäuser und öffentliche Krankenhäuser. In Paris und anderen Städten sind außerdem Demonstrationen geplant.\n\nIm Mittelpunkt steht der sogenannte Indexpunkt, nach dem die Gehälter im öffentlichen Dienst berechnet werden. Er ist seit Juli 2023 eingefroren, während die Preise weiter gestiegen sind. Die Gewerkschaften fordern deshalb eine deutliche Erhöhung und eine Anpassung an die Inflation. Die bisherigen Angebote der Regierung finden sie enttäuschend. Am 11. Dezember ist ein Treffen beim Premierminister geplant. Ob die Regierung dann nachgeben wird, ist offen, denn das Geld ist knapp und der Haushalt für 2027 ist noch nicht beschlossen.",
+     "vokabeln": [
+      {
+       "de": "die Gewerkschaft",
+       "im_text": "Gewerkschaften",
+       "erkl": "eine Organisation, die die Interessen der Arbeitnehmer vertritt"
+      },
+      {
+       "de": "landesweit",
+       "im_text": "landesweiten",
+       "erkl": "im ganzen Land"
+      },
+      {
+       "de": "der öffentliche Dienst",
+       "im_text": "öffentlichen Dienst",
+       "erkl": "alle Stellen, an denen Menschen für den Staat arbeiten"
+      },
+      {
+       "de": "einfrieren",
+       "im_text": "eingefroren",
+       "erkl": "hier: nicht mehr erhöhen, gleich lassen"
+      },
+      {
+       "de": "fordern",
+       "im_text": "fordern",
+       "erkl": "etwas mit Nachdruck verlangen"
+      },
+      {
+       "de": "enttäuschend",
+       "im_text": "enttäuschend",
+       "erkl": "so, dass man mehr erwartet hat"
+      },
+      {
+       "de": "nachgeben",
+       "im_text": "nachgeben",
+       "erkl": "am Ende akzeptieren, was die andere Seite will"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was ist der Indexpunkt?",
+       "optionen": [
+        "eine neue Steuer",
+        "die Basis für die Gehälter im öffentlichen Dienst",
+        "der Preis für Lebensmittel"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Indexpunkt ist seit Juli 2023 eingefroren.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Gewerkschaften sind mit den Angeboten der Regierung zufrieden.",
+       "richtig": false,
+       "erkl": "Sie finden die Angebote enttäuschend."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie viele Gewerkschaften rufen zum Streik auf?",
+         "acht"
+        ],
+        [
+         "Was fordern die Gewerkschaften?",
+         "eine deutliche Erhöhung"
+        ],
+        [
+         "Wann ist ein Treffen beim Premierminister geplant?",
+         "am 11. Dezember"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Wiederholung: enttäuscht oder enttäuschend?",
+       "anweisung": "Wähle das richtige Wort.",
+       "items": [
+        {
+         "text": "Die Gewerkschaften sind ___.",
+         "optionen": [
+          "enttäuscht",
+          "enttäuschend"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Angebote der Regierung sind ___.",
+         "optionen": [
+          "enttäuscht",
+          "enttäuschend"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Viele Beschäftigte sind von der Regierung ___.",
+         "optionen": [
+          "enttäuschend",
+          "enttäuscht"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die ___ ist groß.",
+         "optionen": [
+          "Enttäuschung",
+          "Enttäuscht"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (20.11.): enttäuscht = Wie fühlt sich eine Person? enttäuschend = Wie ist eine Sache? Nomen: die Enttäuschung."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "wenn-Sätze",
+       "anweisung": "Setze das Verb im Präsens ein.",
+       "items": [
+        {
+         "text": "Wenn die Regierung nicht ___, gibt es weitere Streiks. (nachgeben)",
+         "loesung": [
+          "nachgibt"
+         ]
+        },
+        {
+         "text": "Wenn die Lehrer ___, bleiben viele Schulen geschlossen. (streiken)",
+         "loesung": [
+          "streiken"
+         ]
+        },
+        {
+         "text": "Wenn die Preise weiter ___, verlieren die Beschäftigten Geld. (steigen)",
+         "loesung": [
+          "steigen"
+         ]
+        },
+        {
+         "text": "Wenn die Kantine zu ___, essen die Kinder zu Hause. (sein)",
+         "loesung": [
+          "ist"
+         ]
+        }
+       ],
+       "regel": "Im wenn-Satz steht das Verb am Ende. Trennbare Verben bleiben dort zusammen: …, wenn sie nachgibt."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden",
+       "anweisung": "In jedem Satz ist ein Wort falsch.",
+       "items": [
+        {
+         "woerter": [
+          "Wenn",
+          "die",
+          "Regierung",
+          "nachgibt,",
+          "die",
+          "Streiks",
+          "werden",
+          "enden."
+         ],
+         "fehler": 4,
+         "korrektur": "Wenn die Regierung nachgibt, werden die Streiks enden.",
+         "erkl": "Nach dem wenn-Satz kommt im Hauptsatz zuerst das Verb."
+        },
+        {
+         "woerter": [
+          "Die",
+          "Gewerkschaften",
+          "haben",
+          "eine",
+          "Erhöhung",
+          "gefordert",
+          "und",
+          "sind",
+          "enttäuschend."
+         ],
+         "fehler": 8,
+         "korrektur": "Die Gewerkschaften haben eine Erhöhung gefordert und sind enttäuscht.",
+         "erkl": "Personen sind enttäuscht."
+        },
+        {
+         "woerter": [
+          "Der",
+          "Indexpunkt",
+          "ist",
+          "seit",
+          "2023",
+          "eingefriert."
+         ],
+         "fehler": 5,
+         "korrektur": "Der Indexpunkt ist seit 2023 eingefroren.",
+         "erkl": "einfrieren ist unregelmäßig: Partizip II eingefroren."
+        }
+       ]
+      }
+     ],
+     "diskussion": [
+      "Sind Streiks im öffentlichen Dienst ein gutes Mittel, um mehr Geld zu bekommen?",
+      "Wie reagieren die Menschen in Frankreich meistens auf solche Streiktage – eher mit Verständnis oder mit Ärger?"
+     ]
+    },
+    {
+     "kategorie": "Kunst",
+     "titel": "Lüttich: Opernkostüme zu verkaufen",
+     "text": "Wer schon immer einmal ein echtes Opernkostüm besitzen wollte, hat am Wochenende in Lüttich die Gelegenheit dazu. Die Königliche Oper der Wallonie verkauft am 5. und 6. Dezember jeweils von 10 bis 18 Uhr rund 1.500 Kostüme aus früheren Inszenierungen, etwa aus „Madama Butterfly“, „Don Carlos“ oder „Cendrillon“. Der Eintritt ist frei.\n\nDie meisten Stücke kosten zwischen 5 und 350 Euro, einige besonders aufwendige Kostüme zwischen 500 und 800 Euro. Außerdem läuft auf Instagram ein Upcycling-Wettbewerb: Man soll aus alten Kostümen etwas Neues machen. Die Oper hat solche Verkäufe schon öfter organisiert, 2024 wurden sogar 4.500 Teile angeboten. So schafft sie Platz in ihren Lagern, und die Kostüme bekommen ein zweites Leben.",
+     "vokabeln": [
+      {
+       "de": "besitzen",
+       "im_text": "besitzen",
+       "erkl": "etwas haben, das einem gehört"
+      },
+      {
+       "de": "die Gelegenheit",
+       "im_text": "Gelegenheit",
+       "erkl": "ein günstiger Moment, um etwas zu tun"
+      },
+      {
+       "de": "die Inszenierung",
+       "im_text": "Inszenierungen",
+       "erkl": "die Art, wie ein Theaterstück oder eine Oper auf die Bühne gebracht wird"
+      },
+      {
+       "de": "aufwendig",
+       "im_text": "aufwendige",
+       "erkl": "mit viel Arbeit und Material gemacht"
+      },
+      {
+       "de": "der Wettbewerb",
+       "im_text": "Wettbewerb",
+       "erkl": "Mehrere Personen versuchen, die Besten zu sein."
+      },
+      {
+       "de": "das Lager",
+       "im_text": "Lagern",
+       "erkl": "ein Raum, in dem man Dinge aufbewahrt"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wann findet der Verkauf statt?",
+       "optionen": [
+        "am 1. Dezember",
+        "am 5. und 6. Dezember",
+        "im Januar"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Eintritt kostet 10 Euro.",
+       "richtig": false,
+       "erkl": "Der Eintritt ist frei."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Es gibt Kostüme aus „Madama Butterfly“.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie viele Kostüme werden verkauft?",
+         "rund 1.500"
+        ],
+        [
+         "Was kosten die aufwendigsten Kostüme?",
+         "zwischen 500 und 800 Euro"
+        ],
+        [
+         "Was soll man beim Instagram-Wettbewerb machen?",
+         "aus alten Kostümen etwas Neues machen"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung: Partizip II",
+       "anweisung": "Setze das Partizip II ein.",
+       "items": [
+        {
+         "text": "Viele Kostüme werden am Wochenende ___. (verkaufen)",
+         "loesung": [
+          "verkauft"
+         ]
+        },
+        {
+         "text": "2024 wurden 4.500 Teile ___. (anbieten)",
+         "loesung": [
+          "angeboten"
+         ]
+        },
+        {
+         "text": "Die Kostüme wurden für frühere Inszenierungen ___. (nähen)",
+         "loesung": [
+          "genäht"
+         ]
+        },
+        {
+         "text": "Die Oper hat solche Verkäufe schon öfter ___. (organisieren)",
+         "loesung": [
+          "organisiert"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (20.11.): verkaufen → verkauft (ohne ge-). Trennbare Verben: an-ge-boten. Verben auf -ieren: ohne ge- (organisiert)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "wenn, wann oder würde?",
+       "anweisung": "Wähle die richtige Lösung.",
+       "items": [
+        {
+         "text": "___ man früh kommt, ist die Auswahl größer.",
+         "optionen": [
+          "Wann",
+          "Wenn",
+          "Als"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Wissen Sie, ___ der Verkauf beginnt?",
+         "optionen": [
+          "wann",
+          "wenn",
+          "als"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Wenn ich am Wochenende in Lüttich wäre, ___ ich hingehen.",
+         "optionen": [
+          "werde",
+          "wird",
+          "würde"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "Wenn das Wetter schlecht ist, ___ trotzdem viele Leute kommen.",
+         "optionen": [
+          "werden",
+          "wird",
+          "würden"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "wenn = Bedingung (oder: immer wenn), wann = Frage nach der Zeit. Nach dem wenn-Satz steht im Hauptsatz das Verb vorne. Irreal: Wenn ich … wäre, würde ich …"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung: sich vorstellen, bevorzugen",
+       "anweisung": "Ergänze die Lücke.",
+       "items": [
+        {
+         "text": "Ich stelle ___ vor, wie ich in einem Kostüm aus „Cendrillon“ aussehe.",
+         "loesung": [
+          "mir"
+         ]
+        },
+        {
+         "text": "Kannst du ___ vorstellen, ein Kostüm für 800 Euro zu kaufen?",
+         "loesung": [
+          "dir"
+         ]
+        },
+        {
+         "text": "Welches Kostüm ___ Sie: ein modernes oder ein historisches? (bevorzugen)",
+         "loesung": [
+          "bevorzugen"
+         ]
+        },
+        {
+         "text": "Ich ___ Kostüme aus alten Opern. (bevorzugen)",
+         "loesung": [
+          "bevorzuge"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (20.11.): sich (Dativ) etwas vorstellen: ich stelle mir vor, du stellst dir vor. bevorzugen = lieber mögen."
+      }
+     ],
+     "diskussion": [
+      "Würden Sie ein Opernkostüm kaufen? Wofür würden Sie es benutzen?",
+      "Ist es eine gute Idee, dass Theater alte Kostüme verkaufen, statt sie aufzubewahren?"
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Raketentrümmer über Belgien? Entwarnung",
+     "text": "Am Montag hat die belgische Behörde für Wissenschaftspolitik, Belspo, eine ungewöhnliche Warnung veröffentlicht: Teile einer chinesischen Rakete vom Typ Zhuque-2E könnten am Dienstagmorgen gegen 7.30 Uhr auf belgisches Gebiet stürzen. Es ging um Trümmer von etwa sieben Metern Länge und rund fünf Tonnen Gewicht. Die Rakete war bereits vor dem Sommer gestartet.\n\nDie Wahrscheinlichkeit eines Einschlags war allerdings sehr gering. Trotzdem gab Belspo klare Hinweise: Wer ein Teil findet, sollte es nicht berühren, Abstand halten und den Notruf 112 wählen. Später konnte die Behörde Entwarnung geben. Die Trümmer sind offenbar bereits am Montagabend in die Atmosphäre eingetreten und über Russland verglüht. Experten verfolgen solche Objekte genau, weil sich ihre Flugbahn nur schwer vorhersagen lässt.",
+     "vokabeln": [
+      {
+       "de": "die Behörde",
+       "im_text": "Behörde",
+       "erkl": "eine staatliche Stelle mit bestimmten Aufgaben"
+      },
+      {
+       "de": "stürzen",
+       "im_text": "stürzen",
+       "erkl": "schnell nach unten fallen"
+      },
+      {
+       "de": "die Trümmer (Pl.)",
+       "im_text": "Trümmer",
+       "erkl": "Reste von etwas, das kaputtgegangen ist"
+      },
+      {
+       "de": "die Wahrscheinlichkeit",
+       "im_text": "Wahrscheinlichkeit",
+       "erkl": "wie sicher es ist, dass etwas passiert"
+      },
+      {
+       "de": "der Einschlag",
+       "im_text": "Einschlags",
+       "erkl": "Etwas fällt mit großer Kraft auf den Boden."
+      },
+      {
+       "de": "die Entwarnung",
+       "im_text": "Entwarnung",
+       "erkl": "die Information, dass keine Gefahr mehr besteht"
+      },
+      {
+       "de": "verglühen",
+       "im_text": "verglüht",
+       "erkl": "durch große Hitze in der Luft fast ganz verbrennen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wann sollten die Teile möglicherweise auf Belgien fallen?",
+       "optionen": [
+        "am Montagabend",
+        "am Dienstagmorgen",
+        "am Wochenende"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Trümmer waren etwa sieben Meter lang.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Belspo hat empfohlen, gefundene Teile mitzunehmen.",
+       "richtig": false,
+       "erkl": "Man sollte sie nicht berühren und den Notruf 112 wählen."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was ist am Ende mit den Trümmern passiert?",
+       "loesung": "Sie sind offenbar am Montagabend über Russland verglüht."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Futur mit werden",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Die Behörde ___ die Flugbahn weiter beobachten.",
+         "optionen": [
+          "wird",
+          "werden",
+          "wirst"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "In Zukunft ___ es wohl noch mehr Weltraumschrott geben.",
+         "optionen": [
+          "werden",
+          "wird",
+          "wirst"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ich ___ mir die Nachrichten heute Abend genauer ansehen.",
+         "optionen": [
+          "wird",
+          "werden",
+          "werde"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "Die Experten ___ solche Objekte weiter verfolgen.",
+         "optionen": [
+          "wird",
+          "werden",
+          "werdet"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Futur I: werden + Infinitiv am Ende. Mit „wohl“ drückt man eine Vermutung aus: Es wird wohl …"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "wenn-Sätze",
+       "anweisung": "Setze das Verb im Hauptsatz ein.",
+       "items": [
+        {
+         "text": "Wenn man ein Teil findet, ___ man es nicht berühren. (sollen)",
+         "loesung": [
+          "soll"
+         ]
+        },
+        {
+         "text": "Wenn die Gefahr vorbei ist, ___ die Behörde Entwarnung. (geben)",
+         "loesung": [
+          "gibt"
+         ]
+        },
+        {
+         "text": "Wenn ein Teil vom Himmel fällt, ___ man den Notruf 112. (wählen)",
+         "loesung": [
+          "wählt"
+         ]
+        },
+        {
+         "text": "Wenn ich so eine Warnung höre, ___ ich ruhig. (bleiben)",
+         "loesung": [
+          "bleibe"
+         ]
+        }
+       ],
+       "regel": "Steht der wenn-Satz vorne, kommt im Hauptsatz das Verb direkt nach dem Komma."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wiederholung: sich vorstellen",
+       "anweisung": "Wähle das richtige Pronomen.",
+       "items": [
+        {
+         "text": "Ich kann ___ gut vorstellen, wie die Leute zum Himmel schauen.",
+         "optionen": [
+          "mich",
+          "mir",
+          "sich"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Kannst du ___ vorstellen, dass fünf Tonnen vom Himmel fallen?",
+         "optionen": [
+          "dich",
+          "sich",
+          "dir"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "Manche Menschen machen ___ bei solchen Warnungen Sorgen.",
+         "optionen": [
+          "sich",
+          "ihnen",
+          "sie"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Stellen Sie ___ vor: Ein Raketenteil liegt in Ihrem Garten!",
+         "optionen": [
+          "Ihnen",
+          "sich",
+          "Sie"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Wiederholung (20.11.): sich (Dativ) etwas vorstellen: ich stelle mir vor, du stellst dir vor, Sie stellen sich vor."
+      }
+     ],
+     "diskussion": [
+      "Sollten Staaten und Firmen mehr gegen Weltraumschrott tun?",
+      "Wie reagieren Sie auf Warnungen von Behörden – eher ruhig oder eher nervös?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-11-30",
    "nachrichten": [
     {
@@ -3925,981 +4903,6 @@ window.NACHRICHTEN = {
         }
        ],
        "regel": "Wiederholung (20.11.): sich etwas vorstellen → Ich stelle mir das vor. Reflexivpronomen: mich/mir, dich/dir, sich."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-24",
-   "nachrichten": [
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Überraschende Rückkehr: Jensen Huang führt wieder Nvidia",
-     "text": "Jensen Huang, der Gründer des Chipherstellers Nvidia, ist wieder Chef seines Unternehmens. Nvidia stellt Chips her, die vor allem für künstliche Intelligenz gebraucht werden. Das hat Nvidia am Montag bekannt gegeben. Huang war erst vor etwa zwei Wochen nach einem Skandal zurückgetreten.\n\nDie Rückkehr ist eine überraschende Wendung. Noch am 17. November hatte der Vorsitzende des Verwaltungsrats erklärt, man wolle Huang nicht zurückholen. Gleichzeitig drängte US-Präsident Donald Trump öffentlich auf seine Rückkehr. Der Verwaltungsrat erklärte nun, er habe auch Hinweise aus der US-Regierung berücksichtigt.\n\nViele Mitarbeiter begrüßten Huang mit Jubel, und auch die Aktie stieg deutlich. Ganz vorbei ist die Sache aber nicht: Es laufen noch Untersuchungen, unter anderem im US-Kongress.",
-     "vokabeln": [
-      {
-       "de": "der Gründer",
-       "im_text": "Gründer",
-       "erkl": "die Person, die eine Firma gestartet hat"
-      },
-      {
-       "de": "zurücktreten",
-       "im_text": "zurückgetreten",
-       "erkl": "freiwillig sein Amt abgeben"
-      },
-      {
-       "de": "die Wendung",
-       "im_text": "Wendung",
-       "erkl": "eine plötzliche Änderung in einer Geschichte"
-      },
-      {
-       "de": "der Verwaltungsrat",
-       "im_text": "Verwaltungsrats",
-       "erkl": "eine Gruppe, die die Leitung einer Firma kontrolliert"
-      },
-      {
-       "de": "auf etwas drängen",
-       "im_text": "drängte",
-       "erkl": "stark fordern, dass etwas passiert"
-      },
-      {
-       "de": "berücksichtigen",
-       "im_text": "berücksichtigt",
-       "erkl": "bei einer Entscheidung an etwas denken"
-      },
-      {
-       "de": "die Untersuchung",
-       "im_text": "Untersuchungen",
-       "erkl": "eine genaue Prüfung, was passiert ist"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wofür braucht man die Chips von Nvidia vor allem?",
-       "optionen": [
-        "für Autos",
-        "für künstliche Intelligenz",
-        "für Waschmaschinen"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Am 17. November wollte der Verwaltungsrat Huang zurückholen.",
-       "richtig": false,
-       "erkl": "Er sagte, man wolle ihn nicht zurückholen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Aktie ist nach der Nachricht gestiegen.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann wurde die Rückkehr bekannt gegeben?",
-         "am Montag"
-        ],
-        [
-         "Wer drängte öffentlich auf die Rückkehr?",
-         "Donald Trump"
-        ],
-        [
-         "Wie reagierten viele Mitarbeiter?",
-         "mit Jubel"
-        ],
-        [
-         "Wo laufen unter anderem Untersuchungen?",
-         "im US-Kongress"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist die Rückkehr eine überraschende Wendung?",
-       "loesung": "Weil der Verwaltungsrat noch am 17. November gesagt hatte, dass er Huang nicht zurückholen will."
-      }
-     ],
-     "diskussion": [
-      "Darf ein Chef nach einem Skandal zurückkommen, wenn er erfolgreich ist?",
-      "Wie viel Einfluss sollte die Politik auf große Firmen haben?",
-      "Was macht für dich einen guten Chef aus?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Futur mit werden",
-       "anweisung": "Ergänze die richtige Form von werden.",
-       "items": [
-        {
-         "text": "Huang ___ die Firma wieder leiten.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Die Untersuchungen ___ noch lange dauern.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "Was ___ du an seiner Stelle tun?",
-         "loesung": [
-          "wirst"
-         ]
-        },
-        {
-         "text": "Ich ___ die Nachrichten weiter verfolgen.",
-         "loesung": [
-          "werde"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "wenn-Sätze",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Wenn",
-          "Huang",
-          "zurückkommt,",
-          "die",
-          "Mitarbeiter",
-          "jubeln."
-         ],
-         "fehler": 5,
-         "korrektur": "Wenn Huang zurückkommt, jubeln die Mitarbeiter.",
-         "erkl": "Nach dem wenn-Satz kommt sofort das Verb."
-        },
-        {
-         "woerter": [
-          "Wenn",
-          "die",
-          "Aktie",
-          "steigt,",
-          "die",
-          "Anleger",
-          "sind",
-          "zufrieden."
-         ],
-         "fehler": 6,
-         "korrektur": "…, sind die Anleger zufrieden.",
-         "erkl": "Nach dem wenn-Satz kommt sofort das Verb."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Reflexive Verben und Wiederholung",
-       "anweisung": "Ergänze das Wort.",
-       "regel": "Wiederholung (20.11.): sich (Dat.) etwas vorstellen; enttäuscht sein.",
-       "items": [
-        {
-         "text": "Kannst du dir ___, wie die Mitarbeiter gejubelt haben? (sich vorstellen)",
-         "loesung": [
-          "vorstellen"
-         ]
-        },
-        {
-         "text": "Ich stelle ___ einen Chef ohne Skandal vor.",
-         "loesung": [
-          "mir"
-         ]
-        },
-        {
-         "text": "Viele Anleger waren vom Rücktritt ___. (nicht zufrieden)",
-         "loesung": [
-          "enttäuscht"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Bilde das Partizip.",
-       "regel": "Verben auf be- bekommen kein ge-: berücksichtigt.",
-       "items": [
-        {
-         "text": "Nvidia hat die Rückkehr bekannt ___. (geben)",
-         "loesung": [
-          "gegeben"
-         ]
-        },
-        {
-         "text": "Trump hat auf die Rückkehr ___. (drängen)",
-         "loesung": [
-          "gedrängt"
-         ]
-        },
-        {
-         "text": "Der Verwaltungsrat hat die Hinweise ___. (berücksichtigen)",
-         "loesung": [
-          "berücksichtigt"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Ariane 6: Start mit Amazon-Satelliten verschoben",
-     "text": "Eigentlich sollte die europäische Trägerrakete Ariane 6 am Montag vom Weltraumbahnhof Kourou in Französisch-Guayana abheben. An Bord: 36 Satelliten für Amazon Leo, ein Netz, mit dem Amazon Internet aus dem All anbieten will. Doch während des Countdowns trat ein technisches Problem an den Bodenanlagen auf. Arianespace brach den Countdown daraufhin ab.\n\nLaut dem Unternehmen sind Rakete und Satelliten in einem stabilen und sicheren Zustand. Der neue Starttermin ist Dienstag. Etwa zwei Stunden nach dem Start sollen alle Satelliten ausgesetzt sein.\n\nFür Amazon ist der Flug wichtig: Erst am 15. November waren bei einem Fehlstart einer amerikanischen Vulcan-Rakete 40 Satelliten des Konzerns verloren gegangen.",
-     "vokabeln": [
-      {
-       "de": "die Trägerrakete",
-       "im_text": "Trägerrakete",
-       "erkl": "eine Rakete, die Satelliten ins All bringt"
-      },
-      {
-       "de": "abheben",
-       "im_text": "abheben",
-       "erkl": "vom Boden starten und in die Luft fliegen"
-      },
-      {
-       "de": "an Bord",
-       "im_text": "Bord",
-       "erkl": "im Flugzeug, im Schiff oder in der Rakete"
-      },
-      {
-       "de": "auftreten",
-       "im_text": "trat",
-       "erkl": "plötzlich da sein, passieren"
-      },
-      {
-       "de": "abbrechen",
-       "im_text": "brach",
-       "erkl": "etwas vor dem Ende stoppen"
-      },
-      {
-       "de": "der Zustand",
-       "im_text": "Zustand",
-       "erkl": "wie es jemandem oder etwas gerade geht"
-      },
-      {
-       "de": "verloren gehen",
-       "im_text": "verloren",
-       "erkl": "weg sein und nicht wiederkommen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Warum wurde der Countdown abgebrochen?",
-       "optionen": [
-        "wegen schlechten Wetters",
-        "wegen eines Problems an den Bodenanlagen",
-        "wegen eines Problems an den Satelliten"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Satelliten sind beschädigt.",
-       "richtig": false,
-       "erkl": "Rakete und Satelliten sind in einem stabilen und sicheren Zustand."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Bei einem Fehlstart am 15. November hat Amazon 40 Satelliten verloren.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Von wo soll die Rakete starten?",
-         "von Kourou in Französisch-Guayana"
-        ],
-        [
-         "Was will Amazon anbieten?",
-         "Internet aus dem All"
-        ],
-        [
-         "Wann ist der neue Starttermin?",
-         "am Dienstag"
-        ],
-        [
-         "Wann sollen alle Satelliten ausgesetzt sein?",
-         "etwa zwei Stunden nach dem Start"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Sollte Europa eigene Raketen haben, oder reicht es, Raketen aus den USA zu nutzen?",
-      "Was hältst du davon, dass private Firmen wie Amazon das All nutzen?",
-      "Würdest du Internet über Satelliten nutzen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Futur mit werden",
-       "anweisung": "Ergänze die richtige Form von werden.",
-       "items": [
-        {
-         "text": "Die Rakete ___ am Dienstag starten.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Die Satelliten ___ Internet liefern.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "Ich ___ den Start im Livestream anschauen.",
-         "loesung": [
-          "werde"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "wenn-Sätze",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Wenn",
-          "alles",
-          "funktioniert,",
-          "die",
-          "Rakete",
-          "startet",
-          "am",
-          "Dienstag."
-         ],
-         "fehler": 5,
-         "korrektur": "…, startet die Rakete am Dienstag.",
-         "erkl": "Nach dem wenn-Satz kommt sofort das Verb."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Bilde das Partizip.",
-       "items": [
-        {
-         "text": "Arianespace hat den Countdown ___. (abbrechen)",
-         "loesung": [
-          "abgebrochen"
-         ]
-        },
-        {
-         "text": "Die Rakete ist nicht ___. (abheben)",
-         "loesung": [
-          "abgehoben"
-         ]
-        },
-        {
-         "text": "Ein Problem ist ___. (auftreten)",
-         "loesung": [
-          "aufgetreten"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wortfamilien",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "starten",
-         "der Start"
-        ],
-        [
-         "verlieren",
-         "der Verlust"
-        ],
-        [
-         "anbieten",
-         "das Angebot"
-        ],
-        [
-         "abbrechen",
-         "der Abbruch"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Kultur",
-     "titel": "Paris zeigt die Geheimnisse der Alhambra",
-     "text": "Im Pariser Institut du monde arabe eröffnet am Dienstag die Ausstellung „Les secrets de l'Alhambra“. Sie ist einem der bedeutendsten Bauwerke der islamischen Kunst gewidmet: der Alhambra in Granada.\n\nDie Schau konzentriert sich auf die Zeit der Nasriden, einer muslimischen Herrscherfamilie, die bis Ende des 15. Jahrhunderts im Süden Spaniens regierte. Besonders im Blick ist die Regierungszeit von Sultan Muhammad V. im 14. Jahrhundert. Im Mittelpunkt steht eine Nachbildung des berühmten Löwenbrunnens. Der Brunnen wird von zwölf steinernen Löwen getragen. Außerdem zeigt die Ausstellung Objekte und erklärt die komplexe Geometrie der Verzierungen.\n\nDie Ausstellung ist bis zum 16. Mai 2027 zu sehen. Begleitend gibt es Gesprächsrunden über al-Andalus.",
-     "vokabeln": [
-      {
-       "de": "eröffnen",
-       "im_text": "eröffnet",
-       "erkl": "zum ersten Mal für Besucher öffnen"
-      },
-      {
-       "de": "einer Sache gewidmet sein",
-       "im_text": "gewidmet",
-       "erkl": "sich mit einem bestimmten Thema beschäftigen"
-      },
-      {
-       "de": "das Bauwerk",
-       "im_text": "Bauwerke",
-       "erkl": "ein großes Gebäude, zum Beispiel ein Palast oder eine Brücke"
-      },
-      {
-       "de": "regieren",
-       "im_text": "regierte",
-       "erkl": "ein Land führen und leiten"
-      },
-      {
-       "de": "die Nachbildung",
-       "im_text": "Nachbildung",
-       "erkl": "eine Kopie von einem Original"
-      },
-      {
-       "de": "die Verzierung",
-       "im_text": "Verzierungen",
-       "erkl": "Schmuck an einem Gebäude oder Gegenstand"
-      },
-      {
-       "de": "begleitend",
-       "im_text": "Begleitend",
-       "erkl": "zusätzlich, zur gleichen Zeit"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Worauf konzentriert sich die Ausstellung?",
-       "optionen": [
-        "auf die Römerzeit",
-        "auf die Zeit der Nasriden",
-        "auf das 20. Jahrhundert"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im Mittelpunkt steht der originale Löwenbrunnen.",
-       "richtig": false,
-       "erkl": "Es ist eine Nachbildung."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Ausstellung läuft bis Mai 2027.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo steht die Alhambra?",
-         "in Granada"
-        ],
-        [
-         "Wann regierte Muhammad V.?",
-         "im 14. Jahrhundert"
-        ],
-        [
-         "Wie viele Löwen tragen den Brunnen?",
-         "zwölf"
-        ],
-        [
-         "Worüber gibt es Gesprächsrunden?",
-         "über al-Andalus"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Ist eine Nachbildung im Museum genauso viel wert wie das Original vor Ort?",
-      "Welches historische Bauwerk hat dich am meisten beeindruckt?",
-      "Warum ist es wichtig, die Geschichte anderer Kulturen zu kennen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Futur mit werden",
-       "anweisung": "Ergänze die richtige Form von werden.",
-       "items": [
-        {
-         "text": "Ich ___ die Ausstellung bestimmt besuchen.",
-         "loesung": [
-          "werde"
-         ]
-        },
-        {
-         "text": "Die Ausstellung ___ viele Besucher anziehen.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "___ ihr im Winter nach Granada reisen?",
-         "loesung": [
-          "Werdet"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Reflexive Verben und Wiederholung",
-       "anweisung": "Ergänze das Wort.",
-       "regel": "Wiederholung (20.11.): sich (Dat.) etwas vorstellen; bevorzugen.",
-       "items": [
-        {
-         "text": "Ich kann ___ gut vorstellen, wie schön die Alhambra ist.",
-         "loesung": [
-          "mir"
-         ]
-        },
-        {
-         "text": "Stellst du ___ den Palast im Abendlicht vor?",
-         "loesung": [
-          "dir"
-         ]
-        },
-        {
-         "text": "Ich ___ Originale. (bevorzugen)",
-         "loesung": [
-          "bevorzuge"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Bilde das Partizip.",
-       "items": [
-        {
-         "text": "Die Nasriden haben die Alhambra ___. (bauen)",
-         "loesung": [
-          "gebaut"
-         ]
-        },
-        {
-         "text": "Das Institut hat eine Kopie des Brunnens ___. (ausstellen)",
-         "loesung": [
-          "ausgestellt"
-         ]
-        },
-        {
-         "text": "Ich habe die Alhambra schon ___. (besuchen)",
-         "loesung": [
-          "besucht"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Kunst-Wörter",
-       "anweisung": "Finde die Paare.",
-       "regel": "Wiederholung (20.11.): der Künstler, die Künstlerin.",
-       "paare": [
-        [
-         "der Künstler",
-         "er macht Kunst"
-        ],
-        [
-         "die Nachbildung",
-         "die Kopie"
-        ],
-        [
-         "die Verzierung",
-         "der Schmuck an einem Gebäude"
-        ],
-        [
-         "die Ausstellung",
-         "Kunst im Museum zeigen"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Politik",
-     "titel": "Belgien: Haushaltsstreit ohne Ende",
-     "text": "In Belgien steckt die Regierung von Premierminister Bart De Wever weiter in der Krise. Die Koalition kann sich nicht auf einen Haushalt für 2027 einigen. Im Kern geht es um Einsparungen von rund zehn Milliarden Euro bis 2029, denn das Haushaltsdefizit liegt bei über fünf Prozent.\n\nAm Montag scheiterte ein weiteres Treffen der Koalitionspartner. Die sozialdemokratische Partei Vooruit fordert, dass Menschen mit hohem Einkommen mehr beitragen. Danach traf De Wever König Philippe – bereits zum vierten Mal in diesem Monat wegen des Haushalts. Der König bedauerte den fehlenden Fortschritt. Schon Anfang November hatte De Wever ihm seinen Rücktritt angeboten, doch der König lehnte ab.\n\nDe Wever hat nun den 31. Dezember als Frist gesetzt. Ohne Einigung wäre die Regierung nach Angaben seines Büros praktisch am Ende.",
-     "vokabeln": [
-      {
-       "de": "in der Krise stecken",
-       "im_text": "steckt",
-       "erkl": "in einer schwierigen Lage sein"
-      },
-      {
-       "de": "sich einigen auf",
-       "im_text": "einigen",
-       "erkl": "eine gemeinsame Lösung finden"
-      },
-      {
-       "de": "die Einsparung",
-       "im_text": "Einsparungen",
-       "erkl": "Geld, das man nicht mehr ausgibt"
-      },
-      {
-       "de": "scheitern",
-       "im_text": "scheiterte",
-       "erkl": "keinen Erfolg haben"
-      },
-      {
-       "de": "beitragen",
-       "im_text": "beitragen",
-       "erkl": "einen Teil zu etwas geben"
-      },
-      {
-       "de": "bedauern",
-       "im_text": "bedauerte",
-       "erkl": "traurig sein, dass etwas so ist"
-      },
-      {
-       "de": "die Frist",
-       "im_text": "Frist",
-       "erkl": "der späteste Termin für etwas"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie hoch ist das Haushaltsdefizit?",
-       "optionen": [
-        "unter zwei Prozent",
-        "über fünf Prozent",
-        "genau zehn Prozent"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Am Montag haben sich die Koalitionspartner geeinigt.",
-       "richtig": false,
-       "erkl": "Das Treffen scheiterte."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der König hat De Wevers Rücktritt Anfang November abgelehnt.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Was fordert Vooruit?",
-         "mehr Beiträge von Menschen mit hohem Einkommen"
-        ],
-        [
-         "Wie oft traf De Wever den König im November wegen des Haushalts?",
-         "viermal"
-        ],
-        [
-         "Was ist die neue Frist?",
-         "der 31. Dezember"
-        ],
-        [
-         "Wie viel soll bis 2029 eingespart werden?",
-         "rund zehn Milliarden Euro"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Kennst du ähnliche Haushaltsstreits aus Frankreich?",
-      "Sollten Menschen mit hohem Einkommen mehr beitragen? Warum (nicht)?",
-      "Welche Rolle sollte ein König oder ein Präsident in so einer Krise spielen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "fehler",
-       "titel": "wenn-Sätze",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Wenn",
-          "die",
-          "Parteien",
-          "sich",
-          "nicht",
-          "einigen,",
-          "die",
-          "Regierung",
-          "ist",
-          "am",
-          "Ende."
-         ],
-         "fehler": 8,
-         "korrektur": "…, ist die Regierung am Ende.",
-         "erkl": "Nach dem wenn-Satz steht das Verb an erster Stelle."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Futur mit werden",
-       "anweisung": "Ergänze die richtige Form von werden.",
-       "items": [
-        {
-         "text": "Die Verhandlungen ___ weitergehen.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "De Wever ___ den König jede Woche informieren.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Ich glaube, die Belgier ___ bald wählen müssen.",
-         "loesung": [
-          "werden"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Reflexive Verben",
-       "anweisung": "Ergänze das Reflexivpronomen.",
-       "items": [
-        {
-         "text": "Die Parteien können ___ nicht einigen.",
-         "loesung": [
-          "sich"
-         ]
-        },
-        {
-         "text": "Ich stelle ___ vor, wie schwierig das ist.",
-         "loesung": [
-          "mir"
-         ]
-        },
-        {
-         "text": "Wir müssen ___ beeilen.",
-         "loesung": [
-          "uns"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wortfamilien",
-       "anweisung": "Bilde das Nomen.",
-       "regel": "Wiederholung (20.11.): die Regierung, die Wahl, die Enttäuschung, die Neuigkeit.",
-       "items": [
-        {
-         "text": "regieren → die ___",
-         "loesung": [
-          "Regierung"
-         ]
-        },
-        {
-         "text": "wählen → die ___",
-         "loesung": [
-          "Wahl"
-         ]
-        },
-        {
-         "text": "enttäuschen → die ___",
-         "loesung": [
-          "Enttäuschung"
-         ]
-        },
-        {
-         "text": "neu → die ___",
-         "loesung": [
-          "Neuigkeit"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Reisen & Verkehr",
-     "titel": "Thanksgiving: Die große Reisewelle beginnt",
-     "text": "In den USA beginnt die Reisewelle vor Thanksgiving. Der Feiertag fällt in diesem Jahr auf Donnerstag, den 26. November. Nach einer Prognose des Automobilclubs AAA werden zwischen dem 24. und dem 30. November rund 81,5 Millionen Menschen mindestens 80 Kilometer weit verreisen. Damit endet eine Serie von drei Rekordjahren: Es sind etwa 0,1 Prozent weniger Reisende als im Vorjahr.\n\nFast neun von zehn Reisenden sind mit dem Auto unterwegs, knapp sechs Millionen nehmen das Flugzeug. Ein Grund für den leichten Rückgang sind die Kosten: Inlandsflüge sind im Schnitt 17 Prozent teurer, und auch Benzin kostet deutlich mehr als vor einem Jahr.",
-     "vokabeln": [
-      {
-       "de": "die Reisewelle",
-       "im_text": "Reisewelle",
-       "erkl": "sehr viele Menschen reisen zur gleichen Zeit"
-      },
-      {
-       "de": "die Prognose",
-       "im_text": "Prognose",
-       "erkl": "eine Vorhersage für die Zukunft"
-      },
-      {
-       "de": "verreisen",
-       "im_text": "verreisen",
-       "erkl": "eine Reise machen, wegfahren"
-      },
-      {
-       "de": "der Rekord",
-       "im_text": "Rekordjahren",
-       "erkl": "das beste oder höchste Ergebnis bisher"
-      },
-      {
-       "de": "unterwegs sein",
-       "im_text": "unterwegs",
-       "erkl": "auf dem Weg, auf Reisen sein"
-      },
-      {
-       "de": "der Rückgang",
-       "im_text": "Rückgang",
-       "erkl": "wenn etwas weniger wird"
-      },
-      {
-       "de": "der Inlandsflug",
-       "im_text": "Inlandsflüge",
-       "erkl": "ein Flug innerhalb eines Landes"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie reisen die meisten Amerikaner?",
-       "optionen": [
-        "mit dem Zug",
-        "mit dem Auto",
-        "mit dem Flugzeug"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Dieses Jahr verreisen so viele Menschen wie nie zuvor.",
-       "richtig": false,
-       "erkl": "Es sind etwas weniger als im Vorjahr."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Inlandsflüge sind teurer geworden.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann ist Thanksgiving?",
-         "am 26. November"
-        ],
-        [
-         "Wer hat die Prognose gemacht?",
-         "der Automobilclub AAA"
-        ],
-        [
-         "Wie viele Menschen verreisen?",
-         "rund 81,5 Millionen"
-        ],
-        [
-         "Um wie viel Prozent sind Inlandsflüge teurer?",
-         "um 17 Prozent"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Wie reist du in Frankreich am liebsten: mit dem Zug, dem Auto oder dem Flugzeug?",
-      "Gibt es in Frankreich ähnliche Reisewellen? Wann?",
-      "Würdest du wegen hoher Preise auf eine Reise verzichten?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Futur mit werden",
-       "anweisung": "Ergänze die richtige Form von werden.",
-       "items": [
-        {
-         "text": "Morgen ___ viele Menschen losfahren.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "Die Straßen ___ sehr voll sein.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "___ du über Weihnachten verreisen?",
-         "loesung": [
-          "Wirst"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "wenn-Sätze",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Wenn",
-          "die",
-          "Flüge",
-          "teurer",
-          "sind,",
-          "viele",
-          "Leute",
-          "fahren",
-          "mit",
-          "dem",
-          "Auto."
-         ],
-         "fehler": 7,
-         "korrektur": "…, fahren viele Leute mit dem Auto.",
-         "erkl": "Nach dem wenn-Satz kommt sofort das Verb."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Bilde das Partizip.",
-       "items": [
-        {
-         "text": "Die Preise sind ___. (steigen)",
-         "loesung": [
-          "gestiegen"
-         ]
-        },
-        {
-         "text": "AAA hat eine Prognose ___. (veröffentlichen)",
-         "loesung": [
-          "veröffentlicht"
-         ]
-        },
-        {
-         "text": "Wir sind nach Lyon ___. (fahren)",
-         "loesung": [
-          "gefahren"
-         ]
-        }
-       ]
       }
      ]
     }
