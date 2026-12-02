@@ -4,6 +4,936 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-02",
+   "nachrichten": [
+    {
+     "kategorie": "Politik",
+     "titel": "Deutschland: Ein Deckel für die Spritpreise",
+     "text": "Autofahrer in Deutschland sollen ab Januar beim Tanken entlastet werden. Die Bundesregierung hat sich auf einen sogenannten Spritpreisdeckel geeinigt. Das bedeutet: Für Benzin und Diesel soll es einen Höchstpreis geben, den die Tankstellen nicht überschreiten dürfen. Das Kabinett soll den Plan heute beschließen.\n\nDer Deckel soll den Tankrabatt ersetzen, der Ende des Jahres ausläuft. In der Regierung war lange umstritten, wie stark er wirken soll. Finanzminister Lars Klingbeil (SPD) wollte die Fahrer stärker entlasten, Wirtschaftsministerin Katherina Reiche (CDU) war vorsichtiger, weil sie sich Sorgen um die Versorgung macht. Herausgekommen ist ein Kompromiss. An Autobahnen dürfen die Preise etwas höher sein. Fertig ist der Plan aber noch nicht: Auch Bundestag und Bundesrat müssen zustimmen.",
+     "vokabeln": [
+      {
+       "de": "entlasten",
+       "im_text": "entlastet",
+       "erkl": "jemandem eine Last abnehmen, hier: dafür sorgen, dass jemand weniger zahlen muss"
+      },
+      {
+       "de": "der Höchstpreis",
+       "im_text": "Höchstpreis",
+       "erkl": "der höchste Preis, der erlaubt ist"
+      },
+      {
+       "de": "überschreiten",
+       "im_text": "überschreiten",
+       "erkl": "über eine Grenze gehen"
+      },
+      {
+       "de": "ersetzen",
+       "im_text": "ersetzen",
+       "erkl": "an die Stelle von etwas anderem setzen"
+      },
+      {
+       "de": "auslaufen",
+       "im_text": "ausläuft",
+       "erkl": "zu Ende gehen, nicht mehr gelten (z. B. eine Regel)"
+      },
+      {
+       "de": "umstritten",
+       "im_text": "umstritten",
+       "erkl": "viele Leute haben dazu verschiedene Meinungen"
+      },
+      {
+       "de": "der Kompromiss",
+       "im_text": "Kompromiss",
+       "erkl": "eine Lösung, bei der beide Seiten etwas nachgeben"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was ist ein Spritpreisdeckel?",
+       "optionen": [
+        "ein neuer Deckel für den Tank",
+        "ein Höchstpreis für Benzin und Diesel",
+        "eine neue Steuer auf Benzin"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Tankrabatt läuft Ende des Jahres aus.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Spritpreisdeckel gilt schon heute.",
+       "richtig": false,
+       "erkl": "Das Kabinett soll ihn heute beschließen, gelten soll er ab Januar. Bundestag und Bundesrat müssen noch zustimmen."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Ab wann soll der Deckel gelten?",
+         "ab Januar"
+        ],
+        [
+         "Wo dürfen die Preise höher sein?",
+         "an Autobahnen"
+        ],
+        [
+         "Wer muss noch zustimmen?",
+         "Bundestag und Bundesrat"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum war die Wirtschaftsministerin vorsichtiger?",
+       "loesung": "Weil sie sich Sorgen um die Versorgung macht."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Partizip II",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Die Regierung hat sich ___.",
+         "optionen": [
+          "geeinigt",
+          "geeinigen",
+          "einigt"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Der Plan ist noch nicht ___.",
+         "optionen": [
+          "gebeschlossen",
+          "beschlossen",
+          "beschließt"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Fahrer sollen ___ werden.",
+         "optionen": [
+          "geentlastet",
+          "entlasten",
+          "entlastet"
+         ],
+         "richtig": 2
+        }
+       ],
+       "regel": "Verben mit be-, ent-, ver- haben kein ge-: beschlossen, entlastet. Sonst: ge-…-t (geeinigt)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "werden: Futur",
+       "anweisung": "Setze die richtige Form von werden ein.",
+       "items": [
+        {
+         "text": "Ab Januar ___ der Deckel gelten.",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Die Preise an der Autobahn ___ etwas höher sein.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "Ich ___ im Januar hoffentlich weniger für Benzin zahlen.",
+         "loesung": [
+          "werde"
+         ]
+        },
+        {
+         "text": "___ du dann öfter mit dem Auto fahren?",
+         "loesung": [
+          "Wirst"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (20.11.): werden + Infinitiv am Satzende: ich werde, du wirst, er/sie/es wird, wir/sie werden."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Finde die Paare.",
+       "paare": [
+        [
+         "teuer",
+         "billig"
+        ],
+        [
+         "höher",
+         "niedriger"
+        ],
+        [
+         "zustimmen",
+         "ablehnen"
+        ],
+        [
+         "stärker",
+         "schwächer"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Ist ein Höchstpreis für Benzin eine gute Idee? Warum (nicht)?",
+      "Wie wichtig ist das Auto in deinem Alltag?",
+      "Was sollte der Staat tun, wenn Energie sehr teuer ist?"
+     ]
+    },
+    {
+     "kategorie": "Wirtschaft",
+     "titel": "Lagarde soll an die Spitze des Weltwirtschaftsforums",
+     "text": "Christine Lagarde, die Präsidentin der Europäischen Zentralbank (EZB), hat offenbar schon einen neuen Job gefunden. Laut Berichten der Nachrichtenagenturen Bloomberg und Reuters soll sie Vorsitzende des Weltwirtschaftsforums (WEF) werden. Der Stiftungsrat des Forums könnte sie schon am Freitag wählen – also noch vor dem großen Treffen in Davos im Januar. Offiziell bestätigt ist das aber noch nicht.\n\nLagarde hatte im Oktober angekündigt, dass sie die EZB früher verlassen wird, nämlich am 7. Februar 2027. Ihr Nachfolger soll der Spanier Pablo Hernández de Cos werden. Lagarde ist eine erfahrene Managerin: Vor der EZB hat sie acht Jahre lang den Internationalen Währungsfonds geleitet. Im Stiftungsrat des WEF sitzt sie schon seit 2008. Sie soll die einzige Kandidatin sein.",
+     "vokabeln": [
+      {
+       "de": "offenbar",
+       "im_text": "offenbar",
+       "erkl": "es sieht so aus, aber man weiß es nicht ganz sicher"
+      },
+      {
+       "de": "die Vorsitzende",
+       "im_text": "Vorsitzende",
+       "erkl": "die Frau, die eine Gruppe oder Organisation leitet"
+      },
+      {
+       "de": "bestätigen",
+       "im_text": "bestätigt",
+       "erkl": "sagen, dass etwas wirklich stimmt"
+      },
+      {
+       "de": "ankündigen",
+       "im_text": "angekündigt",
+       "erkl": "vorher sagen, dass etwas passieren wird"
+      },
+      {
+       "de": "der Nachfolger",
+       "im_text": "Nachfolger",
+       "erkl": "die Person, die nach jemandem eine Aufgabe übernimmt"
+      },
+      {
+       "de": "erfahren",
+       "im_text": "erfahrene",
+       "erkl": "hat etwas schon oft gemacht und kann es deshalb gut"
+      },
+      {
+       "de": "leiten",
+       "im_text": "geleitet",
+       "erkl": "der Chef oder die Chefin von etwas sein"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wann könnte Lagarde gewählt werden?",
+       "optionen": [
+        "am Freitag",
+        "im Januar in Davos",
+        "am 7. Februar 2027"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Lagarde bleibt bis zum normalen Ende ihrer Amtszeit bei der EZB.",
+       "richtig": false,
+       "erkl": "Sie verlässt die EZB früher, am 7. Februar 2027."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Laut den Berichten gibt es keine andere Kandidatin und keinen anderen Kandidaten.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wer soll neuer Chef der EZB werden?",
+         "Pablo Hernández de Cos"
+        ],
+        [
+         "Seit wann sitzt Lagarde im Stiftungsrat?",
+         "seit 2008"
+        ],
+        [
+         "Wo findet das große Treffen im Januar statt?",
+         "in Davos"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Was hat Lagarde vor der EZB gemacht?",
+       "loesung": "Sie hat acht Jahre lang den Internationalen Währungsfonds geleitet."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Reflexive Verben",
+       "anweisung": "Setze das Reflexivpronomen ein.",
+       "items": [
+        {
+         "text": "Lagarde hat ___ für einen neuen Job entschieden.",
+         "loesung": [
+          "sich"
+         ]
+        },
+        {
+         "text": "Ich kann ___ Lagarde gut in Davos vorstellen.",
+         "loesung": [
+          "mir"
+         ]
+        },
+        {
+         "text": "Wir interessieren ___ für die Wahl am Freitag.",
+         "loesung": [
+          "uns"
+         ]
+        },
+        {
+         "text": "Freust du ___ auf deinen neuen Job?",
+         "loesung": [
+          "dich"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (20.11.): sich vorstellen (Ich stelle mir etwas vor = Dativ), sich entscheiden, sich interessieren für, sich freuen auf."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "wenn-Sätze",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Wenn der Stiftungsrat zustimmt, …",
+         "optionen": [
+          "Lagarde wird Vorsitzende.",
+          "wird Lagarde Vorsitzende."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Wenn ich viel Erfahrung habe, …",
+         "optionen": [
+          "finde ich leichter einen Job.",
+          "ich finde leichter einen Job."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Lagarde wird Vorsitzende, wenn sie …",
+         "optionen": [
+          "gewählt wird.",
+          "wird gewählt."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Im wenn-Satz steht das Verb am Ende. Steht der wenn-Satz vorne, beginnt der Hauptsatz mit dem Verb."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter rund um Ämter",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Vorsitzende",
+         "leitet eine Organisation"
+        ],
+        [
+         "der Nachfolger",
+         "übernimmt danach die Aufgabe"
+        ],
+        [
+         "die Kandidatin",
+         "möchte gewählt werden"
+        ],
+        [
+         "ankündigen",
+         "vorher sagen, was passieren wird"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Ist es in Ordnung, wenn Bankchefs oder Politiker direkt in einen neuen Spitzenjob wechseln?",
+      "Würdest du lieber in einer großen Organisation arbeiten oder in einer kleinen Firma?"
+     ]
+    },
+    {
+     "kategorie": "Politik",
+     "titel": "Frankreich: Sarkozy auch in zweiter Instanz verurteilt",
+     "text": "Der frühere französische Präsident Nicolas Sarkozy ist auch im Berufungsprozess verurteilt worden. Ein Pariser Berufungsgericht hat am Montag entschieden: fünf Jahre Haft wegen Bildung einer kriminellen Vereinigung. Es ging um den Vorwurf, dass Geld aus Libyen in seinen Wahlkampf 2007 fließen sollte. Damit bestätigt das Gericht die Strafe der ersten Instanz.\n\nIns Gefängnis muss Sarkozy vorerst aber nicht. Seine Anwälte gehen vor das höchste Gericht, den Kassationshof, und solange dieses Verfahren läuft, wird die Haftstrafe nicht vollstreckt. Sofort gilt dagegen eine andere Strafe: Sarkozy darf fünf Jahre lang nicht wählen. Von anderen Vorwürfen, etwa Bestechlichkeit und illegaler Wahlkampffinanzierung, hat ihn das Gericht freigesprochen. Auch sechs weitere Angeklagte wurden verurteilt.",
+     "vokabeln": [
+      {
+       "de": "der Berufungsprozess",
+       "im_text": "Berufungsprozess",
+       "erkl": "ein zweiter Prozess, wenn jemand mit dem ersten Urteil nicht einverstanden ist"
+      },
+      {
+       "de": "die Haft",
+       "im_text": "Haft",
+       "erkl": "die Zeit im Gefängnis"
+      },
+      {
+       "de": "der Vorwurf",
+       "im_text": "Vorwurf",
+       "erkl": "man sagt, dass jemand etwas Falsches gemacht hat"
+      },
+      {
+       "de": "vorerst",
+       "im_text": "vorerst",
+       "erkl": "zuerst einmal, für die nächste Zeit"
+      },
+      {
+       "de": "vollstrecken",
+       "im_text": "vollstreckt",
+       "erkl": "eine Strafe wirklich durchführen"
+      },
+      {
+       "de": "freisprechen",
+       "im_text": "freigesprochen",
+       "erkl": "ein Gericht sagt: nicht schuldig"
+      },
+      {
+       "de": "der/die Angeklagte",
+       "im_text": "Angeklagte",
+       "erkl": "eine Person, gegen die es einen Prozess gibt"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie lange soll Sarkozy in Haft?",
+       "optionen": [
+        "drei Jahre",
+        "fünf Jahre",
+        "sieben Jahre"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Sarkozy muss sofort ins Gefängnis.",
+       "richtig": false,
+       "erkl": "Er geht vor den Kassationshof. Solange das Verfahren läuft, wird die Haftstrafe nicht vollstreckt."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Sarkozy darf fünf Jahre lang nicht wählen.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wann hat das Gericht entschieden?",
+         "am Montag"
+        ],
+        [
+         "Wohin gehen Sarkozys Anwälte jetzt?",
+         "vor den Kassationshof"
+        ],
+        [
+         "Wie viele weitere Angeklagte wurden verurteilt?",
+         "sechs"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Um welchen Vorwurf ging es?",
+       "loesung": "Dass Geld aus Libyen in seinen Wahlkampf 2007 fließen sollte."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "werden: Futur",
+       "anweisung": "Setze die richtige Form von werden ein.",
+       "items": [
+        {
+         "text": "Sarkozys Anwälte ___ vor den Kassationshof gehen.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "Das höchste Gericht ___ später entscheiden.",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Ich glaube, wir ___ noch lange über diesen Fall sprechen.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "___ du die Nachrichten heute Abend schauen?",
+         "loesung": [
+          "Wirst"
+         ]
+        }
+       ],
+       "regel": "Futur: werden (konjugiert) + Infinitiv am Ende."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Partizip II",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Das Gericht hat Sarkozy ___.",
+         "optionen": [
+          "verurteilt",
+          "geurteilt",
+          "verurteilen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Von anderen Vorwürfen wurde er ___.",
+         "optionen": [
+          "freisprechen",
+          "freigesprochen",
+          "gefreisprochen"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Das Gericht hat die erste Strafe ___.",
+         "optionen": [
+          "gebestätigt",
+          "bestätigen",
+          "bestätigt"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "Viele haben das Urteil ___.",
+         "optionen": [
+          "kritisiert",
+          "gekritisiert",
+          "kritisieren"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Kein ge- bei be-, ver- … und bei Verben auf -ieren (bestätigt, verurteilt, kritisiert). Trennbare Verben: ge- in der Mitte (freigesprochen)."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter vor Gericht",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Urteil",
+         "die Entscheidung des Gerichts"
+        ],
+        [
+         "die Berufung",
+         "ein zweiter Prozess"
+        ],
+        [
+         "der Freispruch",
+         "nicht schuldig"
+        ],
+        [
+         "die Haft",
+         "die Zeit im Gefängnis"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Sollten frühere Präsidenten vor Gericht genauso behandelt werden wie alle anderen?",
+      "Warum dauern solche Prozesse wohl oft so viele Jahre?"
+     ]
+    },
+    {
+     "kategorie": "Kultur",
+     "titel": "100 Jahre nach Monets Tod: Paris feiert den Maler",
+     "text": "Am Samstag, dem 5. Dezember, ist es genau hundert Jahre her, dass Claude Monet gestorben ist. Der Maler der Seerosen ist 1926 in Giverny gestorben, wo er seinen berühmten Garten hatte. Paris erinnert in diesem Winter mit mehreren Ausstellungen an ihn.\n\nIm Musée de l'Orangerie läuft noch bis zum 25. Januar die Ausstellung „Monet, peindre le temps“. Dort sind etwa vierzig Bilder zu sehen, und es geht um Monets Verhältnis zur Zeit: Er hat dasselbe Motiv oft zu verschiedenen Tageszeiten gemalt. Mit einer Virtual-Reality-Brille können Besucher außerdem in seine Welt aus Wasser eintauchen. Danach reist die Ausstellung zur Tate Modern nach London. Auch das Musée d'Orsay hat ein Programm zum Jubiläum. Und 2027 gibt es gleich das nächste: Dann hängen die großen Seerosen-Bilder seit hundert Jahren in der Orangerie.",
+     "vokabeln": [
+      {
+       "de": "die Seerose",
+       "im_text": "Seerosen",
+       "erkl": "eine Blume, die auf dem Wasser schwimmt"
+      },
+      {
+       "de": "erinnern an",
+       "im_text": "erinnert",
+       "erkl": "dafür sorgen, dass man an jemanden denkt"
+      },
+      {
+       "de": "die Ausstellung",
+       "im_text": "Ausstellung",
+       "erkl": "Bilder oder Dinge, die ein Museum für eine bestimmte Zeit zeigt"
+      },
+      {
+       "de": "das Verhältnis",
+       "im_text": "Verhältnis",
+       "erkl": "die Beziehung zu etwas"
+      },
+      {
+       "de": "das Motiv",
+       "im_text": "Motiv",
+       "erkl": "das, was auf einem Bild zu sehen ist"
+      },
+      {
+       "de": "eintauchen",
+       "im_text": "eintauchen",
+       "erkl": "ganz in etwas hineingehen"
+      },
+      {
+       "de": "das Jubiläum",
+       "im_text": "Jubiläum",
+       "erkl": "ein besonderer Jahrestag, zum Beispiel nach 100 Jahren"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo hatte Monet seinen berühmten Garten?",
+       "optionen": [
+        "in Paris",
+        "in Giverny",
+        "in London"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Ausstellung in der Orangerie läuft bis Ende Februar.",
+       "richtig": false,
+       "erkl": "Sie läuft bis zum 25. Januar."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Nach Paris wird die Ausstellung in London gezeigt.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie viele Bilder sind ungefähr zu sehen?",
+         "etwa vierzig"
+        ],
+        [
+         "Wann ist Monet gestorben?",
+         "1926"
+        ],
+        [
+         "Welches Museum hat auch ein Programm?",
+         "das Musée d'Orsay"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Worum geht es in der Ausstellung?",
+       "loesung": "Um Monets Verhältnis zur Zeit."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Reflexive Verben",
+       "anweisung": "Setze das Reflexivpronomen ein.",
+       "items": [
+        {
+         "text": "Ich interessiere ___ sehr für Monet.",
+         "loesung": [
+          "mich"
+         ]
+        },
+        {
+         "text": "Kannst du ___ den Garten in Giverny vorstellen?",
+         "loesung": [
+          "dir"
+         ]
+        },
+        {
+         "text": "Die Besucher freuen ___ auf die Ausstellung.",
+         "loesung": [
+          "sich"
+         ]
+        },
+        {
+         "text": "Wir treffen ___ um zehn Uhr vor dem Museum.",
+         "loesung": [
+          "uns"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (20.11.): sich vorstellen + Akkusativobjekt → Dativ: Ich stelle mir den Garten vor. Sonst Akkusativ: mich, dich, sich, uns, euch, sich."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "wenn-Sätze",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Wenn ich in Paris bin, …",
+         "optionen": [
+          "gehe ich in die Orangerie.",
+          "ich gehe in die Orangerie."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Wenn es regnet, …",
+         "optionen": [
+          "wir bleiben im Museum.",
+          "bleiben wir im Museum."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ich kaufe eine Karte, wenn …",
+         "optionen": [
+          "die Ausstellung ist nicht zu voll.",
+          "die Ausstellung nicht zu voll ist."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Im wenn-Satz steht das Verb am Ende. Steht der wenn-Satz vorne, beginnt der Hauptsatz mit dem Verb."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Kunstwörter",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Gemälde",
+         "ein gemaltes Bild"
+        ],
+        [
+         "der Maler",
+         "eine Person, die Bilder malt"
+        ],
+        [
+         "die Ausstellung",
+         "Kunst, die ein Museum eine Zeit lang zeigt"
+        ],
+        [
+         "das Motiv",
+         "das, was man auf dem Bild sieht"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welches Bild oder welcher Maler gefällt dir besonders? Warum?",
+      "Sind Virtual-Reality-Brillen im Museum eine gute Idee oder lenken sie von der Kunst ab?",
+      "Warum erinnert man sich gerade an Todestagen an Künstler?"
+     ]
+    },
+    {
+     "kategorie": "Verkehr",
+     "titel": "USA: Ein Router legte den Flugverkehr lahm",
+     "text": "Mitte November ist der Flugverkehr in den USA für mehrere Stunden fast komplett stillgestanden. Die Flugsicherung musste die Abflüge stoppen, und bis zum Morgen des 16. November waren rund 18.000 Flüge betroffen. Jetzt weiß man mehr über die Ursache.\n\nDie Firma L3Harris, die für die Behörde FAA das Datennetz betreibt, erklärt: Zwei Arten von Routern haben nicht zusammengepasst und so viele Nachrichten geschickt, dass das Netz überlastet war. Der Chef der FAA, Bryan Bedford, hat am Dienstag vor dem Kongress von einer schlechten Installation gesprochen: Ein Techniker hat in Arkansas einen Router eingebaut. Der Hersteller sagt dagegen, dass sein Gerät richtig funktioniert hat. Die Untersuchung ist noch nicht abgeschlossen. Präsident Trump hatte schon kurz nach dem Ausfall die alte Technik der Flugsicherung verantwortlich gemacht.",
+     "vokabeln": [
+      {
+       "de": "der Flugverkehr",
+       "im_text": "Flugverkehr",
+       "erkl": "alle Flüge, die stattfinden"
+      },
+      {
+       "de": "stillstehen",
+       "im_text": "stillgestanden",
+       "erkl": "sich nicht mehr bewegen, nicht mehr funktionieren"
+      },
+      {
+       "de": "die Flugsicherung",
+       "im_text": "Flugsicherung",
+       "erkl": "die Stelle, die die Flugzeuge am Himmel lenkt"
+      },
+      {
+       "de": "die Ursache",
+       "im_text": "Ursache",
+       "erkl": "der Grund, warum etwas passiert"
+      },
+      {
+       "de": "überlastet",
+       "im_text": "überlastet",
+       "erkl": "es ist zu viel, das System schafft es nicht mehr"
+      },
+      {
+       "de": "der Hersteller",
+       "im_text": "Hersteller",
+       "erkl": "die Firma, die ein Produkt macht"
+      },
+      {
+       "de": "verantwortlich machen",
+       "im_text": "verantwortlich",
+       "erkl": "sagen, dass jemand oder etwas schuld ist"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele Flüge waren betroffen?",
+       "optionen": [
+        "rund 1.800",
+        "rund 18.000",
+        "rund 180.000"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Laut L3Harris haben zwei Arten von Routern nicht zusammengepasst.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Hersteller gibt zu, dass sein Gerät kaputt war.",
+       "richtig": false,
+       "erkl": "Der Hersteller sagt, dass sein Gerät richtig funktioniert hat."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wo wurde der Router eingebaut?",
+         "in Arkansas"
+        ],
+        [
+         "Wann hat Bedford vor dem Kongress gesprochen?",
+         "am Dienstag"
+        ],
+        [
+         "Wer betreibt das Datennetz?",
+         "die Firma L3Harris"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Was hat Trump als Grund genannt?",
+       "loesung": "Die alte Technik der Flugsicherung."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Partizip II",
+       "anweisung": "Setze das Partizip ein.",
+       "items": [
+        {
+         "text": "Die Flugsicherung hat die Abflüge ___. (stoppen)",
+         "loesung": [
+          "gestoppt"
+         ]
+        },
+        {
+         "text": "Ein Techniker hat den Router ___. (einbauen)",
+         "loesung": [
+          "eingebaut"
+         ]
+        },
+        {
+         "text": "Die Firma hat den Fehler ___. (erklären)",
+         "loesung": [
+          "erklärt"
+         ]
+        },
+        {
+         "text": "Viele Reisende sind am Flughafen ___. (bleiben)",
+         "loesung": [
+          "geblieben"
+         ]
+        }
+       ],
+       "regel": "regelmäßig: ge-…-t (gestoppt). trennbar: ein-ge-baut. ohne ge- bei er-, be-, ver- (erklärt). unregelmäßig: geblieben."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "wenn-Sätze",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Wenn mein Flug ausfällt, …",
+         "optionen": [
+          "ich nehme den Zug.",
+          "nehme ich den Zug."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Wenn …, bleiben viele Flugzeuge am Boden.",
+         "optionen": [
+          "das Netz ausfällt",
+          "fällt das Netz aus"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Was machst du, wenn …",
+         "optionen": [
+          "hat dein Flug Verspätung?",
+          "dein Flug Verspätung hat?"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Im wenn-Satz steht das Verb am Ende. Steht der wenn-Satz vorne, beginnt der Hauptsatz mit dem Verb."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "werden: Futur",
+       "anweisung": "Setze die richtige Form von werden ein.",
+       "items": [
+        {
+         "text": "Die Untersuchung ___ noch einige Wochen dauern.",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Die Behörden ___ die alte Technik wohl ersetzen müssen.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "Ich ___ im Sommer nach New York fliegen.",
+         "loesung": [
+          "werde"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (20.11.): werden + Infinitiv am Satzende = Zukunft oder Vermutung."
+      }
+     ],
+     "diskussion": [
+      "Wie reagierst du, wenn dein Flug oder Zug ausfällt?",
+      "Sind wir zu abhängig von Technik? Was könnte man dagegen tun?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-01",
    "nachrichten": [
     {
@@ -3834,1075 +4764,6 @@ window.NACHRICHTEN = {
          "aufnehmen"
         ]
        ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-25",
-   "nachrichten": [
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Shenzhou-24: Erster ausländischer Gast auf Chinas Raumstation",
-     "text": "Am Mittwoch ist vom Raumfahrtzentrum Jiuquan in der Wüste Gobi eine chinesische Rakete vom Typ „Langer Marsch 2F“ gestartet. Ihr Ziel: die chinesische Raumstation Tiangong. An Bord der Kapsel Shenzhou-24 sind drei Raumfahrer, darunter ein Pilot aus Pakistan.\n\nEr ist der erste Ausländer, der die Station betritt. Bisher haben dort nur chinesische Astronauten gearbeitet. Der Pakistaner soll nur einige Tage bleiben und als Fachmann wissenschaftliche Experimente betreuen. Danach kehrt er mit der älteren Kapsel Shenzhou-23 zur Erde zurück.\n\nChina und Pakistan arbeiten in der Raumfahrt seit den 1990er-Jahren zusammen. Die chinesische Station könnte in Zukunft noch wichtiger werden: Die Internationale Raumstation ISS soll um 2030 außer Betrieb gehen.",
-     "vokabeln": [
-      {
-       "de": "das Ziel",
-       "im_text": "Ziel",
-       "erkl": "der Ort, wohin man will"
-      },
-      {
-       "de": "die Kapsel",
-       "im_text": "Kapsel",
-       "erkl": "der kleine Teil der Rakete, in dem die Menschen sitzen"
-      },
-      {
-       "de": "darunter",
-       "im_text": "darunter",
-       "erkl": "unter ihnen; dazu gehört auch"
-      },
-      {
-       "de": "betreten",
-       "im_text": "betritt",
-       "erkl": "in einen Raum hineingehen"
-      },
-      {
-       "de": "der Fachmann",
-       "im_text": "Fachmann",
-       "erkl": "eine Person, die etwas sehr gut kann; ein Experte"
-      },
-      {
-       "de": "zurückkehren",
-       "im_text": "kehrt",
-       "erkl": "wieder an den Ort kommen, wo man vorher war"
-      },
-      {
-       "de": "außer Betrieb gehen",
-       "im_text": "Betrieb",
-       "erkl": "nicht mehr arbeiten, abgeschaltet werden"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Woher ist die Rakete gestartet?",
-       "optionen": [
-        "aus Peking",
-        "aus der Wüste Gobi",
-        "aus Pakistan"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Vor ihm haben schon viele Ausländer auf Tiangong gearbeitet.",
-       "richtig": false,
-       "erkl": "Bisher haben dort nur chinesische Astronauten gearbeitet."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Pilot kehrt mit Shenzhou-23 zur Erde zurück.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie heißt die Kapsel?",
-         "Shenzhou-24"
-        ],
-        [
-         "Wie lange bleibt der Pilot?",
-         "einige Tage"
-        ],
-        [
-         "Seit wann arbeiten China und Pakistan zusammen?",
-         "seit den 1990er-Jahren"
-        ],
-        [
-         "Wann soll die ISS außer Betrieb gehen?",
-         "um 2030"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum könnte Tiangong in Zukunft wichtiger werden?",
-       "loesung": "Weil die ISS um 2030 außer Betrieb gehen soll."
-      }
-     ],
-     "diskussion": [
-      "Sollte die Raumfahrt eher national oder international organisiert sein?",
-      "Wofür sollte man im All forschen – und wofür nicht?",
-      "Würdest du für ein paar Tage auf eine Raumstation fliegen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Futur mit werden",
-       "anweisung": "Ergänze die richtige Form von werden.",
-       "items": [
-        {
-         "text": "Der Pilot ___ einige Tage bleiben.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Die ISS ___ um 2030 außer Betrieb gehen.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Ich ___ nie ins All fliegen.",
-         "loesung": [
-          "werde"
-         ]
-        },
-        {
-         "text": "___ ihr die Mission verfolgen?",
-         "loesung": [
-          "Werdet"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (20.11.): werden + Infinitiv (Futur): ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "sich vorstellen & Co.",
-       "anweisung": "Wähle das richtige Pronomen.",
-       "items": [
-        {
-         "text": "Kannst du ___ ein Leben im All vorstellen?",
-         "optionen": [
-          "dich",
-          "dir",
-          "du"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ich kann ___ das gut vorstellen.",
-         "optionen": [
-          "mich",
-          "mir"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Er freut ___ auf die Experimente.",
-         "optionen": [
-          "sich",
-          "ihm"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (20.11.): sich etwas vorstellen → Ich stelle mir das vor. Reflexivpronomen: mich/mir, dich/dir, sich."
-      },
-      {
-       "typ": "fehler",
-       "titel": "wenn-Sätze",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Wenn",
-          "die",
-          "ISS",
-          "geht",
-          "außer",
-          "Betrieb,",
-          "wird",
-          "Tiangong",
-          "wichtiger."
-         ],
-         "fehler": 3,
-         "korrektur": "Wenn die ISS außer Betrieb geht, …",
-         "erkl": "Im wenn-Satz steht das konjugierte Verb am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Ergänze das Partizip.",
-       "items": [
-        {
-         "text": "starten → Die Rakete ist ___.",
-         "loesung": [
-          "gestartet"
-         ]
-        },
-        {
-         "text": "betreten → Er hat die Station ___.",
-         "loesung": [
-          "betreten"
-         ]
-        },
-        {
-         "text": "zurückkehren → Er ist zur Erde ___.",
-         "loesung": [
-          "zurückgekehrt"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "USA bereiten neue Zölle gegen 16 Handelspartner vor",
-     "text": "Die US-Regierung bereitet offenbar neue Zölle gegen 16 Handelspartner vor, darunter die Europäische Union, China, Japan, Indien, Mexiko und die Schweiz. Das berichten die Nachrichtenagentur AP und das „Handelsblatt“ unter Berufung auf Insider.\n\nDer Vorwurf aus Washington: Diese Länder unterstützen ihre Industrie mit staatlichem Geld und produzieren dadurch mehr, als der Markt braucht. Als größten Verursacher solcher Überkapazitäten sieht die US-Regierung China.\n\nWie hoch die neuen Zölle sein sollen, ist noch offen. Mit ihnen will die Regierung frühere Zölle ersetzen, die der Oberste Gerichtshof der USA gekippt hat. Das Büro des US-Handelsbeauftragten und das Weiße Haus haben sich zunächst nicht dazu geäußert.",
-     "vokabeln": [
-      {
-       "de": "vorbereiten",
-       "im_text": "bereitet",
-       "erkl": "etwas planen und fertig machen"
-      },
-      {
-       "de": "unter Berufung auf",
-       "im_text": "Berufung",
-       "erkl": "man nennt die Quelle: Diese Personen haben es gesagt"
-      },
-      {
-       "de": "der Vorwurf",
-       "im_text": "Vorwurf",
-       "erkl": "man sagt, dass jemand etwas falsch macht"
-      },
-      {
-       "de": "die Überkapazität",
-       "im_text": "Überkapazitäten",
-       "erkl": "man kann viel mehr produzieren, als man verkaufen kann"
-      },
-      {
-       "de": "der Verursacher",
-       "im_text": "Verursacher",
-       "erkl": "wer etwas (meist Negatives) auslöst"
-      },
-      {
-       "de": "kippen",
-       "im_text": "gekippt",
-       "erkl": "hier: eine Regel für ungültig erklären"
-      },
-      {
-       "de": "sich äußern",
-       "im_text": "geäußert",
-       "erkl": "etwas dazu sagen, seine Meinung sagen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wen sieht die US-Regierung als größten Verursacher?",
-       "optionen": [
-        "Mexiko",
-        "China",
-        "die Schweiz"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Höhe der Zölle steht schon fest.",
-       "richtig": false,
-       "erkl": "Sie ist noch offen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Oberste Gerichtshof hat frühere Zölle gekippt.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer berichtet darüber?",
-         "AP und das „Handelsblatt“"
-        ],
-        [
-         "Wie viele Handelspartner sind betroffen?",
-         "16"
-        ],
-        [
-         "Was soll mit den alten Zöllen passieren?",
-         "Sie sollen ersetzt werden."
-        ],
-        [
-         "Wer hat sich zunächst nicht geäußert?",
-         "das Weiße Haus"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Was werfen die USA den Ländern vor?",
-       "loesung": "Dass sie ihre Industrie mit staatlichem Geld unterstützen und zu viel produzieren."
-      }
-     ],
-     "diskussion": [
-      "Helfen Zölle der eigenen Wirtschaft – oder schaden sie am Ende allen?",
-      "Sollte die EU mit Gegenzöllen reagieren?",
-      "Achtest du beim Einkaufen darauf, woher ein Produkt kommt?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Futur mit werden",
-       "anweisung": "Ergänze die richtige Form von werden.",
-       "items": [
-        {
-         "text": "Die Zölle ___ vielleicht hoch sein.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "Die EU ___ sicher reagieren.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Ich ___ weniger amerikanische Produkte kaufen.",
-         "loesung": [
-          "werde"
-         ]
-        },
-        {
-         "text": "___ du darauf achten?",
-         "loesung": [
-          "Wirst"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (20.11.): werden + Infinitiv (Futur): ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "wenn-Sätze",
-       "anweisung": "Welcher Satz ist richtig?",
-       "items": [
-        {
-         "text": "Wenn die Zölle steigen, …",
-         "optionen": [
-          "… werden viele Produkte teurer.",
-          "… viele Produkte werden teurer."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wenn die EU reagiert, …",
-         "optionen": [
-          "… es gibt einen Handelsstreit.",
-          "… gibt es einen Handelsstreit."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Nach dem wenn-Satz kommt sofort das Verb."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Ergänze das Partizip.",
-       "items": [
-        {
-         "text": "berichten → AP hat darüber ___.",
-         "loesung": [
-          "berichtet"
-         ]
-        },
-        {
-         "text": "kippen → Das Gericht hat die Zölle ___.",
-         "loesung": [
-          "gekippt"
-         ]
-        },
-        {
-         "text": "verkaufen → Die Firma hat weniger ___.",
-         "loesung": [
-          "verkauft"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (20.11.): verkaufen → verkauft (kein ge- bei ver-)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Reflexive Verben",
-       "anweisung": "Wähle das richtige Pronomen.",
-       "items": [
-        {
-         "text": "Das Weiße Haus hat ___ nicht geäußert.",
-         "optionen": [
-          "sich",
-          "ihm"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Kannst du ___ einen Handelskrieg vorstellen?",
-         "optionen": [
-          "dich",
-          "dir"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ich frage ___, was das für Europa bedeutet.",
-         "optionen": [
-          "mich",
-          "mir"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (20.11.): sich etwas vorstellen → Ich stelle mir das vor. Reflexivpronomen: mich/mir, dich/dir, sich."
-      }
-     ]
-    },
-    {
-     "kategorie": "Kultur",
-     "titel": "Buch Wien: Österreichs größtes Literaturtreffen beginnt",
-     "text": "Am Mittwochabend wird in Wien die Buch Wien eröffnet, Österreichs größtes Literaturtreffen. Nach der offiziellen Eröffnung durch Kulturminister Andreas Babler hält der Publizist Michel Friedman die Festrede. Von Donnerstag bis Sonntag erwarten die Besucherinnen und Besucher dann Lesungen, Diskussionen und viele Verlage.\n\nZu den prominentesten Gästen gehört der ungarische Schriftsteller László Krasznahorkai, der den Literaturnobelpreis erhalten hat. Ein Schwerpunkt der Messe ist die Ukraine. Außerdem wird ein neuer Literaturpreis vergeben, der an Ingeborg Bachmann erinnert: Die Kärntner Autorin wurde vor 100 Jahren geboren.\n\nEine Neuerung gibt es auch für die Zukunft: 2027 hat die Messe zum ersten Mal ein Schwerpunktland. Den Anfang macht Tschechien.",
-     "vokabeln": [
-      {
-       "de": "eröffnen",
-       "im_text": "eröffnet",
-       "erkl": "offiziell beginnen lassen"
-      },
-      {
-       "de": "der Publizist",
-       "im_text": "Publizist",
-       "erkl": "eine Person, die in Medien über Politik und Gesellschaft schreibt und spricht"
-      },
-      {
-       "de": "die Festrede",
-       "im_text": "Festrede",
-       "erkl": "eine feierliche Rede bei einem besonderen Anlass"
-      },
-      {
-       "de": "der Verlag",
-       "im_text": "Verlage",
-       "erkl": "eine Firma, die Bücher macht und verkauft"
-      },
-      {
-       "de": "prominent",
-       "im_text": "prominentesten",
-       "erkl": "sehr bekannt"
-      },
-      {
-       "de": "vergeben",
-       "im_text": "vergeben",
-       "erkl": "einen Preis jemandem geben"
-      },
-      {
-       "de": "die Neuerung",
-       "im_text": "Neuerung",
-       "erkl": "etwas Neues, eine Änderung"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer hält die Festrede?",
-       "optionen": [
-        "Andreas Babler",
-        "Michel Friedman",
-        "László Krasznahorkai"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Ingeborg Bachmann wurde vor 100 Jahren geboren.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Tschechien ist schon heuer Schwerpunktland.",
-       "richtig": false,
-       "erkl": "Erst 2027."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Woher kommt Krasznahorkai?",
-         "aus Ungarn"
-        ],
-        [
-         "Was ist ein Schwerpunkt der Messe?",
-         "die Ukraine"
-        ],
-        [
-         "Wann können Besucher die Messe besuchen?",
-         "von Donnerstag bis Sonntag"
-        ],
-        [
-         "Wer eröffnet die Messe offiziell?",
-         "Kulturminister Andreas Babler"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welches Buch hat dich zuletzt beeindruckt?",
-      "Haben Buchmessen in Zeiten von Online-Shops noch einen Sinn?",
-      "Sollten Kulturveranstaltungen auch politische Themen haben?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Futur mit werden",
-       "anweisung": "Ergänze die richtige Form von werden.",
-       "items": [
-        {
-         "text": "Viele Menschen ___ die Messe besuchen.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "Tschechien ___ 2027 Schwerpunktland sein.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Ich ___ ein Buch kaufen.",
-         "loesung": [
-          "werde"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (20.11.): werden + Infinitiv (Futur): ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden."
-      },
-      {
-       "typ": "fehler",
-       "titel": "wenn-Sätze",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Wenn",
-          "ich",
-          "habe",
-          "Zeit,",
-          "gehe",
-          "ich",
-          "zur",
-          "Buch",
-          "Wien."
-         ],
-         "fehler": 2,
-         "korrektur": "Wenn ich Zeit habe, gehe ich zur Buch Wien.",
-         "erkl": "Im wenn-Satz steht das konjugierte Verb am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Reflexive Verben",
-       "anweisung": "Wähle das richtige Pronomen.",
-       "items": [
-        {
-         "text": "Ich interessiere ___ für Literatur.",
-         "optionen": [
-          "mich",
-          "mir"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Kannst du ___ eine Welt ohne Bücher vorstellen?",
-         "optionen": [
-          "dich",
-          "dir"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Besucher freuen ___ auf die Lesungen.",
-         "optionen": [
-          "sich",
-          "ihnen"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (20.11.): sich etwas vorstellen → Ich stelle mir das vor. Reflexivpronomen: mich/mir, dich/dir, sich."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Ergänze das Partizip.",
-       "items": [
-        {
-         "text": "eröffnen → Die Messe wird ___.",
-         "loesung": [
-          "eröffnet"
-         ]
-        },
-        {
-         "text": "erhalten → Er hat den Nobelpreis ___.",
-         "loesung": [
-          "erhalten"
-         ]
-        },
-        {
-         "text": "vergeben → Ein neuer Preis wird ___.",
-         "loesung": [
-          "vergeben"
-         ]
-        }
-       ],
-       "regel": "Verben mit er-, ver- haben kein ge- im Partizip II."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wetter",
-     "titel": "Früher Wintereinbruch: Schnee bis ins Flachland",
-     "text": "Österreich steht vor einem frühen Wintereinbruch. Laut dem Wetterdienst GeoSphere Austria regnet oder schneit es am Mittwoch zunächst südlich des Alpenhauptkamms. Am Donnerstag soll es dann bis in tiefe Lagen schneien. Ein großer Teil des Landes bekommt laut ORF zumindest eine dünne Schneedecke, im Süden und Osten sind bis zu 15 Zentimeter möglich.\n\nEs gibt aber Ausnahmen: In manchen Alpentälern, etwa im Ennstal und in Teilen Kärntens, dürfte es eher regnen. Auch im Westen bleibt es in tiefen Lagen teilweise grün, zum Beispiel in Bregenz.\n\nFür Wien wäre eine Schneedecke Ende November ungewöhnlich früh – im langjährigen Durchschnitt kommt sie erst Anfang Dezember. Die Meteorologen betonen aber, dass die Prognose noch unsicher ist.",
-     "vokabeln": [
-      {
-       "de": "der Wintereinbruch",
-       "im_text": "Wintereinbruch",
-       "erkl": "der Winter kommt plötzlich, mit Kälte und Schnee"
-      },
-      {
-       "de": "zunächst",
-       "im_text": "zunächst",
-       "erkl": "am Anfang, zuerst"
-      },
-      {
-       "de": "der Alpenhauptkamm",
-       "im_text": "Alpenhauptkamms",
-       "erkl": "die Linie der höchsten Berge in der Mitte der Alpen"
-      },
-      {
-       "de": "die Schneedecke",
-       "im_text": "Schneedecke",
-       "erkl": "eine Schicht Schnee, die auf dem Boden liegt"
-      },
-      {
-       "de": "die Ausnahme",
-       "im_text": "Ausnahmen",
-       "erkl": "etwas, das nicht der Regel entspricht"
-      },
-      {
-       "de": "der Durchschnitt",
-       "im_text": "Durchschnitt",
-       "erkl": "der normale Wert, wenn man viele Jahre vergleicht"
-      },
-      {
-       "de": "betonen",
-       "im_text": "betonen",
-       "erkl": "etwas besonders deutlich sagen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo dürfte es eher regnen?",
-       "optionen": [
-        "in Wien",
-        "im Ennstal und in Teilen Kärntens",
-        "im ganzen Osten"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "In Wien gibt es die erste Schneedecke im Durchschnitt Anfang Dezember.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Prognose ist schon ganz sicher.",
-       "richtig": false,
-       "erkl": "Die Meteorologen sagen, sie ist noch unsicher."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann soll es bis in tiefe Lagen schneien?",
-         "am Donnerstag"
-        ],
-        [
-         "Wie viel Schnee ist im Süden und Osten möglich?",
-         "bis zu 15 Zentimeter"
-        ],
-        [
-         "Welcher Wetterdienst wird genannt?",
-         "GeoSphere Austria"
-        ],
-        [
-         "Wo bleibt es teilweise grün?",
-         "in Bregenz"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist der Schnee für Wien ungewöhnlich?",
-       "loesung": "Weil die erste Schneedecke dort im Durchschnitt erst Anfang Dezember kommt."
-      }
-     ],
-     "diskussion": [
-      "Wie verändert Schnee den Alltag in einer großen Stadt?",
-      "Bist du eher Winter- oder Sommermensch?",
-      "Wie sollten Städte sich auf Schnee und Glätte vorbereiten?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Futur mit werden",
-       "anweisung": "Ergänze die richtige Form von werden.",
-       "items": [
-        {
-         "text": "Am Donnerstag ___ es in Wien schneien.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Die Straßen ___ glatt sein.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "Ich ___ eine warme Jacke anziehen.",
-         "loesung": [
-          "werde"
-         ]
-        },
-        {
-         "text": "___ ihr Ski fahren?",
-         "loesung": [
-          "Werdet"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (20.11.): werden + Infinitiv (Futur): ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden."
-      },
-      {
-       "typ": "fehler",
-       "titel": "wenn-Sätze",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Wenn",
-          "es",
-          "schneit",
-          "viel,",
-          "fahren",
-          "die",
-          "Züge",
-          "langsamer."
-         ],
-         "fehler": 2,
-         "korrektur": "Wenn es viel schneit, …",
-         "erkl": "Im wenn-Satz steht das konjugierte Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Wenn",
-          "es",
-          "viel",
-          "schneit,",
-          "die",
-          "Züge",
-          "fahren",
-          "langsamer."
-         ],
-         "fehler": 6,
-         "korrektur": "…, fahren die Züge langsamer.",
-         "erkl": "Nach dem wenn-Satz kommt sofort das Verb."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Ergänze das Partizip.",
-       "items": [
-        {
-         "text": "schneien → Es hat ___.",
-         "loesung": [
-          "geschneit"
-         ]
-        },
-        {
-         "text": "regnen → Es hat stark ___.",
-         "loesung": [
-          "geregnet"
-         ]
-        },
-        {
-         "text": "fallen → Viel Schnee ist ___.",
-         "loesung": [
-          "gefallen"
-         ]
-        },
-        {
-         "text": "bleiben → Der Schnee ist liegen ___.",
-         "loesung": [
-          "geblieben"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (20.11.): Es schüttet = es regnet sehr stark."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Reflexive Verben",
-       "anweisung": "Wähle das richtige Pronomen.",
-       "items": [
-        {
-         "text": "Ich kann ___ Wien im Schnee gut vorstellen.",
-         "optionen": [
-          "mich",
-          "mir"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Zieh ___ warm an!",
-         "optionen": [
-          "dich",
-          "dir"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Autofahrer müssen ___ gut vorbereiten.",
-         "optionen": [
-          "sich",
-          "ihnen"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (20.11.): sich etwas vorstellen → Ich stelle mir das vor. Reflexivpronomen: mich/mir, dich/dir, sich."
-      }
-     ]
-    },
-    {
-     "kategorie": "Kurioses",
-     "titel": "Thanksgiving: Trump begnadigt Freedom und Feathers",
-     "text": "Kurz vor Thanksgiving hat US-Präsident Donald Trump am Dienstag im Weißen Haus zwei Truthähne „begnadigt“. Die Tiere heißen Freedom und Feathers – die Namen hatte die Bevölkerung vorher in einer Online-Abstimmung ausgewählt. Aufgezogen wurden beide in West Virginia.\n\nDie Zeremonie ist eine humorvolle Tradition: Während am Donnerstag in vielen amerikanischen Familien ein Truthahn auf dem Tisch steht, dürfen diese zwei Vögel weiterleben. Sie ziehen an die Texas A&M University, wo sie in der Abteilung für Geflügelwissenschaft versorgt werden.\n\nAls jährliche Tradition findet die Begnadigung erst seit 1989 statt, damals unter Präsident George H. W. Bush. Laut Weißem Haus war es aber bereits die 79. Begnadigung dieser Art.",
-     "vokabeln": [
-      {
-       "de": "begnadigen",
-       "im_text": "begnadigt",
-       "erkl": "jemandem eine Strafe erlassen"
-      },
-      {
-       "de": "die Abstimmung",
-       "im_text": "Abstimmung",
-       "erkl": "alle sagen, was sie wollen; die Mehrheit gewinnt"
-      },
-      {
-       "de": "aufziehen",
-       "im_text": "Aufgezogen",
-       "erkl": "ein junges Tier groß werden lassen"
-      },
-      {
-       "de": "humorvoll",
-       "im_text": "humorvolle",
-       "erkl": "lustig, mit Humor"
-      },
-      {
-       "de": "die Geflügelwissenschaft",
-       "im_text": "Geflügelwissenschaft",
-       "erkl": "die Wissenschaft über Vögel wie Hühner und Truthähne"
-      },
-      {
-       "de": "versorgen",
-       "im_text": "versorgt",
-       "erkl": "sich um jemanden kümmern und ihm geben, was er braucht"
-      },
-      {
-       "de": "stattfinden",
-       "im_text": "statt",
-       "erkl": "passieren, organisiert werden"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer hat die Namen ausgewählt?",
-       "optionen": [
-        "Trump",
-        "die Bevölkerung",
-        "die Universität"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Begnadigung findet seit 1989 jedes Jahr statt.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Freedom und Feathers werden am Donnerstag gegessen.",
-       "richtig": false,
-       "erkl": "Sie dürfen weiterleben."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo wurden die Tiere aufgezogen?",
-         "in West Virginia"
-        ],
-        [
-         "Wohin ziehen sie?",
-         "an die Texas A&M University"
-        ],
-        [
-         "Wann ist Thanksgiving?",
-         "am Donnerstag"
-        ],
-        [
-         "Die wievielte Begnadigung war es?",
-         "die 79."
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welche Feiertagstraditionen in deinem Land findest du seltsam oder lustig?",
-      "Sollte ein Präsident Zeit für solche Zeremonien haben?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Futur mit werden",
-       "anweisung": "Ergänze die richtige Form von werden.",
-       "items": [
-        {
-         "text": "Die Vögel ___ in Texas leben.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "Am Donnerstag ___ viele Familien Truthahn essen.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "Ich ___ dieses Jahr kein Thanksgiving feiern.",
-         "loesung": [
-          "werde"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (20.11.): werden + Infinitiv (Futur): ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Ergänze das Partizip.",
-       "items": [
-        {
-         "text": "begnadigen → Trump hat die Tiere ___.",
-         "loesung": [
-          "begnadigt"
-         ]
-        },
-        {
-         "text": "auswählen → Die Bevölkerung hatte die Namen ___.",
-         "loesung": [
-          "ausgewählt"
-         ]
-        },
-        {
-         "text": "versorgen → Die Tiere werden gut ___.",
-         "loesung": [
-          "versorgt"
-         ]
-        },
-        {
-         "text": "stattfinden → Die Zeremonie hat ___.",
-         "loesung": [
-          "stattgefunden"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "wenn-Sätze",
-       "anweisung": "Welcher Satz ist richtig?",
-       "items": [
-        {
-         "text": "Wenn Thanksgiving ist, …",
-         "optionen": [
-          "… isst man Truthahn.",
-          "… man isst Truthahn."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wenn die Zeremonie vorbei ist, …",
-         "optionen": [
-          "… die Tiere fahren nach Texas.",
-          "… fahren die Tiere nach Texas."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Nach dem wenn-Satz kommt sofort das Verb."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Reflexive Verben",
-       "anweisung": "Wähle das richtige Pronomen.",
-       "items": [
-        {
-         "text": "Die Tiere können ___ jetzt ausruhen.",
-         "optionen": [
-          "sich",
-          "ihnen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Stell ___ vor: ein Truthahn im Weißen Haus!",
-         "optionen": [
-          "dich",
-          "dir"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ich freue ___ auf die Feiertage.",
-         "optionen": [
-          "mich",
-          "mir"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (20.11.): sich etwas vorstellen → Ich stelle mir das vor. Reflexivpronomen: mich/mir, dich/dir, sich."
       }
      ]
     }

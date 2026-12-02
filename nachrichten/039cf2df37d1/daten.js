@@ -4,6 +4,1016 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-02",
+   "nachrichten": [
+    {
+     "kategorie": "Politik",
+     "titel": "Deutschland: Ein Deckel für die Spritpreise",
+     "text": "Autofahrer in Deutschland sollen ab Januar beim Tanken entlastet werden. Die Bundesregierung hat sich auf einen sogenannten Spritpreisdeckel geeinigt. Das bedeutet: Für Benzin und Diesel soll es einen Höchstpreis geben, den die Tankstellen nicht überschreiten dürfen. Das Kabinett soll den Plan heute beschließen.\n\nDer Deckel soll den Tankrabatt ersetzen, der Ende des Jahres ausläuft. In der Regierung war lange umstritten, wie stark er wirken soll. Finanzminister Lars Klingbeil (SPD) wollte die Fahrer stärker entlasten, Wirtschaftsministerin Katherina Reiche (CDU) war vorsichtiger, weil sie sich Sorgen um die Versorgung macht. Herausgekommen ist ein Kompromiss. An Autobahnen dürfen die Preise etwas höher sein. Fertig ist der Plan aber noch nicht: Auch Bundestag und Bundesrat müssen zustimmen.",
+     "vokabeln": [
+      {
+       "de": "entlasten",
+       "im_text": "entlastet",
+       "erkl": "jemandem eine Last abnehmen, hier: dafür sorgen, dass jemand weniger zahlen muss"
+      },
+      {
+       "de": "der Höchstpreis",
+       "im_text": "Höchstpreis",
+       "erkl": "der höchste Preis, der erlaubt ist"
+      },
+      {
+       "de": "überschreiten",
+       "im_text": "überschreiten",
+       "erkl": "über eine Grenze gehen"
+      },
+      {
+       "de": "ersetzen",
+       "im_text": "ersetzen",
+       "erkl": "an die Stelle von etwas anderem setzen"
+      },
+      {
+       "de": "auslaufen",
+       "im_text": "ausläuft",
+       "erkl": "zu Ende gehen, nicht mehr gelten (z. B. eine Regel)"
+      },
+      {
+       "de": "umstritten",
+       "im_text": "umstritten",
+       "erkl": "viele Leute haben dazu verschiedene Meinungen"
+      },
+      {
+       "de": "der Kompromiss",
+       "im_text": "Kompromiss",
+       "erkl": "eine Lösung, bei der beide Seiten etwas nachgeben"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was ist ein Spritpreisdeckel?",
+       "optionen": [
+        "ein neuer Deckel für den Tank",
+        "ein Höchstpreis für Benzin und Diesel",
+        "eine neue Steuer auf Benzin"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Tankrabatt läuft Ende des Jahres aus.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Spritpreisdeckel gilt schon heute.",
+       "richtig": false,
+       "erkl": "Das Kabinett soll ihn heute beschließen, gelten soll er ab Januar. Bundestag und Bundesrat müssen noch zustimmen."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Ab wann soll der Deckel gelten?",
+         "ab Januar"
+        ],
+        [
+         "Wo dürfen die Preise höher sein?",
+         "an Autobahnen"
+        ],
+        [
+         "Wer muss noch zustimmen?",
+         "Bundestag und Bundesrat"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum war die Wirtschaftsministerin vorsichtiger?",
+       "loesung": "Weil sie sich Sorgen um die Versorgung macht."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Präpositionen und Fälle",
+       "anweisung": "Wähle den richtigen Artikel.",
+       "items": [
+        {
+         "text": "Seit ___ Sommer sind die Preise hoch.",
+         "optionen": [
+          "den",
+          "dem",
+          "der"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Viele fahren mit ___ Auto zur Arbeit.",
+         "optionen": [
+          "dem",
+          "das",
+          "den"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Für ___ Autofahrerin ist der Deckel eine Entlastung.",
+         "optionen": [
+          "den",
+          "der",
+          "die"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "An ___ Autobahn ist Benzin teurer.",
+         "optionen": [
+          "der",
+          "die",
+          "den"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "seit, mit, an (wo?) + Dativ. für + Akkusativ (die Autofahrerin)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -ung",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "entlasten → die ___",
+         "loesung": [
+          "Entlastung"
+         ]
+        },
+        {
+         "text": "versorgen → die ___",
+         "loesung": [
+          "Versorgung"
+         ]
+        },
+        {
+         "text": "regieren → die ___",
+         "loesung": [
+          "Regierung"
+         ]
+        },
+        {
+         "text": "sich einigen → die ___",
+         "loesung": [
+          "Einigung"
+         ]
+        }
+       ],
+       "regel": "Verb ohne -en + -ung = Nomen. Alle Nomen auf -ung sind feminin: die Entlastung."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wortstellung im Nebensatz",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Die Ministerin war vorsichtig, weil sie …",
+         "optionen": [
+          "macht sich Sorgen.",
+          "sich Sorgen macht."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Es ist noch unklar, ob …",
+         "optionen": [
+          "der Bundestag zustimmt.",
+          "stimmt der Bundestag zu."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Der Deckel kommt nur, wenn …",
+         "optionen": [
+          "zustimmen alle.",
+          "alle zustimmen."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Im Nebensatz (dass, weil, wenn, ob, bis) steht das konjugierte Verb am Ende. Trennbare Verben stehen dort zusammen: zustimmt."
+      }
+     ],
+     "diskussion": [
+      "Ist ein Höchstpreis für Benzin eine gute Idee? Warum (nicht)?",
+      "Wie wichtig ist das Auto in deinem Alltag?",
+      "Was sollte der Staat tun, wenn Energie sehr teuer ist?"
+     ]
+    },
+    {
+     "kategorie": "Wirtschaft",
+     "titel": "Lagarde soll an die Spitze des Weltwirtschaftsforums",
+     "text": "Christine Lagarde, die Präsidentin der Europäischen Zentralbank (EZB), hat offenbar schon einen neuen Job gefunden. Laut Berichten der Nachrichtenagenturen Bloomberg und Reuters soll sie Vorsitzende des Weltwirtschaftsforums (WEF) werden. Der Stiftungsrat des Forums könnte sie schon am Freitag wählen – also noch vor dem großen Treffen in Davos im Januar. Offiziell bestätigt ist das aber noch nicht.\n\nLagarde hatte im Oktober angekündigt, dass sie die EZB früher verlassen wird, nämlich am 7. Februar 2027. Ihr Nachfolger soll der Spanier Pablo Hernández de Cos werden. Lagarde ist eine erfahrene Managerin: Vor der EZB hat sie acht Jahre lang den Internationalen Währungsfonds geleitet. Im Stiftungsrat des WEF sitzt sie schon seit 2008. Sie soll die einzige Kandidatin sein.",
+     "vokabeln": [
+      {
+       "de": "offenbar",
+       "im_text": "offenbar",
+       "erkl": "es sieht so aus, aber man weiß es nicht ganz sicher"
+      },
+      {
+       "de": "die Vorsitzende",
+       "im_text": "Vorsitzende",
+       "erkl": "die Frau, die eine Gruppe oder Organisation leitet"
+      },
+      {
+       "de": "bestätigen",
+       "im_text": "bestätigt",
+       "erkl": "sagen, dass etwas wirklich stimmt"
+      },
+      {
+       "de": "ankündigen",
+       "im_text": "angekündigt",
+       "erkl": "vorher sagen, dass etwas passieren wird"
+      },
+      {
+       "de": "der Nachfolger",
+       "im_text": "Nachfolger",
+       "erkl": "die Person, die nach jemandem eine Aufgabe übernimmt"
+      },
+      {
+       "de": "erfahren",
+       "im_text": "erfahrene",
+       "erkl": "hat etwas schon oft gemacht und kann es deshalb gut"
+      },
+      {
+       "de": "leiten",
+       "im_text": "geleitet",
+       "erkl": "der Chef oder die Chefin von etwas sein"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wann könnte Lagarde gewählt werden?",
+       "optionen": [
+        "am Freitag",
+        "im Januar in Davos",
+        "am 7. Februar 2027"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Lagarde bleibt bis zum normalen Ende ihrer Amtszeit bei der EZB.",
+       "richtig": false,
+       "erkl": "Sie verlässt die EZB früher, am 7. Februar 2027."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Laut den Berichten gibt es keine andere Kandidatin und keinen anderen Kandidaten.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wer soll neuer Chef der EZB werden?",
+         "Pablo Hernández de Cos"
+        ],
+        [
+         "Seit wann sitzt Lagarde im Stiftungsrat?",
+         "seit 2008"
+        ],
+        [
+         "Wo findet das große Treffen im Januar statt?",
+         "in Davos"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Was hat Lagarde vor der EZB gemacht?",
+       "loesung": "Sie hat acht Jahre lang den Internationalen Währungsfonds geleitet."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Trennbare Verben im Perfekt",
+       "anweisung": "Setze das Partizip ein.",
+       "items": [
+        {
+         "text": "Lagarde hat ihren Abschied im Oktober ___. (ankündigen)",
+         "loesung": [
+          "angekündigt"
+         ]
+        },
+        {
+         "text": "Hast du dein Handy schon ___? (aufladen)",
+         "loesung": [
+          "aufgeladen"
+         ]
+        },
+        {
+         "text": "Die Bank hat alle Mitarbeiter zu einer Feier ___. (einladen)",
+         "loesung": [
+          "eingeladen"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (30.11.): auf-ge-laden, ein-ge-laden, an-ge-kündigt – das ge- steht in der Mitte."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle das richtige Hilfsverb.",
+       "items": [
+        {
+         "text": "Lagarde ___ 2008 in den Stiftungsrat gekommen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Sie ___ den Währungsfonds acht Jahre lang geleitet.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Nachricht ___ schnell um die Welt gegangen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Reuters ___ über die Wahl berichtet.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "sein: Bewegung oder Veränderung (kommen, gehen). haben: die meisten Verben (leiten, berichten)."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter rund um Ämter",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Vorsitzende",
+         "leitet eine Organisation"
+        ],
+        [
+         "der Nachfolger",
+         "übernimmt danach die Aufgabe"
+        ],
+        [
+         "die Kandidatin",
+         "möchte gewählt werden"
+        ],
+        [
+         "der Stiftungsrat",
+         "entscheidet über eine Stiftung"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Ist es in Ordnung, wenn Bankchefs oder Politiker direkt in einen neuen Spitzenjob wechseln?",
+      "Würdest du lieber in einer großen Organisation arbeiten oder in einer kleinen Firma?"
+     ]
+    },
+    {
+     "kategorie": "Sport",
+     "titel": "DFB-Pokal: Kiel überrascht, Bayern feiert",
+     "text": "Im Achtelfinale des DFB-Pokals hat es am Dienstag eine große Überraschung gegeben. Der Zweitligist Holstein Kiel hat den Bundesligisten 1. FC Köln mit 5:2 besiegt. Dabei sah es zwischendurch schon nach einer Wende aus: Köln hat einen Rückstand von zwei Toren aufgeholt und zum 2:2 ausgeglichen. Danach haben die Kieler aber noch dreimal getroffen, zweimal davon der Spieler De Regt.\n\nKeine Probleme hatte der FC Bayern München. Gegen Hertha BSC, den Tabellenführer der zweiten Liga, hat er 6:1 gewonnen. Schon nach zwölf Minuten stand es durch Tore von Michael Olise und Joshua Kimmich 2:0. Aleksandar Pavlović hat sogar drei Tore geschossen. Auch Stuttgart ist weiter, Mönchengladbach dagegen ist gegen Darmstadt ausgeschieden. Heute folgen die restlichen Spiele, unter anderem Frankfurt gegen Dortmund.",
+     "vokabeln": [
+      {
+       "de": "das Achtelfinale",
+       "im_text": "Achtelfinale",
+       "erkl": "die Runde mit den letzten 16 Mannschaften"
+      },
+      {
+       "de": "der Zweitligist",
+       "im_text": "Zweitligist",
+       "erkl": "eine Mannschaft aus der zweiten Liga"
+      },
+      {
+       "de": "besiegen",
+       "im_text": "besiegt",
+       "erkl": "gegen jemanden gewinnen"
+      },
+      {
+       "de": "die Wende",
+       "im_text": "Wende",
+       "erkl": "hier: Das Spiel dreht sich, die andere Mannschaft kommt zurück."
+      },
+      {
+       "de": "der Rückstand",
+       "im_text": "Rückstand",
+       "erkl": "man hat weniger Tore als der Gegner"
+      },
+      {
+       "de": "aufholen",
+       "im_text": "aufgeholt",
+       "erkl": "einen Rückstand kleiner machen oder ganz wegmachen"
+      },
+      {
+       "de": "ausscheiden",
+       "im_text": "ausgeschieden",
+       "erkl": "nicht mehr im Wettbewerb dabei sein"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie ist das Spiel Kiel gegen Köln ausgegangen?",
+       "optionen": [
+        "2:2",
+        "5:2 für Kiel",
+        "5:2 für Köln"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Bayern hatte gegen Hertha große Probleme.",
+       "richtig": false,
+       "erkl": "Bayern hat 6:1 gewonnen und schon nach zwölf Minuten 2:0 geführt."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Pavlović hat drei Tore geschossen.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wer hat für Kiel zweimal getroffen?",
+         "De Regt"
+        ],
+        [
+         "Gegen wen ist Gladbach ausgeschieden?",
+         "gegen Darmstadt"
+        ],
+        [
+         "Wer spielt heute gegen Dortmund?",
+         "Frankfurt"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum war Kiels Sieg eine Überraschung?",
+       "loesung": "Weil Kiel in der zweiten Liga spielt und Köln in der Bundesliga."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle das richtige Hilfsverb.",
+       "items": [
+        {
+         "text": "Köln ___ in der zweiten Halbzeit ausgeglichen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Gladbach ___ gegen Darmstadt ausgeschieden.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Fans ___ mit dem Zug nach München gefahren.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Kiel ___ noch dreimal getroffen.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "sein: Bewegung oder Veränderung (fahren, ausscheiden). haben: die meisten Verben (ausgleichen, treffen)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Trennbare Verben im Perfekt",
+       "anweisung": "Setze das Partizip ein.",
+       "items": [
+        {
+         "text": "Köln hat den Rückstand ___. (aufholen)",
+         "loesung": [
+          "aufgeholt"
+         ]
+        },
+        {
+         "text": "Ich habe meinen Akku vor dem Spiel ___. (aufladen)",
+         "loesung": [
+          "aufgeladen"
+         ]
+        },
+        {
+         "text": "Mein Freund hat mich zum Pokalspiel ___. (einladen)",
+         "loesung": [
+          "eingeladen"
+         ]
+        },
+        {
+         "text": "Gladbach ist im Achtelfinale ___. (ausscheiden)",
+         "loesung": [
+          "ausgeschieden"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (30.11.): aufladen → aufgeladen, einladen → eingeladen. Ebenso: aufgeholt, ausgeschieden."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "bezüglich + Genitiv",
+       "anweisung": "Wähle den richtigen Artikel.",
+       "items": [
+        {
+         "text": "Bezüglich ___ Spiels gegen Köln gab es viele Fragen.",
+         "optionen": [
+          "des",
+          "dem",
+          "den"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Wir haben bezüglich ___ Schiedsrichters dieselbe Meinung.",
+         "optionen": [
+          "dem",
+          "des",
+          "der"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Bezüglich ___ Ergebnisses waren die Kölner sehr enttäuscht.",
+         "optionen": [
+          "das",
+          "dem",
+          "des"
+         ],
+         "richtig": 2
+        }
+       ],
+       "regel": "Wiederholung (30.11.): bezüglich + Genitiv: des Spiels, des Schiedsrichters, des Ergebnisses (der → der, das/der → des + -s)."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Fußballwörter",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Achtelfinale",
+         "die Runde der letzten 16"
+        ],
+        [
+         "der Zweitligist",
+         "spielt in der zweiten Liga"
+        ],
+        [
+         "der Ausgleich",
+         "Es steht wieder unentschieden."
+        ],
+        [
+         "ausscheiden",
+         "nicht mehr im Wettbewerb sein"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Warum gibt es im Pokal so oft Überraschungen?",
+      "Was ist für einen Schiedsrichter in einem Pokalspiel mit viel Druck besonders schwierig?",
+      "Welches Pokalspiel würdest du gern selbst leiten?"
+     ]
+    },
+    {
+     "kategorie": "Gesundheit",
+     "titel": "Sollen Patienten für unnötige Arztbesuche zahlen?",
+     "text": "Der Präsident der Bundesärztekammer, Klaus Reinhardt, hat einen umstrittenen Vorschlag gemacht. Patienten sollen in Zukunft selbst etwas bezahlen, wenn sie unnötig zum Arzt gehen. Das hat er der „Neuen Osnabrücker Zeitung“ gesagt.\n\nHintergrund ist ein Plan der Regierung: Die Hausarztpraxis soll für Patienten die erste Anlaufstelle werden. Der Hausarzt entscheidet dann, ob man zu einem Facharzt muss. Wer diesen Weg verlässt und selbst noch zu einem weiteren Arzt geht, könnte laut Reinhardt eine Gebühr zahlen. Er will das aber nicht sofort, sondern erst, wenn das neue System gut funktioniert.\n\nReinhardt sagt, dass die Deutschen sehr oft zum Arzt gehen – fast zehnmal pro Jahr. Er warnt aber auch: Eine Gebühr könnte Menschen treffen, die wegen langer Wartezeiten mehrere Praxen ausprobieren.",
+     "vokabeln": [
+      {
+       "de": "der Vorschlag",
+       "im_text": "Vorschlag",
+       "erkl": "eine Idee, die man anderen zur Diskussion gibt"
+      },
+      {
+       "de": "unnötig",
+       "im_text": "unnötig",
+       "erkl": "nicht nötig, man braucht es nicht"
+      },
+      {
+       "de": "die Anlaufstelle",
+       "im_text": "Anlaufstelle",
+       "erkl": "der Ort, zu dem man zuerst geht"
+      },
+      {
+       "de": "der Facharzt",
+       "im_text": "Facharzt",
+       "erkl": "ein Arzt für ein bestimmtes Gebiet, zum Beispiel für die Haut oder das Herz"
+      },
+      {
+       "de": "die Gebühr",
+       "im_text": "Gebühr",
+       "erkl": "Geld, das man für eine Leistung bezahlen muss"
+      },
+      {
+       "de": "die Wartezeit",
+       "im_text": "Wartezeiten",
+       "erkl": "die Zeit, in der man warten muss, bis man drankommt"
+      },
+      {
+       "de": "ausprobieren",
+       "im_text": "ausprobieren",
+       "erkl": "etwas testen, um zu sehen, ob es gut ist"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer soll laut Plan die erste Anlaufstelle sein?",
+       "optionen": [
+        "das Krankenhaus",
+        "die Hausarztpraxis",
+        "die Apotheke"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Reinhardt will die Gebühr sofort einführen.",
+       "richtig": false,
+       "erkl": "Er will warten, bis das neue System gut funktioniert."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Laut Reinhardt gehen die Deutschen fast zehnmal pro Jahr zum Arzt.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wen könnte eine Gebühr ungerecht treffen?",
+       "loesung": "Menschen, die wegen langer Wartezeiten mehrere Praxen ausprobieren."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -ung, -heit, -keit",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "überweisen → die ___",
+         "loesung": [
+          "Überweisung"
+         ]
+        },
+        {
+         "text": "behandeln → die ___",
+         "loesung": [
+          "Behandlung"
+         ]
+        },
+        {
+         "text": "krank → die ___",
+         "loesung": [
+          "Krankheit"
+         ]
+        },
+        {
+         "text": "möglich → die ___",
+         "loesung": [
+          "Möglichkeit"
+         ]
+        }
+       ],
+       "regel": "Verb + -ung (die Überweisung), Adjektiv + -heit oder -keit (die Krankheit, die Möglichkeit). Alle sind feminin."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wortstellung im Nebensatz",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Reinhardt sagt, dass die Deutschen …",
+         "optionen": [
+          "sehr oft zum Arzt gehen.",
+          "gehen sehr oft zum Arzt."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Man zahlt vielleicht, wenn man …",
+         "optionen": [
+          "geht ohne Grund zum Facharzt.",
+          "ohne Grund zum Facharzt geht."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Er wartet, bis das neue System …",
+         "optionen": [
+          "gut funktioniert.",
+          "funktioniert gut."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Viele probieren mehrere Praxen aus, weil sie …",
+         "optionen": [
+          "müssen lange warten.",
+          "lange warten müssen."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Im Nebensatz (dass, weil, wenn, ob, bis) steht das konjugierte Verb am Ende."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "vertrauen + Dativ",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Ich vertraue ___ Hausarzt.",
+         "optionen": [
+          "meinen",
+          "meinem",
+          "mein"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Viele Patienten vertrauen ___ Ärztin sehr.",
+         "optionen": [
+          "die",
+          "der",
+          "den"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Vertraust du ___?",
+         "optionen": [
+          "mich",
+          "mir"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Wiederholung (30.11.): vertrauen + Dativ: Ich vertraue dir / meinem Arzt / der Ärztin."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Medizinwörter",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Hausarzt",
+         "der erste Arzt, zu dem man geht"
+        ],
+        [
+         "der Facharzt",
+         "ein Arzt für ein bestimmtes Gebiet"
+        ],
+        [
+         "die Überweisung",
+         "ein Schreiben für den Weg zum Facharzt"
+        ],
+        [
+         "die Praxis",
+         "der Ort, wo ein Arzt arbeitet"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Gehen die Menschen in deinem Land oft zum Arzt? Warum?",
+      "Findest du eine Gebühr für unnötige Arztbesuche fair?",
+      "Wie könnte man die Wartezeiten bei Fachärzten kürzer machen?"
+     ]
+    },
+    {
+     "kategorie": "Natur",
+     "titel": "Ein Tiefseewurm mit dem Namen Dolly Parton",
+     "text": "Forscher aus London und Göteborg haben eine neue Tierart aus der Tiefsee beschrieben – und ihr einen ungewöhnlichen Namen gegeben. Der Wurm heißt Bathyadmetella dollypartonae, nach der amerikanischen Country-Sängerin Dolly Parton. Der Grund: Seine langen Anhänge erinnern die Forscher an ihre blonden Locken. Mit dem Namen wollen sie außerdem ihre Musik und ihr soziales Engagement ehren.\n\nDas Tier ist nur 14 Millimeter lang. Gefunden wurde es schon 2008 bei einer britischen Expedition im Amundsenmeer in der Antarktis. Erst jetzt haben die Forscher es genau untersucht und als neue Art beschrieben. Es ist erst die zweite bekannte Art dieser Gattung. Die Westantarktis gilt als besonders gefährdet, weil das Meer dort wärmer wird. Deshalb ist es wichtig, die Tiere dort gut zu kennen.",
+     "vokabeln": [
+      {
+       "de": "die Tiefsee",
+       "im_text": "Tiefsee",
+       "erkl": "der sehr tiefe Teil des Meeres"
+      },
+      {
+       "de": "ungewöhnlich",
+       "im_text": "ungewöhnlichen",
+       "erkl": "nicht normal, selten"
+      },
+      {
+       "de": "der Anhang",
+       "im_text": "Anhänge",
+       "erkl": "hier: ein langes Teil, das am Körper des Tieres hängt"
+      },
+      {
+       "de": "die Locke",
+       "im_text": "Locken",
+       "erkl": "Haare, die eine runde Form haben"
+      },
+      {
+       "de": "ehren",
+       "im_text": "ehren",
+       "erkl": "zeigen, dass man jemanden sehr schätzt"
+      },
+      {
+       "de": "untersuchen",
+       "im_text": "untersucht",
+       "erkl": "genau anschauen und prüfen"
+      },
+      {
+       "de": "gefährdet",
+       "im_text": "gefährdet",
+       "erkl": "in Gefahr"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Warum heißt der Wurm nach Dolly Parton?",
+       "optionen": [
+        "Weil sie ihn gefunden hat.",
+        "Weil seine Anhänge an ihre Locken erinnern.",
+        "Weil er in den USA lebt."
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Wurm wurde erst 2026 gefunden.",
+       "richtig": false,
+       "erkl": "Er wurde schon 2008 gefunden, aber erst jetzt beschrieben."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Wurm ist nur 14 Millimeter lang.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wo wurde der Wurm gefunden?",
+         "im Amundsenmeer in der Antarktis"
+        ],
+        [
+         "Woher kommen die Forscher?",
+         "aus London und Göteborg"
+        ],
+        [
+         "Warum ist die Westantarktis gefährdet?",
+         "weil das Meer dort wärmer wird"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Präpositionen und Fälle",
+       "anweisung": "Wähle den richtigen Artikel.",
+       "items": [
+        {
+         "text": "Der Wurm lebt in ___ Tiefsee.",
+         "optionen": [
+          "die",
+          "der",
+          "den"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Expedition ist mit ___ Schiff in die Antarktis gefahren.",
+         "optionen": [
+          "einem",
+          "ein",
+          "einen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Der Name ist ein Geschenk für ___ Sängerin.",
+         "optionen": [
+          "der",
+          "die",
+          "dem"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Nach ___ Expedition hat man das Tier lange nicht untersucht.",
+         "optionen": [
+          "die",
+          "der",
+          "den"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "in (wo?) + Dativ: in der Tiefsee. in (wohin?) + Akkusativ: in die Antarktis. mit, nach + Dativ. für + Akkusativ."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Setze das Partizip ein.",
+       "items": [
+        {
+         "text": "Die Forscher haben das Tier genau ___. (untersuchen)",
+         "loesung": [
+          "untersucht"
+         ]
+        },
+        {
+         "text": "Das Schiff ist 2008 in die Antarktis ___. (fahren)",
+         "loesung": [
+          "gefahren"
+         ]
+        },
+        {
+         "text": "Die Forscher haben dem Wurm einen Namen ___. (geben)",
+         "loesung": [
+          "gegeben"
+         ]
+        },
+        {
+         "text": "Vor drei Jahren bin ich auf einen Gletscher ___. (steigen)",
+         "loesung": [
+          "gestiegen"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (30.11.): vor drei Jahren + Perfekt. Bewegung → sein (gefahren, gestiegen), sonst meist haben (untersucht, gegeben)."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Finde die Paare.",
+       "paare": [
+        [
+         "ungewöhnlich",
+         "normal"
+        ],
+        [
+         "wärmer",
+         "kälter"
+        ],
+        [
+         "lang",
+         "kurz"
+        ],
+        [
+         "bekannt",
+         "unbekannt"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Ist es eine gute Idee, Tiere nach berühmten Menschen zu benennen?",
+      "Warum sollte man die Natur in der Antarktis schützen, obwohl dort kaum Menschen leben?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-11-30",
    "nachrichten": [
     {
@@ -3972,2196 +4982,6 @@ window.NACHRICHTEN = {
          "die Bearbeitung",
          "bearbeiten"
         ]
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-25",
-   "nachrichten": [
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Shenzhou-24: Erster ausländischer Gast auf Chinas Raumstation",
-     "text": "Am Mittwoch ist vom Raumfahrtzentrum Jiuquan in der Wüste Gobi eine chinesische Rakete vom Typ „Langer Marsch 2F“ gestartet. Ihr Ziel: die chinesische Raumstation Tiangong. An Bord der Kapsel Shenzhou-24 sind drei Raumfahrer, darunter ein Pilot aus Pakistan.\n\nEr ist der erste Ausländer, der die Station betritt. Bisher haben dort nur chinesische Astronauten gearbeitet. Der Pakistaner soll nur einige Tage bleiben und als Fachmann wissenschaftliche Experimente betreuen. Danach kehrt er mit der älteren Kapsel Shenzhou-23 zur Erde zurück.\n\nChina und Pakistan arbeiten in der Raumfahrt seit den 1990er-Jahren zusammen. Die chinesische Station könnte in Zukunft noch wichtiger werden: Die Internationale Raumstation ISS soll um 2030 außer Betrieb gehen.",
-     "vokabeln": [
-      {
-       "de": "das Ziel",
-       "im_text": "Ziel",
-       "erkl": "der Ort, wohin man will"
-      },
-      {
-       "de": "die Kapsel",
-       "im_text": "Kapsel",
-       "erkl": "der kleine Teil der Rakete, in dem die Menschen sitzen"
-      },
-      {
-       "de": "darunter",
-       "im_text": "darunter",
-       "erkl": "unter ihnen; dazu gehört auch"
-      },
-      {
-       "de": "betreten",
-       "im_text": "betritt",
-       "erkl": "in einen Raum hineingehen"
-      },
-      {
-       "de": "der Fachmann",
-       "im_text": "Fachmann",
-       "erkl": "eine Person, die etwas sehr gut kann; ein Experte"
-      },
-      {
-       "de": "zurückkehren",
-       "im_text": "kehrt",
-       "erkl": "wieder an den Ort kommen, wo man vorher war"
-      },
-      {
-       "de": "außer Betrieb gehen",
-       "im_text": "Betrieb",
-       "erkl": "nicht mehr arbeiten, abgeschaltet werden"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Woher ist die Rakete gestartet?",
-       "optionen": [
-        "aus Peking",
-        "aus der Wüste Gobi",
-        "aus Pakistan"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Vor ihm haben schon viele Ausländer auf Tiangong gearbeitet.",
-       "richtig": false,
-       "erkl": "Bisher haben dort nur chinesische Astronauten gearbeitet."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Pilot kehrt mit Shenzhou-23 zur Erde zurück.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie heißt die Kapsel?",
-         "Shenzhou-24"
-        ],
-        [
-         "Wie lange bleibt der Pilot?",
-         "einige Tage"
-        ],
-        [
-         "Seit wann arbeiten China und Pakistan zusammen?",
-         "seit den 1990er-Jahren"
-        ],
-        [
-         "Wann soll die ISS außer Betrieb gehen?",
-         "um 2030"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum könnte Tiangong in Zukunft wichtiger werden?",
-       "loesung": "Weil die ISS um 2030 außer Betrieb gehen soll."
-      }
-     ],
-     "diskussion": [
-      "Sollte die Raumfahrt eher national oder international organisiert sein?",
-      "Wofür sollte man im All forschen – und wofür nicht?",
-      "Würdest du für ein paar Tage auf eine Raumstation fliegen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Ergänze die richtige Form von haben oder sein.",
-       "items": [
-        {
-         "text": "Die Rakete ___ gestartet.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Der Pilot ___ lange trainiert.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Er ___ zur Station geflogen.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Bisher ___ dort nur Chinesen gearbeitet.",
-         "loesung": [
-          "haben"
-         ]
-        }
-       ],
-       "regel": "Bewegung von A nach B (fliegen, fahren, starten) und Veränderung → sein. Die meisten anderen Verben → haben."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Trennbare Verben im Perfekt",
-       "anweisung": "Wähle das richtige Partizip.",
-       "items": [
-        {
-         "text": "Er ist zur Erde ___. (zurückkehren)",
-         "optionen": [
-          "zurückgekehrt",
-          "gezurückkehrt",
-          "zurückkehrt"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Rakete ist ___. (abheben)",
-         "optionen": [
-          "geabhebt",
-          "abgehoben",
-          "abhebt"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "China und Pakistan haben ___. (zusammenarbeiten)",
-         "optionen": [
-          "gezusammenarbeitet",
-          "zusammenarbeitet",
-          "zusammengearbeitet"
-         ],
-         "richtig": 2
-        }
-       ],
-       "regel": "Präfix + ge + Verb: zurück-ge-kehrt."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Er",
-          "ist",
-          "der",
-          "erste",
-          "Ausländer,",
-          "der",
-          "betritt",
-          "die",
-          "Station."
-         ],
-         "fehler": 6,
-         "korrektur": "…, der die Station betritt.",
-         "erkl": "Im Relativsatz steht das konjugierte Verb am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Fälle nach Präpositionen",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "mit ___ Kapsel Shenzhou-23",
-         "optionen": [
-          "der",
-          "die",
-          "den"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "in ___ Wüste Gobi (wo?)",
-         "optionen": [
-          "die",
-          "der",
-          "den"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "für ___ Experimente",
-         "optionen": [
-          "den",
-          "die",
-          "der"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "seit ___ 1990er-Jahren",
-         "optionen": [
-          "den",
-          "die",
-          "der"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "mit, seit → Dativ; in + wo? → Dativ; für → Akkusativ."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "USA bereiten neue Zölle gegen 16 Handelspartner vor",
-     "text": "Die US-Regierung bereitet offenbar neue Zölle gegen 16 Handelspartner vor, darunter die Europäische Union, China, Japan, Indien, Mexiko und die Schweiz. Das berichten die Nachrichtenagentur AP und das „Handelsblatt“ unter Berufung auf Insider.\n\nDer Vorwurf aus Washington: Diese Länder unterstützen ihre Industrie mit staatlichem Geld und produzieren dadurch mehr, als der Markt braucht. Als größten Verursacher solcher Überkapazitäten sieht die US-Regierung China.\n\nWie hoch die neuen Zölle sein sollen, ist noch offen. Mit ihnen will die Regierung frühere Zölle ersetzen, die der Oberste Gerichtshof der USA gekippt hat. Das Büro des US-Handelsbeauftragten und das Weiße Haus haben sich zunächst nicht dazu geäußert.",
-     "vokabeln": [
-      {
-       "de": "vorbereiten",
-       "im_text": "bereitet",
-       "erkl": "etwas planen und fertig machen"
-      },
-      {
-       "de": "unter Berufung auf",
-       "im_text": "Berufung",
-       "erkl": "man nennt die Quelle: Diese Personen haben es gesagt"
-      },
-      {
-       "de": "der Vorwurf",
-       "im_text": "Vorwurf",
-       "erkl": "man sagt, dass jemand etwas falsch macht"
-      },
-      {
-       "de": "die Überkapazität",
-       "im_text": "Überkapazitäten",
-       "erkl": "man kann viel mehr produzieren, als man verkaufen kann"
-      },
-      {
-       "de": "der Verursacher",
-       "im_text": "Verursacher",
-       "erkl": "wer etwas (meist Negatives) auslöst"
-      },
-      {
-       "de": "kippen",
-       "im_text": "gekippt",
-       "erkl": "hier: eine Regel für ungültig erklären"
-      },
-      {
-       "de": "sich äußern",
-       "im_text": "geäußert",
-       "erkl": "etwas dazu sagen, seine Meinung sagen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wen sieht die US-Regierung als größten Verursacher?",
-       "optionen": [
-        "Mexiko",
-        "China",
-        "die Schweiz"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Höhe der Zölle steht schon fest.",
-       "richtig": false,
-       "erkl": "Sie ist noch offen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Oberste Gerichtshof hat frühere Zölle gekippt.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer berichtet darüber?",
-         "AP und das „Handelsblatt“"
-        ],
-        [
-         "Wie viele Handelspartner sind betroffen?",
-         "16"
-        ],
-        [
-         "Was soll mit den alten Zöllen passieren?",
-         "Sie sollen ersetzt werden."
-        ],
-        [
-         "Wer hat sich zunächst nicht geäußert?",
-         "das Weiße Haus"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Was werfen die USA den Ländern vor?",
-       "loesung": "Dass sie ihre Industrie mit staatlichem Geld unterstützen und zu viel produzieren."
-      }
-     ],
-     "diskussion": [
-      "Helfen Zölle der eigenen Wirtschaft – oder schaden sie am Ende allen?",
-      "Sollte die EU mit Gegenzöllen reagieren?",
-      "Achtest du beim Einkaufen darauf, woher ein Produkt kommt?"
-     ],
-     "uebungen": [
-      {
-       "typ": "fehler",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Die",
-          "USA",
-          "sagen,",
-          "dass",
-          "die",
-          "Länder",
-          "produzieren",
-          "zu",
-          "viel."
-         ],
-         "fehler": 6,
-         "korrektur": "…, dass die Länder zu viel produzieren.",
-         "erkl": "Im Nebensatz steht das konjugierte Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Niemand",
-          "weiß,",
-          "wie",
-          "hoch",
-          "die",
-          "Zölle",
-          "werden",
-          "sein."
-         ],
-         "fehler": 6,
-         "korrektur": "…, wie hoch die Zölle sein werden.",
-         "erkl": "Im Nebensatz steht das konjugierte Verb am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Verb → Nomen mit -ung",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "unterstützen → die ___",
-         "loesung": [
-          "Unterstützung"
-         ]
-        },
-        {
-         "text": "berufen → die ___",
-         "loesung": [
-          "Berufung"
-         ]
-        },
-        {
-         "text": "regieren → die ___",
-         "loesung": [
-          "Regierung"
-         ]
-        },
-        {
-         "text": "äußern → die ___",
-         "loesung": [
-          "Äußerung"
-         ]
-        }
-       ],
-       "regel": "Nomen auf -ung sind immer feminin (die)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Fälle nach Präpositionen",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Zölle gegen ___ EU",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "mit ___ staatlichen Geld",
-         "optionen": [
-          "dem",
-          "das",
-          "den"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "für ___ Industrie",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "seit ___ letzten Jahr",
-         "optionen": [
-          "das",
-          "dem"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "gegen, für → Akkusativ; mit, seit → Dativ."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle das richtige Verb.",
-       "items": [
-        {
-         "text": "Der Gerichtshof ___ die Zölle gekippt.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Preise ___ gestiegen.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Das Weiße Haus ___ sich nicht geäußert.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Bewegung von A nach B (fliegen, fahren, starten) und Veränderung → sein. Die meisten anderen Verben → haben."
-      }
-     ]
-    },
-    {
-     "kategorie": "Gesundheit",
-     "titel": "Gesundheitsreform: Ärztekammer greift Ministerin an",
-     "text": "In Österreich wächst der Streit um die geplante Gesundheitsreform. Gesundheitsministerin Korinna Schumann hat lange nur wenige Details genannt, jetzt kursieren erste Entwürfe. Die Österreichische Ärztekammer kritisiert sie scharf: Ihrer Meinung nach gefährden die Pläne die Versorgung der Patientinnen und Patienten. Für Mittwoch hat die Kammer eine Pressekonferenz angekündigt.\n\nSchon am Wochenende hatte Kammerpräsident Johannes Steinhart der Ministerin ein schlechtes Zeugnis ausgestellt. Sein Vorwurf: Das Ziel, die Wartezeiten auf Arzttermine zu verkürzen, sei gescheitert. Außerdem fehlten weiterhin Kassenverträge in Teilzeit, die besonders für Ärztinnen wichtig seien. Kritisch sieht er auch, dass Aufgaben von Ärzten auf andere Berufsgruppen verlagert werden sollen.",
-     "vokabeln": [
-      {
-       "de": "die Versorgung",
-       "im_text": "Versorgung",
-       "erkl": "hier: dass kranke Menschen Hilfe und Behandlung bekommen"
-      },
-      {
-       "de": "kursieren",
-       "im_text": "kursieren",
-       "erkl": "von Person zu Person weitergegeben werden"
-      },
-      {
-       "de": "der Entwurf",
-       "im_text": "Entwürfe",
-       "erkl": "eine erste Version, noch nicht fertig"
-      },
-      {
-       "de": "gefährden",
-       "im_text": "gefährden",
-       "erkl": "in Gefahr bringen"
-      },
-      {
-       "de": "ein Zeugnis ausstellen",
-       "im_text": "Zeugnis",
-       "erkl": "hier: eine Bewertung über die Arbeit einer Person geben"
-      },
-      {
-       "de": "scheitern",
-       "im_text": "gescheitert",
-       "erkl": "ein Ziel nicht erreichen"
-      },
-      {
-       "de": "verlagern",
-       "im_text": "verlagert",
-       "erkl": "an einen anderen Ort oder zu anderen Personen bringen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was kritisiert die Ärztekammer?",
-       "optionen": [
-        "die Krankenhäuser",
-        "die Entwürfe zur Gesundheitsreform",
-        "die Apotheken"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Laut Steinhart sind die Wartezeiten kürzer geworden.",
-       "richtig": false,
-       "erkl": "Das Ziel ist laut ihm gescheitert."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Kammer hat eine Pressekonferenz angekündigt.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer ist Gesundheitsministerin?",
-         "Korinna Schumann"
-        ],
-        [
-         "Wer ist Kammerpräsident?",
-         "Johannes Steinhart"
-        ],
-        [
-         "Was fehlt laut Kammer weiterhin?",
-         "Kassenverträge in Teilzeit"
-        ],
-        [
-         "Wann ist die Pressekonferenz?",
-         "am Mittwoch"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum sind Kassenverträge in Teilzeit laut Kammer wichtig?",
-       "loesung": "Weil sie besonders für Ärztinnen wichtig sind."
-      }
-     ],
-     "diskussion": [
-      "Wie lange wartest du in deinem Land auf einen Arzttermin?",
-      "Sollen Apotheker oder Pflegekräfte mehr Aufgaben übernehmen?",
-      "Was macht ein gutes Gesundheitssystem aus?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Ergänze die richtige Form von haben oder sein.",
-       "items": [
-        {
-         "text": "Der Streit ___ größer geworden.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Die Kammer ___ eine Pressekonferenz angekündigt.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Das Ziel ___ gescheitert.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Der Präsident ___ die Ministerin kritisiert.",
-         "loesung": [
-          "hat"
-         ]
-        }
-       ],
-       "regel": "Bewegung von A nach B (fliegen, fahren, starten) und Veränderung → sein. Die meisten anderen Verben → haben."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Trennbare Verben im Perfekt",
-       "anweisung": "Wähle das richtige Partizip.",
-       "items": [
-        {
-         "text": "Die Kammer hat eine Pressekonferenz ___. (ankündigen)",
-         "optionen": [
-          "geankündigt",
-          "angekündigt",
-          "ankündigt"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Er hat ein schlechtes Zeugnis ___. (ausstellen)",
-         "optionen": [
-          "ausgestellt",
-          "geausstellt",
-          "ausstellt"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Ministerin hat die Pläne ___. (vorstellen)",
-         "optionen": [
-          "gevorstellt",
-          "vorstellt",
-          "vorgestellt"
-         ],
-         "richtig": 2
-        }
-       ],
-       "regel": "Präfix + ge + Verb: an-ge-kündigt."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wortbildung",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "versorgen",
-         "die Versorgung"
-        ],
-        [
-         "entwerfen",
-         "der Entwurf"
-        ],
-        [
-         "kritisieren",
-         "die Kritik"
-        ],
-        [
-         "verkürzen",
-         "die Verkürzung"
-        ]
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Er",
-          "kritisiert,",
-          "dass",
-          "Aufgaben",
-          "sollen",
-          "verlagert",
-          "werden."
-         ],
-         "fehler": 4,
-         "korrektur": "…, dass Aufgaben verlagert werden sollen.",
-         "erkl": "Im dass-Satz steht das konjugierte Verb (hier: sollen) ganz am Ende."
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Kultur",
-     "titel": "Buch Wien: Österreichs größtes Literaturtreffen beginnt",
-     "text": "Am Mittwochabend wird in Wien die Buch Wien eröffnet, Österreichs größtes Literaturtreffen. Nach der offiziellen Eröffnung durch Kulturminister Andreas Babler hält der Publizist Michel Friedman die Festrede. Von Donnerstag bis Sonntag erwarten die Besucherinnen und Besucher dann Lesungen, Diskussionen und viele Verlage.\n\nZu den prominentesten Gästen gehört der ungarische Schriftsteller László Krasznahorkai, der den Literaturnobelpreis erhalten hat. Ein Schwerpunkt der Messe ist die Ukraine. Außerdem wird ein neuer Literaturpreis vergeben, der an Ingeborg Bachmann erinnert: Die Kärntner Autorin wurde vor 100 Jahren geboren.\n\nEine Neuerung gibt es auch für die Zukunft: 2027 hat die Messe zum ersten Mal ein Schwerpunktland. Den Anfang macht Tschechien.",
-     "vokabeln": [
-      {
-       "de": "eröffnen",
-       "im_text": "eröffnet",
-       "erkl": "offiziell beginnen lassen"
-      },
-      {
-       "de": "der Publizist",
-       "im_text": "Publizist",
-       "erkl": "eine Person, die in Medien über Politik und Gesellschaft schreibt und spricht"
-      },
-      {
-       "de": "die Festrede",
-       "im_text": "Festrede",
-       "erkl": "eine feierliche Rede bei einem besonderen Anlass"
-      },
-      {
-       "de": "der Verlag",
-       "im_text": "Verlage",
-       "erkl": "eine Firma, die Bücher macht und verkauft"
-      },
-      {
-       "de": "prominent",
-       "im_text": "prominentesten",
-       "erkl": "sehr bekannt"
-      },
-      {
-       "de": "vergeben",
-       "im_text": "vergeben",
-       "erkl": "einen Preis jemandem geben"
-      },
-      {
-       "de": "die Neuerung",
-       "im_text": "Neuerung",
-       "erkl": "etwas Neues, eine Änderung"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer hält die Festrede?",
-       "optionen": [
-        "Andreas Babler",
-        "Michel Friedman",
-        "László Krasznahorkai"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Ingeborg Bachmann wurde vor 100 Jahren geboren.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Tschechien ist schon heuer Schwerpunktland.",
-       "richtig": false,
-       "erkl": "Erst 2027."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Woher kommt Krasznahorkai?",
-         "aus Ungarn"
-        ],
-        [
-         "Was ist ein Schwerpunkt der Messe?",
-         "die Ukraine"
-        ],
-        [
-         "Wann können Besucher die Messe besuchen?",
-         "von Donnerstag bis Sonntag"
-        ],
-        [
-         "Wer eröffnet die Messe offiziell?",
-         "Kulturminister Andreas Babler"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welches Buch hat dich zuletzt beeindruckt?",
-      "Haben Buchmessen in Zeiten von Online-Shops noch einen Sinn?",
-      "Sollten Kulturveranstaltungen auch politische Themen haben?"
-     ],
-     "uebungen": [
-      {
-       "typ": "fehler",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Krasznahorkai",
-          "ist",
-          "ein",
-          "Autor,",
-          "der",
-          "hat",
-          "den",
-          "Nobelpreis",
-          "erhalten."
-         ],
-         "fehler": 5,
-         "korrektur": "…, der den Nobelpreis erhalten hat.",
-         "erkl": "Im Relativsatz steht das konjugierte Verb am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: -ung, -heit",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "eröffnen → die ___",
-         "loesung": [
-          "Eröffnung"
-         ]
-        },
-        {
-         "text": "erinnern → die ___",
-         "loesung": [
-          "Erinnerung"
-         ]
-        },
-        {
-         "text": "neu → die ___",
-         "loesung": [
-          "Neuheit",
-          "Neuerung"
-         ]
-        },
-        {
-         "text": "frei → die ___",
-         "loesung": [
-          "Freiheit"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (20.11.): die Erinnerung an … – Nomen auf -ung, -heit, -keit sind immer feminin."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Fälle nach Präpositionen",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Der Preis erinnert an ___ Autorin.",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "die Eröffnung durch ___ Kulturminister",
-         "optionen": [
-          "dem",
-          "den"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Er gehört zu ___ Gästen.",
-         "optionen": [
-          "die",
-          "den"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "erinnern an + Akkusativ; durch → Akkusativ; zu → Dativ."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Trennbare Verben im Perfekt",
-       "anweisung": "Wähle das richtige Partizip.",
-       "items": [
-        {
-         "text": "Der Minister hat die Messe ___. (aufmachen)",
-         "optionen": [
-          "aufgemacht",
-          "geaufmacht",
-          "aufmacht"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Viele Leute sind zur Messe ___. (hingehen)",
-         "optionen": [
-          "gehingangen",
-          "hingegangen",
-          "hingeht"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Der Autor hat aus seinem Buch ___. (vorlesen)",
-         "optionen": [
-          "gevorlesen",
-          "vorlest",
-          "vorgelesen"
-         ],
-         "richtig": 2
-        }
-       ],
-       "regel": "Präfix + ge + Verb: vor-ge-lesen."
-      }
-     ]
-    },
-    {
-     "kategorie": "Kurioses",
-     "titel": "Thanksgiving: Trump begnadigt Freedom und Feathers",
-     "text": "Kurz vor Thanksgiving hat US-Präsident Donald Trump am Dienstag im Weißen Haus zwei Truthähne „begnadigt“. Die Tiere heißen Freedom und Feathers – die Namen hatte die Bevölkerung vorher in einer Online-Abstimmung ausgewählt. Aufgezogen wurden beide in West Virginia.\n\nDie Zeremonie ist eine humorvolle Tradition: Während am Donnerstag in vielen amerikanischen Familien ein Truthahn auf dem Tisch steht, dürfen diese zwei Vögel weiterleben. Sie ziehen an die Texas A&M University, wo sie in der Abteilung für Geflügelwissenschaft versorgt werden.\n\nAls jährliche Tradition findet die Begnadigung erst seit 1989 statt, damals unter Präsident George H. W. Bush. Laut Weißem Haus war es aber bereits die 79. Begnadigung dieser Art.",
-     "vokabeln": [
-      {
-       "de": "begnadigen",
-       "im_text": "begnadigt",
-       "erkl": "jemandem eine Strafe erlassen"
-      },
-      {
-       "de": "die Abstimmung",
-       "im_text": "Abstimmung",
-       "erkl": "alle sagen, was sie wollen; die Mehrheit gewinnt"
-      },
-      {
-       "de": "aufziehen",
-       "im_text": "Aufgezogen",
-       "erkl": "ein junges Tier groß werden lassen"
-      },
-      {
-       "de": "humorvoll",
-       "im_text": "humorvolle",
-       "erkl": "lustig, mit Humor"
-      },
-      {
-       "de": "die Geflügelwissenschaft",
-       "im_text": "Geflügelwissenschaft",
-       "erkl": "die Wissenschaft über Vögel wie Hühner und Truthähne"
-      },
-      {
-       "de": "versorgen",
-       "im_text": "versorgt",
-       "erkl": "sich um jemanden kümmern und ihm geben, was er braucht"
-      },
-      {
-       "de": "stattfinden",
-       "im_text": "statt",
-       "erkl": "passieren, organisiert werden"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer hat die Namen ausgewählt?",
-       "optionen": [
-        "Trump",
-        "die Bevölkerung",
-        "die Universität"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Begnadigung findet seit 1989 jedes Jahr statt.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Freedom und Feathers werden am Donnerstag gegessen.",
-       "richtig": false,
-       "erkl": "Sie dürfen weiterleben."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo wurden die Tiere aufgezogen?",
-         "in West Virginia"
-        ],
-        [
-         "Wohin ziehen sie?",
-         "an die Texas A&M University"
-        ],
-        [
-         "Wann ist Thanksgiving?",
-         "am Donnerstag"
-        ],
-        [
-         "Die wievielte Begnadigung war es?",
-         "die 79."
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welche Feiertagstraditionen in deinem Land findest du seltsam oder lustig?",
-      "Sollte ein Präsident Zeit für solche Zeremonien haben?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle das richtige Verb.",
-       "items": [
-        {
-         "text": "Trump ___ die Tiere begnadigt.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Vögel ___ nach Texas gefahren.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Zeremonie ___ am Dienstag stattgefunden.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Feathers ___ im Weißen Haus geblieben.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Bewegung von A nach B (fliegen, fahren, starten) und Veränderung → sein. Die meisten anderen Verben → haben."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben",
-       "anweisung": "Ergänze das Partizip oder das Präfix.",
-       "items": [
-        {
-         "text": "stattfinden → Die Zeremonie hat am Dienstag ___.",
-         "loesung": [
-          "stattgefunden"
-         ]
-        },
-        {
-         "text": "auswählen → Die Leute haben die Namen ___.",
-         "loesung": [
-          "ausgewählt"
-         ]
-        },
-        {
-         "text": "umziehen → Die Tiere sind nach Texas ___.",
-         "loesung": [
-          "umgezogen"
-         ]
-        },
-        {
-         "text": "aufpassen → Die Studenten passen gut auf die Tiere ___.",
-         "loesung": [
-          "auf"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Fälle nach Präpositionen",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "in ___ Weißen Haus (wo?)",
-         "optionen": [
-          "das",
-          "dem"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "an ___ Universität ziehen (wohin?)",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "auf ___ Tisch stehen (wo?)",
-         "optionen": [
-          "den",
-          "dem"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "aus ___ Bevölkerung",
-         "optionen": [
-          "die",
-          "der"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Wo? → Dativ, wohin? → Akkusativ (Wechselpräpositionen). aus → immer Dativ."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Sie",
-          "ziehen",
-          "an",
-          "eine",
-          "Universität,",
-          "wo",
-          "sie",
-          "werden",
-          "versorgt."
-         ],
-         "fehler": 7,
-         "korrektur": "…, wo sie versorgt werden.",
-         "erkl": "Im Nebensatz steht das konjugierte Verb am Ende."
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-24",
-   "nachrichten": [
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Überraschende Rückkehr: Jensen Huang führt wieder Nvidia",
-     "text": "Jensen Huang, der Gründer des Chipherstellers Nvidia, ist wieder Chef seines Unternehmens. Nvidia stellt Chips her, die vor allem für künstliche Intelligenz gebraucht werden. Das hat Nvidia am Montag bekannt gegeben. Huang war erst vor etwa zwei Wochen nach einem Skandal zurückgetreten.\n\nDie Rückkehr ist eine überraschende Wendung. Noch am 17. November hatte der Vorsitzende des Verwaltungsrats erklärt, man wolle Huang nicht zurückholen. Gleichzeitig drängte US-Präsident Donald Trump öffentlich auf seine Rückkehr. Der Verwaltungsrat erklärte nun, er habe auch Hinweise aus der US-Regierung berücksichtigt.\n\nViele Mitarbeiter begrüßten Huang mit Jubel, und auch die Aktie stieg deutlich. Ganz vorbei ist die Sache aber nicht: Es laufen noch Untersuchungen, unter anderem im US-Kongress.",
-     "vokabeln": [
-      {
-       "de": "der Gründer",
-       "im_text": "Gründer",
-       "erkl": "die Person, die eine Firma gestartet hat"
-      },
-      {
-       "de": "zurücktreten",
-       "im_text": "zurückgetreten",
-       "erkl": "freiwillig sein Amt abgeben"
-      },
-      {
-       "de": "die Wendung",
-       "im_text": "Wendung",
-       "erkl": "eine plötzliche Änderung in einer Geschichte"
-      },
-      {
-       "de": "der Verwaltungsrat",
-       "im_text": "Verwaltungsrats",
-       "erkl": "eine Gruppe, die die Leitung einer Firma kontrolliert"
-      },
-      {
-       "de": "auf etwas drängen",
-       "im_text": "drängte",
-       "erkl": "stark fordern, dass etwas passiert"
-      },
-      {
-       "de": "berücksichtigen",
-       "im_text": "berücksichtigt",
-       "erkl": "bei einer Entscheidung an etwas denken"
-      },
-      {
-       "de": "die Untersuchung",
-       "im_text": "Untersuchungen",
-       "erkl": "eine genaue Prüfung, was passiert ist"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wofür braucht man die Chips von Nvidia vor allem?",
-       "optionen": [
-        "für Autos",
-        "für künstliche Intelligenz",
-        "für Waschmaschinen"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Am 17. November wollte der Verwaltungsrat Huang zurückholen.",
-       "richtig": false,
-       "erkl": "Er sagte, man wolle ihn nicht zurückholen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Aktie ist nach der Nachricht gestiegen.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann wurde die Rückkehr bekannt gegeben?",
-         "am Montag"
-        ],
-        [
-         "Wer drängte öffentlich auf die Rückkehr?",
-         "Donald Trump"
-        ],
-        [
-         "Wie reagierten viele Mitarbeiter?",
-         "mit Jubel"
-        ],
-        [
-         "Wo laufen unter anderem Untersuchungen?",
-         "im US-Kongress"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist die Rückkehr eine überraschende Wendung?",
-       "loesung": "Weil der Verwaltungsrat noch am 17. November gesagt hatte, dass er Huang nicht zurückholen will."
-      }
-     ],
-     "diskussion": [
-      "Darf ein Chef nach einem Skandal zurückkommen, wenn er erfolgreich ist?",
-      "Wie viel Einfluss sollte die Politik auf große Firmen haben?",
-      "Was macht für dich einen guten Chef aus?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Ergänze die richtige Form von haben oder sein.",
-       "regel": "Bewegung von A nach B (gehen, fahren, fliegen) und Veränderung (werden, steigen) → sein.",
-       "items": [
-        {
-         "text": "Huang ___ vor zwei Wochen zurückgetreten.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Der Verwaltungsrat ___ seine Meinung geändert.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Huang ___ zu Nvidia zurückgekehrt.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Die Aktie ___ deutlich gestiegen.",
-         "loesung": [
-          "ist"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Verb → Nomen",
-       "anweisung": "Bilde das Nomen mit -ung.",
-       "regel": "Nomen auf -ung sind immer feminin (die).",
-       "items": [
-        {
-         "text": "untersuchen → die ___",
-         "loesung": [
-          "Untersuchung"
-         ]
-        },
-        {
-         "text": "wenden → die ___",
-         "loesung": [
-          "Wendung"
-         ]
-        },
-        {
-         "text": "entscheiden → die ___",
-         "loesung": [
-          "Entscheidung"
-         ]
-        },
-        {
-         "text": "erklären → die ___",
-         "loesung": [
-          "Erklärung"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Viele",
-          "glauben,",
-          "dass",
-          "Trump",
-          "hat",
-          "geholfen."
-         ],
-         "fehler": 4,
-         "korrektur": "…, dass Trump geholfen hat.",
-         "erkl": "Im dass-Satz steht das konjugierte Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Huang",
-          "sagte,",
-          "dass",
-          "er",
-          "würde",
-          "gern",
-          "zurückkommen."
-         ],
-         "fehler": 4,
-         "korrektur": "…, dass er gern zurückkommen würde.",
-         "erkl": "Im dass-Satz steht das konjugierte Verb am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Trennbare Verben im Perfekt",
-       "anweisung": "Wähle das richtige Partizip.",
-       "regel": "Präfix + ge + Verb: zurück-ge-kommen.",
-       "items": [
-        {
-         "text": "Huang ist ___. (zurückkommen)",
-         "optionen": [
-          "zurückgekommen",
-          "gezurückkommt",
-          "zurückkommt"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Nvidia hat die Nachricht ___. (bekannt geben)",
-         "optionen": [
-          "gebekannt geben",
-          "bekannt gegeben",
-          "bekanntgegebt"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Huang hat sein Amt ___. (niederlegen)",
-         "optionen": [
-          "niedergelegt",
-          "geniederlegt",
-          "niederlegt"
-         ],
-         "richtig": 0
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Ariane 6: Start mit Amazon-Satelliten verschoben",
-     "text": "Eigentlich sollte die europäische Trägerrakete Ariane 6 am Montag vom Weltraumbahnhof Kourou in Französisch-Guayana abheben. An Bord: 36 Satelliten für Amazon Leo, ein Netz, mit dem Amazon Internet aus dem All anbieten will. Doch während des Countdowns trat ein technisches Problem an den Bodenanlagen auf. Arianespace brach den Countdown daraufhin ab.\n\nLaut dem Unternehmen sind Rakete und Satelliten in einem stabilen und sicheren Zustand. Der neue Starttermin ist Dienstag. Etwa zwei Stunden nach dem Start sollen alle Satelliten ausgesetzt sein.\n\nFür Amazon ist der Flug wichtig: Erst am 15. November waren bei einem Fehlstart einer amerikanischen Vulcan-Rakete 40 Satelliten des Konzerns verloren gegangen.",
-     "vokabeln": [
-      {
-       "de": "die Trägerrakete",
-       "im_text": "Trägerrakete",
-       "erkl": "eine Rakete, die Satelliten ins All bringt"
-      },
-      {
-       "de": "abheben",
-       "im_text": "abheben",
-       "erkl": "vom Boden starten und in die Luft fliegen"
-      },
-      {
-       "de": "an Bord",
-       "im_text": "Bord",
-       "erkl": "im Flugzeug, im Schiff oder in der Rakete"
-      },
-      {
-       "de": "auftreten",
-       "im_text": "trat",
-       "erkl": "plötzlich da sein, passieren"
-      },
-      {
-       "de": "abbrechen",
-       "im_text": "brach",
-       "erkl": "etwas vor dem Ende stoppen"
-      },
-      {
-       "de": "der Zustand",
-       "im_text": "Zustand",
-       "erkl": "wie es jemandem oder etwas gerade geht"
-      },
-      {
-       "de": "verloren gehen",
-       "im_text": "verloren",
-       "erkl": "weg sein und nicht wiederkommen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Warum wurde der Countdown abgebrochen?",
-       "optionen": [
-        "wegen schlechten Wetters",
-        "wegen eines Problems an den Bodenanlagen",
-        "wegen eines Problems an den Satelliten"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Satelliten sind beschädigt.",
-       "richtig": false,
-       "erkl": "Rakete und Satelliten sind in einem stabilen und sicheren Zustand."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Bei einem Fehlstart am 15. November hat Amazon 40 Satelliten verloren.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Von wo soll die Rakete starten?",
-         "von Kourou in Französisch-Guayana"
-        ],
-        [
-         "Was will Amazon anbieten?",
-         "Internet aus dem All"
-        ],
-        [
-         "Wann ist der neue Starttermin?",
-         "am Dienstag"
-        ],
-        [
-         "Wann sollen alle Satelliten ausgesetzt sein?",
-         "etwa zwei Stunden nach dem Start"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Sollte Europa eigene Raketen haben, oder reicht es, Raketen aus den USA zu nutzen?",
-      "Was hältst du davon, dass private Firmen wie Amazon das All nutzen?",
-      "Würdest du Internet über Satelliten nutzen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen und Fälle",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "regel": "von, aus → Dativ; während → Genitiv; an (wo?) → Dativ.",
-       "items": [
-        {
-         "text": "Die Rakete startet von ___ Weltraumbahnhof Kourou.",
-         "optionen": [
-          "dem",
-          "den",
-          "des"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Während ___ Countdowns trat ein Problem auf.",
-         "optionen": [
-          "dem",
-          "des",
-          "den"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Das Problem trat an ___ Bodenanlagen auf.",
-         "optionen": [
-          "die",
-          "der",
-          "den"
-         ],
-         "richtig": 2
-        },
-        {
-         "text": "Amazon bietet Internet aus ___ All an.",
-         "optionen": [
-          "das",
-          "dem",
-          "des"
-         ],
-         "richtig": 1
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben",
-       "anweisung": "Ergänze das Präfix.",
-       "items": [
-        {
-         "text": "Die Rakete hebt am Dienstag ___. (abheben)",
-         "loesung": [
-          "ab"
-         ]
-        },
-        {
-         "text": "Arianespace bricht den Countdown ___. (abbrechen)",
-         "loesung": [
-          "ab"
-         ]
-        },
-        {
-         "text": "Ein Problem tritt ___. (auftreten)",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Amazon bietet Internet aus dem All ___. (anbieten)",
-         "loesung": [
-          "an"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Ergänze die richtige Form von haben oder sein.",
-       "regel": "Bewegung von A nach B (gehen, fahren, fliegen) und Veränderung (werden, steigen) → sein.",
-       "items": [
-        {
-         "text": "Die Rakete ___ nicht abgehoben.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Arianespace ___ den Countdown abgebrochen.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Ein Problem ___ aufgetreten.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "40 Satelliten ___ verloren gegangen.",
-         "loesung": [
-          "sind"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Champions League: Dortmund in London gefordert",
-     "text": "Am Dienstagabend geht die Ligaphase der Champions League mit dem fünften Spieltag weiter. Im Mittelpunkt steht das Duell zwischen dem FC Arsenal und Borussia Dortmund in London. Für Dortmund kommt das Spiel zu einem guten Zeitpunkt: Am Wochenende hat der BVB die Tabellenführung in der Bundesliga übernommen. Für beide Teams geht es um wichtige Punkte im Kampf um die direkte Qualifikation für das Achtelfinale.\n\nAuch andere Spitzenteams sind gefordert. Real Madrid empfängt PSV Eindhoven, Manchester City trifft auf Napoli. Aus österreichischer Sicht ist vor allem ein Spiel interessant: Der LASK tritt bei Bodø/Glimt an, im hohen Norden Norwegens. Bodø liegt sogar nördlich des Polarkreises.\n\nDie übrigen Partien des Spieltags folgen am Mittwoch.",
-     "vokabeln": [
-      {
-       "de": "der Spieltag",
-       "im_text": "Spieltag",
-       "erkl": "eine Runde, in der alle Teams einmal spielen"
-      },
-      {
-       "de": "das Duell",
-       "im_text": "Duell",
-       "erkl": "ein Kampf oder Spiel zwischen zwei Gegnern"
-      },
-      {
-       "de": "die Tabellenführung",
-       "im_text": "Tabellenführung",
-       "erkl": "Platz 1 in der Tabelle"
-      },
-      {
-       "de": "übernehmen",
-       "im_text": "übernommen",
-       "erkl": "hier: etwas bekommen, das vorher ein anderer hatte"
-      },
-      {
-       "de": "gefordert sein",
-       "im_text": "gefordert",
-       "erkl": "eine schwierige Aufgabe haben"
-      },
-      {
-       "de": "empfangen",
-       "im_text": "empfängt",
-       "erkl": "hier: zu Hause gegen einen Gast spielen"
-      },
-      {
-       "de": "antreten",
-       "im_text": "tritt",
-       "erkl": "zu einem Spiel kommen und spielen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo spielt Arsenal gegen Dortmund?",
-       "optionen": [
-        "in Dortmund",
-        "in London",
-        "in Linz"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Dortmund ist zurzeit Tabellenführer in der Bundesliga.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der LASK spielt zu Hause.",
-       "richtig": false,
-       "erkl": "Er tritt in Bodø an."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Welcher Spieltag ist es?",
-         "der fünfte"
-        ],
-        [
-         "Gegen wen spielt Real Madrid?",
-         "gegen PSV Eindhoven"
-        ],
-        [
-         "Wo liegt Bodø?",
-         "nördlich des Polarkreises"
-        ],
-        [
-         "Wann folgen die übrigen Partien?",
-         "am Mittwoch"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Wie wichtig ist ein Heimspiel? Welche Rolle spielt das Stadion?",
-      "Was ist für einen Schiedsrichter bei einem Spiel mit so viel Druck besonders schwierig?",
-      "Welches Spiel würdest du heute am liebsten live sehen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen und Fälle",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "regel": "in (wo?), mit, bei → Dativ.",
-       "items": [
-        {
-         "text": "Das Duell findet in ___ Hauptstadt Englands statt.",
-         "optionen": [
-          "die",
-          "der",
-          "den"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Dortmund fährt mit ___ guten Gefühl nach London.",
-         "optionen": [
-          "einem",
-          "ein",
-          "einen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der LASK spielt bei ___ Team aus Norwegen.",
-         "optionen": [
-          "ein",
-          "einen",
-          "einem"
-         ],
-         "richtig": 2
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben",
-       "anweisung": "Ergänze das Präfix.",
-       "items": [
-        {
-         "text": "Der LASK tritt in Bodø ___. (antreten)",
-         "loesung": [
-          "an"
-         ]
-        },
-        {
-         "text": "Die Spiele finden am Dienstag ___. (stattfinden)",
-         "loesung": [
-          "statt"
-         ]
-        },
-        {
-         "text": "Der Schiedsrichter pfeift das Spiel um 21 Uhr ___. (anpfeifen)",
-         "loesung": [
-          "an"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Ich",
-          "glaube,",
-          "dass",
-          "Dortmund",
-          "wird",
-          "gewinnen."
-         ],
-         "fehler": 4,
-         "korrektur": "…, dass Dortmund gewinnen wird.",
-         "erkl": "Im dass-Satz steht das konjugierte Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Ein",
-          "Schiedsrichter,",
-          "der",
-          "pfeift",
-          "ein",
-          "großes",
-          "Spiel,",
-          "braucht",
-          "starke",
-          "Nerven."
-         ],
-         "fehler": 3,
-         "korrektur": "Ein Schiedsrichter, der ein großes Spiel pfeift, braucht starke Nerven.",
-         "erkl": "Im Relativsatz steht das Verb am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Adjektiv → Nomen",
-       "anweisung": "Bilde das Nomen mit Artikel.",
-       "regel": "-heit, -keit → immer feminin (die).",
-       "items": [
-        {
-         "text": "fähig → ___",
-         "loesung": [
-          "die Fähigkeit"
-         ]
-        },
-        {
-         "text": "sicher → ___",
-         "loesung": [
-          "die Sicherheit"
-         ]
-        },
-        {
-         "text": "schwierig → ___",
-         "loesung": [
-          "die Schwierigkeit"
-         ]
-        },
-        {
-         "text": "gesund → ___",
-         "loesung": [
-          "die Gesundheit"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Medizin",
-     "titel": "KI soll Brustkrebs früher finden",
-     "text": "In Großbritannien startet die bisher weltweit größte Studie zum Einsatz künstlicher Intelligenz bei der Brustkrebs-Früherkennung. Sie heißt EDITH und soll zeigen, ob KI-Programme die Früherkennung verbessern können.\n\nRund 660.000 Frauen zwischen 50 und 71 Jahren sollen teilnehmen. Bei ihren Mammografien, also Röntgenbildern der Brust, wird untersucht, wie gut KI-Werkzeuge die Ärztinnen und Ärzte unterstützen. Wer nicht mitmachen möchte, kann ablehnen. Wichtig: Jedes Bild wird weiterhin von mindestens einem Radiologen angesehen. Die KI soll die Fachleute also unterstützen, nicht ersetzen.\n\nBrustkrebs ist bei Frauen die häufigste Krebsart; je früher er entdeckt wird, desto besser sind meist die Heilungschancen. Die britische Regierung finanziert das Projekt mit zehn Millionen Pfund.",
-     "vokabeln": [
-      {
-       "de": "die Früherkennung",
-       "im_text": "Früherkennung",
-       "erkl": "eine Krankheit finden, bevor sie Probleme macht"
-      },
-      {
-       "de": "teilnehmen",
-       "im_text": "teilnehmen",
-       "erkl": "bei etwas mitmachen"
-      },
-      {
-       "de": "das Röntgenbild",
-       "im_text": "Röntgenbildern",
-       "erkl": "ein Bild vom Inneren des Körpers, mit Strahlen gemacht"
-      },
-      {
-       "de": "ablehnen",
-       "im_text": "ablehnen",
-       "erkl": "Nein sagen"
-      },
-      {
-       "de": "der Radiologe",
-       "im_text": "Radiologen",
-       "erkl": "ein Arzt, der Röntgenbilder und Scans beurteilt"
-      },
-      {
-       "de": "ersetzen",
-       "im_text": "ersetzen",
-       "erkl": "an die Stelle von etwas anderem treten"
-      },
-      {
-       "de": "die Heilungschance",
-       "im_text": "Heilungschancen",
-       "erkl": "wie wahrscheinlich es ist, wieder gesund zu werden"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Frauen sollen teilnehmen?",
-       "optionen": [
-        "rund 66.000",
-        "rund 660.000",
-        "rund 6,6 Millionen"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die KI soll die Radiologen ersetzen.",
-       "richtig": false,
-       "erkl": "Sie soll die Fachleute unterstützen, nicht ersetzen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Frauen können die Teilnahme ablehnen.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie heißt die Studie?",
-         "EDITH"
-        ],
-        [
-         "Wie alt sind die Teilnehmerinnen?",
-         "zwischen 50 und 71 Jahren"
-        ],
-        [
-         "Wer finanziert das Projekt?",
-         "die britische Regierung"
-        ],
-        [
-         "Mit wie viel Geld?",
-         "mit zehn Millionen Pfund"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist Früherkennung bei Brustkrebs so wichtig?",
-       "loesung": "Je früher der Krebs entdeckt wird, desto besser sind meist die Heilungschancen."
-      }
-     ],
-     "diskussion": [
-      "Würdest du einer KI bei einer medizinischen Diagnose vertrauen?",
-      "Welche Aufgaben in der Medizin sollte immer ein Mensch übernehmen?",
-      "Welche Vorsorgeuntersuchungen hältst du für besonders wichtig?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung",
-       "anweisung": "Bilde das Nomen.",
-       "regel": "-ung (von Verben), -heit/-keit (von Adjektiven) → immer die.",
-       "items": [
-        {
-         "text": "erkennen → die ___",
-         "loesung": [
-          "Erkennung"
-         ]
-        },
-        {
-         "text": "heilen → die ___",
-         "loesung": [
-          "Heilung"
-         ]
-        },
-        {
-         "text": "krank → die ___",
-         "loesung": [
-          "Krankheit"
-         ]
-        },
-        {
-         "text": "möglich → die ___",
-         "loesung": [
-          "Möglichkeit"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen und Fälle",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "regel": "in (wo?), bei, an (teilnehmen an) → Dativ.",
-       "items": [
-        {
-         "text": "Die Studie läuft in ___ ganzen Land.",
-         "optionen": [
-          "das",
-          "dem",
-          "den"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die KI hilft bei ___ Früherkennung.",
-         "optionen": [
-          "der",
-          "die",
-          "den"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Viele Frauen nehmen an ___ Studie teil.",
-         "optionen": [
-          "die",
-          "dem",
-          "der"
-         ],
-         "richtig": 2
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben und Wiederholung",
-       "anweisung": "Ergänze das Verb.",
-       "regel": "Im Nebensatz steht das trennbare Verb zusammen am Ende. Wiederholung (20.11.): sich sorgen → die Sorge.",
-       "items": [
-        {
-         "text": "Frau M. nimmt an der Studie ___. (teilnehmen)",
-         "loesung": [
-          "teil"
-         ]
-        },
-        {
-         "text": "Ich weiß, dass viele Frauen an der Studie ___. (teilnehmen)",
-         "loesung": [
-          "teilnehmen"
-         ]
-        },
-        {
-         "text": "Die Ärzte sehen jedes Bild genau ___. (ansehen)",
-         "loesung": [
-          "an"
-         ]
-        },
-        {
-         "text": "Viele Patientinnen ___ sich vor der Untersuchung. (sich sorgen)",
-         "loesung": [
-          "sorgen"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Kultur",
-     "titel": "Paris zeigt die Geheimnisse der Alhambra",
-     "text": "Im Pariser Institut du monde arabe eröffnet am Dienstag die Ausstellung „Les secrets de l'Alhambra“. Sie ist einem der bedeutendsten Bauwerke der islamischen Kunst gewidmet: der Alhambra in Granada.\n\nDie Schau konzentriert sich auf die Zeit der Nasriden, einer muslimischen Herrscherfamilie, die bis Ende des 15. Jahrhunderts im Süden Spaniens regierte. Besonders im Blick ist die Regierungszeit von Sultan Muhammad V. im 14. Jahrhundert. Im Mittelpunkt steht eine Nachbildung des berühmten Löwenbrunnens. Der Brunnen wird von zwölf steinernen Löwen getragen. Außerdem zeigt die Ausstellung Objekte und erklärt die komplexe Geometrie der Verzierungen.\n\nDie Ausstellung ist bis zum 16. Mai 2027 zu sehen. Begleitend gibt es Gesprächsrunden über al-Andalus.",
-     "vokabeln": [
-      {
-       "de": "eröffnen",
-       "im_text": "eröffnet",
-       "erkl": "zum ersten Mal für Besucher öffnen"
-      },
-      {
-       "de": "einer Sache gewidmet sein",
-       "im_text": "gewidmet",
-       "erkl": "sich mit einem bestimmten Thema beschäftigen"
-      },
-      {
-       "de": "das Bauwerk",
-       "im_text": "Bauwerke",
-       "erkl": "ein großes Gebäude, zum Beispiel ein Palast oder eine Brücke"
-      },
-      {
-       "de": "regieren",
-       "im_text": "regierte",
-       "erkl": "ein Land führen und leiten"
-      },
-      {
-       "de": "die Nachbildung",
-       "im_text": "Nachbildung",
-       "erkl": "eine Kopie von einem Original"
-      },
-      {
-       "de": "die Verzierung",
-       "im_text": "Verzierungen",
-       "erkl": "Schmuck an einem Gebäude oder Gegenstand"
-      },
-      {
-       "de": "begleitend",
-       "im_text": "Begleitend",
-       "erkl": "zusätzlich, zur gleichen Zeit"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Worauf konzentriert sich die Ausstellung?",
-       "optionen": [
-        "auf die Römerzeit",
-        "auf die Zeit der Nasriden",
-        "auf das 20. Jahrhundert"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im Mittelpunkt steht der originale Löwenbrunnen.",
-       "richtig": false,
-       "erkl": "Es ist eine Nachbildung."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Ausstellung läuft bis Mai 2027.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo steht die Alhambra?",
-         "in Granada"
-        ],
-        [
-         "Wann regierte Muhammad V.?",
-         "im 14. Jahrhundert"
-        ],
-        [
-         "Wie viele Löwen tragen den Brunnen?",
-         "zwölf"
-        ],
-        [
-         "Worüber gibt es Gesprächsrunden?",
-         "über al-Andalus"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Ist eine Nachbildung im Museum genauso viel wert wie das Original vor Ort?",
-      "Welches historische Bauwerk hat dich am meisten beeindruckt?",
-      "Warum ist es wichtig, die Geschichte anderer Kulturen zu kennen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Ergänze die richtige Form von haben oder sein.",
-       "regel": "Bewegung von A nach B (gehen, fahren, fliegen) und Veränderung (werden, steigen) → sein.",
-       "items": [
-        {
-         "text": "Die Nasriden ___ über Granada regiert.",
-         "loesung": [
-          "haben"
-         ]
-        },
-        {
-         "text": "Viele Besucher ___ nach Granada gereist.",
-         "loesung": [
-          "sind"
-         ]
-        },
-        {
-         "text": "Ich ___ die Alhambra vor drei Jahren besucht.",
-         "loesung": [
-          "habe"
-         ]
-        },
-        {
-         "text": "Wir ___ durch die Gärten gegangen.",
-         "loesung": [
-          "sind"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wechselpräpositionen: wo? oder wohin?",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "regel": "Wohin? → Akkusativ. Wo? → Dativ. „um“ steht immer mit Akkusativ.",
-       "items": [
-        {
-         "text": "Wir gehen in ___ Ausstellung.",
-         "optionen": [
-          "die",
-          "der"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wir sind in ___ Ausstellung.",
-         "optionen": [
-          "die",
-          "der"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Herrscher lebten in ___ Palast.",
-         "optionen": [
-          "den",
-          "dem"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Löwen stehen um ___ Brunnen herum.",
-         "optionen": [
-          "den",
-          "dem"
-         ],
-         "richtig": 0
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Verb → Nomen",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "verzieren → die ___",
-         "loesung": [
-          "Verzierung"
-         ]
-        },
-        {
-         "text": "regieren → die ___",
-         "loesung": [
-          "Regierung"
-         ]
-        },
-        {
-         "text": "ausstellen → die ___",
-         "loesung": [
-          "Ausstellung"
-         ]
-        },
-        {
-         "text": "nachbilden → die ___",
-         "loesung": [
-          "Nachbildung"
-         ]
-        }
        ]
       }
      ]

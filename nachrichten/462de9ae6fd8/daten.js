@@ -4,6 +4,915 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-02",
+   "nachrichten": [
+    {
+     "kategorie": "Politik",
+     "titel": "Deutschland: Benzin soll nicht zu teuer werden",
+     "text": "In Deutschland soll es ab Januar einen Höchstpreis für Benzin und Diesel geben. Die Tankstellen dürfen dann nicht mehr Geld verlangen. Die Regierung hat sich jetzt auf diesen Plan geeinigt. Heute will das Kabinett ihn beschließen.\n\nBis jetzt gibt es einen Rabatt beim Tanken, aber er endet im Dezember. Der Höchstpreis soll ihn ersetzen. An der Autobahn darf Benzin aber etwas teurer sein. Fertig ist der Plan noch nicht: Der Bundestag und der Bundesrat müssen auch noch Ja sagen.",
+     "vokabeln": [
+      {
+       "de": "der Höchstpreis",
+       "im_text": "Höchstpreis",
+       "erkl": "der höchste Preis, den man verlangen darf"
+      },
+      {
+       "de": "die Tankstelle",
+       "im_text": "Tankstellen",
+       "erkl": "dort kauft man Benzin für das Auto"
+      },
+      {
+       "de": "verlangen",
+       "im_text": "verlangen",
+       "erkl": "hier: einen Preis haben wollen"
+      },
+      {
+       "de": "sich einigen",
+       "im_text": "geeinigt",
+       "erkl": "am Ende die gleiche Meinung haben"
+      },
+      {
+       "de": "der Rabatt",
+       "im_text": "Rabatt",
+       "erkl": "man muss weniger bezahlen als normal"
+      },
+      {
+       "de": "ersetzen",
+       "im_text": "ersetzen",
+       "erkl": "an die Stelle von etwas anderem kommen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Ab wann soll es den Höchstpreis geben?",
+       "optionen": [
+        "ab heute",
+        "ab Januar",
+        "ab Sommer"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "An der Autobahn darf Benzin etwas teurer sein.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Plan ist schon fertig.",
+       "richtig": false,
+       "erkl": "Der Bundestag und der Bundesrat müssen noch Ja sagen."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Was endet im Dezember?",
+         "der Rabatt beim Tanken"
+        ],
+        [
+         "Wer will den Plan heute beschließen?",
+         "das Kabinett"
+        ],
+        [
+         "Wofür gibt es den Höchstpreis?",
+         "für Benzin und Diesel"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Komparativ",
+       "anweisung": "Setze den Komparativ ein.",
+       "items": [
+        {
+         "text": "teuer → An der Autobahn ist Benzin ___.",
+         "loesung": [
+          "teurer"
+         ]
+        },
+        {
+         "text": "billig → Im Supermarkt ist Kaffee oft ___.",
+         "loesung": [
+          "billiger"
+         ]
+        },
+        {
+         "text": "schnell → Mit dem Auto bin ich ___ als mit dem Bus.",
+         "loesung": [
+          "schneller"
+         ]
+        },
+        {
+         "text": "gut → Ein Höchstpreis ist ___ als nichts, sagen viele.",
+         "loesung": [
+          "besser"
+         ]
+        }
+       ],
+       "regel": "Komparativ: Adjektiv + -er (billiger, schneller). Achtung: teuer → teurer, gut → besser."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "mit + Dativ",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Ich fahre mit ___ Auto.",
+         "optionen": [
+          "das",
+          "dem",
+          "den"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Viele fahren mit ___ Bahn.",
+         "optionen": [
+          "die",
+          "der",
+          "den"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ich bezahle mit ___ Karte.",
+         "optionen": [
+          "meiner",
+          "meine"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Er fährt mit ___ Freunden nach Lüttich.",
+         "optionen": [
+          "seine",
+          "seinen"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "mit + Dativ: mit dem Auto, mit der Bahn, mit meiner Karte, mit seinen Freunden."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter rund ums Tanken",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Tankstelle",
+         "dort kauft man Benzin"
+        ],
+        [
+         "der Rabatt",
+         "man zahlt weniger"
+        ],
+        [
+         "der Höchstpreis",
+         "teurer darf es nicht sein"
+        ],
+        [
+         "die Autobahn",
+         "eine große, schnelle Straße"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Hast du ein Auto? Wie oft tankst du?",
+      "Was ist in deinem Land in letzter Zeit teurer geworden?"
+     ]
+    },
+    {
+     "kategorie": "Wirtschaft",
+     "titel": "Christine Lagarde: Bald ein neuer Job?",
+     "text": "Christine Lagarde ist die Chefin der Europäischen Zentralbank (EZB). Im Februar hört sie dort auf. Jetzt berichten Nachrichtenagenturen: Sie soll die neue Chefin des Weltwirtschaftsforums (WEF) werden. Das Forum ist bekannt für sein großes Treffen in Davos in der Schweiz. Schon am Freitag könnte Lagarde gewählt werden. Sie ist offenbar die einzige Kandidatin. Offiziell ist das aber noch nicht.\n\nLagarde hat viel Erfahrung. Vor der EZB war sie acht Jahre lang Chefin des Internationalen Währungsfonds.",
+     "vokabeln": [
+      {
+       "de": "die Chefin",
+       "im_text": "Chefin",
+       "erkl": "die Frau, die eine Firma oder Organisation leitet"
+      },
+      {
+       "de": "berichten",
+       "im_text": "berichten",
+       "erkl": "erzählen, was passiert ist"
+      },
+      {
+       "de": "das Treffen",
+       "im_text": "Treffen",
+       "erkl": "Menschen kommen zusammen"
+      },
+      {
+       "de": "wählen",
+       "im_text": "gewählt",
+       "erkl": "mit einer Abstimmung bestimmen, wer etwas wird"
+      },
+      {
+       "de": "die Kandidatin",
+       "im_text": "Kandidatin",
+       "erkl": "eine Frau, die gewählt werden möchte"
+      },
+      {
+       "de": "offiziell",
+       "im_text": "Offiziell",
+       "erkl": "von der Organisation selbst bestätigt"
+      },
+      {
+       "de": "die Erfahrung",
+       "im_text": "Erfahrung",
+       "erkl": "das, was man in vielen Jahren gelernt hat"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo findet das große Treffen des WEF statt?",
+       "optionen": [
+        "in Paris",
+        "in Davos",
+        "in Frankfurt"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Lagarde ist schon offiziell die Chefin des WEF.",
+       "richtig": false,
+       "erkl": "Das ist noch nicht offiziell. Sie könnte am Freitag gewählt werden."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Lagarde hört im Februar bei der EZB auf.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wann könnte Lagarde gewählt werden?",
+         "am Freitag"
+        ],
+        [
+         "Wie lange war sie Chefin des Währungsfonds?",
+         "acht Jahre"
+        ],
+        [
+         "Wie viele Kandidatinnen gibt es?",
+         "offenbar nur eine"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Genitiv",
+       "anweisung": "Wähle den richtigen Artikel.",
+       "items": [
+        {
+         "text": "Lagarde ist die Chefin ___ Zentralbank.",
+         "optionen": [
+          "der",
+          "die",
+          "dem"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Das Treffen ___ Forums ist in Davos.",
+         "optionen": [
+          "dem",
+          "des",
+          "das"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Sie war Chefin ___ Internationalen Währungsfonds.",
+         "optionen": [
+          "des",
+          "dem"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Davos liegt im Osten ___ Schweiz.",
+         "optionen": [
+          "die",
+          "der"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Genitiv: die → der (die Chefin der Bank). der/das → des + -s (des Forums, des Währungsfonds)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "werden",
+       "anweisung": "Setze die richtige Form von werden ein.",
+       "items": [
+        {
+         "text": "Lagarde ___ vielleicht die neue Chefin.",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Ich ___ nächstes Jahr nach Davos fahren.",
+         "loesung": [
+          "werde"
+         ]
+        },
+        {
+         "text": "___ du am Freitag die Nachrichten schauen?",
+         "loesung": [
+          "Wirst"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (29.11.): werden für die Zukunft: ich werde, du wirst, er/sie/es wird."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Chefin",
+         "leitet eine Organisation"
+        ],
+        [
+         "die Kandidatin",
+         "möchte gewählt werden"
+        ],
+        [
+         "das Treffen",
+         "Menschen kommen zusammen"
+        ],
+        [
+         "die Erfahrung",
+         "was man in vielen Jahren lernt"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Möchtest du einmal Chef oder Chefin einer großen Organisation sein? Warum (nicht)?",
+      "Was ist für einen Job wichtiger: Erfahrung oder neue Ideen?"
+     ]
+    },
+    {
+     "kategorie": "Wetter",
+     "titel": "Belgien: So kalt war kein November in diesem Jahrhundert",
+     "text": "In Belgien war der November 2026 so kalt wie kein anderer November in diesem Jahrhundert. Das hat das Königliche Meteorologische Institut (KMI) am Dienstag gesagt. Die Temperatur lag im Durchschnitt bei 4,8 Grad. Normal sind 7,2 Grad.\n\nAm kältesten war es am 24. November in Elsenborn: minus 11,9 Grad. In Uccle bei Brüssel gab es acht Tage mit Frost. Normal sind dort nur drei oder vier. Seit 1991 waren nur die Novembermonate 1993 und 1998 noch kälter.",
+     "vokabeln": [
+      {
+       "de": "das Jahrhundert",
+       "im_text": "Jahrhundert",
+       "erkl": "100 Jahre"
+      },
+      {
+       "de": "die Temperatur",
+       "im_text": "Temperatur",
+       "erkl": "wie warm oder kalt es ist"
+      },
+      {
+       "de": "der Durchschnitt",
+       "im_text": "Durchschnitt",
+       "erkl": "der mittlere Wert von vielen Zahlen"
+      },
+      {
+       "de": "normal",
+       "im_text": "Normal",
+       "erkl": "so wie meistens"
+      },
+      {
+       "de": "der Frost",
+       "im_text": "Frost",
+       "erkl": "Temperatur unter null Grad, Wasser wird zu Eis"
+      },
+      {
+       "de": "kälter",
+       "im_text": "kälter",
+       "erkl": "noch mehr kalt (Komparativ von kalt)"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie warm war es im November im Durchschnitt?",
+       "optionen": [
+        "4,8 Grad",
+        "7,2 Grad",
+        "11,9 Grad"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Am kältesten war es in Elsenborn.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der November 1998 war wärmer als der November 2026.",
+       "richtig": false,
+       "erkl": "Der November 1998 war noch kälter."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie viele Frosttage gab es in Uccle?",
+         "acht"
+        ],
+        [
+         "Wann war der kälteste Tag?",
+         "am 24. November"
+        ],
+        [
+         "Wer hat die Zahlen genannt?",
+         "das KMI"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Komparativ und Superlativ",
+       "anweisung": "Setze die richtige Form ein.",
+       "items": [
+        {
+         "text": "kalt → 1998 war es noch ___.",
+         "loesung": [
+          "kälter"
+         ]
+        },
+        {
+         "text": "warm → Normal ist der November ___.",
+         "loesung": [
+          "wärmer"
+         ]
+        },
+        {
+         "text": "lang → Im Winter sind die Nächte ___ als im Sommer.",
+         "loesung": [
+          "länger"
+         ]
+        },
+        {
+         "text": "kalt → Am ___ war es in Elsenborn.",
+         "loesung": [
+          "kältesten"
+         ]
+        }
+       ],
+       "regel": "kalt → kälter → am kältesten. warm → wärmer, lang → länger (a → ä)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Genitiv",
+       "anweisung": "Wähle den richtigen Artikel.",
+       "items": [
+        {
+         "text": "Der 24. November war der kälteste Tag ___ Monats.",
+         "optionen": [
+          "dem",
+          "des"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Uccle liegt im Süden ___ Stadt Brüssel.",
+         "optionen": [
+          "der",
+          "die"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Zahlen ___ Instituts sind neu.",
+         "optionen": [
+          "des",
+          "dem"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Genitiv: die → der (der Stadt). der/das → des + -s (des Monats, des Instituts)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wörter vom 29.11.",
+       "anweisung": "Setze das passende Wort ein.",
+       "items": [
+        {
+         "text": "Nach meinem Lauf dehne ich ___.",
+         "loesung": [
+          "mich"
+         ]
+        },
+        {
+         "text": "Ich ___ jeden Morgen auf das Thermometer. (schauen)",
+         "loesung": [
+          "schaue"
+         ]
+        },
+        {
+         "text": "Ich ___, dass es bald Schnee geben wird. (erwarten)",
+         "loesung": [
+          "erwarte"
+         ]
+        },
+        {
+         "text": "Für einen langen Lauf brauche ich eine gute ___. (die Kraft, lange zu laufen)",
+         "loesung": [
+          "Ausdauer"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (29.11.): sich dehnen, schauen auf, erwarten, die Ausdauer."
+      }
+     ],
+     "diskussion": [
+      "Magst du kaltes Wetter? Was machst du im Winter gern?",
+      "Gehst du auch im Winter laufen? Wie bewegst du dich, wenn es kalt ist?"
+     ]
+    },
+    {
+     "kategorie": "Natur",
+     "titel": "Ein Wurm aus der Tiefsee heißt wie Dolly Parton",
+     "text": "Forscher aus London und Göteborg haben eine neue Tierart aus der Tiefsee beschrieben. Es ist ein kleiner Wurm, nur 14 Millimeter lang. Er hat einen besonderen Namen: Bathyadmetella dollypartonae. Seine langen Anhänge erinnern die Forscher an die blonden Haare der Country-Sängerin Dolly Parton.\n\nEin Schiff hat den Wurm schon 2008 im Meer bei der Antarktis gefunden. Erst jetzt haben die Forscher ihn genau untersucht. Das Meer dort wird wärmer, deshalb wollen sie die Tiere gut kennen.",
+     "vokabeln": [
+      {
+       "de": "die Tiefsee",
+       "im_text": "Tiefsee",
+       "erkl": "der sehr tiefe Teil vom Meer"
+      },
+      {
+       "de": "die Tierart",
+       "im_text": "Tierart",
+       "erkl": "eine Gruppe von Tieren, die gleich sind"
+      },
+      {
+       "de": "besonders",
+       "im_text": "besonderen",
+       "erkl": "nicht normal, speziell"
+      },
+      {
+       "de": "der Anhang",
+       "im_text": "Anhänge",
+       "erkl": "hier: ein langes Teil am Körper"
+      },
+      {
+       "de": "erinnern an",
+       "im_text": "erinnern",
+       "erkl": "an etwas denken lassen"
+      },
+      {
+       "de": "untersuchen",
+       "im_text": "untersucht",
+       "erkl": "genau anschauen und prüfen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie lang ist der Wurm?",
+       "optionen": [
+        "14 Zentimeter",
+        "14 Millimeter",
+        "14 Meter"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Man hat den Wurm erst 2026 gefunden.",
+       "richtig": false,
+       "erkl": "Man hat ihn schon 2008 gefunden."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Wurm lebt im Meer bei der Antarktis.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Woher kommen die Forscher?",
+         "aus London und Göteborg"
+        ],
+        [
+         "Woran erinnern die Anhänge?",
+         "an die blonden Haare von Dolly Parton"
+        ],
+        [
+         "Warum wollen die Forscher die Tiere kennen?",
+         "weil das Meer dort wärmer wird"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "mit + Dativ",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Die Expedition ist 2008 mit ___ Schiff gefahren.",
+         "optionen": [
+          "einem",
+          "ein"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Beim Tauchen schwimme ich mit ___ Fischen.",
+         "optionen": [
+          "die",
+          "den"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ich tauche immer mit ___ Freundin.",
+         "optionen": [
+          "meiner",
+          "meine"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Man untersucht den Wurm mit ___ Mikroskop.",
+         "optionen": [
+          "das",
+          "dem"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "mit + Dativ: mit einem Schiff, mit den Fischen (Plural + -n), mit meiner Freundin, mit dem Mikroskop."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "gefallen",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Der Name ___ mir.",
+         "optionen": [
+          "gefällt",
+          "gefallen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Bilder vom Meer ___ uns sehr.",
+         "optionen": [
+          "gefällt",
+          "gefallen"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "___ dir Tiere aus der Tiefsee?",
+         "optionen": [
+          "Gefällt",
+          "Gefallen"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Das Tauchen ___ ihm sehr.",
+         "optionen": [
+          "gefällt",
+          "gefallen"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "gefallen + Dativ: Das gefällt mir (Singular). Die Bilder gefallen mir (Plural)."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wasser-Wörter",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Meer",
+         "großes Salzwasser"
+        ],
+        [
+         "der See",
+         "Wasser mitten im Land"
+        ],
+        [
+         "die Tiefsee",
+         "sehr tief unten im Meer"
+        ],
+        [
+         "tauchen",
+         "unter Wasser schwimmen"
+        ]
+       ],
+       "regel": "Wiederholung (29.11.): das Meer ≠ der See."
+      }
+     ],
+     "diskussion": [
+      "Möchtest du einmal in der Tiefsee tauchen? Was möchtest du sehen?",
+      "Welches Tier hast du beim Tauchen schon gesehen?"
+     ]
+    },
+    {
+     "kategorie": "Kino",
+     "titel": "Kino: Der neue Panem-Film bleibt auf Platz eins",
+     "text": "In den USA war Thanksgiving ein wichtiges Wochenende für das Kino. Der neue Film aus der Reihe „Die Tribute von Panem“ war wieder auf Platz eins. In fünf Tagen hat er etwa 83,5 Millionen Dollar eingespielt. Auf Platz zwei war die Komödie „Focker In-Law“, auf Platz drei der Disney-Film „Hexed“.\n\nInsgesamt war das Wochenende aber schwach. Alle Filme zusammen haben rund 218 Millionen Dollar eingespielt. Das sind etwa 24 Prozent weniger als im letzten Jahr.",
+     "vokabeln": [
+      {
+       "de": "die Reihe",
+       "im_text": "Reihe",
+       "erkl": "mehrere Filme, die zusammengehören"
+      },
+      {
+       "de": "einspielen",
+       "im_text": "eingespielt",
+       "erkl": "mit einem Film Geld verdienen"
+      },
+      {
+       "de": "die Komödie",
+       "im_text": "Komödie",
+       "erkl": "ein lustiger Film"
+      },
+      {
+       "de": "insgesamt",
+       "im_text": "Insgesamt",
+       "erkl": "alles zusammen"
+      },
+      {
+       "de": "schwach",
+       "im_text": "schwach",
+       "erkl": "nicht stark, nicht gut"
+      },
+      {
+       "de": "weniger",
+       "im_text": "weniger",
+       "erkl": "nicht so viel"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Welcher Film war auf Platz eins?",
+       "optionen": [
+        "„Hexed“",
+        "„Focker In-Law“",
+        "der neue Panem-Film"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Wochenende war für die Kinos sehr stark.",
+       "richtig": false,
+       "erkl": "Es war schwach: etwa 24 Prozent weniger als im letzten Jahr."
+      },
+      {
+       "typ": "rf",
+       "aussage": "„Hexed“ ist ein Film von Disney.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie viel hat der Panem-Film in fünf Tagen eingespielt?",
+         "etwa 83,5 Millionen Dollar"
+        ],
+        [
+         "Welcher Film war auf Platz zwei?",
+         "„Focker In-Law“"
+        ],
+        [
+         "Wie viel haben alle Filme zusammen eingespielt?",
+         "rund 218 Millionen Dollar"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "gefallen",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Der Film ___ mir gut.",
+         "optionen": [
+          "gefallen",
+          "gefällt"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Komödien ___ meinen Kindern.",
+         "optionen": [
+          "gefällt",
+          "gefallen"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Hat dir „Der Pate“ ___?",
+         "optionen": [
+          "gefallen",
+          "gefällt"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "gefallen + Dativ. Perfekt: Der Film hat mir gefallen."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Komparativ",
+       "anweisung": "Setze den Komparativ ein.",
+       "items": [
+        {
+         "text": "gut → Der Panem-Film war ___ als „Hexed“.",
+         "loesung": [
+          "besser"
+         ]
+        },
+        {
+         "text": "schwach → Dieses Jahr war das Wochenende ___ als letztes Jahr.",
+         "loesung": [
+          "schwächer"
+         ]
+        },
+        {
+         "text": "viel → Der Panem-Film hat ___ Geld eingespielt als die anderen.",
+         "loesung": [
+          "mehr"
+         ]
+        },
+        {
+         "text": "lustig → Eine Komödie ist ___ als ein Drama.",
+         "loesung": [
+          "lustiger"
+         ]
+        }
+       ],
+       "regel": "gut → besser, viel → mehr, schwach → schwächer, lustig → lustiger."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wortfamilie: veranstalten",
+       "anweisung": "Setze das passende Wort ein.",
+       "items": [
+        {
+         "text": "veranstalten → die ___",
+         "loesung": [
+          "Veranstaltung"
+         ]
+        },
+        {
+         "text": "veranstalten → der ___ (eine Person)",
+         "loesung": [
+          "Veranstalter"
+         ]
+        },
+        {
+         "text": "Das Kino ___ im Dezember ein Filmfestival. (veranstalten)",
+         "loesung": [
+          "veranstaltet"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (29.11.): veranstalten, die Veranstaltung, der Veranstalter."
+      }
+     ],
+     "diskussion": [
+      "Welcher Film hat dir zuletzt gut gefallen?",
+      "Gehst du lieber ins Kino oder schaust du Filme zu Hause?",
+      "Sind alte Filme wie „Der Pate“ besser als neue Filme? Warum (nicht)?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-01",
    "nachrichten": [
     {
@@ -4830,1074 +5739,6 @@ window.NACHRICHTEN = {
          "unbeliebt"
         ]
        ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-25",
-   "nachrichten": [
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Erster Ausländer auf Chinas Raumstation",
-     "text": "China hat eine eigene Raumstation im All. Sie heißt Tiangong. Am Mittwoch ist eine neue Mission gestartet: Die Rakete ist aus der Wüste Gobi ins All geflogen. An Bord sind drei Astronauten.\n\nEiner von ihnen ist ein Pilot aus Pakistan. Er ist der erste Ausländer, der die chinesische Station besucht. Er bleibt nur ein paar Tage und macht wissenschaftliche Experimente. China und Pakistan arbeiten schon seit vielen Jahren in der Raumfahrt zusammen.",
-     "vokabeln": [
-      {
-       "de": "eigen",
-       "im_text": "eigene",
-       "erkl": "es gehört nur dir"
-      },
-      {
-       "de": "die Mission",
-       "im_text": "Mission",
-       "erkl": "eine wichtige Aufgabe; hier: ein Flug ins All"
-      },
-      {
-       "de": "die Wüste",
-       "im_text": "Wüste",
-       "erkl": "ein sehr trockenes Land mit viel Sand und Steinen"
-      },
-      {
-       "de": "der Ausländer",
-       "im_text": "Ausländer",
-       "erkl": "eine Person aus einem anderen Land"
-      },
-      {
-       "de": "wissenschaftlich",
-       "im_text": "wissenschaftliche",
-       "erkl": "so, wie Forscher arbeiten"
-      },
-      {
-       "de": "zusammenarbeiten",
-       "im_text": "zusammen",
-       "erkl": "gemeinsam an etwas arbeiten"
-      },
-      {
-       "de": "die Raumfahrt",
-       "im_text": "Raumfahrt",
-       "erkl": "alles rund um Flüge ins All"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Woher kommt der Pilot?",
-       "optionen": [
-        "aus China",
-        "aus Pakistan",
-        "aus Indien"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Pilot bleibt ein halbes Jahr auf der Station.",
-       "richtig": false,
-       "erkl": "Er bleibt nur ein paar Tage."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Rakete ist aus der Wüste Gobi gestartet.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie heißt die Station?",
-         "Tiangong"
-        ],
-        [
-         "Wie viele Astronauten sind an Bord?",
-         "drei"
-        ],
-        [
-         "Was macht der Pilot auf der Station?",
-         "Experimente"
-        ],
-        [
-         "Seit wann arbeiten China und Pakistan zusammen?",
-         "seit vielen Jahren"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist diese Mission etwas Besonderes?",
-       "loesung": "Weil zum ersten Mal ein Ausländer die chinesische Station besucht."
-      }
-     ],
-     "diskussion": [
-      "Würdest du gern ins All fliegen? Warum (nicht)?",
-      "Sollen Länder im All mehr zusammenarbeiten?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Ergänze das Partizip.",
-       "items": [
-        {
-         "text": "starten → Die Mission ist ___.",
-         "loesung": [
-          "gestartet"
-         ]
-        },
-        {
-         "text": "fliegen → Die Rakete ist ins All ___.",
-         "loesung": [
-          "geflogen"
-         ]
-        },
-        {
-         "text": "besuchen → Er hat die Station ___.",
-         "loesung": [
-          "besucht"
-         ]
-        },
-        {
-         "text": "machen → Er hat Experimente ___.",
-         "loesung": [
-          "gemacht"
-         ]
-        }
-       ],
-       "regel": "Bewegung von A nach B (fliegen, fahren, starten) und Veränderung → sein. Die meisten anderen Verben → haben."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "starten",
-         "landen"
-        ],
-        [
-         "kurz",
-         "lang"
-        ],
-        [
-         "der erste",
-         "der letzte"
-        ],
-        [
-         "zusammen",
-         "allein"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Komparativ",
-       "anweisung": "Ergänze den Komparativ.",
-       "items": [
-        {
-         "text": "Die Rakete ist ___ als ein Flugzeug. (schnell)",
-         "loesung": [
-          "schneller"
-         ]
-        },
-        {
-         "text": "Die Station ist ___ als ein Haus. (groß)",
-         "loesung": [
-          "größer"
-         ]
-        },
-        {
-         "text": "Ein paar Tage sind ___ als ein Jahr. (kurz)",
-         "loesung": [
-          "kürzer"
-         ]
-        },
-        {
-         "text": "Das All ist ___ als die Wüste. (kalt)",
-         "loesung": [
-          "kälter"
-         ]
-        }
-       ],
-       "regel": "Komparativ: Adjektiv + -er (+ als). Oft mit Umlaut: groß → größer, kurz → kürzer."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Genitiv",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "der Besuch ___ Piloten",
-         "optionen": [
-          "des",
-          "dem",
-          "den"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "die Experimente ___ Astronauten (Plural)",
-         "optionen": [
-          "der",
-          "den",
-          "des"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "der Start ___ Mission",
-         "optionen": [
-          "der",
-          "die",
-          "des"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Genitiv: der/das → des, die → der, Plural → der."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "USA planen neue Zölle – auch gegen die EU",
-     "text": "Die US-Regierung plant offenbar neue Zölle. Das berichtet die Nachrichtenagentur AP. Betroffen sind 16 Handelspartner, zum Beispiel die EU, China, Japan, Indien, Mexiko und die Schweiz.\n\nDie USA sagen: Diese Länder produzieren zu viel und unterstützen ihre Firmen mit Geld vom Staat. Wie hoch die neuen Zölle werden, ist noch nicht klar. Das Oberste Gericht der USA hat frühere Zölle von Präsident Trump gestoppt. Die neuen Zölle sollen sie jetzt ersetzen.",
-     "vokabeln": [
-      {
-       "de": "der Zoll",
-       "im_text": "Zölle",
-       "erkl": "Geld, das man zahlt, wenn Waren über die Grenze kommen"
-      },
-      {
-       "de": "offenbar",
-       "im_text": "offenbar",
-       "erkl": "es sieht so aus, aber es ist nicht offiziell"
-      },
-      {
-       "de": "betroffen",
-       "im_text": "Betroffen",
-       "erkl": "etwas passiert mit dir, oft etwas Negatives"
-      },
-      {
-       "de": "der Handelspartner",
-       "im_text": "Handelspartner",
-       "erkl": "ein Land, mit dem man kauft und verkauft"
-      },
-      {
-       "de": "unterstützen",
-       "im_text": "unterstützen",
-       "erkl": "helfen"
-      },
-      {
-       "de": "das Gericht",
-       "im_text": "Gericht",
-       "erkl": "dort entscheiden Richter über Gesetze und Streit"
-      },
-      {
-       "de": "ersetzen",
-       "im_text": "ersetzen",
-       "erkl": "statt etwas Altem etwas Neues nehmen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Handelspartner sind betroffen?",
-       "optionen": [
-        "6",
-        "16",
-        "60"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Höhe der neuen Zölle ist schon klar.",
-       "richtig": false,
-       "erkl": "Das ist noch nicht klar."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Auch die Schweiz ist betroffen.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer hat das berichtet?",
-         "die Nachrichtenagentur AP"
-        ],
-        [
-         "Wer hat frühere Zölle gestoppt?",
-         "das Oberste Gericht der USA"
-        ],
-        [
-         "Was sollen die neuen Zölle machen?",
-         "die alten Zölle ersetzen"
-        ],
-        [
-         "Was machen die Länder laut USA?",
-         "Sie produzieren zu viel."
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum wollen die USA neue Zölle?",
-       "loesung": "Weil die Länder laut USA zu viel produzieren und ihre Firmen mit Geld vom Staat unterstützen."
-      }
-     ],
-     "diskussion": [
-      "Kaufst du oft Produkte aus anderen Ländern?",
-      "Sind Zölle gut oder schlecht für die Menschen? Warum?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Verb → Nomen",
-       "anweisung": "Ergänze das Nomen.",
-       "items": [
-        {
-         "text": "produzieren → die ___",
-         "loesung": [
-          "Produktion"
-         ]
-        },
-        {
-         "text": "unterstützen → die ___",
-         "loesung": [
-          "Unterstützung"
-         ]
-        },
-        {
-         "text": "berichten → der ___",
-         "loesung": [
-          "Bericht"
-         ]
-        },
-        {
-         "text": "planen → der ___",
-         "loesung": [
-          "Plan"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Rechnen mit Zöllen",
-       "anweisung": "Wie viel kostet das Produkt mit Zoll?",
-       "items": [
-        {
-         "text": "100 Dollar + 10 Prozent Zoll = ?",
-         "optionen": [
-          "100 Dollar",
-          "110 Dollar",
-          "1000 Dollar"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "50 Dollar + 20 Prozent Zoll = ?",
-         "optionen": [
-          "52 Dollar",
-          "60 Dollar",
-          "70 Dollar"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "200 Dollar + 15 Prozent Zoll = ?",
-         "optionen": [
-          "215 Dollar",
-          "230 Dollar",
-          "300 Dollar"
-         ],
-         "richtig": 1
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Komparativ",
-       "anweisung": "Ergänze den Komparativ.",
-       "items": [
-        {
-         "text": "Mit Zoll ist ein Produkt ___. (teuer)",
-         "loesung": [
-          "teurer"
-         ]
-        },
-        {
-         "text": "Ohne Zoll ist es ___. (billig)",
-         "loesung": [
-          "billiger"
-         ]
-        },
-        {
-         "text": "Die neuen Zölle sind vielleicht ___ als die alten. (hoch)",
-         "loesung": [
-          "höher"
-         ]
-        }
-       ],
-       "regel": "Achtung: teuer → teurer, hoch → höher."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Genitiv",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "die Firmen ___ Länder",
-         "optionen": [
-          "der",
-          "den",
-          "des"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "die Pläne ___ Präsidenten",
-         "optionen": [
-          "des",
-          "dem",
-          "der"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "die Entscheidung ___ Gerichts",
-         "optionen": [
-          "des",
-          "dem",
-          "der"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Genitiv: der/das → des, Plural → der."
-      }
-     ]
-    },
-    {
-     "kategorie": "Kultur",
-     "titel": "Buch Wien: Die große Bücherwoche beginnt",
-     "text": "Am Mittwochabend beginnt in Wien die Buch Wien, die größte Buchmesse in Österreich. Kulturminister Andreas Babler eröffnet die Messe, der Journalist Michel Friedman hält eine Rede. Von Donnerstag bis Sonntag gibt es dann Lesungen, Gespräche und viele Bücher zum Kaufen.\n\nEin berühmter Gast ist der ungarische Autor László Krasznahorkai. Er hat den Literaturnobelpreis bekommen. Ein Schwerpunkt ist die Ukraine. Außerdem gibt es einen neuen Preis: Er erinnert an die Autorin Ingeborg Bachmann. Sie wurde vor 100 Jahren geboren.",
-     "vokabeln": [
-      {
-       "de": "die Buchmesse",
-       "im_text": "Buchmesse",
-       "erkl": "eine große Ausstellung für Bücher"
-      },
-      {
-       "de": "eröffnen",
-       "im_text": "eröffnet",
-       "erkl": "etwas offiziell beginnen"
-      },
-      {
-       "de": "eine Rede halten",
-       "im_text": "Rede",
-       "erkl": "vor vielen Menschen sprechen"
-      },
-      {
-       "de": "die Lesung",
-       "im_text": "Lesungen",
-       "erkl": "ein Autor liest aus seinem Buch vor"
-      },
-      {
-       "de": "der Schwerpunkt",
-       "im_text": "Schwerpunkt",
-       "erkl": "das wichtigste Thema"
-      },
-      {
-       "de": "erinnern an",
-       "im_text": "erinnert",
-       "erkl": "an etwas oder jemanden denken lassen"
-      },
-      {
-       "de": "geboren",
-       "im_text": "geboren",
-       "erkl": "auf die Welt gekommen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer eröffnet die Messe?",
-       "optionen": [
-        "der Bürgermeister",
-        "Kulturminister Andreas Babler",
-        "ein Fußballer"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "László Krasznahorkai kommt aus Ungarn.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Messe dauert nur einen Tag.",
-       "richtig": false,
-       "erkl": "Sie geht von Mittwochabend bis Sonntag."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer hält eine Rede?",
-         "Michel Friedman"
-        ],
-        [
-         "Was ist ein Schwerpunkt?",
-         "die Ukraine"
-        ],
-        [
-         "An wen erinnert der neue Preis?",
-         "an Ingeborg Bachmann"
-        ],
-        [
-         "Was hat Krasznahorkai bekommen?",
-         "den Literaturnobelpreis"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Liest du lieber Bücher oder E-Books?",
-      "Welches Buch würdest du einem Freund empfehlen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wer macht was?",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "der Autor",
-         "schreibt Bücher"
-        ],
-        [
-         "der Leser",
-         "liest Bücher"
-        ],
-        [
-         "der Minister",
-         "arbeitet für die Regierung"
-        ],
-        [
-         "der Journalist",
-         "schreibt für Zeitungen"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Ergänze das Partizip.",
-       "items": [
-        {
-         "text": "bekommen → Er hat den Nobelpreis ___.",
-         "loesung": [
-          "bekommen"
-         ]
-        },
-        {
-         "text": "lesen → Ich habe ein Buch ___.",
-         "loesung": [
-          "gelesen"
-         ]
-        },
-        {
-         "text": "gehen → Wir sind zur Messe ___.",
-         "loesung": [
-          "gegangen"
-         ]
-        },
-        {
-         "text": "kaufen → Hast du ein Buch ___?",
-         "loesung": [
-          "gekauft"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "gefallen + Dativ",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Das Buch gefällt ___. (ich)",
-         "optionen": [
-          "mir",
-          "mich",
-          "ich"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Messe gefällt ___. (wir)",
-         "optionen": [
-          "wir",
-          "uns",
-          "unser"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Gefällt ___ das Buch? (du)",
-         "optionen": [
-          "dich",
-          "du",
-          "dir"
-         ],
-         "richtig": 2
-        }
-       ],
-       "regel": "Wiederholung (24.11.): gefallen + Dativ → Mir gefällt es!"
-      },
-      {
-       "typ": "eingabe",
-       "titel": "mit + Dativ",
-       "anweisung": "Ergänze die richtige Form.",
-       "items": [
-        {
-         "text": "Ich gehe mit ___ Schwester zur Messe. (meine)",
-         "loesung": [
-          "meiner"
-         ]
-        },
-        {
-         "text": "Er spricht mit ___ Autor. (der)",
-         "loesung": [
-          "dem"
-         ]
-        },
-        {
-         "text": "Wir fahren mit ___ U-Bahn. (die)",
-         "loesung": [
-          "der"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (24.11.): mit + Dativ → mit meiner Schwester."
-      }
-     ]
-    },
-    {
-     "kategorie": "Kurioses",
-     "titel": "Zwei Truthähne dürfen weiterleben",
-     "text": "Am Donnerstag feiern die Amerikaner Thanksgiving. An diesem Tag essen viele Familien Truthahn. Eine alte Tradition im Weißen Haus ist deshalb ein bisschen lustig: Der Präsident „begnadigt“ jedes Jahr zwei Truthähne.\n\nAm Dienstag hat Donald Trump die Truthähne Freedom und Feathers begnadigt. Die Namen haben die Menschen online ausgewählt. Die zwei Vögel kommen aus West Virginia. Jetzt ziehen sie an die Universität Texas A&M. Seit 1989 gibt es diese Tradition jedes Jahr.",
-     "vokabeln": [
-      {
-       "de": "die Tradition",
-       "im_text": "Tradition",
-       "erkl": "etwas, das man schon sehr lange so macht"
-      },
-      {
-       "de": "das Weiße Haus",
-       "im_text": "Weißen Haus",
-       "erkl": "Haus und Büro des US-Präsidenten"
-      },
-      {
-       "de": "begnadigen",
-       "im_text": "begnadigt",
-       "erkl": "jemandem die Strafe schenken; hier: das Tier darf leben"
-      },
-      {
-       "de": "auswählen",
-       "im_text": "ausgewählt",
-       "erkl": "aus mehreren Dingen eins nehmen"
-      },
-      {
-       "de": "der Vogel",
-       "im_text": "Vögel",
-       "erkl": "ein Tier mit Federn und Flügeln"
-      },
-      {
-       "de": "ziehen",
-       "im_text": "ziehen",
-       "erkl": "an einen neuen Ort gehen, um dort zu wohnen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was essen viele Familien zu Thanksgiving?",
-       "optionen": [
-        "Fisch",
-        "Truthahn",
-        "Pizza"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Präsident hat die Namen ausgewählt.",
-       "richtig": false,
-       "erkl": "Die Menschen haben sie online ausgewählt."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Vögel kommen aus West Virginia.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann ist Thanksgiving?",
-         "am Donnerstag"
-        ],
-        [
-         "Wie heißen die Truthähne?",
-         "Freedom und Feathers"
-        ],
-        [
-         "Wohin ziehen sie?",
-         "an die Universität Texas A&M"
-        ],
-        [
-         "Seit wann gibt es die Tradition jedes Jahr?",
-         "seit 1989"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welche Traditionen gibt es in deinem Land vor Feiertagen?",
-      "Findest du diese Tradition lustig oder seltsam?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Ergänze das Partizip.",
-       "items": [
-        {
-         "text": "auswählen → Die Menschen haben die Namen ___.",
-         "loesung": [
-          "ausgewählt"
-         ]
-        },
-        {
-         "text": "begnadigen → Trump hat die Tiere ___.",
-         "loesung": [
-          "begnadigt"
-         ]
-        },
-        {
-         "text": "feiern → Wir haben Thanksgiving ___.",
-         "loesung": [
-          "gefeiert"
-         ]
-        },
-        {
-         "text": "kommen → Die Vögel sind aus West Virginia ___.",
-         "loesung": [
-          "gekommen"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Was passt zusammen?",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "der Truthahn",
-         "ein Vogel"
-        ],
-        [
-         "Thanksgiving",
-         "ein Fest"
-        ],
-        [
-         "das Weiße Haus",
-         "das Büro des Präsidenten"
-        ],
-        [
-         "die Universität",
-         "eine Hochschule"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Genitiv",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "das Büro ___ Präsidenten",
-         "optionen": [
-          "des",
-          "dem",
-          "den"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "die Namen ___ Vögel",
-         "optionen": [
-          "der",
-          "den",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "der Tag ___ Festes",
-         "optionen": [
-          "des",
-          "dem",
-          "der"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Genitiv: der/das → des (+s), Plural → der."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "gefallen + Dativ",
-       "anweisung": "Ergänze das Pronomen.",
-       "items": [
-        {
-         "text": "Die Tradition gefällt ___. (ich)",
-         "loesung": [
-          "mir"
-         ]
-        },
-        {
-         "text": "Gefällt ___ Thanksgiving? (du)",
-         "loesung": [
-          "dir"
-         ]
-        },
-        {
-         "text": "Der Name gefällt ___ nicht. (er)",
-         "loesung": [
-          "ihm"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (24.11.): gefallen + Dativ → Mir gefällt es!"
-      }
-     ]
-    },
-    {
-     "kategorie": "Wetter",
-     "titel": "Winter kommt früh: Schnee bis ins Flachland",
-     "text": "In Österreich kommt der Winter dieses Jahr früh. Am Mittwoch regnet oder schneit es zuerst im Süden. Am Donnerstag schneit es dann in vielen Teilen des Landes, auch in Wien und im Flachland. Im Süden und Osten sind bis zu 15 Zentimeter Neuschnee möglich.\n\nFür Wien ist das ungewöhnlich: Normalerweise liegt der erste Schnee dort erst Anfang Dezember. Im Westen bleibt es in tiefen Lagen teilweise grün. Die Meteorologen sagen aber: Die Prognose ist noch nicht ganz sicher.",
-     "vokabeln": [
-      {
-       "de": "das Flachland",
-       "im_text": "Flachland",
-       "erkl": "Land ohne Berge"
-      },
-      {
-       "de": "zuerst",
-       "im_text": "zuerst",
-       "erkl": "am Anfang, als Erstes"
-      },
-      {
-       "de": "der Neuschnee",
-       "im_text": "Neuschnee",
-       "erkl": "Schnee, der gerade gefallen ist"
-      },
-      {
-       "de": "möglich",
-       "im_text": "möglich",
-       "erkl": "es kann passieren"
-      },
-      {
-       "de": "ungewöhnlich",
-       "im_text": "ungewöhnlich",
-       "erkl": "nicht normal, selten"
-      },
-      {
-       "de": "die Lage",
-       "im_text": "Lagen",
-       "erkl": "hier: wie hoch ein Ort liegt"
-      },
-      {
-       "de": "die Prognose",
-       "im_text": "Prognose",
-       "erkl": "was Experten für die Zukunft sagen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo schneit es am Mittwoch zuerst?",
-       "optionen": [
-        "im Norden",
-        "im Süden",
-        "im Westen"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "In Wien liegt der erste Schnee normalerweise Anfang Dezember.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im Westen gibt es überall viel Schnee.",
-       "richtig": false,
-       "erkl": "In tiefen Lagen bleibt es teilweise grün."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann schneit es in Wien?",
-         "am Donnerstag"
-        ],
-        [
-         "Wie viel Neuschnee ist möglich?",
-         "bis zu 15 Zentimeter"
-        ],
-        [
-         "Wo bleibt es teilweise grün?",
-         "im Westen"
-        ],
-        [
-         "Was ist noch nicht ganz sicher?",
-         "die Prognose"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Wie ist der Winter in deinem Land?",
-      "Was machst du gern, wenn es schneit?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "früh",
-         "spät"
-        ],
-        [
-         "der Süden",
-         "der Norden"
-        ],
-        [
-         "der Westen",
-         "der Osten"
-        ],
-        [
-         "sicher",
-         "unsicher"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Ergänze das Partizip.",
-       "items": [
-        {
-         "text": "schneien → Es hat ___.",
-         "loesung": [
-          "geschneit"
-         ]
-        },
-        {
-         "text": "regnen → Es hat ___.",
-         "loesung": [
-          "geregnet"
-         ]
-        },
-        {
-         "text": "fallen → Viel Schnee ist ___.",
-         "loesung": [
-          "gefallen"
-         ]
-        },
-        {
-         "text": "bleiben → Der Schnee ist liegen ___.",
-         "loesung": [
-          "geblieben"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Komparativ",
-       "anweisung": "Ergänze den Komparativ.",
-       "items": [
-        {
-         "text": "Im Süden gibt es ___ Schnee als im Westen. (viel)",
-         "loesung": [
-          "mehr"
-         ]
-        },
-        {
-         "text": "Am Donnerstag ist es ___ als am Montag. (kalt)",
-         "loesung": [
-          "kälter"
-         ]
-        },
-        {
-         "text": "Der Schnee kommt ___ als normal. (früh)",
-         "loesung": [
-          "früher"
-         ]
-        }
-       ],
-       "regel": "Komparativ: Adjektiv + -er. Achtung: viel → mehr."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Genitiv",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "in vielen Teilen ___ Landes",
-         "optionen": [
-          "des",
-          "dem",
-          "der"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "der Beginn ___ Winters",
-         "optionen": [
-          "des",
-          "dem",
-          "den"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "das Ende ___ Woche",
-         "optionen": [
-          "der",
-          "die",
-          "des"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Genitiv: der/das → des (+s), die → der."
       }
      ]
     }
