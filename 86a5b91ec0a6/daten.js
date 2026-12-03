@@ -1402,6 +1402,160 @@ window.HEFT = {
           uebers: { fr: "Ton week-end prochain : écris 4–5 phrases avec « werden »." }
         }
       ]
+    },
+    {
+      id: "2026-12-01",
+      titel: "aufhören, bereuen, Wer/Wen und Wörter zu Sport und Musik",
+      vokabeln: [
+        { de: "aufhören (mit + Dativ)", en: "to stop, to quit", fr: "arrêter", beispiel: "Ich habe vor sechs Jahren mit dem Laufen aufgehört." },
+        { de: "bereuen", en: "to regret", fr: "regretter", beispiel: "Ich bereue meine Entscheidung nicht." },
+        { de: "die Verletzung", en: "the injury", fr: "la blessure", beispiel: "Nach der Verletzung konnte ich nicht laufen." },
+        { de: "die Rennstrecke", en: "the race track", fr: "le circuit (de course)", beispiel: "Die Rennstrecke ist sehr lang." },
+        { de: "beeindruckend", en: "impressive", fr: "impressionnant", beispiel: "Das Konzert war beeindruckend." },
+        { de: "witzig", en: "funny", fr: "drôle, rigolo", beispiel: "Mein Freund ist sehr witzig." },
+        { de: "der Witz", en: "the joke", fr: "la blague", beispiel: "Kennst du einen guten Witz?" },
+        { de: "die Jahreszeit", en: "the season", fr: "la saison", beispiel: "Meine Lieblingsjahreszeit ist der Sommer." },
+        { de: "das Lied", en: "the song", fr: "la chanson", beispiel: "Was ist dein Lieblingslied?" },
+        { de: "die Verwandten", en: "the relatives", fr: "les membres de la famille, les parents", beispiel: "An Weihnachten besuchen wir unsere Verwandten." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["die Verletzung", "la blessure"], ["die Rennstrecke", "le circuit"], ["das Lied", "la chanson"], ["der Krieg", "la guerre"], ["der Witz", "la blague"]],
+          regel: "Neue Wörter der Stunde.",
+          uebers: { fr: "Relie les mots à leur traduction." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Ich habe vor sechs Jahren mit dem Fußball ___. (arrêter)",
+          antworten: ["aufgehört"],
+          regel: "aufhören ist trennbar: Perfekt hat aufgehört (ge- steht in der Mitte). aufhören mit + Dativ.",
+          uebers: { fr: "Complète avec le participe passé de « aufhören »." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich bereue ___ Entscheidung nicht.",
+          optionen: ["meine", "meiner", "meinem"], richtig: 0,
+          regel: "bereuen + Akkusativ: die Entscheidung → meine Entscheidung.",
+          uebers: { fr: "Choisis la bonne forme (accusatif)." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Nach meiner ___ konnte ich drei Monate nicht laufen.",
+          optionen: ["Verletzung", "verletzt", "verletzen"], richtig: 0,
+          regel: "verletzen (Verb) → die Verletzung (Nomen). Nomen auf -ung sind immer feminin: nach meiner Verletzung.",
+          uebers: { fr: "Choisis le bon mot (nom)." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich war beeindruckt ___ der Rennstrecke.",
+          optionen: ["von", "mit", "für"], richtig: 0,
+          regel: "beeindruckt sein von + Dativ = être impressionné par.",
+          uebers: { fr: "Choisis la bonne préposition." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Der Grand Prix war wirklich ___!",
+          optionen: ["beeindruckend", "beeindruckt", "Eindruck"], richtig: 0,
+          regel: "beeindruckend = impressionnant (die Sache). beeindruckt = impressionné (die Person): Ich war beeindruckt.",
+          uebers: { fr: "Choisis le bon mot (« impressionnant »)." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Die Stadt ___ jedes Jahr ein großes Festival. (veranstalten)",
+          antworten: ["veranstaltet"],
+          regel: "veranstalten = organiser: er/sie/es veranstaltet (nach -t kommt -et).",
+          uebers: { fr: "Conjugue le verbe « veranstalten »." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Im ___ ist es kalt und es schneit.",
+          optionen: ["Winter", "Sommer", "Frühling"], richtig: 0,
+          regel: "Die vier Jahreszeiten sind maskulin: der Winter, der Frühling, der Sommer, der Herbst → im Winter.",
+          uebers: { fr: "Choisis la bonne saison." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "___ hörst du gern? – Ich höre gern französische Rapper.",
+          optionen: ["Wen", "Wer", "Wem"], richtig: 0,
+          regel: "Wer? = Nominativ (qui est-ce qui, sujet). Wen? = Akkusativ (qui est-ce que, objet).",
+          uebers: { fr: "Choisis le bon mot interrogatif." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "___ singt dieses Lied?",
+          optionen: ["Wer", "Wen", "Wem"], richtig: 0,
+          regel: "Die Person singt selbst (Subjekt) → Wer?",
+          uebers: { fr: "Choisis le bon mot interrogatif." }
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Ich", "bereue", "nicht,", "dass", "ich", "aufgehört", "habe."],
+          loesung: "Ich bereue nicht, dass ich aufgehört habe.",
+          regel: "Im dass-Satz steht das Verb am Ende: …, dass ich aufgehört habe.",
+          uebers: { fr: "Mets les mots dans le bon ordre." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Dein Witz ist sehr ___!",
+          optionen: ["witzig", "Witz", "witzigen"], richtig: 0,
+          regel: "der Witz (Nomen) → witzig (Adjektiv mit -ig). lustig bedeutet fast dasselbe.",
+          uebers: { fr: "Choisis le bon mot (adjectif)." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Morgen ___ es Schnee geben.",
+          optionen: ["wird", "werde", "werden"], richtig: 0,
+          regel: "Wiederholung (29.11.): werden + Infinitiv: es wird … geben.",
+          uebers: { fr: "Choisis la bonne forme de « werden »." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Nach dem Lauf dehne ich ___.",
+          antworten: ["mich"],
+          regel: "Wiederholung (29.11.): sich dehnen ist reflexiv: ich dehne mich.",
+          uebers: { fr: "Complète avec le pronom réfléchi." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Was bedeutet „erwarten“?",
+          optionen: ["s'attendre à", "espérer", "regretter"], richtig: 0,
+          regel: "Wiederholung (29.11.): erwarten = s'attendre à. espérer = hoffen, regretter = bereuen.",
+          uebers: { fr: "Que signifie « erwarten » ?" }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ich bin gestern im Park ___.",
+          optionen: ["gelaufen", "gelauft", "laufen"], richtig: 0,
+          regel: "Wiederholung (29.11.): laufen → ist gelaufen.",
+          uebers: { fr: "Choisis le bon participe passé." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ich helfe ___ Mutter.",
+          optionen: ["meiner", "meine", "meinen"], richtig: 0,
+          regel: "Wiederholung (26.11.): helfen + Dativ: meiner Mutter, meinem Vater.",
+          uebers: { fr: "Choisis la bonne forme (datif)." }
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Welchen Sport hast du früher gemacht? Wann hast du aufgehört und warum? Bereust du es? Sprich 4 Sätze. Nimm dich auf und höre dich an.",
+          hinweis: "Früher habe ich … gemacht. / Vor … Jahren habe ich aufgehört. / Ich hatte eine Verletzung. / Ich bereue (nicht), dass …",
+          uebers: { fr: "Quel sport faisais-tu avant ? Dis 4 phrases. Enregistre-toi et écoute-toi." }
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Ein beeindruckendes Erlebnis: Schreibe 4–5 Sätze über ein Event (Konzert, Grand Prix, Festival …).",
+          checkliste: [
+            "Ich habe beeindruckend oder beeindruckt von + Dativ benutzt.",
+            "Ich habe Sätze im Perfekt geschrieben.",
+            "Ich habe eine Jahreszeit genannt (im Sommer, im Winter …).",
+            "Ich habe ein neues Wort benutzt (Lied, witzig, Rennstrecke, Veranstaltung …)."
+          ],
+          muster: "Letzten Sommer war ich bei einem Grand Prix. Die Veranstaltung war sehr gut organisiert. Die Rennstrecke war beeindruckend, und ich war besonders von den schnellen Autos beeindruckt. Am Abend haben wir Musik gehört, und mein Lieblingslied war auch dabei. Es war ein witziger Tag!",
+          uebers: { fr: "Un événement impressionnant : écris 4–5 phrases." }
+        }
+      ]
     }
   ]
 };

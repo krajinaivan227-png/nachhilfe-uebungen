@@ -2045,6 +2045,141 @@ window.HEFT = {
           muster: "Hallo Paul, vor drei Jahren warst du zum letzten Mal in Paris. Deshalb lade ich dich im Dezember zu mir ein. Ich werde dich in ein gutes Restaurant einladen, dort gibt es einen tollen Lammbraten. Bezüglich des Hotels musst du dir keine Sorgen machen, du schläfst bei mir. Vertrau mir, es wird super!"
         }
       ]
+    },
+    {
+      id: "2026-12-03",
+      titel: "vor + Dativ, Interesse an / sich interessieren für, braten und backen",
+      vokabeln: [
+        { de: "vor (+ Dativ)", fr: "devant", en: "in front of", beispiel: "Vor dem Haus steht ein Baum." },
+        { de: "das Ladegerät", fr: "le chargeur", en: "the charger", beispiel: "Hast du ein Ladegerät für mein Handy?" },
+        { de: "klingeln", fr: "sonner", en: "to ring", beispiel: "Mein Handy hat geklingelt." },
+        { de: "aufpassen", fr: "faire attention", en: "to be careful, to pay attention", beispiel: "Pass auf, die Straße ist glatt!" },
+        { de: "der Wunschzettel", fr: "la liste de souhaits (de Noël)", en: "the wish list", beispiel: "Die Kinder schreiben einen Wunschzettel für Weihnachten." },
+        { de: "das Sonderangebot", fr: "l'offre spéciale, la promotion", en: "the special offer", beispiel: "Im Supermarkt gibt es heute ein Sonderangebot." },
+        { de: "die Besonderheit", fr: "la particularité", en: "the special feature", beispiel: "Die Besonderheit dieser Stadt ist ihr alter Markt." },
+        { de: "Interesse haben an (+ Dativ)", fr: "s'intéresser à, avoir de l'intérêt pour", en: "to be interested in", beispiel: "Ich habe Interesse an der deutschen Geschichte." },
+        { de: "ersetzen (+ Akkusativ)", fr: "remplacer", en: "to replace", beispiel: "Der Trainer ersetzt den Spieler durch einen Ersatzspieler." },
+        { de: "braten", fr: "faire cuire (à la poêle), rôtir", en: "to fry, to roast", beispiel: "Ich brate das Fleisch in der Pfanne." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["das Ladegerät", "le chargeur"], ["der Wunschzettel", "la liste de souhaits"], ["das Sonderangebot", "l'offre spéciale"], ["die Metzgerei", "la boucherie"], ["der Ersatzspieler", "le remplaçant"]],
+          regel: "Neue Wörter der Stunde."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Das Auto steht ___ dem Haus.",
+          optionen: ["vor", "für", "seit"], richtig: 0,
+          regel: "vor + Dativ (Frage: wo?): vor dem Haus = devant la maison."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Vor ___ habe ich mich nicht geschämt, Fehler zu machen. (du)",
+          antworten: ["dir"],
+          regel: "vor + Dativ: vor dir, vor ihm, vor ihr. Man schämt sich vor jemandem."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Mein Handy ist fast leer. Jetzt lädt es ___ auf.",
+          optionen: ["sich", "es", "ihm"], richtig: 0,
+          regel: "etwas aufladen = recharger quelque chose (Ich lade das Handy auf). sich aufladen = se charger (Das Handy lädt sich auf)."
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Heute Morgen hat mein Wecker um sechs Uhr ___. (klingeln)",
+          antworten: ["geklingelt"],
+          regel: "Perfekt: klingeln → hat geklingelt."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Pass bitte ___, die Straße ist glatt!",
+          optionen: ["auf", "an", "ein"], richtig: 0,
+          regel: "aufpassen ist trennbar: Ich passe auf. Pass auf! Perfekt: Ich habe aufgepasst."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich habe großes Interesse ___ der deutschen Geschichte.",
+          optionen: ["an", "für", "auf"], richtig: 0,
+          regel: "Interesse haben an + Dativ. Aber: sich interessieren für + Akkusativ."
+        },
+        {
+          typ: "mc", stufe: 3,
+          frage: "Ich interessiere mich für ___ deutsche Geschichte.",
+          optionen: ["die", "der", "den"], richtig: 0,
+          regel: "für + Akkusativ, die Geschichte ist feminin → für die Geschichte. Vergleiche: Interesse an der Geschichte (Dativ)."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Der Trainer ersetzt ___ müden Spieler durch einen Ersatzspieler.",
+          optionen: ["den", "dem", "des"], richtig: 0,
+          regel: "ersetzen + Akkusativ: jemanden/etwas durch jemanden/etwas ersetzen (remplacer par)."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Am Sonntag ___ ich Fleisch in der Pfanne.",
+          optionen: ["brate", "backe", "trinke"], richtig: 0,
+          regel: "braten = Fleisch in der Pfanne oder im Ofen. backen = Brot und Kuchen (in der Bäckerei)."
+        },
+        {
+          typ: "luecke", stufe: 3,
+          text: "Mein Vater ___ jeden Sonntag ein Hähnchen. (braten)",
+          antworten: ["brät"],
+          regel: "braten ist unregelmäßig: ich brate, du brätst, er/sie brät."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ich schreibe einen ___ für Weihnachten. (Wunsch + Zettel)",
+          antworten: ["Wunschzettel"],
+          regel: "Zusammengesetzte Nomen: Das letzte Wort bestimmt den Artikel: der Zettel → der Wunschzettel."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ich vertraue ___ Bruder.",
+          optionen: ["meinem", "meinen", "mein"], richtig: 0,
+          regel: "Wiederholung (30.11.): vertrauen + Dativ: meinem Bruder, meiner Schwester."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Bezüglich ___ Wetters haben wir dieselbe Meinung.",
+          optionen: ["des", "dem", "das"], richtig: 0,
+          regel: "Wiederholung (30.11.): bezüglich + Genitiv: das Wetter → des Wetters."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ich werde dich in Paris zum Essen ___. (inviter)",
+          antworten: ["einladen"],
+          regel: "Wiederholung (30.11.): einladen = inviter, aufladen = recharger."
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Gestern Abend hat es in Innsbruck ___. (schneien)",
+          antworten: ["geschneit"],
+          regel: "Wiederholung (29.11.): schneien → es hat geschneit."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich muss mich ___ der Polizei ausweisen.",
+          optionen: ["bei", "mit", "an"], richtig: 0,
+          regel: "Wiederholung (29.11.): sich ausweisen bei + Dativ: bei der Polizei."
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Was steht auf deinem Wunschzettel für Weihnachten? Wofür interessierst du dich im Moment? Sprich etwa 1 Minute. Nimm dich auf und höre dich an.",
+          hinweis: "Auf meinem Wunschzettel steht … / Ich interessiere mich für … / Ich habe Interesse an … / Ein neues Ladegerät wäre praktisch."
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Du bereitest ein Weihnachtsessen vor. Schreibe 5 Sätze: Was kaufst du in der Bäckerei, was in der Metzgerei? Was brätst du, was bäckst du?",
+          checkliste: [
+            "Ich habe braten und backen richtig benutzt (ich brate, er brät / ich backe).",
+            "Ich habe das Wort Sonderangebot benutzt.",
+            "Ich habe Interesse an + Dativ oder sich interessieren für + Akkusativ benutzt.",
+            "Ich habe vor + Dativ benutzt."
+          ],
+          muster: "Am Samstag gehe ich zuerst in die Bäckerei und kaufe frisches Brot. Danach gehe ich in die Metzgerei, denn dort gibt es ein Sonderangebot für Lammfleisch. Am Abend brate ich das Fleisch im Ofen, und meine Schwester bäckt einen Kuchen. Vor dem Essen trinken wir einen Glühwein. Meine Gäste haben großes Interesse an der französischen Küche!"
+        }
+      ]
     }
   ]
 };
