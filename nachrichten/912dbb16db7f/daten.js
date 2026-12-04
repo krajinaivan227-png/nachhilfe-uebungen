@@ -4,6 +4,965 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-04",
+   "nachrichten": [
+    {
+     "kategorie": "Gesellschaft",
+     "titel": "Bonn: 500 junge Menschen reden mit",
+     "text": "In Bonn findet zurzeit der erste Nationale Kinder- und Jugendgipfel statt. Rund 500 junge Menschen aus ganz Deutschland sind gekommen. Die jüngsten sind 6, die ältesten 27 Jahre alt. Bundesjugendministerin Karin Prien hat das Treffen am Donnerstag eröffnet. Das Motto heißt „Stark durch junge Stimmen“.\n\nDie Teilnehmer sprechen über faire Chancen in der Schule, über Schutz im Internet und über psychische Gesundheit. Heute können sie Prien und dem Ministerpräsidenten von Nordrhein-Westfalen, Hendrik Wüst, Fragen stellen. Die Regierung will ihre Ideen für ihre Arbeit nutzen.",
+     "vokabeln": [
+      {
+       "de": "eröffnen",
+       "im_text": "eröffnet",
+       "erkl": "etwas offiziell beginnen lassen"
+      },
+      {
+       "de": "das Motto",
+       "im_text": "Motto",
+       "erkl": "ein kurzer Satz, der sagt, worum es geht"
+      },
+      {
+       "de": "die Stimme",
+       "im_text": "Stimmen",
+       "erkl": "hier: die Meinung, die man sagt"
+      },
+      {
+       "de": "der Teilnehmer",
+       "im_text": "Teilnehmer",
+       "erkl": "eine Person, die bei etwas mitmacht"
+      },
+      {
+       "de": "die Chance",
+       "im_text": "Chancen",
+       "erkl": "die Möglichkeit, etwas zu erreichen"
+      },
+      {
+       "de": "der Schutz",
+       "im_text": "Schutz",
+       "erkl": "etwas, das vor Gefahr hilft"
+      },
+      {
+       "de": "psychisch",
+       "im_text": "psychische",
+       "erkl": "es geht um die Seele und die Gefühle, nicht um den Körper"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele junge Menschen sind in Bonn?",
+       "optionen": [
+        "rund 50",
+        "rund 500",
+        "rund 5.000"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Gipfel findet zum ersten Mal statt.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Nur Jugendliche über 18 dürfen mitmachen.",
+       "richtig": false,
+       "erkl": "Die jüngsten sind 6 Jahre alt."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wer hat das Treffen eröffnet?",
+         "Karin Prien"
+        ],
+        [
+         "Wie heißt das Motto?",
+         "„Stark durch junge Stimmen“"
+        ],
+        [
+         "Wem können sie heute Fragen stellen?",
+         "Prien und Hendrik Wüst"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Über welche Themen sprechen die Teilnehmer?",
+       "loesung": "Über faire Chancen in der Schule, Schutz im Internet und psychische Gesundheit."
+      }
+     ],
+     "diskussion": [
+      "Welche Frage möchtest du einer Ministerin stellen?",
+      "Sollen junge Menschen in der Politik mehr mitreden? Warum (nicht)?",
+      "Was ist für junge Leute in deinem Land das größte Problem?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "weil-Sätze",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Die Jugendlichen sind in Bonn, weil …",
+         "optionen": [
+          "sie wollen mitreden.",
+          "sie mitreden wollen."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Das Treffen ist wichtig, weil …",
+         "optionen": [
+          "junge Menschen eine Stimme haben.",
+          "junge Menschen haben eine Stimme."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich gehe nicht hin, weil …",
+         "optionen": [
+          "ich zu alt bin.",
+          "ich bin zu alt."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (15.11.): weil → das Verb steht immer am Ende!"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "deswegen",
+       "anweisung": "Schreib das Verb in der richtigen Form.",
+       "items": [
+        {
+         "text": "Die Teilnahme ist kostenlos. Deswegen ___ viele mit. (machen)",
+         "loesung": [
+          "machen"
+         ]
+        },
+        {
+         "text": "Prien ist Ministerin. Deswegen ___ sie das Treffen. (eröffnen)",
+         "loesung": [
+          "eröffnet"
+         ]
+        },
+        {
+         "text": "Ich bin beschäftigt. Deswegen ___ ich keine Zeit. (haben)",
+         "loesung": [
+          "habe"
+         ]
+        },
+        {
+         "text": "Wüst ist Ministerpräsident. Deswegen ___ er Antworten geben. (müssen)",
+         "loesung": [
+          "muss"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (15.11.): deswegen + Verb + Subjekt: Deswegen habe ich keine Zeit. beschäftigt = man hat viel zu tun."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Schreib die richtige Form von haben oder sein.",
+       "items": [
+        {
+         "text": "500 Jugendliche ___ nach Bonn gekommen.",
+         "loesung": [
+          "sind"
+         ]
+        },
+        {
+         "text": "Prien ___ das Treffen eröffnet.",
+         "loesung": [
+          "hat"
+         ]
+        },
+        {
+         "text": "Die Teilnehmer ___ über die Schule gesprochen.",
+         "loesung": [
+          "haben"
+         ]
+        },
+        {
+         "text": "Ich ___ einmal bei einer Demo gewesen.",
+         "loesung": [
+          "bin"
+         ]
+        }
+       ],
+       "regel": "Bewegung (kommen) und sein → Perfekt mit sein. Sonst meistens haben."
+      }
+     ]
+    },
+    {
+     "kategorie": "Wirtschaft",
+     "titel": "Der Nvidia-Chef vor dem US-Senat",
+     "text": "Jensen Huang, der Chef der US-Firma Nvidia, musste am Donnerstag vor einem Ausschuss des US-Senats aussagen. Nvidia stellt Computerchips her, die man zum Beispiel für künstliche Intelligenz braucht.\n\nDie USA verbieten, die besten Chips nach China zu verkaufen. Eine Firma aus Singapur soll trotzdem Nvidia-Chips nach China gebracht haben. Huang hat zum ersten Mal öffentlich gesagt: Er glaubt, dass jemand Computer mit Nvidia-Chips nach China geschmuggelt hat. Der Senat will den Fall weiter untersuchen.",
+     "vokabeln": [
+      {
+       "de": "der Ausschuss",
+       "im_text": "Ausschuss",
+       "erkl": "eine kleine Gruppe von Politikern, die ein Thema genau prüft"
+      },
+      {
+       "de": "aussagen",
+       "im_text": "aussagen",
+       "erkl": "offiziell erzählen, was man weiß"
+      },
+      {
+       "de": "verbieten",
+       "im_text": "verbieten",
+       "erkl": "sagen: Das darf man nicht machen"
+      },
+      {
+       "de": "trotzdem",
+       "im_text": "trotzdem",
+       "erkl": "obwohl es verboten oder schwierig ist"
+      },
+      {
+       "de": "öffentlich",
+       "im_text": "öffentlich",
+       "erkl": "so, dass alle es hören oder sehen können"
+      },
+      {
+       "de": "schmuggeln",
+       "im_text": "geschmuggelt",
+       "erkl": "Waren heimlich und verboten über eine Grenze bringen"
+      },
+      {
+       "de": "untersuchen",
+       "im_text": "untersuchen",
+       "erkl": "genau prüfen, was passiert ist"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo musste Huang aussagen?",
+       "optionen": [
+        "vor einem Ausschuss des US-Senats",
+        "vor einem Gericht in China",
+        "in Singapur"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die USA erlauben den Verkauf der besten Chips nach China.",
+       "richtig": false,
+       "erkl": "Die USA verbieten das."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Huang glaubt, dass Computer mit Nvidia-Chips nach China geschmuggelt wurden.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Was stellt Nvidia her?",
+         "Computerchips"
+        ],
+        [
+         "Woher kommt die verdächtige Firma?",
+         "aus Singapur"
+        ],
+        [
+         "Was will der Senat?",
+         "den Fall weiter untersuchen"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Was hat Huang zum ersten Mal öffentlich gesagt?",
+       "loesung": "Er glaubt, dass jemand Computer mit Nvidia-Chips nach China geschmuggelt hat."
+      }
+     ],
+     "diskussion": [
+      "Sollen Länder den Verkauf von Technik verbieten dürfen? Warum (nicht)?",
+      "Wofür nutzt du künstliche Intelligenz?",
+      "Welche Technikfirma findest du interessant?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "weil-Sätze",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Huang musste aussagen, weil …",
+         "optionen": [
+          "es Fragen zu Chips gibt.",
+          "es gibt Fragen zu Chips."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Der Senat ist nervös, weil …",
+         "optionen": [
+          "die Sicherheit ist in Gefahr.",
+          "die Sicherheit in Gefahr ist."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ich kaufe keinen neuen Computer, weil …",
+         "optionen": [
+          "er zu teuer ist.",
+          "er ist zu teuer."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (15.11.): weil → das Verb steht immer am Ende!"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "werden",
+       "anweisung": "Schreib die richtige Form von werden.",
+       "items": [
+        {
+         "text": "Der Fall ___ immer größer.",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Ich ___ vor einer Prüfung nervös.",
+         "loesung": [
+          "werde"
+         ]
+        },
+        {
+         "text": "Du ___ bestimmt Programmierer.",
+         "loesung": [
+          "wirst"
+         ]
+        },
+        {
+         "text": "Wir ___ müde.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "Ihr ___ mit Aktien reich.",
+         "loesung": [
+          "werdet"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (15.11.): ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie/Sie werden. Perfekt: ist geworden."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter rund um Recht und Politik",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Ausschuss",
+         "eine kleine Gruppe im Parlament"
+        ],
+        [
+         "schmuggeln",
+         "Waren heimlich über eine Grenze bringen"
+        ],
+        [
+         "aussagen",
+         "offiziell erzählen, was man weiß"
+        ],
+        [
+         "die Bestechung",
+         "Geld geben, damit jemand etwas Verbotenes tut"
+        ]
+       ],
+       "regel": "Wiederholung (15.11.): bestechen – bestochen – die Bestechung."
+      }
+     ]
+    },
+    {
+     "kategorie": "Arbeit",
+     "titel": "Österreich: Mehr Menschen ohne Arbeit",
+     "text": "In Österreich sind mehr Menschen arbeitslos als vor einem Jahr. Das zeigen neue Zahlen der Statistik Austria für Juli bis September. Rund 293.000 Menschen hatten keine Arbeit, etwa 30.000 mehr als im Vorjahr. Die Arbeitslosenquote ist auf 6,1 Prozent gestiegen.\n\nBesonders junge Menschen haben Probleme: Bei den 15- bis 24-Jährigen liegt die Quote bei 13,2 Prozent. Auch die Zahl der Langzeitarbeitslosen ist gestiegen: Fast 75.000 Menschen suchen schon seit über einem Jahr einen Job. Außerdem gibt es weniger Vollzeitjobs, dafür arbeiten mehr Menschen in Teilzeit.",
+     "vokabeln": [
+      {
+       "de": "arbeitslos",
+       "im_text": "arbeitslos",
+       "erkl": "man hat keine Arbeit, sucht aber eine"
+      },
+      {
+       "de": "das Vorjahr",
+       "im_text": "Vorjahr",
+       "erkl": "das Jahr davor"
+      },
+      {
+       "de": "die Arbeitslosenquote",
+       "im_text": "Arbeitslosenquote",
+       "erkl": "wie viel Prozent der Menschen keine Arbeit haben"
+      },
+      {
+       "de": "steigen",
+       "im_text": "gestiegen",
+       "erkl": "mehr oder höher werden"
+      },
+      {
+       "de": "der/die Langzeitarbeitslose",
+       "im_text": "Langzeitarbeitslosen",
+       "erkl": "eine Person, die sehr lange keine Arbeit findet"
+      },
+      {
+       "de": "der Vollzeitjob",
+       "im_text": "Vollzeitjobs",
+       "erkl": "eine Arbeit mit ungefähr 40 Stunden pro Woche"
+      },
+      {
+       "de": "die Teilzeit",
+       "im_text": "Teilzeit",
+       "erkl": "man arbeitet weniger Stunden als bei Vollzeit"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie hoch ist die Arbeitslosenquote?",
+       "optionen": [
+        "1,6 Prozent",
+        "6,1 Prozent",
+        "13,2 Prozent"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Es gibt mehr Vollzeitjobs als vor einem Jahr.",
+       "richtig": false,
+       "erkl": "Es gibt weniger Vollzeitjobs."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Junge Menschen sind besonders oft arbeitslos.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie viele Menschen hatten keine Arbeit?",
+         "rund 293.000"
+        ],
+        [
+         "Wie hoch ist die Quote bei 15- bis 24-Jährigen?",
+         "13,2 Prozent"
+        ],
+        [
+         "Wer hat die Zahlen veröffentlicht?",
+         "die Statistik Austria"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Was ist bei der Teilzeit passiert?",
+       "loesung": "Mehr Menschen arbeiten in Teilzeit."
+      }
+     ],
+     "diskussion": [
+      "Ist es in deinem Land leicht, einen Job zu finden?",
+      "Arbeitest du lieber Vollzeit oder Teilzeit? Warum?",
+      "Was hilft jungen Menschen, eine Arbeit zu finden?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "weil-Sätze",
+       "anweisung": "Verbinde mit weil. Schreib das fehlende Verb.",
+       "items": [
+        {
+         "text": "Viele suchen Arbeit. Sie haben gekündigt. → Viele suchen Arbeit, weil sie gekündigt ___.",
+         "loesung": [
+          "haben"
+         ]
+        },
+        {
+         "text": "Junge Leute haben Probleme. Sie haben wenig Erfahrung. → Junge Leute haben Probleme, weil sie wenig Erfahrung ___.",
+         "loesung": [
+          "haben"
+         ]
+        },
+        {
+         "text": "Er arbeitet Teilzeit. Er studiert noch. → Er arbeitet Teilzeit, weil er noch ___.",
+         "loesung": [
+          "studiert"
+         ]
+        },
+        {
+         "text": "Ich bin müde. Ich habe zu viel gearbeitet. → Ich bin müde, weil ich zu viel gearbeitet ___.",
+         "loesung": [
+          "habe"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (15.11.): weil → das Verb steht immer am Ende! Im Perfekt: Partizip, dann haben/sein: weil sie gekündigt haben."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: Nomen",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "kündigen → die ___",
+         "loesung": [
+          "Kündigung"
+         ]
+        },
+        {
+         "text": "beschäftigen → die ___",
+         "loesung": [
+          "Beschäftigung"
+         ]
+        },
+        {
+         "text": "arbeiten → die ___",
+         "loesung": [
+          "Arbeit"
+         ]
+        },
+        {
+         "text": "suchen → die ___",
+         "loesung": [
+          "Suche"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (15.11.): kündigen → die Kündigung. Viele Verben → Nomen auf -ung (immer die)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "deswegen",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Es gibt weniger Jobs. Deswegen …",
+         "optionen": [
+          "suchen mehr Menschen Arbeit.",
+          "mehr Menschen suchen Arbeit."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich habe gekündigt. Deswegen …",
+         "optionen": [
+          "ich bin arbeitslos.",
+          "bin ich arbeitslos."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Firma spart. Deswegen …",
+         "optionen": [
+          "gibt es weniger Vollzeitjobs.",
+          "es gibt weniger Vollzeitjobs."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (15.11.): deswegen + Verb + Subjekt: Deswegen habe ich keine Zeit."
+      }
+     ]
+    },
+    {
+     "kategorie": "Österreich",
+     "titel": "Tanken wird wieder teurer",
+     "text": "Tanken wird in Österreich ab Dezember wieder teurer. Die Regierung aus ÖVP, SPÖ und NEOS hat die Spritpreisbremse stark verkleinert. Bisher war die Mineralölsteuer um 6,7 Cent pro Liter gesenkt, jetzt nur noch um 1,5 Cent. Eine zweite Regel, die die Gewinne der Firmen begrenzt hat, ist Ende November ausgelaufen.\n\nInsgesamt sparen Autofahrer jetzt nur noch etwa 2 Cent pro Liter statt etwa 12 Cent. Eine andere Regel will die Regierung aber bis Ende März 2027 verlängern: Wenn die Preise auf dem Weltmarkt fallen, müssen auch die Spritpreise sinken.",
+     "vokabeln": [
+      {
+       "de": "tanken",
+       "im_text": "Tanken",
+       "erkl": "Benzin oder Diesel in das Auto füllen"
+      },
+      {
+       "de": "die Spritpreisbremse",
+       "im_text": "Spritpreisbremse",
+       "erkl": "Regeln vom Staat, damit Benzin nicht zu teuer wird"
+      },
+      {
+       "de": "die Mineralölsteuer",
+       "im_text": "Mineralölsteuer",
+       "erkl": "eine Steuer auf Benzin und Diesel"
+      },
+      {
+       "de": "senken",
+       "im_text": "gesenkt",
+       "erkl": "niedriger machen"
+      },
+      {
+       "de": "auslaufen",
+       "im_text": "ausgelaufen",
+       "erkl": "zu Ende gehen, nicht mehr gelten"
+      },
+      {
+       "de": "verlängern",
+       "im_text": "verlängern",
+       "erkl": "länger gelten lassen"
+      },
+      {
+       "de": "der Weltmarkt",
+       "im_text": "Weltmarkt",
+       "erkl": "der Handel zwischen allen Ländern der Welt"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Um wie viel Cent pro Liter ist die Steuer jetzt gesenkt?",
+       "optionen": [
+        "um 1,5 Cent",
+        "um 6,7 Cent",
+        "um 12 Cent"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Tanken wird ab Dezember billiger.",
+       "richtig": false,
+       "erkl": "Es wird teurer."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Regierung besteht aus ÖVP, SPÖ und NEOS.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wann ist eine Regel ausgelaufen?",
+         "Ende November"
+        ],
+        [
+         "Wie viel sparen Autofahrer jetzt?",
+         "etwa 2 Cent pro Liter"
+        ],
+        [
+         "Bis wann soll eine Regel verlängert werden?",
+         "bis Ende März 2027"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Was soll passieren, wenn die Preise auf dem Weltmarkt fallen?",
+       "loesung": "Dann müssen auch die Spritpreise sinken."
+      }
+     ],
+     "diskussion": [
+      "Wie viel kostet ein Liter Benzin bei dir?",
+      "Soll der Staat Benzin billiger machen? Warum (nicht)?",
+      "Wie kommst du zur Arbeit?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "werden",
+       "anweisung": "Schreib die richtige Form von werden.",
+       "items": [
+        {
+         "text": "Tanken ___ teurer.",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Die Preise ___ vielleicht bald wieder niedriger.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "Ich ___ wütend, wenn Benzin so teuer ist.",
+         "loesung": [
+          "werde"
+         ]
+        },
+        {
+         "text": "___ du jetzt mit dem Rad fahren?",
+         "loesung": [
+          "Wirst"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (15.11.): ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie/Sie werden. Perfekt: ist geworden."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Schreib die richtige Form von haben oder sein.",
+       "items": [
+        {
+         "text": "Die Regierung ___ die Bremse verkleinert.",
+         "loesung": [
+          "hat"
+         ]
+        },
+        {
+         "text": "Die Regel ___ Ende November ausgelaufen.",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Die Preise ___ gestiegen.",
+         "loesung": [
+          "sind"
+         ]
+        },
+        {
+         "text": "Ich ___ gestern getankt.",
+         "loesung": [
+          "habe"
+         ]
+        }
+       ],
+       "regel": "Veränderung oder Bewegung (steigen, auslaufen) → sein. Sonst meistens haben."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter rund ums Geld",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Steuer",
+         "Geld, das man dem Staat zahlt"
+        ],
+        [
+         "die Tankstelle",
+         "dort kauft man Benzin"
+        ],
+        [
+         "der Liter",
+         "ein Maß für Flüssigkeiten"
+        ],
+        [
+         "das Geschäft",
+         "ein Laden, z. B. von Nike in Innsbruck"
+        ]
+       ],
+       "regel": "Wiederholung (15.11.): das Geschäft = der Laden."
+      }
+     ]
+    },
+    {
+     "kategorie": "Wetter",
+     "titel": "Sibirische Kälte auf dem Balkan",
+     "text": "Auf dem Balkan ist es sehr kalt geworden. Kalte Luft aus Sibirien bringt dort Frost. Die Behörden in mehreren Ländern warnen vor bis zu minus 20 Grad. Sie raten den Menschen, früh am Morgen und spät am Abend möglichst zu Hause zu bleiben.\n\nIn Serbien rechnet ein Meteorologe in den Bergen mit bis zu minus 15 Grad. Auch in Belgrad könnte es tagsüber nicht wärmer als minus zwei oder minus drei Grad werden. Die Kälte bleibt vielleicht bis Mitte Dezember.",
+     "vokabeln": [
+      {
+       "de": "der Frost",
+       "im_text": "Frost",
+       "erkl": "die Temperatur ist unter null Grad"
+      },
+      {
+       "de": "die Behörde",
+       "im_text": "Behörden",
+       "erkl": "ein Amt vom Staat, z. B. die Polizei oder das Rathaus"
+      },
+      {
+       "de": "warnen vor",
+       "im_text": "warnen",
+       "erkl": "sagen, dass eine Gefahr kommt"
+      },
+      {
+       "de": "raten",
+       "im_text": "raten",
+       "erkl": "einen Tipp geben, was man tun soll"
+      },
+      {
+       "de": "möglichst",
+       "im_text": "möglichst",
+       "erkl": "so gut es geht"
+      },
+      {
+       "de": "der Meteorologe",
+       "im_text": "Meteorologe",
+       "erkl": "ein Experte für das Wetter"
+      },
+      {
+       "de": "tagsüber",
+       "im_text": "tagsüber",
+       "erkl": "während des Tages, nicht in der Nacht"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Woher kommt die kalte Luft?",
+       "optionen": [
+        "aus Sibirien",
+        "aus Afrika",
+        "vom Atlantik"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Behörden raten, abends möglichst zu Hause zu bleiben.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "In Belgrad wird es tagsüber warm.",
+       "richtig": false,
+       "erkl": "Es könnte tagsüber nur minus zwei oder minus drei Grad haben."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie kalt kann es werden?",
+         "bis zu minus 20 Grad"
+        ],
+        [
+         "Wie kalt wird es in Serbiens Bergen?",
+         "bis zu minus 15 Grad"
+        ],
+        [
+         "Wie lange bleibt die Kälte vielleicht?",
+         "bis Mitte Dezember"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Wann sollen die Menschen möglichst zu Hause bleiben?",
+       "loesung": "Früh am Morgen und spät am Abend."
+      }
+     ],
+     "diskussion": [
+      "Wie kalt wird es im Winter bei dir?",
+      "Was machst du, wenn es draußen sehr kalt ist?",
+      "Magst du lieber Winter oder Sommer? Warum?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "werden",
+       "anweisung": "Schreib die richtige Form von werden.",
+       "items": [
+        {
+         "text": "Es ___ sehr kalt. (Präsens)",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Es ist sehr kalt ___. (Partizip)",
+         "loesung": [
+          "geworden"
+         ]
+        },
+        {
+         "text": "Die Straßen ___ glatt. (Präsens)",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "Ihr ___ krank, wenn ihr keine Jacke tragt. (Präsens)",
+         "loesung": [
+          "werdet"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (15.11.): ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie/Sie werden. Perfekt: ist geworden."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "weil oder deswegen?",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Es ist sehr kalt. Deswegen …",
+         "optionen": [
+          "bleiben viele zu Hause.",
+          "viele bleiben zu Hause."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Viele bleiben zu Hause, weil …",
+         "optionen": [
+          "es ist zu kalt.",
+          "es zu kalt ist."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Straßen sind glatt. Deswegen …",
+         "optionen": [
+          "fahre ich langsam.",
+          "ich fahre langsam."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich trage eine Mütze, weil …",
+         "optionen": [
+          "ich friere.",
+          "friere ich."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "weil → Verb am Ende. deswegen → Verb direkt danach."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Himmelsrichtungen",
+       "anweisung": "Schreib die Himmelsrichtung.",
+       "items": [
+        {
+         "text": "Sibirien liegt im ___ von Europa.",
+         "loesung": [
+          "Osten"
+         ]
+        },
+        {
+         "text": "Der Balkan liegt im ___ von Österreich.",
+         "loesung": [
+          "Südosten",
+          "Süden"
+         ]
+        },
+        {
+         "text": "New York liegt an der ___küste der USA.",
+         "loesung": [
+          "Ost"
+         ]
+        },
+        {
+         "text": "Hamburg liegt im ___ von Deutschland.",
+         "loesung": [
+          "Norden"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (15.11.): Norden, Süden, Osten, Westen. die Küste – die Ostküste."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-11-28",
    "nachrichten": [
     {
@@ -1924,4720 +2883,6 @@ window.NACHRICHTEN = {
        ],
        "regel": "Nach „deswegen“ auf Position 1 kommt sofort das Verb, dann das Subjekt."
       }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-26",
-   "nachrichten": [
-    {
-     "kategorie": "Politik",
-     "titel": "EU-Gipfel: Streit um viel Geld",
-     "text": "Heute treffen sich die Chefinnen und Chefs der EU-Länder in Brüssel. Sie sprechen über viel Geld: den Haushalt der EU für die Jahre 2028 bis 2034. Der Haushalt ist ein Plan. Er zeigt, wie viel Geld die EU ausgeben kann.\n\nRatspräsident António Costa schlägt etwa 1,78 Billionen Euro vor. Das ist weniger als der Plan der EU-Kommission. Deutschland möchte noch mehr sparen. Italien möchte kein Geld bei den Bauern sparen. Alle Länder müssen Ja sagen. Eine Lösung gibt es vielleicht erst im Dezember.",
-     "vokabeln": [
-      {
-       "de": "sich treffen",
-       "im_text": "treffen",
-       "erkl": "zusammenkommen und miteinander sprechen"
-      },
-      {
-       "de": "der Haushalt",
-       "im_text": "Haushalt",
-       "erkl": "ein Plan für Geld: Wie viel bekommt man, wie viel gibt man aus?"
-      },
-      {
-       "de": "ausgeben",
-       "im_text": "ausgeben",
-       "erkl": "Geld bezahlen, Geld verwenden"
-      },
-      {
-       "de": "vorschlagen",
-       "im_text": "schlägt",
-       "erkl": "eine Idee sagen; die anderen sollen sie prüfen"
-      },
-      {
-       "de": "sparen",
-       "im_text": "sparen",
-       "erkl": "weniger Geld ausgeben"
-      },
-      {
-       "de": "der Bauer",
-       "im_text": "Bauern",
-       "erkl": "eine Person; sie arbeitet auf dem Feld und mit Tieren"
-      },
-      {
-       "de": "die Lösung",
-       "im_text": "Lösung",
-       "erkl": "eine Antwort auf ein Problem"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo treffen sich die Chefs der EU-Länder?",
-       "optionen": [
-        "in Wien",
-        "in Brüssel",
-        "in Rom"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Haushalt ist für die Jahre 2028 bis 2034.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Deutschland möchte mehr Geld ausgeben.",
-       "richtig": false,
-       "erkl": "Deutschland möchte noch mehr sparen."
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum gibt es heute vielleicht noch keine Lösung?",
-       "loesung": "Weil alle Länder Ja sagen müssen und sie noch nicht einig sind."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer schlägt 1,78 Billionen Euro vor?",
-         "António Costa"
-        ],
-        [
-         "Wo möchte Italien nicht sparen?",
-         "bei den Bauern"
-        ],
-        [
-         "Wann gibt es vielleicht eine Lösung?",
-         "im Dezember"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Wofür sollte die EU mehr Geld ausgeben?",
-      "Ist es gut, dass alle Länder Ja sagen müssen? Warum (nicht)?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "werden",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Eine Lösung ___ es vielleicht im Dezember geben.",
-         "optionen": [
-          "wird",
-          "werden"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Länder ___ weiter sprechen.",
-         "optionen": [
-          "wird",
-          "werden"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ich ___ die Nachrichten morgen lesen.",
-         "optionen": [
-          "werde",
-          "wirst"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Du ___ es im Dezember sehen.",
-         "optionen": [
-          "wird",
-          "wirst"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "werden: ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden."
-      },
-      {
-       "typ": "fehler",
-       "titel": "weil und deswegen",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Deutschland",
-          "möchte",
-          "sparen,",
-          "weil",
-          "der",
-          "Plan",
-          "ist",
-          "zu",
-          "teuer."
-         ],
-         "fehler": 6,
-         "korrektur": "Deutschland möchte sparen, weil der Plan zu teuer ist.",
-         "erkl": "weil, dass → das Verb steht am Satzende."
-        },
-        {
-         "woerter": [
-          "Alle",
-          "Länder",
-          "müssen",
-          "zustimmen.",
-          "Deswegen",
-          "es",
-          "dauert",
-          "lange."
-         ],
-         "fehler": 5,
-         "korrektur": "Alle Länder müssen zustimmen. Deswegen dauert es lange.",
-         "erkl": "deswegen → Position 1, dann sofort das Verb (Inversion)."
-        }
-       ]
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "sparen",
-         "ausgeben"
-        ],
-        [
-         "mehr",
-         "weniger"
-        ],
-        [
-         "Ja",
-         "Nein"
-        ],
-        [
-         "früh",
-         "spät"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Davis Cup: Österreich gegen Spanien",
-     "text": "Heute spielt Österreich im Davis Cup gegen Spanien. Das Turnier ist eine Art Weltmeisterschaft im Tennis für Länder-Teams. Die besten acht Teams spielen diese Woche in Bologna in Italien. Österreich und Spanien haben seit 2012 nicht mehr gegeneinander gespielt.\n\nSpanien hat Carlos Alcaraz, einen der besten Spieler der Welt. Aber er hat Probleme mit dem Oberschenkel. Vielleicht spielt er nur im Doppel, schreiben Zeitungen. Österreichs Teamchef Jürgen Melzer glaubt trotzdem an eine Chance. Auch Deutschland spielt heute, gegen Großbritannien.",
-     "vokabeln": [
-      {
-       "de": "das Turnier",
-       "im_text": "Turnier",
-       "erkl": "ein Wettkampf mit vielen Spielen"
-      },
-      {
-       "de": "die Weltmeisterschaft",
-       "im_text": "Weltmeisterschaft",
-       "erkl": "ein Wettkampf; am Ende hat man das beste Team der Welt"
-      },
-      {
-       "de": "gegeneinander",
-       "im_text": "gegeneinander",
-       "erkl": "der eine gegen den anderen"
-      },
-      {
-       "de": "der Oberschenkel",
-       "im_text": "Oberschenkel",
-       "erkl": "der obere Teil vom Bein, über dem Knie"
-      },
-      {
-       "de": "das Doppel",
-       "im_text": "Doppel",
-       "erkl": "Tennis mit zwei Spielern in jedem Team"
-      },
-      {
-       "de": "der Teamchef",
-       "im_text": "Teamchef",
-       "erkl": "der Chef von einem Team; er plant und hilft den Spielern"
-      },
-      {
-       "de": "trotzdem",
-       "im_text": "trotzdem",
-       "erkl": "obwohl es ein Problem gibt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo spielen die Teams?",
-       "optionen": [
-        "in Wien",
-        "in Madrid",
-        "in Bologna"
-       ],
-       "richtig": 2
-      },
-      {
-       "typ": "rf",
-       "aussage": "Österreich und Spanien haben letztes Jahr gegeneinander gespielt.",
-       "richtig": false,
-       "erkl": "Sie haben seit 2012 nicht mehr gegeneinander gespielt."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Alcaraz hat Probleme mit dem Oberschenkel.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum spielt Alcaraz vielleicht nur im Doppel?",
-       "loesung": "Weil er Probleme mit dem Oberschenkel hat."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie viele Teams spielen in Bologna?",
-         "acht"
-        ],
-        [
-         "Wer ist Österreichs Teamchef?",
-         "Jürgen Melzer"
-        ],
-        [
-         "Gegen wen spielt Deutschland?",
-         "gegen Großbritannien"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welche Sportarten sind in deinem Land beliebt?",
-      "Siehst du lieber Einzelsport oder Teamsport? Warum?"
-     ],
-     "uebungen": [
-      {
-       "typ": "fehler",
-       "titel": "weil und deswegen",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Alcaraz",
-          "spielt",
-          "vielleicht",
-          "nicht,",
-          "weil",
-          "er",
-          "hat",
-          "Probleme."
-         ],
-         "fehler": 6,
-         "korrektur": "Alcaraz spielt vielleicht nicht, weil er Probleme hat.",
-         "erkl": "weil, dass → das Verb steht am Satzende."
-        },
-        {
-         "woerter": [
-          "Sein",
-          "Bein",
-          "tut",
-          "weh.",
-          "Deswegen",
-          "er",
-          "spielt",
-          "nur",
-          "im",
-          "Doppel."
-         ],
-         "fehler": 5,
-         "korrektur": "Sein Bein tut weh. Deswegen spielt er nur im Doppel.",
-         "erkl": "deswegen → Position 1, dann sofort das Verb (Inversion)."
-        },
-        {
-         "woerter": [
-          "Österreich",
-          "hat",
-          "eine",
-          "Chance,",
-          "weil",
-          "Alcaraz",
-          "ist",
-          "verletzt."
-         ],
-         "fehler": 6,
-         "korrektur": "Österreich hat eine Chance, weil Alcaraz verletzt ist.",
-         "erkl": "weil, dass → das Verb steht am Satzende."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Ergänze das Partizip.",
-       "items": [
-        {
-         "text": "spielen → Sie haben seit 2012 nicht gegeneinander ___.",
-         "loesung": [
-          "gespielt"
-         ]
-        },
-        {
-         "text": "fahren → Die Teams sind nach Bologna ___.",
-         "loesung": [
-          "gefahren"
-         ]
-        },
-        {
-         "text": "trainieren → Alcaraz hat am Mittwoch ___.",
-         "loesung": [
-          "trainiert"
-         ]
-        },
-        {
-         "text": "gewinnen → Deutschland hat gegen Kroatien ___.",
-         "loesung": [
-          "gewonnen"
-         ]
-        }
-       ],
-       "regel": "Perfekt: haben/sein + Partizip II am Satzende."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "gewinnen",
-         "verlieren"
-        ],
-        [
-         "stark",
-         "schwach"
-        ],
-        [
-         "gesund",
-         "krank"
-        ],
-        [
-         "vorher",
-         "nachher"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Black Friday: Wie viel geben die Österreicher aus?",
-     "text": "Morgen ist Black Friday, am Montag folgt der Cyber Monday. An diesen Tagen gibt es viele Angebote. Der Handelsverband hat Menschen in Österreich gefragt: 58 Prozent möchten etwas kaufen. Im Durchschnitt planen sie 314 Euro ein – etwa sieben Prozent mehr als letztes Jahr.\n\nAm beliebtesten sind Mode, Elektrogeräte und Kosmetik. Mehr Menschen bestellen dieses Jahr in österreichischen Online-Shops. Bei Temu und Shein kaufen weniger Leute ein: nur noch 13 statt 21 Prozent. Laut Handelsverband sind neue Gebühren der EU ein Grund.",
-     "vokabeln": [
-      {
-       "de": "das Angebot",
-       "im_text": "Angebote",
-       "erkl": "ein besonderer Preis; die Sache kostet weniger"
-      },
-      {
-       "de": "der Handelsverband",
-       "im_text": "Handelsverband",
-       "erkl": "eine Gruppe von vielen Geschäften; sie arbeiten zusammen"
-      },
-      {
-       "de": "im Durchschnitt",
-       "im_text": "Durchschnitt",
-       "erkl": "man rechnet alle Zahlen zusammen und teilt sie"
-      },
-      {
-       "de": "beliebt",
-       "im_text": "beliebtesten",
-       "erkl": "viele Menschen mögen es"
-      },
-      {
-       "de": "bestellen",
-       "im_text": "bestellen",
-       "erkl": "sagen oder online klicken: Das möchte ich kaufen."
-      },
-      {
-       "de": "die Gebühr",
-       "im_text": "Gebühren",
-       "erkl": "Geld, das man für einen Service zahlen muss"
-      },
-      {
-       "de": "der Grund",
-       "im_text": "Grund",
-       "erkl": "die Antwort auf die Frage: Warum?"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viel Geld planen die Menschen im Durchschnitt ein?",
-       "optionen": [
-        "214 Euro",
-        "314 Euro",
-        "460 Euro"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Mode ist sehr beliebt.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Bei Temu und Shein kaufen mehr Leute ein.",
-       "richtig": false,
-       "erkl": "Nur noch 13 statt 21 Prozent kaufen dort ein."
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum kaufen weniger Leute bei Temu und Shein?",
-       "loesung": "Wegen neuer Gebühren der EU."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann ist Black Friday?",
-         "morgen"
-        ],
-        [
-         "Wer hat die Menschen gefragt?",
-         "der Handelsverband"
-        ],
-        [
-         "Wie viele Menschen möchten etwas kaufen?",
-         "58 Prozent"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Kaufst du am Black Friday ein? Was?",
-      "Sind Angebote immer gute Angebote? Warum (nicht)?",
-      "Bestellst du oft im Internet?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "weil oder deswegen?",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Ich bestelle online, ___ es bequem ist.",
-         "optionen": [
-          "weil",
-          "deswegen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Es gibt Rabatt. ___ kaufe ich heute ein.",
-         "optionen": [
-          "Weil",
-          "Deswegen"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Weniger Leute kaufen bei Temu, ___ es neue Gebühren gibt.",
-         "optionen": [
-          "weil",
-          "deswegen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Pakete sind teurer. ___ bestellen viele in Österreich.",
-         "optionen": [
-          "Weil",
-          "Deswegen"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "weil, dass → das Verb steht am Satzende. deswegen → Position 1, dann sofort das Verb (Inversion)."
-      },
-      {
-       "typ": "fehler",
-       "titel": "deswegen",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Die",
-          "Angebote",
-          "sind",
-          "gut.",
-          "Deswegen",
-          "ich",
-          "kaufe",
-          "eine",
-          "Jacke."
-         ],
-         "fehler": 5,
-         "korrektur": "Die Angebote sind gut. Deswegen kaufe ich eine Jacke.",
-         "erkl": "deswegen → Position 1, dann sofort das Verb (Inversion)."
-        }
-       ]
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "mehr",
-         "weniger"
-        ],
-        [
-         "kaufen",
-         "verkaufen"
-        ],
-        [
-         "billig",
-         "teuer"
-        ],
-        [
-         "beliebt",
-         "unbeliebt"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "UniCredit darf die Commerzbank übernehmen",
-     "text": "Die italienische Bank UniCredit darf die deutsche Commerzbank übernehmen. Jetzt hat auch die Finanzaufsicht in Polen Ja gesagt. Sie war die letzte Behörde. Warum Polen? Die Commerzbank hat dort eine Tochterfirma, die mBank. Vorher haben schon die EU-Kommission und die Europäische Zentralbank zugestimmt.\n\nUniCredit hat schon fast 50 Prozent der Commerzbank-Aktien. Die deutsche Regierung war lange dagegen, aber jetzt nicht mehr. UniCredit-Chef Andrea Orcel soll bald Chef des Aufsichtsrats der Commerzbank werden. Später soll die Commerzbank vielleicht mit der HypoVereinsbank zusammengehen.",
-     "vokabeln": [
-      {
-       "de": "übernehmen",
-       "im_text": "übernehmen",
-       "erkl": "eine Firma kaufen und dann leiten"
-      },
-      {
-       "de": "die Behörde",
-       "im_text": "Behörde",
-       "erkl": "ein Amt vom Staat"
-      },
-      {
-       "de": "die Tochterfirma",
-       "im_text": "Tochterfirma",
-       "erkl": "eine Firma, die einer anderen Firma gehört"
-      },
-      {
-       "de": "zustimmen",
-       "im_text": "zugestimmt",
-       "erkl": "Ja sagen"
-      },
-      {
-       "de": "die Aktie",
-       "im_text": "Aktien",
-       "erkl": "ein kleiner Teil von einer Firma; man kann ihn kaufen"
-      },
-      {
-       "de": "dagegen",
-       "im_text": "dagegen",
-       "erkl": "nicht einverstanden; man will es nicht"
-      },
-      {
-       "de": "der Aufsichtsrat",
-       "im_text": "Aufsichtsrats",
-       "erkl": "eine Gruppe; sie kontrolliert die Chefs von einer Firma"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Aus welchem Land kommt UniCredit?",
-       "optionen": [
-        "aus Deutschland",
-        "aus Italien",
-        "aus Polen"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Finanzaufsicht in Polen war die erste Behörde.",
-       "richtig": false,
-       "erkl": "Sie war die letzte Behörde."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die deutsche Regierung ist jetzt nicht mehr dagegen.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum musste auch Polen Ja sagen?",
-       "loesung": "Weil die Commerzbank in Polen eine Tochterfirma hat, die mBank."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie viel Prozent der Aktien hat UniCredit?",
-         "fast 50 Prozent"
-        ],
-        [
-         "Wer soll Chef des Aufsichtsrats werden?",
-         "Andrea Orcel"
-        ],
-        [
-         "Mit welcher Bank soll die Commerzbank zusammengehen?",
-         "mit der HypoVereinsbank"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Bei welcher Bank bist du? Bist du zufrieden?",
-      "Ist es gut, wenn große Firmen andere Firmen kaufen? Warum (nicht)?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "werden",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Orcel ___ bald Chef des Aufsichtsrats.",
-         "optionen": [
-          "wird",
-          "werden"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Banken ___ vielleicht zusammengehen.",
-         "optionen": [
-          "wird",
-          "werden"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ du später bei einer Bank arbeiten?",
-         "optionen": [
-          "Wirst",
-          "Wird"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich ___ morgen mein Konto prüfen.",
-         "optionen": [
-          "wirst",
-          "werde"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "werden: ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Ergänze das Partizip.",
-       "items": [
-        {
-         "text": "zustimmen → Die Zentralbank hat ___.",
-         "loesung": [
-          "zugestimmt"
-         ]
-        },
-        {
-         "text": "sagen → Polen hat Ja ___.",
-         "loesung": [
-          "gesagt"
-         ]
-        },
-        {
-         "text": "übernehmen → UniCredit hat viele Aktien ___.",
-         "loesung": [
-          "übernommen"
-         ]
-        },
-        {
-         "text": "sein → Die Regierung ist lange dagegen ___.",
-         "loesung": [
-          "gewesen"
-         ]
-        }
-       ],
-       "regel": "Perfekt: haben/sein + Partizip II am Satzende. Trennbare Verben: zu|stimmen → zugestimmt."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Verb und Nomen",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "übernehmen",
-         "die Übernahme"
-        ],
-        [
-         "zustimmen",
-         "die Zustimmung"
-        ],
-        [
-         "regieren",
-         "die Regierung"
-        ],
-        [
-         "entscheiden",
-         "die Entscheidung"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Euclid entdeckt einen neuen Kometen",
-     "text": "Das Weltraumteleskop Euclid von der europäischen Raumfahrtagentur ESA soll eigentlich ferne Galaxien fotografieren. Jetzt hat es zum ersten Mal einen unbekannten Kometen entdeckt.\n\nEin Doktorand an der Universität Helsinki hat auf Fotos vom September eine kleine Spur gesehen. Er hat eine spezielle Software benutzt. Im Oktober haben Experten bestätigt: Das ist ein neuer Komet. Er heißt jetzt „C/2026 S1 (Euclid)“ und ist ungefähr 1,3 Milliarden Kilometer von der Erde entfernt. Ein ESA-Forscher spricht von einem glücklichen Zufall.",
-     "vokabeln": [
-      {
-       "de": "das Weltraumteleskop",
-       "im_text": "Weltraumteleskop",
-       "erkl": "ein Teleskop im All; es macht Fotos von Sternen"
-      },
-      {
-       "de": "entdecken",
-       "im_text": "entdeckt",
-       "erkl": "etwas Neues zum ersten Mal finden"
-      },
-      {
-       "de": "der Doktorand",
-       "im_text": "Doktorand",
-       "erkl": "eine Person; sie schreibt an der Uni eine große Forschungsarbeit"
-      },
-      {
-       "de": "die Spur",
-       "im_text": "Spur",
-       "erkl": "eine Linie; sie zeigt, wo sich etwas bewegt hat"
-      },
-      {
-       "de": "bestätigen",
-       "im_text": "bestätigt",
-       "erkl": "sagen: Ja, das ist richtig."
-      },
-      {
-       "de": "entfernt",
-       "im_text": "entfernt",
-       "erkl": "weit weg"
-      },
-      {
-       "de": "der Zufall",
-       "im_text": "Zufall",
-       "erkl": "etwas passiert, aber niemand hat es geplant"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was soll Euclid eigentlich fotografieren?",
-       "optionen": [
-        "Kometen",
-        "ferne Galaxien",
-        "die Erde"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Doktorand arbeitet an der Universität Helsinki.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Fotos sind vom Oktober.",
-       "richtig": false,
-       "erkl": "Die Fotos sind vom September. Im Oktober haben Experten den Kometen bestätigt."
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum spricht ein Forscher von einem glücklichen Zufall?",
-       "loesung": "Weil Euclid eigentlich Galaxien fotografieren soll und keine Kometen sucht."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Von wann sind die Fotos?",
-         "vom September"
-        ],
-        [
-         "Was hat der Doktorand benutzt?",
-         "eine spezielle Software"
-        ],
-        [
-         "Wie weit ist der Komet entfernt?",
-         "ungefähr 1,3 Milliarden Kilometer"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Interessierst du dich für das Weltall? Warum (nicht)?",
-      "Glaubst du, man findet in Zukunft noch viele neue Kometen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Ergänze das Partizip.",
-       "items": [
-        {
-         "text": "sehen → Er hat eine Spur ___.",
-         "loesung": [
-          "gesehen"
-         ]
-        },
-        {
-         "text": "benutzen → Er hat Software ___.",
-         "loesung": [
-          "benutzt"
-         ]
-        },
-        {
-         "text": "entdecken → Euclid hat einen Kometen ___.",
-         "loesung": [
-          "entdeckt"
-         ]
-        },
-        {
-         "text": "fliegen → Euclid ist 2023 ins All ___.",
-         "loesung": [
-          "geflogen"
-         ]
-        }
-       ],
-       "regel": "Perfekt: haben/sein + Partizip II am Satzende."
-      },
-      {
-       "typ": "fehler",
-       "titel": "weil",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Es",
-          "ist",
-          "ein",
-          "Zufall,",
-          "weil",
-          "Euclid",
-          "sucht",
-          "keine",
-          "Kometen."
-         ],
-         "fehler": 6,
-         "korrektur": "Es ist ein Zufall, weil Euclid keine Kometen sucht.",
-         "erkl": "weil, dass → das Verb steht am Satzende."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Verb → Nomen",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "entdecken → die ___",
-         "loesung": [
-          "Entdeckung"
-         ]
-        },
-        {
-         "text": "bestätigen → die ___",
-         "loesung": [
-          "Bestätigung"
-         ]
-        },
-        {
-         "text": "forschen → die ___",
-         "loesung": [
-          "Forschung"
-         ]
-        },
-        {
-         "text": "benutzen → die ___",
-         "loesung": [
-          "Benutzung"
-         ]
-        }
-       ],
-       "regel": "Viele Verben → Nomen mit -ung (immer die)."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-25",
-   "nachrichten": [
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Erster Ausländer auf Chinas Raumstation",
-     "text": "China hat eine eigene Raumstation im All. Sie heißt Tiangong. Am Mittwoch ist eine neue Mission gestartet: Die Rakete ist aus der Wüste Gobi ins All geflogen. An Bord sind drei Astronauten.\n\nEiner von ihnen ist ein Pilot aus Pakistan. Er ist der erste Ausländer, der die chinesische Station besucht. Er bleibt nur ein paar Tage und macht wissenschaftliche Experimente. China und Pakistan arbeiten schon seit vielen Jahren in der Raumfahrt zusammen.",
-     "vokabeln": [
-      {
-       "de": "eigen",
-       "im_text": "eigene",
-       "erkl": "es gehört nur dir"
-      },
-      {
-       "de": "die Mission",
-       "im_text": "Mission",
-       "erkl": "eine wichtige Aufgabe; hier: ein Flug ins All"
-      },
-      {
-       "de": "die Wüste",
-       "im_text": "Wüste",
-       "erkl": "ein sehr trockenes Land mit viel Sand und Steinen"
-      },
-      {
-       "de": "der Ausländer",
-       "im_text": "Ausländer",
-       "erkl": "eine Person aus einem anderen Land"
-      },
-      {
-       "de": "wissenschaftlich",
-       "im_text": "wissenschaftliche",
-       "erkl": "so, wie Forscher arbeiten"
-      },
-      {
-       "de": "zusammenarbeiten",
-       "im_text": "zusammen",
-       "erkl": "gemeinsam an etwas arbeiten"
-      },
-      {
-       "de": "die Raumfahrt",
-       "im_text": "Raumfahrt",
-       "erkl": "alles rund um Flüge ins All"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Woher kommt der Pilot?",
-       "optionen": [
-        "aus China",
-        "aus Pakistan",
-        "aus Indien"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Pilot bleibt ein halbes Jahr auf der Station.",
-       "richtig": false,
-       "erkl": "Er bleibt nur ein paar Tage."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Rakete ist aus der Wüste Gobi gestartet.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie heißt die Station?",
-         "Tiangong"
-        ],
-        [
-         "Wie viele Astronauten sind an Bord?",
-         "drei"
-        ],
-        [
-         "Was macht der Pilot auf der Station?",
-         "Experimente"
-        ],
-        [
-         "Seit wann arbeiten China und Pakistan zusammen?",
-         "seit vielen Jahren"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist diese Mission etwas Besonderes?",
-       "loesung": "Weil zum ersten Mal ein Ausländer die chinesische Station besucht."
-      }
-     ],
-     "diskussion": [
-      "Würdest du gern ins All fliegen? Warum (nicht)?",
-      "Sollen Länder im All mehr zusammenarbeiten?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Ergänze das Partizip.",
-       "items": [
-        {
-         "text": "starten → Die Mission ist ___.",
-         "loesung": [
-          "gestartet"
-         ]
-        },
-        {
-         "text": "fliegen → Die Rakete ist ins All ___.",
-         "loesung": [
-          "geflogen"
-         ]
-        },
-        {
-         "text": "besuchen → Er hat die Station ___.",
-         "loesung": [
-          "besucht"
-         ]
-        },
-        {
-         "text": "machen → Er hat Experimente ___.",
-         "loesung": [
-          "gemacht"
-         ]
-        }
-       ],
-       "regel": "Bewegung von A nach B (fliegen, fahren, starten) und Veränderung → sein. Die meisten anderen Verben → haben."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "starten",
-         "landen"
-        ],
-        [
-         "kurz",
-         "lang"
-        ],
-        [
-         "der erste",
-         "der letzte"
-        ],
-        [
-         "zusammen",
-         "allein"
-        ]
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "weil: Verb am Ende",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Er",
-          "fliegt",
-          "ins",
-          "All,",
-          "weil",
-          "er",
-          "will",
-          "forschen."
-         ],
-         "fehler": 6,
-         "korrektur": "…, weil er forschen will.",
-         "erkl": "Wiederholung (15.11.): weil → das Verb steht immer am Ende."
-        },
-        {
-         "woerter": [
-          "Die",
-          "Mission",
-          "ist",
-          "besonders,",
-          "weil",
-          "ein",
-          "Ausländer",
-          "ist",
-          "dabei."
-         ],
-         "fehler": 7,
-         "korrektur": "…, weil ein Ausländer dabei ist.",
-         "erkl": "Wiederholung (15.11.): weil → das Verb steht immer am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "deswegen",
-       "anweisung": "Welcher Satz ist richtig?",
-       "items": [
-        {
-         "text": "Er ist Pilot. Deswegen …",
-         "optionen": [
-          "… er kann gut fliegen.",
-          "… kann er gut fliegen."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Es gibt nur drei Plätze. Deswegen …",
-         "optionen": [
-          "… fliegen nicht mehr Leute mit.",
-          "… nicht mehr Leute fliegen mit."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (15.11.): deswegen → sofort danach kommt das Verb."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "USA planen neue Zölle – auch gegen die EU",
-     "text": "Die US-Regierung plant offenbar neue Zölle. Das berichtet die Nachrichtenagentur AP. Betroffen sind 16 Handelspartner, zum Beispiel die EU, China, Japan, Indien, Mexiko und die Schweiz.\n\nDie USA sagen: Diese Länder produzieren zu viel und unterstützen ihre Firmen mit Geld vom Staat. Wie hoch die neuen Zölle werden, ist noch nicht klar. Das Oberste Gericht der USA hat frühere Zölle von Präsident Trump gestoppt. Die neuen Zölle sollen sie jetzt ersetzen.",
-     "vokabeln": [
-      {
-       "de": "der Zoll",
-       "im_text": "Zölle",
-       "erkl": "Geld, das man zahlt, wenn Waren über die Grenze kommen"
-      },
-      {
-       "de": "offenbar",
-       "im_text": "offenbar",
-       "erkl": "es sieht so aus, aber es ist nicht offiziell"
-      },
-      {
-       "de": "betroffen",
-       "im_text": "Betroffen",
-       "erkl": "etwas passiert mit dir, oft etwas Negatives"
-      },
-      {
-       "de": "der Handelspartner",
-       "im_text": "Handelspartner",
-       "erkl": "ein Land, mit dem man kauft und verkauft"
-      },
-      {
-       "de": "unterstützen",
-       "im_text": "unterstützen",
-       "erkl": "helfen"
-      },
-      {
-       "de": "das Gericht",
-       "im_text": "Gericht",
-       "erkl": "dort entscheiden Richter über Gesetze und Streit"
-      },
-      {
-       "de": "ersetzen",
-       "im_text": "ersetzen",
-       "erkl": "statt etwas Altem etwas Neues nehmen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Handelspartner sind betroffen?",
-       "optionen": [
-        "6",
-        "16",
-        "60"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Höhe der neuen Zölle ist schon klar.",
-       "richtig": false,
-       "erkl": "Das ist noch nicht klar."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Auch die Schweiz ist betroffen.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer hat das berichtet?",
-         "die Nachrichtenagentur AP"
-        ],
-        [
-         "Wer hat frühere Zölle gestoppt?",
-         "das Oberste Gericht der USA"
-        ],
-        [
-         "Was sollen die neuen Zölle machen?",
-         "die alten Zölle ersetzen"
-        ],
-        [
-         "Was machen die Länder laut USA?",
-         "Sie produzieren zu viel."
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum wollen die USA neue Zölle?",
-       "loesung": "Weil die Länder laut USA zu viel produzieren und ihre Firmen mit Geld vom Staat unterstützen."
-      }
-     ],
-     "diskussion": [
-      "Kaufst du oft Produkte aus anderen Ländern?",
-      "Sind Zölle gut oder schlecht für die Menschen? Warum?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Verb → Nomen",
-       "anweisung": "Ergänze das Nomen.",
-       "items": [
-        {
-         "text": "produzieren → die ___",
-         "loesung": [
-          "Produktion"
-         ]
-        },
-        {
-         "text": "unterstützen → die ___",
-         "loesung": [
-          "Unterstützung"
-         ]
-        },
-        {
-         "text": "berichten → der ___",
-         "loesung": [
-          "Bericht"
-         ]
-        },
-        {
-         "text": "planen → der ___",
-         "loesung": [
-          "Plan"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Rechnen mit Zöllen",
-       "anweisung": "Wie viel kostet das Produkt mit Zoll?",
-       "items": [
-        {
-         "text": "100 Dollar + 10 Prozent Zoll = ?",
-         "optionen": [
-          "100 Dollar",
-          "110 Dollar",
-          "1000 Dollar"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "50 Dollar + 20 Prozent Zoll = ?",
-         "optionen": [
-          "52 Dollar",
-          "60 Dollar",
-          "70 Dollar"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "200 Dollar + 15 Prozent Zoll = ?",
-         "optionen": [
-          "215 Dollar",
-          "230 Dollar",
-          "300 Dollar"
-         ],
-         "richtig": 1
-        }
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "weil: Verb am Ende",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Die",
-          "Preise",
-          "steigen,",
-          "weil",
-          "die",
-          "Zölle",
-          "sind",
-          "hoch."
-         ],
-         "fehler": 6,
-         "korrektur": "…, weil die Zölle hoch sind.",
-         "erkl": "Wiederholung (15.11.): weil → das Verb steht immer am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "deswegen",
-       "anweisung": "Welcher Satz ist richtig?",
-       "items": [
-        {
-         "text": "Zölle machen Produkte teuer. Deswegen …",
-         "optionen": [
-          "… kaufen die Leute weniger.",
-          "… die Leute kaufen weniger."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Höhe ist noch unklar. Deswegen …",
-         "optionen": [
-          "… die Firmen warten.",
-          "… warten die Firmen."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Wiederholung (15.11.): deswegen → sofort danach kommt das Verb."
-      }
-     ]
-    },
-    {
-     "kategorie": "Kultur",
-     "titel": "Buch Wien: Die große Bücherwoche beginnt",
-     "text": "Am Mittwochabend beginnt in Wien die Buch Wien, die größte Buchmesse in Österreich. Kulturminister Andreas Babler eröffnet die Messe, der Journalist Michel Friedman hält eine Rede. Von Donnerstag bis Sonntag gibt es dann Lesungen, Gespräche und viele Bücher zum Kaufen.\n\nEin berühmter Gast ist der ungarische Autor László Krasznahorkai. Er hat den Literaturnobelpreis bekommen. Ein Schwerpunkt ist die Ukraine. Außerdem gibt es einen neuen Preis: Er erinnert an die Autorin Ingeborg Bachmann. Sie wurde vor 100 Jahren geboren.",
-     "vokabeln": [
-      {
-       "de": "die Buchmesse",
-       "im_text": "Buchmesse",
-       "erkl": "eine große Ausstellung für Bücher"
-      },
-      {
-       "de": "eröffnen",
-       "im_text": "eröffnet",
-       "erkl": "etwas offiziell beginnen"
-      },
-      {
-       "de": "eine Rede halten",
-       "im_text": "Rede",
-       "erkl": "vor vielen Menschen sprechen"
-      },
-      {
-       "de": "die Lesung",
-       "im_text": "Lesungen",
-       "erkl": "ein Autor liest aus seinem Buch vor"
-      },
-      {
-       "de": "der Schwerpunkt",
-       "im_text": "Schwerpunkt",
-       "erkl": "das wichtigste Thema"
-      },
-      {
-       "de": "erinnern an",
-       "im_text": "erinnert",
-       "erkl": "an etwas oder jemanden denken lassen"
-      },
-      {
-       "de": "geboren",
-       "im_text": "geboren",
-       "erkl": "auf die Welt gekommen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer eröffnet die Messe?",
-       "optionen": [
-        "der Bürgermeister",
-        "Kulturminister Andreas Babler",
-        "ein Fußballer"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "László Krasznahorkai kommt aus Ungarn.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Messe dauert nur einen Tag.",
-       "richtig": false,
-       "erkl": "Sie geht von Mittwochabend bis Sonntag."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer hält eine Rede?",
-         "Michel Friedman"
-        ],
-        [
-         "Was ist ein Schwerpunkt?",
-         "die Ukraine"
-        ],
-        [
-         "An wen erinnert der neue Preis?",
-         "an Ingeborg Bachmann"
-        ],
-        [
-         "Was hat Krasznahorkai bekommen?",
-         "den Literaturnobelpreis"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Liest du lieber Bücher oder E-Books?",
-      "Welches Buch würdest du einem Freund empfehlen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wer macht was?",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "der Autor",
-         "schreibt Bücher"
-        ],
-        [
-         "der Leser",
-         "liest Bücher"
-        ],
-        [
-         "der Minister",
-         "arbeitet für die Regierung"
-        ],
-        [
-         "der Journalist",
-         "schreibt für Zeitungen"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Ergänze das Partizip.",
-       "items": [
-        {
-         "text": "bekommen → Er hat den Nobelpreis ___.",
-         "loesung": [
-          "bekommen"
-         ]
-        },
-        {
-         "text": "lesen → Ich habe ein Buch ___.",
-         "loesung": [
-          "gelesen"
-         ]
-        },
-        {
-         "text": "gehen → Wir sind zur Messe ___.",
-         "loesung": [
-          "gegangen"
-         ]
-        },
-        {
-         "text": "kaufen → Hast du ein Buch ___?",
-         "loesung": [
-          "gekauft"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "weil: Verb am Ende",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Ich",
-          "gehe",
-          "zur",
-          "Messe,",
-          "weil",
-          "ich",
-          "will",
-          "neue",
-          "Bücher",
-          "sehen."
-         ],
-         "fehler": 6,
-         "korrektur": "…, weil ich neue Bücher sehen will.",
-         "erkl": "Wiederholung (15.11.): weil → das Verb steht immer am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "deswegen",
-       "anweisung": "Welcher Satz ist richtig?",
-       "items": [
-        {
-         "text": "Ich lese gern. Deswegen …",
-         "optionen": [
-          "… gehe ich zur Buch Wien.",
-          "… ich gehe zur Buch Wien."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der Autor ist berühmt. Deswegen …",
-         "optionen": [
-          "… viele Leute kommen.",
-          "… kommen viele Leute."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Wiederholung (15.11.): deswegen → sofort danach kommt das Verb."
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Champions League: Dortmund holt Punkt in London",
-     "text": "In der Champions League hat Borussia Dortmund am Dienstag beim FC Arsenal in London 1:1 gespielt. Arsenal ist sehr gut gestartet: Schon in der 10. Minute hat Viktor Gyökeres das 1:0 geschossen.\n\nNach der Pause ist Dortmund der Ausgleich gelungen: In der 55. Minute hat Maximilian Beier getroffen. Danach hatte Arsenal noch gute Chancen und hat mehrmals nur Pfosten oder Latte getroffen. Arsenal hat in dieser Saison in der Champions League noch kein Spiel verloren.",
-     "vokabeln": [
-      {
-       "de": "der Ausgleich",
-       "im_text": "Ausgleich",
-       "erkl": "ein Tor; danach steht es unentschieden"
-      },
-      {
-       "de": "gelingen",
-       "im_text": "gelungen",
-       "erkl": "etwas klappt"
-      },
-      {
-       "de": "treffen",
-       "im_text": "getroffen",
-       "erkl": "hier: ein Tor schießen oder etwas mit dem Ball berühren"
-      },
-      {
-       "de": "die Chance",
-       "im_text": "Chancen",
-       "erkl": "eine gute Möglichkeit"
-      },
-      {
-       "de": "der Pfosten",
-       "im_text": "Pfosten",
-       "erkl": "die Stange links oder rechts am Tor"
-      },
-      {
-       "de": "die Latte",
-       "im_text": "Latte",
-       "erkl": "die Stange oben am Tor"
-      },
-      {
-       "de": "verlieren",
-       "im_text": "verloren",
-       "erkl": "nicht gewinnen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie ist das Spiel ausgegangen?",
-       "optionen": [
-        "2:1 für Arsenal",
-        "1:1",
-        "0:1"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Gyökeres hat in der 10. Minute getroffen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Arsenal hat diese Saison in der Champions League schon zwei Spiele verloren.",
-       "richtig": false,
-       "erkl": "Arsenal hat noch kein Spiel verloren."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo war das Spiel?",
-         "in London"
-        ],
-        [
-         "Wer hat für Dortmund getroffen?",
-         "Maximilian Beier"
-        ],
-        [
-         "Wann ist der Ausgleich gefallen?",
-         "in der 55. Minute"
-        ],
-        [
-         "Was hat Arsenal mehrmals getroffen?",
-         "Pfosten oder Latte"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Schaust du gern Fußball? Welche Mannschaft magst du?",
-      "Ist ein Unentschieden auswärts ein gutes Ergebnis?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle das richtige Verb.",
-       "items": [
-        {
-         "text": "Dortmund ___ 1:1 gespielt.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Arsenal ___ gut gestartet.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Beier ___ getroffen.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Fans ___ nach London gefahren.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Bewegung von A nach B (fliegen, fahren, starten) und Veränderung → sein. Die meisten anderen Verben → haben."
-      },
-      {
-       "typ": "fehler",
-       "titel": "weil: Verb am Ende",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Die",
-          "Fans",
-          "sind",
-          "froh,",
-          "weil",
-          "Dortmund",
-          "hat",
-          "einen",
-          "Punkt",
-          "geholt."
-         ],
-         "fehler": 6,
-         "korrektur": "…, weil Dortmund einen Punkt geholt hat.",
-         "erkl": "Wiederholung (15.11.): weil → das Verb steht immer am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "deswegen",
-       "anweisung": "Welcher Satz ist richtig?",
-       "items": [
-        {
-         "text": "Arsenal hat mehrmals nur den Pfosten getroffen. Deswegen …",
-         "optionen": [
-          "… hat Arsenal nicht gewonnen.",
-          "… Arsenal hat nicht gewonnen."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Dortmund hat gut gekämpft. Deswegen …",
-         "optionen": [
-          "… die Fans sind zufrieden.",
-          "… sind die Fans zufrieden."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Wiederholung (15.11.): deswegen → sofort danach kommt das Verb."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "werden",
-       "anweisung": "Ergänze die richtige Form von werden.",
-       "items": [
-        {
-         "text": "Dortmund ___ immer besser.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Die Spiele ___ spannender.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "___ du ein Fan von Dortmund?",
-         "loesung": [
-          "Wirst"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (15.11.): ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wetter",
-     "titel": "Winter kommt früh: Schnee bis ins Flachland",
-     "text": "In Österreich kommt der Winter dieses Jahr früh. Am Mittwoch regnet oder schneit es zuerst im Süden. Am Donnerstag schneit es dann in vielen Teilen des Landes, auch in Wien und im Flachland. Im Süden und Osten sind bis zu 15 Zentimeter Neuschnee möglich.\n\nFür Wien ist das ungewöhnlich: Normalerweise liegt der erste Schnee dort erst Anfang Dezember. Im Westen bleibt es in tiefen Lagen teilweise grün. Die Meteorologen sagen aber: Die Prognose ist noch nicht ganz sicher.",
-     "vokabeln": [
-      {
-       "de": "das Flachland",
-       "im_text": "Flachland",
-       "erkl": "Land ohne Berge"
-      },
-      {
-       "de": "zuerst",
-       "im_text": "zuerst",
-       "erkl": "am Anfang, als Erstes"
-      },
-      {
-       "de": "der Neuschnee",
-       "im_text": "Neuschnee",
-       "erkl": "Schnee, der gerade gefallen ist"
-      },
-      {
-       "de": "möglich",
-       "im_text": "möglich",
-       "erkl": "es kann passieren"
-      },
-      {
-       "de": "ungewöhnlich",
-       "im_text": "ungewöhnlich",
-       "erkl": "nicht normal, selten"
-      },
-      {
-       "de": "die Lage",
-       "im_text": "Lagen",
-       "erkl": "hier: wie hoch ein Ort liegt"
-      },
-      {
-       "de": "die Prognose",
-       "im_text": "Prognose",
-       "erkl": "was Experten für die Zukunft sagen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo schneit es am Mittwoch zuerst?",
-       "optionen": [
-        "im Norden",
-        "im Süden",
-        "im Westen"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "In Wien liegt der erste Schnee normalerweise Anfang Dezember.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im Westen gibt es überall viel Schnee.",
-       "richtig": false,
-       "erkl": "In tiefen Lagen bleibt es teilweise grün."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann schneit es in Wien?",
-         "am Donnerstag"
-        ],
-        [
-         "Wie viel Neuschnee ist möglich?",
-         "bis zu 15 Zentimeter"
-        ],
-        [
-         "Wo bleibt es teilweise grün?",
-         "im Westen"
-        ],
-        [
-         "Was ist noch nicht ganz sicher?",
-         "die Prognose"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Wie ist der Winter in deinem Land?",
-      "Was machst du gern, wenn es schneit?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "früh",
-         "spät"
-        ],
-        [
-         "der Süden",
-         "der Norden"
-        ],
-        [
-         "der Westen",
-         "der Osten"
-        ],
-        [
-         "sicher",
-         "unsicher"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Ergänze das Partizip.",
-       "items": [
-        {
-         "text": "schneien → Es hat ___.",
-         "loesung": [
-          "geschneit"
-         ]
-        },
-        {
-         "text": "regnen → Es hat ___.",
-         "loesung": [
-          "geregnet"
-         ]
-        },
-        {
-         "text": "fallen → Viel Schnee ist ___.",
-         "loesung": [
-          "gefallen"
-         ]
-        },
-        {
-         "text": "bleiben → Der Schnee ist liegen ___.",
-         "loesung": [
-          "geblieben"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "werden",
-       "anweisung": "Ergänze die richtige Form von werden.",
-       "items": [
-        {
-         "text": "Es ___ kalt.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Die Straßen ___ weiß.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "Du ___ nass.",
-         "loesung": [
-          "wirst"
-         ]
-        },
-        {
-         "text": "Ihr ___ müde.",
-         "loesung": [
-          "werdet"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (15.11.): ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "deswegen",
-       "anweisung": "Welcher Satz ist richtig?",
-       "items": [
-        {
-         "text": "Es schneit stark. Deswegen …",
-         "optionen": [
-          "… fahren wir langsam.",
-          "… wir fahren langsam."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Straßen sind glatt. Deswegen …",
-         "optionen": [
-          "… ich bleibe zu Hause.",
-          "… bleibe ich zu Hause."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Wiederholung (15.11.): deswegen → sofort danach kommt das Verb."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-24",
-   "nachrichten": [
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Nvidia: Der alte Chef kommt zurück",
-     "text": "Jensen Huang hat die Firma Nvidia gegründet. Nvidia baut Computerchips, zum Beispiel für künstliche Intelligenz. Vor etwa zwei Wochen ist Huang nach einem Skandal als Chef zurückgetreten.\n\nAm 17. November hat die Firmenleitung noch gesagt: Huang kommt nicht zurück. Aber am Montag hat Nvidia ihn doch wieder zum Chef gemacht. US-Präsident Donald Trump hat das öffentlich gefordert. Er sagt jetzt, dass er geholfen hat.\n\nViele Mitarbeiter haben Huang mit Jubel begrüßt. Auch die Aktie von Nvidia ist gestiegen. Aber es gibt noch Untersuchungen.",
-     "vokabeln": [
-      {
-       "de": "gründen",
-       "im_text": "gegründet",
-       "erkl": "eine Firma neu starten"
-      },
-      {
-       "de": "zurücktreten",
-       "im_text": "zurückgetreten",
-       "erkl": "seine Stelle freiwillig verlassen"
-      },
-      {
-       "de": "öffentlich",
-       "im_text": "öffentlich",
-       "erkl": "so, dass alle es hören oder sehen können"
-      },
-      {
-       "de": "fordern",
-       "im_text": "gefordert",
-       "erkl": "deutlich sagen, dass man etwas will"
-      },
-      {
-       "de": "der Jubel",
-       "im_text": "Jubel",
-       "erkl": "lautes, frohes Rufen"
-      },
-      {
-       "de": "die Aktie",
-       "im_text": "Aktie",
-       "erkl": "ein kleiner Teil einer Firma; man kann ihn kaufen"
-      },
-      {
-       "de": "die Untersuchung",
-       "im_text": "Untersuchungen",
-       "erkl": "man prüft genau, was passiert ist"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was baut Nvidia?",
-       "optionen": [
-        "Autos",
-        "Computerchips",
-        "Handys"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Huang ist am Montag zurückgetreten.",
-       "richtig": false,
-       "erkl": "Er ist vor zwei Wochen zurückgetreten. Am Montag ist er zurückgekommen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Aktie von Nvidia ist gestiegen.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer hat Nvidia gegründet?",
-         "Jensen Huang"
-        ],
-        [
-         "Wann ist Huang zurückgekommen?",
-         "am Montag"
-        ],
-        [
-         "Wer hat die Rückkehr öffentlich gefordert?",
-         "Donald Trump"
-        ],
-        [
-         "Wie haben die Mitarbeiter reagiert?",
-         "mit Jubel"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Darf ein Chef nach einem Skandal zurückkommen? Warum (nicht)?",
-      "Sollen Politiker bei Firmen mitreden?",
-      "Wärst du lieber Chef oder Mitarbeiter?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "weil oder deswegen?",
-       "anweisung": "Wähle das richtige Wort.",
-       "regel": "weil → Verb am Ende. deswegen → Verb auf Position 2.",
-       "items": [
-        {
-         "text": "Huang ist zurückgetreten, ___ es einen Skandal gab.",
-         "optionen": [
-          "weil",
-          "deswegen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Es gab einen Skandal, ___ ist Huang zurückgetreten.",
-         "optionen": [
-          "weil",
-          "deswegen"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Mitarbeiter jubeln, ___ ihr Chef zurück ist.",
-         "optionen": [
-          "deswegen",
-          "weil"
-         ],
-         "richtig": 1
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "werden",
-       "anweisung": "Ergänze die richtige Form von werden.",
-       "regel": "Wiederholung (15.11.): ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden.",
-       "items": [
-        {
-         "text": "Huang ___ wieder Chef.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Die Mitarbeiter ___ froh.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "Ich ___ vielleicht auch einmal Chef.",
-         "loesung": [
-          "werde"
-         ]
-        },
-        {
-         "text": "Du ___ bestimmt reich.",
-         "loesung": [
-          "wirst"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Ergänze hat oder ist.",
-       "regel": "Bewegung von A nach B (gehen, fahren, fliegen) und Veränderung (werden, steigen) → sein.",
-       "items": [
-        {
-         "text": "Huang ___ Nvidia gegründet.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Er ___ vor zwei Wochen zurückgetreten.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Die Aktie ___ gestiegen.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Trump ___ das öffentlich gefordert.",
-         "loesung": [
-          "hat"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Ariane 6: Der Start ist verschoben",
-     "text": "Die europäische Rakete Ariane 6 sollte am Montag starten. Sie sollte 36 Satelliten von Amazon ins All bringen. Mit diesen Satelliten will Amazon Internet aus dem Weltraum anbieten.\n\nDer Start war in Kourou in Französisch-Guayana geplant. Aber während des Countdowns gab es ein technisches Problem am Boden. Deswegen hat die Firma Arianespace den Countdown gestoppt. Die Rakete und die Satelliten sind sicher.\n\nDer neue Termin ist Dienstag. Es ist der zehnte Flug der Ariane 6.",
-     "vokabeln": [
-      {
-       "de": "die Rakete",
-       "im_text": "Rakete",
-       "erkl": "ein Fahrzeug, das ins All fliegt"
-      },
-      {
-       "de": "der Satellit",
-       "im_text": "Satelliten",
-       "erkl": "ein Gerät, das um die Erde fliegt"
-      },
-      {
-       "de": "der Weltraum",
-       "im_text": "Weltraum",
-       "erkl": "der Raum außerhalb der Erde, mit Sternen und Planeten"
-      },
-      {
-       "de": "anbieten",
-       "im_text": "anbieten",
-       "erkl": "etwas für andere Menschen bereitstellen"
-      },
-      {
-       "de": "der Countdown",
-       "im_text": "Countdown",
-       "erkl": "man zählt rückwärts bis zum Start"
-      },
-      {
-       "de": "stoppen",
-       "im_text": "gestoppt",
-       "erkl": "anhalten, beenden"
-      },
-      {
-       "de": "der Termin",
-       "im_text": "Termin",
-       "erkl": "ein fester Tag und eine feste Zeit"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Satelliten soll die Rakete ins All bringen?",
-       "optionen": [
-        "6",
-        "36",
-        "100"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Rakete ist am Montag gestartet.",
-       "richtig": false,
-       "erkl": "Arianespace hat den Countdown gestoppt."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Rakete ist kaputt.",
-       "richtig": false,
-       "erkl": "Die Rakete und die Satelliten sind sicher."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo sollte die Rakete starten?",
-         "in Kourou"
-        ],
-        [
-         "Was will Amazon anbieten?",
-         "Internet aus dem Weltraum"
-        ],
-        [
-         "Wann ist der neue Termin?",
-         "am Dienstag"
-        ],
-        [
-         "Wo gab es das Problem?",
-         "am Boden"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Brauchen wir Internet aus dem Weltraum? Wofür?",
-      "Würdest du gern einmal ins All fliegen?",
-      "Sollte Europa mehr Geld für Raumfahrt ausgeben?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Satzbau nach deswegen",
-       "anweisung": "Ergänze das Verb.",
-       "regel": "Wiederholung (15.11.): deswegen + Verb auf Position 2.",
-       "items": [
-        {
-         "text": "Es gab ein Problem. Deswegen ___ Arianespace den Countdown gestoppt. (haben)",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Die Rakete ist sicher. Deswegen ___ sie am Dienstag starten. (können)",
-         "loesung": [
-          "kann"
-         ]
-        },
-        {
-         "text": "Amazon will Internet anbieten. Deswegen ___ es Satelliten. (brauchen)",
-         "loesung": [
-          "braucht"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "Satzbau mit weil",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Der",
-          "Start",
-          "ist",
-          "später,",
-          "weil",
-          "es",
-          "gab",
-          "ein",
-          "Problem."
-         ],
-         "fehler": 6,
-         "korrektur": "…, weil es ein Problem gab.",
-         "erkl": "Nach weil steht das Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Ich",
-          "schaue",
-          "den",
-          "Start,",
-          "weil",
-          "Raketen",
-          "sind",
-          "spannend."
-         ],
-         "fehler": 6,
-         "korrektur": "…, weil Raketen spannend sind.",
-         "erkl": "Nach weil steht das Verb am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Was passt zusammen?",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "der Weltraum",
-         "das All"
-        ],
-        [
-         "der Termin",
-         "ein fester Tag und eine feste Zeit"
-        ],
-        [
-         "stoppen",
-         "anhalten"
-        ],
-        [
-         "die Rakete",
-         "fliegt ins All"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Paketsteuer: Kritik aus Tirol",
-     "text": "In Österreich gibt es seit 1. Oktober eine neue Steuer: die Paketsteuer. Für jedes Paket aus dem Onlinehandel müssen die Händler zwei Euro zahlen. So bekommt der Staat mehr Geld.\n\nDie Wirtschaftskammer in Tirol ist dagegen. Sie sagt, dass die Steuer schlecht für den Handel ist. Viele kleine Geschäfte verkaufen ihre Waren über große Internet-Plattformen. Deswegen müssen auch sie die Steuer zahlen.\n\nDie Kammer glaubt, dass am Ende die Kunden mehr zahlen. Gerade vor Weihnachten bestellen viele Menschen Geschenke im Internet.",
-     "vokabeln": [
-      {
-       "de": "die Steuer",
-       "im_text": "Steuer",
-       "erkl": "Geld, das man an den Staat zahlen muss"
-      },
-      {
-       "de": "das Paket",
-       "im_text": "Paket",
-       "erkl": "eine Schachtel, die die Post bringt"
-      },
-      {
-       "de": "der Händler",
-       "im_text": "Händler",
-       "erkl": "eine Person oder Firma, die Waren verkauft"
-      },
-      {
-       "de": "dagegen sein",
-       "im_text": "dagegen",
-       "erkl": "etwas nicht gut finden und nicht wollen"
-      },
-      {
-       "de": "die Ware",
-       "im_text": "Waren",
-       "erkl": "Dinge, die man kaufen kann"
-      },
-      {
-       "de": "der Kunde",
-       "im_text": "Kunden",
-       "erkl": "eine Person, die etwas kauft"
-      },
-      {
-       "de": "bestellen",
-       "im_text": "bestellen",
-       "erkl": "sagen oder klicken, dass man etwas kaufen will"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viel kostet die Steuer pro Paket?",
-       "optionen": [
-        "einen Euro",
-        "zwei Euro",
-        "fünf Euro"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Paketsteuer gibt es seit Jänner.",
-       "richtig": false,
-       "erkl": "Es gibt sie seit 1. Oktober."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Wirtschaftskammer Tirol findet die Steuer gut.",
-       "richtig": false,
-       "erkl": "Sie ist dagegen."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer muss die Steuer zahlen?",
-         "die Händler"
-        ],
-        [
-         "Wer ist dagegen?",
-         "die Wirtschaftskammer Tirol"
-        ],
-        [
-         "Wer zahlt am Ende vielleicht mehr?",
-         "die Kunden"
-        ],
-        [
-         "Wann bestellen viele Menschen Geschenke?",
-         "vor Weihnachten"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Bestellst du oft im Internet, oder kaufst du lieber im Geschäft?",
-      "Ist eine Steuer auf Pakete fair? Warum (nicht)?",
-      "Wofür soll der Staat das Geld ausgeben?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "weil oder deswegen?",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Viele Händler verkaufen online, ___ müssen sie die Steuer zahlen.",
-         "optionen": [
-          "weil",
-          "deswegen"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Kammer ist dagegen, ___ die Steuer schlecht für den Handel ist.",
-         "optionen": [
-          "weil",
-          "deswegen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich bestelle nicht online, ___ ich lieber ins Geschäft gehe.",
-         "optionen": [
-          "deswegen",
-          "weil"
-         ],
-         "richtig": 1
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wörter aus der Stunde",
-       "anweisung": "Ergänze das Wort.",
-       "regel": "Wiederholung (15.11.): das Geschäft, beschäftigt, bekommen.",
-       "items": [
-        {
-         "text": "Media Markt hat viele ___ in Wien. (Läden)",
-         "loesung": [
-          "Geschäfte"
-         ]
-        },
-        {
-         "text": "Vor Weihnachten hat der Händler viel zu tun. Er ist sehr ___.",
-         "loesung": [
-          "beschäftigt"
-         ]
-        },
-        {
-         "text": "Ich ___ heute ein Paket von der Post. (bekommen)",
-         "loesung": [
-          "bekomme"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "werden",
-       "anweisung": "Ergänze die richtige Form von werden.",
-       "items": [
-        {
-         "text": "Die Pakete ___ teurer.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "Ich glaube, die Steuer ___ bleiben.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Wir ___ weniger online bestellen.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "___ du die Steuer bezahlen?",
-         "loesung": [
-          "Wirst"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Reisen",
-     "titel": "Thanksgiving: Millionen Amerikaner reisen",
-     "text": "In den USA ist am Donnerstag Thanksgiving. An diesem Feiertag essen viele Familien zusammen, oft gibt es Truthahn.\n\nViele Menschen fahren deshalb zu ihrer Familie. Der Autoklub AAA glaubt, dass vom 24. bis 30. November etwa 81,5 Millionen Amerikaner reisen. Das sind ein bisschen weniger als letztes Jahr.\n\nDie meisten fahren mit dem Auto: fast 73 Millionen. Etwa 6 Millionen Menschen fliegen. Fliegen ist aber teurer geworden: Ein Flug kostet im Durchschnitt 17 Prozent mehr. Auch das Benzin ist teurer als letztes Jahr.",
-     "vokabeln": [
-      {
-       "de": "der Feiertag",
-       "im_text": "Feiertag",
-       "erkl": "ein Tag, an dem viele nicht arbeiten, zum Beispiel Weihnachten"
-      },
-      {
-       "de": "der Truthahn",
-       "im_text": "Truthahn",
-       "erkl": "ein großer Vogel; man isst ihn zu Thanksgiving"
-      },
-      {
-       "de": "reisen",
-       "im_text": "reisen",
-       "erkl": "an einen anderen Ort fahren oder fliegen"
-      },
-      {
-       "de": "weniger",
-       "im_text": "weniger",
-       "erkl": "nicht so viel"
-      },
-      {
-       "de": "im Durchschnitt",
-       "im_text": "Durchschnitt",
-       "erkl": "normalerweise, wenn man alles zusammenrechnet"
-      },
-      {
-       "de": "das Benzin",
-       "im_text": "Benzin",
-       "erkl": "das braucht ein Auto zum Fahren"
-      },
-      {
-       "de": "teuer",
-       "im_text": "teurer",
-       "erkl": "es kostet viel Geld"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann ist Thanksgiving?",
-       "optionen": [
-        "am Montag",
-        "am Donnerstag",
-        "am Sonntag"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "mc",
-       "frage": "Wie reisen die meisten Menschen?",
-       "optionen": [
-        "mit dem Zug",
-        "mit dem Flugzeug",
-        "mit dem Auto"
-       ],
-       "richtig": 2
-      },
-      {
-       "typ": "rf",
-       "aussage": "Dieses Jahr reisen mehr Menschen als letztes Jahr.",
-       "richtig": false,
-       "erkl": "Es sind ein bisschen weniger."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Fliegen ist billiger geworden.",
-       "richtig": false,
-       "erkl": "Ein Flug kostet im Durchschnitt 17 Prozent mehr."
-      },
-      {
-       "typ": "offen",
-       "frage": "Was essen viele Familien zu Thanksgiving?",
-       "loesung": "Oft essen sie Truthahn."
-      }
-     ],
-     "diskussion": [
-      "Welcher Feiertag ist für deine Familie besonders wichtig?",
-      "Reist du an Feiertagen lieber mit dem Auto, mit dem Zug oder mit dem Flugzeug?",
-      "Warst du schon einmal in den USA? Was hat dich überrascht?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "weil oder deswegen?",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Fliegen ist teuer, ___ fahren viele mit dem Auto.",
-         "optionen": [
-          "weil",
-          "deswegen"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Viele fahren zur Familie, ___ Thanksgiving ist.",
-         "optionen": [
-          "weil",
-          "deswegen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Benzin ist teurer, ___ ist die Reise teurer.",
-         "optionen": [
-          "weil",
-          "deswegen"
-         ],
-         "richtig": 1
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Bilde das Partizip.",
-       "regel": "Bewegung von A nach B (gehen, fahren, fliegen) und Veränderung (werden, steigen) → sein.",
-       "items": [
-        {
-         "text": "Fliegen ist teurer ___. (werden)",
-         "loesung": [
-          "geworden"
-         ]
-        },
-        {
-         "text": "Letztes Jahr sind mehr Menschen ___. (reisen)",
-         "loesung": [
-          "gereist"
-         ]
-        },
-        {
-         "text": "Wir haben Truthahn ___. (essen)",
-         "loesung": [
-          "gegessen"
-         ]
-        },
-        {
-         "text": "Ich bin nach New York ___. (fliegen)",
-         "loesung": [
-          "geflogen"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "werden",
-       "anweisung": "Ergänze die richtige Form von werden.",
-       "items": [
-        {
-         "text": "Die Straßen ___ am Mittwoch sehr voll.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "Ich ___ einmal nach Amerika reisen.",
-         "loesung": [
-          "werde"
-         ]
-        },
-        {
-         "text": "Fliegen ___ immer teurer.",
-         "loesung": [
-          "wird"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Politik",
-     "titel": "Belgien: Streit um das Geld",
-     "text": "Belgien hat noch keinen Haushalt für das nächste Jahr. Im Haushalt steht, wie viel Geld der Staat ausgeben darf. Premierminister Bart De Wever will bis 2029 etwa zehn Milliarden Euro sparen. Aber die Parteien in seiner Regierung streiten.\n\nAm Montag gab es wieder ein Treffen, aber keine Einigung. Danach war De Wever beim König. Der König hat gesagt, dass er das schade findet. Die Politiker sollen weiter verhandeln.\n\nJetzt gibt es eine neue Frist: der 31. Dezember. Ohne Einigung ist die Regierung am Ende.",
-     "vokabeln": [
-      {
-       "de": "der Haushalt",
-       "im_text": "Haushalt",
-       "erkl": "der Plan: Wie viel Geld gibt der Staat aus?"
-      },
-      {
-       "de": "sparen",
-       "im_text": "sparen",
-       "erkl": "weniger Geld ausgeben"
-      },
-      {
-       "de": "streiten",
-       "im_text": "streiten",
-       "erkl": "nicht die gleiche Meinung haben und laut diskutieren"
-      },
-      {
-       "de": "die Einigung",
-       "im_text": "Einigung",
-       "erkl": "am Ende sagen alle Ja"
-      },
-      {
-       "de": "der König",
-       "im_text": "König",
-       "erkl": "der Chef von einem Königreich, zum Beispiel in Belgien"
-      },
-      {
-       "de": "verhandeln",
-       "im_text": "verhandeln",
-       "erkl": "lange reden, bis man eine Lösung findet"
-      },
-      {
-       "de": "die Frist",
-       "im_text": "Frist",
-       "erkl": "der letzte Tag für etwas"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viel Geld will De Wever sparen?",
-       "optionen": [
-        "eine Milliarde Euro",
-        "zehn Milliarden Euro",
-        "hundert Milliarden Euro"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Am Montag haben die Parteien eine Einigung gefunden.",
-       "richtig": false,
-       "erkl": "Es gab keine Einigung."
-      },
-      {
-       "typ": "rf",
-       "aussage": "De Wever hat mit dem König gesprochen.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer ist Premierminister von Belgien?",
-         "Bart De Wever"
-        ],
-        [
-         "Was hat Belgien noch nicht?",
-         "einen Haushalt"
-        ],
-        [
-         "Was ist die neue Frist?",
-         "der 31. Dezember"
-        ],
-        [
-         "Was passiert ohne Einigung?",
-         "Die Regierung ist am Ende."
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Wo sollte ein Staat sparen und wo nicht?",
-      "Sollen reiche Menschen mehr Steuern zahlen?",
-      "Findest du es gut, dass ein Land einen König hat?"
-     ],
-     "uebungen": [
-      {
-       "typ": "fehler",
-       "titel": "Satzbau mit weil",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Die",
-          "Parteien",
-          "streiten,",
-          "weil",
-          "sie",
-          "haben",
-          "andere",
-          "Ideen."
-         ],
-         "fehler": 5,
-         "korrektur": "…, weil sie andere Ideen haben.",
-         "erkl": "Nach weil steht das Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Belgien",
-          "muss",
-          "sparen,",
-          "weil",
-          "es",
-          "hat",
-          "zu",
-          "viele",
-          "Schulden."
-         ],
-         "fehler": 5,
-         "korrektur": "…, weil es zu viele Schulden hat.",
-         "erkl": "Nach weil steht das Verb am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "weil oder deswegen?",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Es gibt keine Einigung, ___ war De Wever beim König.",
-         "optionen": [
-          "weil",
-          "deswegen"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Regierung ist in Gefahr, ___ es keinen Haushalt gibt.",
-         "optionen": [
-          "deswegen",
-          "weil"
-         ],
-         "richtig": 1
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Bilde das Partizip.",
-       "items": [
-        {
-         "text": "Die Parteien haben lange ___. (streiten)",
-         "loesung": [
-          "gestritten"
-         ]
-        },
-        {
-         "text": "De Wever ist zum König ___. (gehen)",
-         "loesung": [
-          "gegangen"
-         ]
-        },
-        {
-         "text": "Der König hat ___, dass er das schade findet. (sagen)",
-         "loesung": [
-          "gesagt"
-         ]
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-23",
-   "nachrichten": [
-    {
-     "kategorie": "Sport",
-     "titel": "Alcaraz schlägt die Nummer eins",
-     "text": "Am Sonntag hat Carlos Alcaraz aus Spanien die ATP Finals in Turin gewonnen. Bei diesem Turnier spielen am Ende der Saison nur die acht besten Tennisspieler des Jahres.\n\nIm Finale hat Alcaraz gegen Alexander Zverev aus Deutschland gespielt. Zverev ist im Moment die Nummer eins der Welt. Vor dem Finale hat er keinen einzigen Satz verloren. Doch Alcaraz war stärker: Er hat mit 6:2 und 7:6 gewonnen. Der zweite Satz war sehr spannend.\n\nFür Alcaraz ist es der erste Sieg bei diesem Turnier.",
-     "vokabeln": [
-      {
-       "de": "die Saison",
-       "im_text": "Saison",
-       "erkl": "die Zeit im Jahr, in der ein Sport gespielt wird"
-      },
-      {
-       "de": "das Turnier",
-       "im_text": "Turnier",
-       "erkl": "ein Wettbewerb mit vielen Spielen; am Ende gibt es einen Sieger"
-      },
-      {
-       "de": "das Finale",
-       "im_text": "Finale",
-       "erkl": "das letzte und wichtigste Spiel"
-      },
-      {
-       "de": "der Satz",
-       "im_text": "Satz",
-       "erkl": "ein Teil von einem Tennisspiel"
-      },
-      {
-       "de": "verlieren",
-       "im_text": "verloren",
-       "erkl": "nicht gewinnen"
-      },
-      {
-       "de": "spannend",
-       "im_text": "spannend",
-       "erkl": "so interessant, dass man unbedingt das Ende wissen will"
-      },
-      {
-       "de": "der Sieg",
-       "im_text": "Sieg",
-       "erkl": "wenn man gewinnt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo war das Turnier?",
-       "optionen": [
-        "in Madrid",
-        "in Turin",
-        "in Berlin"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Zverev hat vor dem Finale keinen Satz verloren.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Alcaraz hat das Turnier schon oft gewonnen.",
-       "richtig": false,
-       "erkl": "Es ist sein erster Sieg bei diesem Turnier."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer spielt bei den ATP Finals?",
-         "die acht besten Spieler des Jahres"
-        ],
-        [
-         "Woher kommt Zverev?",
-         "aus Deutschland"
-        ],
-        [
-         "Wie ist das Ergebnis?",
-         "6:2 und 7:6"
-        ],
-        [
-         "Welcher Satz war spannend?",
-         "der zweite Satz"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum war der Sieg von Alcaraz eine kleine Überraschung?",
-       "loesung": "Weil Zverev die Nummer eins ist und vor dem Finale keinen Satz verloren hat."
-      }
-     ],
-     "diskussion": [
-      "Schaust du gern Tennis oder andere Sportarten im Fernsehen? Welche?",
-      "Was ist wichtiger im Sport: Talent oder Training?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "weil oder deswegen?",
-       "anweisung": "Wähle das passende Wort.",
-       "regel": "weil → Verb am Ende. deswegen → Verb direkt danach (Position 2). Wiederholung (15.11.): Ich bin so traurig, deswegen kann ich nicht in meine Arbeit kommen.",
-       "items": [
-        {
-         "text": "Alcaraz hat gewonnen, ___ er stärker war.",
-         "optionen": [
-          "weil",
-          "deswegen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Zverev ist die Nummer eins, ___ war er der Favorit.",
-         "optionen": [
-          "weil",
-          "deswegen"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Der zweite Satz war spannend, ___ es einen Tiebreak gab.",
-         "optionen": [
-          "weil",
-          "deswegen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich mag Tennis, ___ schaue ich das Finale.",
-         "optionen": [
-          "weil",
-          "deswegen"
-         ],
-         "richtig": 1
-        }
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden",
-       "anweisung": "In jedem Satz ist ein Wort an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Alcaraz",
-          "ist",
-          "glücklich,",
-          "weil",
-          "er",
-          "hat",
-          "gewonnen."
-         ],
-         "fehler": 5,
-         "korrektur": "…, weil er gewonnen hat.",
-         "erkl": "Nach weil steht das Verb (hat) am Ende."
-        },
-        {
-         "woerter": [
-          "Zverev",
-          "hat",
-          "verloren,",
-          "deswegen",
-          "er",
-          "ist",
-          "traurig."
-         ],
-         "fehler": 4,
-         "korrektur": "…, deswegen ist er traurig.",
-         "erkl": "Nach deswegen kommt sofort das Verb."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Gegenteile",
-       "anweisung": "Schreib das Gegenteil.",
-       "items": [
-        {
-         "text": "gewinnen ↔ ___",
-         "loesung": [
-          "verlieren"
-         ]
-        },
-        {
-         "text": "der Sieg ↔ ___",
-         "loesung": [
-          "die Niederlage"
-         ]
-        },
-        {
-         "text": "stark ↔ ___",
-         "loesung": [
-          "schwach"
-         ]
-        },
-        {
-         "text": "spannend ↔ ___",
-         "loesung": [
-          "langweilig"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Bildung",
-     "titel": "Südkorea: Minister geht nach Chaos bei Prüfung",
-     "text": "In Südkorea haben am Donnerstag viele Schülerinnen und Schüler eine sehr wichtige Prüfung geschrieben: den Test für die Universität.\n\nKurz vorher hat ein Mann zugegeben, dass er bei einer anderen Prüfung mit einer Mini-Kamera und einem Handy geschummelt hat. Deshalb hatte das Bildungsministerium Angst vor Betrug mit KI. Es hat ganz schnell neue Regeln gemacht: Nur Bleistifte waren erlaubt, und auf Knöpfe an der Kleidung mussten Sticker.\n\nViele Menschen haben das Chaos kritisiert. Am Sonntag ist der Bildungsminister zurückgetreten.",
-     "vokabeln": [
-      {
-       "de": "zugeben",
-       "im_text": "zugegeben",
-       "erkl": "sagen, dass man etwas Falsches gemacht hat"
-      },
-      {
-       "de": "schummeln",
-       "im_text": "geschummelt",
-       "erkl": "in einem Test heimlich verbotene Hilfe benutzen"
-      },
-      {
-       "de": "der Betrug",
-       "im_text": "Betrug",
-       "erkl": "wenn jemand unehrlich ist, um einen Vorteil zu bekommen"
-      },
-      {
-       "de": "erlaubt",
-       "im_text": "erlaubt",
-       "erkl": "man darf es machen; Gegenteil von verboten"
-      },
-      {
-       "de": "kritisieren",
-       "im_text": "kritisiert",
-       "erkl": "sagen, dass etwas schlecht ist"
-      },
-      {
-       "de": "zurücktreten",
-       "im_text": "zurückgetreten",
-       "erkl": "ein wichtiges Amt (z. B. Minister) freiwillig aufgeben"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wofür ist die Prüfung?",
-       "optionen": [
-        "für den Führerschein",
-        "für die Universität",
-        "für eine Arbeitsstelle"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Ein Mann hat mit einer Mini-Kamera geschummelt.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "In der Prüfung waren Kugelschreiber erlaubt.",
-       "richtig": false,
-       "erkl": "Nur Bleistifte waren erlaubt."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann war die Prüfung?",
-         "am Donnerstag"
-        ],
-        [
-         "Wovor hatte das Ministerium Angst?",
-         "vor Betrug mit KI"
-        ],
-        [
-         "Was kam auf die Knöpfe?",
-         "Sticker"
-        ],
-        [
-         "Wann ist der Minister zurückgetreten?",
-         "am Sonntag"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist der Minister zurückgetreten?",
-       "loesung": "Weil viele Menschen das Chaos mit den neuen Regeln kritisiert haben."
-      }
-     ],
-     "diskussion": [
-      "Wie kann man in Prüfungen Betrug mit KI verhindern?",
-      "Hast du in der Schule schon einmal eine sehr wichtige Prüfung gemacht? Wie war das?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "werden konjugieren",
-       "anweisung": "Ergänze die richtige Form von werden.",
-       "regel": "Wiederholung (15.11.): ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie/Sie werden.",
-       "items": [
-        {
-         "text": "Die Regeln ___ jedes Jahr strenger.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "Du ___ bald Student.",
-         "loesung": [
-          "wirst"
-         ]
-        },
-        {
-         "text": "Ich ___ vor Prüfungen immer nervös.",
-         "loesung": [
-          "werde"
-         ]
-        },
-        {
-         "text": "Ihr ___ sicher gute Noten bekommen.",
-         "loesung": [
-          "werdet"
-         ]
-        },
-        {
-         "text": "Der Test ___ schwieriger.",
-         "loesung": [
-          "wird"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Satzbau nach deswegen",
-       "anweisung": "Wähle den richtigen Satz.",
-       "regel": "deswegen + Verb + Subjekt …",
-       "items": [
-        {
-         "text": "Viele Menschen waren wütend. Deswegen ___",
-         "optionen": [
-          "ist der Minister zurückgetreten.",
-          "der Minister ist zurückgetreten.",
-          "der Minister zurückgetreten ist."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Das Ministerium hatte Angst vor Betrug. Deswegen ___",
-         "optionen": [
-          "es hat neue Regeln gemacht.",
-          "hat es neue Regeln gemacht.",
-          "es neue Regeln gemacht hat."
-         ],
-         "richtig": 1
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Ergänze hat, ist oder haben.",
-       "items": [
-        {
-         "text": "Ein Mann ___ bei einer Prüfung geschummelt.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Der Minister ___ am Sonntag zurückgetreten.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Viele Menschen ___ das Chaos kritisiert.",
-         "loesung": [
-          "haben"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Verb → Nomen",
-       "anweisung": "Bilde das Nomen mit Artikel.",
-       "regel": "Wiederholung (15.11.): kündigen → die Kündigung, bestechen → die Bestechung.",
-       "items": [
-        {
-         "text": "prüfen → ___",
-         "loesung": [
-          "die Prüfung"
-         ]
-        },
-        {
-         "text": "kündigen → ___",
-         "loesung": [
-          "die Kündigung"
-         ]
-        },
-        {
-         "text": "bestechen → ___",
-         "loesung": [
-          "die Bestechung"
-         ]
-        },
-        {
-         "text": "drohen → ___",
-         "loesung": [
-          "die Drohung"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Wetter",
-     "titel": "Wintereinbruch: Schnee bis ins Flachland möglich",
-     "text": "In Österreich gibt es diese Woche einen Wintereinbruch. Schon am Sonntag hat es in Vorarlberg und Tirol geschneit, zum Beispiel am Arlberg und im Bregenzerwald. Dort hat es bis zu 20 Zentimeter Neuschnee gegeben.\n\nAb Mittwoch kommt von Süden ein Tief. Es bringt Regen und Schnee, und gleichzeitig kommt kalte Luft aus dem Norden. Deshalb kann es bis in tiefe Lagen schneien, vielleicht am Donnerstag sogar in Wien. Ob der Schnee dort liegen bleibt, ist aber noch unsicher.\n\nAutofahrer sollten jetzt Winterreifen haben.",
-     "vokabeln": [
-      {
-       "de": "der Wintereinbruch",
-       "im_text": "Wintereinbruch",
-       "erkl": "wenn es plötzlich kalt wird und schneit"
-      },
-      {
-       "de": "der Neuschnee",
-       "im_text": "Neuschnee",
-       "erkl": "Schnee, der gerade frisch gefallen ist"
-      },
-      {
-       "de": "das Tief",
-       "im_text": "Tief",
-       "erkl": "ein Wettergebiet, das oft Regen oder Schnee bringt"
-      },
-      {
-       "de": "gleichzeitig",
-       "im_text": "gleichzeitig",
-       "erkl": "zur selben Zeit"
-      },
-      {
-       "de": "tiefe Lagen",
-       "im_text": "tiefe Lagen",
-       "erkl": "Orte, die nicht hoch in den Bergen liegen"
-      },
-      {
-       "de": "unsicher",
-       "im_text": "unsicher",
-       "erkl": "man weiß es noch nicht genau"
-      },
-      {
-       "de": "der Winterreifen",
-       "im_text": "Winterreifen",
-       "erkl": "spezielle Reifen für das Auto bei Schnee und Eis"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo hat es am Sonntag schon geschneit?",
-       "optionen": [
-        "in Wien und Graz",
-        "in Vorarlberg und Tirol",
-        "in Kärnten"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Tief kommt aus dem Norden.",
-       "richtig": false,
-       "erkl": "Das Tief kommt von Süden, die kalte Luft aus dem Norden."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Es ist noch unsicher, ob der Schnee in Wien liegen bleibt.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie viel Neuschnee?",
-         "bis zu 20 Zentimeter"
-        ],
-        [
-         "Ab wann kommt das Tief?",
-         "ab Mittwoch"
-        ],
-        [
-         "Wann vielleicht Schnee in Wien?",
-         "am Donnerstag"
-        ],
-        [
-         "Was brauchen Autofahrer?",
-         "Winterreifen"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum kann es bis in tiefe Lagen schneien?",
-       "loesung": "Weil ein Tief von Süden kommt und gleichzeitig kalte Luft aus dem Norden kommt."
-      }
-     ],
-     "diskussion": [
-      "Wie ist der Winter in deinem Heimatland?",
-      "Was machst du am liebsten, wenn es draußen kalt ist?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Satzbau mit weil",
-       "anweisung": "Wähle den richtigen Satzteil.",
-       "regel": "Nach weil steht das Verb am Ende.",
-       "items": [
-        {
-         "text": "Ich brauche Winterreifen, weil ___",
-         "optionen": [
-          "es bald schneit.",
-          "es schneit bald.",
-          "schneit es bald."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich bleibe zu Hause, weil ___",
-         "optionen": [
-          "die Straßen sind glatt.",
-          "die Straßen glatt sind.",
-          "sind die Straßen glatt."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ich ziehe eine Jacke an, weil ___",
-         "optionen": [
-          "mir kalt ist.",
-          "mir ist kalt.",
-          "ist mir kalt."
-         ],
-         "richtig": 0
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Zusammengesetzte Nomen",
-       "anweisung": "Bilde ein Wort mit Artikel.",
-       "regel": "Der Artikel kommt vom letzten Wort. Wiederholung (15.11.): der Wald + der Brand → der Waldbrand.",
-       "items": [
-        {
-         "text": "der Winter + der Reifen → ___",
-         "loesung": [
-          "der Winterreifen"
-         ]
-        },
-        {
-         "text": "der Schnee + der Fall → ___",
-         "loesung": [
-          "der Schneefall"
-         ]
-        },
-        {
-         "text": "der Wald + der Brand → ___",
-         "loesung": [
-          "der Waldbrand"
-         ]
-        },
-        {
-         "text": "das Wetter + die Warnung → ___",
-         "loesung": [
-          "die Wetterwarnung"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "werden",
-       "anweisung": "Ergänze die richtige Form von werden.",
-       "items": [
-        {
-         "text": "Morgen ___ es kalt.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Die Straßen ___ glatt.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "Wir ___ vielleicht Schnee in Wien haben.",
-         "loesung": [
-          "werden"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Reisen & Arbeit",
-     "titel": "Streik in Belgien: Fast keine Flüge",
-     "text": "Heute, am Montag, gibt es in Belgien einen großen Streik. Viele Menschen protestieren gegen Sparmaßnahmen der Regierung.\n\nAuch ein Teil der Fluglotsen streikt. Deshalb fliegen von 7 bis 21 Uhr fast keine Flugzeuge. In Brüssel und Charleroi sind fast alle Flüge abgesagt. Allein am Flughafen Brüssel hat man heute fast 60.000 Passagiere erwartet. Auch Busse und U-Bahnen in Brüssel fahren nicht normal. Die Züge fahren aber, sagt die Bahn.\n\nDie Fluggesellschaften sind sehr verärgert.",
-     "vokabeln": [
-      {
-       "de": "der Streik",
-       "im_text": "Streik",
-       "erkl": "Arbeiter arbeiten nicht, weil sie protestieren"
-      },
-      {
-       "de": "die Sparmaßnahme",
-       "im_text": "Sparmaßnahmen",
-       "erkl": "ein Plan, wie der Staat weniger Geld ausgibt"
-      },
-      {
-       "de": "der Fluglotse",
-       "im_text": "Fluglotsen",
-       "erkl": "eine Person, die vom Boden aus die Flugzeuge sicher lenkt"
-      },
-      {
-       "de": "absagen",
-       "im_text": "abgesagt",
-       "erkl": "sagen, dass etwas nicht stattfindet"
-      },
-      {
-       "de": "erwarten",
-       "im_text": "erwartet",
-       "erkl": "glauben, dass jemand oder etwas kommt"
-      },
-      {
-       "de": "der Passagier",
-       "im_text": "Passagiere",
-       "erkl": "eine Person, die im Flugzeug, Zug oder Schiff mitfährt"
-      },
-      {
-       "de": "verärgert",
-       "im_text": "verärgert",
-       "erkl": "böse, wütend"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann fliegen fast keine Flugzeuge?",
-       "optionen": [
-        "von 7 bis 21 Uhr",
-        "die ganze Woche",
-        "nur am Abend"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Züge fahren normal.",
-       "richtig": true,
-       "erkl": "Das sagt die Bahn."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Fluggesellschaften finden den Streik gut.",
-       "richtig": false,
-       "erkl": "Sie sind sehr verärgert."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wogegen protestieren die Menschen?",
-         "gegen Sparmaßnahmen"
-        ],
-        [
-         "Wer streikt auch?",
-         "ein Teil der Fluglotsen"
-        ],
-        [
-         "Wie viele Passagiere in Brüssel?",
-         "fast 60.000"
-        ],
-        [
-         "Welche Flughäfen?",
-         "Brüssel und Charleroi"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Was fährt in Brüssel heute nicht normal?",
-       "loesung": "Busse und U-Bahnen."
-      }
-     ],
-     "diskussion": [
-      "Was machst du, wenn dein Flug abgesagt ist?",
-      "Findest du Streiks richtig, auch wenn viele Menschen Probleme bekommen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Schreib das Partizip.",
-       "regel": "Trennbare Verben: ab-ge-sagt. Wiederholung (15.11.): bestechen → bestochen.",
-       "items": [
-        {
-         "text": "absagen → ___",
-         "loesung": [
-          "abgesagt"
-         ]
-        },
-        {
-         "text": "streiken → ___",
-         "loesung": [
-          "gestreikt"
-         ]
-        },
-        {
-         "text": "fliegen → ___",
-         "loesung": [
-          "geflogen"
-         ]
-        },
-        {
-         "text": "bestechen → ___",
-         "loesung": [
-          "bestochen"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "weil oder deswegen?",
-       "anweisung": "Wähle das passende Wort.",
-       "items": [
-        {
-         "text": "Die Fluglotsen streiken, ___ fliegen fast keine Flugzeuge.",
-         "optionen": [
-          "weil",
-          "deswegen"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Viele Passagiere sind verärgert, ___ ihr Flug abgesagt ist.",
-         "optionen": [
-          "weil",
-          "deswegen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die U-Bahn fährt nicht normal. ___ nehme ich den Zug.",
-         "optionen": [
-          "Weil",
-          "Deswegen"
-         ],
-         "richtig": 1
-        }
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Ich",
-          "kündige,",
-          "weil",
-          "ich",
-          "will",
-          "nicht",
-          "mehr",
-          "arbeiten."
-         ],
-         "fehler": 4,
-         "korrektur": "…, weil ich nicht mehr arbeiten will.",
-         "erkl": "Wiederholung (15.11.): weil → Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Gestern",
-          "ich",
-          "bin",
-          "nach",
-          "Brüssel",
-          "geflogen."
-         ],
-         "fehler": 1,
-         "korrektur": "Gestern bin ich nach Brüssel geflogen.",
-         "erkl": "Das Verb steht auf Position 2."
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Fußball",
-     "titel": "Rapid Wien stellt einen Punkterekord auf",
-     "text": "Der SK Rapid Wien spielt im Moment eine fantastische Saison. Am Samstag hat die Mannschaft beim GAK in Graz mit 3:0 gewonnen.\n\nNach 13 Runden hat Rapid jetzt 36 Punkte. Das ist ein neuer Rekord in der österreichischen Bundesliga: Noch nie hat ein Klub nach 13 Spielen so viele Punkte gesammelt. Der alte Rekord hat Red Bull Salzburg gehört. Rapid hat zwölf Spiele gewonnen und nur einmal verloren.\n\nViele Fans träumen jetzt vom Meistertitel. Aber die Saison ist noch lang.",
-     "vokabeln": [
-      {
-       "de": "die Runde",
-       "im_text": "Runden",
-       "erkl": "ein Spieltag; alle Teams spielen einmal"
-      },
-      {
-       "de": "der Rekord",
-       "im_text": "Rekord",
-       "erkl": "das beste Ergebnis, das es je gegeben hat"
-      },
-      {
-       "de": "sammeln",
-       "im_text": "gesammelt",
-       "erkl": "nach und nach mehr bekommen"
-      },
-      {
-       "de": "gehören",
-       "im_text": "gehört",
-       "erkl": "jemandes Besitz sein"
-      },
-      {
-       "de": "träumen von",
-       "im_text": "träumen",
-       "erkl": "sich etwas sehr wünschen"
-      },
-      {
-       "de": "der Meistertitel",
-       "im_text": "Meistertitel",
-       "erkl": "der Titel für das beste Team am Ende der Saison"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Gegen wen hat Rapid am Samstag gespielt?",
-       "optionen": [
-        "gegen Salzburg",
-        "gegen den GAK",
-        "gegen Sturm Graz"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Rapid hat nach 13 Runden 36 Punkte.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der alte Rekord hat der Austria Wien gehört.",
-       "richtig": false,
-       "erkl": "Er hat Red Bull Salzburg gehört."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie war das Ergebnis?",
-         "3:0"
-        ],
-        [
-         "Wo war das Spiel?",
-         "in Graz"
-        ],
-        [
-         "Wie oft hat Rapid verloren?",
-         "einmal"
-        ],
-        [
-         "Wovon träumen die Fans?",
-         "vom Meistertitel"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist Rapid noch nicht sicher Meister?",
-       "loesung": "Weil die Saison noch lang ist."
-      }
-     ],
-     "diskussion": [
-      "Welcher Fußballklub ist dein Lieblingsklub? Warum?",
-      "Ist es besser, wenn immer dasselbe Team gewinnt, oder wenn es Überraschungen gibt?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Ergänze hat, ist, haben oder sind.",
-       "regel": "Bewegung von A nach B (fahren, kommen) → sein.",
-       "items": [
-        {
-         "text": "Rapid ___ in Graz gewonnen.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Die Fans ___ nach Graz gefahren.",
-         "loesung": [
-          "sind"
-         ]
-        },
-        {
-         "text": "Rapid ___ nur einmal verloren.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Die Mannschaft ___ am Abend nach Wien zurückgekommen.",
-         "loesung": [
-          "ist"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "werden",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Rapid ___ vielleicht Meister.",
-         "optionen": [
-          "wird",
-          "werden",
-          "wirst"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich glaube, die Fans ___ feiern.",
-         "optionen": [
-          "werden",
-          "wird",
-          "werdet"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ du am Samstag ins Stadion gehen?",
-         "optionen": [
-          "Wirst",
-          "Wird",
-          "Werde"
-         ],
-         "richtig": 0
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Lückentext",
-       "anweisung": "Ergänze ein Wort aus dem Text.",
-       "items": [
-        {
-         "text": "Nach 13 ___ hat Rapid 36 Punkte.",
-         "loesung": [
-          "Runden"
-         ]
-        },
-        {
-         "text": "Das ist ein neuer ___.",
-         "loesung": [
-          "Rekord"
-         ]
-        },
-        {
-         "text": "Viele Fans träumen vom ___.",
-         "loesung": [
-          "Meistertitel"
-         ]
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-22",
-   "nachrichten": [
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Black Friday: Viele wollen einkaufen",
-     "text": "Am 27. November ist Black Friday. An diesem Tag gibt es in vielen Geschäften und Online-Shops Rabatte. Der Handelsverband in Österreich hat eine Umfrage gemacht: 58 Prozent der Menschen wollen bei den Angeboten einkaufen. Im Durchschnitt wollen sie 314 Euro ausgeben.\n\nBesonders junge Menschen freuen sich auf Black Friday. Viele kaufen online, aber mehr als die Hälfte will auch in normalen Geschäften einkaufen. Einige Menschen sind aber kritisch. Sie sagen, die Rabatte sind nicht mehr so gut wie früher.",
-     "vokabeln": [
-      {
-       "de": "der Rabatt",
-       "im_text": "Rabatte",
-       "erkl": "ein Teil vom Preis fällt weg; es wird billiger"
-      },
-      {
-       "de": "das Angebot",
-       "im_text": "Angeboten",
-       "erkl": "ein günstiger Preis für kurze Zeit"
-      },
-      {
-       "de": "die Umfrage",
-       "im_text": "Umfrage",
-       "erkl": "man fragt viele Menschen nach ihrer Meinung"
-      },
-      {
-       "de": "ausgeben",
-       "im_text": "ausgeben",
-       "erkl": "Geld für etwas bezahlen"
-      },
-      {
-       "de": "im Durchschnitt",
-       "im_text": "Durchschnitt",
-       "erkl": "normalerweise, wenn man alle zusammen rechnet"
-      },
-      {
-       "de": "kritisch",
-       "im_text": "kritisch",
-       "erkl": "man sieht auch die Probleme"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann ist Black Friday?",
-       "optionen": [
-        "am 27. November",
-        "am 24. Dezember",
-        "am 1. November"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Weniger als die Hälfte der Menschen will bei Black Friday einkaufen.",
-       "richtig": false,
-       "erkl": "Es sind 58 Prozent, also mehr als die Hälfte."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Besonders junge Menschen freuen sich auf Black Friday.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum sind manche Menschen kritisch?",
-       "loesung": "Sie sagen, die Rabatte sind nicht mehr so gut wie früher."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: Verb → Nomen",
-       "anweisung": "Bilde das Nomen mit Artikel.",
-       "items": [
-        {
-         "text": "kaufen → ___",
-         "loesung": [
-          "der Kauf"
-         ]
-        },
-        {
-         "text": "einkaufen → ___",
-         "loesung": [
-          "der Einkauf"
-         ]
-        },
-        {
-         "text": "anbieten → ___",
-         "loesung": [
-          "das Angebot"
-         ]
-        },
-        {
-         "text": "fragen → ___",
-         "loesung": [
-          "die Frage"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Gegenteile",
-       "anweisung": "Schreib das Gegenteil.",
-       "items": [
-        {
-         "text": "billig ↔ ___",
-         "loesung": [
-          "teuer"
-         ]
-        },
-        {
-         "text": "kaufen ↔ ___",
-         "loesung": [
-          "verkaufen"
-         ]
-        },
-        {
-         "text": "jung ↔ ___",
-         "loesung": [
-          "alt"
-         ]
-        },
-        {
-         "text": "mehr ↔ ___",
-         "loesung": [
-          "weniger"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden",
-       "anweisung": "In jedem Satz ist ein Wort falsch.",
-       "items": [
-        {
-         "woerter": [
-          "Viele",
-          "kaufen",
-          "am",
-          "Black",
-          "Friday",
-          "ein,",
-          "weil",
-          "die",
-          "Preise",
-          "sind",
-          "billiger."
-         ],
-         "fehler": 9,
-         "korrektur": "…, weil die Preise billiger sind.",
-         "erkl": "Nach weil steht das Verb immer am Ende! (Wiederholung 15.11.)"
-        }
-       ]
-      }
-     ],
-     "diskussion": [
-      "Kaufst du am Black Friday ein? Was?",
-      "Kaufst du lieber online oder im Geschäft? Warum?",
-      "Sind Rabatte immer gut für die Menschen?"
-     ]
-    },
-    {
-     "kategorie": "Wien",
-     "titel": "Der Christkindlmarkt am Rathausplatz ist offen",
-     "text": "In Wien hat der Christkindlmarkt auf dem Rathausplatz wieder geöffnet. Seit dem 13. November kann man dort zum Beispiel Punsch trinken und Geschenke kaufen. Es gibt 97 Stände. Der Markt ist jeden Tag von 10 bis 22 Uhr offen, bis zum 26. Dezember.\n\nBesonders schön ist der große Christbaum. Er ist 31 Meter hoch und kommt aus Damüls in Vorarlberg. Neben dem Markt gibt es auch eine Eisfläche. Dort kann man bis zum 6. Jänner eislaufen.",
-     "vokabeln": [
-      {
-       "de": "öffnen",
-       "im_text": "geöffnet",
-       "erkl": "aufmachen"
-      },
-      {
-       "de": "das Geschenk",
-       "im_text": "Geschenke",
-       "erkl": "etwas, das man jemandem gibt, z. B. zu Weihnachten"
-      },
-      {
-       "de": "der Stand",
-       "im_text": "Stände",
-       "erkl": "ein kleines Geschäft auf dem Markt"
-      },
-      {
-       "de": "der Christbaum",
-       "im_text": "Christbaum",
-       "erkl": "der Weihnachtsbaum"
-      },
-      {
-       "de": "die Eisfläche",
-       "im_text": "Eisfläche",
-       "erkl": "ein Platz mit Eis"
-      },
-      {
-       "de": "eislaufen",
-       "im_text": "eislaufen",
-       "erkl": "mit Schlittschuhen auf dem Eis fahren"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie hoch ist der Christbaum?",
-       "optionen": [
-        "31 Meter",
-        "13 Meter",
-        "97 Meter"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Markt ist bis zum 26. Dezember offen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Christbaum kommt aus Tirol.",
-       "richtig": false,
-       "erkl": "Er kommt aus Damüls in Vorarlberg."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo ist der Markt?",
-         "auf dem Rathausplatz"
-        ],
-        [
-         "Seit wann ist er offen?",
-         "seit dem 13. November"
-        ],
-        [
-         "Wie viele Stände gibt es?",
-         "97"
-        ],
-        [
-         "Woher kommt der Baum?",
-         "aus Damüls"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Plural",
-       "anweisung": "Schreib den Plural mit Artikel.",
-       "items": [
-        {
-         "text": "der Stand → ___",
-         "loesung": [
-          "die Stände"
-         ]
-        },
-        {
-         "text": "der Baum → ___",
-         "loesung": [
-          "die Bäume"
-         ]
-        },
-        {
-         "text": "das Geschenk → ___",
-         "loesung": [
-          "die Geschenke"
-         ]
-        },
-        {
-         "text": "der Markt → ___",
-         "loesung": [
-          "die Märkte"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Zeit-Präpositionen",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Der Markt ist ___ dem 13. November offen.",
-         "optionen": [
-          "seit",
-          "von",
-          "um"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Er ist ___ 10 bis 22 Uhr offen.",
-         "optionen": [
-          "von",
-          "seit",
-          "am"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Man kann ___ zum 6. Jänner eislaufen.",
-         "optionen": [
-          "bis",
-          "seit",
-          "von"
-         ],
-         "richtig": 0
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "deswegen",
-       "anweisung": "Wähle die richtige Wortstellung.",
-       "items": [
-        {
-         "text": "Es ist kalt, deswegen ___ Punsch.",
-         "optionen": [
-          "trinke ich",
-          "ich trinke"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der Baum ist schön, deswegen ___ ein Foto.",
-         "optionen": [
-          "mache ich",
-          "ich mache"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (14./15.11.): Nach deswegen kommt zuerst das Verb, dann das Subjekt."
-      }
-     ],
-     "diskussion": [
-      "Gibt es in deiner Stadt einen Weihnachtsmarkt? Wie ist er?",
-      "Was kaufst, isst oder trinkst du gern auf einem Markt?",
-      "Wie feierst du Weihnachten oder das Jahresende?"
-     ]
-    },
-    {
-     "kategorie": "Spiele",
-     "titel": "GTA 6: Rekordstart für ein Videospiel",
-     "text": "Am 19. November ist das Videospiel „GTA 6“ erschienen. Viele Fans haben sehr lange auf das Spiel gewartet. Jetzt gibt es einen Rekord: Laut der Firma Take-Two hat das Spiel schon am ersten Tag rund 3,8 Milliarden Dollar eingebracht. Kein anderes Spiel hat so schnell so viel Geld verdient.\n\nIm Moment kann man GTA 6 nur auf der PlayStation 5 und der Xbox spielen. Spieler am PC müssen noch warten. Viele von ihnen sind darüber nicht glücklich.",
-     "vokabeln": [
-      {
-       "de": "erscheinen",
-       "im_text": "erschienen",
-       "erkl": "neu auf den Markt kommen"
-      },
-      {
-       "de": "warten auf (+ Akk.)",
-       "im_text": "gewartet",
-       "erkl": "Zeit vergehen lassen, bis etwas kommt"
-      },
-      {
-       "de": "der Rekord",
-       "im_text": "Rekord",
-       "erkl": "das beste Ergebnis bis jetzt"
-      },
-      {
-       "de": "die Firma",
-       "im_text": "Firma",
-       "erkl": "ein Unternehmen"
-      },
-      {
-       "de": "verdienen",
-       "im_text": "verdient",
-       "erkl": "Geld bekommen"
-      },
-      {
-       "de": "der Spieler",
-       "im_text": "Spieler",
-       "erkl": "eine Person, die spielt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann ist GTA 6 erschienen?",
-       "optionen": [
-        "am 19. November",
-        "am 19. Oktober",
-        "am 1. Dezember"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Man kann GTA 6 schon auf dem PC spielen.",
-       "richtig": false,
-       "erkl": "PC-Spieler müssen noch warten."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Spiel hat am ersten Tag sehr viel Geld verdient.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum spricht man von einem Rekord?",
-       "loesung": "Weil kein anderes Spiel so schnell so viel Geld verdient hat."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Schreib das Partizip.",
-       "items": [
-        {
-         "text": "warten → hat ___",
-         "loesung": [
-          "gewartet"
-         ]
-        },
-        {
-         "text": "verdienen → hat ___",
-         "loesung": [
-          "verdient"
-         ]
-        },
-        {
-         "text": "spielen → hat ___",
-         "loesung": [
-          "gespielt"
-         ]
-        },
-        {
-         "text": "erscheinen → ist ___",
-         "loesung": [
-          "erschienen"
-         ]
-        }
-       ],
-       "regel": "Regelmäßig: ge- + Verb + -t (gespielt). Verben auf -ieren und mit ver-/er- ohne ge- (verdient)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Gegenteile",
-       "anweisung": "Schreib das Gegenteil.",
-       "items": [
-        {
-         "text": "schnell ↔ ___",
-         "loesung": [
-          "langsam"
-         ]
-        },
-        {
-         "text": "viel ↔ ___",
-         "loesung": [
-          "wenig"
-         ]
-        },
-        {
-         "text": "der erste Tag ↔ der ___ Tag",
-         "loesung": [
-          "letzte"
-         ]
-        },
-        {
-         "text": "glücklich ↔ ___",
-         "loesung": [
-          "unglücklich"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "werden",
-       "anweisung": "Ergänze die richtige Form von werden.",
-       "items": [
-        {
-         "text": "Ich ___ das Spiel nächste Woche kaufen.",
-         "loesung": [
-          "werde"
-         ]
-        },
-        {
-         "text": "Du ___ es lieben.",
-         "loesung": [
-          "wirst"
-         ]
-        },
-        {
-         "text": "Die Firma ___ noch mehr Geld verdienen.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Wir ___ am Wochenende spielen.",
-         "loesung": [
-          "werden"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (14./15.11.): ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden."
-      }
-     ],
-     "diskussion": [
-      "Spielst du Videospiele? Welche magst du?",
-      "Warum sind manche Videospiele so erfolgreich?",
-      "Sind Videospiele gut oder schlecht für junge Menschen?"
-     ]
-    },
-    {
-     "kategorie": "Umwelt",
-     "titel": "Klimakonferenz: kein klarer Plan",
-     "text": "In Antalya in der Türkei war die Weltklimakonferenz COP31. Politiker aus fast allen Ländern haben dort über das Klima gesprochen. Es war die größte Klimakonferenz bis jetzt: Rund 92.000 Menschen waren dabei.\n\nDie große Frage war: Wann hören wir auf, Kohle, Öl und Gas zu verbrennen? UN-Chef António Guterres will einen schnellen Ausstieg. Aber die Länder haben keinen klaren Plan gemacht. Viele Umweltschützer sind deshalb enttäuscht.",
-     "vokabeln": [
-      {
-       "de": "das Klima",
-       "im_text": "Klima",
-       "erkl": "das Wetter über viele Jahre"
-      },
-      {
-       "de": "die Konferenz",
-       "im_text": "Weltklimakonferenz",
-       "erkl": "ein großes Treffen"
-      },
-      {
-       "de": "aufhören",
-       "im_text": "hören",
-       "erkl": "etwas nicht mehr machen"
-      },
-      {
-       "de": "verbrennen",
-       "im_text": "verbrennen",
-       "erkl": "mit Feuer kaputt machen"
-      },
-      {
-       "de": "der Ausstieg",
-       "im_text": "Ausstieg",
-       "erkl": "das Ende von etwas"
-      },
-      {
-       "de": "enttäuscht",
-       "im_text": "enttäuscht",
-       "erkl": "traurig, weil etwas nicht gut gelaufen ist"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo war die Klimakonferenz?",
-       "optionen": [
-        "in Antalya",
-        "in Wien",
-        "in Paris"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Rund 92.000 Menschen waren bei der Konferenz.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Länder haben einen klaren Plan gemacht.",
-       "richtig": false,
-       "erkl": "Es gibt keinen klaren Plan."
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum sind viele Umweltschützer enttäuscht?",
-       "loesung": "Weil die Länder keinen klaren Plan gegen Kohle, Öl und Gas gemacht haben."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Komparativ",
-       "anweisung": "Schreib den Komparativ.",
-       "items": [
-        {
-         "text": "groß → ___",
-         "loesung": [
-          "größer"
-         ]
-        },
-        {
-         "text": "schnell → ___",
-         "loesung": [
-          "schneller"
-         ]
-        },
-        {
-         "text": "warm → ___",
-         "loesung": [
-          "wärmer"
-         ]
-        },
-        {
-         "text": "klar → ___",
-         "loesung": [
-          "klarer"
-         ]
-        }
-       ],
-       "regel": "Komparativ = Adjektiv + -er. Kurze Wörter mit a, o, u bekommen oft einen Umlaut: groß → größer."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Gegenteile",
-       "anweisung": "Schreib das Gegenteil.",
-       "items": [
-        {
-         "text": "anfangen ↔ ___",
-         "loesung": [
-          "aufhören"
-         ]
-        },
-        {
-         "text": "schnell ↔ ___",
-         "loesung": [
-          "langsam"
-         ]
-        },
-        {
-         "text": "klar ↔ ___",
-         "loesung": [
-          "unklar"
-         ]
-        },
-        {
-         "text": "groß ↔ ___",
-         "loesung": [
-          "klein"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden",
-       "anweisung": "In jedem Satz ist ein Wort falsch.",
-       "items": [
-        {
-         "woerter": [
-          "Viele",
-          "sind",
-          "enttäuscht,",
-          "weil",
-          "es",
-          "gibt",
-          "keinen",
-          "klaren",
-          "Plan."
-         ],
-         "fehler": 5,
-         "korrektur": "…, weil es keinen klaren Plan gibt.",
-         "erkl": "weil → Verb am Ende."
-        }
-       ]
-      }
-     ],
-     "diskussion": [
-      "Was machst du selbst für das Klima?",
-      "Sind so große Konferenzen wichtig? Warum (nicht)?"
-     ]
-    },
-    {
-     "kategorie": "Wetter",
-     "titel": "Erster Frost: Vorsicht, glatt!",
-     "text": "Jetzt kommt der Winter: In der Nacht auf Montag wird es in vielen Teilen Deutschlands frostig. Die Temperaturen gehen unter null Grad. Am Morgen können Straßen und Gehwege glatt sein.\n\nWer mit dem Auto fährt, muss langsam fahren und mehr Zeit planen. Vor der Fahrt muss man das Eis von den Scheiben entfernen. Auch zu Fuß muss man aufpassen, denn man kann leicht ausrutschen. Jetzt braucht man warme Jacken, Mützen und Handschuhe.",
-     "vokabeln": [
-      {
-       "de": "der Frost",
-       "im_text": "frostig",
-       "erkl": "Temperaturen unter null Grad"
-      },
-      {
-       "de": "glatt",
-       "im_text": "glatt",
-       "erkl": "rutschig, z. B. wegen Eis"
-      },
-      {
-       "de": "die Scheibe",
-       "im_text": "Scheiben",
-       "erkl": "das Glas am Auto"
-      },
-      {
-       "de": "aufpassen",
-       "im_text": "aufpassen",
-       "erkl": "vorsichtig sein"
-      },
-      {
-       "de": "ausrutschen",
-       "im_text": "ausrutschen",
-       "erkl": "auf etwas Glattem fallen"
-      },
-      {
-       "de": "der Handschuh",
-       "im_text": "Handschuhe",
-       "erkl": "Kleidung für die Hände"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann wird es frostig?",
-       "optionen": [
-        "in der Nacht auf Montag",
-        "am Freitag",
-        "erst im Dezember"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Temperaturen gehen unter null Grad.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Mit dem Auto soll man jetzt schnell fahren.",
-       "richtig": false,
-       "erkl": "Man muss langsam fahren."
-      },
-      {
-       "typ": "offen",
-       "frage": "Was braucht man jetzt?",
-       "loesung": "Warme Jacken, Mützen und Handschuhe."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "müssen",
-       "anweisung": "Ergänze die richtige Form von müssen.",
-       "items": [
-        {
-         "text": "Ich ___ langsam fahren.",
-         "loesung": [
-          "muss"
-         ]
-        },
-        {
-         "text": "Du ___ aufpassen.",
-         "loesung": [
-          "musst"
-         ]
-        },
-        {
-         "text": "Wir ___ mehr Zeit planen.",
-         "loesung": [
-          "müssen"
-         ]
-        },
-        {
-         "text": "Er ___ das Eis entfernen.",
-         "loesung": [
-          "muss"
-         ]
-        }
-       ],
-       "regel": "müssen: ich muss, du musst, er/sie/es muss, wir müssen, ihr müsst, sie müssen. Das zweite Verb steht am Ende."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Gegenteile",
-       "anweisung": "Schreib das Gegenteil.",
-       "items": [
-        {
-         "text": "kalt ↔ ___",
-         "loesung": [
-          "warm"
-         ]
-        },
-        {
-         "text": "langsam ↔ ___",
-         "loesung": [
-          "schnell"
-         ]
-        },
-        {
-         "text": "der Winter ↔ der ___",
-         "loesung": [
-          "Sommer"
-         ]
-        },
-        {
-         "text": "der Morgen ↔ der ___",
-         "loesung": [
-          "Abend"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "deswegen",
-       "anweisung": "Wähle die richtige Wortstellung.",
-       "items": [
-        {
-         "text": "Die Straßen sind glatt, deswegen ___ langsam.",
-         "optionen": [
-          "fahre ich",
-          "ich fahre"
-         ],
-         "richtig": 0
-        }
-       ]
-      }
-     ],
-     "diskussion": [
-      "Magst du den Winter? Warum (nicht)?",
-      "Wie ist der Winter in deinem Land?",
-      "Was machst du gern, wenn es kalt ist?"
      ]
     }
    ]

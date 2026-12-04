@@ -4,6 +4,946 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-04",
+   "nachrichten": [
+    {
+     "kategorie": "Gesellschaft",
+     "titel": "Ein großes Treffen für junge Leute",
+     "text": "In Bonn gibt es ein großes Treffen für junge Menschen: den Kinder- und Jugendgipfel. Rund 500 Kinder und Jugendliche aus ganz Deutschland sind da. Sie sind zwischen 6 und 27 Jahre alt.\n\nAm Donnerstag hat die Ministerin Karin Prien das Treffen eröffnet. Die jungen Leute sprechen über Schule, Internet und Gesundheit. Heute stellen sie Politikern Fragen.",
+     "vokabeln": [
+      {
+       "de": "das Treffen",
+       "im_text": "Treffen",
+       "erkl": "Menschen kommen an einen Ort und sind zusammen"
+      },
+      {
+       "de": "der/die Jugendliche",
+       "im_text": "Jugendliche",
+       "erkl": "ein junger Mensch, ungefähr zwischen 14 und 18 Jahren"
+      },
+      {
+       "de": "die Ministerin",
+       "im_text": "Ministerin",
+       "erkl": "eine Frau in der Regierung, sie leitet ein Ministerium"
+      },
+      {
+       "de": "eröffnen",
+       "im_text": "eröffnet",
+       "erkl": "etwas offiziell beginnen lassen"
+      },
+      {
+       "de": "die Gesundheit",
+       "im_text": "Gesundheit",
+       "erkl": "man ist nicht krank, es geht einem gut"
+      },
+      {
+       "de": "eine Frage stellen",
+       "im_text": "stellen",
+       "erkl": "jemanden etwas fragen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo ist das Treffen?",
+       "optionen": [
+        "in Berlin",
+        "in Bonn",
+        "in Wien"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Rund 500 junge Menschen sind da.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Alle sind älter als 18 Jahre.",
+       "richtig": false,
+       "erkl": "Sie sind zwischen 6 und 27 Jahre alt."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wer hat das Treffen eröffnet?",
+         "Karin Prien"
+        ],
+        [
+         "Wann hat sie es eröffnet?",
+         "am Donnerstag"
+        ],
+        [
+         "Worüber sprechen die jungen Leute?",
+         "über Schule, Internet und Gesundheit"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Worüber möchtest du mit Politikern sprechen?",
+      "Was ist für dich in der Schule wichtig?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Zeitangabe am Anfang",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Heute …",
+         "optionen": [
+          "sie stellen Fragen.",
+          "stellen sie Fragen."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Am Samstag …",
+         "optionen": [
+          "fahren alle nach Hause.",
+          "alle fahren nach Hause."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Morgen …",
+         "optionen": [
+          "ich habe Schule.",
+          "habe ich Schule."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Wiederholung (20.11.): Zeitangabe am Anfang → dann das Verb, dann die Person: Heute stellen sie Fragen."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Schreib hat, ist, haben, sind, habe oder bin.",
+       "items": [
+        {
+         "text": "Die Ministerin ___ das Treffen eröffnet.",
+         "loesung": [
+          "hat"
+         ]
+        },
+        {
+         "text": "Die Kinder ___ nach Bonn gefahren.",
+         "loesung": [
+          "sind"
+         ]
+        },
+        {
+         "text": "Wir ___ viele Fragen gestellt.",
+         "loesung": [
+          "haben"
+         ]
+        },
+        {
+         "text": "Ich ___ mit dem Zug gekommen.",
+         "loesung": [
+          "bin"
+         ]
+        }
+       ],
+       "regel": "Perfekt: haben oder sein + Partizip. Bewegung (fahren, kommen) → sein."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wo oder wohin?",
+       "anweisung": "Wähle das richtige Fragewort.",
+       "items": [
+        {
+         "text": "___ wohnst du?",
+         "optionen": [
+          "Wo",
+          "Wohin"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "___ fährst du am Samstag?",
+         "optionen": [
+          "Wo",
+          "Wohin"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "___ ist das Treffen? – In Bonn.",
+         "optionen": [
+          "Wohin",
+          "Wo"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "___ gehst du nach der Schule?",
+         "optionen": [
+          "Wohin",
+          "Wo"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "wo? = Ort (in Bonn, zu Hause). wohin? = Richtung (nach Bonn, zu meiner Oma)."
+      }
+     ]
+    },
+    {
+     "kategorie": "Wirtschaft",
+     "titel": "Der Chef von Nvidia muss Fragen beantworten",
+     "text": "Nvidia ist eine große Firma aus den USA. Sie macht Computerchips, zum Beispiel für künstliche Intelligenz. Am Donnerstag hat der Chef Jensen Huang im US-Senat Fragen beantwortet.\n\nDas Problem: Die besten Chips dürfen nicht nach China. Das verbieten die USA. Aber vielleicht sind Chips heimlich nach China gekommen. Huang glaubt das auch. Der Senat will jetzt mehr wissen.",
+     "vokabeln": [
+      {
+       "de": "die Firma",
+       "im_text": "Firma",
+       "erkl": "dort arbeiten Menschen und machen Produkte oder Dienstleistungen"
+      },
+      {
+       "de": "der Chip",
+       "im_text": "Chips",
+       "erkl": "ein sehr kleines Teil im Computer, es rechnet"
+      },
+      {
+       "de": "der Chef",
+       "im_text": "Chef",
+       "erkl": "die wichtigste Person in einer Firma"
+      },
+      {
+       "de": "beantworten",
+       "im_text": "beantwortet",
+       "erkl": "auf eine Frage eine Antwort geben"
+      },
+      {
+       "de": "verbieten",
+       "im_text": "verbieten",
+       "erkl": "sagen: Das darf man nicht machen"
+      },
+      {
+       "de": "heimlich",
+       "im_text": "heimlich",
+       "erkl": "so, dass es niemand sieht oder weiß"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was macht Nvidia?",
+       "optionen": [
+        "Autos",
+        "Computerchips",
+        "Handys"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Huang hat am Donnerstag Fragen beantwortet.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die USA verkaufen die besten Chips gern nach China.",
+       "richtig": false,
+       "erkl": "Die USA verbieten das."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Woher kommt Nvidia?",
+         "aus den USA"
+        ],
+        [
+         "Wer ist der Chef?",
+         "Jensen Huang"
+        ],
+        [
+         "Wohin dürfen die besten Chips nicht?",
+         "nach China"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welche Geräte mit Chips hast du zu Hause?",
+      "Findest du künstliche Intelligenz gut? Warum (nicht)?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt: das Partizip",
+       "anweisung": "Schreib das Partizip.",
+       "items": [
+        {
+         "text": "beantworten → er hat ___",
+         "loesung": [
+          "beantwortet"
+         ]
+        },
+        {
+         "text": "kommen → sie sind ___",
+         "loesung": [
+          "gekommen"
+         ]
+        },
+        {
+         "text": "machen → er hat ___",
+         "loesung": [
+          "gemacht"
+         ]
+        },
+        {
+         "text": "fragen → der Senat hat ___",
+         "loesung": [
+          "gefragt"
+         ]
+        }
+       ],
+       "regel": "Regelmäßig: ge- + Verb + -t (gemacht). Verben auf be- ohne ge- (beantwortet). kommen → gekommen."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Vergleichen",
+       "anweisung": "Schreib den Komparativ.",
+       "items": [
+        {
+         "text": "gut → ___",
+         "loesung": [
+          "besser"
+         ]
+        },
+        {
+         "text": "schlecht → ___",
+         "loesung": [
+          "schlechter"
+         ]
+        },
+        {
+         "text": "groß → ___",
+         "loesung": [
+          "größer"
+         ]
+        },
+        {
+         "text": "schnell → ___",
+         "loesung": [
+          "schneller"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (20.11.): gut → besser, schlecht → schlechter. Sonst + -er, manchmal mit Umlaut: groß → größer."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Zeitangabe am Anfang",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Am Donnerstag …",
+         "optionen": [
+          "hat Huang Fragen beantwortet.",
+          "Huang hat Fragen beantwortet."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Jetzt …",
+         "optionen": [
+          "der Senat will mehr wissen.",
+          "will der Senat mehr wissen."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Heute …",
+         "optionen": [
+          "spiele ich am Computer.",
+          "ich spiele am Computer."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (20.11.): Zeitangabe am Anfang → dann das Verb, dann die Person: Heute stellen sie Fragen."
+      }
+     ]
+    },
+    {
+     "kategorie": "Sport",
+     "titel": "Formel 1: Das letzte Rennen",
+     "text": "Am Sonntag ist das letzte Formel-1-Rennen des Jahres. Es ist in Abu Dhabi. Das Rennen beginnt um 14 Uhr und hat 58 Runden.\n\nDer Weltmeister steht schon fest: Kimi Antonelli aus Italien. Er fährt für Mercedes und ist erst 20 Jahre alt. Noch nie war ein Weltmeister so jung. Wer wird Dritter? George Russell, Lewis Hamilton oder Lando Norris?",
+     "vokabeln": [
+      {
+       "de": "das Rennen",
+       "im_text": "Rennen",
+       "erkl": "Autos oder Menschen fahren oder laufen, wer ist am schnellsten?"
+      },
+      {
+       "de": "die Runde",
+       "im_text": "Runden",
+       "erkl": "einmal ganz um die Strecke fahren"
+      },
+      {
+       "de": "der Weltmeister",
+       "im_text": "Weltmeister",
+       "erkl": "der Beste der Welt in einem Sport"
+      },
+      {
+       "de": "feststehen",
+       "im_text": "steht schon fest",
+       "erkl": "es ist schon sicher"
+      },
+      {
+       "de": "jung",
+       "im_text": "jung",
+       "erkl": "nicht alt, man hat noch nicht viele Jahre gelebt"
+      },
+      {
+       "de": "der/die Dritte",
+       "im_text": "Dritter",
+       "erkl": "die Person auf Platz drei"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo ist das Rennen?",
+       "optionen": [
+        "in Mexiko",
+        "in Abu Dhabi",
+        "in Italien"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Antonelli ist schon Weltmeister.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Rennen hat 85 Runden.",
+       "richtig": false,
+       "erkl": "Es hat 58 Runden."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wann beginnt das Rennen?",
+         "um 14 Uhr"
+        ],
+        [
+         "Woher kommt Antonelli?",
+         "aus Italien"
+        ],
+        [
+         "Für welches Team fährt er?",
+         "für Mercedes"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Schaust du Formel 1? Warum (nicht)?",
+      "Welchen Sport machst du gern?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Wo oder wohin?",
+       "anweisung": "Wähle das richtige Fragewort.",
+       "items": [
+        {
+         "text": "___ ist das Rennen? – In Abu Dhabi.",
+         "optionen": [
+          "Wo",
+          "Wohin"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "___ fliegen die Fahrer? – Nach Abu Dhabi.",
+         "optionen": [
+          "Wo",
+          "Wohin"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "___ fährst du am Wochenende?",
+         "optionen": [
+          "Wo",
+          "Wohin"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "___ liegt Abu Dhabi? – In Asien.",
+         "optionen": [
+          "Wohin",
+          "Wo"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "wo? = Ort (in Bonn, zu Hause). wohin? = Richtung (nach Bonn, zu meiner Oma)."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden: haben oder sein?",
+       "anweisung": "In jedem Satz ist ein Wort falsch.",
+       "items": [
+        {
+         "woerter": [
+          "Antonelli",
+          "ist",
+          "in",
+          "Mexiko",
+          "den",
+          "Titel",
+          "gewonnen."
+         ],
+         "fehler": 1,
+         "korrektur": "Antonelli hat in Mexiko den Titel gewonnen.",
+         "erkl": "gewinnen → Perfekt mit haben."
+        },
+        {
+         "woerter": [
+          "Er",
+          "hat",
+          "sehr",
+          "schnell",
+          "gefahren."
+         ],
+         "fehler": 1,
+         "korrektur": "Er ist sehr schnell gefahren.",
+         "erkl": "fahren ist Bewegung → sein."
+        },
+        {
+         "woerter": [
+          "Wir",
+          "haben",
+          "nach",
+          "Abu",
+          "Dhabi",
+          "geflogen."
+         ],
+         "fehler": 1,
+         "korrektur": "Wir sind nach Abu Dhabi geflogen.",
+         "erkl": "fliegen ist Bewegung → sein."
+        }
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Zeitangabe am Anfang",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Am Sonntag …",
+         "optionen": [
+          "fahren die Autos 58 Runden.",
+          "die Autos fahren 58 Runden."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Um 14 Uhr …",
+         "optionen": [
+          "das Rennen beginnt.",
+          "beginnt das Rennen."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Am Wochenende …",
+         "optionen": [
+          "schaue ich Sport.",
+          "ich schaue Sport."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (20.11.): Zeitangabe am Anfang → dann das Verb, dann die Person: Heute stellen sie Fragen."
+      }
+     ]
+    },
+    {
+     "kategorie": "Sport",
+     "titel": "Musiala ist wieder verletzt",
+     "text": "Jamal Musiala ist ein Fußballstar beim FC Bayern München. Jetzt hat er wieder eine Verletzung. Er hat einen Muskelfaserriss im Oberschenkel. Das ist beim Aufwärmen vor einem Spiel passiert.\n\nMusiala war schon im September verletzt. Er ist erst vor Kurzem zurückgekommen. Jetzt muss er wieder Pause machen. In diesem Jahr spielt er nicht mehr für Bayern.",
+     "vokabeln": [
+      {
+       "de": "die Verletzung",
+       "im_text": "Verletzung",
+       "erkl": "ein Teil vom Körper ist kaputt und tut weh"
+      },
+      {
+       "de": "der Oberschenkel",
+       "im_text": "Oberschenkel",
+       "erkl": "der obere Teil vom Bein, über dem Knie"
+      },
+      {
+       "de": "das Aufwärmen",
+       "im_text": "Aufwärmen",
+       "erkl": "leichter Sport vor dem Spiel, damit die Muskeln warm werden"
+      },
+      {
+       "de": "passieren",
+       "im_text": "passiert",
+       "erkl": "etwas ist so gekommen, oft ohne Plan"
+      },
+      {
+       "de": "zurückkommen",
+       "im_text": "zurückgekommen",
+       "erkl": "wieder da sein, hier: wieder spielen"
+      },
+      {
+       "de": "die Pause",
+       "im_text": "Pause",
+       "erkl": "eine Zeit, in der man nicht arbeitet oder spielt"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Für welchen Verein spielt Musiala?",
+       "optionen": [
+        "für Paris",
+        "für den FC Bayern München",
+        "für Real Madrid"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Musiala war im September schon verletzt.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Musiala spielt nächste Woche wieder.",
+       "richtig": false,
+       "erkl": "In diesem Jahr spielt er nicht mehr."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wo ist die Verletzung?",
+         "im Oberschenkel"
+        ],
+        [
+         "Wann ist es passiert?",
+         "beim Aufwärmen"
+        ],
+        [
+         "Wann war er schon einmal verletzt?",
+         "im September"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Warst du schon einmal verletzt? Was ist passiert?",
+      "Was machst du vor dem Sport?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Schreib hat, ist oder habe.",
+       "items": [
+        {
+         "text": "Das ___ beim Aufwärmen passiert.",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Musiala ___ erst vor Kurzem zurückgekommen.",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Er ___ viele Tore geschossen.",
+         "loesung": [
+          "hat"
+         ]
+        },
+        {
+         "text": "Ich ___ mir einmal den Arm gebrochen.",
+         "loesung": [
+          "habe"
+         ]
+        }
+       ],
+       "regel": "passieren, kommen, zurückkommen → sein. Die meisten anderen Verben → haben."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter zur Gesundheit",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Schmerzen",
+         "es tut weh"
+        ],
+        [
+         "das Krankenhaus",
+         "dort helfen Ärzte"
+        ],
+        [
+         "die Verletzung",
+         "zum Beispiel ein Muskelfaserriss"
+        ],
+        [
+         "die Pause",
+         "man spielt eine Zeit lang nicht"
+        ]
+       ],
+       "regel": "Wiederholung (20.11.): die Schmerzen, das Krankenhaus."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Zeitangabe am Anfang",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Jetzt …",
+         "optionen": [
+          "muss er Pause machen.",
+          "er muss Pause machen."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Im September …",
+         "optionen": [
+          "Musiala war verletzt.",
+          "war Musiala verletzt."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "In diesem Jahr …",
+         "optionen": [
+          "spielt er nicht mehr.",
+          "er spielt nicht mehr."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (20.11.): Zeitangabe am Anfang → dann das Verb, dann die Person: Heute stellen sie Fragen."
+      }
+     ]
+    },
+    {
+     "kategorie": "Kultur",
+     "titel": "Heute beginnt Chanukka",
+     "text": "Heute Abend beginnt Chanukka. Das ist ein jüdisches Fest. Es dauert acht Tage, dieses Jahr bis zum 12. Dezember.\n\nJeden Abend zünden die Familien ein Licht mehr an. Am Ende brennen acht Lichter. Man isst Essen mit viel Öl, zum Beispiel Kartoffelpuffer und süße Krapfen. Die Kinder spielen mit einem Kreisel und bekommen oft kleine Geschenke.",
+     "vokabeln": [
+      {
+       "de": "das Fest",
+       "im_text": "Fest",
+       "erkl": "ein besonderer Tag, man feiert"
+      },
+      {
+       "de": "dauern",
+       "im_text": "dauert",
+       "erkl": "so lange geht etwas"
+      },
+      {
+       "de": "anzünden",
+       "im_text": "zünden",
+       "erkl": "Feuer an eine Kerze bringen"
+      },
+      {
+       "de": "das Licht",
+       "im_text": "Licht",
+       "erkl": "hier: eine Kerze, die brennt"
+      },
+      {
+       "de": "das Öl",
+       "im_text": "Öl",
+       "erkl": "eine Flüssigkeit, mit der man z. B. Kartoffeln brät"
+      },
+      {
+       "de": "der Kreisel",
+       "im_text": "Kreisel",
+       "erkl": "ein Spielzeug, es dreht sich schnell"
+      },
+      {
+       "de": "das Geschenk",
+       "im_text": "Geschenke",
+       "erkl": "etwas, das man jemandem gibt, z. B. zum Geburtstag"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie lange dauert Chanukka?",
+       "optionen": [
+        "einen Tag",
+        "acht Tage",
+        "zwei Wochen"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Jeden Abend brennt ein Licht mehr.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Chanukka beginnt am Morgen.",
+       "richtig": false,
+       "erkl": "Es beginnt heute Abend."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Was isst man?",
+         "Kartoffelpuffer und Krapfen"
+        ],
+        [
+         "Womit spielen die Kinder?",
+         "mit einem Kreisel"
+        ],
+        [
+         "Bis wann dauert Chanukka?",
+         "bis zum 12. Dezember"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welche Feste feierst du mit deiner Familie?",
+      "Was isst man bei euch an einem Fest?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Zeitangabe am Anfang",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Heute Abend …",
+         "optionen": [
+          "beginnt Chanukka.",
+          "Chanukka beginnt."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Jeden Abend …",
+         "optionen": [
+          "die Familien zünden ein Licht an.",
+          "zünden die Familien ein Licht an."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Am Ende …",
+         "optionen": [
+          "brennen acht Lichter.",
+          "acht Lichter brennen."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (20.11.): Zeitangabe am Anfang → dann das Verb, dann die Person: Heute stellen sie Fragen."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wo oder wohin?",
+       "anweisung": "Wähle das richtige Fragewort.",
+       "items": [
+        {
+         "text": "___ feierst du Weihnachten? – Zu Hause.",
+         "optionen": [
+          "Wo",
+          "Wohin"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "___ fährst du in den Ferien? – Zu meiner Oma.",
+         "optionen": [
+          "Wo",
+          "Wohin"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "___ stellt man die Lichter? – Ans Fenster.",
+         "optionen": [
+          "Wo",
+          "Wohin"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "___ brennen die Lichter? – Am Fenster.",
+         "optionen": [
+          "Wohin",
+          "Wo"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "wo? = Ort (in Bonn, zu Hause). wohin? = Richtung (nach Bonn, zu meiner Oma)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt: das Partizip",
+       "anweisung": "Schreib das Partizip.",
+       "items": [
+        {
+         "text": "essen → ich habe ___",
+         "loesung": [
+          "gegessen"
+         ]
+        },
+        {
+         "text": "spielen → ich habe ___",
+         "loesung": [
+          "gespielt"
+         ]
+        },
+        {
+         "text": "bekommen → ich habe ___",
+         "loesung": [
+          "bekommen"
+         ]
+        },
+        {
+         "text": "anzünden → ich habe ___",
+         "loesung": [
+          "angezündet"
+         ]
+        }
+       ],
+       "regel": "Trennbare Verben: an + ge + zündet = angezündet. Verben mit be- ohne ge-: bekommen."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-02",
    "nachrichten": [
     {
@@ -2732,987 +3672,6 @@ window.NACHRICHTEN = {
         }
        ],
        "regel": "Steht eine Zeitangabe (heute, gestern, am Abend …) auf Position 1, kommt danach sofort das Verb, dann das Subjekt."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-26",
-   "nachrichten": [
-    {
-     "kategorie": "Sport",
-     "titel": "Tennis: Österreich spielt heute gegen Spanien",
-     "text": "Heute spielt Österreich Tennis gegen Spanien. Das Turnier heißt Davis Cup. Es ist in Bologna, in Italien. Acht Länder sind dort.\n\nSpanien hat einen Star: Carlos Alcaraz. Aber sein Bein tut weh. Vielleicht spielt er nicht. Der Teamchef von Österreich sagt: „Wir haben eine Chance.“ Auch Deutschland spielt heute. Der Gegner ist Großbritannien.",
-     "vokabeln": [
-      {
-       "de": "das Turnier",
-       "im_text": "Turnier",
-       "erkl": "ein Wettkampf mit vielen Spielen und Teams"
-      },
-      {
-       "de": "das Land",
-       "im_text": "Länder",
-       "erkl": "zum Beispiel Österreich, Spanien oder Italien"
-      },
-      {
-       "de": "der Star",
-       "im_text": "Star",
-       "erkl": "ein sehr bekannter Sportler; viele Leute kennen ihn"
-      },
-      {
-       "de": "wehtun",
-       "im_text": "tut",
-       "erkl": "Schmerzen machen: Mein Bein tut weh."
-      },
-      {
-       "de": "vielleicht",
-       "im_text": "Vielleicht",
-       "erkl": "es ist möglich, aber nicht sicher"
-      },
-      {
-       "de": "die Chance",
-       "im_text": "Chance",
-       "erkl": "man kann vielleicht gewinnen"
-      },
-      {
-       "de": "der Gegner",
-       "im_text": "Gegner",
-       "erkl": "das andere Team in einem Spiel"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Gegen wen spielt Österreich heute?",
-       "optionen": [
-        "gegen Deutschland",
-        "gegen Spanien",
-        "gegen Italien"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Turnier ist in Wien.",
-       "richtig": false,
-       "erkl": "Es ist in Bologna, in Italien."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Bein von Alcaraz tut weh.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie heißt das Turnier?",
-         "Davis Cup"
-        ],
-        [
-         "Wo ist das Turnier?",
-         "in Bologna"
-        ],
-        [
-         "Wie viele Länder sind dort?",
-         "acht"
-        ],
-        [
-         "Gegen wen spielt Deutschland?",
-         "gegen Großbritannien"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Spielst du Tennis oder einen anderen Sport?",
-      "Welchen Sport siehst du gern im Fernsehen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "fehler",
-       "titel": "Satzbau",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Heute",
-          "Österreich",
-          "spielt",
-          "gegen",
-          "Spanien."
-         ],
-         "fehler": 2,
-         "korrektur": "Heute spielt Österreich gegen Spanien.",
-         "erkl": "Nach einer Zeitangabe oder einem Wort wie dann, vielleicht am Satzanfang kommt sofort das Verb (Position 2)."
-        },
-        {
-         "woerter": [
-          "Vielleicht",
-          "er",
-          "spielt",
-          "nicht."
-         ],
-         "fehler": 2,
-         "korrektur": "Vielleicht spielt er nicht.",
-         "erkl": "Nach einer Zeitangabe oder einem Wort wie dann, vielleicht am Satzanfang kommt sofort das Verb (Position 2)."
-        },
-        {
-         "woerter": [
-          "Am",
-          "Sonntag",
-          "das",
-          "Turnier",
-          "endet."
-         ],
-         "fehler": 4,
-         "korrektur": "Am Sonntag endet das Turnier.",
-         "erkl": "Nach einer Zeitangabe oder einem Wort wie dann, vielleicht am Satzanfang kommt sofort das Verb (Position 2)."
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wo oder wohin?",
-       "anweisung": "Wähle das richtige Fragewort.",
-       "items": [
-        {
-         "text": "___ ist das Turnier? – In Bologna.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ fahren die Spieler? – Nach Italien.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ spielt Deutschland? – Auch in Bologna.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ fliegt der Ball? – Ins Netz.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Wo? → ein Ort (in Bologna, im Geschäft). Wohin? → eine Richtung (nach Italien, ins Tor, nach Hause)."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "gewinnen",
-         "verlieren"
-        ],
-        [
-         "groß",
-         "klein"
-        ],
-        [
-         "viel",
-         "wenig"
-        ],
-        [
-         "schnell",
-         "langsam"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Ein Teleskop findet einen neuen Kometen",
-     "text": "Euclid ist ein Teleskop im All. Es macht Fotos von Galaxien. Sie sind sehr weit weg.\n\nAuf ein paar Fotos hat ein junger Forscher in Finnland etwas Neues gefunden: einen Kometen! Niemand hat ihn vorher gesehen. Der Komet heißt jetzt auch „Euclid“. Er ist ungefähr 1,3 Milliarden Kilometer weit weg. Das Teleskop sucht eigentlich keine Kometen. Es war ein Glück.",
-     "vokabeln": [
-      {
-       "de": "das Teleskop",
-       "im_text": "Teleskop",
-       "erkl": "ein großes Gerät; damit sieht man sehr weit"
-      },
-      {
-       "de": "das All",
-       "im_text": "All",
-       "erkl": "der Raum über der Erde; dort sind Sterne und Planeten"
-      },
-      {
-       "de": "die Galaxie",
-       "im_text": "Galaxien",
-       "erkl": "sehr, sehr viele Sterne zusammen"
-      },
-      {
-       "de": "der Forscher",
-       "im_text": "Forscher",
-       "erkl": "eine Person; sie sucht Neues für die Wissenschaft"
-      },
-      {
-       "de": "der Komet",
-       "im_text": "Kometen",
-       "erkl": "ein Ball aus Eis und Staub im All; er hat oft einen langen Schweif"
-      },
-      {
-       "de": "niemand",
-       "im_text": "Niemand",
-       "erkl": "keine Person"
-      },
-      {
-       "de": "das Glück",
-       "im_text": "Glück",
-       "erkl": "etwas Gutes passiert, aber man hat es nicht geplant"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was ist Euclid?",
-       "optionen": [
-        "ein Teleskop",
-        "ein Planet",
-        "eine Rakete"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Forscher hat einen Kometen gefunden.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Euclid sucht normalerweise Kometen.",
-       "richtig": false,
-       "erkl": "Das Teleskop macht Fotos von Galaxien. Es sucht eigentlich keine Kometen."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo ist das Teleskop?",
-         "im All"
-        ],
-        [
-         "Was findet der Forscher?",
-         "einen Kometen"
-        ],
-        [
-         "Wie heißt der Komet?",
-         "Euclid"
-        ],
-        [
-         "Wie weit weg ist der Komet?",
-         "ungefähr 1,3 Milliarden Kilometer"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Möchtest du einmal durch ein Teleskop schauen? Was möchtest du sehen?",
-      "Was ist für dich das Spannendste im All?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Ergänze das Partizip.",
-       "items": [
-        {
-         "text": "finden → Er hat einen Kometen ___.",
-         "loesung": [
-          "gefunden"
-         ]
-        },
-        {
-         "text": "sehen → Niemand hat ihn vorher ___.",
-         "loesung": [
-          "gesehen"
-         ]
-        },
-        {
-         "text": "machen → Das Teleskop hat Fotos ___.",
-         "loesung": [
-          "gemacht"
-         ]
-        },
-        {
-         "text": "suchen → Die Forscher haben lange ___.",
-         "loesung": [
-          "gesucht"
-         ]
-        }
-       ],
-       "regel": "Perfekt = haben/sein + Partizip am Satzende: Er hat einen Kometen gefunden."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Satzbau",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Jetzt",
-          "der",
-          "Komet",
-          "heißt",
-          "Euclid."
-         ],
-         "fehler": 3,
-         "korrektur": "Jetzt heißt der Komet Euclid.",
-         "erkl": "Nach einer Zeitangabe oder einem Wort wie dann, vielleicht am Satzanfang kommt sofort das Verb (Position 2)."
-        },
-        {
-         "woerter": [
-          "Im",
-          "September",
-          "das",
-          "Teleskop",
-          "hat",
-          "Fotos",
-          "gemacht."
-         ],
-         "fehler": 4,
-         "korrektur": "Im September hat das Teleskop Fotos gemacht.",
-         "erkl": "Nach einer Zeitangabe oder einem Wort wie dann, vielleicht am Satzanfang kommt sofort das Verb (Position 2)."
-        }
-       ]
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "weit",
-         "nah"
-        ],
-        [
-         "neu",
-         "alt"
-        ],
-        [
-         "finden",
-         "verlieren"
-        ],
-        [
-         "groß",
-         "klein"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Gesundheit",
-     "titel": "Hilft ein Roboter bei der Knie-Operation?",
-     "text": "In Großbritannien gibt es eine große Studie. Über 300 Menschen bekommen ein neues Knie. Manchmal hilft ein Roboter bei der Operation, manchmal nicht.\n\nDer Roboter arbeitet sehr genau. Aber nach einem Jahr sehen die Forscher: Die Patienten haben gleich viele Schmerzen. Sie gehen auch gleich gut. Der Roboter ist nicht besser. Er ist aber teurer, und die Operation dauert länger.",
-     "vokabeln": [
-      {
-       "de": "die Studie",
-       "im_text": "Studie",
-       "erkl": "ein Test von Forschern; sie wollen etwas genau wissen"
-      },
-      {
-       "de": "das Knie",
-       "im_text": "Knie",
-       "erkl": "das Gelenk in der Mitte vom Bein"
-      },
-      {
-       "de": "der Roboter",
-       "im_text": "Roboter",
-       "erkl": "eine Maschine; sie arbeitet allein oder hilft Menschen"
-      },
-      {
-       "de": "genau",
-       "im_text": "genau",
-       "erkl": "ganz richtig, ohne kleine Fehler"
-      },
-      {
-       "de": "der Schmerz",
-       "im_text": "Schmerzen",
-       "erkl": "etwas tut weh"
-      },
-      {
-       "de": "teuer",
-       "im_text": "teurer",
-       "erkl": "es kostet viel Geld"
-      },
-      {
-       "de": "dauern",
-       "im_text": "dauert",
-       "erkl": "eine Zeit brauchen: Der Film dauert zwei Stunden."
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo ist die Studie?",
-       "optionen": [
-        "in Österreich",
-        "in Großbritannien",
-        "in Spanien"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Roboter arbeitet sehr genau.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Mit dem Roboter haben die Patienten weniger Schmerzen.",
-       "richtig": false,
-       "erkl": "Sie haben gleich viele Schmerzen."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie viele Menschen bekommen ein neues Knie?",
-         "über 300"
-        ],
-        [
-         "Wann sehen die Forscher das Ergebnis?",
-         "nach einem Jahr"
-        ],
-        [
-         "Wie arbeitet der Roboter?",
-         "sehr genau"
-        ],
-        [
-         "Was dauert mit Roboter länger?",
-         "die Operation"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Möchtest du einen Roboter zu Hause haben? Was soll er machen?",
-      "Wo helfen Roboter heute schon?"
-     ],
-     "uebungen": [
-      {
-       "typ": "fehler",
-       "titel": "Satzbau",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Nach",
-          "einem",
-          "Jahr",
-          "die",
-          "Forscher",
-          "sehen",
-          "das",
-          "Ergebnis."
-         ],
-         "fehler": 5,
-         "korrektur": "Nach einem Jahr sehen die Forscher das Ergebnis.",
-         "erkl": "Nach einer Zeitangabe oder einem Wort wie dann, vielleicht am Satzanfang kommt sofort das Verb (Position 2)."
-        },
-        {
-         "woerter": [
-          "Manchmal",
-          "ein",
-          "Roboter",
-          "hilft."
-         ],
-         "fehler": 3,
-         "korrektur": "Manchmal hilft ein Roboter.",
-         "erkl": "Nach einer Zeitangabe oder einem Wort wie dann, vielleicht am Satzanfang kommt sofort das Verb (Position 2)."
-        },
-        {
-         "woerter": [
-          "Heute",
-          "ich",
-          "habe",
-          "Physik."
-         ],
-         "fehler": 2,
-         "korrektur": "Heute habe ich Physik.",
-         "erkl": "Nach einer Zeitangabe oder einem Wort wie dann, vielleicht am Satzanfang kommt sofort das Verb (Position 2)."
-        }
-       ]
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "teuer",
-         "billig"
-        ],
-        [
-         "länger",
-         "kürzer"
-        ],
-        [
-         "besser",
-         "schlechter"
-        ],
-        [
-         "neu",
-         "alt"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle das richtige Verb.",
-       "items": [
-        {
-         "text": "Der Roboter ___ genau gearbeitet.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Patientin ___ nach Hause gegangen.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Forscher ___ viel gelernt.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der Arzt ___ ins Krankenhaus gefahren.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Bewegung (gehen, fahren) → sein. Die meisten anderen Verben → haben."
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Bayern verliert in Lille",
-     "text": "Bayern München hat in der Champions League gespielt. Das Spiel war in Lille, in Frankreich. Zuerst hat Bayern ein Tor geschossen: 1:0.\n\nDann hat Lille ein Tor gemacht: 1:1. Danach hat ein Spieler von Bayern ein Tor geschossen – aber ins eigene Tor! Am Ende steht es 2:1 für Lille. Bayern hat zum ersten Mal in dieser Saison verloren.",
-     "vokabeln": [
-      {
-       "de": "das Tor",
-       "im_text": "Tor",
-       "erkl": "ein Punkt im Fußball: Der Ball ist im Netz."
-      },
-      {
-       "de": "schießen",
-       "im_text": "geschossen",
-       "erkl": "den Ball fest mit dem Fuß treten"
-      },
-      {
-       "de": "zuerst",
-       "im_text": "Zuerst",
-       "erkl": "am Anfang"
-      },
-      {
-       "de": "danach",
-       "im_text": "Danach",
-       "erkl": "später, nach dieser Sache"
-      },
-      {
-       "de": "eigen",
-       "im_text": "eigene",
-       "erkl": "von mir oder von meinem Team"
-      },
-      {
-       "de": "verlieren",
-       "im_text": "verloren",
-       "erkl": "nicht gewinnen"
-      },
-      {
-       "de": "die Saison",
-       "im_text": "Saison",
-       "erkl": "die Zeit im Jahr mit vielen Spielen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo war das Spiel?",
-       "optionen": [
-        "in München",
-        "in Lille",
-        "in Wien"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Bayern hat zuerst ein Tor geschossen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Bayern hat 2:1 gewonnen.",
-       "richtig": false,
-       "erkl": "Lille hat 2:1 gewonnen."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer hat gewonnen?",
-         "Lille"
-        ],
-        [
-         "In welchem Land ist Lille?",
-         "in Frankreich"
-        ],
-        [
-         "Wie steht es am Ende?",
-         "2:1 für Lille"
-        ],
-        [
-         "Was ist zum ersten Mal passiert?",
-         "Bayern hat verloren."
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Hast du ein Lieblingsteam? Welches?",
-      "Was machst du, wenn dein Team verliert?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle das richtige Verb.",
-       "items": [
-        {
-         "text": "Bayern ___ nach Lille gefahren.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Bayern ___ verloren.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Spieler ___ viel gelaufen.",
-         "optionen": [
-          "sind",
-          "haben"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Lille ___ zwei Tore geschossen.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Bewegung von A nach B (fahren, laufen) → sein. Die meisten anderen Verben → haben."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wo oder wohin?",
-       "anweisung": "Wähle das richtige Fragewort.",
-       "items": [
-        {
-         "text": "___ fährt Bayern? – Nach Frankreich.",
-         "optionen": [
-          "Wohin",
-          "Wo"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ war das Spiel? – In Lille.",
-         "optionen": [
-          "Wohin",
-          "Wo"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ fliegt der Ball? – Ins Tor.",
-         "optionen": [
-          "Wohin",
-          "Wo"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ wohnt der Trainer? – In München.",
-         "optionen": [
-          "Wohin",
-          "Wo"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Wo? → ein Ort (in Bologna, im Geschäft). Wohin? → eine Richtung (nach Italien, ins Tor, nach Hause)."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "gewinnen",
-         "verlieren"
-        ],
-        [
-         "zuerst",
-         "am Ende"
-        ],
-        [
-         "schnell",
-         "langsam"
-        ],
-        [
-         "laut",
-         "leise"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Morgen ist Black Friday",
-     "text": "Morgen ist Black Friday. Viele Geschäfte haben dann Angebote. Die Sachen sind billiger.\n\nIn Österreich möchten 58 von 100 Menschen Angebote kaufen. Sie planen im Durchschnitt 314 Euro ein. Viele kaufen Kleidung, Elektrogeräte wie Handys und Kosmetik. Sehr viele Leute bestellen im Internet. Dann kommen die Pakete nach Hause.",
-     "vokabeln": [
-      {
-       "de": "das Geschäft",
-       "im_text": "Geschäfte",
-       "erkl": "dort kann man Sachen kaufen"
-      },
-      {
-       "de": "das Angebot",
-       "im_text": "Angebote",
-       "erkl": "eine Sache kostet weniger als normal"
-      },
-      {
-       "de": "billig",
-       "im_text": "billiger",
-       "erkl": "es kostet wenig Geld"
-      },
-      {
-       "de": "im Durchschnitt",
-       "im_text": "Durchschnitt",
-       "erkl": "ungefähr; man rechnet alle Leute zusammen"
-      },
-      {
-       "de": "die Kleidung",
-       "im_text": "Kleidung",
-       "erkl": "Hose, Jacke, T-Shirt …"
-      },
-      {
-       "de": "bestellen",
-       "im_text": "bestellen",
-       "erkl": "im Internet sagen: Das möchte ich kaufen."
-      },
-      {
-       "de": "das Paket",
-       "im_text": "Pakete",
-       "erkl": "ein Karton mit Sachen; die Post bringt ihn"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann ist Black Friday?",
-       "optionen": [
-        "heute",
-        "morgen",
-        "am Sonntag"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Sachen sind am Black Friday teurer.",
-       "richtig": false,
-       "erkl": "Sie sind billiger."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Viele Leute kaufen Kleidung.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie viele Menschen möchten Angebote kaufen?",
-         "58 von 100"
-        ],
-        [
-         "Wie viel Geld planen sie ein?",
-         "314 Euro"
-        ],
-        [
-         "Wo bestellen viele Leute?",
-         "im Internet"
-        ],
-        [
-         "Was kommt nach Hause?",
-         "die Pakete"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Kaufst du gern im Internet oder lieber im Geschäft?",
-      "Was möchtest du gern billig kaufen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "fehler",
-       "titel": "Satzbau",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Morgen",
-          "viele",
-          "Leute",
-          "kaufen",
-          "Kleidung."
-         ],
-         "fehler": 3,
-         "korrektur": "Morgen kaufen viele Leute Kleidung.",
-         "erkl": "Nach einer Zeitangabe oder einem Wort wie dann, vielleicht am Satzanfang kommt sofort das Verb (Position 2)."
-        },
-        {
-         "woerter": [
-          "Am",
-          "Freitag",
-          "ich",
-          "gehe",
-          "ins",
-          "Geschäft."
-         ],
-         "fehler": 3,
-         "korrektur": "Am Freitag gehe ich ins Geschäft.",
-         "erkl": "Nach einer Zeitangabe oder einem Wort wie dann, vielleicht am Satzanfang kommt sofort das Verb (Position 2)."
-        },
-        {
-         "woerter": [
-          "Dann",
-          "die",
-          "Pakete",
-          "kommen",
-          "nach",
-          "Hause."
-         ],
-         "fehler": 3,
-         "korrektur": "Dann kommen die Pakete nach Hause.",
-         "erkl": "Nach einer Zeitangabe oder einem Wort wie dann, vielleicht am Satzanfang kommt sofort das Verb (Position 2)."
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wo oder wohin?",
-       "anweisung": "Wähle das richtige Fragewort.",
-       "items": [
-        {
-         "text": "___ kaufst du ein? – Im Geschäft.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ kommt das Paket? – Nach Hause.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ gehst du am Freitag? – Ins Einkaufszentrum.",
-         "optionen": [
-          "Wohin",
-          "Wo"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ bestellst du? – Im Internet.",
-         "optionen": [
-          "Wohin",
-          "Wo"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Wo? → ein Ort (in Bologna, im Geschäft). Wohin? → eine Richtung (nach Italien, ins Tor, nach Hause)."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "billig",
-         "teuer"
-        ],
-        [
-         "viel",
-         "wenig"
-        ],
-        [
-         "kaufen",
-         "verkaufen"
-        ],
-        [
-         "morgen",
-         "gestern"
-        ]
-       ]
       }
      ]
     }

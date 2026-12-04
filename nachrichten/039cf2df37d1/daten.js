@@ -4,6 +4,1028 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-04",
+   "nachrichten": [
+    {
+     "kategorie": "Gesellschaft",
+     "titel": "Bonn: Erster Nationaler Kinder- und Jugendgipfel",
+     "text": "In Bonn findet seit Donnerstag der erste Nationale Kinder- und Jugendgipfel statt. Rund 500 junge Menschen aus ganz Deutschland zwischen 6 und 27 Jahren treffen sich bis Samstag im World Conference Center. Eröffnet hat das Treffen Bundesjugendministerin Karin Prien (CDU) zusammen mit Bonns Oberbürgermeister Guido Déus. Laut Bundesregierung ist der Gipfel ihre zentrale jugendpolitische Veranstaltung in dieser Legislaturperiode.\n\nUnter dem Motto „Stark durch junge Stimmen“ diskutieren die Teilnehmenden über gerechte Bildungschancen, über den Schutz von Kindern und Jugendlichen in der digitalen Welt und über psychische Gesundheit. Heute stellen sich Prien und der nordrhein-westfälische Ministerpräsident Hendrik Wüst den Fragen der jungen Leute. Die Ideen sollen später in die Arbeit der Bundesregierung einfließen.",
+     "vokabeln": [
+      {
+       "de": "eröffnen",
+       "im_text": "Eröffnet",
+       "erkl": "etwas offiziell beginnen lassen"
+      },
+      {
+       "de": "die Veranstaltung",
+       "im_text": "Veranstaltung",
+       "erkl": "ein organisiertes Ereignis, z. B. ein Treffen oder ein Konzert"
+      },
+      {
+       "de": "die Legislaturperiode",
+       "im_text": "Legislaturperiode",
+       "erkl": "die Zeit zwischen zwei Wahlen, in der ein Parlament arbeitet"
+      },
+      {
+       "de": "gerecht",
+       "im_text": "gerechte",
+       "erkl": "fair, für alle gleich gut"
+      },
+      {
+       "de": "die Bildungschance",
+       "im_text": "Bildungschancen",
+       "erkl": "die Möglichkeit, eine gute Schule und Ausbildung zu bekommen"
+      },
+      {
+       "de": "sich den Fragen stellen",
+       "im_text": "stellen sich",
+       "erkl": "bereit sein, Fragen zu beantworten"
+      },
+      {
+       "de": "einfließen in",
+       "im_text": "einfließen",
+       "erkl": "ein Teil von etwas werden"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie lange dauert der Gipfel?",
+       "optionen": [
+        "nur einen Tag",
+        "von Donnerstag bis Samstag",
+        "eine ganze Woche"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Gipfel findet zum ersten Mal statt.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Am Gipfel nehmen nur Erwachsene teil.",
+       "richtig": false,
+       "erkl": "Es kommen junge Menschen zwischen 6 und 27 Jahren."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wer hat den Gipfel eröffnet?",
+         "Karin Prien und Guido Déus"
+        ],
+        [
+         "Wo findet er statt?",
+         "im World Conference Center in Bonn"
+        ],
+        [
+         "Wer beantwortet heute Fragen?",
+         "Prien und Hendrik Wüst"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Über welche drei Themen wird diskutiert?",
+       "loesung": "Über gerechte Bildungschancen, den Schutz in der digitalen Welt und psychische Gesundheit."
+      }
+     ],
+     "diskussion": [
+      "Sollten Jugendliche mehr politische Mitsprache haben? Wie könnte das aussehen?",
+      "Welches der drei Themen ist für junge Menschen am wichtigsten?",
+      "Kann so ein Gipfel wirklich etwas verändern?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -ung, -heit, -keit",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "gerecht → die ___",
+         "loesung": [
+          "Gerechtigkeit"
+         ]
+        },
+        {
+         "text": "gesund → die ___",
+         "loesung": [
+          "Gesundheit"
+         ]
+        },
+        {
+         "text": "veranstalten → die ___",
+         "loesung": [
+          "Veranstaltung"
+         ]
+        },
+        {
+         "text": "beteiligen → die ___",
+         "loesung": [
+          "Beteiligung"
+         ]
+        },
+        {
+         "text": "sicher → die ___",
+         "loesung": [
+          "Sicherheit"
+         ]
+        }
+       ],
+       "regel": "Verb → -ung (veranstalten → Veranstaltung). Adjektiv → -heit oder -keit (gesund → Gesundheit, gerecht → Gerechtigkeit). Alle sind feminin."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Präpositionen und Fälle",
+       "anweisung": "Wähle den richtigen Artikel.",
+       "items": [
+        {
+         "text": "Die Jugendlichen diskutieren über ___ Schutz im Internet.",
+         "optionen": [
+          "den",
+          "dem"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Sie kommen aus ___ ganzen Land.",
+         "optionen": [
+          "das",
+          "dem"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Unter ___ Motto „Stark durch junge Stimmen“ wird diskutiert.",
+         "optionen": [
+          "das",
+          "dem"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ich habe Interesse an ___ Politik.",
+         "optionen": [
+          "der",
+          "die"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "diskutieren über + Akkusativ. aus + Dativ. unter (wo?) + Dativ. Wiederholung (03.12.): Interesse haben an + Dativ."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wortstellung im Nebensatz",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Die Regierung hofft, dass die Ideen …",
+         "optionen": [
+          "fließen in ihre Arbeit ein.",
+          "in ihre Arbeit einfließen."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Es ist gut, wenn junge Menschen …",
+         "optionen": [
+          "mitreden.",
+          "reden mit."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich weiß nicht, ob …",
+         "optionen": [
+          "Wüst auf alle Fragen antwortet.",
+          "antwortet Wüst auf alle Fragen."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Im Nebensatz (dass, ob, weil, wenn, während) steht das konjugierte Verb am Ende. Trennbare Verben bleiben dort zusammen: einfließen, mitreden."
+      }
+     ]
+    },
+    {
+     "kategorie": "Wirtschaft",
+     "titel": "Nvidia-Chef Huang im US-Senat unter Druck",
+     "text": "Nvidia-Chef Jensen Huang musste sich am Donnerstag mehrere Stunden lang den Fragen des Bankenausschusses im US-Senat stellen. Der Ausschuss ist unter anderem für Exportkontrollen zuständig. Im Mittelpunkt stand die Firma Megaspeed aus Singapur. Sie soll Nvidia-Chips, die für künstliche Intelligenz gebraucht werden, verbotenerweise nach China weitergeleitet haben. Die USA verbieten den Export ihrer modernsten Chips dorthin.\n\nHuang räumte zum ersten Mal öffentlich ein, dass er davon ausgeht, dass Rechner mit Nvidia-Chips nach China geschmuggelt wurden. Nach seinen Angaben hat Nvidia Teams nach Malaysia geschickt, die aber keine Beweise gefunden haben. Der Ausschussvorsitzende Tim Scott sieht die nationale Sicherheit der USA in Gefahr. Der Senat will weiter ermitteln.",
+     "vokabeln": [
+      {
+       "de": "der Ausschuss",
+       "im_text": "Ausschuss",
+       "erkl": "eine kleine Gruppe im Parlament, die ein Thema genau bearbeitet"
+      },
+      {
+       "de": "zuständig für",
+       "im_text": "zuständig",
+       "erkl": "man hat die Aufgabe und die Verantwortung für etwas"
+      },
+      {
+       "de": "im Mittelpunkt stehen",
+       "im_text": "Mittelpunkt",
+       "erkl": "das wichtigste Thema sein"
+      },
+      {
+       "de": "weiterleiten",
+       "im_text": "weitergeleitet",
+       "erkl": "etwas, das man bekommen hat, an jemand anderen geben"
+      },
+      {
+       "de": "einräumen",
+       "im_text": "räumte",
+       "erkl": "zugeben, dass etwas stimmt (hier: räumte … ein)"
+      },
+      {
+       "de": "der Beweis",
+       "im_text": "Beweise",
+       "erkl": "etwas, das zeigt, dass eine Behauptung wahr ist"
+      },
+      {
+       "de": "ermitteln",
+       "im_text": "ermitteln",
+       "erkl": "genau untersuchen, was passiert ist"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was wird Megaspeed vorgeworfen?",
+       "optionen": [
+        "Sie hat Chips gestohlen.",
+        "Sie soll Chips verbotenerweise nach China weitergeleitet haben.",
+        "Sie hat zu hohe Preise verlangt."
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Bankenausschuss ist auch für Exportkontrollen zuständig.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Nvidias Teams haben in Malaysia klare Beweise gefunden.",
+       "richtig": false,
+       "erkl": "Sie haben keine Beweise gefunden."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Woher kommt Megaspeed?",
+         "aus Singapur"
+        ],
+        [
+         "Wer leitet den Ausschuss?",
+         "Tim Scott"
+        ],
+        [
+         "Was will der Senat?",
+         "weiter ermitteln"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Was hat Huang zum ersten Mal öffentlich eingeräumt?",
+       "loesung": "Dass er davon ausgeht, dass Rechner mit Nvidia-Chips nach China geschmuggelt wurden."
+      }
+     ],
+     "diskussion": [
+      "Sind Exportverbote für Technik sinnvoll? Warum (nicht)?",
+      "Wie stark sollte die Politik große Technikfirmen kontrollieren?",
+      "Welche Rolle spielt künstliche Intelligenz in deinem Alltag?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Schreib die richtige Form von haben oder sein.",
+       "items": [
+        {
+         "text": "Die Chips ___ nach China gelangt.",
+         "loesung": [
+          "sind"
+         ]
+        },
+        {
+         "text": "Huang ___ viele Fragen beantwortet.",
+         "loesung": [
+          "hat"
+         ]
+        },
+        {
+         "text": "Die Teams ___ nach Malaysia geflogen.",
+         "loesung": [
+          "sind"
+         ]
+        },
+        {
+         "text": "Die Senatoren ___ lange diskutiert.",
+         "loesung": [
+          "haben"
+         ]
+        }
+       ],
+       "regel": "Bewegung oder Ortswechsel (gelangen, fliegen) → sein. Die meisten anderen Verben → haben."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Trennbare Verben",
+       "anweisung": "Schreib die richtige Form.",
+       "items": [
+        {
+         "text": "einräumen: Huang ___ einen Fehler ein. (Präsens)",
+         "loesung": [
+          "räumt"
+         ]
+        },
+        {
+         "text": "weiterleiten: Megaspeed soll Chips ___ haben. (Partizip)",
+         "loesung": [
+          "weitergeleitet"
+         ]
+        },
+        {
+         "text": "aufladen: Mein Handy lädt sich gerade ___.",
+         "loesung": [
+          "auf"
+         ]
+        },
+        {
+         "text": "aufpassen: Bei Exporten muss man genau ___. (Infinitiv)",
+         "loesung": [
+          "aufpassen"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (03.12.): aufladen – sich aufladen, aufpassen. Präfix im Hauptsatz am Ende, im Partizip ge- in der Mitte: weitergeleitet."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wortstellung im Nebensatz",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Scott sagt, dass …",
+         "optionen": [
+          "die Sicherheit in Gefahr ist.",
+          "die Sicherheit ist in Gefahr."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Huang geht davon aus, dass …",
+         "optionen": [
+          "Rechner wurden geschmuggelt.",
+          "Rechner geschmuggelt wurden."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Es ist unklar, ob …",
+         "optionen": [
+          "Megaspeed Chips weitergeleitet hat.",
+          "hat Megaspeed Chips weitergeleitet."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Im Nebensatz (dass, ob, weil, wenn, während) steht das konjugierte Verb am Ende. Trennbare Verben bleiben dort zusammen: einfließen, mitreden."
+      }
+     ]
+    },
+    {
+     "kategorie": "Sport",
+     "titel": "Bitterer Rückschlag: Musiala fällt erneut aus",
+     "text": "Der FC Bayern muss erneut lange auf Jamal Musiala verzichten. Der 23-jährige Nationalspieler hat sich beim Aufwärmen vor einem Spiel einen Muskelfaserriss im rechten Oberschenkel zugezogen. Der Verein spricht von einem Ausfall „bis auf Weiteres“, und laut Berichten wird er in diesem Kalenderjahr kein Pflichtspiel mehr bestreiten. Die Zeitschrift „kicker“ rechnet mit vier bis acht Wochen Pause.\n\nFür Musiala ist das ein bitterer Rückschlag. Erst im September hatte er sich vor einem Spiel der Nationalmannschaft in der Nations League gegen die Niederlande ebenfalls beim Aufwärmen am Oberschenkel verletzt. Danach hatte er sich mühsam zurückgekämpft. Für die Bayern bedeutet die Verletzung, dass sie in den nächsten Wochen einen ihrer kreativsten Spieler ersetzen müssen.",
+     "vokabeln": [
+      {
+       "de": "verzichten auf",
+       "im_text": "verzichten",
+       "erkl": "ohne etwas oder jemanden auskommen müssen"
+      },
+      {
+       "de": "sich etwas zuziehen",
+       "im_text": "zugezogen",
+       "erkl": "eine Verletzung oder Krankheit bekommen"
+      },
+      {
+       "de": "der Ausfall",
+       "im_text": "Ausfall",
+       "erkl": "die Zeit, in der jemand nicht mitmachen kann"
+      },
+      {
+       "de": "ein Spiel bestreiten",
+       "im_text": "bestreiten",
+       "erkl": "bei einem Spiel mitspielen"
+      },
+      {
+       "de": "der Rückschlag",
+       "im_text": "Rückschlag",
+       "erkl": "ein Problem, das einen Fortschritt stoppt"
+      },
+      {
+       "de": "sich zurückkämpfen",
+       "im_text": "zurückgekämpft",
+       "erkl": "nach einem Problem mit viel Mühe wieder gut werden"
+      },
+      {
+       "de": "ersetzen",
+       "im_text": "ersetzen",
+       "erkl": "jemanden oder etwas an die Stelle von etwas anderem setzen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie lange fällt Musiala laut „kicker“ aus?",
+       "optionen": [
+        "zwei Tage",
+        "vier bis acht Wochen",
+        "ein ganzes Jahr"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Musiala hat sich während eines Spiels verletzt.",
+       "richtig": false,
+       "erkl": "Es ist beim Aufwärmen vor einem Spiel passiert."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Musiala war schon im September am Oberschenkel verletzt.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wo genau ist die Verletzung?",
+         "im rechten Oberschenkel"
+        ],
+        [
+         "Gegen wen sollte die Nationalmannschaft im September spielen?",
+         "gegen die Niederlande"
+        ],
+        [
+         "Was müssen die Bayern jetzt tun?",
+         "einen kreativen Spieler ersetzen"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum ist die Verletzung ein bitterer Rückschlag?",
+       "loesung": "Weil er sich nach der Verletzung im September gerade erst zurückgekämpft hatte."
+      }
+     ],
+     "diskussion": [
+      "Spielen Profis heute zu viele Spiele? Was meinst du?",
+      "Wie kann man Verletzungen beim Aufwärmen vermeiden?",
+      "Wie sollte ein Trainer einen verletzten Star ersetzen?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wörter aus der Stunde",
+       "anweisung": "Schreib das passende Wort.",
+       "items": [
+        {
+         "text": "Ein Spieler, der für einen anderen ins Spiel kommt, ist ein ___. (ersetzen)",
+         "loesung": [
+          "Ersatzspieler"
+         ]
+        },
+        {
+         "text": "Bayern muss Musiala jetzt ___. (ersetzen, Infinitiv)",
+         "loesung": [
+          "ersetzen"
+         ]
+        },
+        {
+         "text": "Beim Aufwärmen muss man gut ___. (aufpassen, Infinitiv)",
+         "loesung": [
+          "aufpassen"
+         ]
+        },
+        {
+         "text": "Ich interessiere mich ___ Fußball.",
+         "loesung": [
+          "für"
+         ]
+        },
+        {
+         "text": "Ich habe Interesse ___ der Medizin.",
+         "loesung": [
+          "an"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (03.12.): ersetzen – der Ersatzspieler, aufpassen, sich interessieren für + Akk., Interesse haben an + Dat."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle das richtige Hilfsverb.",
+       "items": [
+        {
+         "text": "Musiala ___ sich verletzt.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Er ___ erst vor Kurzem zurückgekommen.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Mannschaft ___ ohne ihn gespielt.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Muskelfasern ___ gerissen.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Reflexive Verben (sich verletzen) immer mit haben. Bewegung und Zustandswechsel (zurückkommen, reißen) mit sein."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden: Präpositionen",
+       "anweisung": "In jedem Satz ist ein Wort falsch.",
+       "items": [
+        {
+         "woerter": [
+          "Bayern",
+          "muss",
+          "auf",
+          "dem",
+          "Spieler",
+          "verzichten."
+         ],
+         "fehler": 3,
+         "korrektur": "Bayern muss auf den Spieler verzichten.",
+         "erkl": "verzichten auf + Akkusativ."
+        },
+        {
+         "woerter": [
+          "Er",
+          "hat",
+          "sich",
+          "bei",
+          "das",
+          "Aufwärmen",
+          "verletzt."
+         ],
+         "fehler": 4,
+         "korrektur": "Er hat sich beim Aufwärmen verletzt.",
+         "erkl": "bei + Dativ: bei dem = beim."
+        },
+        {
+         "woerter": [
+          "Nach",
+          "die",
+          "Verletzung",
+          "braucht",
+          "er",
+          "Ruhe."
+         ],
+         "fehler": 1,
+         "korrektur": "Nach der Verletzung braucht er Ruhe.",
+         "erkl": "nach + Dativ."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Gesundheit",
+     "titel": "Sauna: Verändert die Hitze den Stoffwechsel?",
+     "text": "Ein Saunagang tut nicht nur gut, er könnte auch den Stoffwechsel verändern. Das legt eine neue Studie nahe, die in der Fachzeitschrift „Mayo Clinic Proceedings“ erschienen ist. Die Forscher haben zwei Untersuchungen kombiniert. Zuerst haben sie 63 Menschen untersucht, die regelmäßig in die Sauna gehen. Nach einem Saunagang von etwa 30 Minuten sanken die Blutfette, während die Ketonkörper stiegen. Das deutet darauf hin, dass der Körper mehr Fett zur Energiegewinnung nutzt.\n\nIm zweiten Teil wurden 47 Menschen, die sich bisher wenig bewegt hatten, acht Wochen lang in drei Gruppen eingeteilt: nur Training, Training plus Sauna oder keine Veränderung. Mit Sauna sank das „schlechte“ LDL-Cholesterin stärker als nur mit Training. Die Forscher betonen aber: Ob die Sauna wirklich vor Herzkrankheiten schützt, beweist die Studie nicht.",
+     "vokabeln": [
+      {
+       "de": "der Stoffwechsel",
+       "im_text": "Stoffwechsel",
+       "erkl": "alle Vorgänge im Körper, mit denen er Nahrung in Energie umwandelt"
+      },
+      {
+       "de": "die Fachzeitschrift",
+       "im_text": "Fachzeitschrift",
+       "erkl": "eine Zeitschrift für Experten, z. B. für Ärzte"
+      },
+      {
+       "de": "regelmäßig",
+       "im_text": "regelmäßig",
+       "erkl": "immer wieder, in festen Abständen"
+      },
+      {
+       "de": "sinken",
+       "im_text": "sanken",
+       "erkl": "weniger oder niedriger werden"
+      },
+      {
+       "de": "die Energiegewinnung",
+       "im_text": "Energiegewinnung",
+       "erkl": "wie der Körper Energie herstellt"
+      },
+      {
+       "de": "einteilen",
+       "im_text": "eingeteilt",
+       "erkl": "in Gruppen aufteilen"
+      },
+      {
+       "de": "betonen",
+       "im_text": "betonen",
+       "erkl": "deutlich sagen, dass etwas wichtig ist"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie lange dauerte der Saunagang im ersten Teil?",
+       "optionen": [
+        "etwa 10 Minuten",
+        "etwa 30 Minuten",
+        "etwa zwei Stunden"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Nach dem Saunagang stiegen die Blutfette.",
+       "richtig": false,
+       "erkl": "Die Blutfette sanken, die Ketonkörper stiegen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Studie beweist nicht, dass die Sauna vor Herzkrankheiten schützt.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie viele Menschen waren im ersten Teil dabei?",
+         "63"
+        ],
+        [
+         "Wie lange dauerte der zweite Teil?",
+         "acht Wochen"
+        ],
+        [
+         "Welche Gruppe hatte beim LDL das beste Ergebnis?",
+         "Training plus Sauna"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Was zeigt der Anstieg der Ketonkörper?",
+       "loesung": "Dass der Körper mehr Fett zur Energiegewinnung nutzt."
+      }
+     ],
+     "diskussion": [
+      "Gehst du in die Sauna? Warum (nicht)?",
+      "Wie sehr vertraust du Studien, wenn es um Gesundheit geht?",
+      "Was tust du im Winter für deine Gesundheit?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -ung, -heit, -keit",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "untersuchen → die ___",
+         "loesung": [
+          "Untersuchung"
+         ]
+        },
+        {
+         "text": "verändern → die ___",
+         "loesung": [
+          "Veränderung"
+         ]
+        },
+        {
+         "text": "krank → die ___",
+         "loesung": [
+          "Krankheit"
+         ]
+        },
+        {
+         "text": "regelmäßig → die ___",
+         "loesung": [
+          "Regelmäßigkeit"
+         ]
+        }
+       ],
+       "regel": "Verb → -ung. Adjektiv → -heit oder -keit (Adjektive auf -ig, -lich, -bar → meistens -keit)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wortstellung im Nebensatz",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Die Studie zeigt, dass …",
+         "optionen": [
+          "der Körper mehr Fett nutzt.",
+          "der Körper nutzt mehr Fett."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Unklar ist, ob …",
+         "optionen": [
+          "schützt die Sauna das Herz.",
+          "die Sauna das Herz schützt."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Blutfette sanken, während …",
+         "optionen": [
+          "die Ketonkörper stiegen.",
+          "stiegen die Ketonkörper."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Im Nebensatz (dass, ob, weil, wenn, während) steht das konjugierte Verb am Ende. Trennbare Verben bleiben dort zusammen: einfließen, mitreden."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden: haben oder sein?",
+       "anweisung": "In jedem Satz ist ein Wort falsch.",
+       "items": [
+        {
+         "woerter": [
+          "Die",
+          "Blutfette",
+          "haben",
+          "gesunken."
+         ],
+         "fehler": 2,
+         "korrektur": "Die Blutfette sind gesunken.",
+         "erkl": "sinken (Veränderung) → sein."
+        },
+        {
+         "woerter": [
+          "Die",
+          "Forscher",
+          "sind",
+          "63",
+          "Menschen",
+          "untersucht."
+         ],
+         "fehler": 2,
+         "korrektur": "Die Forscher haben 63 Menschen untersucht.",
+         "erkl": "untersuchen + Akkusativ → haben."
+        },
+        {
+         "woerter": [
+          "Ich",
+          "bin",
+          "gestern",
+          "Fleisch",
+          "gebraten."
+         ],
+         "fehler": 1,
+         "korrektur": "Ich habe gestern Fleisch gebraten.",
+         "erkl": "braten + Akkusativ → haben. Wiederholung (03.12.): Fleisch braten."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Wetter",
+     "titel": "Balkan: Sibirische Kälte mit bis zu minus 20 Grad",
+     "text": "Auf dem Balkan ist es schon Anfang Dezember bitterkalt. Eine Kältewelle aus Sibirien hat die Region erreicht. Behörden in mehreren Ländern warnen vor Temperaturen von bis zu minus 20 Grad. Sie raten den Menschen, vor allem am frühen Morgen und am späten Abend möglichst nicht aus dem Haus zu gehen.\n\nIn Serbien rechnet der Meteorologe Ivan Ristić damit, dass die Temperaturen in den Bergen auf bis zu minus 15 Grad fallen. Selbst in der Hauptstadt Belgrad könnten die Höchstwerte tagsüber bei minus zwei bis minus drei Grad liegen. Meteorologen erwarten, dass die Kälte bis Mitte Dezember anhält. In Deutschland sieht der Deutsche Wetterdienst dagegen bis zum 12. Dezember keinen solchen Kälteeinbruch, wohl aber Frost, Nebel und Glätte.",
+     "vokabeln": [
+      {
+       "de": "bitterkalt",
+       "im_text": "bitterkalt",
+       "erkl": "extrem kalt"
+      },
+      {
+       "de": "die Kältewelle",
+       "im_text": "Kältewelle",
+       "erkl": "mehrere Tage oder Wochen mit sehr kaltem Wetter"
+      },
+      {
+       "de": "warnen vor",
+       "im_text": "warnen",
+       "erkl": "auf eine Gefahr hinweisen"
+      },
+      {
+       "de": "raten",
+       "im_text": "raten",
+       "erkl": "einen Tipp geben, was man tun soll"
+      },
+      {
+       "de": "rechnen mit",
+       "im_text": "rechnet",
+       "erkl": "erwarten, dass etwas passiert"
+      },
+      {
+       "de": "anhalten",
+       "im_text": "anhält",
+       "erkl": "weiter dauern, nicht aufhören"
+      },
+      {
+       "de": "die Glätte",
+       "im_text": "Glätte",
+       "erkl": "Straßen und Wege sind rutschig wie Eis"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Woher kommt die Kältewelle?",
+       "optionen": [
+        "aus Sibirien",
+        "aus Skandinavien",
+        "vom Atlantik"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "In Deutschland erwartet der Wetterdienst bis zum 12. Dezember eine ähnlich starke Kälte.",
+       "richtig": false,
+       "erkl": "Er sieht keinen solchen Kälteeinbruch, aber Frost, Nebel und Glätte."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Behörden raten, morgens und abends möglichst drinnen zu bleiben.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie kalt kann es auf dem Balkan werden?",
+         "bis zu minus 20 Grad"
+        ],
+        [
+         "Wie kalt könnte es in Serbiens Bergen werden?",
+         "bis zu minus 15 Grad"
+        ],
+        [
+         "Bis wann soll die Kälte anhalten?",
+         "bis Mitte Dezember"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Womit muss man in Deutschland rechnen?",
+       "loesung": "Mit Frost, Nebel und Glätte."
+      }
+     ],
+     "diskussion": [
+      "Wie gehst du mit extremer Kälte um?",
+      "Welche Probleme bringt eine Kältewelle für Städte und den Verkehr?",
+      "Gehst du auch im Winter in die Berge? Worauf muss man dann achten?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Präpositionen und Fälle",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Die Behörden warnen vor ___ Kälte.",
+         "optionen": [
+          "die",
+          "der"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Kältewelle kommt aus ___ Osten.",
+         "optionen": [
+          "dem",
+          "den"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Im Winter wandere ich gern in ___ Bergen.",
+         "optionen": [
+          "die",
+          "den"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Bei ___ Kälte gehe ich nicht raus.",
+         "optionen": [
+          "dieser",
+          "diese"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "warnen vor + Dativ. aus + Dativ. in (wo?) + Dativ: in den Bergen. bei + Dativ."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Trennbare Verben",
+       "anweisung": "Schreib die richtige Form.",
+       "items": [
+        {
+         "text": "anhalten: Die Kälte hält bis Mitte Dezember ___.",
+         "loesung": [
+          "an"
+         ]
+        },
+        {
+         "text": "anhalten: Meteorologen erwarten, dass die Kälte ___. (Präsens)",
+         "loesung": [
+          "anhält"
+         ]
+        },
+        {
+         "text": "aufpassen: Auf glatten Wegen muss man gut ___. (Infinitiv)",
+         "loesung": [
+          "aufpassen"
+         ]
+        },
+        {
+         "text": "aufpassen: Gestern habe ich auf dem Eis ___. (Partizip)",
+         "loesung": [
+          "aufgepasst"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (03.12.): aufpassen – aufgepasst. Im Nebensatz bleibt das trennbare Verb zusammen: dass die Kälte anhält."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -ung, -heit, -keit",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "warnen → die ___",
+         "loesung": [
+          "Warnung"
+         ]
+        },
+        {
+         "text": "dunkel → die ___",
+         "loesung": [
+          "Dunkelheit"
+         ]
+        },
+        {
+         "text": "möglich → die ___",
+         "loesung": [
+          "Möglichkeit"
+         ]
+        },
+        {
+         "text": "erwarten → die ___",
+         "loesung": [
+          "Erwartung"
+         ]
+        }
+       ],
+       "regel": "Verb → -ung. Adjektiv → -heit oder -keit (möglich → Möglichkeit)."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-02",
    "nachrichten": [
     {
@@ -4012,976 +5034,6 @@ window.NACHRICHTEN = {
          "korrektur": "Ich weiß nicht, ob das Gesetz 2027 kommt.",
          "erkl": "Auch nach „ob“ steht das Verb am Ende."
         }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-26",
-   "nachrichten": [
-    {
-     "kategorie": "Politik",
-     "titel": "EU-Sondergipfel: Ringen um den Haushalt",
-     "text": "Die Staats- und Regierungschefs der EU treffen sich heute in Brüssel zu einem Sondergipfel. Es geht um den langfristigen Haushalt für die Jahre 2028 bis 2034. Ratspräsident António Costa hat einen neuen Kompromiss vorgelegt: rund 1,78 Billionen Euro. Das sind etwa 204 Milliarden weniger, als die EU-Kommission geplant hatte. Neues Geld soll unter anderem aus einer Digitalsteuer kommen.\n\nTrotzdem sind viele Länder unzufrieden. Für Bundeskanzler Friedrich Merz ist der Vorschlag keine Grundlage für eine Einigung; Deutschland will noch stärker kürzen. Italiens Regierungschefin Giorgia Meloni warnt dagegen vor Kürzungen bei der Landwirtschaft und bei Geld für ärmere Regionen. Außerdem soll über neue Hilfen für die Ukraine gesprochen werden. Weil alle Länder zustimmen müssen, rechnen Beobachter frühestens beim Gipfel im Dezember mit einer Lösung.",
-     "vokabeln": [
-      {
-       "de": "der Sondergipfel",
-       "im_text": "Sondergipfel",
-       "erkl": "ein zusätzliches Treffen der Regierungschefs außerhalb des normalen Plans"
-      },
-      {
-       "de": "langfristig",
-       "im_text": "langfristigen",
-       "erkl": "für eine lange Zeit"
-      },
-      {
-       "de": "der Kompromiss",
-       "im_text": "Kompromiss",
-       "erkl": "eine Lösung, bei der jede Seite etwas nachgibt"
-      },
-      {
-       "de": "vorlegen",
-       "im_text": "vorgelegt",
-       "erkl": "einen Plan offiziell zeigen"
-      },
-      {
-       "de": "die Grundlage",
-       "im_text": "Grundlage",
-       "erkl": "die Basis, auf der man weiterarbeiten kann"
-      },
-      {
-       "de": "kürzen",
-       "im_text": "kürzen",
-       "erkl": "weniger Geld geben als vorher"
-      },
-      {
-       "de": "die Landwirtschaft",
-       "im_text": "Landwirtschaft",
-       "erkl": "die Arbeit der Bauern: Felder, Tiere, Lebensmittel"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viel Geld schlägt Costa vor?",
-       "optionen": [
-        "rund 1,78 Billionen Euro",
-        "204 Milliarden Euro",
-        "2 Billionen Euro"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Costas Plan ist größer als der Plan der Kommission.",
-       "richtig": false,
-       "erkl": "Er ist etwa 204 Milliarden Euro kleiner."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Meloni ist gegen Kürzungen in der Landwirtschaft.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Woher soll neues Geld kommen?",
-       "loesung": "Unter anderem aus einer Digitalsteuer."
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum gibt es wahrscheinlich heute noch keine Lösung?",
-       "loesung": "Weil alle Länder zustimmen müssen und viele unzufrieden sind."
-      }
-     ],
-     "diskussion": [
-      "Sollte die EU mehr oder weniger Geld ausgeben? Wofür?",
-      "Ist es sinnvoll, dass alle Länder zustimmen müssen?",
-      "Wie wichtig ist das Geld der EU für dein Land?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen und Fälle",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Es geht um ___ Haushalt.",
-         "optionen": [
-          "den",
-          "dem"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Meloni warnt vor ___ Kürzungen.",
-         "optionen": [
-          "die",
-          "den"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Chefs treffen sich in ___ Hauptstadt Belgiens.",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Beobachter rechnen mit ___ Lösung im Dezember.",
-         "optionen": [
-          "eine",
-          "einer"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "um + Akkusativ; vor, mit + Dativ; in + Dativ (Wo?) / Akkusativ (Wohin?)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung -ung/-heit/-keit",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "einigen → die ___",
-         "loesung": [
-          "Einigung"
-         ]
-        },
-        {
-         "text": "kürzen → die ___",
-         "loesung": [
-          "Kürzung"
-         ]
-        },
-        {
-         "text": "unzufrieden → die ___",
-         "loesung": [
-          "Unzufriedenheit"
-         ]
-        },
-        {
-         "text": "möglich → die ___",
-         "loesung": [
-          "Möglichkeit"
-         ]
-        }
-       ],
-       "regel": "Verb → -ung; Adjektiv → -heit oder -keit (-keit oft nach -ig, -lich, -bar). Alle Nomen sind feminin."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "kürzen",
-         "erhöhen"
-        ],
-        [
-         "zufrieden",
-         "unzufrieden"
-        ],
-        [
-         "zustimmen",
-         "ablehnen"
-        ],
-        [
-         "langfristig",
-         "kurzfristig"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Davis Cup: Österreich trifft auf Spanien – und Alcaraz?",
-     "text": "Im Viertelfinale des Davis Cups trifft Österreich heute in Bologna auf Spanien. Beim Finalturnier der besten acht Nationen, das noch bis Sonntag läuft, ist es das letzte Viertelfinale. Die beiden Länder haben zuletzt 2012 gegeneinander gespielt.\n\nGroßes Thema ist Carlos Alcaraz: Der Spanier ist mit einer Verletzung am linken Oberschenkel nach Italien gereist und hat erst am Mittwoch wieder trainiert. Medien berichten, dass er vielleicht nur im Doppel antritt. Spaniens Teamchef David Ferrer hat seine Aufstellung zunächst nicht bekannt gegeben. Österreichs Kapitän Jürgen Melzer sieht trotzdem eine Chance, auch wenn Alcaraz spielt. Gespielt werden zwei Einzel und ein Doppel. Auch Deutschland mit Alexander Zverev ist heute im Einsatz – gegen Großbritannien.",
-     "vokabeln": [
-      {
-       "de": "das Viertelfinale",
-       "im_text": "Viertelfinale",
-       "erkl": "die Runde vor dem Halbfinale; acht Teams sind noch dabei"
-      },
-      {
-       "de": "treffen auf",
-       "im_text": "trifft",
-       "erkl": "gegen jemanden spielen"
-      },
-      {
-       "de": "die Verletzung",
-       "im_text": "Verletzung",
-       "erkl": "ein Schaden am Körper, zum Beispiel nach einem Sturz"
-      },
-      {
-       "de": "antreten",
-       "im_text": "antritt",
-       "erkl": "bei einem Wettkampf mitmachen, spielen"
-      },
-      {
-       "de": "die Aufstellung",
-       "im_text": "Aufstellung",
-       "erkl": "die Liste: Wer spielt?"
-      },
-      {
-       "de": "bekannt geben",
-       "im_text": "bekannt gegeben",
-       "erkl": "offiziell sagen"
-      },
-      {
-       "de": "im Einsatz sein",
-       "im_text": "Einsatz",
-       "erkl": "aktiv dabei sein, spielen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Bis wann läuft das Finalturnier?",
-       "optionen": [
-        "bis Freitag",
-        "bis Sonntag",
-        "bis Dezember"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Österreich und Spanien haben 2012 zuletzt gegeneinander gespielt.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Ferrer hat seine Aufstellung sofort bekannt gegeben.",
-       "richtig": false,
-       "erkl": "Er hat sie zunächst nicht bekannt gegeben."
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist Alcaraz ein großes Thema?",
-       "loesung": "Weil er eine Verletzung am linken Oberschenkel hat und vielleicht nur im Doppel spielt."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo wird gespielt?",
-         "in Bologna"
-        ],
-        [
-         "Wer ist Österreichs Kapitän?",
-         "Jürgen Melzer"
-        ],
-        [
-         "Gegen wen spielt Deutschland?",
-         "gegen Großbritannien"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Sollten verletzte Spieler trotzdem spielen, wenn es um viel geht?",
-      "Was ist schwerer: Einzel oder Doppel? Warum?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben",
-       "anweisung": "Ergänze das fehlende Wort.",
-       "items": [
-        {
-         "text": "Alcaraz tritt vielleicht nur im Doppel ___. (antreten)",
-         "loesung": [
-          "an"
-         ]
-        },
-        {
-         "text": "Ferrer gibt die Aufstellung später ___. (bekannt geben)",
-         "loesung": [
-          "bekannt"
-         ]
-        },
-        {
-         "text": "Das Turnier hört am Sonntag ___. (aufhören)",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Wann fängt das erste Spiel ___? (anfangen)",
-         "loesung": [
-          "an"
-         ]
-        }
-       ],
-       "regel": "Trennbare Verben: Das Präfix steht am Satzende: Er tritt im Doppel an."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle das richtige Hilfsverb.",
-       "items": [
-        {
-         "text": "Alcaraz ___ mit einer Verletzung nach Italien gereist.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Er ___ erst am Mittwoch trainiert.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Teams ___ nach Bologna geflogen.",
-         "optionen": [
-          "sind",
-          "haben"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Melzer ___ von einer Chance gesprochen.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Bewegung von A nach B (reisen, fliegen) → sein; die meisten anderen Verben → haben."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "gewinnen",
-         "verlieren"
-        ],
-        [
-         "verletzt",
-         "gesund"
-        ],
-        [
-         "Einzel",
-         "Doppel"
-        ],
-        [
-         "zuletzt",
-         "zuerst"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Medizin",
-     "titel": "Knie-OP mit Roboter: genauer, aber nicht besser",
-     "text": "Roboter helfen in vielen Krankenhäusern bei Operationen. Aber bringen sie den Patienten auch mehr? Die bisher größte Studie zu Knieprothesen sagt: nicht unbedingt. In Großbritannien haben 33 Chirurgen in zehn Kliniken 339 Patientinnen und Patienten operiert, entweder mit oder ohne Roboterarm. Die Ergebnisse sind in der Fachzeitschrift „The Lancet“ erschienen.\n\nDer Roboter hat zwar genauer gearbeitet. Doch ein Jahr nach der Operation hatten die Patienten mit Roboter nicht weniger Schmerzen, sie konnten sich nicht besser bewegen und haben sich auch nicht schneller erholt. Gleichzeitig hat die Operation mit Roboter im Schnitt zehneinhalb Minuten länger gedauert und rund 950 Pfund mehr gekostet. Gefährlicher war sie aber nicht. Die Forscher wollen die Patienten nun zehn Jahre lang begleiten.",
-     "vokabeln": [
-      {
-       "de": "die Knieprothese",
-       "im_text": "Knieprothesen",
-       "erkl": "ein künstliches Kniegelenk aus Metall und Kunststoff"
-      },
-      {
-       "de": "der Chirurg",
-       "im_text": "Chirurgen",
-       "erkl": "ein Arzt, der operiert"
-      },
-      {
-       "de": "die Fachzeitschrift",
-       "im_text": "Fachzeitschrift",
-       "erkl": "eine Zeitschrift für Experten eines Fachs"
-      },
-      {
-       "de": "erscheinen",
-       "im_text": "erschienen",
-       "erkl": "veröffentlicht werden"
-      },
-      {
-       "de": "sich erholen",
-       "im_text": "erholt",
-       "erkl": "nach einer Krankheit wieder gesund und stark werden"
-      },
-      {
-       "de": "im Schnitt",
-       "im_text": "Schnitt",
-       "erkl": "im Durchschnitt"
-      },
-      {
-       "de": "begleiten",
-       "im_text": "begleiten",
-       "erkl": "eine Zeit lang bei jemandem bleiben; hier: beobachten und untersuchen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Patienten wurden operiert?",
-       "optionen": [
-        "33",
-        "339",
-        "950"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Mit dem Roboter hatten die Patienten weniger Schmerzen.",
-       "richtig": false,
-       "erkl": "Nach einem Jahr gab es keinen Unterschied bei den Schmerzen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Roboter hat genauer gearbeitet.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Welche Nachteile hatte die Operation mit Roboter?",
-       "loesung": "Sie hat im Schnitt zehneinhalb Minuten länger gedauert und rund 950 Pfund mehr gekostet."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo sind die Ergebnisse erschienen?",
-         "in „The Lancet“"
-        ],
-        [
-         "Wie lange wollen die Forscher die Patienten begleiten?",
-         "zehn Jahre"
-        ],
-        [
-         "In wie vielen Kliniken wurde operiert?",
-         "in zehn"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Würdest du dich lieber von einem Roboter oder von einem Menschen operieren lassen?",
-      "Sollten Krankenhäuser teure Technik kaufen, wenn der Nutzen unklar ist?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung: Partizip II",
-       "anweisung": "Ergänze das Partizip.",
-       "items": [
-        {
-         "text": "Nach der Operation hat sich der Patient gut ___. (sich erholen)",
-         "loesung": [
-          "erholt"
-         ]
-        },
-        {
-         "text": "Der Arzt hat die Operation auf Montag ___. (verschieben)",
-         "loesung": [
-          "verschoben"
-         ]
-        },
-        {
-         "text": "Wir haben einen Termin um 9 Uhr ___. (vereinbaren)",
-         "loesung": [
-          "vereinbart"
-         ]
-        },
-        {
-         "text": "Bei der Physiotherapie hat er stark ___. (schwitzen)",
-         "loesung": [
-          "geschwitzt"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (25.11.): sich erholen → erholt, verschieben → verschoben, vereinbaren → vereinbart, schwitzen → geschwitzt."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Die",
-          "Studie",
-          "zeigt,",
-          "dass",
-          "der",
-          "Roboter",
-          "ist",
-          "nicht",
-          "besser."
-         ],
-         "fehler": 6,
-         "korrektur": "Die Studie zeigt, dass der Roboter nicht besser ist.",
-         "erkl": "Im Nebensatz (weil, dass, obwohl …) steht das konjugierte Verb am Ende. Nach einem Nebensatz am Anfang kommt im Hauptsatz sofort das Verb."
-        },
-        {
-         "woerter": [
-          "Der",
-          "Patient",
-          "ist",
-          "froh,",
-          "weil",
-          "er",
-          "kann",
-          "wieder",
-          "gehen."
-         ],
-         "fehler": 6,
-         "korrektur": "Der Patient ist froh, weil er wieder gehen kann.",
-         "erkl": "Im Nebensatz (weil, dass, obwohl …) steht das konjugierte Verb am Ende. Nach einem Nebensatz am Anfang kommt im Hauptsatz sofort das Verb."
-        },
-        {
-         "woerter": [
-          "Obwohl",
-          "der",
-          "Roboter",
-          "genauer",
-          "arbeitet,",
-          "die",
-          "Patienten",
-          "haben",
-          "nicht",
-          "weniger",
-          "Schmerzen."
-         ],
-         "fehler": 7,
-         "korrektur": "Obwohl der Roboter genauer arbeitet, haben die Patienten nicht weniger Schmerzen.",
-         "erkl": "Im Nebensatz (weil, dass, obwohl …) steht das konjugierte Verb am Ende. Nach einem Nebensatz am Anfang kommt im Hauptsatz sofort das Verb."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung -ung/-heit/-keit",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "genau → die ___",
-         "loesung": [
-          "Genauigkeit"
-         ]
-        },
-        {
-         "text": "untersuchen → die ___",
-         "loesung": [
-          "Untersuchung"
-         ]
-        },
-        {
-         "text": "sicher → die ___",
-         "loesung": [
-          "Sicherheit"
-         ]
-        },
-        {
-         "text": "behandeln → die ___",
-         "loesung": [
-          "Behandlung"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Gesundheit",
-     "titel": "Masern: Belgien hat eine der niedrigsten Impfquoten der EU",
-     "text": "Belgien hat in der EU die zweitniedrigste Impfquote gegen Masern. Das zeigt der neue Bericht „Health at a Glance: Europe 2026“ der OECD, der am Mittwoch erschienen ist. Laut den Daten der WHO für 2025 haben in Belgien nur 73 Prozent der Kinder beide Impfdosen bekommen. Der EU-Durchschnitt liegt bei 87 Prozent, nur Rumänien liegt mit 68 Prozent noch tiefer.\n\nDie WHO empfiehlt eine Quote von 95 Prozent, damit die ganze Bevölkerung geschützt ist – man spricht von Herdenimmunität. In Belgien ist die Quote in sechs Jahren um neun Prozentpunkte gesunken, stärker als im EU-Schnitt. Besonders niedrig sind die erfassten Zahlen in Wallonien und Brüssel. In Österreich gibt es übrigens keine Impfpflicht gegen Masern.",
-     "vokabeln": [
-      {
-       "de": "die Impfquote",
-       "im_text": "Impfquote",
-       "erkl": "der Anteil der Menschen, die geimpft sind"
-      },
-      {
-       "de": "die Impfdosis",
-       "im_text": "Impfdosen",
-       "erkl": "eine Spritze mit Impfstoff"
-      },
-      {
-       "de": "der Durchschnitt",
-       "im_text": "Durchschnitt",
-       "erkl": "der mittlere Wert von allen Zahlen"
-      },
-      {
-       "de": "die Bevölkerung",
-       "im_text": "Bevölkerung",
-       "erkl": "alle Menschen in einem Land"
-      },
-      {
-       "de": "die Herdenimmunität",
-       "im_text": "Herdenimmunität",
-       "erkl": "so viele Menschen sind geimpft, dass sich eine Krankheit kaum verbreiten kann"
-      },
-      {
-       "de": "erfassen",
-       "im_text": "erfassten",
-       "erkl": "notieren und zählen"
-      },
-      {
-       "de": "die Impfpflicht",
-       "im_text": "Impfpflicht",
-       "erkl": "man muss sich impfen lassen; ein Gesetz verlangt es"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Welches Land hat eine noch niedrigere Quote als Belgien?",
-       "optionen": [
-        "Österreich",
-        "Rumänien",
-        "Frankreich"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Bericht ist am Mittwoch erschienen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "In Belgien ist die Quote in den letzten Jahren gestiegen.",
-       "richtig": false,
-       "erkl": "Sie ist in sechs Jahren um neun Prozentpunkte gesunken."
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum empfiehlt die WHO 95 Prozent?",
-       "loesung": "Damit die ganze Bevölkerung geschützt ist (Herdenimmunität)."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie hoch ist der EU-Durchschnitt?",
-         "87 Prozent"
-        ],
-        [
-         "Wo sind die Zahlen besonders niedrig?",
-         "in Wallonien und Brüssel"
-        ],
-        [
-         "Gibt es in Österreich eine Impfpflicht gegen Masern?",
-         "nein"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Sollte es eine Impfpflicht für Kinder geben? Warum (nicht)?",
-      "Warum sinken in manchen Ländern die Impfquoten?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung: sich impfen",
-       "anweisung": "Ergänze das fehlende Wort.",
-       "items": [
-        {
-         "text": "Ich habe mich vor zwei Wochen gegen die Grippe ___. (impfen)",
-         "loesung": [
-          "geimpft"
-         ]
-        },
-        {
-         "text": "Als Ärzte müssen wir ___ gegen die Grippe impfen lassen.",
-         "loesung": [
-          "uns"
-         ]
-        },
-        {
-         "text": "Hast du ___ schon impfen lassen?",
-         "loesung": [
-          "dich"
-         ]
-        },
-        {
-         "text": "In Österreich gibt es keine ___, sich gegen Masern zu impfen.",
-         "loesung": [
-          "Pflicht"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (25.11.): sich impfen (lassen) – Partizip: geimpft. Die Pflicht = etwas, das man machen muss."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen und Fälle",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Belgien liegt unter ___ EU-Durchschnitt.",
-         "optionen": [
-          "dem",
-          "den"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Impfung schützt vor ___ Krankheit.",
-         "optionen": [
-          "die",
-          "der"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Quote ist in ___ letzten sechs Jahren gesunken.",
-         "optionen": [
-          "den",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der Bericht ist für ___ ganze EU wichtig.",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "unter, vor, in → Dativ (Wo? / Wann?); für → immer Akkusativ."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "steigen",
-         "sinken"
-        ],
-        [
-         "hoch",
-         "niedrig"
-        ],
-        [
-         "gesund",
-         "krank"
-        ],
-        [
-         "geschützt",
-         "ungeschützt"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Kultur",
-     "titel": "Paris: Die Weltausstellung von 1867 in Fotos",
-     "text": "In Paris hat am Mittwoch eine neue Ausstellung der Archives nationales eröffnet. Sie heißt „Traverser le monde“ und zeigt Fotos der Weltausstellung von 1867. Damals kamen Länder aus der ganzen Welt nach Paris, um ihre Erfindungen, ihre Kunst und ihre Industrie zu präsentieren.\n\nDie Ausstellung ist in vier Kapitel gegliedert. Jedes Kapitel stellt eine Person in den Mittelpunkt – zum Beispiel den Fotografen Pierre Petit, der damals als Einziger auf dem Gelände fotografieren durfte. Besonders spannend: Alte 3D-Bilder aus dem Archiv wurden digitalisiert und mit maschinellem Lernen bearbeitet. So kann man die Weltausstellung heute virtuell erkunden. Der Eintritt ist frei, die Schau läuft bis zum 22. Februar 2027. Sie gehört zum Jubiläum „200 Jahre Fotografie“.",
-     "vokabeln": [
-      {
-       "de": "eröffnen",
-       "im_text": "eröffnet",
-       "erkl": "zum ersten Mal für Besucher öffnen"
-      },
-      {
-       "de": "die Weltausstellung",
-       "im_text": "Weltausstellung",
-       "erkl": "eine große internationale Messe; Länder zeigen ihre Erfindungen"
-      },
-      {
-       "de": "die Erfindung",
-       "im_text": "Erfindungen",
-       "erkl": "etwas Neues, das jemand entwickelt hat"
-      },
-      {
-       "de": "gliedern",
-       "im_text": "gegliedert",
-       "erkl": "in Teile ordnen"
-      },
-      {
-       "de": "das Gelände",
-       "im_text": "Gelände",
-       "erkl": "ein großes Stück Land, zum Beispiel für eine Messe"
-      },
-      {
-       "de": "erkunden",
-       "im_text": "erkunden",
-       "erkl": "etwas Neues anschauen und kennenlernen"
-      },
-      {
-       "de": "das Jubiläum",
-       "im_text": "Jubiläum",
-       "erkl": "ein besonderer Jahrestag, zum Beispiel 100 Jahre"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie lange läuft die Ausstellung?",
-       "optionen": [
-        "bis Weihnachten",
-        "bis 22. Februar 2027",
-        "bis Ende 2027"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Eintritt kostet 15 Euro.",
-       "richtig": false,
-       "erkl": "Der Eintritt ist frei."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Pierre Petit durfte als Einziger auf dem Gelände fotografieren.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was haben die Länder 1867 in Paris gezeigt?",
-       "loesung": "Ihre Erfindungen, ihre Kunst und ihre Industrie."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "In wie viele Kapitel ist die Ausstellung gegliedert?",
-         "in vier"
-        ],
-        [
-         "Womit wurden die 3D-Bilder bearbeitet?",
-         "mit maschinellem Lernen"
-        ],
-        [
-         "Wozu gehört die Ausstellung?",
-         "zum Jubiläum „200 Jahre Fotografie“"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welche Erfindung würdest du heute auf einer Weltausstellung zeigen?",
-      "Gehst du gern in Ausstellungen? Welche hat dir zuletzt gefallen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "fehler",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Ich",
-          "möchte",
-          "die",
-          "Ausstellung",
-          "sehen,",
-          "weil",
-          "ich",
-          "mag",
-          "Geschichte."
-         ],
-         "fehler": 7,
-         "korrektur": "Ich möchte die Ausstellung sehen, weil ich Geschichte mag.",
-         "erkl": "Im Nebensatz (weil, dass, obwohl …) steht das konjugierte Verb am Ende. Nach einem Nebensatz am Anfang kommt im Hauptsatz sofort das Verb."
-        },
-        {
-         "woerter": [
-          "Man",
-          "weiß,",
-          "dass",
-          "Pierre",
-          "Petit",
-          "durfte",
-          "als",
-          "Einziger",
-          "fotografieren."
-         ],
-         "fehler": 5,
-         "korrektur": "Man weiß, dass Pierre Petit als Einziger fotografieren durfte.",
-         "erkl": "Im Nebensatz (weil, dass, obwohl …) steht das konjugierte Verb am Ende. Nach einem Nebensatz am Anfang kommt im Hauptsatz sofort das Verb."
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen und Fälle",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Die Fotos zeigen die Weltausstellung aus ___ Jahr 1867.",
-         "optionen": [
-          "dem",
-          "das"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Länder kamen aus ___ ganzen Welt.",
-         "optionen": [
-          "die",
-          "der"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Bilder wurden mit ___ Computer bearbeitet.",
-         "optionen": [
-          "einem",
-          "einen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Man geht durch ___ Ausstellung.",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "aus, mit → immer Dativ; durch → immer Akkusativ."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Nomen und Verb",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "die Ausstellung",
-         "ausstellen"
-        ],
-        [
-         "die Erfindung",
-         "erfinden"
-        ],
-        [
-         "die Eröffnung",
-         "eröffnen"
-        ],
-        [
-         "die Bearbeitung",
-         "bearbeiten"
-        ]
        ]
       }
      ]

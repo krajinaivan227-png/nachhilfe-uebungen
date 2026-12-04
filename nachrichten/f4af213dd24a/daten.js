@@ -4,6 +4,1076 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-04",
+   "nachrichten": [
+    {
+     "kategorie": "Gesellschaft",
+     "titel": "„Stark durch junge Stimmen“: Jugendgipfel in Bonn",
+     "text": "Seit Donnerstag findet in Bonn der erste Nationale Kinder- und Jugendgipfel statt. Noch bis Samstag kommen im World Conference Center rund 500 junge Menschen aus ganz Deutschland zusammen; die jüngsten sind erst sechs, die ältesten 27 Jahre alt. Eröffnet wurde das Treffen von Bundesjugendministerin Karin Prien (CDU) und Bonns Oberbürgermeister Guido Déus. Die Bundesregierung selbst bezeichnet den Gipfel als zentrale jugendpolitische Veranstaltung dieser Legislaturperiode.\n\nUnter dem Motto „Stark durch junge Stimmen“ geht es um drei Schwerpunkte: gerechte Bildungschancen, den Schutz von Kindern und Jugendlichen in der digitalen Welt sowie psychische Gesundheit. Am heutigen Freitag stellen sich Prien und Nordrhein-Westfalens Ministerpräsident Hendrik Wüst (CDU) in einer offenen Fragerunde den Teilnehmenden. Für sie sind Teilnahme, Verpflegung und Unterkunft übrigens kostenlos. Ausdrücklich handelt es sich um eine beratende Veranstaltung: Die Ideen und Erfahrungen der jungen Menschen sollen in die konkrete Arbeit der Bundesregierung einfließen. Ob daraus tatsächlich spürbare politische Entscheidungen folgen, bleibt allerdings abzuwarten.",
+     "vokabeln": [
+      {
+       "de": "bezeichnen als",
+       "im_text": "bezeichnet",
+       "erkl": "etwas einen bestimmten Namen geben oder es so einordnen"
+      },
+      {
+       "de": "der Schwerpunkt",
+       "im_text": "Schwerpunkte",
+       "erkl": "das wichtigste Thema, auf das man sich konzentriert"
+      },
+      {
+       "de": "die Verpflegung",
+       "im_text": "Verpflegung",
+       "erkl": "Essen und Trinken, das man bekommt"
+      },
+      {
+       "de": "beratend",
+       "im_text": "beratende",
+       "erkl": "man gibt Ratschläge, entscheidet aber nicht selbst"
+      },
+      {
+       "de": "einfließen in",
+       "im_text": "einfließen",
+       "erkl": "ein Teil von etwas werden"
+      },
+      {
+       "de": "spürbar",
+       "im_text": "spürbare",
+       "erkl": "so deutlich, dass man es merkt"
+      },
+      {
+       "de": "abwarten",
+       "im_text": "abzuwarten",
+       "erkl": "warten, wie sich etwas entwickelt"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Welchen Charakter hat der Gipfel?",
+       "optionen": [
+        "Er beschließt Gesetze.",
+        "Er ist beratend.",
+        "Er ist ein reines Fest."
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Teilnehmenden müssen für ihre Unterkunft bezahlen.",
+       "richtig": false,
+       "erkl": "Teilnahme, Verpflegung und Unterkunft sind kostenlos."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Prien und Wüst gehören derselben Partei an.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wer hat den Gipfel eröffnet?",
+         "Prien und Déus"
+        ],
+        [
+         "Wie lautet das Motto?",
+         "„Stark durch junge Stimmen“"
+        ],
+        [
+         "Wann findet die offene Fragerunde statt?",
+         "am Freitag"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Welche drei Schwerpunkte hat der Gipfel?",
+       "loesung": "Gerechte Bildungschancen, Schutz von Kindern und Jugendlichen in der digitalen Welt, psychische Gesundheit."
+      }
+     ],
+     "diskussion": [
+      "Reichen beratende Formate aus, um junge Menschen politisch zu beteiligen?",
+      "Wie ließe sich Bildungsgerechtigkeit in Deutschland konkret verbessern?",
+      "Welche Verantwortung tragen Plattformen für den Schutz Jugendlicher?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Verben mit Präpositionen",
+       "anweisung": "Schreib die passende Präposition.",
+       "items": [
+        {
+         "text": "Die Jugendlichen diskutieren ___ Bildungschancen.",
+         "loesung": [
+          "über"
+         ]
+        },
+        {
+         "text": "Die Regierung bittet die Teilnehmenden ___ ihre Ideen.",
+         "loesung": [
+          "um"
+         ]
+        },
+        {
+         "text": "Viele junge Menschen leiden ___ psychischem Druck.",
+         "loesung": [
+          "unter"
+         ]
+        },
+        {
+         "text": "Es handelt sich ___ eine beratende Veranstaltung.",
+         "loesung": [
+          "um"
+         ]
+        },
+        {
+         "text": "Die Teilnehmenden nehmen ___ einer Fragerunde teil.",
+         "loesung": [
+          "an"
+         ]
+        }
+       ],
+       "regel": "Verben mit festen Präpositionen lernt man am besten als Paket: diskutieren über + Akk., bitten um + Akk., leiden unter + Dat., teilnehmen an + Dat."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Präpositionen mit Genitiv",
+       "anweisung": "Wähle die passende Präposition.",
+       "items": [
+        {
+         "text": "___ des Gipfels gibt es viele Workshops.",
+         "optionen": [
+          "Wegen",
+          "Während",
+          "Statt"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "___ der vielen Themen braucht so ein Gipfel eine gute Moderation.",
+         "optionen": [
+          "Aufgrund",
+          "Trotz",
+          "Anstelle"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "___ eines Vortrags gibt es eine offene Fragerunde.",
+         "optionen": [
+          "Infolge",
+          "Wegen",
+          "Statt"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "___ des vollen Programms gibt es Pausen.",
+         "optionen": [
+          "Trotz",
+          "Während",
+          "Aufgrund"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Präpositionen mit Genitiv: wegen, trotz, während, statt/anstelle, aufgrund, infolge, innerhalb, im Rahmen."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wer …, der … / Wem …, der …",
+       "anweisung": "Wähle das richtige Pronomen.",
+       "items": [
+        {
+         "text": "___ sich politisch engagiert, der kann etwas verändern.",
+         "optionen": [
+          "Wer",
+          "Wem"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "___ man zuhört, der fühlt sich ernst genommen.",
+         "optionen": [
+          "Wen",
+          "Wem"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "___ man nicht fragt, der kann seine Meinung nicht sagen.",
+         "optionen": [
+          "Wen",
+          "Wem"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "___ die Politik egal ist, der geht selten wählen.",
+         "optionen": [
+          "Wer",
+          "Wem"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Der Fall richtet sich nach dem Verb im Nebensatz: sich engagieren → Wer (Nom.), fragen → Wen (Akk.), zuhören / egal sein → Wem (Dat.)."
+      }
+     ]
+    },
+    {
+     "kategorie": "Wirtschaft",
+     "titel": "Chip-Schmuggel nach China: Huang muss vor dem Senat aussagen",
+     "text": "Nvidia-Chef Jensen Huang musste sich am Donnerstag erstmals in einer öffentlichen Anhörung den Fragen des Bankenausschusses im US-Senat stellen, der unter anderem für Exportkontrollen zuständig ist. Im Zentrum der mehrstündigen Befragung stand das Unternehmen Megaspeed mit Sitz in Singapur. Ihm wird vorgeworfen, Nvidia-Chips, die für Anwendungen der künstlichen Intelligenz unverzichtbar sind, unter Umgehung der US-Exportverbote nach China weitergeleitet zu haben. Megaspeed bestreitet das. Washington verbietet seit Jahren den Export der leistungsfähigsten KI-Chips nach China, um den technologischen Vorsprung der USA zu sichern.\n\nHuang räumte erstmals öffentlich ein, er gehe davon aus, dass Rechner mit Nvidia-Chips nach China geschmuggelt worden seien. Nach seinen Angaben hatte Nvidia Teams nach Malaysia geschickt, die jedoch keine Belege für die Vorwürfe gefunden hätten. Der Ausschussvorsitzende Tim Scott sieht in der Affäre die nationale Sicherheit der USA auf dem Spiel. Der Senat will weiter ermitteln, auch Vorladungen gelten als möglich. Als Nächstes soll Handelsminister Howard Lutnick aussagen.",
+     "vokabeln": [
+      {
+       "de": "die Anhörung",
+       "im_text": "Anhörung",
+       "erkl": "eine Sitzung, in der Politiker Personen befragen"
+      },
+      {
+       "de": "zuständig für",
+       "im_text": "zuständig",
+       "erkl": "verantwortlich für eine bestimmte Aufgabe"
+      },
+      {
+       "de": "unverzichtbar",
+       "im_text": "unverzichtbar",
+       "erkl": "so wichtig, dass man nicht darauf verzichten kann"
+      },
+      {
+       "de": "die Umgehung",
+       "im_text": "Umgehung",
+       "erkl": "das Ausweichen, um eine Regel nicht einhalten zu müssen"
+      },
+      {
+       "de": "bestreiten",
+       "im_text": "bestreitet",
+       "erkl": "sagen, dass ein Vorwurf nicht stimmt"
+      },
+      {
+       "de": "der Beleg",
+       "im_text": "Belege",
+       "erkl": "ein Beweis oder ein Dokument, das etwas zeigt"
+      },
+      {
+       "de": "die Vorladung",
+       "im_text": "Vorladungen",
+       "erkl": "eine offizielle Aufforderung, vor einem Gremium zu erscheinen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was bestreitet Megaspeed?",
+       "optionen": [
+        "dass es seinen Sitz in Singapur hat",
+        "dass es Chips verbotenerweise nach China weitergeleitet hat",
+        "dass es Nvidia-Chips kauft"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Huang hat bestritten, dass jemals Nvidia-Chips nach China gelangt sind.",
+       "richtig": false,
+       "erkl": "Er räumte ein, dass er von Schmuggel ausgeht."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Senat hält Vorladungen für möglich.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wer leitet den Ausschuss?",
+         "Tim Scott"
+        ],
+        [
+         "Wer soll als Nächstes aussagen?",
+         "Howard Lutnick"
+        ],
+        [
+         "Wohin schickte Nvidia Teams?",
+         "nach Malaysia"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum verbieten die USA den Export der besten KI-Chips nach China?",
+       "loesung": "Um den technologischen Vorsprung der USA zu sichern."
+      }
+     ],
+     "diskussion": [
+      "Lassen sich Exportverbote in globalen Lieferketten überhaupt durchsetzen?",
+      "Sollten Konzerne dafür haften, wo ihre Produkte am Ende landen?",
+      "Wem gegenüber ist ein Konzernchef in erster Linie verantwortlich?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Präpositionen mit Genitiv",
+       "anweisung": "Wähle die passende Präposition.",
+       "items": [
+        {
+         "text": "___ der Exportverbote gelangten offenbar Chips nach China.",
+         "optionen": [
+          "Trotz",
+          "Wegen",
+          "Während"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "___ der Befragung blieb Huang ruhig.",
+         "optionen": [
+          "Statt",
+          "Während",
+          "Aufgrund"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "___ des Verdachts ermittelt der Senat weiter.",
+         "optionen": [
+          "Trotz",
+          "Anstelle",
+          "Aufgrund"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "___ einer klaren Antwort gab es viele offene Fragen.",
+         "optionen": [
+          "Statt",
+          "Infolge",
+          "Während"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Präpositionen mit Genitiv: wegen, trotz, während, statt/anstelle, aufgrund, infolge, innerhalb, im Rahmen."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wörter aus der Stunde",
+       "anweisung": "Schreib die richtige Form.",
+       "items": [
+        {
+         "text": "Wer gegen Exportverbote verstößt, ___ eine Straftat. (begehen, Präsens)",
+         "loesung": [
+          "begeht"
+         ]
+        },
+        {
+         "text": "Megaspeed weist den Vorwurf zurück, es habe ___. (lügen, Partizip II)",
+         "loesung": [
+          "gelogen"
+         ]
+        },
+        {
+         "text": "Kritiker meinen, die Firma ___, alles sei legal gewesen. (suggerieren, Präsens)",
+         "loesung": [
+          "suggeriert"
+         ]
+        },
+        {
+         "text": "Dem Senat ___ muss Huang Rede und Antwort stehen.",
+         "loesung": [
+          "gegenüber"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (29.11.): eine Straftat begehen, lügen – gelogen – die Lüge, suggerieren, gegenüber steht oft nach dem Dativ: dem Senat gegenüber."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden: Verben mit Präpositionen",
+       "anweisung": "In jedem Satz ist ein Wort falsch.",
+       "items": [
+        {
+         "woerter": [
+          "Huang",
+          "geht",
+          "von",
+          "das",
+          "Gegenteil",
+          "aus."
+         ],
+         "fehler": 3,
+         "korrektur": "Huang geht vom Gegenteil aus.",
+         "erkl": "ausgehen von + Dativ: von dem = vom."
+        },
+        {
+         "woerter": [
+          "Scott",
+          "warnt",
+          "vor",
+          "die",
+          "Folgen."
+         ],
+         "fehler": 3,
+         "korrektur": "Scott warnt vor den Folgen.",
+         "erkl": "warnen vor + Dativ (Plural: den)."
+        },
+        {
+         "woerter": [
+          "Viele",
+          "zweifeln",
+          "an",
+          "seine",
+          "Aussage."
+         ],
+         "fehler": 3,
+         "korrektur": "Viele zweifeln an seiner Aussage.",
+         "erkl": "zweifeln an + Dativ."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Religion",
+     "titel": "Chanukka: Das Lichterfest beginnt mit dem Schabbat",
+     "text": "Mit Sonnenuntergang beginnt am heutigen Freitag Chanukka, das jüdische Lichterfest. Es dauert acht Tage und endet am 12. Dezember mit Einbruch der Nacht. In diesem Jahr fällt der erste Abend auf den Beginn des Schabbats; deshalb wird das erste Licht noch vor Schabbatbeginn entzündet.\n\nChanukka erinnert an die Wiedereinweihung des Tempels in Jerusalem im zweiten Jahrhundert vor unserer Zeitrechnung. Der Überlieferung nach fand man damals nur einen kleinen Krug geweihten Öls, der eigentlich für einen Tag reichte – die Leuchte brannte aber acht Tage lang. Daran erinnert der neunarmige Leuchter, die Chanukkia: Jeden Abend wird mithilfe des „Dieners“ ein Licht mehr entzündet. Typisch sind in Öl ausgebackene Speisen wie Latkes, also Kartoffelpuffer, und Sufganiyot, mit Marmelade gefüllte Krapfen. Kinder spielen traditionell mit einem Kreisel, dem Dreidel, und bekommen oft kleine Geschenke oder Geld. Anders als Weihnachten ist Chanukka religiös kein hoher Feiertag, und in Deutschland ist es auch kein gesetzlicher Feiertag.",
+     "vokabeln": [
+      {
+       "de": "der Sonnenuntergang",
+       "im_text": "Sonnenuntergang",
+       "erkl": "der Moment am Abend, in dem die Sonne verschwindet"
+      },
+      {
+       "de": "entzünden",
+       "im_text": "entzündet",
+       "erkl": "anzünden, zum Brennen bringen"
+      },
+      {
+       "de": "die Wiedereinweihung",
+       "im_text": "Wiedereinweihung",
+       "erkl": "ein Ort wird nach einer Pause wieder feierlich für Gott geöffnet"
+      },
+      {
+       "de": "die Überlieferung",
+       "im_text": "Überlieferung",
+       "erkl": "eine Geschichte, die über Generationen weitererzählt wurde"
+      },
+      {
+       "de": "geweiht",
+       "im_text": "geweihten",
+       "erkl": "religiös gesegnet, für den Gottesdienst bestimmt"
+      },
+      {
+       "de": "der Leuchter",
+       "im_text": "Leuchter",
+       "erkl": "ein Gestell, auf das man Kerzen stellt"
+      },
+      {
+       "de": "gesetzlich",
+       "im_text": "gesetzlicher",
+       "erkl": "im Gesetz festgelegt"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Woran erinnert Chanukka?",
+       "optionen": [
+        "an die Zerstörung des Tempels",
+        "an die Wiedereinweihung des Tempels",
+        "an den Auszug aus Ägypten"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "In diesem Jahr fällt der erste Chanukka-Abend auf den Beginn des Schabbats.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Chanukka ist der wichtigste jüdische Feiertag.",
+       "richtig": false,
+       "erkl": "Religiös ist es kein hoher Feiertag."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie heißt der Leuchter?",
+         "Chanukkia"
+        ],
+        [
+         "Was sind Latkes?",
+         "Kartoffelpuffer"
+        ],
+        [
+         "Wann endet Chanukka?",
+         "am 12. Dezember mit Einbruch der Nacht"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum isst man an Chanukka Speisen, die in Öl ausgebacken sind?",
+       "loesung": "Weil sie an das Öl erinnern, das der Überlieferung nach acht Tage lang brannte."
+      }
+     ],
+     "diskussion": [
+      "Welche Rolle spielen religiöse Feste in einer säkularen Gesellschaft?",
+      "Sollten Feiertage anderer Religionen gesetzlich anerkannt werden?",
+      "Wie erlebst du Feste anderer Religionen in deinem Umfeld?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Verben mit Präpositionen",
+       "anweisung": "Schreib die passende Präposition.",
+       "items": [
+        {
+         "text": "Chanukka erinnert ___ ein Wunder.",
+         "loesung": [
+          "an"
+         ]
+        },
+        {
+         "text": "Viele Familien freuen sich ___ das Fest.",
+         "loesung": [
+          "auf"
+         ]
+        },
+        {
+         "text": "Das Fest besteht ___ acht Abenden.",
+         "loesung": [
+          "aus"
+         ]
+        },
+        {
+         "text": "Kinder spielen ___ einem Kreisel.",
+         "loesung": [
+          "mit"
+         ]
+        },
+        {
+         "text": "Man denkt ___ die Geschichte des Tempels.",
+         "loesung": [
+          "an"
+         ]
+        }
+       ],
+       "regel": "Verben mit festen Präpositionen lernt man am besten als Paket: diskutieren über + Akk., bitten um + Akk., leiden unter + Dat., teilnehmen an + Dat. erinnern an + Akk., sich freuen auf + Akk., bestehen aus + Dat."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Präpositionen mit Genitiv",
+       "anweisung": "Wähle die passende Präposition.",
+       "items": [
+        {
+         "text": "___ des Schabbats zündet man das erste Licht früher an.",
+         "optionen": [
+          "Wegen",
+          "Trotz",
+          "Statt"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "___ der acht Tage wird jeden Abend ein Licht mehr entzündet.",
+         "optionen": [
+          "Anstelle",
+          "Während",
+          "Trotz"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "___ der Kälte kommen viele zum Kerzenanzünden.",
+         "optionen": [
+          "Wegen",
+          "Infolge",
+          "Trotz"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "___ eines großen Festessens gibt es oft nur Krapfen.",
+         "optionen": [
+          "Statt",
+          "Während",
+          "Aufgrund"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Präpositionen mit Genitiv: wegen, trotz, während, statt/anstelle, aufgrund, infolge, innerhalb, im Rahmen."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "gegenüber und Wem …, der …",
+       "anweisung": "Schreib das passende Wort.",
+       "items": [
+        {
+         "text": "Dem Rathaus ___ steht ein großer Leuchter.",
+         "loesung": [
+          "gegenüber"
+         ]
+        },
+        {
+         "text": "___ das Fest fremd ist, dem erklären die Kinder den Dreidel gern.",
+         "loesung": [
+          "Wem"
+         ]
+        },
+        {
+         "text": "___ Latkes mag, der sollte sie unbedingt probieren.",
+         "loesung": [
+          "Wer"
+         ]
+        },
+        {
+         "text": "___ man etwas schenkt, der freut sich.",
+         "loesung": [
+          "Wem"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (29.11.): gegenüber steht oft nach dem Dativ (dem Rathaus gegenüber). Wer/Wem richtet sich nach dem Verb: mögen → Wer, fremd sein / schenken → Wem."
+      }
+     ]
+    },
+    {
+     "kategorie": "Gesundheit",
+     "titel": "Saunastudie: Hitze verändert den Fettstoffwechsel",
+     "text": "Eine einzige halbe Stunde in der heißen Sauna könnte messbar verändern, wie der Körper Fett zur Energiegewinnung nutzt. Das legt eine Untersuchung nahe, die in der Fachzeitschrift „Mayo Clinic Proceedings“ veröffentlicht wurde. Die Forscher kombinierten dabei zwei Ansätze: In einer Akutstudie untersuchten sie 63 regelmäßige Saunagänger, die mindestens einen Risikofaktor für Herz-Kreislauf-Erkrankungen hatten. Nach einem Gang in der finnischen Sauna bei durchschnittlich 73 Grad sanken die Triglyceride im Blut, während die Ketonkörper anstiegen – ein Hinweis darauf, dass verstärkt Fett verbrannt wird.\n\nIn einer zweiten, achtwöchigen Studie wurden 47 Personen, die sich bislang kaum bewegten und nicht saunierten, nach dem Zufallsprinzip auf drei Gruppen verteilt: Training, Training plus Sauna und eine Kontrollgruppe. Bei der Kombination aus Training und Sauna sanken LDL- und VLDL-Cholesterin stärker als bei reinem Training. Die Autoren werten die Ergebnisse jedoch ausdrücklich nur als mögliche Erklärung für gesundheitliche Vorteile des Saunierens, nicht als Beweis für ein geringeres Herzrisiko.",
+     "vokabeln": [
+      {
+       "de": "messbar",
+       "im_text": "messbar",
+       "erkl": "so, dass man es mit Zahlen zeigen kann"
+      },
+      {
+       "de": "der Ansatz",
+       "im_text": "Ansätze",
+       "erkl": "eine bestimmte Methode, ein Problem anzugehen"
+      },
+      {
+       "de": "der Risikofaktor",
+       "im_text": "Risikofaktor",
+       "erkl": "etwas, das die Gefahr einer Krankheit erhöht"
+      },
+      {
+       "de": "verstärkt",
+       "im_text": "verstärkt",
+       "erkl": "mehr als sonst, in größerem Umfang"
+      },
+      {
+       "de": "das Zufallsprinzip",
+       "im_text": "Zufallsprinzip",
+       "erkl": "eine Methode, bei der der Zufall entscheidet, z. B. wer in welche Gruppe kommt"
+      },
+      {
+       "de": "werten als",
+       "im_text": "werten",
+       "erkl": "etwas auf eine bestimmte Weise beurteilen"
+      },
+      {
+       "de": "der Beweis",
+       "im_text": "Beweis",
+       "erkl": "etwas, das sicher zeigt, dass eine Aussage stimmt"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Bei welcher Temperatur fand der Saunagang im Durchschnitt statt?",
+       "optionen": [
+        "bei 53 Grad",
+        "bei 73 Grad",
+        "bei 93 Grad"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Nach dem Saunagang stiegen die Triglyceride.",
+       "richtig": false,
+       "erkl": "Die Triglyceride sanken, die Ketonkörper stiegen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Teilnehmenden der zweiten Studie wurden zufällig auf die Gruppen verteilt.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie viele Personen nahmen an der Akutstudie teil?",
+         "63"
+        ],
+        [
+         "Wie lange dauerte die zweite Studie?",
+         "acht Wochen"
+        ],
+        [
+         "Was sank bei Training plus Sauna stärker?",
+         "LDL- und VLDL-Cholesterin"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie bewerten die Autoren selbst ihre Ergebnisse?",
+       "loesung": "Als mögliche Erklärung für gesundheitliche Vorteile, nicht als Beweis für ein geringeres Herzrisiko."
+      }
+     ],
+     "diskussion": [
+      "Wie kritisch liest du Gesundheitsmeldungen in den Medien?",
+      "Sollten Krankenkassen Prävention wie Sport oder Sauna stärker fördern?",
+      "Welche Rolle spielt die Sauna oder das Dampfbad in deiner Kultur?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Verben mit Präpositionen",
+       "anweisung": "Wähle die passende Präposition.",
+       "items": [
+        {
+         "text": "Die Ergebnisse deuten ___ einen veränderten Stoffwechsel hin.",
+         "optionen": [
+          "an",
+          "auf",
+          "für"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Teilnehmer wurden ___ drei Gruppen verteilt.",
+         "optionen": [
+          "auf",
+          "in",
+          "zu"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Autoren warnen ___ voreiligen Schlüssen.",
+         "optionen": [
+          "gegen",
+          "von",
+          "vor"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "Die Studie beschäftigt sich ___ dem Fettstoffwechsel.",
+         "optionen": [
+          "über",
+          "mit",
+          "an"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "hindeuten auf + Akk., verteilen auf + Akk., warnen vor + Dat., sich beschäftigen mit + Dat."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wörter aus der Stunde",
+       "anweisung": "Schreib die richtige Form.",
+       "items": [
+        {
+         "text": "Manche Werbung ___, Sauna mache automatisch schlank. (suggerieren, Präsens)",
+         "loesung": [
+          "suggeriert"
+         ]
+        },
+        {
+         "text": "Das wäre eine ___. (lügen → Nomen)",
+         "loesung": [
+          "Lüge"
+         ]
+        },
+        {
+         "text": "Wer Daten fälscht, ___ einen schweren Fehler. (begehen, Präsens)",
+         "loesung": [
+          "begeht"
+         ]
+        },
+        {
+         "text": "Den Lesern ___ müssen Forscher Ergebnisse verständlich erklären.",
+         "loesung": [
+          "gegenüber"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (29.11.): suggerieren, lügen – die Lüge, begehen, Dativ + gegenüber."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Präpositionen mit Genitiv",
+       "anweisung": "Wähle die passende Präposition.",
+       "items": [
+        {
+         "text": "___ der positiven Ergebnisse fehlt ein Beweis.",
+         "optionen": [
+          "Wegen",
+          "Trotz",
+          "Infolge"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "___ eines Saunagangs sanken die Blutfette.",
+         "optionen": [
+          "Infolge",
+          "Statt",
+          "Trotz"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "___ der Studie wurden Blutwerte gemessen.",
+         "optionen": [
+          "Anstelle",
+          "Trotz",
+          "Im Rahmen"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "___ reinen Trainings kombinierte eine Gruppe Sport und Sauna.",
+         "optionen": [
+          "Wegen",
+          "Anstelle",
+          "Infolge"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Präpositionen mit Genitiv: wegen, trotz, während, statt/anstelle, aufgrund, infolge, innerhalb, im Rahmen."
+      }
+     ]
+    },
+    {
+     "kategorie": "Arbeit",
+     "titel": "Österreich: Arbeitslosigkeit steigt, vor allem bei Jungen",
+     "text": "Österreichs Arbeitsmarkt hat sich im dritten Quartal eingetrübt. Das geht aus Zahlen hervor, die Statistik Austria am Donnerstag veröffentlicht hat. Nach der Definition der Internationalen Arbeitsorganisation (ILO) stieg die Zahl der Arbeitslosen im Vergleich zum Vorjahr um 30.300 auf 293.000; die Arbeitslosenquote kletterte auf 6,1 Prozent.\n\nBesonders betroffen sind junge Menschen: Bei den 15- bis 24-Jährigen lag die Quote bei 13,2 Prozent. Auch die Langzeitarbeitslosigkeit nahm zu – 74.900 Menschen waren mindestens ein Jahr lang ohne Job, das entspricht einer Quote von 1,6 Prozent. Zugleich verschiebt sich die Struktur der Beschäftigung: Vollzeitstellen gehen zurück, Teilzeit gewinnt an Bedeutung. Die Wirtschaftskammer weist zudem auf wachsende regionale Unterschiede hin. Einer Prognose des AMS zufolge wird die Zahl der Erwerbspersonen in Wien bis 2050 um 8,8 Prozent zunehmen, während sie im Burgenland schrumpfen dürfte. Wie sich der Trend im Winter entwickelt, hängt auch von der Konjunktur ab: Im dritten Quartal ist Österreichs Wirtschaft nur um 0,2 Prozent gewachsen.",
+     "vokabeln": [
+      {
+       "de": "sich eintrüben",
+       "im_text": "eingetrübt",
+       "erkl": "schlechter werden (eigentlich: wolkig werden)"
+      },
+      {
+       "de": "klettern",
+       "im_text": "kletterte",
+       "erkl": "hier: steigen, höher werden"
+      },
+      {
+       "de": "betroffen",
+       "im_text": "betroffen",
+       "erkl": "ein Problem trifft jemanden direkt"
+      },
+      {
+       "de": "an Bedeutung gewinnen",
+       "im_text": "gewinnt an Bedeutung",
+       "erkl": "wichtiger werden"
+      },
+      {
+       "de": "die Erwerbsperson",
+       "im_text": "Erwerbspersonen",
+       "erkl": "eine Person, die arbeitet oder Arbeit sucht"
+      },
+      {
+       "de": "schrumpfen",
+       "im_text": "schrumpfen",
+       "erkl": "kleiner werden"
+      },
+      {
+       "de": "die Konjunktur",
+       "im_text": "Konjunktur",
+       "erkl": "wie gut oder schlecht sich die Wirtschaft gerade entwickelt"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie hoch war die Arbeitslosenquote nach ILO-Definition?",
+       "optionen": [
+        "1,6 Prozent",
+        "6,1 Prozent",
+        "13,2 Prozent"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Zahl der Vollzeitstellen nimmt zu.",
+       "richtig": false,
+       "erkl": "Vollzeitstellen gehen zurück."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Laut AMS-Prognose wächst die Zahl der Erwerbspersonen in Wien bis 2050.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wer hat die Zahlen veröffentlicht?",
+         "Statistik Austria"
+        ],
+        [
+         "Wie viele Langzeitarbeitslose gab es?",
+         "74.900"
+        ],
+        [
+         "Wie stark wuchs die Wirtschaft im dritten Quartal?",
+         "um 0,2 Prozent"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Welche Gruppe ist besonders betroffen?",
+       "loesung": "Junge Menschen zwischen 15 und 24 Jahren (Quote 13,2 Prozent)."
+      }
+     ],
+     "diskussion": [
+      "Warum trifft eine schwache Konjunktur junge Menschen oft zuerst?",
+      "Ist der Trend zur Teilzeit eher Chance oder Risiko?",
+      "Was kann Bildungspolitik gegen Jugendarbeitslosigkeit tun?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Verben mit Präpositionen",
+       "anweisung": "Schreib die passende Präposition.",
+       "items": [
+        {
+         "text": "Die Wirtschaftskammer weist ___ regionale Unterschiede hin.",
+         "loesung": [
+          "auf"
+         ]
+        },
+        {
+         "text": "Die Zahlen gehen ___ einer Erhebung hervor.",
+         "loesung": [
+          "aus"
+         ]
+        },
+        {
+         "text": "Teilzeit gewinnt ___ Bedeutung.",
+         "loesung": [
+          "an"
+         ]
+        },
+        {
+         "text": "Viele Jugendliche leiden ___ fehlenden Perspektiven.",
+         "loesung": [
+          "unter"
+         ]
+        },
+        {
+         "text": "Die Entwicklung hängt ___ der Konjunktur ab.",
+         "loesung": [
+          "von"
+         ]
+        }
+       ],
+       "regel": "hinweisen auf + Akk., hervorgehen aus + Dat., gewinnen an + Dat., leiden unter + Dat., abhängen von + Dat."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Präpositionen mit Genitiv",
+       "anweisung": "Wähle die passende Präposition.",
+       "items": [
+        {
+         "text": "___ der schwachen Konjunktur steigt die Arbeitslosigkeit.",
+         "optionen": [
+          "Aufgrund",
+          "Trotz",
+          "Statt"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "___ der steigenden Zahlen gibt es auch offene Stellen.",
+         "optionen": [
+          "Infolge",
+          "Trotz",
+          "Wegen"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "___ eines Jahres stieg die Zahl der Arbeitslosen um 30.300.",
+         "optionen": [
+          "Statt",
+          "Trotz",
+          "Innerhalb"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "___ einer Vollzeitstelle arbeiten viele in Teilzeit.",
+         "optionen": [
+          "Aufgrund",
+          "Anstelle",
+          "Wegen"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Präpositionen mit Genitiv: wegen, trotz, während, statt/anstelle, aufgrund, infolge, innerhalb, im Rahmen."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wer, Wen oder Wem …, der …",
+       "anweisung": "Schreib Wer, Wen oder Wem.",
+       "items": [
+        {
+         "text": "___ eine gute Ausbildung hat, der findet leichter einen Job.",
+         "loesung": [
+          "Wer"
+         ]
+        },
+        {
+         "text": "___ die Qualifikation fehlt, dem helfen Kurse des AMS.",
+         "loesung": [
+          "Wem"
+         ]
+        },
+        {
+         "text": "___ man kündigt, der muss sich neu orientieren.",
+         "loesung": [
+          "Wem"
+         ]
+        },
+        {
+         "text": "___ eine Firma einstellt, der bekommt einen Vertrag.",
+         "loesung": [
+          "Wen"
+         ]
+        }
+       ],
+       "regel": "Der Fall richtet sich nach dem Verb im Nebensatz: haben → Wer (Nom.), einstellen → Wen (Akk.), fehlen / kündigen → Wem (Dat.)."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-11-28",
    "nachrichten": [
     {
@@ -1870,4550 +2940,6 @@ window.NACHRICHTEN = {
        ],
        "regel": "kritisieren für + Akk., Streit über/um + Akk., sich befassen mit + Dat., festhalten an + Dat."
       }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-26",
-   "nachrichten": [
-    {
-     "kategorie": "Politik",
-     "titel": "EU-Sondergipfel: Ringen um 1,78 Billionen Euro",
-     "text": "Die Staats- und Regierungschefs der 27 EU-Länder kommen heute in Brüssel zu einem Sondergipfel zusammen. Im Mittelpunkt steht der nächste langfristige Haushalt, der von 2028 bis Ende 2034 gelten soll. Ratspräsident António Costa hat einen stark überarbeiteten Kompromissvorschlag vorgelegt: Er sieht rund 1,78 Billionen Euro vor – etwa 204 Milliarden weniger, als die EU-Kommission ursprünglich geplant hatte. Zusätzliche Einnahmen sollen unter anderem aus einer europäischen Digitalsteuer stammen.\n\nZufrieden ist damit kaum jemand. Für Bundeskanzler Friedrich Merz sind die bisherigen Vorschläge keine Grundlage für einen Abschluss; er dringt auf weitere Kürzungen. Gleichzeitig verlangt er, über die Finanzierung neuer Ukraine-Hilfen zu sprechen. Italiens Regierungschefin Giorgia Meloni warnt hingegen vor Einschnitten bei der Agrar- und Regionalförderung, von der vor allem ärmere Regionen profitieren. Costa mahnt zur Kompromissbereitschaft und möchte den Haushalt noch in diesem Jahr unter Dach und Fach bringen. Da Einstimmigkeit nötig ist, gilt eine Einigung frühestens beim regulären Gipfel im Dezember als realistisch.",
-     "vokabeln": [
-      {
-       "de": "überarbeiten",
-       "im_text": "überarbeiteten",
-       "erkl": "einen Plan oder Text verändern und verbessern"
-      },
-      {
-       "de": "vorsehen",
-       "im_text": "sieht",
-       "erkl": "planen, enthalten: Der Plan sieht 1,78 Billionen vor."
-      },
-      {
-       "de": "dringen auf",
-       "im_text": "dringt",
-       "erkl": "etwas energisch fordern"
-      },
-      {
-       "de": "der Einschnitt",
-       "im_text": "Einschnitten",
-       "erkl": "eine deutliche Kürzung"
-      },
-      {
-       "de": "profitieren von",
-       "im_text": "profitieren",
-       "erkl": "einen Vorteil haben durch etwas"
-      },
-      {
-       "de": "unter Dach und Fach bringen",
-       "im_text": "Dach und Fach",
-       "erkl": "etwas erfolgreich abschließen"
-      },
-      {
-       "de": "die Einstimmigkeit",
-       "im_text": "Einstimmigkeit",
-       "erkl": "alle stimmen zu, niemand ist dagegen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Für welchen Zeitraum soll der Haushalt gelten?",
-       "optionen": [
-        "2026 bis 2030",
-        "2028 bis 2034",
-        "2027 bis 2033"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Costas Vorschlag liegt über dem Plan der Kommission.",
-       "richtig": false,
-       "erkl": "Er liegt etwa 204 Milliarden Euro darunter."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Merz möchte auch über Ukraine-Hilfen sprechen.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Woher sollen zusätzliche Einnahmen kommen?",
-       "loesung": "Unter anderem aus einer europäischen Digitalsteuer."
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist eine Einigung heute unwahrscheinlich?",
-       "loesung": "Weil Einstimmigkeit nötig ist und viele Länder (z. B. Deutschland, Italien) unzufrieden sind."
-      }
-     ],
-     "diskussion": [
-      "Sollte die EU eigene Steuern wie eine Digitalsteuer erheben dürfen?",
-      "Ist die Einstimmigkeit bei Haushaltsfragen noch zeitgemäß?",
-      "Wie sollte man zwischen Agrarförderung, Ukraine-Hilfe und Sparzwang abwägen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Verben mit Präpositionen",
-       "anweisung": "Wähle die richtige Präposition.",
-       "items": [
-        {
-         "text": "Merz dringt ___ weitere Kürzungen.",
-         "optionen": [
-          "auf",
-          "für",
-          "an"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Meloni warnt ___ Einschnitten.",
-         "optionen": [
-          "gegen",
-          "von",
-          "vor"
-         ],
-         "richtig": 2
-        },
-        {
-         "text": "Ärmere Regionen profitieren ___ der Förderung.",
-         "optionen": [
-          "aus",
-          "von",
-          "mit"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Länder verhandeln ___ den Haushalt.",
-         "optionen": [
-          "über",
-          "von",
-          "an"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Verben mit festen Präpositionen lernt man am besten zusammen: dringen auf, warnen vor, profitieren von, verhandeln über."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Genitiv-Präpositionen",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Trotz ___ Kritik legt Costa den Plan vor.",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wegen ___ Streits gibt es noch keine Einigung.",
-         "optionen": [
-          "dem",
-          "des"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Innerhalb ___ EU braucht man Einstimmigkeit.",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Anstelle ___ höheren Budgets schlägt Costa Kürzungen vor.",
-         "optionen": [
-          "einem",
-          "eines"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "trotz, wegen, innerhalb, während, aufgrund, anstelle + Genitiv: trotz der Kritik, wegen des Streits."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Synonyme",
-       "anweisung": "Finde die Wörter mit ähnlicher Bedeutung.",
-       "paare": [
-        [
-         "der Einschnitt",
-         "die Kürzung"
-        ],
-        [
-         "der Abschluss",
-         "die Einigung"
-        ],
-        [
-         "ursprünglich",
-         "anfangs"
-        ],
-        [
-         "verlangen",
-         "fordern"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Davis Cup: Österreich gegen Spanien im Schatten von Alcaraz",
-     "text": "Im letzten Viertelfinale der Davis-Cup-Endrunde trifft Österreich heute in Bologna auf Spanien. Bei dem Turnier, das man als Weltmeisterschaft der Tennis-Nationalteams bezeichnen kann, kämpfen noch bis Sonntag die besten acht Länder um den Titel. Zuletzt standen sich Österreich und Spanien 2012 gegenüber.\n\nIm Vorfeld drehte sich fast alles um Carlos Alcaraz. Der Spanier reiste mit einer Verletzung am linken Oberschenkel an und trainierte erst am Mittwoch wieder. Medienberichten zufolge könnte er auf das Einzel verzichten und nur im Doppel antreten, falls es nach den beiden Einzeln 1:1 steht. Teamchef David Ferrer hatte die Aufstellung zunächst offengelassen. Österreichs Kapitän Jürgen Melzer rechnet seinem Team dennoch Chancen aus – selbst dann, wenn Alcaraz spielt, den er als derzeit wohl besten Spieler der Welt bezeichnete. Gespielt wird im Modus „zwei Einzel, ein Doppel“; wer zuerst zwei Partien gewinnt, zieht ins Halbfinale ein. Auch Deutschland ist heute gefordert: Das Team um Alexander Zverev trifft auf Großbritannien.",
-     "vokabeln": [
-      {
-       "de": "die Endrunde",
-       "im_text": "Endrunde",
-       "erkl": "die letzte Phase eines Turniers"
-      },
-      {
-       "de": "sich gegenüberstehen",
-       "im_text": "gegenüber",
-       "erkl": "gegeneinander antreten"
-      },
-      {
-       "de": "im Vorfeld",
-       "im_text": "Vorfeld",
-       "erkl": "in der Zeit davor"
-      },
-      {
-       "de": "verzichten auf",
-       "im_text": "verzichten",
-       "erkl": "etwas freiwillig nicht tun oder nicht nehmen"
-      },
-      {
-       "de": "jemandem Chancen ausrechnen",
-       "im_text": "rechnet",
-       "erkl": "glauben, dass jemand gewinnen kann"
-      },
-      {
-       "de": "die Partie",
-       "im_text": "Partien",
-       "erkl": "ein einzelnes Spiel"
-      },
-      {
-       "de": "gefordert sein",
-       "im_text": "gefordert",
-       "erkl": "vor einer schwierigen Aufgabe stehen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann standen sich Österreich und Spanien zuletzt gegenüber?",
-       "optionen": [
-        "2002",
-        "2012",
-        "2022"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Alcaraz trainierte schon am Montag wieder.",
-       "richtig": false,
-       "erkl": "Er trainierte erst am Mittwoch wieder."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Wer zuerst zwei Partien gewinnt, zieht ins Halbfinale ein.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Unter welcher Bedingung könnte Alcaraz nur im Doppel spielen?",
-       "loesung": "Falls es nach den beiden Einzeln 1:1 steht."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie schätzt Melzer die Lage ein?",
-       "loesung": "Er rechnet seinem Team Chancen aus, selbst wenn Alcaraz spielt."
-      }
-     ],
-     "diskussion": [
-      "Wie viel Verantwortung tragen Spitzensportler gegenüber ihrem Land?",
-      "Sind Wettbewerbe für Nationalteams im Tennis noch zeitgemäß?"
-     ],
-     "uebungen": [
-      {
-       "typ": "fehler",
-       "titel": "gegenüber mit Pronomen",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Melzer",
-          "ist",
-          "gegenüber",
-          "ihm",
-          "respektvoll."
-         ],
-         "fehler": 2,
-         "korrektur": "Melzer ist ihm gegenüber respektvoll.",
-         "erkl": "gegenüber: Bei Pronomen steht es immer NACH dem Pronomen: ihm gegenüber, uns gegenüber."
-        },
-        {
-         "woerter": [
-          "Die",
-          "Fans",
-          "sind",
-          "gegenüber",
-          "ihnen",
-          "freundlich."
-         ],
-         "fehler": 3,
-         "korrektur": "Die Fans sind ihnen gegenüber freundlich.",
-         "erkl": "gegenüber: Bei Pronomen steht es immer NACH dem Pronomen: ihm gegenüber, uns gegenüber."
-        },
-        {
-         "woerter": [
-          "Er",
-          "verhält",
-          "sich",
-          "gegenüber",
-          "uns",
-          "fair."
-         ],
-         "fehler": 3,
-         "korrektur": "Er verhält sich uns gegenüber fair.",
-         "erkl": "gegenüber: Bei Pronomen steht es immer NACH dem Pronomen: ihm gegenüber, uns gegenüber."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wer …, der …",
-       "anweisung": "Ergänze der, dem oder den.",
-       "items": [
-        {
-         "text": "Wer zuerst zwei Partien gewinnt, ___ zieht ins Halbfinale ein.",
-         "loesung": [
-          "der"
-         ]
-        },
-        {
-         "text": "Wem das Bein wehtut, ___ hilft eine Pause.",
-         "loesung": [
-          "dem"
-         ]
-        },
-        {
-         "text": "Wen die Fans lieben, ___ feuern sie lautstark an.",
-         "loesung": [
-          "den"
-         ]
-        },
-        {
-         "text": "Wem Tennis gefällt, ___ wird dieses Turnier Spaß machen.",
-         "loesung": [
-          "dem"
-         ]
-        }
-       ],
-       "regel": "Wer/Wem/Wen …, der/dem/den …: Das Pronomen im Hauptsatz richtet sich nach dem Verb im Hauptsatz."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präpositionen",
-       "anweisung": "Ergänze die Präposition.",
-       "items": [
-        {
-         "text": "Alcaraz verzichtet vielleicht ___ das Einzel.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Die Teams kämpfen ___ den Titel.",
-         "loesung": [
-          "um"
-         ]
-        },
-        {
-         "text": "Melzer glaubt ___ eine Chance.",
-         "loesung": [
-          "an"
-         ]
-        }
-       ],
-       "regel": "Verben mit festen Präpositionen lernt man am besten zusammen: dringen auf, warnen vor, profitieren von, verhandeln über."
-      }
-     ]
-    },
-    {
-     "kategorie": "Gesundheit",
-     "titel": "Roboter-Knie-OP: präziser, aber nicht wirksamer",
-     "text": "Roboterassistierte Operationen gelten in vielen Kliniken als Zukunft der Chirurgie. Eine neue Studie aus Großbritannien dämpft nun die Erwartungen. Im Rahmen der RACER-Knee-Studie, der bisher weltweit größten ihrer Art, operierten 33 Chirurgen an zehn Krankenhäusern 339 Patientinnen und Patienten, die eine Knieprothese brauchten – nach dem Zufallsprinzip mit oder ohne Roboterarm. Die Ergebnisse wurden in der Fachzeitschrift „The Lancet“ veröffentlicht.\n\nZwar arbeitete der Roboter präziser. Ein Jahr nach dem Eingriff zeigte sich jedoch kein relevanter Unterschied bei Schmerzen, Beweglichkeit oder Genesung. Gleichzeitig dauerte jede Operation mit Roboter im Schnitt zehneinhalb Minuten länger und kostete rund 950 Pfund mehr. Nach den Maßstäben des staatlichen Gesundheitsdienstes NHS gilt das Verfahren damit als nicht kosteneffektiv. Immerhin traten nicht mehr schwere Komplikationen auf. Untersucht wurde ein einziges System, die Ergebnisse lassen sich also nicht ohne Weiteres auf andere Geräte übertragen. Die Forschenden wollen die Teilnehmenden nun zehn Jahre lang begleiten, um auch langfristige Folgen zu erfassen. Für Gesundheitssysteme mit knappen Budgets ist die Frage nach dem Nutzen teurer Technik hochaktuell.",
-     "vokabeln": [
-      {
-       "de": "dämpfen",
-       "im_text": "dämpft",
-       "erkl": "kleiner oder schwächer machen"
-      },
-      {
-       "de": "der Eingriff",
-       "im_text": "Eingriff",
-       "erkl": "eine Operation"
-      },
-      {
-       "de": "die Genesung",
-       "im_text": "Genesung",
-       "erkl": "das Gesundwerden"
-      },
-      {
-       "de": "der Maßstab",
-       "im_text": "Maßstäben",
-       "erkl": "eine Regel, nach der man etwas bewertet"
-      },
-      {
-       "de": "kosteneffektiv",
-       "im_text": "kosteneffektiv",
-       "erkl": "der Nutzen ist das Geld wert"
-      },
-      {
-       "de": "übertragen",
-       "im_text": "übertragen",
-       "erkl": "auf etwas anderes anwenden"
-      },
-      {
-       "de": "knapp",
-       "im_text": "knappen",
-       "erkl": "nur wenig vorhanden"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viel teurer war eine Operation mit Roboter?",
-       "optionen": [
-        "rund 95 Pfund",
-        "rund 950 Pfund",
-        "rund 9.500 Pfund"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Nach einem Jahr gab es keinen relevanten Unterschied bei den Schmerzen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Mit Roboter gab es mehr schwere Komplikationen.",
-       "richtig": false,
-       "erkl": "Es traten nicht mehr schwere Komplikationen auf."
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum gilt das Verfahren nach NHS-Maßstäben als nicht kosteneffektiv?",
-       "loesung": "Weil es länger dauert und mehr kostet, den Patienten nach einem Jahr aber keinen messbaren Vorteil bringt."
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum kann man die Ergebnisse nicht einfach auf andere Geräte übertragen?",
-       "loesung": "Weil nur ein einziges System untersucht wurde."
-      }
-     ],
-     "diskussion": [
-      "Wer sollte entscheiden, ob teure Medizintechnik bezahlt wird?",
-      "Wie lässt sich Innovation im Gesundheitswesen fördern, ohne die Budgets zu sprengen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Genitiv-Präpositionen",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Trotz ___ höheren Präzision gab es keinen Vorteil.",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wegen ___ Kosten ist das Verfahren umstritten.",
-         "optionen": [
-          "den",
-          "der"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Innerhalb ___ ersten Jahres zeigte sich kein Unterschied.",
-         "optionen": [
-          "des",
-          "dem"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Aufgrund ___ knappen Budgets müssen Kliniken sparen.",
-         "optionen": [
-          "die",
-          "der"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "trotz, wegen, innerhalb, während, aufgrund, anstelle + Genitiv: trotz der Kritik, wegen des Streits."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Verben und Nomen mit Präpositionen",
-       "anweisung": "Ergänze die Präposition.",
-       "items": [
-        {
-         "text": "Es geht um die Frage ___ dem Nutzen.",
-         "loesung": [
-          "nach"
-         ]
-        },
-        {
-         "text": "Viele Kliniken setzen ___ Roboter.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Ob sich das lohnt, hängt ___ den Kosten ab.",
-         "loesung": [
-          "von"
-         ]
-        },
-        {
-         "text": "Die Patienten litten ___ Knieschmerzen.",
-         "loesung": [
-          "unter"
-         ]
-        }
-       ],
-       "regel": "Verben mit festen Präpositionen lernt man am besten zusammen: dringen auf, warnen vor, profitieren von, verhandeln über."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Synonyme",
-       "anweisung": "Finde die Wörter mit ähnlicher Bedeutung.",
-       "paare": [
-        [
-         "der Eingriff",
-         "die Operation"
-        ],
-        [
-         "präzise",
-         "genau"
-        ],
-        [
-         "die Genesung",
-         "die Erholung"
-        ],
-        [
-         "knapp",
-         "gering"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Konsumklima: Kaum Rückenwind fürs Weihnachtsgeschäft",
-     "text": "Die Kauflaune der Menschen in Deutschland bleibt kurz vor dem Weihnachtsgeschäft gedämpft. Das Konsumklima, das vom Nürnberg Institut für Marktentscheidungen (NIM) gemeinsam mit der GfK ermittelt wird, steigt für Dezember zwar leicht um 0,7 Punkte, liegt mit minus 30,2 Punkten aber weiterhin auf sehr niedrigem Niveau. Vor einem Jahr betrug der Wert noch minus 24,2 Punkte. Analysten hatten mit einem etwas besseren Ergebnis gerechnet.\n\nDie Einzelwerte zeichnen ein gemischtes Bild: Die Einkommenserwartungen haben sich verbessert, und die Menschen wollen etwas weniger sparen. Gleichzeitig sind die Konjunkturerwartungen gesunken, und die Sorge vor steigenden Preisen hat zugenommen. Auch die Anschaffungsneigung, also die Bereitschaft zu größeren Käufen, legte nur minimal zu. NIM-Experte Rolf Bürkl spricht von ungünstigen Vorzeichen für das Weihnachtsgeschäft. Der Handelsverband HDE erwartet für November und Dezember dennoch einen Umsatz von 129,2 Milliarden Euro, ein Plus von rund zwei Prozent. Ob Rabattaktionen wie der Black Friday morgen daran viel ändern, ist offen.",
-     "vokabeln": [
-      {
-       "de": "die Kauflaune",
-       "im_text": "Kauflaune",
-       "erkl": "die Lust, Geld auszugeben"
-      },
-      {
-       "de": "ermitteln",
-       "im_text": "ermittelt",
-       "erkl": "durch Befragung oder Rechnung herausfinden"
-      },
-      {
-       "de": "das Niveau",
-       "im_text": "Niveau",
-       "erkl": "die Höhe, auf der etwas liegt"
-      },
-      {
-       "de": "die Konjunkturerwartung",
-       "im_text": "Konjunkturerwartungen",
-       "erkl": "was Menschen über die künftige Entwicklung der Wirtschaft denken"
-      },
-      {
-       "de": "die Anschaffungsneigung",
-       "im_text": "Anschaffungsneigung",
-       "erkl": "die Bereitschaft, größere Dinge zu kaufen"
-      },
-      {
-       "de": "das Vorzeichen",
-       "im_text": "Vorzeichen",
-       "erkl": "ein Hinweis auf das, was kommen wird"
-      },
-      {
-       "de": "der Umsatz",
-       "im_text": "Umsatz",
-       "erkl": "das Geld, das Geschäfte durch Verkäufe einnehmen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie hoch ist das Konsumklima für Dezember?",
-       "optionen": [
-        "minus 24,2 Punkte",
-        "minus 30,2 Punkte",
-        "minus 30,9 Punkte"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Einkommenserwartungen haben sich verschlechtert.",
-       "richtig": false,
-       "erkl": "Sie haben sich verbessert."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Sorge vor steigenden Preisen hat zugenommen.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie viel Umsatz erwartet der HDE für November und Dezember?",
-       "loesung": "129,2 Milliarden Euro, ein Plus von rund zwei Prozent."
-      },
-      {
-       "typ": "offen",
-       "frage": "Was bedeutet Anschaffungsneigung?",
-       "loesung": "Die Bereitschaft zu größeren Käufen."
-      }
-     ],
-     "diskussion": [
-      "Warum sind viele Menschen in Deutschland beim Geldausgeben so vorsichtig?",
-      "Sind Rabattaktionen wie der Black Friday sinnvoll – für Kunden, Handel und Umwelt?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Verben mit Präpositionen",
-       "anweisung": "Wähle die richtige Präposition.",
-       "items": [
-        {
-         "text": "Analysten hatten ___ einem besseren Ergebnis gerechnet.",
-         "optionen": [
-          "mit",
-          "auf",
-          "an"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Viele Menschen sorgen sich ___ ihre Ersparnisse.",
-         "optionen": [
-          "über",
-          "vor",
-          "um"
-         ],
-         "richtig": 2
-        },
-        {
-         "text": "Der Handel hofft ___ den Black Friday.",
-         "optionen": [
-          "für",
-          "auf",
-          "an"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Kauflaune hängt stark ___ den Preisen ab.",
-         "optionen": [
-          "von",
-          "an",
-          "mit"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Verben mit festen Präpositionen lernt man am besten zusammen: dringen auf, warnen vor, profitieren von, verhandeln über."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wer …, der …",
-       "anweisung": "Ergänze der, dem oder den.",
-       "items": [
-        {
-         "text": "Wer viel spart, ___ kauft weniger.",
-         "loesung": [
-          "der"
-         ]
-        },
-        {
-         "text": "Wem die Preise Sorgen machen, ___ fällt das Einkaufen schwer.",
-         "loesung": [
-          "dem"
-         ]
-        },
-        {
-         "text": "Wen Rabatte locken, ___ erwartet morgen der Black Friday.",
-         "loesung": [
-          "den"
-         ]
-        },
-        {
-         "text": "Wem das Geld fehlt, ___ helfen auch Rabatte wenig.",
-         "loesung": [
-          "dem"
-         ]
-        }
-       ],
-       "regel": "Wer/Wem/Wen …, der/dem/den …: Das Pronomen im Hauptsatz richtet sich nach dem Verb im Hauptsatz."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "ermitteln → die ___",
-         "loesung": [
-          "Ermittlung"
-         ]
-        },
-        {
-         "text": "erwarten → die ___",
-         "loesung": [
-          "Erwartung"
-         ]
-        },
-        {
-         "text": "anschaffen → die ___",
-         "loesung": [
-          "Anschaffung"
-         ]
-        },
-        {
-         "text": "zunehmen → die ___",
-         "loesung": [
-          "Zunahme"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "UniCredit nimmt letzte Hürde bei der Commerzbank",
-     "text": "Die italienische Großbank UniCredit hat die letzte behördliche Hürde für die Übernahme der Commerzbank genommen. Als letzte Aufsichtsbehörde gab nun auch die polnische Finanzaufsicht KNF grünes Licht. Ihre Zustimmung war nötig, weil die Commerzbank mit der mBank eine in Polen börsennotierte Tochter besitzt. Zuvor hatten bereits die EU-Kommission, die Europäische Zentralbank und die US-Notenbank Fed zugestimmt.\n\nÜber ihr Angebot hat UniCredit knapp 50 Prozent der Commerzbank-Anteile erhalten. Die Bundesregierung, die sich lange gegen den Einstieg gewehrt hatte, gab ihren Widerstand zuletzt auf und einigte sich mit UniCredit-Chef Andrea Orcel. Dieser soll nun an die Spitze des Aufsichtsrats rücken; dafür hat UniCredit eine außerordentliche Hauptversammlung verlangt. Ein Termin im Januar gilt als möglich. Langfristig wird erwartet, dass die Commerzbank mit der deutschen UniCredit-Tochter HypoVereinsbank verschmolzen wird. Für Beschäftigte und Kundschaft bleibt damit vorerst offen, wie die künftige Struktur genau aussehen wird. Die Aktie der Commerzbank reagierte trotz der Freigabe mit Kursverlusten.",
-     "vokabeln": [
-      {
-       "de": "die Hürde",
-       "im_text": "Hürde",
-       "erkl": "ein Hindernis, das man überwinden muss"
-      },
-      {
-       "de": "grünes Licht geben",
-       "im_text": "grünes Licht",
-       "erkl": "erlauben, zustimmen"
-      },
-      {
-       "de": "börsennotiert",
-       "im_text": "börsennotierte",
-       "erkl": "die Aktien werden an der Börse gehandelt"
-      },
-      {
-       "de": "sich wehren gegen",
-       "im_text": "gewehrt",
-       "erkl": "versuchen, etwas zu verhindern"
-      },
-      {
-       "de": "der Widerstand",
-       "im_text": "Widerstand",
-       "erkl": "die Ablehnung; man kämpft gegen etwas"
-      },
-      {
-       "de": "außerordentlich",
-       "im_text": "außerordentliche",
-       "erkl": "nicht regulär, zusätzlich"
-      },
-      {
-       "de": "verschmelzen",
-       "im_text": "verschmolzen",
-       "erkl": "zu einer einzigen Firma zusammenlegen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Welche Behörde hat zuletzt zugestimmt?",
-       "optionen": [
-        "die Europäische Zentralbank",
-        "die polnische Finanzaufsicht KNF",
-        "die US-Notenbank Fed"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "UniCredit hat bereits deutlich mehr als 60 Prozent der Anteile.",
-       "richtig": false,
-       "erkl": "UniCredit hat knapp 50 Prozent erhalten."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Bundesregierung hat ihren Widerstand aufgegeben.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum musste auch die polnische Aufsicht zustimmen?",
-       "loesung": "Weil die Commerzbank mit der mBank eine in Polen börsennotierte Tochter besitzt."
-      },
-      {
-       "typ": "offen",
-       "frage": "Was wird langfristig erwartet?",
-       "loesung": "Dass die Commerzbank mit der HypoVereinsbank verschmolzen wird."
-      }
-     ],
-     "diskussion": [
-      "Sollte ein Staat die Übernahme wichtiger Banken durch ausländische Konzerne verhindern dürfen?",
-      "Was bedeuten große Fusionen für Beschäftigte und Kundschaft?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Genitiv-Präpositionen",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Trotz ___ Freigabe fiel die Aktie.",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wegen ___ polnischen Tochter musste die KNF zustimmen.",
-         "optionen": [
-          "die",
-          "der"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Während ___ Verhandlungen blieb vieles offen.",
-         "optionen": [
-          "der",
-          "den"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Innerhalb ___ nächsten Monate soll es eine Hauptversammlung geben.",
-         "optionen": [
-          "den",
-          "der"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "trotz, wegen, innerhalb, während, aufgrund, anstelle + Genitiv: trotz der Kritik, wegen des Streits."
-      },
-      {
-       "typ": "fehler",
-       "titel": "gegenüber mit Pronomen",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Die",
-          "Regierung",
-          "war",
-          "gegenüber",
-          "ihr",
-          "lange",
-          "skeptisch."
-         ],
-         "fehler": 3,
-         "korrektur": "Die Regierung war ihr gegenüber lange skeptisch.",
-         "erkl": "gegenüber: Bei Pronomen steht es immer NACH dem Pronomen: ihm gegenüber, uns gegenüber."
-        },
-        {
-         "woerter": [
-          "Orcel",
-          "zeigte",
-          "sich",
-          "gegenüber",
-          "ihnen",
-          "kompromissbereit."
-         ],
-         "fehler": 3,
-         "korrektur": "Orcel zeigte sich ihnen gegenüber kompromissbereit.",
-         "erkl": "gegenüber: Bei Pronomen steht es immer NACH dem Pronomen: ihm gegenüber, uns gegenüber."
-        },
-        {
-         "woerter": [
-          "Die",
-          "Beschäftigten",
-          "sind",
-          "gegenüber",
-          "ihm",
-          "misstrauisch."
-         ],
-         "fehler": 3,
-         "korrektur": "Die Beschäftigten sind ihm gegenüber misstrauisch.",
-         "erkl": "gegenüber: Bei Pronomen steht es immer NACH dem Pronomen: ihm gegenüber, uns gegenüber."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präpositionen",
-       "anweisung": "Ergänze die Präposition.",
-       "items": [
-        {
-         "text": "Die Regierung hat sich ___ Orcel geeinigt.",
-         "loesung": [
-          "mit"
-         ]
-        },
-        {
-         "text": "Sie hatte sich lange ___ den Einstieg gewehrt.",
-         "loesung": [
-          "gegen"
-         ]
-        },
-        {
-         "text": "Die Aktie reagierte ___ Kursverlusten.",
-         "loesung": [
-          "mit"
-         ]
-        }
-       ],
-       "regel": "Verben mit festen Präpositionen lernt man am besten zusammen: dringen auf, warnen vor, profitieren von, verhandeln über."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Synonyme",
-       "anweisung": "Finde die Wörter mit ähnlicher Bedeutung.",
-       "paare": [
-        [
-         "grünes Licht geben",
-         "genehmigen"
-        ],
-        [
-         "die Hürde",
-         "das Hindernis"
-        ],
-        [
-         "der Widerstand",
-         "die Ablehnung"
-        ],
-        [
-         "verschmelzen",
-         "fusionieren"
-        ]
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-25",
-   "nachrichten": [
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Tiangong öffnet sich: Erster ausländischer Raumfahrer an Bord",
-     "text": "Mit dem Start von Shenzhou-24 hat China am Mittwoch ein neues Kapitel seiner Raumfahrt aufgeschlagen. Eine Rakete vom Typ „Langer Marsch 2F“ hob vom Raumfahrtzentrum Jiuquan in der Wüste Gobi ab. An Bord der Kapsel: drei Raumfahrer, darunter ein Pilot aus Pakistan. Er ist der erste ausländische Staatsbürger, der die chinesische Raumstation Tiangong betritt.\n\nSein Aufenthalt ist bewusst kurz angelegt. Als sogenannter Nutzlastspezialist soll er einige Tage lang wissenschaftliche Experimente betreuen und anschließend mit der Kapsel Shenzhou-23 zur Erde zurückkehren. Damit weicht China von seinem üblichen Muster ab, bei dem jeweils drei Raumfahrer eine komplette Besatzung ablösen.\n\nDie Zusammenarbeit zwischen China und Pakistan in der Raumfahrt reicht bis in die frühen 1990er-Jahre zurück. Beobachter weisen zudem auf einen größeren Zusammenhang hin: Da die Internationale Raumstation ISS voraussichtlich um 2030 außer Dienst gestellt wird, könnte Tiangong für internationale Partner an Bedeutung gewinnen.",
-     "vokabeln": [
-      {
-       "de": "ein Kapitel aufschlagen",
-       "im_text": "Kapitel",
-       "erkl": "hier: etwas Neues beginnen"
-      },
-      {
-       "de": "der Staatsbürger",
-       "im_text": "Staatsbürger",
-       "erkl": "eine Person mit der Staatsangehörigkeit eines Landes"
-      },
-      {
-       "de": "der Aufenthalt",
-       "im_text": "Aufenthalt",
-       "erkl": "die Zeit, die man an einem Ort bleibt"
-      },
-      {
-       "de": "betreuen",
-       "im_text": "betreuen",
-       "erkl": "sich um etwas kümmern und dafür verantwortlich sein"
-      },
-      {
-       "de": "abweichen von",
-       "im_text": "weicht",
-       "erkl": "es anders machen als normal"
-      },
-      {
-       "de": "ablösen",
-       "im_text": "ablösen",
-       "erkl": "die Arbeit von jemandem übernehmen, damit er gehen kann"
-      },
-      {
-       "de": "an Bedeutung gewinnen",
-       "im_text": "Bedeutung",
-       "erkl": "wichtiger werden"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was ist an der Mission neu?",
-       "optionen": [
-        "Sie startet zum ersten Mal nachts.",
-        "Ein Ausländer betritt zum ersten Mal Tiangong.",
-        "Es fliegen nur Frauen."
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Pilot bleibt so lange wie eine normale Besatzung.",
-       "richtig": false,
-       "erkl": "Sein Aufenthalt ist bewusst kurz angelegt."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Zusammenarbeit beider Länder begann in den frühen 1990er-Jahren.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Inwiefern weicht China von seinem üblichen Muster ab?",
-       "loesung": "Normalerweise lösen drei Raumfahrer eine komplette Besatzung ab; diesmal kehrt der Pakistaner nach wenigen Tagen mit Shenzhou-23 zurück."
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum könnte Tiangong für andere Länder wichtiger werden?",
-       "loesung": "Weil die ISS voraussichtlich um 2030 außer Dienst gestellt wird."
-      }
-     ],
-     "diskussion": [
-      "Sollte der Weltraum ein Ort der Zusammenarbeit oder des Wettbewerbs sein?",
-      "Welche Rolle spielt Prestige, wenn Staaten Geld in die Raumfahrt stecken?",
-      "Sollten auch Privatpersonen ins All fliegen dürfen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präpositionen",
-       "anweisung": "Ergänze die Präposition.",
-       "items": [
-        {
-         "text": "Die Mission weicht ___ dem üblichen Muster ab.",
-         "loesung": [
-          "von"
-         ]
-        },
-        {
-         "text": "Pakistan arbeitet seit Jahren ___ China zusammen.",
-         "loesung": [
-          "mit"
-         ]
-        },
-        {
-         "text": "Beobachter weisen ___ einen größeren Zusammenhang hin.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Der Pilot kümmert sich ___ die Experimente.",
-         "loesung": [
-          "um"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen mit Genitiv",
-       "anweisung": "Wähle die passende Präposition.",
-       "items": [
-        {
-         "text": "___ des kurzen Aufenthalts kann er nur wenige Experimente betreuen.",
-         "optionen": [
-          "Wegen",
-          "Trotz"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ der hohen Kosten investieren viele Staaten in die Raumfahrt.",
-         "optionen": [
-          "Wegen",
-          "Trotz"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ der Mission arbeitet er als Nutzlastspezialist.",
-         "optionen": [
-          "Während",
-          "Statt"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "wegen, trotz, während, statt + Genitiv."
-      },
-      {
-       "typ": "fehler",
-       "titel": "gegenüber",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "China",
-          "ist",
-          "offen",
-          "gegenüber",
-          "ihnen."
-         ],
-         "fehler": 3,
-         "korrektur": "China ist ihnen gegenüber offen.",
-         "erkl": "Bei Pronomen steht gegenüber nach dem Pronomen."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wem …, der …",
-       "anweisung": "Ergänze wer, wen oder wem.",
-       "items": [
-        {
-         "text": "___ die Raumfahrt am Herzen liegt, der verfolgt diese Mission genau.",
-         "loesung": [
-          "Wem"
-         ]
-        },
-        {
-         "text": "___ das All interessiert, der sollte den Start anschauen.",
-         "loesung": [
-          "Wen"
-         ]
-        },
-        {
-         "text": "___ ins All fliegen will, der muss lange trainieren.",
-         "loesung": [
-          "Wer"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (14.11.): Wem …, der … (Wem seine Mutter am Herzen liegt, der passt auf sie auf.) – das Fragewort richtet sich nach dem Verb im ersten Teil."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Neue US-Zölle in Vorbereitung: EU und China im Visier",
-     "text": "Die US-Regierung bereitet offenbar eine neue Runde von Zöllen vor. Wie die Nachrichtenagentur AP und das „Handelsblatt“ unter Berufung auf Insider berichten, richten sich die Maßnahmen gegen 16 Handelspartner, darunter die Europäische Union, China, Indien, Japan, Mexiko und die Schweiz. Damit geraten erneut auch Europa und China ins Visier der US-Handelspolitik.\n\nWashington wirft diesen Staaten vor, ihre Industrie mit staatlichen Subventionen zu stützen und dadurch Überkapazitäten zu schaffen – also mehr zu produzieren, als der Weltmarkt aufnehmen kann. Als größten Verursacher betrachtet die US-Regierung China. Wie hoch die Zölle ausfallen sollen und wann sie in Kraft treten, ist noch unklar; der Zeitplan kann sich laut den Quellen noch ändern.\n\nHintergrund: Die neuen Abgaben sollen breitere Zölle ersetzen, die die Regierung im vergangenen Jahr verhängt hatte und die der Oberste Gerichtshof der USA anschließend gekippt hat. Das Büro des US-Handelsbeauftragten und das Weiße Haus äußerten sich zunächst nicht zu den Berichten. Für europäische Exporteure bedeutet das vorerst vor allem eines: Unsicherheit.",
-     "vokabeln": [
-      {
-       "de": "im Visier",
-       "im_text": "Visier",
-       "erkl": "im Fokus; jemand ist das Ziel von etwas"
-      },
-      {
-       "de": "die Subvention",
-       "im_text": "Subventionen",
-       "erkl": "Geld vom Staat für Firmen"
-      },
-      {
-       "de": "stützen",
-       "im_text": "stützen",
-       "erkl": "helfen, damit etwas stabil bleibt"
-      },
-      {
-       "de": "ausfallen",
-       "im_text": "ausfallen",
-       "erkl": "hier: ein bestimmtes Ergebnis haben (hoch oder niedrig)"
-      },
-      {
-       "de": "in Kraft treten",
-       "im_text": "Kraft",
-       "erkl": "ab einem bestimmten Zeitpunkt gültig sein"
-      },
-      {
-       "de": "verhängen",
-       "im_text": "verhängt",
-       "erkl": "eine Strafe oder Maßnahme offiziell beschließen"
-      },
-      {
-       "de": "die Abgabe",
-       "im_text": "Abgaben",
-       "erkl": "Geld, das man dem Staat zahlen muss"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was wirft Washington den Handelspartnern vor?",
-       "optionen": [
-        "zu wenig zu produzieren",
-        "mit Subventionen Überkapazitäten zu schaffen",
-        "keine Steuern zu zahlen"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Zeitplan für die neuen Zölle steht fest.",
-       "richtig": false,
-       "erkl": "Er kann sich laut den Quellen noch ändern."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Frühere Zölle wurden vom Obersten Gerichtshof gekippt.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was versteht der Text unter Überkapazitäten?",
-       "loesung": "Dass mehr produziert wird, als der Weltmarkt aufnehmen kann."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wen sieht die US-Regierung als größten Verursacher?",
-         "China"
-        ],
-        [
-         "Worauf berufen sich AP und Handelsblatt?",
-         "auf Insider"
-        ],
-        [
-         "Was sollen die neuen Abgaben ersetzen?",
-         "breitere Zölle aus dem vergangenen Jahr"
-        ],
-        [
-         "Wer äußerte sich zunächst nicht?",
-         "das Weiße Haus"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Sind Subventionen für die eigene Industrie fairer Wettbewerb oder Marktverzerrung?",
-      "Wie sollte die EU auf neue US-Zölle reagieren?",
-      "Wer zahlt am Ende die Zölle – Unternehmen oder Verbraucher?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präpositionen",
-       "anweisung": "Ergänze die Präposition.",
-       "items": [
-        {
-         "text": "Die Maßnahmen richten sich ___ 16 Handelspartner.",
-         "loesung": [
-          "gegen"
-         ]
-        },
-        {
-         "text": "Die Medien berufen sich ___ Insider.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Die EU muss ___ die Zölle reagieren.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Viele Firmen leiden ___ den hohen Abgaben.",
-         "loesung": [
-          "unter"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen mit Genitiv",
-       "anweisung": "Wähle die passende Präposition.",
-       "items": [
-        {
-         "text": "___ der Subventionen sind manche Produkte sehr billig.",
-         "optionen": [
-          "Aufgrund",
-          "Trotz"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ der Kritik hält Washington an den Plänen fest.",
-         "optionen": [
-          "Wegen",
-          "Trotz"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Zölle könnten ___ eines Jahres in Kraft treten.",
-         "optionen": [
-          "innerhalb",
-          "trotz"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "aufgrund, trotz, innerhalb + Genitiv."
-      },
-      {
-       "typ": "fehler",
-       "titel": "gegenüber",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Die",
-          "USA",
-          "sind",
-          "kritisch",
-          "gegenüber",
-          "ihnen."
-         ],
-         "fehler": 4,
-         "korrektur": "Die USA sind ihnen gegenüber kritisch.",
-         "erkl": "Bei Pronomen steht gegenüber nach dem Pronomen."
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wem …, der …",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "___ freier Handel wichtig ist, der sieht die Pläne kritisch.",
-         "optionen": [
-          "Wer",
-          "Wem",
-          "Wen"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ Zölle befürwortet, der hofft auf mehr Jobs.",
-         "optionen": [
-          "Wer",
-          "Wem",
-          "Wen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ die Pläne nicht gefallen, der protestiert.",
-         "optionen": [
-          "Wer",
-          "Wen",
-          "Wem"
-         ],
-         "richtig": 2
-        }
-       ],
-       "regel": "Wiederholung (14.11.): Wem …, der … (Wem seine Mutter am Herzen liegt, der passt auf sie auf.) – das Fragewort richtet sich nach dem Verb im ersten Teil."
-      }
-     ]
-    },
-    {
-     "kategorie": "Gesundheit",
-     "titel": "Gesundheitsreform: Ärztekammer warnt vor schlechterer Versorgung",
-     "text": "In Österreich spitzt sich der Konflikt um die geplante Gesundheitsreform zu. Nachdem sich Gesundheitsministerin Korinna Schumann lange mit Details zurückgehalten hatte, kursieren nun erste Entwürfe. Die Österreichische Ärztekammer reagiert alarmiert: Unter dem Titel „Ministerin gefährdet Versorgung“ hat sie für Mittwoch eine Pressekonferenz angekündigt, in der sie die Pläne analysieren und weitere Informationsmaßnahmen vorstellen will. Wie die Entwürfe im Detail aussehen, ist öffentlich noch nicht vollständig bekannt. Die Ärztekammer ist die gesetzliche Interessenvertretung der Ärztinnen und Ärzte in Österreich.\n\nBereits am Wochenende hatte Kammerpräsident Johannes Steinhart eine vernichtende Zwischenbilanz gezogen. Die versprochene Verkürzung der Wartezeiten auf Arzttermine sei „krachend gescheitert“, der Trend gehe sogar in die Gegenrichtung. Zudem fehlten weiterhin Kassenverträge in Teilzeit, obwohl diese angesichts des steigenden Frauenanteils in der Ärzteschaft dringender gebraucht würden denn je. Auch die Primärversorgungsnetzwerke, die vor allem für den ländlichen Raum wichtig seien, seien nicht gestärkt worden.\n\nBesonders kritisch sieht die Kammer, dass Aufgaben auf andere Berufsgruppen verlagert werden sollen, die dafür aus ihrer Sicht weniger geeignet sind.",
-     "vokabeln": [
-      {
-       "de": "sich zuspitzen",
-       "im_text": "spitzt",
-       "erkl": "schärfer, gefährlicher werden"
-      },
-      {
-       "de": "sich zurückhalten",
-       "im_text": "zurückgehalten",
-       "erkl": "wenig sagen oder tun"
-      },
-      {
-       "de": "die Zwischenbilanz",
-       "im_text": "Zwischenbilanz",
-       "erkl": "eine Bewertung in der Mitte eines Projekts"
-      },
-      {
-       "de": "vernichtend",
-       "im_text": "vernichtende",
-       "erkl": "extrem negativ"
-      },
-      {
-       "de": "angesichts",
-       "im_text": "angesichts",
-       "erkl": "wenn man … betrachtet; mit Blick auf"
-      },
-      {
-       "de": "die Ärzteschaft",
-       "im_text": "Ärzteschaft",
-       "erkl": "alle Ärztinnen und Ärzte zusammen"
-      },
-      {
-       "de": "geeignet",
-       "im_text": "geeignet",
-       "erkl": "passend, fähig für eine Aufgabe"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Worüber will die Kammer am Mittwoch informieren?",
-       "optionen": [
-        "über neue Medikamente",
-        "über die Entwürfe zur Gesundheitsreform",
-        "über ihre Wahlen"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Laut Steinhart sind die Wartezeiten deutlich kürzer geworden.",
-       "richtig": false,
-       "erkl": "Die Verkürzung sei „krachend gescheitert“."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Primärversorgungsnetzwerke sind laut Kammer vor allem für ländliche Regionen wichtig.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum sind Kassenverträge in Teilzeit laut Kammer besonders dringend?",
-       "loesung": "Wegen des steigenden Frauenanteils in der Ärzteschaft."
-      },
-      {
-       "typ": "offen",
-       "frage": "Was kritisiert die Kammer an der Verlagerung von Aufgaben?",
-       "loesung": "Dass die anderen Berufsgruppen dafür aus ihrer Sicht weniger geeignet sind."
-      }
-     ],
-     "diskussion": [
-      "Sollten Pflegekräfte oder Apotheker Aufgaben übernehmen, die bisher Ärzten vorbehalten waren?",
-      "Wie lassen sich Wartezeiten im Gesundheitssystem realistisch verkürzen?",
-      "Wie neutral ist die Kritik einer Interessenvertretung wie der Ärztekammer?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präpositionen",
-       "anweisung": "Ergänze die Präposition.",
-       "items": [
-        {
-         "text": "Die Kammer warnt ___ einer schlechteren Versorgung.",
-         "loesung": [
-          "vor"
-         ]
-        },
-        {
-         "text": "Die Ministerin hielt sich lange ___ Details zurück.",
-         "loesung": [
-          "mit"
-         ]
-        },
-        {
-         "text": "Die Ärzte reagieren ___ die Pläne.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Der Arzt hat mir Auskunft ___ meine Gesundheit gegeben.",
-         "loesung": [
-          "über"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (14.11.): Auskunft geben über + Akkusativ."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen mit Genitiv",
-       "anweisung": "Wähle die passende Präposition.",
-       "items": [
-        {
-         "text": "___ des steigenden Frauenanteils braucht man Teilzeitverträge.",
-         "optionen": [
-          "Angesichts",
-          "Trotz"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ der Kritik hält die Ministerin an der Reform fest.",
-         "optionen": [
-          "Angesichts",
-          "Trotz"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ der nächsten Wochen soll es Gespräche geben.",
-         "optionen": [
-          "Innerhalb",
-          "Wegen"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "angesichts, trotz, innerhalb + Genitiv."
-      },
-      {
-       "typ": "fehler",
-       "titel": "gegenüber",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Die",
-          "Kammer",
-          "ist",
-          "misstrauisch",
-          "gegenüber",
-          "ihr."
-         ],
-         "fehler": 4,
-         "korrektur": "Die Kammer ist ihr gegenüber misstrauisch.",
-         "erkl": "Bei Pronomen steht gegenüber nach dem Pronomen."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wem …, der …",
-       "anweisung": "Ergänze wer, wen oder wem.",
-       "items": [
-        {
-         "text": "___ eine gute Versorgung am Herzen liegt, der hört sich die Kritik an.",
-         "loesung": [
-          "Wem"
-         ]
-        },
-        {
-         "text": "___ lange auf einen Termin wartet, der ärgert sich.",
-         "loesung": [
-          "Wer"
-         ]
-        },
-        {
-         "text": "___ der Hausarzt nicht helfen kann, der braucht einen Facharzt.",
-         "loesung": [
-          "Wem"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (14.11.): Wem …, der … (Wem seine Mutter am Herzen liegt, der passt auf sie auf.) – das Fragewort richtet sich nach dem Verb im ersten Teil."
-      }
-     ]
-    },
-    {
-     "kategorie": "Kultur",
-     "titel": "Buch Wien eröffnet: Literatur zwischen Politik und Jubiläum",
-     "text": "Mit einem Festakt wird am Mittwochabend die Buch Wien eröffnet, das größte Literaturtreffen Österreichs. Nach der offiziellen Eröffnung durch Kulturminister Andreas Babler hält der Publizist Michel Friedman die Festrede; anschließend spricht der designierte ORF-Generaldirektor Clemens Pig über Kulturjournalismus und Demokratie. Von Donnerstag bis Sonntag folgen Lesungen, Debatten und Buchpräsentationen. Die Messe ist damit nicht nur ein Ort des Lesens, sondern auch der politischen Debatte.\n\nZu den prominentesten Gästen zählt der ungarische Literaturnobelpreisträger László Krasznahorkai. Inhaltlich setzt die Messe einen Schwerpunkt auf die Ukraine. Zudem wird erstmals ein Literaturpreis vergeben, der an Ingeborg Bachmann erinnert – die Kärntner Schriftstellerin wäre heuer 100 Jahre alt geworden. Sie gilt bis heute als eine der wichtigsten deutschsprachigen Autorinnen des 20. Jahrhunderts.\n\nAuch strukturell verändert sich die Messe: 2027 führt die Buch Wien erstmals ein Schwerpunktland ein. Den Auftakt macht Tschechien; erste Details sollen bereits am Eröffnungsabend bekanntgegeben werden. Für Verlage und Buchhandel ist die Messe traditionell ein wichtiger Termin vor dem Weihnachtsgeschäft.",
-     "vokabeln": [
-      {
-       "de": "der Festakt",
-       "im_text": "Festakt",
-       "erkl": "eine feierliche Veranstaltung"
-      },
-      {
-       "de": "designiert",
-       "im_text": "designierte",
-       "erkl": "schon gewählt, aber noch nicht im Amt"
-      },
-      {
-       "de": "die Debatte",
-       "im_text": "Debatten",
-       "erkl": "eine Diskussion über ein wichtiges Thema"
-      },
-      {
-       "de": "zählen zu",
-       "im_text": "zählt",
-       "erkl": "zu einer Gruppe gehören"
-      },
-      {
-       "de": "strukturell",
-       "im_text": "strukturell",
-       "erkl": "den Aufbau, die Organisation betreffend"
-      },
-      {
-       "de": "der Auftakt",
-       "im_text": "Auftakt",
-       "erkl": "der Anfang"
-      },
-      {
-       "de": "das Weihnachtsgeschäft",
-       "im_text": "Weihnachtsgeschäft",
-       "erkl": "die Zeit vor Weihnachten, in der Geschäfte besonders viel verkaufen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Worüber spricht Clemens Pig?",
-       "optionen": [
-        "über Sport",
-        "über Kulturjournalismus und Demokratie",
-        "über Tschechien"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Ingeborg Bachmann stammt aus Kärnten.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Buch Wien hat schon seit Jahren ein Schwerpunktland.",
-       "richtig": false,
-       "erkl": "Das gibt es erstmals 2027."
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist die Messe für Verlage und Buchhandel wichtig?",
-       "loesung": "Weil sie kurz vor dem Weihnachtsgeschäft stattfindet."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer eröffnet die Messe offiziell?",
-         "Andreas Babler"
-        ],
-        [
-         "Wer hält die Festrede?",
-         "Michel Friedman"
-        ],
-        [
-         "Welches Land ist 2027 Schwerpunktland?",
-         "Tschechien"
-        ],
-        [
-         "Woher kommt Krasznahorkai?",
-         "aus Ungarn"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Sollte Literatur politisch Stellung beziehen?",
-      "Welche Bedeutung haben Buchmessen in Zeiten von Social Media und Online-Handel?",
-      "Welches Buch sollte deiner Meinung nach jeder einmal gelesen haben?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präpositionen",
-       "anweisung": "Ergänze die Präposition.",
-       "items": [
-        {
-         "text": "Clemens Pig spricht ___ Kulturjournalismus.",
-         "loesung": [
-          "über"
-         ]
-        },
-        {
-         "text": "Der Preis erinnert ___ Ingeborg Bachmann.",
-         "loesung": [
-          "an"
-         ]
-        },
-        {
-         "text": "Die Messe setzt einen Schwerpunkt ___ die Ukraine.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Krasznahorkai zählt ___ den prominentesten Gästen.",
-         "loesung": [
-          "zu"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen mit Genitiv",
-       "anweisung": "Wähle die passende Präposition.",
-       "items": [
-        {
-         "text": "___ der Messetage finden viele Lesungen statt.",
-         "optionen": [
-          "Während",
-          "Wegen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ des Jubiläums gibt es einen neuen Preis.",
-         "optionen": [
-          "Anlässlich",
-          "Trotz"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ des großen Andrangs sollte man früh kommen.",
-         "optionen": [
-          "Wegen",
-          "Trotz"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "während, anlässlich, wegen + Genitiv."
-      },
-      {
-       "typ": "fehler",
-       "titel": "gegenüber",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Der",
-          "Minister",
-          "ist",
-          "freundlich",
-          "gegenüber",
-          "uns."
-         ],
-         "fehler": 4,
-         "korrektur": "Der Minister ist uns gegenüber freundlich.",
-         "erkl": "Bei Pronomen steht gegenüber nach dem Pronomen."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wem …, der …",
-       "anweisung": "Ergänze wer, wen oder wem.",
-       "items": [
-        {
-         "text": "___ Literatur am Herzen liegt, der besucht die Buch Wien.",
-         "loesung": [
-          "Wem"
-         ]
-        },
-        {
-         "text": "___ Bücher liebt, der findet dort viel.",
-         "loesung": [
-          "Wer"
-         ]
-        },
-        {
-         "text": "___ das Lesen schwerfällt, dem helfen vielleicht Hörbücher.",
-         "loesung": [
-          "Wem"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (14.11.): Wem …, der … (Wem seine Mutter am Herzen liegt, der passt auf sie auf.) – das Fragewort richtet sich nach dem Verb im ersten Teil."
-      }
-     ]
-    },
-    {
-     "kategorie": "Gesellschaft",
-     "titel": "Freedom und Feathers: Ein skurriles Ritual im Weißen Haus",
-     "text": "Zwei Tage vor Thanksgiving hat US-Präsident Donald Trump am Dienstag im Weißen Haus die Truthähne Freedom und Feathers „begnadigt“. Die Namen hatte die Öffentlichkeit zuvor in einer Online-Abstimmung bestimmt; aufgezogen wurden die Tiere in West Virginia. Nur einer der beiden Vögel erhält die Ehre, bei der Zeremonie persönlich aufzutreten – für Heiterkeit sorgte Trumps Frage, wo denn Feathers sei. Laut Mitarbeitern ruhte sich das Tier im Gebäude aus.\n\nDie Begnadigung ist eine bewusst humorvolle Geste: Während am Donnerstag Millionen Truthähne auf amerikanischen Tellern landen, verbringen diese beiden ihren Lebensabend an der Texas A&M University, die sie in ihrer Abteilung für Geflügelwissenschaft betreut.\n\nLaut Weißem Haus war es bereits die 79. Begnadigung dieser Art. Zu einer jährlichen Tradition wurde der Brauch allerdings erst 1989 unter Präsident George H. W. Bush. Seither gehört er fest zum Kalender des Weißen Hauses in der Woche vor dem Feiertag. Für Außenstehende wirkt das Ritual skurril, für viele Amerikaner gehört es einfach zur Thanksgiving-Woche.",
-     "vokabeln": [
-      {
-       "de": "skurril",
-       "im_text": "skurril",
-       "erkl": "seltsam und ein bisschen komisch"
-      },
-      {
-       "de": "die Öffentlichkeit",
-       "im_text": "Öffentlichkeit",
-       "erkl": "alle Menschen, die Bevölkerung"
-      },
-      {
-       "de": "aufziehen",
-       "im_text": "aufgezogen",
-       "erkl": "ein junges Tier groß werden lassen"
-      },
-      {
-       "de": "die Heiterkeit",
-       "im_text": "Heiterkeit",
-       "erkl": "fröhliche Stimmung, Lachen"
-      },
-      {
-       "de": "die Geste",
-       "im_text": "Geste",
-       "erkl": "eine Handlung mit symbolischer Bedeutung"
-      },
-      {
-       "de": "der Lebensabend",
-       "im_text": "Lebensabend",
-       "erkl": "die letzte Zeit im Leben"
-      },
-      {
-       "de": "der Brauch",
-       "im_text": "Brauch",
-       "erkl": "eine Tradition, eine feste Gewohnheit einer Gruppe"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer bestimmte die Namen der Truthähne?",
-       "optionen": [
-        "Trump",
-        "die Öffentlichkeit",
-        "die Universität"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Beide Vögel traten bei der Zeremonie persönlich auf.",
-       "richtig": false,
-       "erkl": "Nur einer der beiden erhält diese Ehre."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Jährlich findet die Begnadigung erst seit 1989 statt.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum gab es bei der Zeremonie Heiterkeit?",
-       "loesung": "Weil Trump fragte, wo Feathers sei – das Tier ruhte sich im Gebäude aus."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo wurden die Tiere aufgezogen?",
-         "in West Virginia"
-        ],
-        [
-         "Wo verbringen sie ihren Lebensabend?",
-         "an der Texas A&M University"
-        ],
-        [
-         "Die wievielte Begnadigung war es?",
-         "die 79."
-        ],
-        [
-         "Unter welchem Präsidenten wurde sie jährlich?",
-         "George H. W. Bush"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welche Rolle spielen symbolische Rituale in der Politik?",
-      "Gibt es in deinem Herkunftsland vergleichbare Bräuche rund um Feiertage?",
-      "Wie stehst du zum Fleischkonsum an Feiertagen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präpositionen",
-       "anweisung": "Ergänze die Präposition.",
-       "items": [
-        {
-         "text": "Trumps Frage sorgte ___ Heiterkeit.",
-         "loesung": [
-          "für"
-         ]
-        },
-        {
-         "text": "Die Universität kümmert sich ___ die Vögel.",
-         "loesung": [
-          "um"
-         ]
-        },
-        {
-         "text": "Viele Familien freuen sich ___ das Fest.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Der Brauch gehört ___ dem Kalender des Weißen Hauses.",
-         "loesung": [
-          "zu"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen mit Genitiv",
-       "anweisung": "Wähle die passende Präposition.",
-       "items": [
-        {
-         "text": "___ der Zeremonie ruhte sich Feathers im Gebäude aus.",
-         "optionen": [
-          "Während",
-          "Trotz"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ des Feiertags reisen Millionen Menschen.",
-         "optionen": [
-          "Wegen",
-          "Trotz"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ aller Kritik hält man an dem Brauch fest.",
-         "optionen": [
-          "Wegen",
-          "Trotz"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "während, wegen, trotz + Genitiv."
-      },
-      {
-       "typ": "fehler",
-       "titel": "gegenüber",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Die",
-          "Studenten",
-          "sind",
-          "fürsorglich",
-          "gegenüber",
-          "ihnen."
-         ],
-         "fehler": 4,
-         "korrektur": "Die Studenten sind ihnen gegenüber fürsorglich.",
-         "erkl": "Wiederholung (14.11.): gegenüber steht nach dem Pronomen: Ich bin ihr gegenüber freundlich."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wem …, der …",
-       "anweisung": "Ergänze wer, wen oder wem.",
-       "items": [
-        {
-         "text": "___ Tiere am Herzen liegen, der freut sich über die Begnadigung.",
-         "loesung": [
-          "Wem"
-         ]
-        },
-        {
-         "text": "___ Traditionen mag, der feiert gern Thanksgiving.",
-         "loesung": [
-          "Wer"
-         ]
-        },
-        {
-         "text": "___ Truthahn schmeckt, der isst ihn am Donnerstag.",
-         "loesung": [
-          "Wem"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (14.11.): Wem …, der … (Wem seine Mutter am Herzen liegt, der passt auf sie auf.) – das Fragewort richtet sich nach dem Verb im ersten Teil."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-24",
-   "nachrichten": [
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Kehrtwende bei Nvidia: Jensen Huang ist zurück",
-     "text": "Nur gut zwei Wochen nach seinem Rücktritt ist Jensen Huang an die Spitze von Nvidia zurückgekehrt. Der Chipkonzern, dessen Prozessoren als Herzstück des weltweiten KI-Booms gelten, setzte seinen Gründer am Montag wieder als Vorstandschef ein. Huang hatte seine Ämter nach Berichten über sein Privatleben niedergelegt.\n\nDie Kehrtwende kommt überraschend. Noch am 17. November hatte Verwaltungsratschef Harvey Jones betont, man beabsichtige nicht, Huang zurückzuholen. Gleichzeitig hatte sich US-Präsident Donald Trump öffentlich für ein Comeback starkgemacht. In seiner Erklärung räumte der Verwaltungsrat ein, auch Einschätzungen aus der US-Regierung berücksichtigt zu haben; Trump selbst reklamierte einen Teil des Erfolgs für sich. Eine Unterschriftenaktion unter dem Motto „Stand with Jensen“ hatte zuvor Unterstützer aus der Belegschaft, aus Investorenkreisen und aus dem Silicon Valley gesammelt.\n\nWährend Beschäftigte ihren alten Chef mit Applaus empfingen und die Aktie deutlich zulegte, bleiben Fragen offen. Zudem hat der Konzern einen neuen Ausschuss für nationale Sicherheit und Handelsregeln eingerichtet. Nvidia lässt untersuchen, ob Huang Ziel eines ausländischen Geheimdienstes war, und im Kongress stehen Befragungen an.",
-     "vokabeln": [
-      {
-       "de": "an die Spitze zurückkehren",
-       "im_text": "Spitze",
-       "erkl": "wieder die Leitung übernehmen"
-      },
-      {
-       "de": "ein Amt niederlegen",
-       "im_text": "niedergelegt",
-       "erkl": "eine offizielle Position aufgeben"
-      },
-      {
-       "de": "die Kehrtwende",
-       "im_text": "Kehrtwende",
-       "erkl": "eine vollständige Änderung der Richtung oder Meinung"
-      },
-      {
-       "de": "sich für etwas starkmachen",
-       "im_text": "starkgemacht",
-       "erkl": "sich engagiert für etwas einsetzen"
-      },
-      {
-       "de": "einräumen",
-       "im_text": "räumte",
-       "erkl": "etwas zugeben"
-      },
-      {
-       "de": "zulegen",
-       "im_text": "zulegte",
-       "erkl": "an Wert gewinnen, steigen"
-      },
-      {
-       "de": "der Ausschuss",
-       "im_text": "Ausschuss",
-       "erkl": "eine kleine Gruppe, die sich um ein bestimmtes Thema kümmert"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer hatte sich noch am 17. November gegen eine Rückkehr ausgesprochen?",
-       "optionen": [
-        "die Belegschaft",
-        "Verwaltungsratschef Harvey Jones",
-        "Donald Trump"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Verwaltungsrat bestreitet jeden Einfluss der US-Regierung.",
-       "richtig": false,
-       "erkl": "Er räumte ein, Einschätzungen aus der US-Regierung berücksichtigt zu haben."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Nvidia hat einen Ausschuss für nationale Sicherheit eingerichtet.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie lange war Huang weg?",
-         "gut zwei Wochen"
-        ],
-        [
-         "Wie hieß die Unterschriftenaktion?",
-         "„Stand with Jensen“"
-        ],
-        [
-         "Wie entwickelte sich die Aktie?",
-         "Sie legte deutlich zu."
-        ],
-        [
-         "Wann setzte Nvidia Huang wieder ein?",
-         "am Montag"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Welche Fragen bleiben nach der Rückkehr offen?",
-       "loesung": "Ob Huang Ziel eines ausländischen Geheimdienstes war und was die Befragungen im Kongress ergeben."
-      }
-     ],
-     "diskussion": [
-      "Sollte das Privatleben einer Führungskraft Folgen für ihre berufliche Position haben?",
-      "Wie bewertest du es, wenn eine Regierung auf Personalentscheidungen eines privaten Unternehmens Einfluss nimmt?",
-      "Kann ein Unternehmen zu sehr von einer einzigen Person abhängen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präpositionen",
-       "anweisung": "Ergänze die Präposition.",
-       "regel": "Wiederholung (14.11.): Auskunft geben über + Akkusativ.",
-       "items": [
-        {
-         "text": "Trump hat sich ___ Huangs Rückkehr starkgemacht.",
-         "loesung": [
-          "für"
-         ]
-        },
-        {
-         "text": "Die Beschäftigten freuen sich ___ die Rückkehr ihres Chefs.",
-         "loesung": [
-          "über"
-         ]
-        },
-        {
-         "text": "Nvidia hängt stark ___ seinem Gründer ab.",
-         "loesung": [
-          "von"
-         ]
-        },
-        {
-         "text": "Huang soll dem Kongress Auskunft ___ seine Kontakte geben.",
-         "loesung": [
-          "über"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen mit Genitiv",
-       "anweisung": "Wähle die passende Präposition.",
-       "items": [
-        {
-         "text": "___ des Skandals trat Huang zurück.",
-         "optionen": [
-          "Wegen",
-          "Trotz",
-          "Statt"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ der laufenden Untersuchungen stieg die Aktie.",
-         "optionen": [
-          "Wegen",
-          "Trotz",
-          "Innerhalb"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ zweier Wochen kehrte er zurück.",
-         "optionen": [
-          "Trotz",
-          "Wegen",
-          "Innerhalb"
-         ],
-         "richtig": 2
-        }
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "gegenüber",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Der",
-          "Verwaltungsrat",
-          "war",
-          "gegenüber",
-          "ihm",
-          "zunächst",
-          "skeptisch."
-         ],
-         "fehler": 3,
-         "korrektur": "Der Verwaltungsrat war ihm gegenüber zunächst skeptisch.",
-         "erkl": "Bei Pronomen steht gegenüber immer nach dem Pronomen (ihm gegenüber)."
-        },
-        {
-         "woerter": [
-          "Trump",
-          "zeigte",
-          "sich",
-          "gegenüber",
-          "ihm",
-          "sehr",
-          "wohlwollend."
-         ],
-         "fehler": 3,
-         "korrektur": "Trump zeigte sich ihm gegenüber sehr wohlwollend.",
-         "erkl": "Bei Pronomen steht gegenüber immer nach dem Pronomen (ihm gegenüber)."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wem …, der …",
-       "anweisung": "Ergänze das fehlende Wort.",
-       "regel": "Wiederholung (14.11.): Wem … am Herzen liegt, der …",
-       "items": [
-        {
-         "text": "___ die Firma am Herzen liegt, der will einen stabilen Chef.",
-         "loesung": [
-          "Wem"
-         ]
-        },
-        {
-         "text": "Wem Huang am Herzen liegt, ___ hat die Petition unterschrieben.",
-         "loesung": [
-          "der"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Ariane 6: Technischer Zwischenfall stoppt Countdown",
-     "text": "Der zehnte Flug der europäischen Ariane 6 muss warten. Es wäre bereits der vierte Start für Amazon Leo in diesem Jahr. Eigentlich hätte die Rakete am Montag vom Weltraumbahnhof Kourou in Französisch-Guayana abheben sollen, an Bord 36 Satelliten für Amazons Internetkonstellation Amazon Leo. Während des Countdowns kam es jedoch zu einem technischen Zwischenfall an den Bodenanlagen, woraufhin Arianespace den Ablauf noch vor dem Wegfahren des mobilen Montageturms stoppte. Rakete und Satelliten befinden sich nach Angaben des Unternehmens in einem stabilen und sicheren Zustand. Als neuer Termin ist Dienstag vorgesehen; rund zwei Stunden nach dem Abheben sollen alle Satelliten ausgesetzt sein.\n\nFür Amazon steht viel auf dem Spiel. Der Konzern will mit Tausenden Satelliten in einer niedrigen Umlaufbahn eine Alternative zu Starlink aufbauen. Erst am 15. November waren beim Fehlschlag einer Vulcan-Rakete 40 Satelliten des Konzerns verloren gegangen. Für Europa wiederum ist jeder erfolgreiche Start wichtig, weil er einen eigenen Zugang zum All sichert.",
-     "vokabeln": [
-      {
-       "de": "abheben",
-       "im_text": "abheben",
-       "erkl": "vom Boden in die Luft starten"
-      },
-      {
-       "de": "der Zwischenfall",
-       "im_text": "Zwischenfall",
-       "erkl": "ein unerwartetes, meist kleines Problem"
-      },
-      {
-       "de": "der Montageturm",
-       "im_text": "Montageturms",
-       "erkl": "ein Gerüst, in dem die Rakete vor dem Start vorbereitet wird"
-      },
-      {
-       "de": "vorgesehen sein",
-       "im_text": "vorgesehen",
-       "erkl": "geplant sein"
-      },
-      {
-       "de": "die Umlaufbahn",
-       "im_text": "Umlaufbahn",
-       "erkl": "der Weg, auf dem ein Satellit um die Erde kreist"
-      },
-      {
-       "de": "auf dem Spiel stehen",
-       "im_text": "Spiel",
-       "erkl": "in Gefahr sein, verloren zu gehen"
-      },
-      {
-       "de": "der Fehlschlag",
-       "im_text": "Fehlschlag",
-       "erkl": "ein Misserfolg"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann wurde der Countdown gestoppt?",
-       "optionen": [
-        "kurz nach dem Abheben",
-        "noch vor dem Wegfahren des Montageturms",
-        "während des Fluges"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Bei dem Zwischenfall wurden Satelliten beschädigt.",
-       "richtig": false,
-       "erkl": "Rakete und Satelliten sind in einem stabilen und sicheren Zustand."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Amazon hat Mitte November bereits 40 Satelliten verloren.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist der Start für Amazon besonders wichtig?",
-       "loesung": "Der Konzern will ein Satellitennetz als Alternative zu Starlink aufbauen und hat am 15. November bei einem Fehlschlag 40 Satelliten verloren."
-      }
-     ],
-     "diskussion": [
-      "Wie wichtig ist ein eigener europäischer Zugang zum All?",
-      "Sollte der erdnahe Weltraum stärker reguliert werden, wenn private Konzerne Tausende Satelliten starten?",
-      "Welche Vor- und Nachteile hat Internet aus dem All für ländliche Regionen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen mit Genitiv",
-       "anweisung": "Wähle die passende Präposition.",
-       "items": [
-        {
-         "text": "___ eines technischen Zwischenfalls wurde der Start verschoben.",
-         "optionen": [
-          "Aufgrund",
-          "Trotz",
-          "Anstatt"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ des Rückschlags hält Amazon an seinen Plänen fest.",
-         "optionen": [
-          "Wegen",
-          "Trotz",
-          "Mithilfe"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ zweier Stunden sollen alle Satelliten ausgesetzt sein.",
-         "optionen": [
-          "Statt",
-          "Wegen",
-          "Innerhalb"
-         ],
-         "richtig": 2
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präpositionen",
-       "anweisung": "Ergänze die Präposition.",
-       "items": [
-        {
-         "text": "Amazon setzt ___ ein eigenes Satellitennetz.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Europa verfügt ___ einen eigenen Zugang zum All.",
-         "loesung": [
-          "über"
-         ]
-        },
-        {
-         "text": "Arianespace hat ___ den Zwischenfall informiert.",
-         "loesung": [
-          "über"
-         ]
-        },
-        {
-         "text": "Während des Countdowns kam es ___ einem Zwischenfall.",
-         "loesung": [
-          "zu"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Nominalisierung",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "starten",
-         "der Start"
-        ],
-        [
-         "verlieren",
-         "der Verlust"
-        ],
-        [
-         "fehlschlagen",
-         "der Fehlschlag"
-        ],
-        [
-         "verschieben",
-         "die Verschiebung"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Politik",
-     "titel": "Belgien: Koalition ringt um Milliarden",
-     "text": "Belgien steuert auf eine politische Zerreißprobe zu. Die Fünf-Parteien-Koalition von Premierminister Bart De Wever kann sich seit Wochen nicht auf einen Haushalt für 2027 einigen. Streitpunkt sind Einsparungen von rund zehn Milliarden Euro bis 2029, mit denen das Defizit von mehr als fünf Prozent gesenkt werden soll. Vor allem die flämischen Sozialdemokraten von Vooruit bestehen darauf, dass Spitzenverdiener einen größeren Beitrag leisten.\n\nAm Montag endete eine zweistündige Sitzung der Vizepremiers erneut ohne Ergebnis, weil ein Koalitionspartner den vorgeschlagenen Haushaltsrahmen ablehnte. Anschließend wurde De Wever – bereits zum vierten Mal im November – im Königspalast empfangen. König Philippe bedauerte den Mangel an Fortschritten und appellierte an alle Parteien, das Gemeinwohl über Parteiinteressen zu stellen.\n\nBrisant ist die Vorgeschichte: Anfang November hatte De Wever seinen Rücktritt angeboten, den der König jedoch nicht annahm. Nun hat sich der Premier selbst eine Frist bis zum 31. Dezember gesetzt. Kommt bis dahin keine Einigung zustande, wäre die Regierung nach Angaben seines Büros faktisch handlungsunfähig – Neuwahlen wären dann wahrscheinlich.",
-     "vokabeln": [
-      {
-       "de": "auf etwas zusteuern",
-       "im_text": "steuert",
-       "erkl": "sich in Richtung einer Situation bewegen"
-      },
-      {
-       "de": "die Zerreißprobe",
-       "im_text": "Zerreißprobe",
-       "erkl": "eine Situation, die eine Gruppe fast zerbrechen lässt"
-      },
-      {
-       "de": "der Streitpunkt",
-       "im_text": "Streitpunkt",
-       "erkl": "das Thema, über das man sich nicht einig ist"
-      },
-      {
-       "de": "einen Beitrag leisten",
-       "im_text": "Beitrag",
-       "erkl": "etwas zu einer gemeinsamen Sache geben"
-      },
-      {
-       "de": "appellieren an",
-       "im_text": "appellierte",
-       "erkl": "jemanden dringend auffordern"
-      },
-      {
-       "de": "das Gemeinwohl",
-       "im_text": "Gemeinwohl",
-       "erkl": "das, was für alle Menschen einer Gesellschaft gut ist"
-      },
-      {
-       "de": "handlungsunfähig",
-       "im_text": "handlungsunfähig",
-       "erkl": "nicht mehr in der Lage, zu handeln oder zu entscheiden"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was fordert Vooruit?",
-       "optionen": [
-        "weniger Steuern für alle",
-        "einen größeren Beitrag von Spitzenverdienern",
-        "sofortige Neuwahlen"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der König hat De Wevers Rücktritt angenommen.",
-       "richtig": false,
-       "erkl": "Er nahm ihn nicht an."
-      },
-      {
-       "typ": "rf",
-       "aussage": "De Wever hat sich selbst eine Frist gesetzt.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie viele Parteien bilden die Koalition?",
-         "fünf"
-        ],
-        [
-         "Wie hoch ist das Defizit?",
-         "mehr als fünf Prozent"
-        ],
-        [
-         "Wie oft war De Wever im November beim König?",
-         "viermal"
-        ],
-        [
-         "Wie lange dauerte die Sitzung am Montag?",
-         "zwei Stunden"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Was droht, wenn bis zum 31. Dezember keine Einigung zustande kommt?",
-       "loesung": "Die Regierung wäre faktisch handlungsunfähig, Neuwahlen wären wahrscheinlich."
-      }
-     ],
-     "diskussion": [
-      "Ist es gerecht, Spitzenverdiener bei Sparpaketen stärker zu belasten?",
-      "Welche Vor- und Nachteile haben Koalitionen aus vielen Parteien?",
-      "Sollte ein Staatsoberhaupt in politischen Krisen aktiv eingreifen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präpositionen",
-       "anweisung": "Ergänze die Präposition oder das Pronominaladverb.",
-       "items": [
-        {
-         "text": "Die Koalition kann sich nicht ___ einen Haushalt einigen.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Vooruit besteht ___, dass Spitzenverdiener mehr beitragen.",
-         "loesung": [
-          "darauf"
-         ]
-        },
-        {
-         "text": "Der König appellierte ___ alle Parteien.",
-         "loesung": [
-          "an"
-         ]
-        },
-        {
-         "text": "Der Streit dreht sich ___ zehn Milliarden Euro.",
-         "loesung": [
-          "um"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen mit Genitiv",
-       "anweisung": "Wähle die passende Präposition.",
-       "items": [
-        {
-         "text": "___ langer Gespräche gab es keinen Fortschritt.",
-         "optionen": [
-          "Trotz",
-          "Wegen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ des Haushaltsstreits drohen Neuwahlen.",
-         "optionen": [
-          "Trotz",
-          "Infolge"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ des Novembers traf De Wever den König viermal.",
-         "optionen": [
-          "Innerhalb",
-          "Statt"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Parteien sollen das Gemeinwohl ___ ihrer Parteiinteressen in den Mittelpunkt stellen.",
-         "optionen": [
-          "wegen",
-          "anstelle"
-         ],
-         "richtig": 1
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wem …, der …",
-       "anweisung": "Ergänze das fehlende Wort.",
-       "regel": "Wiederholung (14.11.): Wem …, der …",
-       "items": [
-        {
-         "text": "Wem das Gemeinwohl am Herzen liegt, ___ sucht einen Kompromiss.",
-         "loesung": [
-          "der"
-         ]
-        },
-        {
-         "text": "___ die Steuern zu hoch sind, der wählt vielleicht eine andere Partei.",
-         "loesung": [
-          "Wem"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "gegenüber",
-       "anweisung": "Ergänze gegenüber an der richtigen Stelle.",
-       "regel": "Wiederholung (14.11.): Bei Pronomen steht gegenüber immer nach dem Pronomen (ihm gegenüber).",
-       "items": [
-        {
-         "text": "Der König ist allen Parteien ___ neutral.",
-         "loesung": [
-          "gegenüber"
-         ]
-        },
-        {
-         "text": "Vooruit ist den Sparplänen ___ kritisch.",
-         "loesung": [
-          "gegenüber"
-         ]
-        },
-        {
-         "text": "De Wever zeigte sich ihm ___ respektvoll.",
-         "loesung": [
-          "gegenüber"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Gesundheit",
-     "titel": "Weltgrößte Studie: KI in der Brustkrebs-Früherkennung",
-     "text": "Großbritannien startet die bislang größte Studie weltweit, die den Einsatz künstlicher Intelligenz in der Brustkrebs-Früherkennung untersucht. Das Projekt mit dem Namen EDITH wird von der Regierung mit zehn Millionen Pfund gefördert und soll klären, ob KI-Werkzeuge die Untersuchungen im staatlichen Screening-Programm verbessern können.\n\nTeilnehmen sollen rund 660.000 Frauen im Alter von 50 bis 71 Jahren. Wer nicht einbezogen werden möchte, kann widersprechen. Ein zentraler Punkt für die Akzeptanz: Jedes Mammogramm wird auch künftig von mindestens einer Radiologin oder einem Radiologen begutachtet. Die KI soll also nicht allein die Diagnose stellen, sondern das Fachpersonal unterstützen.\n\nHintergrund: In vielen Gesundheitssystemen ist die Auswertung von Röntgenbildern aufwendig, und Fachkräfte sind knapp. Die Hoffnung ist, dass Tumoren früher entdeckt und Wartezeiten verkürzt werden können. Gleichzeitig stellen sich Fragen zum Datenschutz und zur Verantwortung, falls ein Algorithmus einen Befund übersieht. Gerade solche Fragen soll die groß angelegte Studie auf eine solide Grundlage stellen. Am Ende soll sich zeigen, ob sich der Einsatz von KI flächendeckend lohnt.",
-     "vokabeln": [
-      {
-       "de": "fördern",
-       "im_text": "gefördert",
-       "erkl": "mit Geld unterstützen"
-      },
-      {
-       "de": "das Screening",
-       "im_text": "Screening",
-       "erkl": "eine Reihenuntersuchung vieler gesunder Menschen, um Krankheiten früh zu finden"
-      },
-      {
-       "de": "widersprechen",
-       "im_text": "widersprechen",
-       "erkl": "offiziell sagen, dass man nicht einverstanden ist"
-      },
-      {
-       "de": "begutachten",
-       "im_text": "begutachtet",
-       "erkl": "genau prüfen und bewerten"
-      },
-      {
-       "de": "die Akzeptanz",
-       "im_text": "Akzeptanz",
-       "erkl": "die Bereitschaft, etwas anzunehmen"
-      },
-      {
-       "de": "der Befund",
-       "im_text": "Befund",
-       "erkl": "das Ergebnis einer medizinischen Untersuchung"
-      },
-      {
-       "de": "übersehen",
-       "im_text": "übersieht",
-       "erkl": "etwas nicht bemerken"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer fördert die Studie?",
-       "optionen": [
-        "eine Krankenkasse",
-        "die britische Regierung",
-        "ein Technologiekonzern"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Künftig entscheidet allein die KI über die Diagnose.",
-       "richtig": false,
-       "erkl": "Jedes Mammogramm wird weiterhin von mindestens einer Fachperson begutachtet."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Frauen können einer Teilnahme widersprechen.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie heißt das Projekt?",
-         "EDITH"
-        ],
-        [
-         "Wie viele Frauen sollen teilnehmen?",
-         "rund 660.000"
-        ],
-        [
-         "Welche Altersgruppe ist betroffen?",
-         "50 bis 71 Jahre"
-        ],
-        [
-         "Wie hoch ist die Förderung?",
-         "zehn Millionen Pfund"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Welche Hoffnungen verbinden sich mit dem KI-Einsatz?",
-       "loesung": "Tumoren sollen früher entdeckt und Wartezeiten verkürzt werden; das Fachpersonal soll entlastet werden."
-      }
-     ],
-     "diskussion": [
-      "Wer sollte haften, wenn eine KI einen Befund übersieht?",
-      "Würdest du zustimmen, dass deine Gesundheitsdaten von einer KI ausgewertet werden?",
-      "Kann KI den Fachkräftemangel im Gesundheitswesen wirklich lindern?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präpositionen",
-       "anweisung": "Ergänze die Präposition.",
-       "regel": "Wiederholung (14.11.): Auskunft geben über + Akkusativ.",
-       "items": [
-        {
-         "text": "Die Studie soll ___ der Frage beitragen, wie nützlich KI ist.",
-         "loesung": [
-          "zu"
-         ]
-        },
-        {
-         "text": "Viele verweisen ___ den Datenschutz.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Man erhofft sich viel ___ der neuen Technik.",
-         "loesung": [
-          "von"
-         ]
-        },
-        {
-         "text": "Die Ärztin hat der Patientin Auskunft ___ den Befund gegeben.",
-         "loesung": [
-          "über"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen mit Genitiv",
-       "anweisung": "Wähle die passende Präposition.",
-       "items": [
-        {
-         "text": "___ des Fachkräftemangels setzt man auf KI.",
-         "optionen": [
-          "Angesichts",
-          "Trotz"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ aller Technik bleibt der Mensch verantwortlich.",
-         "optionen": [
-          "Wegen",
-          "Trotz"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ der Studie werden rund 660.000 Frauen einbezogen.",
-         "optionen": [
-          "Im Rahmen",
-          "Anstatt"
-         ],
-         "richtig": 0
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung",
-       "anweisung": "Ergänze das Wort.",
-       "regel": "Wiederholung (14.11.): die Fürsorge → fürsorglich, suggerieren, Wem …, der …",
-       "items": [
-        {
-         "text": "Gute Ärztinnen sind ihren Patientinnen gegenüber sehr ___. (Adjektiv zu „die Fürsorge“)",
-         "loesung": [
-          "fürsorglich"
-         ]
-        },
-        {
-         "text": "Die Therapeutin hat ihr ___, öfter zur Vorsorge zu gehen. (vorschlagen, Fremdwort, Partizip)",
-         "loesung": [
-          "suggeriert"
-         ]
-        },
-        {
-         "text": "Wem die eigene Gesundheit am Herzen liegt, ___ geht regelmäßig zur Vorsorge.",
-         "loesung": [
-          "der"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Politik",
-     "titel": "Haushaltswoche im Bundestag: Stromsteuer sinkt – vorerst",
-     "text": "Im Bundestag hat die entscheidende Woche für den Bundeshaushalt 2027 begonnen. Bis Freitag beraten die Abgeordneten über die einzelnen Etats der Ministerien; am 27. November soll der Haushalt endgültig beschlossen werden. Damit legt das Parlament fest, wie viel Geld die Regierung von Bundeskanzler Friedrich Merz im kommenden Jahr wofür ausgeben darf.\n\nKurz vor Beginn der Haushaltswoche hatte sich die Koalition aus Union und SPD nach langem Ringen auf eine Senkung der Stromsteuer geeinigt. Sie soll für alle Verbraucherinnen und Verbraucher auf das europäische Mindestmaß sinken – zunächst allerdings befristet bis Ende 2027. Ob die Entlastung danach fortgesetzt wird, hängt davon ab, ob sich im Haushalt 2028 eine dauerhafte Gegenfinanzierung findet. Die Senkung kostet den Staat jährlich rund 5,4 Milliarden Euro und muss nun noch nachträglich in den Etat eingearbeitet werden.\n\nFür die Haushaltswoche bedeutet das zusätzlichen Druck. Traditionell nutzt die Opposition die Debatte über den Etat des Kanzleramts zu einer Generalabrechnung mit der Regierungspolitik.",
-     "vokabeln": [
-      {
-       "de": "der Etat",
-       "im_text": "Etats",
-       "erkl": "der Haushalt, das Budget"
-      },
-      {
-       "de": "beschließen",
-       "im_text": "beschlossen",
-       "erkl": "offiziell entscheiden"
-      },
-      {
-       "de": "das Ringen",
-       "im_text": "Ringen",
-       "erkl": "ein langer, schwieriger Streit um eine Lösung"
-      },
-      {
-       "de": "das Mindestmaß",
-       "im_text": "Mindestmaß",
-       "erkl": "das Niedrigste, was erlaubt ist"
-      },
-      {
-       "de": "befristet",
-       "im_text": "befristet",
-       "erkl": "nur für eine bestimmte Zeit gültig"
-      },
-      {
-       "de": "die Gegenfinanzierung",
-       "im_text": "Gegenfinanzierung",
-       "erkl": "Geld, das an anderer Stelle gespart oder eingenommen wird, um eine Ausgabe zu bezahlen"
-      },
-      {
-       "de": "die Generalabrechnung",
-       "im_text": "Generalabrechnung",
-       "erkl": "eine umfassende, scharfe Kritik"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann soll der Haushalt beschlossen werden?",
-       "optionen": [
-        "am 24. November",
-        "am 27. November",
-        "am 31. Dezember"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Stromsteuer wird dauerhaft gesenkt.",
-       "richtig": false,
-       "erkl": "Die Senkung ist zunächst bis Ende 2027 befristet."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Senkung kostet jährlich rund 5,4 Milliarden Euro.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wovon hängt ab, ob die Senkung nach 2027 fortgesetzt wird?",
-       "loesung": "Davon, ob sich im Haushalt 2028 eine dauerhafte Gegenfinanzierung findet."
-      }
-     ],
-     "diskussion": [
-      "Würdest du eine niedrigere Stromsteuer oder lieber andere Entlastungen bevorzugen?",
-      "Welche Ausgaben sollten im Bundeshaushalt Vorrang haben – Bildung, Gesundheit oder Verteidigung?",
-      "Wie wirken sich Energiepreise auf Mieterinnen und Mieter in Städten wie Gießen aus?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präpositionen",
-       "anweisung": "Ergänze die Präposition.",
-       "items": [
-        {
-         "text": "Die Abgeordneten beraten ___ die Etats.",
-         "loesung": [
-          "über"
-         ]
-        },
-        {
-         "text": "Ob es weitergeht, hängt ___ der Gegenfinanzierung ab.",
-         "loesung": [
-          "von"
-         ]
-        },
-        {
-         "text": "Die Koalition hat sich ___ eine Senkung geeinigt.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Die Opposition rechnet ___ der Regierung ab.",
-         "loesung": [
-          "mit"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen mit Genitiv",
-       "anweisung": "Wähle die passende Präposition.",
-       "items": [
-        {
-         "text": "___ der Haushaltswoche wird viel debattiert.",
-         "optionen": [
-          "Während",
-          "Trotz"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ des langen Ringens gab es am Ende eine Einigung.",
-         "optionen": [
-          "Wegen",
-          "Trotz"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ einer dauerhaften Lösung gibt es nur eine befristete Senkung.",
-         "optionen": [
-          "Statt",
-          "Während"
-         ],
-         "richtig": 0
-        }
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "gegenüber",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Die",
-          "Opposition",
-          "ist",
-          "kritisch",
-          "gegenüber",
-          "ihr."
-         ],
-         "fehler": 4,
-         "korrektur": "Die Opposition ist ihr gegenüber kritisch.",
-         "erkl": "Bei Pronomen steht gegenüber nach dem Pronomen."
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-23",
-   "nachrichten": [
-    {
-     "kategorie": "Sport",
-     "titel": "Alcaraz entthront Zverev im Saisonfinale",
-     "text": "Der Spanier Carlos Alcaraz hat am Sonntag zum ersten Mal die ATP Finals gewonnen. Bei diesem Turnier in Turin treten am Ende der Saison nur die acht besten Tennisspieler des Jahres gegeneinander an.\n\nIm Finale traf Alcaraz auf den Deutschen Alexander Zverev, die aktuelle Nummer eins der Weltrangliste. Zverev hatte im gesamten Turnier noch keinen einzigen Satz abgegeben und ging daher als Favorit ins Endspiel. Doch Alcaraz dominierte den ersten Satz und gewann ihn deutlich mit 6:2. Im zweiten Durchgang fand Zverev besser ins Spiel, sodass die Entscheidung im Tiebreak fiel. Dort lag Alcaraz bereits zurück und musste drei Satzbälle abwehren, bevor er sich mit 7:6 durchsetzte.\n\nMit dem Titel schreibt Alcaraz Geschichte: Er ist erst der dritte Spanier, der das Saisonfinale gewinnen konnte. Außerdem gehört er nun zu einem sehr kleinen Kreis von Spielern, die sowohl alle vier Grand-Slam-Turniere als auch dieses Turnier gewonnen haben. Für Zverev bleibt trotz der Niederlage die Genugtuung einer herausragenden Saison.",
-     "vokabeln": [
-      {
-       "de": "einen Satz abgeben",
-       "im_text": "abgegeben",
-       "erkl": "einen Satz verlieren"
-      },
-      {
-       "de": "dominieren",
-       "im_text": "dominierte",
-       "erkl": "klar stärker sein und das Spiel bestimmen"
-      },
-      {
-       "de": "der Durchgang",
-       "im_text": "Durchgang",
-       "erkl": "hier: ein Satz bzw. Abschnitt eines Spiels"
-      },
-      {
-       "de": "sich durchsetzen",
-       "im_text": "durchsetzte",
-       "erkl": "am Ende trotz Widerstand gewinnen"
-      },
-      {
-       "de": "Geschichte schreiben",
-       "im_text": "Geschichte",
-       "erkl": "etwas Besonderes schaffen, an das man sich lange erinnert"
-      },
-      {
-       "de": "die Genugtuung",
-       "im_text": "Genugtuung",
-       "erkl": "ein Gefühl der Zufriedenheit, weil man etwas erreicht hat"
-      },
-      {
-       "de": "herausragend",
-       "im_text": "herausragenden",
-       "erkl": "viel besser als normal"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Welche Aussage über Zverev stimmt?",
-       "optionen": [
-        "Er hatte vor dem Finale keinen Satz verloren.",
-        "Er war die Nummer drei der Welt.",
-        "Er hatte das Turnier noch nie gespielt."
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im Tiebreak lag Alcaraz zwischenzeitlich hinten.",
-       "richtig": true,
-       "erkl": "Er musste drei Satzbälle abwehren."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Alcaraz ist der erste Spanier, der das Turnier gewonnen hat.",
-       "richtig": false,
-       "erkl": "Er ist der dritte Spanier."
-      },
-      {
-       "typ": "offen",
-       "frage": "Inwiefern schreibt Alcaraz mit diesem Sieg Geschichte?",
-       "loesung": "Er ist erst der dritte spanische Sieger und gehört zu den wenigen Spielern, die alle vier Grand-Slam-Turniere und das Saisonfinale gewonnen haben."
-      }
-     ],
-     "diskussion": [
-      "Welche Rolle spielt mentale Stärke im Spitzensport – und lässt sie sich trainieren?",
-      "Spitzensportler verdienen oft Millionen. Ist das gerechtfertigt?",
-      "Welche Sportarten sind in deinem Herkunftsland besonders beliebt, und warum?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präpositionen",
-       "anweisung": "Ergänze die Präposition.",
-       "items": [
-        {
-         "text": "Im Finale traf Alcaraz ___ Zverev.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Viele hatten ___ einem Sieg von Zverev gerechnet.",
-         "loesung": [
-          "mit"
-         ]
-        },
-        {
-         "text": "Alcaraz freut sich ___ seinen ersten Titel.",
-         "loesung": [
-          "über"
-         ]
-        },
-        {
-         "text": "Zverev konzentriert sich jetzt ___ die nächste Saison.",
-         "loesung": [
-          "auf"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen mit Genitiv",
-       "anweisung": "Wähle die passende Präposition.",
-       "regel": "trotz, wegen, während, dank, statt + Genitiv.",
-       "items": [
-        {
-         "text": "___ der Niederlage bleibt Zverev die Nummer eins.",
-         "optionen": [
-          "Trotz",
-          "Wegen",
-          "Statt"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ des Finales war die Halle voll.",
-         "optionen": [
-          "Statt",
-          "Während",
-          "Trotz"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ seiner mentalen Stärke gewann Alcaraz den Tiebreak.",
-         "optionen": [
-          "Statt",
-          "Trotz",
-          "Dank"
-         ],
-         "richtig": 2
-        }
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "gegenüber",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "regel": "Wiederholung (14.11.): Mit Pronomen steht gegenüber immer danach: Ich bin freundlich meiner Mutter gegenüber / ihr gegenüber.",
-       "items": [
-        {
-         "woerter": [
-          "Zverev",
-          "blieb",
-          "fair",
-          "gegenüber",
-          "ihm."
-         ],
-         "fehler": 3,
-         "korrektur": "Zverev blieb ihm gegenüber fair.",
-         "erkl": "Pronomen + gegenüber (nachgestellt)."
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Bildung",
-     "titel": "KI-Angst bei Hochschulprüfung: Südkoreas Bildungsminister tritt zurück",
-     "text": "In Südkorea hat Bildungsminister Choi Kyo-jin am Sonntag seinen Rücktritt erklärt. Auslöser war das Durcheinander rund um den Suneung, den landesweiten Aufnahmetest für die Hochschulen, von dem für viele junge Menschen ihre gesamte Zukunft abzuhängen scheint.\n\nWenige Tage vor der Prüfung hatte der Bestplatzierte einer staatlichen Prüfung für Steuerberater gestanden, sich mithilfe einer Miniaturkamera und eines Smartphones ein nahezu perfektes Ergebnis erschlichen zu haben. Daraufhin wuchs die Sorge, dass auch beim Suneung mit künstlicher Intelligenz betrogen werden könnte. Das Ministerium reagierte in letzter Minute mit drastischen Maßnahmen: In den Prüfungsräumen waren nur noch Bleistifte zugelassen, und Knöpfe an der Kleidung mussten mit Aufklebern abgedeckt werden, um versteckte Kameras zu verhindern. Trotzdem stellten die Behörden 111 Verstöße mit elektronischen Geräten fest.\n\nDie kurzfristigen Änderungen lösten heftige Kritik aus. Choi übernahm die Verantwortung, und Präsident Lee Jae-myung nahm den Rücktritt an. Der Fall zeigt, wie sehr KI inzwischen auch das Prüfungswesen herausfordert.",
-     "vokabeln": [
-      {
-       "de": "der Auslöser",
-       "im_text": "Auslöser",
-       "erkl": "das, was etwas beginnen lässt"
-      },
-      {
-       "de": "sich etwas erschleichen",
-       "im_text": "erschlichen",
-       "erkl": "etwas auf unehrliche Weise bekommen"
-      },
-      {
-       "de": "drastisch",
-       "im_text": "drastischen",
-       "erkl": "sehr stark, sehr streng"
-      },
-      {
-       "de": "zugelassen",
-       "im_text": "zugelassen",
-       "erkl": "offiziell erlaubt"
-      },
-      {
-       "de": "der Verstoß (gegen + Akk.)",
-       "im_text": "Verstöße",
-       "erkl": "eine Handlung gegen eine Regel"
-      },
-      {
-       "de": "Kritik auslösen",
-       "im_text": "lösten",
-       "erkl": "dazu führen, dass viele etwas kritisieren"
-      },
-      {
-       "de": "herausfordern",
-       "im_text": "herausfordert",
-       "erkl": "vor eine schwierige neue Aufgabe stellen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer hatte vor dem Suneung einen Betrug gestanden?",
-       "optionen": [
-        "ein Lehrer",
-        "der Bestplatzierte einer Steuerberater-Prüfung",
-        "ein Minister"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Durch die strengen Regeln gab es keinen einzigen Verstoß.",
-       "richtig": false,
-       "erkl": "Die Behörden stellten 111 Verstöße mit elektronischen Geräten fest."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Präsident hat den Rücktritt angenommen.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wozu sollten die Aufkleber auf den Knöpfen dienen?",
-       "loesung": "Sie sollten versteckte Kameras verhindern."
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum hat die Prüfung in Südkorea eine so große Bedeutung?",
-       "loesung": "Weil für viele junge Menschen ihre ganze Zukunft davon abzuhängen scheint (Zugang zur Hochschule)."
-      }
-     ],
-     "diskussion": [
-      "Sollten Prüfungen wegen KI grundsätzlich anders gestaltet werden – z. B. mehr mündlich?",
-      "Wie groß ist der Leistungsdruck im Bildungssystem deines Herkunftslandes im Vergleich zu Deutschland?",
-      "Ist ein Rücktritt eine angemessene Reaktion auf organisatorische Fehler?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wer, wem, wen … der",
-       "anweisung": "Ergänze wer, wem oder wen.",
-       "regel": "Wiederholung (14.11.): Wem Fürsorge am Herzen liegt, der … – das Fragewort richtet sich nach dem Verb im ersten Teil.",
-       "items": [
-        {
-         "text": "___ Fairness am Herzen liegt, der hält sich an die Regeln.",
-         "loesung": [
-          "Wem"
-         ]
-        },
-        {
-         "text": "___ betrügt, der muss mit Konsequenzen rechnen.",
-         "loesung": [
-          "Wer"
-         ]
-        },
-        {
-         "text": "___ das Thema interessiert, der sollte weiterlesen.",
-         "loesung": [
-          "Wen"
-         ]
-        },
-        {
-         "text": "___ die Zukunft seiner Kinder wichtig ist, der unterstützt sie.",
-         "loesung": [
-          "Wem"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen mit Genitiv",
-       "anweisung": "Wähle die passende Präposition.",
-       "items": [
-        {
-         "text": "___ der strengen Regeln gab es 111 Verstöße.",
-         "optionen": [
-          "Trotz",
-          "Wegen",
-          "Dank"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ der Prüfung waren nur Bleistifte erlaubt.",
-         "optionen": [
-          "Statt",
-          "Während",
-          "Trotz"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Der Minister trat ___ des Chaos zurück.",
-         "optionen": [
-          "wegen",
-          "trotz",
-          "statt"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ eines Kugelschreibers durfte man nur einen Bleistift benutzen.",
-         "optionen": [
-          "Wegen",
-          "Während",
-          "Statt"
-         ],
-         "richtig": 2
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung",
-       "anweisung": "Ergänze das passende Wort.",
-       "regel": "Wiederholung (14.11.): Auskunft geben über, jemanden zu etwas anstiften, suggerieren.",
-       "items": [
-        {
-         "text": "Der Mann hat den Behörden ___ über seinen Betrug gegeben.",
-         "loesung": [
-          "Auskunft"
-         ]
-        },
-        {
-         "text": "Niemand sollte andere ___ Betrug anstiften.",
-         "loesung": [
-          "zum",
-          "zu"
-         ]
-        },
-        {
-         "text": "Die Medien haben ___, dass KI überall Betrug möglich macht. (= indirekt nahegelegt)",
-         "loesung": [
-          "suggeriert"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Technik & Gesellschaft",
-     "titel": "OpenAI schlägt gemeinsame Grenzen für KI-Entwicklung vor",
-     "text": "Jakub Pachocki, der leitende Wissenschaftler von OpenAI, hat am Wochenende einen ungewöhnlichen Vorschlag gemacht: Die Entwickler künstlicher Intelligenz sollen sich auf gemeinsame Grenzen für besonders leistungsstarke Modelle einigen. Unterstützt wird er dabei von Firmenchef Sam Altman.\n\nDie Idee dahinter: Bestimmte Fähigkeitsschwellen sollen erst dann überschritten werden, wenn ausreichende Werkzeuge zur Überwachung und Absicherung der Systeme vorhanden sind. Als Maßstab schlägt Pachocki unter anderem die sogenannte Perplexität vor. Sie misst, wie gut ein Modell das nächste Wort eines Textes vorhersagen kann – je niedriger der Wert, desto leistungsfähiger das Modell. Welche weiteren Messgrößen hinzukommen sollen, ist allerdings noch offen. Zugleich hat OpenAI zum ersten Mal eigene interne Werte dieser Art veröffentlicht.\n\nOb der Vorstoß Wirkung zeigt, hängt vor allem von der Konkurrenz ab. Bislang hat sich kein anderes Unternehmen öffentlich verpflichtet, die Grenzen zu akzeptieren oder eigene Zahlen offenzulegen. Vorerst bleibt es also der Vorschlag eines einzelnen Unternehmens – ob weitere folgen, wird sich zeigen.",
-     "vokabeln": [
-      {
-       "de": "sich einigen auf (+ Akk.)",
-       "im_text": "einigen",
-       "erkl": "gemeinsam eine Lösung finden, der alle zustimmen"
-      },
-      {
-       "de": "die Schwelle",
-       "im_text": "Fähigkeitsschwellen",
-       "erkl": "eine Grenze, ab der etwas Neues beginnt"
-      },
-      {
-       "de": "überschreiten",
-       "im_text": "überschritten",
-       "erkl": "über eine Grenze hinausgehen"
-      },
-      {
-       "de": "der Maßstab",
-       "im_text": "Maßstab",
-       "erkl": "etwas, womit man vergleicht und misst"
-      },
-      {
-       "de": "vorhersagen",
-       "im_text": "vorhersagen",
-       "erkl": "sagen, was als Nächstes passiert"
-      },
-      {
-       "de": "der Vorstoß",
-       "im_text": "Vorstoß",
-       "erkl": "ein mutiger neuer Vorschlag"
-      },
-      {
-       "de": "offenlegen",
-       "im_text": "offenzulegen",
-       "erkl": "öffentlich zeigen, transparent machen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was misst die Perplexität?",
-       "optionen": [
-        "wie schnell ein Computer rechnet",
-        "wie gut ein Modell das nächste Wort vorhersagt",
-        "wie viel Strom eine KI braucht"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Je höher die Perplexität, desto leistungsfähiger das Modell.",
-       "richtig": false,
-       "erkl": "Je niedriger der Wert, desto leistungsfähiger."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Andere Unternehmen haben dem Vorschlag bereits zugestimmt.",
-       "richtig": false,
-       "erkl": "Bislang hat sich kein anderes Unternehmen verpflichtet."
-      },
-      {
-       "typ": "offen",
-       "frage": "Unter welcher Bedingung sollen Fähigkeitsschwellen überschritten werden dürfen?",
-       "loesung": "Erst wenn ausreichende Werkzeuge zur Überwachung und Absicherung vorhanden sind."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wovon hängt der Erfolg des Vorschlags ab?",
-       "loesung": "Von der Konkurrenz – ob andere Unternehmen mitmachen."
-      }
-     ],
-     "diskussion": [
-      "Kann sich eine Branche selbst regulieren, oder braucht es Gesetze?",
-      "Welche Chancen und Risiken siehst du in KI für Bildung und Gesundheitswesen?",
-      "Würdest du einer KI bei wichtigen Entscheidungen vertrauen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präpositionen",
-       "anweisung": "Ergänze die Präposition.",
-       "items": [
-        {
-         "text": "Die Firmen sollen sich ___ gemeinsame Grenzen einigen.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Der Erfolg hängt ___ der Konkurrenz ab.",
-         "loesung": [
-          "von"
-         ]
-        },
-        {
-         "text": "Kein Unternehmen hat sich ___ verpflichtet, Zahlen offenzulegen.",
-         "loesung": [
-          "dazu"
-         ]
-        },
-        {
-         "text": "Viele Fachleute warnen ___ den Risiken von KI.",
-         "loesung": [
-          "vor"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen mit Genitiv",
-       "anweisung": "Wähle die passende Präposition.",
-       "regel": "angesichts, innerhalb, mithilfe, hinsichtlich + Genitiv.",
-       "items": [
-        {
-         "text": "___ der schnellen Entwicklung fordern viele klare Regeln.",
-         "optionen": [
-          "Angesichts",
-          "Innerhalb",
-          "Statt"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ eines Jahres hat sich KI stark verändert.",
-         "optionen": [
-          "Mithilfe",
-          "Innerhalb",
-          "Angesichts"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ der Perplexität will man den Fortschritt messen.",
-         "optionen": [
-          "Mithilfe",
-          "Trotz",
-          "Statt"
-         ],
-         "richtig": 0
-        }
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "gegenüber",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "regel": "Wiederholung (14.11.): gegenüber steht nach dem Pronomen.",
-       "items": [
-        {
-         "woerter": [
-          "Viele",
-          "Menschen",
-          "sind",
-          "skeptisch",
-          "gegenüber",
-          "ihnen."
-         ],
-         "fehler": 4,
-         "korrektur": "Viele Menschen sind ihnen gegenüber skeptisch.",
-         "erkl": "Pronomen + gegenüber."
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Wohnen",
-     "titel": "Studie: Mieten im Schnitt kaum teurer – Eigentum schon",
-     "text": "Sind Mieten in Deutschland immer teurer geworden? Eine neue Untersuchung des ifo Instituts und des Hamburgischen WeltWirtschaftsInstituts kommt zu einem überraschenden Ergebnis: Gemessen an den Nettolöhnen ist das Wohnen zur Miete im Bundesdurchschnitt seit 2004 nicht teurer geworden. Ganz anders beim Wohneigentum – Häuser und Wohnungen zu kaufen, ist auch im Verhältnis zu den Einkommen deutlich teurer geworden.\n\nZu einem ähnlichen Befund kommt eine Studie des Eigentümerverbands Haus & Grund: Die Mietbelastung in bestehenden Verträgen sei zwischen 2016 und 2025 weitgehend stabil geblieben. Allerdings gebe es rund 50 Kreise mit großen Problemen, und wer umzieht, muss meist deutlich mehr bezahlen.\n\nDer bundesweite Durchschnitt verdeckt also große regionale Unterschiede. Wer gerade in einer Großstadt eine Wohnung sucht, dürfte die Lage deutlich angespannter erleben, als die Statistik vermuten lässt. Andere Analysen zeigen zudem, dass die Mieten in neuen Angeboten zuletzt weiter gestiegen sind – im dritten Quartal um durchschnittlich 3,7 Prozent im Vergleich zum Vorjahr.",
-     "vokabeln": [
-      {
-       "de": "gemessen an (+ Dat.)",
-       "im_text": "Gemessen",
-       "erkl": "im Vergleich zu, wenn man es mit … vergleicht"
-      },
-      {
-       "de": "das Wohneigentum",
-       "im_text": "Wohneigentum",
-       "erkl": "eine Wohnung oder ein Haus, das einem selbst gehört"
-      },
-      {
-       "de": "der Befund",
-       "im_text": "Befund",
-       "erkl": "das Ergebnis einer Untersuchung"
-      },
-      {
-       "de": "die Mietbelastung",
-       "im_text": "Mietbelastung",
-       "erkl": "wie viel Prozent des Einkommens man für Miete bezahlt"
-      },
-      {
-       "de": "der Kreis",
-       "im_text": "Kreise",
-       "erkl": "hier: eine Verwaltungsregion in Deutschland"
-      },
-      {
-       "de": "verdecken",
-       "im_text": "verdeckt",
-       "erkl": "so überdecken, dass man etwas nicht mehr sieht"
-      },
-      {
-       "de": "das Quartal",
-       "im_text": "Quartal",
-       "erkl": "ein Vierteljahr, drei Monate"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was ist laut ifo und HWWI seit 2004 deutlich teurer geworden?",
-       "optionen": [
-        "das Wohnen zur Miete",
-        "der Kauf von Wohneigentum",
-        "die Nebenkosten"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Haus & Grund ist ein Verband der Eigentümer.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Laut Haus & Grund gibt es nirgendwo Probleme mit der Mietbelastung.",
-       "richtig": false,
-       "erkl": "In rund 50 Kreisen gibt es große Probleme."
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum erleben Wohnungssuchende in Großstädten die Lage anders als die Statistik?",
-       "loesung": "Weil der Durchschnitt große Unterschiede verdeckt und neue Mieten – besonders nach einem Umzug – deutlich höher sind."
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist es wichtig zu wissen, wer eine Studie in Auftrag gibt oder veröffentlicht?",
-       "loesung": "Weil Verbände (z. B. der Eigentümer) eigene Interessen haben können; man sollte Ergebnisse kritisch einordnen."
-      }
-     ],
-     "diskussion": [
-      "Wie erlebst du den Wohnungsmarkt in Gießen?",
-      "Sollte der Staat Mieten stärker begrenzen oder lieber mehr bauen?",
-      "Ist es in deinem Herkunftsland üblicher zu mieten oder zu kaufen? Warum?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präpositionen",
-       "anweisung": "Ergänze die Präposition.",
-       "items": [
-        {
-         "text": "Die Studie kommt ___ einem überraschenden Ergebnis.",
-         "loesung": [
-          "zu"
-         ]
-        },
-        {
-         "text": "Viele Mieter beschweren sich ___ hohe Nebenkosten.",
-         "loesung": [
-          "über"
-         ]
-        },
-        {
-         "text": "Ich suche schon lange ___ einer günstigen Wohnung.",
-         "loesung": [
-          "nach"
-         ]
-        },
-        {
-         "text": "Die Höhe der Miete hängt stark ___ der Stadt ab.",
-         "loesung": [
-          "von"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen mit Genitiv",
-       "anweisung": "Wähle die passende Präposition.",
-       "items": [
-        {
-         "text": "___ der Großstädte sind Wohnungen oft günstiger.",
-         "optionen": [
-          "Außerhalb",
-          "Wegen",
-          "Dank"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ der hohen Nachfrage steigen die Mieten.",
-         "optionen": [
-          "Trotz",
-          "Aufgrund",
-          "Statt"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ stabiler Löhne fällt vielen die Wohnungssuche schwer.",
-         "optionen": [
-          "Trotz",
-          "Wegen",
-          "Mithilfe"
-         ],
-         "richtig": 0
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "gegenüber und Wiederholung",
-       "anweisung": "Ergänze das passende Wort.",
-       "regel": "Mit Nomen geht beides (gegenüber dem Vorjahr / dem Vorjahr gegenüber), mit Pronomen nur nachgestellt: mir gegenüber. Wiederholung (14.11.): verwandt, fürsorglich.",
-       "items": [
-        {
-         "text": "Der Vermieter war sehr fair mir ___.",
-         "loesung": [
-          "gegenüber"
-         ]
-        },
-        {
-         "text": "Mein Mitbewohner ist mit mir ___. (= aus derselben Familie)",
-         "loesung": [
-          "verwandt"
-         ]
-        },
-        {
-         "text": "Unsere Vermieterin kümmert sich sehr um uns, sie ist sehr ___.",
-         "loesung": [
-          "fürsorglich"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Gesundheit",
-     "titel": "Anti-Aging-Kapseln: NAD+ hält nicht, was es verspricht",
-     "text": "NAD+ ist ein Molekül, das in jeder Körperzelle vorkommt und eine zentrale Rolle im Energiestoffwechsel spielt. Da sein Spiegel mit zunehmendem Alter sinkt, vermarkten zahlreiche Hersteller entsprechende Nahrungsergänzungsmittel als Wundermittel gegen das Altern – oft zu stolzen Preisen.\n\nMehrere Studien aus diesem Jahr dämpfen nun die Erwartungen. Zwar lassen die Präparate die NAD+-Werte im Blut nachweislich ansteigen, ein messbarer Nutzen für die Gesundheit ließ sich jedoch nicht belegen. Besonders aufschlussreich ist eine große Studie mit Parkinson-Patienten: Auch dort zeigte sich keine klinische Verbesserung.\n\nFachleute warnen daher davor, solche Mittel auf eigene Faust einzunehmen, und plädieren dafür, sie ausschließlich im Rahmen kontrollierter Studien zu erproben. Der Fall wirft zugleich eine grundsätzliche Frage auf: Inwiefern darf mit Gesundheitsversprechen geworben werden, für die es keine wissenschaftliche Grundlage gibt? Verbraucherschützer fordern schon lange strengere Regeln für den Markt der Nahrungsergänzungsmittel, der in vielen Ländern kaum kontrolliert wird. Für Verbraucher bedeutet das vorerst: Der teure Kauf lohnt sich nach heutigem Wissensstand nicht.",
-     "vokabeln": [
-      {
-       "de": "der Stoffwechsel",
-       "im_text": "Energiestoffwechsel",
-       "erkl": "alle chemischen Vorgänge im Körper, z. B. Nahrung in Energie umwandeln"
-      },
-      {
-       "de": "vermarkten",
-       "im_text": "vermarkten",
-       "erkl": "ein Produkt mit Werbung verkaufen"
-      },
-      {
-       "de": "Erwartungen dämpfen",
-       "im_text": "dämpfen",
-       "erkl": "zeigen, dass man weniger hoffen sollte"
-      },
-      {
-       "de": "aufschlussreich",
-       "im_text": "aufschlussreich",
-       "erkl": "so, dass man daraus viel lernt"
-      },
-      {
-       "de": "plädieren für",
-       "im_text": "plädieren",
-       "erkl": "sich mit Argumenten für etwas aussprechen"
-      },
-      {
-       "de": "erproben",
-       "im_text": "erproben",
-       "erkl": "gründlich testen"
-      },
-      {
-       "de": "werben mit",
-       "im_text": "geworben",
-       "erkl": "etwas in der Werbung als Vorteil nennen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was zeigen die Studien?",
-       "optionen": [
-        "NAD+-Kapseln verlängern das Leben deutlich.",
-        "Die Werte im Blut steigen, aber ein Gesundheitsnutzen ist nicht belegt.",
-        "NAD+ ist gefährlich und wurde verboten."
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "In der Parkinson-Studie zeigte sich eine klinische Verbesserung.",
-       "richtig": false,
-       "erkl": "Es zeigte sich keine klinische Verbesserung."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Verbraucherschützer fordern strengere Regeln für Nahrungsergänzungsmittel.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum setzen Hersteller gerade auf NAD+ als Anti-Aging-Mittel?",
-       "loesung": "Weil der NAD+-Spiegel mit zunehmendem Alter sinkt."
-      },
-      {
-       "typ": "offen",
-       "frage": "Welche grundsätzliche Frage wirft der Fall auf?",
-       "loesung": "Ob man mit Gesundheitsversprechen ohne wissenschaftliche Grundlage werben darf."
-      }
-     ],
-     "diskussion": [
-      "Sollte der Staat den Markt für Nahrungsergänzungsmittel stärker regulieren, oder ist das Eigenverantwortung?",
-      "Warum vertrauen viele Menschen Gesundheitsversprechen mehr als Studien?",
-      "Wie sollte ein Gesundheitssystem mit dem Wunsch nach „Anti-Aging“ umgehen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präpositionen",
-       "anweisung": "Ergänze die Präposition.",
-       "items": [
-        {
-         "text": "Fachleute warnen ___ der Einnahme auf eigene Faust.",
-         "loesung": [
-          "vor"
-         ]
-        },
-        {
-         "text": "Sie plädieren ___ kontrollierte Studien.",
-         "loesung": [
-          "für"
-         ]
-        },
-        {
-         "text": "Hersteller werben ___ großen Versprechen.",
-         "loesung": [
-          "mit"
-         ]
-        },
-        {
-         "text": "Man sollte sich nicht ___ Wundermittel verlassen.",
-         "loesung": [
-          "auf"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Genitiv-Artikel",
-       "anweisung": "Ergänze den Artikel im Genitiv.",
-       "regel": "trotz, aufgrund, innerhalb, mithilfe + Genitiv: des (m/n), der (f/Pl.).",
-       "items": [
-        {
-         "text": "Trotz ___ hohen Preises kaufen viele die Kapseln.",
-         "loesung": [
-          "des"
-         ]
-        },
-        {
-         "text": "Aufgrund ___ fehlenden Nutzens raten Fachleute ab.",
-         "loesung": [
-          "des"
-         ]
-        },
-        {
-         "text": "Innerhalb ___ letzten Jahres erschienen mehrere Studien.",
-         "loesung": [
-          "des"
-         ]
-        },
-        {
-         "text": "Mithilfe ___ Blutwerte misst man den NAD+-Spiegel.",
-         "loesung": [
-          "der"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung",
-       "anweisung": "Ergänze das passende Wort.",
-       "regel": "Wiederholung (14.11.): Auskunft geben über; Wem … am Herzen liegt, der …",
-       "items": [
-        {
-         "text": "Mein Arzt hat mir ___ über meine Blutwerte gegeben.",
-         "loesung": [
-          "Auskunft"
-         ]
-        },
-        {
-         "text": "Wem seine Gesundheit am Herzen liegt, ___ sollte nicht auf Wundermittel vertrauen.",
-         "loesung": [
-          "der"
-         ]
-        },
-        {
-         "text": "Eine ___ Ärztin nimmt sich viel Zeit für ihre Patienten.",
-         "loesung": [
-          "fürsorgliche"
-         ],
-         "hinweis": "fürsorg…"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-22",
-   "nachrichten": [
-    {
-     "kategorie": "Bildung",
-     "titel": "OECD-Bericht: Der Lehrkräftemangel wird zum Dauerproblem",
-     "text": "Die OECD hat ihren jährlichen Bildungsbericht „Bildung auf einen Blick 2026“ vorgelegt und rückt ein Problem in den Mittelpunkt, das fast alle Mitgliedsländer betrifft: den Mangel an qualifizierten Lehrkräften.\n\nFür Österreich liefert der Bericht eine bemerkenswerte Zahl. Im Schuljahr 2024/25 fiel etwa jede neunte voll ausgebildete Lehrkraft länger als zwei Monate aus. Solche langen Ausfälle lassen sich kaum auffangen: Kolleginnen und Kollegen müssen zusätzliche Stunden übernehmen, oder der Unterricht fällt ersatzlos aus.\n\nIn Deutschland gehören die Lehrergehälter weiterhin zu den höchsten der OECD. Inflationsbereinigt sind sie in der Sekundarstufe I zwischen 2015 und 2025 jedoch um rund ein Prozent gesunken. Gute Bezahlung allein scheint also nicht auszureichen, um genügend Menschen für den Beruf zu gewinnen. Viele Fachleute verweisen deshalb auch auf die Arbeitsbedingungen und das Ansehen des Berufs.",
-     "vokabeln": [
-      {
-       "de": "vorlegen",
-       "im_text": "vorgelegt",
-       "erkl": "offiziell präsentieren"
-      },
-      {
-       "de": "der Mangel an (+ Dat.)",
-       "im_text": "Mangel",
-       "erkl": "es gibt zu wenig von etwas"
-      },
-      {
-       "de": "auffangen",
-       "im_text": "auffangen",
-       "erkl": "ein Problem ausgleichen, damit es nicht so schlimm wird"
-      },
-      {
-       "de": "ersatzlos",
-       "im_text": "ersatzlos",
-       "erkl": "ohne dass etwas anderes stattfindet"
-      },
-      {
-       "de": "inflationsbereinigt",
-       "im_text": "Inflationsbereinigt",
-       "erkl": "wenn man die gestiegenen Preise herausrechnet"
-      },
-      {
-       "de": "das Ansehen",
-       "im_text": "Ansehen",
-       "erkl": "der Ruf; wie sehr eine Gruppe respektiert wird"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Welches Problem steht im Mittelpunkt des Berichts?",
-       "optionen": [
-        "der Mangel an qualifizierten Lehrkräften",
-        "zu große Klassen",
-        "zu viele Ferientage"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Lehrergehälter in Deutschland sind real deutlich gestiegen.",
-       "richtig": false,
-       "erkl": "Sie sind inflationsbereinigt um rund ein Prozent gesunken."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Lange Ausfälle lassen sich leicht ausgleichen.",
-       "richtig": false,
-       "erkl": "Sie lassen sich kaum auffangen."
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum reicht gute Bezahlung offenbar nicht aus?",
-       "loesung": "Trotz hoher Gehälter fehlen Lehrkräfte; auch Arbeitsbedingungen und das Ansehen des Berufs spielen eine Rolle."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Nominalisierung",
-       "anweisung": "Ergänze das passende Nomen.",
-       "items": [
-        {
-         "text": "Lehrkräfte fallen aus. → der ___ von Lehrkräften",
-         "loesung": [
-          "Ausfall"
-         ]
-        },
-        {
-         "text": "Man bildet Lehrkräfte aus. → die ___ von Lehrkräften",
-         "loesung": [
-          "Ausbildung"
-         ]
-        },
-        {
-         "text": "Man bezahlt gut. → eine gute ___",
-         "loesung": [
-          "Bezahlung"
-         ]
-        },
-        {
-         "text": "Man legt einen Bericht vor. → die ___ eines Berichts",
-         "loesung": [
-          "Vorlage"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Verben mit Präposition",
-       "anweisung": "Wähle die richtige Präposition.",
-       "items": [
-        {
-         "text": "Viele Fachleute verweisen ___ die Arbeitsbedingungen.",
-         "optionen": [
-          "auf",
-          "an",
-          "für"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Schülerinnen und Schüler leiden ___ dem Mangel.",
-         "optionen": [
-          "unter",
-          "an",
-          "über"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der Bericht weist ___ ein Problem hin.",
-         "optionen": [
-          "auf",
-          "zu",
-          "an"
-         ],
-         "richtig": 0
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "gegenüber",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Die Schule zeigt viel Fürsorge ___.",
-         "optionen": [
-          "ihren Schülern gegenüber",
-          "gegenüber ihre Schüler",
-          "ihre Schüler gegenüber"
-         ],
-         "richtig": 0,
-         "erkl": "Bei Personen steht gegenüber meistens nach dem Nomen, mit Dativ."
-        }
-       ],
-       "regel": "Wiederholung (14.11.): gegenüber + Dativ, bei Personen meistens nachgestellt."
-      }
-     ],
-     "diskussion": [
-      "Woran liegt es deiner Meinung nach, dass weniger Menschen Lehrer werden wollen?",
-      "Sollten Lehrkräfte mehr verdienen – oder sind andere Faktoren wichtiger?",
-      "Wie war die Situation in deinem Land, als du zur Schule gegangen bist?"
-     ]
-    },
-    {
-     "kategorie": "Medizin",
-     "titel": "Rekord: Spenderleber sieben Wochen außerhalb des Körpers am Leben",
-     "text": "Einem Team in Sydney ist nach eigenen Angaben ein bemerkenswerter Rekord gelungen: Die Forscherinnen und Forscher um den Chirurgen Carlo Pulitano haben eine menschliche Spenderleber sieben Wochen lang außerhalb des Körpers am Leben gehalten. Der bisherige Rekord, aufgestellt in der Schweiz, lag bei rund zwei Wochen.\n\nMöglich machte das ein automatisiertes Perfusionssystem: Pumpen und Sensoren versorgen das Organ ununterbrochen mit Sauerstoff und Nährstoffen und passen die Bedingungen laufend an. Pulitano führt den Erfolg vor allem auf diese Automatisierung zurück.\n\nSollte sich das Verfahren bewähren, könnte es die Transplantationsmedizin verändern. Organe ließen sich länger lagern und vielleicht sogar reparieren, bevor sie eingesetzt werden. Allerdings sind die Ergebnisse bislang nicht in einer Fachzeitschrift erschienen. Fachleute halten den Rekord zwar für glaubwürdig, betonen aber, dass noch unklar ist, wie gesund die Leber am Ende tatsächlich war.",
-     "vokabeln": [
-      {
-       "de": "gelingen",
-       "im_text": "gelungen",
-       "erkl": "erfolgreich sein (es gelingt mir)"
-      },
-      {
-       "de": "einen Rekord aufstellen",
-       "im_text": "aufgestellt",
-       "erkl": "einen neuen Rekord schaffen"
-      },
-      {
-       "de": "versorgen mit (+ Dat.)",
-       "im_text": "versorgen",
-       "erkl": "jemandem geben, was er braucht"
-      },
-      {
-       "de": "zurückführen auf (+ Akk.)",
-       "im_text": "führt",
-       "erkl": "als Grund für etwas sehen"
-      },
-      {
-       "de": "sich bewähren",
-       "im_text": "bewähren",
-       "erkl": "zeigen, dass etwas gut funktioniert"
-      },
-      {
-       "de": "glaubwürdig",
-       "im_text": "glaubwürdig",
-       "erkl": "so, dass man es glauben kann"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie lange blieb die Leber außerhalb des Körpers am Leben?",
-       "optionen": [
-        "sieben Wochen",
-        "zwei Wochen",
-        "sieben Tage"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Ergebnisse sind bereits in einer Fachzeitschrift erschienen.",
-       "richtig": false,
-       "erkl": "Sie sind bislang nicht erschienen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Pulitano sieht die Automatisierung als wichtigsten Grund für den Erfolg.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Welche Vorteile könnte das Verfahren für Transplantationen haben?",
-       "loesung": "Organe ließen sich länger lagern und vielleicht reparieren, bevor sie eingesetzt werden."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präposition",
-       "anweisung": "Ergänze die Präposition.",
-       "items": [
-        {
-         "text": "Pulitano führt den Erfolg ___ die Automatisierung zurück.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Die Maschine versorgt das Organ ___ Sauerstoff.",
-         "loesung": [
-          "mit"
-         ]
-        },
-        {
-         "text": "Manche zweifeln noch ___ dem Ergebnis.",
-         "loesung": [
-          "an"
-         ]
-        },
-        {
-         "text": "Der Erfolg hängt ___ vielen Faktoren ab.",
-         "loesung": [
-          "von"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Genitiv-Präpositionen",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Die Leber lebte außerhalb ___ Körpers.",
-         "optionen": [
-          "des",
-          "dem",
-          "den"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Während ___ Experiments wurde alles gemessen.",
-         "optionen": [
-          "des",
-          "dem",
-          "das"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Trotz ___ Erfolgs bleiben Fragen offen.",
-         "optionen": [
-          "des",
-          "dem",
-          "den"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (23.10.): außerhalb, während, trotz + Genitiv."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Konjunktiv II",
-       "anweisung": "Ergänze die Form im Konjunktiv II.",
-       "items": [
-        {
-         "text": "Organe ___ sich länger lagern. (lassen)",
-         "loesung": [
-          "ließen"
-         ]
-        },
-        {
-         "text": "Das ___ die Medizin verändern. (können)",
-         "loesung": [
-          "könnte"
-         ]
-        },
-        {
-         "text": "Ohne Ergebnisse ___ man nichts Genaues. (wissen)",
-         "loesung": [
-          "wüsste"
-         ]
-        }
-       ]
-      }
-     ],
-     "diskussion": [
-      "Würdest du deine Organe spenden? Wie ist die Organspende in deinem Land geregelt?",
-      "Sollten Forschende über Ergebnisse sprechen, bevor diese begutachtet sind?",
-      "Wo siehst du Grenzen der modernen Medizin?"
-     ]
-    },
-    {
-     "kategorie": "Gesundheit",
-     "titel": "Kurkuma gegen Kniearthrose: Studie dämpft Hoffnungen",
-     "text": "Kurkuma gilt vielen als natürliches Wundermittel: gegen Entzündungen, gegen Schmerzen, gegen fast alles. Besonders Menschen mit Kniearthrose, also mit Verschleiß des Kniegelenks, greifen häufig zu Kurkuma-Kapseln. Eine neue Übersichtsarbeit der Cochrane-Organisation dämpft diese Hoffnungen nun deutlich.\n\nDie Autorinnen und Autoren haben neun Studien mit insgesamt 1.245 Patientinnen und Patienten ausgewertet. Ihr Fazit: Im Vergleich zu einem Placebo bringen die Kapseln kaum einen klinisch bedeutsamen Vorteil. Die Schmerzen ließen sich also nicht spürbar stärker lindern als mit einer Tablette ohne Wirkstoff.\n\nDas bedeutet nicht, dass Kurkuma schädlich wäre. Als Gewürz hat es in der Küche seinen festen Platz. Wer aber auf eine wirksame Behandlung seiner Knieschmerzen hofft, sollte sich eher ärztlich beraten lassen, statt viel Geld für Nahrungsergänzungsmittel auszugeben. Die Studie zeigt einmal mehr, wie wichtig es ist, populäre Gesundheitsversprechen wissenschaftlich zu überprüfen.",
-     "vokabeln": [
-      {
-       "de": "das Wundermittel",
-       "im_text": "Wundermittel",
-       "erkl": "etwas, das angeblich gegen alles hilft"
-      },
-      {
-       "de": "der Verschleiß",
-       "im_text": "Verschleiß",
-       "erkl": "etwas nutzt sich mit der Zeit ab"
-      },
-      {
-       "de": "dämpfen",
-       "im_text": "dämpft",
-       "erkl": "schwächer machen, reduzieren"
-      },
-      {
-       "de": "das Fazit",
-       "im_text": "Fazit",
-       "erkl": "das Ergebnis, die Schlussfolgerung"
-      },
-      {
-       "de": "lindern",
-       "im_text": "lindern",
-       "erkl": "Schmerzen weniger stark machen"
-      },
-      {
-       "de": "das Nahrungsergänzungsmittel",
-       "im_text": "Nahrungsergänzungsmittel",
-       "erkl": "Vitamine, Kapseln usw. zusätzlich zum Essen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Studien wurden ausgewertet?",
-       "optionen": [
-        "neun",
-        "1.245",
-        "neunzehn"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Studie zeigt, dass Kurkuma schädlich ist.",
-       "richtig": false,
-       "erkl": "Das bedeutet nicht, dass Kurkuma schädlich wäre."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Kapseln wirken kaum besser als ein Placebo.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was empfiehlt der Text Menschen mit Knieschmerzen?",
-       "loesung": "Sich ärztlich beraten zu lassen, statt viel Geld für Nahrungsergänzungsmittel auszugeben."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Konnektoren",
-       "anweisung": "Wähle das passende Wort.",
-       "items": [
-        {
-         "text": "___ Kurkuma kaum hilft, kaufen es viele Menschen.",
-         "optionen": [
-          "Obwohl",
-          "Weil",
-          "Damit"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Man sollte sich beraten lassen, ___ viel Geld auszugeben.",
-         "optionen": [
-          "statt",
-          "um",
-          "damit"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Studie ist wichtig, ___ sie ein populäres Versprechen überprüft.",
-         "optionen": [
-          "weil",
-          "obwohl",
-          "statt"
-         ],
-         "richtig": 0
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wem …, der …",
-       "anweisung": "Wähle das richtige Pronomen.",
-       "items": [
-        {
-         "text": "Wem seine Gesundheit am Herzen liegt, ___ sollte Studien kritisch lesen.",
-         "optionen": [
-          "der",
-          "dem",
-          "den"
-         ],
-         "richtig": 0,
-         "erkl": "Wem (Dativ) …, der (Nominativ im Hauptsatz) …"
-        }
-       ],
-       "regel": "Wiederholung (14.11.): Wem etwas am Herzen liegt, der …"
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Adjektiv → Nomen",
-       "anweisung": "Bilde das Nomen mit Artikel.",
-       "items": [
-        {
-         "text": "wirksam → ___",
-         "loesung": [
-          "die Wirksamkeit"
-         ]
-        },
-        {
-         "text": "schädlich → ___",
-         "loesung": [
-          "die Schädlichkeit"
-         ]
-        },
-        {
-         "text": "bedeutsam → ___",
-         "loesung": [
-          "die Bedeutsamkeit"
-         ]
-        },
-        {
-         "text": "populär → ___",
-         "loesung": [
-          "die Popularität"
-         ]
-        }
-       ]
-      }
-     ],
-     "diskussion": [
-      "Warum sind natürliche Heilmittel so populär, obwohl Studien oft wenig Wirkung zeigen?",
-      "Nimmst du Nahrungsergänzungsmittel? Warum (nicht)?",
-      "Wie kann man seriöse von unseriösen Gesundheitsinformationen unterscheiden?"
-     ]
-    },
-    {
-     "kategorie": "Umwelt",
-     "titel": "COP31: Größte Klimakonferenz, aber kein Durchbruch",
-     "text": "Mit rund 92.000 Teilnehmenden war die Weltklimakonferenz COP31 im türkischen Antalya die bisher größte ihrer Art. Doch bei der zentralen Frage, wie schnell sich die Welt von Kohle, Öl und Gas verabschieden soll, konnten sich die Staaten erneut nicht einigen.\n\nUN-Generalsekretär António Guterres hatte einen schnelleren Ausstieg aus den fossilen Brennstoffen gefordert und eine Übergewinnsteuer für Öl- und Gaskonzerne ins Spiel gebracht. In einem späteren Entwurf der Abschlusserklärung tauchten die fossilen Brennstoffe jedoch gar nicht mehr auf. Am Ende stand kein klares Bekenntnis zum Ausstieg.\n\nDamit wiederholt sich ein bekanntes Muster: Schon die COP30 im brasilianischen Belém war ohne einen entsprechenden Beschluss zu Ende gegangen. Kritikerinnen und Kritiker werfen dem Verhandlungsprozess vor, zu langsam und zu sehr vom Konsens aller Staaten abhängig zu sein. Andere betonen, dass es ohne diese Konferenzen gar keinen gemeinsamen Rahmen für den Klimaschutz gäbe.",
-     "vokabeln": [
-      {
-       "de": "sich verabschieden von",
-       "im_text": "verabschieden",
-       "erkl": "etwas hinter sich lassen; aufhören"
-      },
-      {
-       "de": "sich einigen (auf + Akk.)",
-       "im_text": "einigen",
-       "erkl": "zu einer gemeinsamen Lösung kommen"
-      },
-      {
-       "de": "ins Spiel bringen",
-       "im_text": "Spiel",
-       "erkl": "als Idee vorschlagen"
-      },
-      {
-       "de": "der Entwurf",
-       "im_text": "Entwurf",
-       "erkl": "eine vorläufige Version eines Textes"
-      },
-      {
-       "de": "das Bekenntnis zu (+ Dat.)",
-       "im_text": "Bekenntnis",
-       "erkl": "eine klare öffentliche Zusage"
-      },
-      {
-       "de": "vorwerfen",
-       "im_text": "werfen",
-       "erkl": "kritisieren, jemandem die Schuld geben"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo fand die COP31 statt?",
-       "optionen": [
-        "in Antalya",
-        "in Belém",
-        "in Bonn"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Abschlusserklärung enthält ein klares Bekenntnis zum Ausstieg.",
-       "richtig": false,
-       "erkl": "Am Ende stand kein klares Bekenntnis."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Guterres brachte eine Übergewinnsteuer ins Spiel.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Welche zwei Sichtweisen auf die Klimakonferenzen nennt der Text?",
-       "loesung": "Kritik: zu langsam und zu abhängig vom Konsens. Befürworter: Ohne sie gäbe es keinen gemeinsamen Rahmen."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Nomen-Verb-Verbindungen",
-       "anweisung": "Ergänze das fehlende Wort.",
-       "items": [
-        {
-         "text": "eine Idee ins ___ bringen (vorschlagen)",
-         "loesung": [
-          "Spiel"
-         ]
-        },
-        {
-         "text": "zu ___ gehen (enden)",
-         "loesung": [
-          "Ende"
-         ]
-        },
-        {
-         "text": "einen Beschluss ___ (beschließen)",
-         "loesung": [
-          "fassen"
-         ]
-        },
-        {
-         "text": "eine wichtige Rolle ___",
-         "loesung": [
-          "spielen"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Verben/Adjektive mit Präposition",
-       "anweisung": "Wähle die richtige Präposition.",
-       "items": [
-        {
-         "text": "Die Staaten konnten sich nicht ___ einen Plan einigen.",
-         "optionen": [
-          "auf",
-          "an",
-          "über"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der Prozess ist ___ Konsens aller Staaten abhängig.",
-         "optionen": [
-          "vom",
-          "am",
-          "zum"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Viele Länder halten ___ Kohle fest.",
-         "optionen": [
-          "an",
-          "auf",
-          "mit"
-         ],
-         "richtig": 0
-        }
-       ]
-      }
-     ],
-     "diskussion": [
-      "Sind die jährlichen Klimakonferenzen sinnvoll oder Zeitverschwendung?",
-      "Wer sollte die Kosten des Klimaschutzes tragen?",
-      "Wie stark sollte der Staat in das Verhalten der Menschen eingreifen, um das Klima zu schützen?"
-     ]
-    },
-    {
-     "kategorie": "Wetter",
-     "titel": "Erster Frost: Vorsicht auf Straßen und Gehwegen",
-     "text": "Der Winter meldet sich zurück: In der Nacht auf Montag sinken die Temperaturen in weiten Teilen Deutschlands unter den Gefrierpunkt. Auf Straßen, Brücken und Gehwegen kann sich dabei Glätte bilden, besonders dort, wo es zuvor nass war.\n\nFür Autofahrerinnen und Autofahrer heißt das: die Geschwindigkeit anpassen, mehr Abstand halten und deutlich mehr Zeit einplanen. Wer losfährt, ohne die Scheiben vollständig vom Eis zu befreien, gefährdet nicht nur sich selbst, sondern auch andere. Auch wer zu Fuß oder mit dem Rad unterwegs ist, sollte vorsichtig sein, denn auf glattem Untergrund passieren schnell Stürze.\n\nWer kann, steigt an solchen Tagen auf öffentliche Verkehrsmittel um. Und während die einen über die Kälte klagen, freuen sich die anderen schon auf den ersten Schnee und die gemütliche Jahreszeit.",
-     "vokabeln": [
-      {
-       "de": "der Gefrierpunkt",
-       "im_text": "Gefrierpunkt",
-       "erkl": "0 °C – Wasser wird zu Eis"
-      },
-      {
-       "de": "die Glätte",
-       "im_text": "Glätte",
-       "erkl": "rutschiger Boden wegen Eis"
-      },
-      {
-       "de": "Abstand halten",
-       "im_text": "Abstand",
-       "erkl": "nicht zu nah hinter einem anderen Auto fahren"
-      },
-      {
-       "de": "gefährden",
-       "im_text": "gefährdet",
-       "erkl": "in Gefahr bringen"
-      },
-      {
-       "de": "umsteigen auf (+ Akk.)",
-       "im_text": "steigt",
-       "erkl": "statt etwas anderem etwas Neues benutzen"
-      },
-      {
-       "de": "klagen über (+ Akk.)",
-       "im_text": "klagen",
-       "erkl": "sich beschweren"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann sinken die Temperaturen unter den Gefrierpunkt?",
-       "optionen": [
-        "in der Nacht auf Montag",
-        "am Wochenende",
-        "Mitte Dezember"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Glätte bildet sich besonders dort, wo es vorher trocken war.",
-       "richtig": false,
-       "erkl": "Besonders dort, wo es zuvor nass war."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Man sollte mehr Abstand halten.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum gefährdet man andere, wenn man mit vereisten Scheiben losfährt?",
-       "loesung": "Weil man schlecht sieht und deshalb leicht einen Unfall verursacht."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präposition",
-       "anweisung": "Ergänze die Präposition.",
-       "items": [
-        {
-         "text": "Viele klagen ___ die Kälte.",
-         "loesung": [
-          "über"
-         ]
-        },
-        {
-         "text": "Wer kann, steigt ___ öffentliche Verkehrsmittel um.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Manche freuen sich ___ den ersten Schnee.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Man muss die Scheiben ___ Eis befreien.",
-         "loesung": [
-          "vom"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Doppelkonnektoren",
-       "anweisung": "Wähle die richtige Ergänzung.",
-       "items": [
-        {
-         "text": "Man gefährdet nicht nur sich selbst, ___ andere.",
-         "optionen": [
-          "sondern auch",
-          "aber auch",
-          "und auch nicht"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Man sollte ___ langsamer fahren ___ mehr Abstand halten.",
-         "optionen": [
-          "entweder … oder",
-          "sowohl … als auch",
-          "weder … noch"
-         ],
-         "richtig": 1,
-         "erkl": "Beides soll man tun: sowohl … als auch."
-        }
-       ]
-      }
-     ],
-     "diskussion": [
-      "Wie gut ist dein Wohnort auf den Winter vorbereitet?",
-      "Sollte man im Winter Autofahren in der Stadt stärker einschränken?",
-      "Welche Jahreszeit magst du am liebsten und warum?"
      ]
     }
    ]

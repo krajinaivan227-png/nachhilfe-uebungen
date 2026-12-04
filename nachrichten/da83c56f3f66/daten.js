@@ -4,6 +4,974 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-04",
+   "nachrichten": [
+    {
+     "kategorie": "Gesellschaft",
+     "titel": "Bonn: 500 junge Menschen reden mit",
+     "text": "In Bonn findet zurzeit der erste Nationale Kinder- und Jugendgipfel statt. Rund 500 junge Menschen aus ganz Deutschland sind gekommen. Die jüngsten sind 6, die ältesten 27 Jahre alt. Bundesjugendministerin Karin Prien hat das Treffen am Donnerstag eröffnet. Das Motto heißt „Stark durch junge Stimmen“.\n\nDie Teilnehmer sprechen über faire Chancen in der Schule, über Schutz im Internet und über psychische Gesundheit. Heute können sie Prien und dem Ministerpräsidenten von Nordrhein-Westfalen, Hendrik Wüst, Fragen stellen. Die Regierung will ihre Ideen für ihre Arbeit nutzen.",
+     "vokabeln": [
+      {
+       "de": "eröffnen",
+       "im_text": "eröffnet",
+       "erkl": "etwas offiziell beginnen lassen"
+      },
+      {
+       "de": "das Motto",
+       "im_text": "Motto",
+       "erkl": "ein kurzer Satz, der sagt, worum es geht"
+      },
+      {
+       "de": "die Stimme",
+       "im_text": "Stimmen",
+       "erkl": "hier: die Meinung, die man sagt"
+      },
+      {
+       "de": "der Teilnehmer",
+       "im_text": "Teilnehmer",
+       "erkl": "eine Person, die bei etwas mitmacht"
+      },
+      {
+       "de": "die Chance",
+       "im_text": "Chancen",
+       "erkl": "die Möglichkeit, etwas zu erreichen"
+      },
+      {
+       "de": "der Schutz",
+       "im_text": "Schutz",
+       "erkl": "etwas, das vor Gefahr hilft"
+      },
+      {
+       "de": "psychisch",
+       "im_text": "psychische",
+       "erkl": "es geht um die Seele und die Gefühle, nicht um den Körper"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele junge Menschen sind in Bonn?",
+       "optionen": [
+        "rund 50",
+        "rund 500",
+        "rund 5.000"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Gipfel findet zum ersten Mal statt.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Nur Jugendliche über 18 dürfen mitmachen.",
+       "richtig": false,
+       "erkl": "Die jüngsten sind 6 Jahre alt."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wer hat das Treffen eröffnet?",
+         "Karin Prien"
+        ],
+        [
+         "Wie heißt das Motto?",
+         "„Stark durch junge Stimmen“"
+        ],
+        [
+         "Wem können sie heute Fragen stellen?",
+         "Prien und Hendrik Wüst"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Über welche Themen sprechen die Teilnehmer?",
+       "loesung": "Über faire Chancen in der Schule, Schutz im Internet und psychische Gesundheit."
+      }
+     ],
+     "diskussion": [
+      "Welche Frage möchtest du einer Ministerin stellen?",
+      "Sollen junge Menschen in der Politik mehr mitreden? Warum (nicht)?",
+      "Was ist für junge Leute in deinem Land das größte Problem?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "dass-Sätze",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Prien sagt, dass …",
+         "optionen": [
+          "junge Stimmen wichtig sind.",
+          "junge Stimmen sind wichtig."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich hoffe, dass …",
+         "optionen": [
+          "die Politiker hören zu.",
+          "die Politiker zuhören."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Es ist gut, dass …",
+         "optionen": [
+          "die Teilnahme kostenlos ist.",
+          "ist die Teilnahme kostenlos."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "dass-Satz: Das Verb steht am Ende. Trennbare Verben bleiben zusammen: zuhört, zurückkommt."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "um … zu",
+       "anweisung": "Verbinde die Sätze mit um … zu.",
+       "items": [
+        {
+         "text": "Sie fahren nach Bonn. Sie wollen mitreden. → Sie fahren nach Bonn, um ___.",
+         "loesung": [
+          "mitzureden"
+         ]
+        },
+        {
+         "text": "Ich lerne Deutsch. Ich will in Deutschland arbeiten. → Ich lerne Deutsch, um in Deutschland ___.",
+         "loesung": [
+          "zu arbeiten"
+         ]
+        },
+        {
+         "text": "Prien kommt. Sie will das Treffen eröffnen. → Prien kommt, um das Treffen ___.",
+         "loesung": [
+          "zu eröffnen"
+         ]
+        },
+        {
+         "text": "Wir sparen Geld. Wir wollen neue Schuhe kaufen. → Wir sparen Geld, um neue Schuhe ___.",
+         "loesung": [
+          "zu kaufen"
+         ]
+        }
+       ],
+       "regel": "um … zu + Infinitiv am Ende. Trennbare Verben: zu in der Mitte (anzuschauen, mitzureden)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Adverb am Anfang",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Heute …",
+         "optionen": [
+          "können sie Fragen stellen.",
+          "sie können Fragen stellen."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Hoffentlich …",
+         "optionen": [
+          "die Politiker hören gut zu.",
+          "hören die Politiker gut zu."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Danach …",
+         "optionen": [
+          "fahren alle nach Hause.",
+          "alle fahren nach Hause."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ab sofort …",
+         "optionen": [
+          "ich stelle mehr Fragen.",
+          "stelle ich mehr Fragen."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Wiederholung: Adverb am Anfang (heute, jetzt, leider, hoffentlich, dann, ab sofort) → das Verb steht auf Platz 2."
+      }
+     ]
+    },
+    {
+     "kategorie": "Wirtschaft",
+     "titel": "Der Nvidia-Chef vor dem US-Senat",
+     "text": "Jensen Huang, der Chef der US-Firma Nvidia, musste am Donnerstag vor einem Ausschuss des US-Senats aussagen. Nvidia stellt Computerchips her, die man zum Beispiel für künstliche Intelligenz braucht.\n\nDie USA verbieten, die besten Chips nach China zu verkaufen. Eine Firma aus Singapur soll trotzdem Nvidia-Chips nach China gebracht haben. Huang hat zum ersten Mal öffentlich gesagt: Er glaubt, dass jemand Computer mit Nvidia-Chips nach China geschmuggelt hat. Der Senat will den Fall weiter untersuchen.",
+     "vokabeln": [
+      {
+       "de": "der Ausschuss",
+       "im_text": "Ausschuss",
+       "erkl": "eine kleine Gruppe von Politikern, die ein Thema genau prüft"
+      },
+      {
+       "de": "aussagen",
+       "im_text": "aussagen",
+       "erkl": "offiziell erzählen, was man weiß"
+      },
+      {
+       "de": "verbieten",
+       "im_text": "verbieten",
+       "erkl": "sagen: Das darf man nicht machen"
+      },
+      {
+       "de": "trotzdem",
+       "im_text": "trotzdem",
+       "erkl": "obwohl es verboten oder schwierig ist"
+      },
+      {
+       "de": "öffentlich",
+       "im_text": "öffentlich",
+       "erkl": "so, dass alle es hören oder sehen können"
+      },
+      {
+       "de": "schmuggeln",
+       "im_text": "geschmuggelt",
+       "erkl": "Waren heimlich und verboten über eine Grenze bringen"
+      },
+      {
+       "de": "untersuchen",
+       "im_text": "untersuchen",
+       "erkl": "genau prüfen, was passiert ist"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo musste Huang aussagen?",
+       "optionen": [
+        "vor einem Ausschuss des US-Senats",
+        "vor einem Gericht in China",
+        "in Singapur"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die USA erlauben den Verkauf der besten Chips nach China.",
+       "richtig": false,
+       "erkl": "Die USA verbieten das."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Huang glaubt, dass Computer mit Nvidia-Chips nach China geschmuggelt wurden.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Was stellt Nvidia her?",
+         "Computerchips"
+        ],
+        [
+         "Woher kommt die verdächtige Firma?",
+         "aus Singapur"
+        ],
+        [
+         "Was will der Senat?",
+         "den Fall weiter untersuchen"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Was hat Huang zum ersten Mal öffentlich gesagt?",
+       "loesung": "Er glaubt, dass jemand Computer mit Nvidia-Chips nach China geschmuggelt hat."
+      }
+     ],
+     "diskussion": [
+      "Sollen Länder den Verkauf von Technik verbieten dürfen? Warum (nicht)?",
+      "Wofür nutzt du künstliche Intelligenz?",
+      "Welche Technikfirma findest du interessant?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "dass-Sätze",
+       "anweisung": "Schreib das Verb an die richtige Stelle.",
+       "items": [
+        {
+         "text": "Der Senat sagt: Die Sicherheit ist in Gefahr. → Der Senat sagt, dass die Sicherheit in Gefahr ___.",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Ich denke: KI ist nützlich. → Ich denke, dass KI nützlich ___.",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Viele hoffen: Der Fall wird klar. → Viele hoffen, dass der Fall klar ___.",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Huang glaubt: Jemand hat Chips geschmuggelt. → Huang glaubt, dass jemand Chips geschmuggelt ___.",
+         "loesung": [
+          "hat"
+         ]
+        }
+       ],
+       "regel": "dass-Satz: Das Verb steht am Ende. Trennbare Verben bleiben zusammen: zuhört, zurückkommt."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "um … zu",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Nvidia hat Teams nach Malaysia geschickt, …",
+         "optionen": [
+          "um die Vorwürfe zu prüfen.",
+          "um prüfen die Vorwürfe."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Der Senat hat Huang eingeladen, …",
+         "optionen": [
+          "um ihm Fragen stellen zu.",
+          "um ihm Fragen zu stellen."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Firmen kaufen Chips, …",
+         "optionen": [
+          "um KI zu entwickeln.",
+          "um zu KI entwickeln."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "um … zu + Infinitiv am Ende. Trennbare Verben: zu in der Mitte (anzuschauen, mitzureden)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Gegenteile",
+       "anweisung": "Schreib das Gegenteil.",
+       "items": [
+        {
+         "text": "verbieten ↔ ___",
+         "loesung": [
+          "erlauben"
+         ]
+        },
+        {
+         "text": "öffentlich ↔ ___",
+         "loesung": [
+          "geheim",
+          "heimlich"
+         ]
+        },
+        {
+         "text": "kaufen ↔ ___",
+         "loesung": [
+          "verkaufen"
+         ]
+        },
+        {
+         "text": "die besten ↔ die ___",
+         "loesung": [
+          "schlechtesten"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Sport",
+     "titel": "Bayern: Musiala fällt wieder aus",
+     "text": "Schlechte Nachrichten für den FC Bayern München: Jamal Musiala ist schon wieder verletzt. Der 23-Jährige hat einen Muskelfaserriss im rechten Oberschenkel. Das ist beim Aufwärmen vor einem Spiel passiert. Laut Berichten wird er in diesem Jahr nicht mehr spielen.\n\nFür Musiala ist das besonders bitter. Er hat sich schon im September beim Aufwärmen am Oberschenkel verletzt und ist erst vor Kurzem zurückgekommen. Bayern muss jetzt einige Wochen ohne einen seiner besten Spieler auskommen.",
+     "vokabeln": [
+      {
+       "de": "verletzt",
+       "im_text": "verletzt",
+       "erkl": "ein Teil vom Körper ist kaputt und tut weh"
+      },
+      {
+       "de": "der Muskelfaserriss",
+       "im_text": "Muskelfaserriss",
+       "erkl": "eine Verletzung: kleine Teile im Muskel sind gerissen"
+      },
+      {
+       "de": "der Oberschenkel",
+       "im_text": "Oberschenkel",
+       "erkl": "der obere Teil vom Bein, über dem Knie"
+      },
+      {
+       "de": "das Aufwärmen",
+       "im_text": "Aufwärmen",
+       "erkl": "leichter Sport vor dem Spiel, damit die Muskeln warm werden"
+      },
+      {
+       "de": "bitter",
+       "im_text": "bitter",
+       "erkl": "hier: sehr traurig und enttäuschend"
+      },
+      {
+       "de": "zurückkommen",
+       "im_text": "zurückgekommen",
+       "erkl": "wieder da sein, hier: wieder spielen"
+      },
+      {
+       "de": "auskommen ohne",
+       "im_text": "auskommen",
+       "erkl": "es schaffen, obwohl etwas fehlt"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was hat Musiala?",
+       "optionen": [
+        "eine Erkältung",
+        "einen Muskelfaserriss",
+        "einen gebrochenen Fuß"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Verletzung ist beim Aufwärmen passiert.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Musiala spielt nächste Woche wieder.",
+       "richtig": false,
+       "erkl": "Er wird in diesem Jahr nicht mehr spielen."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wo ist die Verletzung?",
+         "im rechten Oberschenkel"
+        ],
+        [
+         "Wann war er schon einmal verletzt?",
+         "im September"
+        ],
+        [
+         "Wie alt ist Musiala?",
+         "23 Jahre"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum ist die Verletzung für Musiala besonders bitter?",
+       "loesung": "Weil er erst vor Kurzem nach seiner Verletzung im September zurückgekommen ist."
+      }
+     ],
+     "diskussion": [
+      "Wie wärmst du dich vor dem Sport auf?",
+      "Wer ist dein Lieblingsspieler? Warum?",
+      "Spielen Profis zu viele Spiele? Was denkst du?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Adverb am Anfang",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Jetzt …",
+         "optionen": [
+          "muss Bayern ohne Musiala spielen.",
+          "Bayern muss ohne Musiala spielen."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Leider …",
+         "optionen": [
+          "Musiala ist wieder verletzt.",
+          "ist Musiala wieder verletzt."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Hoffentlich …",
+         "optionen": [
+          "kommt er bald zurück.",
+          "er kommt bald zurück."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung: Adverb am Anfang (heute, jetzt, leider, hoffentlich, dann, ab sofort) → das Verb steht auf Platz 2."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "dass-Sätze",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Der Verein sagt, dass …",
+         "optionen": [
+          "Musiala lange fehlt.",
+          "Musiala fehlt lange."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich finde es traurig, dass …",
+         "optionen": [
+          "er ist wieder verletzt.",
+          "er wieder verletzt ist."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Fans hoffen, dass …",
+         "optionen": [
+          "er bald zurückkommt.",
+          "er kommt bald zurück."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "dass-Satz: Das Verb steht am Ende. Trennbare Verben bleiben zusammen: zuhört, zurückkommt."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Schreib hat oder ist.",
+       "items": [
+        {
+         "text": "Musiala ___ sich verletzt.",
+         "loesung": [
+          "hat"
+         ]
+        },
+        {
+         "text": "Er ___ erst vor Kurzem zurückgekommen.",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Das ___ beim Aufwärmen passiert.",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Bayern ___ ohne ihn gespielt.",
+         "loesung": [
+          "hat"
+         ]
+        }
+       ],
+       "regel": "Reflexive Verben (sich verletzen) → haben. Bewegung oder passieren → sein."
+      }
+     ]
+    },
+    {
+     "kategorie": "Sport",
+     "titel": "Formel 1: Finale in Abu Dhabi",
+     "text": "Am Sonntag fährt die Formel 1 ihr letztes Rennen in diesem Jahr. Es findet in Abu Dhabi statt, beginnt um 14 Uhr und hat 58 Runden. Spannend ist es aber nur teilweise, denn der Weltmeister steht schon seit Anfang November fest: Kimi Antonelli von Mercedes. Der Italiener ist mit 20 Jahren der jüngste Weltmeister aller Zeiten.\n\nOffen ist aber noch, wer Dritter in der Fahrerwertung wird: George Russell, Lewis Hamilton oder Lando Norris. Bei den Teams kämpfen Red Bull und McLaren um Platz drei. Beide haben gleich viele Punkte.",
+     "vokabeln": [
+      {
+       "de": "das Rennen",
+       "im_text": "Rennen",
+       "erkl": "ein Wettkampf: Wer ist am schnellsten?"
+      },
+      {
+       "de": "die Runde",
+       "im_text": "Runden",
+       "erkl": "einmal ganz um die Strecke fahren"
+      },
+      {
+       "de": "spannend",
+       "im_text": "Spannend",
+       "erkl": "so interessant, dass man wissen will, wie es weitergeht"
+      },
+      {
+       "de": "der Weltmeister",
+       "im_text": "Weltmeister",
+       "erkl": "der Beste der Welt in einem Sport"
+      },
+      {
+       "de": "offen",
+       "im_text": "Offen",
+       "erkl": "hier: noch nicht entschieden"
+      },
+      {
+       "de": "kämpfen um",
+       "im_text": "kämpfen",
+       "erkl": "sehr viel tun, um etwas zu bekommen"
+      },
+      {
+       "de": "gleich viele",
+       "im_text": "gleich viele",
+       "erkl": "die Zahl ist genau gleich"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer ist schon Weltmeister?",
+       "optionen": [
+        "Lewis Hamilton",
+        "Kimi Antonelli",
+        "Lando Norris"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Antonelli ist der jüngste Weltmeister aller Zeiten.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Red Bull hat mehr Punkte als McLaren.",
+       "richtig": false,
+       "erkl": "Beide haben gleich viele Punkte."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wo ist das letzte Rennen?",
+         "in Abu Dhabi"
+        ],
+        [
+         "Wann beginnt es?",
+         "um 14 Uhr"
+        ],
+        [
+         "Für welches Team fährt Antonelli?",
+         "für Mercedes"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Was ist bei den Fahrern noch offen?",
+       "loesung": "Wer Dritter wird: Russell, Hamilton oder Norris."
+      }
+     ],
+     "diskussion": [
+      "Schaust du dir Autorennen an? Warum (nicht)?",
+      "Ist man mit 20 Jahren zu jung für so viel Erfolg? Was denkst du?",
+      "Welche Sportart findest du am spannendsten?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Adverb am Anfang",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Am Sonntag …",
+         "optionen": [
+          "fahren die Autos 58 Runden.",
+          "die Autos fahren 58 Runden."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Hoffentlich …",
+         "optionen": [
+          "Hamilton wird Dritter.",
+          "wird Hamilton Dritter."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Dann …",
+         "optionen": [
+          "feiert das Team.",
+          "das Team feiert."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ab sofort …",
+         "optionen": [
+          "ich schaue Formel 1.",
+          "schaue ich Formel 1."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Wiederholung: Adverb am Anfang (heute, jetzt, leider, hoffentlich, dann, ab sofort) → das Verb steht auf Platz 2."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "dass-Sätze",
+       "anweisung": "Schreib das Verb in der richtigen Form.",
+       "items": [
+        {
+         "text": "Es ist klar, dass Antonelli Weltmeister ___. (sein)",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Ich glaube, dass Norris Dritter ___. (werden)",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Viele finden, dass das Rennen spannend ___. (sein)",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Ich weiß, dass das Rennen um 14 Uhr ___. (beginnen)",
+         "loesung": [
+          "beginnt"
+         ]
+        }
+       ],
+       "regel": "dass-Satz: Das Verb steht am Ende. Trennbare Verben bleiben zusammen: zuhört, zurückkommt."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "um … zu",
+       "anweisung": "Schreib zu + Infinitiv.",
+       "items": [
+        {
+         "text": "Die Fans fliegen nach Abu Dhabi, um das Rennen ___. (sehen)",
+         "loesung": [
+          "zu sehen"
+         ]
+        },
+        {
+         "text": "Red Bull kämpft, um Platz drei ___. (holen)",
+         "loesung": [
+          "zu holen"
+         ]
+        },
+        {
+         "text": "Ich stehe früh auf, um das Training ___. (anschauen)",
+         "loesung": [
+          "anzuschauen"
+         ]
+        },
+        {
+         "text": "Antonelli trainiert viel, um schnell ___. (sein)",
+         "loesung": [
+          "zu sein"
+         ]
+        }
+       ],
+       "regel": "um … zu + Infinitiv am Ende. Trennbare Verben: zu in der Mitte (anzuschauen, mitzureden)."
+      }
+     ]
+    },
+    {
+     "kategorie": "Kultur",
+     "titel": "Heute beginnt das Lichterfest Chanukka",
+     "text": "Heute Abend beginnt Chanukka, das jüdische Lichterfest. Es dauert acht Tage, dieses Jahr bis zum 12. Dezember. Weil Chanukka an einem Freitag beginnt, zünden die Familien die erste Kerze noch vor dem Beginn des Schabbats an.\n\nChanukka erinnert an ein altes Wunder im Tempel von Jerusalem: Das Öl hat nur für einen Tag gereicht, aber die Lampe hat acht Tage lang gebrannt. Deshalb zündet man jeden Abend ein Licht mehr an und isst Speisen mit Öl, zum Beispiel Kartoffelpuffer und Krapfen. In Deutschland ist Chanukka kein gesetzlicher Feiertag.",
+     "vokabeln": [
+      {
+       "de": "das Lichterfest",
+       "im_text": "Lichterfest",
+       "erkl": "ein Fest, bei dem Kerzen und Lichter wichtig sind"
+      },
+      {
+       "de": "anzünden",
+       "im_text": "zünden",
+       "erkl": "Feuer an eine Kerze bringen"
+      },
+      {
+       "de": "erinnern an",
+       "im_text": "erinnert",
+       "erkl": "an etwas aus der Vergangenheit denken lassen"
+      },
+      {
+       "de": "das Wunder",
+       "im_text": "Wunder",
+       "erkl": "etwas, das man eigentlich nicht erklären kann"
+      },
+      {
+       "de": "reichen",
+       "im_text": "gereicht",
+       "erkl": "genug sein"
+      },
+      {
+       "de": "die Speise",
+       "im_text": "Speisen",
+       "erkl": "das Essen, ein Gericht"
+      },
+      {
+       "de": "der gesetzliche Feiertag",
+       "im_text": "gesetzlicher Feiertag",
+       "erkl": "ein freier Tag für alle, der im Gesetz steht"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie lange dauert Chanukka?",
+       "optionen": [
+        "drei Tage",
+        "acht Tage",
+        "zwölf Tage"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Dieses Jahr beginnt Chanukka an einem Freitag.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Chanukka ist in Deutschland ein gesetzlicher Feiertag.",
+       "richtig": false,
+       "erkl": "Es ist kein gesetzlicher Feiertag."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Woran erinnert Chanukka?",
+         "an ein Wunder im Tempel"
+        ],
+        [
+         "Was isst man?",
+         "Kartoffelpuffer und Krapfen"
+        ],
+        [
+         "Bis wann dauert das Fest?",
+         "bis zum 12. Dezember"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum zünden die Familien die erste Kerze schon vor dem Schabbat an?",
+       "loesung": "Weil Chanukka dieses Jahr an einem Freitag beginnt."
+      }
+     ],
+     "diskussion": [
+      "Welche Feste feierst du im Winter?",
+      "Welches Essen gehört bei dir zu einem Fest?",
+      "Kennst du Feste aus anderen Religionen?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Adverb am Anfang",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Heute Abend …",
+         "optionen": [
+          "beginnt Chanukka.",
+          "Chanukka beginnt."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Deshalb …",
+         "optionen": [
+          "man zündet ein Licht mehr an.",
+          "zündet man ein Licht mehr an."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Dann …",
+         "optionen": [
+          "essen alle Kartoffelpuffer.",
+          "alle essen Kartoffelpuffer."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung: Adverb am Anfang (heute, jetzt, leider, hoffentlich, dann, ab sofort) → das Verb steht auf Platz 2."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Essen: Was passt?",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Kartoffelpuffer",
+         "aus Kartoffeln, in Öl gebraten"
+        ],
+        [
+         "der Krapfen",
+         "süß, rund, in Fett gebacken"
+        ],
+        [
+         "der Döner",
+         "Fleisch im Brot, oft mit Salat"
+        ],
+        [
+         "der Truthahn",
+         "ein großer Vogel, typisch für Thanksgiving"
+        ]
+       ],
+       "regel": "Wiederholung (27.11.): der Truthahn."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "um … zu",
+       "anweisung": "Schreib zu + Infinitiv.",
+       "items": [
+        {
+         "text": "Man zündet Kerzen an, um an das Wunder ___. (erinnern)",
+         "loesung": [
+          "zu erinnern"
+         ]
+        },
+        {
+         "text": "Familien treffen sich, um zusammen ___. (feiern)",
+         "loesung": [
+          "zu feiern"
+         ]
+        },
+        {
+         "text": "Ich gehe in die Küche, um Kartoffelpuffer ___. (braten)",
+         "loesung": [
+          "zu braten"
+         ]
+        },
+        {
+         "text": "Wir kaufen Öl, um Krapfen ___. (machen)",
+         "loesung": [
+          "zu machen"
+         ]
+        }
+       ],
+       "regel": "um … zu + Infinitiv am Ende. Trennbare Verben: zu in der Mitte (anzuschauen, mitzureden)."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-02",
    "nachrichten": [
     {
@@ -1855,934 +2823,6 @@ window.NACHRICHTEN = {
         }
        ],
        "regel": "um … zu + Infinitiv = Ziel (Wofür?). dass + Nebensatz: Das Verb steht am Ende."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-26",
-   "nachrichten": [
-    {
-     "kategorie": "Politik",
-     "titel": "EU-Gipfel: Streit um viel Geld",
-     "text": "Heute treffen sich die Chefinnen und Chefs der EU-Länder in Brüssel. Sie sprechen über viel Geld: den Haushalt der EU für die Jahre 2028 bis 2034. Der Haushalt ist ein Plan. Er zeigt, wie viel Geld die EU ausgeben kann.\n\nRatspräsident António Costa schlägt etwa 1,78 Billionen Euro vor. Das ist weniger als der Plan der EU-Kommission. Deutschland möchte noch mehr sparen. Italien möchte kein Geld bei den Bauern sparen. Alle Länder müssen Ja sagen. Eine Lösung gibt es vielleicht erst im Dezember.",
-     "vokabeln": [
-      {
-       "de": "sich treffen",
-       "im_text": "treffen",
-       "erkl": "zusammenkommen und miteinander sprechen"
-      },
-      {
-       "de": "der Haushalt",
-       "im_text": "Haushalt",
-       "erkl": "ein Plan für Geld: Wie viel bekommt man, wie viel gibt man aus?"
-      },
-      {
-       "de": "ausgeben",
-       "im_text": "ausgeben",
-       "erkl": "Geld bezahlen, Geld verwenden"
-      },
-      {
-       "de": "vorschlagen",
-       "im_text": "schlägt",
-       "erkl": "eine Idee sagen; die anderen sollen sie prüfen"
-      },
-      {
-       "de": "sparen",
-       "im_text": "sparen",
-       "erkl": "weniger Geld ausgeben"
-      },
-      {
-       "de": "der Bauer",
-       "im_text": "Bauern",
-       "erkl": "eine Person; sie arbeitet auf dem Feld und mit Tieren"
-      },
-      {
-       "de": "die Lösung",
-       "im_text": "Lösung",
-       "erkl": "eine Antwort auf ein Problem"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo treffen sich die Chefs der EU-Länder?",
-       "optionen": [
-        "in Wien",
-        "in Brüssel",
-        "in Rom"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Haushalt ist für die Jahre 2028 bis 2034.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Deutschland möchte mehr Geld ausgeben.",
-       "richtig": false,
-       "erkl": "Deutschland möchte noch mehr sparen."
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum gibt es heute vielleicht noch keine Lösung?",
-       "loesung": "Weil alle Länder Ja sagen müssen und sie noch nicht einig sind."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer schlägt 1,78 Billionen Euro vor?",
-         "António Costa"
-        ],
-        [
-         "Wo möchte Italien nicht sparen?",
-         "bei den Bauern"
-        ],
-        [
-         "Wann gibt es vielleicht eine Lösung?",
-         "im Dezember"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Wofür sollte die EU mehr Geld ausgeben?",
-      "Ist es gut, dass alle Länder Ja sagen müssen? Warum (nicht)?"
-     ],
-     "uebungen": [
-      {
-       "typ": "fehler",
-       "titel": "dass-Sätze",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Costa",
-          "sagt,",
-          "dass",
-          "alle",
-          "Länder",
-          "müssen",
-          "Ja",
-          "sagen."
-         ],
-         "fehler": 5,
-         "korrektur": "Costa sagt, dass alle Länder Ja sagen müssen.",
-         "erkl": "Wiederholung: Im dass-Satz steht das Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Merz",
-          "meint,",
-          "dass",
-          "der",
-          "Plan",
-          "ist",
-          "nicht",
-          "gut."
-         ],
-         "fehler": 5,
-         "korrektur": "Merz meint, dass der Plan nicht gut ist.",
-         "erkl": "Wiederholung: Im dass-Satz steht das Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Viele",
-          "hoffen,",
-          "dass",
-          "es",
-          "gibt",
-          "bald",
-          "eine",
-          "Lösung."
-         ],
-         "fehler": 4,
-         "korrektur": "Viele hoffen, dass es bald eine Lösung gibt.",
-         "erkl": "Wiederholung: Im dass-Satz steht das Verb am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "Inversion",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Hoffentlich",
-          "die",
-          "Länder",
-          "finden",
-          "eine",
-          "Lösung."
-         ],
-         "fehler": 3,
-         "korrektur": "Hoffentlich finden die Länder eine Lösung.",
-         "erkl": "Wiederholung: Nach Adverbien wie hoffentlich, dann, vielleicht, ab sofort am Satzanfang kommt sofort das Verb."
-        }
-       ]
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "sparen",
-         "ausgeben"
-        ],
-        [
-         "mehr",
-         "weniger"
-        ],
-        [
-         "Ja",
-         "Nein"
-        ],
-        [
-         "früh",
-         "spät"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Davis Cup: Österreich gegen Spanien",
-     "text": "Heute spielt Österreich im Davis Cup gegen Spanien. Das Turnier ist eine Art Weltmeisterschaft im Tennis für Länder-Teams. Die besten acht Teams spielen diese Woche in Bologna in Italien. Österreich und Spanien haben seit 2012 nicht mehr gegeneinander gespielt.\n\nSpanien hat Carlos Alcaraz, einen der besten Spieler der Welt. Aber er hat Probleme mit dem Oberschenkel. Vielleicht spielt er nur im Doppel, schreiben Zeitungen. Österreichs Teamchef Jürgen Melzer glaubt trotzdem an eine Chance. Auch Deutschland spielt heute, gegen Großbritannien.",
-     "vokabeln": [
-      {
-       "de": "das Turnier",
-       "im_text": "Turnier",
-       "erkl": "ein Wettkampf mit vielen Spielen"
-      },
-      {
-       "de": "die Weltmeisterschaft",
-       "im_text": "Weltmeisterschaft",
-       "erkl": "ein Wettkampf; am Ende hat man das beste Team der Welt"
-      },
-      {
-       "de": "gegeneinander",
-       "im_text": "gegeneinander",
-       "erkl": "der eine gegen den anderen"
-      },
-      {
-       "de": "der Oberschenkel",
-       "im_text": "Oberschenkel",
-       "erkl": "der obere Teil vom Bein, über dem Knie"
-      },
-      {
-       "de": "das Doppel",
-       "im_text": "Doppel",
-       "erkl": "Tennis mit zwei Spielern in jedem Team"
-      },
-      {
-       "de": "der Teamchef",
-       "im_text": "Teamchef",
-       "erkl": "der Chef von einem Team; er plant und hilft den Spielern"
-      },
-      {
-       "de": "trotzdem",
-       "im_text": "trotzdem",
-       "erkl": "obwohl es ein Problem gibt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo spielen die Teams?",
-       "optionen": [
-        "in Wien",
-        "in Madrid",
-        "in Bologna"
-       ],
-       "richtig": 2
-      },
-      {
-       "typ": "rf",
-       "aussage": "Österreich und Spanien haben letztes Jahr gegeneinander gespielt.",
-       "richtig": false,
-       "erkl": "Sie haben seit 2012 nicht mehr gegeneinander gespielt."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Alcaraz hat Probleme mit dem Oberschenkel.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum spielt Alcaraz vielleicht nur im Doppel?",
-       "loesung": "Weil er Probleme mit dem Oberschenkel hat."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie viele Teams spielen in Bologna?",
-         "acht"
-        ],
-        [
-         "Wer ist Österreichs Teamchef?",
-         "Jürgen Melzer"
-        ],
-        [
-         "Gegen wen spielt Deutschland?",
-         "gegen Großbritannien"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welche Sportarten sind in deinem Land beliebt?",
-      "Siehst du lieber Einzelsport oder Teamsport? Warum?"
-     ],
-     "uebungen": [
-      {
-       "typ": "fehler",
-       "titel": "Inversion",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Hoffentlich",
-          "Österreich",
-          "gewinnt",
-          "heute."
-         ],
-         "fehler": 2,
-         "korrektur": "Hoffentlich gewinnt Österreich heute.",
-         "erkl": "Wiederholung: Nach Adverbien wie hoffentlich, dann, vielleicht, ab sofort am Satzanfang kommt sofort das Verb."
-        },
-        {
-         "woerter": [
-          "Dann",
-          "Deutschland",
-          "spielt",
-          "gegen",
-          "Großbritannien."
-         ],
-         "fehler": 2,
-         "korrektur": "Dann spielt Deutschland gegen Großbritannien.",
-         "erkl": "Wiederholung: Nach Adverbien wie hoffentlich, dann, vielleicht, ab sofort am Satzanfang kommt sofort das Verb."
-        },
-        {
-         "woerter": [
-          "Vielleicht",
-          "Alcaraz",
-          "spielt",
-          "nur",
-          "im",
-          "Doppel."
-         ],
-         "fehler": 2,
-         "korrektur": "Vielleicht spielt Alcaraz nur im Doppel.",
-         "erkl": "Wiederholung: Nach Adverbien wie hoffentlich, dann, vielleicht, ab sofort am Satzanfang kommt sofort das Verb."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "um … zu",
-       "anweisung": "Ergänze mit zu.",
-       "items": [
-        {
-         "text": "Die Teams fahren nach Bologna, um dort ___. (spielen)",
-         "loesung": [
-          "zu spielen"
-         ]
-        },
-        {
-         "text": "Alcaraz trainiert, um wieder fit ___. (werden)",
-         "loesung": [
-          "zu werden"
-         ]
-        },
-        {
-         "text": "Viele Fans kommen, um die Stars ___. (sehen)",
-         "loesung": [
-          "zu sehen"
-         ]
-        }
-       ],
-       "regel": "Wiederholung: um … zu + Infinitiv am Ende. Bei trennbaren Verben steht zu in der Mitte: einzukaufen."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "gewinnen",
-         "verlieren"
-        ],
-        [
-         "stark",
-         "schwach"
-        ],
-        [
-         "gesund",
-         "krank"
-        ],
-        [
-         "vorher",
-         "nachher"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Black Friday: Wie viel geben die Österreicher aus?",
-     "text": "Morgen ist Black Friday, am Montag folgt der Cyber Monday. An diesen Tagen gibt es viele Angebote. Der Handelsverband hat Menschen in Österreich gefragt: 58 Prozent möchten etwas kaufen. Im Durchschnitt planen sie 314 Euro ein – etwa sieben Prozent mehr als letztes Jahr.\n\nAm beliebtesten sind Mode, Elektrogeräte und Kosmetik. Mehr Menschen bestellen dieses Jahr in österreichischen Online-Shops. Bei Temu und Shein kaufen weniger Leute ein: nur noch 13 statt 21 Prozent. Laut Handelsverband sind neue Gebühren der EU ein Grund.",
-     "vokabeln": [
-      {
-       "de": "das Angebot",
-       "im_text": "Angebote",
-       "erkl": "ein besonderer Preis; die Sache kostet weniger"
-      },
-      {
-       "de": "der Handelsverband",
-       "im_text": "Handelsverband",
-       "erkl": "eine Gruppe von vielen Geschäften; sie arbeiten zusammen"
-      },
-      {
-       "de": "im Durchschnitt",
-       "im_text": "Durchschnitt",
-       "erkl": "man rechnet alle Zahlen zusammen und teilt sie"
-      },
-      {
-       "de": "beliebt",
-       "im_text": "beliebtesten",
-       "erkl": "viele Menschen mögen es"
-      },
-      {
-       "de": "bestellen",
-       "im_text": "bestellen",
-       "erkl": "sagen oder online klicken: Das möchte ich kaufen."
-      },
-      {
-       "de": "die Gebühr",
-       "im_text": "Gebühren",
-       "erkl": "Geld, das man für einen Service zahlen muss"
-      },
-      {
-       "de": "der Grund",
-       "im_text": "Grund",
-       "erkl": "die Antwort auf die Frage: Warum?"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viel Geld planen die Menschen im Durchschnitt ein?",
-       "optionen": [
-        "214 Euro",
-        "314 Euro",
-        "460 Euro"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Mode ist sehr beliebt.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Bei Temu und Shein kaufen mehr Leute ein.",
-       "richtig": false,
-       "erkl": "Nur noch 13 statt 21 Prozent kaufen dort ein."
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum kaufen weniger Leute bei Temu und Shein?",
-       "loesung": "Wegen neuer Gebühren der EU."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann ist Black Friday?",
-         "morgen"
-        ],
-        [
-         "Wer hat die Menschen gefragt?",
-         "der Handelsverband"
-        ],
-        [
-         "Wie viele Menschen möchten etwas kaufen?",
-         "58 Prozent"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Kaufst du am Black Friday ein? Was?",
-      "Sind Angebote immer gute Angebote? Warum (nicht)?",
-      "Bestellst du oft im Internet?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "um … zu",
-       "anweisung": "Ergänze mit zu.",
-       "items": [
-        {
-         "text": "Viele warten auf Black Friday, um billig ___. (einkaufen)",
-         "loesung": [
-          "einzukaufen"
-         ]
-        },
-        {
-         "text": "Ich gehe ins Geschäft, um eine Jacke ___. (kaufen)",
-         "loesung": [
-          "zu kaufen"
-         ]
-        },
-        {
-         "text": "Man vergleicht Preise, um Geld ___. (sparen)",
-         "loesung": [
-          "zu sparen"
-         ]
-        },
-        {
-         "text": "Ich frage den Verkäufer, um mehr ___. (wissen)",
-         "loesung": [
-          "zu wissen"
-         ]
-        }
-       ],
-       "regel": "Wiederholung: um … zu + Infinitiv am Ende. Bei trennbaren Verben steht zu in der Mitte: einzukaufen."
-      },
-      {
-       "typ": "fehler",
-       "titel": "dass-Sätze",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Der",
-          "Verband",
-          "sagt,",
-          "dass",
-          "weniger",
-          "Leute",
-          "kaufen",
-          "bei",
-          "Temu",
-          "ein."
-         ],
-         "fehler": 6,
-         "korrektur": "Der Verband sagt, dass weniger Leute bei Temu einkaufen.",
-         "erkl": "Im dass-Satz steht das Verb am Ende. Trennbare Verben stehen dann zusammen: einkaufen."
-        }
-       ]
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "mehr",
-         "weniger"
-        ],
-        [
-         "kaufen",
-         "verkaufen"
-        ],
-        [
-         "billig",
-         "teuer"
-        ],
-        [
-         "beliebt",
-         "unbeliebt"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Champions League: Bayern verliert in Lille",
-     "text": "Der FC Bayern München hat in der Champions League beim französischen Klub Lille 1:2 verloren. Dabei hat es gut angefangen: Dayot Upamecano hat in der 15. Minute das 1:0 für Bayern geschossen.\n\nNach der Pause hat Lille das Spiel gedreht. Ayase Ueda hat in der 62. Minute den Ausgleich geschossen. Drei Minuten später hat Bayern-Spieler Aleksandar Pavlović den Ball ins eigene Tor gelenkt. Es ist die erste Niederlage der Saison für Bayern. Jetzt ist der direkte Weg ins Achtelfinale in Gefahr.",
-     "vokabeln": [
-      {
-       "de": "verlieren",
-       "im_text": "verloren",
-       "erkl": "nicht gewinnen"
-      },
-      {
-       "de": "anfangen",
-       "im_text": "angefangen",
-       "erkl": "beginnen"
-      },
-      {
-       "de": "ein Spiel drehen",
-       "im_text": "gedreht",
-       "erkl": "zuerst hinten liegen und am Ende gewinnen"
-      },
-      {
-       "de": "der Ausgleich",
-       "im_text": "Ausgleich",
-       "erkl": "das Tor zum Unentschieden, zum Beispiel zum 1:1"
-      },
-      {
-       "de": "das eigene Tor",
-       "im_text": "eigene Tor",
-       "erkl": "das Tor vom eigenen Team; ein Tor dort ist ein Punkt für den Gegner"
-      },
-      {
-       "de": "die Niederlage",
-       "im_text": "Niederlage",
-       "erkl": "ein Spiel, das man verloren hat"
-      },
-      {
-       "de": "in Gefahr",
-       "im_text": "Gefahr",
-       "erkl": "es kann schlecht ausgehen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie ist das Spiel ausgegangen?",
-       "optionen": [
-        "1:2 für Lille",
-        "2:2",
-        "2:1 für Bayern"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Upamecano hat das erste Tor geschossen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Bayern hat in dieser Saison schon oft verloren.",
-       "richtig": false,
-       "erkl": "Es ist die erste Niederlage der Saison."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wann hat Lille das Spiel gedreht?",
-       "loesung": "Nach der Pause (in der 62. und 65. Minute)."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann hat Ueda getroffen?",
-         "in der 62. Minute"
-        ],
-        [
-         "Wer hat den Ball ins eigene Tor gelenkt?",
-         "Aleksandar Pavlović"
-        ],
-        [
-         "Was ist jetzt in Gefahr?",
-         "der direkte Weg ins Achtelfinale"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welches Team gewinnt dieses Jahr die Champions League? Was denkst du?",
-      "Hast du schon einmal ein Spiel im Stadion gesehen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "fehler",
-       "titel": "Inversion",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Dann",
-          "Lille",
-          "hat",
-          "das",
-          "Spiel",
-          "gedreht."
-         ],
-         "fehler": 2,
-         "korrektur": "Dann hat Lille das Spiel gedreht.",
-         "erkl": "Wiederholung: Nach Adverbien wie hoffentlich, dann, vielleicht, ab sofort am Satzanfang kommt sofort das Verb."
-        },
-        {
-         "woerter": [
-          "Hoffentlich",
-          "Bayern",
-          "gewinnt",
-          "das",
-          "nächste",
-          "Spiel."
-         ],
-         "fehler": 2,
-         "korrektur": "Hoffentlich gewinnt Bayern das nächste Spiel.",
-         "erkl": "Wiederholung: Nach Adverbien wie hoffentlich, dann, vielleicht, ab sofort am Satzanfang kommt sofort das Verb."
-        },
-        {
-         "woerter": [
-          "Ab",
-          "sofort",
-          "die",
-          "Spieler",
-          "trainieren",
-          "mehr."
-         ],
-         "fehler": 4,
-         "korrektur": "Ab sofort trainieren die Spieler mehr.",
-         "erkl": "Wiederholung: Nach Adverbien wie hoffentlich, dann, vielleicht, ab sofort am Satzanfang kommt sofort das Verb."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "um … zu",
-       "anweisung": "Ergänze mit zu.",
-       "items": [
-        {
-         "text": "Bayern muss gewinnen, um direkt ins Achtelfinale ___. (kommen)",
-         "loesung": [
-          "zu kommen"
-         ]
-        },
-        {
-         "text": "Die Spieler trainieren, um besser ___. (werden)",
-         "loesung": [
-          "zu werden"
-         ]
-        },
-        {
-         "text": "Fans fahren nach Lille, um das Spiel ___. (sehen)",
-         "loesung": [
-          "zu sehen"
-         ]
-        }
-       ],
-       "regel": "Wiederholung: um … zu + Infinitiv am Ende. Bei trennbaren Verben steht zu in der Mitte: einzukaufen."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "gewinnen",
-         "verlieren"
-        ],
-        [
-         "der Sieg",
-         "die Niederlage"
-        ],
-        [
-         "vorne",
-         "hinten"
-        ],
-        [
-         "früh",
-         "spät"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Euclid entdeckt einen neuen Kometen",
-     "text": "Das Weltraumteleskop Euclid von der europäischen Raumfahrtagentur ESA soll eigentlich ferne Galaxien fotografieren. Jetzt hat es zum ersten Mal einen unbekannten Kometen entdeckt.\n\nEin Doktorand an der Universität Helsinki hat auf Fotos vom September eine kleine Spur gesehen. Er hat eine spezielle Software benutzt. Im Oktober haben Experten bestätigt: Das ist ein neuer Komet. Er heißt jetzt „C/2026 S1 (Euclid)“ und ist ungefähr 1,3 Milliarden Kilometer von der Erde entfernt. Ein ESA-Forscher spricht von einem glücklichen Zufall.",
-     "vokabeln": [
-      {
-       "de": "das Weltraumteleskop",
-       "im_text": "Weltraumteleskop",
-       "erkl": "ein Teleskop im All; es macht Fotos von Sternen"
-      },
-      {
-       "de": "entdecken",
-       "im_text": "entdeckt",
-       "erkl": "etwas Neues zum ersten Mal finden"
-      },
-      {
-       "de": "der Doktorand",
-       "im_text": "Doktorand",
-       "erkl": "eine Person; sie schreibt an der Uni eine große Forschungsarbeit"
-      },
-      {
-       "de": "die Spur",
-       "im_text": "Spur",
-       "erkl": "eine Linie; sie zeigt, wo sich etwas bewegt hat"
-      },
-      {
-       "de": "bestätigen",
-       "im_text": "bestätigt",
-       "erkl": "sagen: Ja, das ist richtig."
-      },
-      {
-       "de": "entfernt",
-       "im_text": "entfernt",
-       "erkl": "weit weg"
-      },
-      {
-       "de": "der Zufall",
-       "im_text": "Zufall",
-       "erkl": "etwas passiert, aber niemand hat es geplant"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was soll Euclid eigentlich fotografieren?",
-       "optionen": [
-        "Kometen",
-        "ferne Galaxien",
-        "die Erde"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Doktorand arbeitet an der Universität Helsinki.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Fotos sind vom Oktober.",
-       "richtig": false,
-       "erkl": "Die Fotos sind vom September. Im Oktober haben Experten den Kometen bestätigt."
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum spricht ein Forscher von einem glücklichen Zufall?",
-       "loesung": "Weil Euclid eigentlich Galaxien fotografieren soll und keine Kometen sucht."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Von wann sind die Fotos?",
-         "vom September"
-        ],
-        [
-         "Was hat der Doktorand benutzt?",
-         "eine spezielle Software"
-        ],
-        [
-         "Wie weit ist der Komet entfernt?",
-         "ungefähr 1,3 Milliarden Kilometer"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Interessierst du dich für das Weltall? Warum (nicht)?",
-      "Glaubst du, man findet in Zukunft noch viele neue Kometen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "fehler",
-       "titel": "dass-Sätze",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Experten",
-          "sagen,",
-          "dass",
-          "es",
-          "ist",
-          "ein",
-          "neuer",
-          "Komet."
-         ],
-         "fehler": 4,
-         "korrektur": "Experten sagen, dass es ein neuer Komet ist.",
-         "erkl": "Im dass-Satz steht das Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Ich",
-          "finde",
-          "toll,",
-          "dass",
-          "Euclid",
-          "hat",
-          "einen",
-          "Kometen",
-          "entdeckt."
-         ],
-         "fehler": 5,
-         "korrektur": "Ich finde toll, dass Euclid einen Kometen entdeckt hat.",
-         "erkl": "Im dass-Satz steht das Verb am Ende (hier: entdeckt hat)."
-        }
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "Inversion",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Dann",
-          "die",
-          "Experten",
-          "haben",
-          "den",
-          "Kometen",
-          "bestätigt."
-         ],
-         "fehler": 3,
-         "korrektur": "Dann haben die Experten den Kometen bestätigt.",
-         "erkl": "Wiederholung: Nach Adverbien wie hoffentlich, dann, vielleicht, ab sofort am Satzanfang kommt sofort das Verb."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Verb → Nomen",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "entdecken → die ___",
-         "loesung": [
-          "Entdeckung"
-         ]
-        },
-        {
-         "text": "bestätigen → die ___",
-         "loesung": [
-          "Bestätigung"
-         ]
-        },
-        {
-         "text": "forschen → die ___",
-         "loesung": [
-          "Forschung"
-         ]
-        },
-        {
-         "text": "benutzen → die ___",
-         "loesung": [
-          "Benutzung"
-         ]
-        }
-       ],
-       "regel": "Viele Verben → Nomen mit -ung (immer die)."
       }
      ]
     }

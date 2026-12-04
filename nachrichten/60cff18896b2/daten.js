@@ -4,6 +4,991 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-04",
+   "nachrichten": [
+    {
+     "kategorie": "Gesellschaft",
+     "titel": "Bonn: Erster Nationaler Kinder- und Jugendgipfel",
+     "text": "In Bonn findet seit Donnerstag der erste Nationale Kinder- und Jugendgipfel statt. Rund 500 junge Menschen aus ganz Deutschland zwischen 6 und 27 Jahren treffen sich bis Samstag im World Conference Center. Eröffnet hat das Treffen Bundesjugendministerin Karin Prien (CDU) zusammen mit Bonns Oberbürgermeister Guido Déus. Laut Bundesregierung ist der Gipfel ihre zentrale jugendpolitische Veranstaltung in dieser Legislaturperiode.\n\nUnter dem Motto „Stark durch junge Stimmen“ diskutieren die Teilnehmenden über gerechte Bildungschancen, über den Schutz von Kindern und Jugendlichen in der digitalen Welt und über psychische Gesundheit. Heute stellen sich Prien und der nordrhein-westfälische Ministerpräsident Hendrik Wüst den Fragen der jungen Leute. Die Ideen sollen später in die Arbeit der Bundesregierung einfließen.",
+     "vokabeln": [
+      {
+       "de": "eröffnen",
+       "im_text": "Eröffnet",
+       "erkl": "etwas offiziell beginnen lassen"
+      },
+      {
+       "de": "die Veranstaltung",
+       "im_text": "Veranstaltung",
+       "erkl": "ein organisiertes Ereignis, z. B. ein Treffen oder ein Konzert"
+      },
+      {
+       "de": "die Legislaturperiode",
+       "im_text": "Legislaturperiode",
+       "erkl": "die Zeit zwischen zwei Wahlen, in der ein Parlament arbeitet"
+      },
+      {
+       "de": "gerecht",
+       "im_text": "gerechte",
+       "erkl": "fair, für alle gleich gut"
+      },
+      {
+       "de": "die Bildungschance",
+       "im_text": "Bildungschancen",
+       "erkl": "die Möglichkeit, eine gute Schule und Ausbildung zu bekommen"
+      },
+      {
+       "de": "sich den Fragen stellen",
+       "im_text": "stellen sich",
+       "erkl": "bereit sein, Fragen zu beantworten"
+      },
+      {
+       "de": "einfließen in",
+       "im_text": "einfließen",
+       "erkl": "ein Teil von etwas werden"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie lange dauert der Gipfel?",
+       "optionen": [
+        "nur einen Tag",
+        "von Donnerstag bis Samstag",
+        "eine ganze Woche"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Gipfel findet zum ersten Mal statt.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Am Gipfel nehmen nur Erwachsene teil.",
+       "richtig": false,
+       "erkl": "Es kommen junge Menschen zwischen 6 und 27 Jahren."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wer hat den Gipfel eröffnet?",
+         "Karin Prien und Guido Déus"
+        ],
+        [
+         "Wo findet er statt?",
+         "im World Conference Center in Bonn"
+        ],
+        [
+         "Wer beantwortet heute Fragen?",
+         "Prien und Hendrik Wüst"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Über welche drei Themen wird diskutiert?",
+       "loesung": "Über gerechte Bildungschancen, den Schutz in der digitalen Welt und psychische Gesundheit."
+      }
+     ],
+     "diskussion": [
+      "Sollten Jugendliche mehr politische Mitsprache haben? Wie könnte das aussehen?",
+      "Welches der drei Themen ist für junge Menschen am wichtigsten?",
+      "Kann so ein Gipfel wirklich etwas verändern?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Futur mit werden",
+       "anweisung": "Schreib die richtige Form von werden.",
+       "items": [
+        {
+         "text": "Die Ideen ___ in die Arbeit der Regierung einfließen.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "Heute ___ Prien Fragen beantworten.",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Ich ___ nächstes Jahr auch teilnehmen.",
+         "loesung": [
+          "werde"
+         ]
+        },
+        {
+         "text": "___ du dich anmelden?",
+         "loesung": [
+          "Wirst"
+         ]
+        }
+       ],
+       "regel": "Futur I: werden + Infinitiv am Satzende: Die Kälte wird anhalten. Wiederholung (20.11.): ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Reflexive Verben",
+       "anweisung": "Schreib das Reflexivpronomen.",
+       "items": [
+        {
+         "text": "Heute stellen ___ Prien und Wüst den Fragen.",
+         "loesung": [
+          "sich"
+         ]
+        },
+        {
+         "text": "Die Teilnehmenden treffen ___ in Bonn.",
+         "loesung": [
+          "sich"
+         ]
+        },
+        {
+         "text": "Ich interessiere ___ für Politik.",
+         "loesung": [
+          "mich"
+         ]
+        },
+        {
+         "text": "Wir freuen ___ auf den Gipfel.",
+         "loesung": [
+          "uns"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (20.11.): sich vorstellen – ich stelle mich vor, du stellst dich vor, wir stellen uns vor."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "wenn-Sätze",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Wenn junge Menschen mitreden dürfen, …",
+         "optionen": [
+          "werden sie aktiver.",
+          "sie werden aktiver."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Politik wird besser, wenn …",
+         "optionen": [
+          "sie hört den Jugendlichen zu.",
+          "sie den Jugendlichen zuhört."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Wenn ich Zeit habe, …",
+         "optionen": [
+          "ich gehe zu einer Diskussion.",
+          "gehe ich zu einer Diskussion."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "wenn/falls-Satz: Verb am Ende. Steht er vorne, beginnt der Hauptsatz mit dem Verb: Wenn es glatt ist, fahren die Busse langsamer."
+      }
+     ]
+    },
+    {
+     "kategorie": "Wirtschaft",
+     "titel": "Nvidia-Chef Huang im US-Senat unter Druck",
+     "text": "Nvidia-Chef Jensen Huang musste sich am Donnerstag mehrere Stunden lang den Fragen des Bankenausschusses im US-Senat stellen. Der Ausschuss ist unter anderem für Exportkontrollen zuständig. Im Mittelpunkt stand die Firma Megaspeed aus Singapur. Sie soll Nvidia-Chips, die für künstliche Intelligenz gebraucht werden, verbotenerweise nach China weitergeleitet haben. Die USA verbieten den Export ihrer modernsten Chips dorthin.\n\nHuang räumte zum ersten Mal öffentlich ein, dass er davon ausgeht, dass Rechner mit Nvidia-Chips nach China geschmuggelt wurden. Nach seinen Angaben hat Nvidia Teams nach Malaysia geschickt, die aber keine Beweise gefunden haben. Der Ausschussvorsitzende Tim Scott sieht die nationale Sicherheit der USA in Gefahr. Der Senat will weiter ermitteln.",
+     "vokabeln": [
+      {
+       "de": "der Ausschuss",
+       "im_text": "Ausschuss",
+       "erkl": "eine kleine Gruppe im Parlament, die ein Thema genau bearbeitet"
+      },
+      {
+       "de": "zuständig für",
+       "im_text": "zuständig",
+       "erkl": "man hat die Aufgabe und die Verantwortung für etwas"
+      },
+      {
+       "de": "im Mittelpunkt stehen",
+       "im_text": "Mittelpunkt",
+       "erkl": "das wichtigste Thema sein"
+      },
+      {
+       "de": "weiterleiten",
+       "im_text": "weitergeleitet",
+       "erkl": "etwas, das man bekommen hat, an jemand anderen geben"
+      },
+      {
+       "de": "einräumen",
+       "im_text": "räumte",
+       "erkl": "zugeben, dass etwas stimmt (hier: räumte … ein)"
+      },
+      {
+       "de": "der Beweis",
+       "im_text": "Beweise",
+       "erkl": "etwas, das zeigt, dass eine Behauptung wahr ist"
+      },
+      {
+       "de": "ermitteln",
+       "im_text": "ermitteln",
+       "erkl": "genau untersuchen, was passiert ist"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was wird Megaspeed vorgeworfen?",
+       "optionen": [
+        "Sie hat Chips gestohlen.",
+        "Sie soll Chips verbotenerweise nach China weitergeleitet haben.",
+        "Sie hat zu hohe Preise verlangt."
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Bankenausschuss ist auch für Exportkontrollen zuständig.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Nvidias Teams haben in Malaysia klare Beweise gefunden.",
+       "richtig": false,
+       "erkl": "Sie haben keine Beweise gefunden."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Woher kommt Megaspeed?",
+         "aus Singapur"
+        ],
+        [
+         "Wer leitet den Ausschuss?",
+         "Tim Scott"
+        ],
+        [
+         "Was will der Senat?",
+         "weiter ermitteln"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Was hat Huang zum ersten Mal öffentlich eingeräumt?",
+       "loesung": "Dass er davon ausgeht, dass Rechner mit Nvidia-Chips nach China geschmuggelt wurden."
+      }
+     ],
+     "diskussion": [
+      "Sind Exportverbote für Technik sinnvoll? Warum (nicht)?",
+      "Wie stark sollte die Politik große Technikfirmen kontrollieren?",
+      "Welche Rolle spielt künstliche Intelligenz in deinem Alltag?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Partizip II",
+       "anweisung": "Schreib das Partizip.",
+       "items": [
+        {
+         "text": "Rechner wurden nach China ___. (schmuggeln)",
+         "loesung": [
+          "geschmuggelt"
+         ]
+        },
+        {
+         "text": "Nvidia hat Teams nach Malaysia ___. (schicken)",
+         "loesung": [
+          "geschickt"
+         ]
+        },
+        {
+         "text": "Die Teams haben keine Beweise ___. (finden)",
+         "loesung": [
+          "gefunden"
+         ]
+        },
+        {
+         "text": "Megaspeed soll Chips ___ haben. (weiterleiten)",
+         "loesung": [
+          "weitergeleitet"
+         ]
+        },
+        {
+         "text": "Huang hat es öffentlich ___. (einräumen)",
+         "loesung": [
+          "eingeräumt"
+         ]
+        }
+       ],
+       "regel": "Partizip II: ge- + Stamm + -t/-en. Verben auf -ieren und mit be-, er-, ver- ohne ge-. Trennbare Verben: ein-ge-räumt."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "werden",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Der Senat ___ weiter ermitteln.",
+         "optionen": [
+          "wird",
+          "werden"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Chips ___ für künstliche Intelligenz gebraucht.",
+         "optionen": [
+          "wird",
+          "werden"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ich ___ die Nachrichten weiter verfolgen.",
+         "optionen": [
+          "werde",
+          "wird"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ihr ___ bestimmt auch davon hören.",
+         "optionen": [
+          "werden",
+          "werdet"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "werden + Infinitiv = Futur (wird ermitteln). werden + Partizip II = Passiv (werden gebraucht)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "wenn-Sätze",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Wenn Chips nach China gelangen, …",
+         "optionen": [
+          "ist das verboten.",
+          "das ist verboten."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Der Senat lädt Huang erneut vor, wenn …",
+         "optionen": [
+          "er braucht mehr Informationen.",
+          "er mehr Informationen braucht."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Wenn ich einen neuen Computer kaufe, …",
+         "optionen": [
+          "achte ich auf den Preis.",
+          "ich achte auf den Preis."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "wenn/falls-Satz: Verb am Ende. Steht er vorne, beginnt der Hauptsatz mit dem Verb: Wenn es glatt ist, fahren die Busse langsamer."
+      }
+     ]
+    },
+    {
+     "kategorie": "Politik",
+     "titel": "Frankreich: Lecornu will den Haushalt vor Weihnachten",
+     "text": "In Frankreich wird der Streit um den Haushalt für 2027 immer schärfer. Premierminister Sébastien Lecornu möchte, dass das Budget noch vor Weihnachten beschlossen wird. In einem Interview mit der Zeitung „Le Figaro“ hat er erklärt, dass er dafür auch den Artikel 49.3 der Verfassung nicht ausschließt. Mit diesem Artikel kann die Regierung ein Gesetz ohne Abstimmung durch die Nationalversammlung bringen. Die Abgeordneten können dann aber mit einem Misstrauensantrag die Regierung stürzen.\n\nLecornus Regierung hat keine eigene Mehrheit, und das Rassemblement National droht, gegen das Budget zu stimmen. Für den Notfall hat Lecornu den Staatsrat gebeten, ein Sondergesetz vorzubereiten, falls es bis Jahresende keinen Haushalt gibt.",
+     "vokabeln": [
+      {
+       "de": "der Haushalt",
+       "im_text": "Haushalt",
+       "erkl": "der Plan, wie viel Geld der Staat in einem Jahr einnimmt und ausgibt"
+      },
+      {
+       "de": "beschließen",
+       "im_text": "beschlossen",
+       "erkl": "offiziell entscheiden"
+      },
+      {
+       "de": "ausschließen",
+       "im_text": "ausschließt",
+       "erkl": "sagen, dass etwas sicher nicht passiert"
+      },
+      {
+       "de": "die Abstimmung",
+       "im_text": "Abstimmung",
+       "erkl": "alle sagen Ja oder Nein, und die Mehrheit entscheidet"
+      },
+      {
+       "de": "der Misstrauensantrag",
+       "im_text": "Misstrauensantrag",
+       "erkl": "ein Antrag im Parlament, um die Regierung abzusetzen"
+      },
+      {
+       "de": "die Mehrheit",
+       "im_text": "Mehrheit",
+       "erkl": "mehr als die Hälfte der Stimmen"
+      },
+      {
+       "de": "drohen",
+       "im_text": "droht",
+       "erkl": "sagen, dass man etwas Negatives tun wird"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Bis wann möchte Lecornu das Budget beschließen?",
+       "optionen": [
+        "bis Ostern",
+        "vor Weihnachten",
+        "im Sommer 2027"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Mit Artikel 49.3 kann ein Gesetz ohne Abstimmung durch die Nationalversammlung kommen.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Lecornus Regierung hat eine sichere Mehrheit.",
+       "richtig": false,
+       "erkl": "Sie hat keine eigene Mehrheit."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wem hat Lecornu ein Interview gegeben?",
+         "„Le Figaro“"
+        ],
+        [
+         "Wer droht, gegen das Budget zu stimmen?",
+         "das Rassemblement National"
+        ],
+        [
+         "Was soll der Staatsrat vorbereiten?",
+         "ein Sondergesetz"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Welches Risiko hat die Regierung, wenn sie Artikel 49.3 nutzt?",
+       "loesung": "Die Abgeordneten können sie mit einem Misstrauensantrag stürzen."
+      }
+     ],
+     "diskussion": [
+      "Ist es demokratisch, ein Gesetz ohne Abstimmung zu beschließen?",
+      "Was sollte eine Regierung ohne Mehrheit tun?",
+      "Wie erlebst du die politische Lage in Frankreich gerade?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Futur mit werden",
+       "anweisung": "Schreib die richtige Form von werden.",
+       "items": [
+        {
+         "text": "Lecornu ___ vielleicht den Artikel 49.3 nutzen.",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Die Abgeordneten ___ dann wohl einen Misstrauensantrag stellen.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "Ich ___ die Debatte im Fernsehen anschauen.",
+         "loesung": [
+          "werde"
+         ]
+        },
+        {
+         "text": "___ ihr am Sonntag wählen gehen?",
+         "loesung": [
+          "Werdet"
+         ]
+        }
+       ],
+       "regel": "Futur I: werden + Infinitiv am Satzende: Die Kälte wird anhalten. Wiederholung (20.11.): ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Partizip II",
+       "anweisung": "Schreib das Partizip.",
+       "items": [
+        {
+         "text": "beschließen → das Budget wird ___",
+         "loesung": [
+          "beschlossen"
+         ]
+        },
+        {
+         "text": "erklären → er hat ___",
+         "loesung": [
+          "erklärt"
+         ]
+        },
+        {
+         "text": "bitten → er hat den Staatsrat ___",
+         "loesung": [
+          "gebeten"
+         ]
+        },
+        {
+         "text": "vorbereiten → das Gesetz ist ___",
+         "loesung": [
+          "vorbereitet"
+         ]
+        },
+        {
+         "text": "stürzen → die Regierung wurde ___",
+         "loesung": [
+          "gestürzt"
+         ]
+        }
+       ],
+       "regel": "Partizip II: ge- + Stamm + -t/-en. Verben auf -ieren und mit be-, er-, ver- ohne ge-. Trennbare Verben: ein-ge-räumt."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "wenn- und falls-Sätze",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Falls es keinen Haushalt gibt, …",
+         "optionen": [
+          "braucht Frankreich ein Sondergesetz.",
+          "Frankreich braucht ein Sondergesetz."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Regierung fällt, wenn …",
+         "optionen": [
+          "eine Mehrheit stimmt dem Antrag zu.",
+          "eine Mehrheit dem Antrag zustimmt."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Wenn Lecornu 49.3 nutzt, …",
+         "optionen": [
+          "riskiert er einen Misstrauensantrag.",
+          "er riskiert einen Misstrauensantrag."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "falls = wenn (vielleicht passiert es). wenn/falls-Satz: Verb am Ende. Steht er vorne, beginnt der Hauptsatz mit dem Verb: Wenn es glatt ist, fahren die Busse langsamer."
+      }
+     ]
+    },
+    {
+     "kategorie": "Gesundheit",
+     "titel": "Sauna: Verändert die Hitze den Stoffwechsel?",
+     "text": "Ein Saunagang tut nicht nur gut, er könnte auch den Stoffwechsel verändern. Das legt eine neue Studie nahe, die in der Fachzeitschrift „Mayo Clinic Proceedings“ erschienen ist. Die Forscher haben zwei Untersuchungen kombiniert. Zuerst haben sie 63 Menschen untersucht, die regelmäßig in die Sauna gehen. Nach einem Saunagang von etwa 30 Minuten sanken die Blutfette, während die Ketonkörper stiegen. Das deutet darauf hin, dass der Körper mehr Fett zur Energiegewinnung nutzt.\n\nIm zweiten Teil wurden 47 Menschen, die sich bisher wenig bewegt hatten, acht Wochen lang in drei Gruppen eingeteilt: nur Training, Training plus Sauna oder keine Veränderung. Mit Sauna sank das „schlechte“ LDL-Cholesterin stärker als nur mit Training. Die Forscher betonen aber: Ob die Sauna wirklich vor Herzkrankheiten schützt, beweist die Studie nicht.",
+     "vokabeln": [
+      {
+       "de": "der Stoffwechsel",
+       "im_text": "Stoffwechsel",
+       "erkl": "alle Vorgänge im Körper, mit denen er Nahrung in Energie umwandelt"
+      },
+      {
+       "de": "die Fachzeitschrift",
+       "im_text": "Fachzeitschrift",
+       "erkl": "eine Zeitschrift für Experten, z. B. für Ärzte"
+      },
+      {
+       "de": "regelmäßig",
+       "im_text": "regelmäßig",
+       "erkl": "immer wieder, in festen Abständen"
+      },
+      {
+       "de": "sinken",
+       "im_text": "sanken",
+       "erkl": "weniger oder niedriger werden"
+      },
+      {
+       "de": "die Energiegewinnung",
+       "im_text": "Energiegewinnung",
+       "erkl": "wie der Körper Energie herstellt"
+      },
+      {
+       "de": "einteilen",
+       "im_text": "eingeteilt",
+       "erkl": "in Gruppen aufteilen"
+      },
+      {
+       "de": "betonen",
+       "im_text": "betonen",
+       "erkl": "deutlich sagen, dass etwas wichtig ist"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie lange dauerte der Saunagang im ersten Teil?",
+       "optionen": [
+        "etwa 10 Minuten",
+        "etwa 30 Minuten",
+        "etwa zwei Stunden"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Nach dem Saunagang stiegen die Blutfette.",
+       "richtig": false,
+       "erkl": "Die Blutfette sanken, die Ketonkörper stiegen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Studie beweist nicht, dass die Sauna vor Herzkrankheiten schützt.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie viele Menschen waren im ersten Teil dabei?",
+         "63"
+        ],
+        [
+         "Wie lange dauerte der zweite Teil?",
+         "acht Wochen"
+        ],
+        [
+         "Welche Gruppe hatte beim LDL das beste Ergebnis?",
+         "Training plus Sauna"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Was zeigt der Anstieg der Ketonkörper?",
+       "loesung": "Dass der Körper mehr Fett zur Energiegewinnung nutzt."
+      }
+     ],
+     "diskussion": [
+      "Gehst du in die Sauna? Warum (nicht)?",
+      "Wie sehr vertraust du Studien, wenn es um Gesundheit geht?",
+      "Was tust du im Winter für deine Gesundheit?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Partizip II",
+       "anweisung": "Schreib das Partizip.",
+       "items": [
+        {
+         "text": "erscheinen → die Studie ist ___",
+         "loesung": [
+          "erschienen"
+         ]
+        },
+        {
+         "text": "kombinieren → sie haben ___",
+         "loesung": [
+          "kombiniert"
+         ]
+        },
+        {
+         "text": "untersuchen → sie haben ___",
+         "loesung": [
+          "untersucht"
+         ]
+        },
+        {
+         "text": "einteilen → sie wurden ___",
+         "loesung": [
+          "eingeteilt"
+         ]
+        },
+        {
+         "text": "beweisen → es ist nicht ___",
+         "loesung": [
+          "bewiesen"
+         ]
+        }
+       ],
+       "regel": "Partizip II: ge- + Stamm + -t/-en. Verben auf -ieren und mit be-, er-, ver- ohne ge-. Trennbare Verben: ein-ge-räumt."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Reflexive Verben",
+       "anweisung": "Wähle das richtige Pronomen.",
+       "items": [
+        {
+         "text": "Viele Menschen bewegen ___ zu wenig.",
+         "optionen": [
+          "sich",
+          "ihnen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich entspanne ___ in der Sauna.",
+         "optionen": [
+          "mir",
+          "mich"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Kannst du ___ vorstellen, jeden Tag in die Sauna zu gehen?",
+         "optionen": [
+          "dich",
+          "dir"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Wir fühlen ___ nach der Sauna gut.",
+         "optionen": [
+          "uns",
+          "unser"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (20.11.): sich vorstellen = se présenter (ich stelle mich vor). sich etwas vorstellen = imaginer (ich stelle mir das vor)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "wenn-Sätze",
+       "anweisung": "Schreib das Verb in der richtigen Form.",
+       "items": [
+        {
+         "text": "Wenn man regelmäßig in die Sauna ___, sinken vielleicht die Blutfette. (gehen)",
+         "loesung": [
+          "geht"
+         ]
+        },
+        {
+         "text": "Wenn ich Zeit habe, ___ ich in die Sauna. (gehen)",
+         "loesung": [
+          "gehe"
+         ]
+        },
+        {
+         "text": "Wenn die Studie stimmt, ___ die Sauna gut für den Stoffwechsel. (sein)",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Ich trinke viel Wasser, wenn ich in der Sauna ___. (sein)",
+         "loesung": [
+          "bin"
+         ]
+        }
+       ],
+       "regel": "wenn/falls-Satz: Verb am Ende. Steht er vorne, beginnt der Hauptsatz mit dem Verb: Wenn es glatt ist, fahren die Busse langsamer."
+      }
+     ]
+    },
+    {
+     "kategorie": "Wetter",
+     "titel": "Balkan: Sibirische Kälte mit bis zu minus 20 Grad",
+     "text": "Auf dem Balkan ist es schon Anfang Dezember bitterkalt. Eine Kältewelle aus Sibirien hat die Region erreicht. Behörden in mehreren Ländern warnen vor Temperaturen von bis zu minus 20 Grad. Sie raten den Menschen, vor allem am frühen Morgen und am späten Abend möglichst nicht aus dem Haus zu gehen.\n\nIn Serbien rechnet der Meteorologe Ivan Ristić damit, dass die Temperaturen in den Bergen auf bis zu minus 15 Grad fallen. Selbst in der Hauptstadt Belgrad könnten die Höchstwerte tagsüber bei minus zwei bis minus drei Grad liegen. Meteorologen erwarten, dass die Kälte bis Mitte Dezember anhält. In Deutschland sieht der Deutsche Wetterdienst dagegen bis zum 12. Dezember keinen solchen Kälteeinbruch, wohl aber Frost, Nebel und Glätte.",
+     "vokabeln": [
+      {
+       "de": "bitterkalt",
+       "im_text": "bitterkalt",
+       "erkl": "extrem kalt"
+      },
+      {
+       "de": "die Kältewelle",
+       "im_text": "Kältewelle",
+       "erkl": "mehrere Tage oder Wochen mit sehr kaltem Wetter"
+      },
+      {
+       "de": "warnen vor",
+       "im_text": "warnen",
+       "erkl": "auf eine Gefahr hinweisen"
+      },
+      {
+       "de": "raten",
+       "im_text": "raten",
+       "erkl": "einen Tipp geben, was man tun soll"
+      },
+      {
+       "de": "rechnen mit",
+       "im_text": "rechnet",
+       "erkl": "erwarten, dass etwas passiert"
+      },
+      {
+       "de": "anhalten",
+       "im_text": "anhält",
+       "erkl": "weiter dauern, nicht aufhören"
+      },
+      {
+       "de": "die Glätte",
+       "im_text": "Glätte",
+       "erkl": "Straßen und Wege sind rutschig wie Eis"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Woher kommt die Kältewelle?",
+       "optionen": [
+        "aus Sibirien",
+        "aus Skandinavien",
+        "vom Atlantik"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "In Deutschland erwartet der Wetterdienst bis zum 12. Dezember eine ähnlich starke Kälte.",
+       "richtig": false,
+       "erkl": "Er sieht keinen solchen Kälteeinbruch, aber Frost, Nebel und Glätte."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Behörden raten, morgens und abends möglichst drinnen zu bleiben.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie kalt kann es auf dem Balkan werden?",
+         "bis zu minus 20 Grad"
+        ],
+        [
+         "Wie kalt könnte es in Serbiens Bergen werden?",
+         "bis zu minus 15 Grad"
+        ],
+        [
+         "Bis wann soll die Kälte anhalten?",
+         "bis Mitte Dezember"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Womit muss man in Deutschland rechnen?",
+       "loesung": "Mit Frost, Nebel und Glätte."
+      }
+     ],
+     "diskussion": [
+      "Wie gehst du mit extremer Kälte um?",
+      "Welche Probleme bringt eine Kältewelle für Städte und den Verkehr?",
+      "Gehst du auch im Winter in die Berge? Worauf muss man dann achten?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Futur mit werden",
+       "anweisung": "Schreib die richtige Form von werden.",
+       "items": [
+        {
+         "text": "Die Kälte ___ wohl bis Mitte Dezember anhalten.",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Wir ___ dicke Jacken brauchen.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "Ihr ___ in den Bergen frieren.",
+         "loesung": [
+          "werdet"
+         ]
+        },
+        {
+         "text": "Ich ___ morgen zu Hause bleiben.",
+         "loesung": [
+          "werde"
+         ]
+        }
+       ],
+       "regel": "Futur I: werden + Infinitiv am Satzende: Die Kälte wird anhalten. Wiederholung (20.11.): ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Winter in der Stadt",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Glätte",
+         "Straßen sind rutschig wie Eis"
+        ],
+        [
+         "der Nebel",
+         "man sieht nicht weit"
+        ],
+        [
+         "der Frost",
+         "die Temperatur ist unter null Grad"
+        ],
+        [
+         "der Winterdienst",
+         "bringt Salz auf die Straßen"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "wenn-Sätze",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Wenn es glatt ist, …",
+         "optionen": [
+          "fahren die Busse langsamer.",
+          "die Busse fahren langsamer."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Man soll drinnen bleiben, wenn …",
+         "optionen": [
+          "es ist minus 20 Grad.",
+          "es minus 20 Grad ist."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Wenn ich friere, …",
+         "optionen": [
+          "trinke ich einen Tee.",
+          "ich trinke einen Tee."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "wenn/falls-Satz: Verb am Ende. Steht er vorne, beginnt der Hauptsatz mit dem Verb: Wenn es glatt ist, fahren die Busse langsamer."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-02",
    "nachrichten": [
     {
@@ -3797,973 +4782,6 @@ window.NACHRICHTEN = {
         }
        ],
        "regel": "wenn-Satz vorne → Hauptsatz beginnt mit dem Verb. Im wenn-Satz steht das Verb am Ende."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-26",
-   "nachrichten": [
-    {
-     "kategorie": "Politik",
-     "titel": "EU-Sondergipfel: Ringen um den Haushalt",
-     "text": "Die Staats- und Regierungschefs der EU treffen sich heute in Brüssel zu einem Sondergipfel. Es geht um den langfristigen Haushalt für die Jahre 2028 bis 2034. Ratspräsident António Costa hat einen neuen Kompromiss vorgelegt: rund 1,78 Billionen Euro. Das sind etwa 204 Milliarden weniger, als die EU-Kommission geplant hatte. Neues Geld soll unter anderem aus einer Digitalsteuer kommen.\n\nTrotzdem sind viele Länder unzufrieden. Für Bundeskanzler Friedrich Merz ist der Vorschlag keine Grundlage für eine Einigung; Deutschland will noch stärker kürzen. Italiens Regierungschefin Giorgia Meloni warnt dagegen vor Kürzungen bei der Landwirtschaft und bei Geld für ärmere Regionen. Außerdem soll über neue Hilfen für die Ukraine gesprochen werden. Weil alle Länder zustimmen müssen, rechnen Beobachter frühestens beim Gipfel im Dezember mit einer Lösung.",
-     "vokabeln": [
-      {
-       "de": "der Sondergipfel",
-       "im_text": "Sondergipfel",
-       "erkl": "ein zusätzliches Treffen der Regierungschefs außerhalb des normalen Plans"
-      },
-      {
-       "de": "langfristig",
-       "im_text": "langfristigen",
-       "erkl": "für eine lange Zeit"
-      },
-      {
-       "de": "der Kompromiss",
-       "im_text": "Kompromiss",
-       "erkl": "eine Lösung, bei der jede Seite etwas nachgibt"
-      },
-      {
-       "de": "vorlegen",
-       "im_text": "vorgelegt",
-       "erkl": "einen Plan offiziell zeigen"
-      },
-      {
-       "de": "die Grundlage",
-       "im_text": "Grundlage",
-       "erkl": "die Basis, auf der man weiterarbeiten kann"
-      },
-      {
-       "de": "kürzen",
-       "im_text": "kürzen",
-       "erkl": "weniger Geld geben als vorher"
-      },
-      {
-       "de": "die Landwirtschaft",
-       "im_text": "Landwirtschaft",
-       "erkl": "die Arbeit der Bauern: Felder, Tiere, Lebensmittel"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viel Geld schlägt Costa vor?",
-       "optionen": [
-        "rund 1,78 Billionen Euro",
-        "204 Milliarden Euro",
-        "2 Billionen Euro"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Costas Plan ist größer als der Plan der Kommission.",
-       "richtig": false,
-       "erkl": "Er ist etwa 204 Milliarden Euro kleiner."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Meloni ist gegen Kürzungen in der Landwirtschaft.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Woher soll neues Geld kommen?",
-       "loesung": "Unter anderem aus einer Digitalsteuer."
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum gibt es wahrscheinlich heute noch keine Lösung?",
-       "loesung": "Weil alle Länder zustimmen müssen und viele unzufrieden sind."
-      }
-     ],
-     "diskussion": [
-      "Sollte die EU mehr oder weniger Geld ausgeben? Wofür?",
-      "Ist es sinnvoll, dass alle Länder zustimmen müssen?",
-      "Wie wichtig ist das Geld der EU für dein Land?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Futur mit werden",
-       "anweisung": "Ergänze die richtige Form von werden.",
-       "items": [
-        {
-         "text": "Die Länder ___ im Dezember weiter verhandeln.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "Im Dezember ___ es vielleicht eine Lösung geben.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "___ du die Nachrichten zum Gipfel verfolgen?",
-         "loesung": [
-          "Wirst"
-         ]
-        },
-        {
-         "text": "Ich ___ später mehr darüber lesen.",
-         "loesung": [
-          "werde"
-         ]
-        }
-       ],
-       "regel": "Futur I: werden + Infinitiv am Satzende: Er wird werben. (ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden)"
-      },
-      {
-       "typ": "fehler",
-       "titel": "wenn-Sätze",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Wenn",
-          "alle",
-          "Länder",
-          "zustimmen,",
-          "es",
-          "gibt",
-          "einen",
-          "neuen",
-          "Haushalt."
-         ],
-         "fehler": 5,
-         "korrektur": "Wenn alle Länder zustimmen, gibt es einen neuen Haushalt.",
-         "erkl": "Nach einem wenn-Satz am Anfang steht im Hauptsatz sofort das Verb: Wenn …, gibt es …"
-        },
-        {
-         "woerter": [
-          "Wenn",
-          "Deutschland",
-          "Nein",
-          "sagt,",
-          "die",
-          "Einigung",
-          "scheitert."
-         ],
-         "fehler": 6,
-         "korrektur": "Wenn Deutschland Nein sagt, scheitert die Einigung.",
-         "erkl": "Nach einem wenn-Satz am Anfang steht im Hauptsatz sofort das Verb: Wenn …, gibt es …"
-        }
-       ]
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "kürzen",
-         "erhöhen"
-        ],
-        [
-         "zufrieden",
-         "unzufrieden"
-        ],
-        [
-         "zustimmen",
-         "ablehnen"
-        ],
-        [
-         "langfristig",
-         "kurzfristig"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Davis Cup: Österreich trifft auf Spanien – und Alcaraz?",
-     "text": "Im Viertelfinale des Davis Cups trifft Österreich heute in Bologna auf Spanien. Beim Finalturnier der besten acht Nationen, das noch bis Sonntag läuft, ist es das letzte Viertelfinale. Die beiden Länder haben zuletzt 2012 gegeneinander gespielt.\n\nGroßes Thema ist Carlos Alcaraz: Der Spanier ist mit einer Verletzung am linken Oberschenkel nach Italien gereist und hat erst am Mittwoch wieder trainiert. Medien berichten, dass er vielleicht nur im Doppel antritt. Spaniens Teamchef David Ferrer hat seine Aufstellung zunächst nicht bekannt gegeben. Österreichs Kapitän Jürgen Melzer sieht trotzdem eine Chance, auch wenn Alcaraz spielt. Gespielt werden zwei Einzel und ein Doppel. Auch Deutschland mit Alexander Zverev ist heute im Einsatz – gegen Großbritannien.",
-     "vokabeln": [
-      {
-       "de": "das Viertelfinale",
-       "im_text": "Viertelfinale",
-       "erkl": "die Runde vor dem Halbfinale; acht Teams sind noch dabei"
-      },
-      {
-       "de": "treffen auf",
-       "im_text": "trifft",
-       "erkl": "gegen jemanden spielen"
-      },
-      {
-       "de": "die Verletzung",
-       "im_text": "Verletzung",
-       "erkl": "ein Schaden am Körper, zum Beispiel nach einem Sturz"
-      },
-      {
-       "de": "antreten",
-       "im_text": "antritt",
-       "erkl": "bei einem Wettkampf mitmachen, spielen"
-      },
-      {
-       "de": "die Aufstellung",
-       "im_text": "Aufstellung",
-       "erkl": "die Liste: Wer spielt?"
-      },
-      {
-       "de": "bekannt geben",
-       "im_text": "bekannt gegeben",
-       "erkl": "offiziell sagen"
-      },
-      {
-       "de": "im Einsatz sein",
-       "im_text": "Einsatz",
-       "erkl": "aktiv dabei sein, spielen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Bis wann läuft das Finalturnier?",
-       "optionen": [
-        "bis Freitag",
-        "bis Sonntag",
-        "bis Dezember"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Österreich und Spanien haben 2012 zuletzt gegeneinander gespielt.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Ferrer hat seine Aufstellung sofort bekannt gegeben.",
-       "richtig": false,
-       "erkl": "Er hat sie zunächst nicht bekannt gegeben."
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist Alcaraz ein großes Thema?",
-       "loesung": "Weil er eine Verletzung am linken Oberschenkel hat und vielleicht nur im Doppel spielt."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo wird gespielt?",
-         "in Bologna"
-        ],
-        [
-         "Wer ist Österreichs Kapitän?",
-         "Jürgen Melzer"
-        ],
-        [
-         "Gegen wen spielt Deutschland?",
-         "gegen Großbritannien"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Sollten verletzte Spieler trotzdem spielen, wenn es um viel geht?",
-      "Was ist schwerer: Einzel oder Doppel? Warum?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Ergänze das Partizip.",
-       "items": [
-        {
-         "text": "reisen → Alcaraz ist nach Italien ___.",
-         "loesung": [
-          "gereist"
-         ]
-        },
-        {
-         "text": "trainieren → Er hat am Mittwoch ___.",
-         "loesung": [
-          "trainiert"
-         ]
-        },
-        {
-         "text": "geben → Ferrer hat die Aufstellung nicht bekannt ___.",
-         "loesung": [
-          "gegeben"
-         ]
-        },
-        {
-         "text": "spielen → Sie haben 2012 gegeneinander ___.",
-         "loesung": [
-          "gespielt"
-         ]
-        }
-       ],
-       "regel": "Verben auf -ieren: ohne ge- (trainiert). Unregelmäßig: geben → gegeben."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "wenn oder werden?",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "___ Alcaraz spielt, ist es schwer für Österreich.",
-         "optionen": [
-          "Wenn",
-          "Wird"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Österreich ___ heute gegen Spanien spielen.",
-         "optionen": [
-          "wenn",
-          "wird"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ Österreich gewinnt, steht es im Halbfinale.",
-         "optionen": [
-          "Wenn",
-          "Wird"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Melzer ___ sein Team gut vorbereiten.",
-         "optionen": [
-          "wenn",
-          "wird"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Nach einem wenn-Satz am Anfang steht im Hauptsatz sofort das Verb: Wenn …, gibt es … Futur I: werden + Infinitiv am Satzende: Er wird werben. (ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden)"
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "gewinnen",
-         "verlieren"
-        ],
-        [
-         "verletzt",
-         "gesund"
-        ],
-        [
-         "Einzel",
-         "Doppel"
-        ],
-        [
-         "zuletzt",
-         "zuerst"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Kultur",
-     "titel": "Paris: Die Weltausstellung von 1867 in Fotos",
-     "text": "In Paris hat am Mittwoch eine neue Ausstellung der Archives nationales eröffnet. Sie heißt „Traverser le monde“ und zeigt Fotos der Weltausstellung von 1867. Damals kamen Länder aus der ganzen Welt nach Paris, um ihre Erfindungen, ihre Kunst und ihre Industrie zu präsentieren.\n\nDie Ausstellung ist in vier Kapitel gegliedert. Jedes Kapitel stellt eine Person in den Mittelpunkt – zum Beispiel den Fotografen Pierre Petit, der damals als Einziger auf dem Gelände fotografieren durfte. Besonders spannend: Alte 3D-Bilder aus dem Archiv wurden digitalisiert und mit maschinellem Lernen bearbeitet. So kann man die Weltausstellung heute virtuell erkunden. Der Eintritt ist frei, die Schau läuft bis zum 22. Februar 2027. Sie gehört zum Jubiläum „200 Jahre Fotografie“.",
-     "vokabeln": [
-      {
-       "de": "eröffnen",
-       "im_text": "eröffnet",
-       "erkl": "zum ersten Mal für Besucher öffnen"
-      },
-      {
-       "de": "die Weltausstellung",
-       "im_text": "Weltausstellung",
-       "erkl": "eine große internationale Messe; Länder zeigen ihre Erfindungen"
-      },
-      {
-       "de": "die Erfindung",
-       "im_text": "Erfindungen",
-       "erkl": "etwas Neues, das jemand entwickelt hat"
-      },
-      {
-       "de": "gliedern",
-       "im_text": "gegliedert",
-       "erkl": "in Teile ordnen"
-      },
-      {
-       "de": "das Gelände",
-       "im_text": "Gelände",
-       "erkl": "ein großes Stück Land, zum Beispiel für eine Messe"
-      },
-      {
-       "de": "erkunden",
-       "im_text": "erkunden",
-       "erkl": "etwas Neues anschauen und kennenlernen"
-      },
-      {
-       "de": "das Jubiläum",
-       "im_text": "Jubiläum",
-       "erkl": "ein besonderer Jahrestag, zum Beispiel 100 Jahre"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie lange läuft die Ausstellung?",
-       "optionen": [
-        "bis Weihnachten",
-        "bis 22. Februar 2027",
-        "bis Ende 2027"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Eintritt kostet 15 Euro.",
-       "richtig": false,
-       "erkl": "Der Eintritt ist frei."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Pierre Petit durfte als Einziger auf dem Gelände fotografieren.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was haben die Länder 1867 in Paris gezeigt?",
-       "loesung": "Ihre Erfindungen, ihre Kunst und ihre Industrie."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "In wie viele Kapitel ist die Ausstellung gegliedert?",
-         "in vier"
-        ],
-        [
-         "Womit wurden die 3D-Bilder bearbeitet?",
-         "mit maschinellem Lernen"
-        ],
-        [
-         "Wozu gehört die Ausstellung?",
-         "zum Jubiläum „200 Jahre Fotografie“"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welche Erfindung würdest du heute auf einer Weltausstellung zeigen?",
-      "Gehst du gern in Ausstellungen? Welche hat dir zuletzt gefallen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Reflexive Verben",
-       "anweisung": "Wähle das richtige Pronomen.",
-       "items": [
-        {
-         "text": "Kannst du ___ vorstellen, wie Paris 1867 aussah?",
-         "optionen": [
-          "dir",
-          "dich"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich stelle ___ die Weltausstellung riesig vor.",
-         "optionen": [
-          "mich",
-          "mir"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Wir interessieren ___ für alte Fotos.",
-         "optionen": [
-          "uns",
-          "euch"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Besucher freuen ___ über den freien Eintritt.",
-         "optionen": [
-          "ihnen",
-          "sich"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Wiederholung: sich etwas vorstellen → Dativ (Ich stelle mir etwas vor). sich interessieren, sich freuen → Akkusativ (mich, dich, sich, uns)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Ergänze das Partizip.",
-       "items": [
-        {
-         "text": "eröffnen → Die Ausstellung hat am Mittwoch ___.",
-         "loesung": [
-          "eröffnet"
-         ]
-        },
-        {
-         "text": "digitalisieren → Die Bilder wurden ___.",
-         "loesung": [
-          "digitalisiert"
-         ]
-        },
-        {
-         "text": "bearbeiten → Sie wurden mit maschinellem Lernen ___.",
-         "loesung": [
-          "bearbeitet"
-         ]
-        },
-        {
-         "text": "kommen → 1867 sind viele Länder nach Paris ___.",
-         "loesung": [
-          "gekommen"
-         ]
-        }
-       ],
-       "regel": "Verben mit untrennbarem Präfix (er-, be-) und auf -ieren: ohne ge-."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Nomen und Verb",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "die Ausstellung",
-         "ausstellen"
-        ],
-        [
-         "die Erfindung",
-         "erfinden"
-        ],
-        [
-         "die Eröffnung",
-         "eröffnen"
-        ],
-        [
-         "die Bearbeitung",
-         "bearbeiten"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Politik",
-     "titel": "Frankreich: Nachtragshaushalt beschlossen, Budget 2027 offen",
-     "text": "In Frankreich hat das Parlament am Dienstagabend einen Nachtragshaushalt für 2026 beschlossen. Mit diesem Gesetz passt die Regierung die Ausgaben und Einnahmen am Ende des Jahres an. In der Nationalversammlung stimmten 135 Abgeordnete dafür und 64 dagegen; 89 Abgeordnete der Opposition enthielten sich. Auch der Senat hat zugestimmt.\n\nFür Premierminister Sébastien Lecornu ist das eine kleine Erleichterung. Seine Minderheitsregierung hat keine eigene Mehrheit und muss für jedes Gesetz Partner suchen. Die größere Aufgabe kommt aber noch: Der Haushalt für 2027 ist noch nicht beschlossen. Lecornu wirbt um einen Kompromiss mit den Parteien. Frankreich braucht den neuen Haushalt eigentlich noch vor dem Jahresende.",
-     "vokabeln": [
-      {
-       "de": "der Nachtragshaushalt",
-       "im_text": "Nachtragshaushalt",
-       "erkl": "ein zusätzlicher Haushalt, der den alten Plan ändert"
-      },
-      {
-       "de": "anpassen",
-       "im_text": "passt",
-       "erkl": "etwas ändern, damit es besser passt"
-      },
-      {
-       "de": "der/die Abgeordnete",
-       "im_text": "Abgeordnete",
-       "erkl": "ein Mitglied im Parlament"
-      },
-      {
-       "de": "sich enthalten",
-       "im_text": "enthielten",
-       "erkl": "bei einer Abstimmung weder Ja noch Nein sagen"
-      },
-      {
-       "de": "die Erleichterung",
-       "im_text": "Erleichterung",
-       "erkl": "ein gutes Gefühl, wenn ein Problem kleiner wird"
-      },
-      {
-       "de": "die Minderheitsregierung",
-       "im_text": "Minderheitsregierung",
-       "erkl": "eine Regierung ohne eigene Mehrheit im Parlament"
-      },
-      {
-       "de": "werben um",
-       "im_text": "wirbt",
-       "erkl": "versuchen, Unterstützung zu bekommen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Abgeordnete haben in der Nationalversammlung dafür gestimmt?",
-       "optionen": [
-        "64",
-        "89",
-        "135"
-       ],
-       "richtig": 2
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Haushalt für 2027 ist schon beschlossen.",
-       "richtig": false,
-       "erkl": "Er ist noch nicht beschlossen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Regierung von Lecornu hat keine eigene Mehrheit.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was passt die Regierung mit einem Nachtragshaushalt an?",
-       "loesung": "Die Ausgaben und Einnahmen am Ende des Jahres."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer ist Premierminister?",
-         "Sébastien Lecornu"
-        ],
-        [
-         "Wann wurde der Nachtragshaushalt beschlossen?",
-         "am Dienstagabend"
-        ],
-        [
-         "Bis wann braucht Frankreich den neuen Haushalt?",
-         "vor dem Jahresende"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Was sind Vor- und Nachteile einer Minderheitsregierung?",
-      "Wie wird in deinem Land über den Haushalt entschieden?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Futur mit werden",
-       "anweisung": "Ergänze die richtige Form von werden.",
-       "items": [
-        {
-         "text": "Lecornu ___ weiter um einen Kompromiss werben.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Die Abgeordneten ___ bald über das Budget 2027 abstimmen.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "___ Frankreich rechtzeitig einen Haushalt haben?",
-         "loesung": [
-          "Wird"
-         ]
-        },
-        {
-         "text": "Ich ___ die Debatte weiter verfolgen.",
-         "loesung": [
-          "werde"
-         ]
-        }
-       ],
-       "regel": "Futur I: werden + Infinitiv am Satzende: Er wird werben. (ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden)"
-      },
-      {
-       "typ": "fehler",
-       "titel": "wenn-Sätze",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Wenn",
-          "die",
-          "Parteien",
-          "sich",
-          "einigen,",
-          "Frankreich",
-          "bekommt",
-          "einen",
-          "Haushalt."
-         ],
-         "fehler": 6,
-         "korrektur": "Wenn die Parteien sich einigen, bekommt Frankreich einen Haushalt.",
-         "erkl": "Nach einem wenn-Satz am Anfang steht im Hauptsatz sofort das Verb: Wenn …, gibt es …"
-        },
-        {
-         "woerter": [
-          "Wenn",
-          "es",
-          "keine",
-          "Mehrheit",
-          "gibt,",
-          "die",
-          "Regierung",
-          "hat",
-          "ein",
-          "Problem."
-         ],
-         "fehler": 7,
-         "korrektur": "Wenn es keine Mehrheit gibt, hat die Regierung ein Problem.",
-         "erkl": "Nach einem wenn-Satz am Anfang steht im Hauptsatz sofort das Verb: Wenn …, gibt es …"
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Reflexive Verben",
-       "anweisung": "Wähle das richtige Pronomen.",
-       "items": [
-        {
-         "text": "89 Abgeordnete haben ___ enthalten.",
-         "optionen": [
-          "sich",
-          "ihnen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich enthalte ___ lieber.",
-         "optionen": [
-          "mir",
-          "mich"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Parteien müssen ___ einigen.",
-         "optionen": [
-          "sich",
-          "ihnen"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "sich enthalten, sich einigen → Akkusativ: mich, dich, sich …"
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "dafür",
-         "dagegen"
-        ],
-        [
-         "die Mehrheit",
-         "die Minderheit"
-        ],
-        [
-         "die Einnahmen",
-         "die Ausgaben"
-        ],
-        [
-         "beschließen",
-         "ablehnen"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Euclid findet ganz nebenbei einen Kometen",
-     "text": "Das europäische Weltraumteleskop Euclid ist eigentlich dafür gebaut, Milliarden ferner Galaxien zu kartieren. Nun hat es ganz nebenbei seinen ersten bisher unbekannten Kometen entdeckt. Das hat die Europäische Weltraumorganisation ESA mitgeteilt.\n\nAuf Aufnahmen vom September, die im sogenannten „Euclid Deep Field North“ entstanden sind, bemerkte der Doktorand Mikko Pöntinen von der Universität Helsinki eine bewegte Spur. Er hatte eine spezielle Software benutzt, die solche Spuren über mehrere Bilder hinweg erkennt. Am 8. Oktober bestätigte das Minor Planet Center, dass es sich um einen Kometen handelt. Er trägt nun den Namen C/2026 S1 (Euclid) und ist rund 1,3 Milliarden Kilometer von der Erde entfernt. Ein ESA-Forscher sprach von einem glücklichen Zufall.",
-     "vokabeln": [
-      {
-       "de": "kartieren",
-       "im_text": "kartieren",
-       "erkl": "eine genaue Karte von etwas machen"
-      },
-      {
-       "de": "nebenbei",
-       "im_text": "nebenbei",
-       "erkl": "ohne es zu planen, zusätzlich"
-      },
-      {
-       "de": "mitteilen",
-       "im_text": "mitgeteilt",
-       "erkl": "offiziell informieren"
-      },
-      {
-       "de": "die Aufnahme",
-       "im_text": "Aufnahmen",
-       "erkl": "ein Foto oder Bild"
-      },
-      {
-       "de": "bemerken",
-       "im_text": "bemerkte",
-       "erkl": "etwas sehen und darauf achten"
-      },
-      {
-       "de": "erkennen",
-       "im_text": "erkennt",
-       "erkl": "etwas sehen und verstehen, was es ist"
-      },
-      {
-       "de": "sich handeln um",
-       "im_text": "handelt",
-       "erkl": "es ist …: Es handelt sich um einen Kometen."
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wofür ist Euclid eigentlich gebaut?",
-       "optionen": [
-        "um Kometen zu suchen",
-        "um Galaxien zu kartieren",
-        "um die Erde zu fotografieren"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Mikko Pöntinen arbeitet an der Universität Helsinki.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Komet ist 1,3 Millionen Kilometer entfernt.",
-       "richtig": false,
-       "erkl": "Er ist rund 1,3 Milliarden Kilometer entfernt."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie hat Pöntinen die Spur gefunden?",
-       "loesung": "Mit einer speziellen Software, die solche Spuren über mehrere Bilder erkennt."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann wurde der Komet bestätigt?",
-         "am 8. Oktober"
-        ],
-        [
-         "Wer hat ihn bestätigt?",
-         "das Minor Planet Center"
-        ],
-        [
-         "Wie heißt der Komet?",
-         "C/2026 S1 (Euclid)"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Sollte Europa mehr Geld in die Raumfahrt investieren?",
-      "Welche Rolle spielt der Zufall in der Wissenschaft?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Ergänze das Partizip.",
-       "items": [
-        {
-         "text": "bauen → Euclid ist für Galaxien ___ worden.",
-         "loesung": [
-          "gebaut"
-         ]
-        },
-        {
-         "text": "entdecken → Euclid hat einen Kometen ___.",
-         "loesung": [
-          "entdeckt"
-         ]
-        },
-        {
-         "text": "bemerken → Pöntinen hat eine Spur ___.",
-         "loesung": [
-          "bemerkt"
-         ]
-        },
-        {
-         "text": "entstehen → Die Aufnahmen sind im September ___.",
-         "loesung": [
-          "entstanden"
-         ]
-        }
-       ],
-       "regel": "Untrennbare Präfixe (ent-, be-) → ohne ge-: entdeckt, bemerkt, entstanden."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "werden und wenn",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Wenn man Glück hat, ___ man noch mehr Kometen finden.",
-         "optionen": [
-          "wird",
-          "werden"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Euclid ___ noch viele Galaxien fotografieren.",
-         "optionen": [
-          "werden",
-          "wird"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Forscher ___ den Kometen weiter beobachten.",
-         "optionen": [
-          "werden",
-          "wird"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ das Wetter klar ist, sieht man viele Sterne.",
-         "optionen": [
-          "Wird",
-          "Wenn"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Futur I: werden + Infinitiv am Satzende: Er wird werben. (ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden)"
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Nomen und Verb",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "die Entdeckung",
-         "entdecken"
-        ],
-        [
-         "die Bestätigung",
-         "bestätigen"
-        ],
-        [
-         "die Mitteilung",
-         "mitteilen"
-        ],
-        [
-         "die Aufnahme",
-         "aufnehmen"
-        ]
-       ]
       }
      ]
     }
