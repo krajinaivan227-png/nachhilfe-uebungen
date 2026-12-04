@@ -383,6 +383,147 @@ window.HEFT = {
           muster: "In 20 Jahren wird meine Stadt sauberer sein. Es wird überall Bäume und Fahrradwege geben. Ich kann mir vorstellen, dass es weniger Autos geben wird. Die Regierung wird mehr Geld für Kunst ausgeben. Viele Künstler werden in der Stadt wohnen."
         }
       ]
+    },
+    {
+      id: "2026-12-04",
+      titel: "ankündigen und bestätigen, sich vorstellen, KI und Fortschritt",
+      vokabeln: [
+        { de: "offenbar", fr: "apparemment", en: "apparently", beispiel: "Das Projekt ist offenbar fertig." },
+        { de: "der / die Vorsitzende", fr: "le président / la présidente (d'une organisation)", en: "the chairperson", beispiel: "Die Vorsitzende eröffnet die Sitzung." },
+        { de: "bestätigen / die Bestätigung", fr: "confirmer / la confirmation", en: "to confirm / the confirmation", beispiel: "Die Firma hat den Termin bestätigt." },
+        { de: "ankündigen / die Ankündigung", fr: "annoncer / l'annonce", en: "to announce / the announcement", beispiel: "Der Kandidat hat einen Reformplan angekündigt." },
+        { de: "sich (Akk.) vorstellen", fr: "se présenter", en: "to introduce oneself", beispiel: "Darf ich mich vorstellen?" },
+        { de: "sich (Dat.) etwas vorstellen", fr: "imaginer qc", en: "to imagine sth", beispiel: "Ich kann mir das gut vorstellen." },
+        { de: "die künstliche Intelligenz (KI)", fr: "l'intelligence artificielle (IA)", en: "artificial intelligence (AI)", beispiel: "Die KI verändert viele Berufe." },
+        { de: "schwach – schwächer", fr: "faible – plus faible", en: "weak – weaker", beispiel: "Die Wirtschaft ist im Moment schwach." },
+        { de: "ersetzen", fr: "remplacer", en: "to replace", beispiel: "Die KI ersetzt viele Berufe." },
+        { de: "der Fortschritt / fortschreiten", fr: "le progrès / progresser", en: "the progress / to progress", beispiel: "Die Medizin macht große Fortschritte." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["offenbar", "apparemment"], ["ersetzen", "remplacer"], ["ankündigen", "annoncer"], ["bestätigen", "confirmer"]],
+          regel: "Neue Verben und Wörter der Stunde."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Der Kandidat hat einen Reformplan ___. (ankündigen, Perfekt)",
+          antworten: ["angekündigt"],
+          regel: "ankündigen ist trennbar: an + ge + kündigt = angekündigt."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Die Firma hat den Termin ___. (bestätigen, Perfekt)",
+          antworten: ["bestätigt"],
+          regel: "Verben mit be- bekommen kein ge-: bestätigen → hat bestätigt."
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Ich habe eine ___ per E-Mail bekommen. (bestätigen → Nomen)",
+          antworten: ["Bestätigung"],
+          regel: "Verb → Nomen mit -ung: bestätigen → die Bestätigung, ankündigen → die Ankündigung. Nomen auf -ung sind feminin."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Die Regierung hat eine wichtige ___ gemacht.",
+          optionen: ["Ankündigung", "Ankündigen", "Ankunft"], richtig: 0,
+          regel: "die Ankündigung = l'annonce. die Ankunft = l'arrivée."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich kann ___ eine Welt ohne Internet nicht vorstellen.",
+          optionen: ["mir", "mich", "sich"], richtig: 0,
+          regel: "sich (Dativ) etwas vorstellen = imaginer qc: ich stelle mir etwas vor."
+        },
+        {
+          typ: "mc", stufe: 3,
+          frage: "Der neue Vorsitzende stellt ___ den Gästen vor.",
+          optionen: ["sich", "ihm", "ihn"], richtig: 0,
+          regel: "sich (Akkusativ) vorstellen = se présenter: er stellt sich vor."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Frau Weber ist die neue ___ des Vereins.",
+          optionen: ["Vorsitzende", "Vorsitzender", "Vorsitzenden"], richtig: 0,
+          regel: "Vorsitzende ist ein Adjektiv als Nomen: der/die Vorsitzende, aber ein Vorsitzender."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Die Wirtschaft ist heute ___ als letztes Jahr.",
+          optionen: ["schwächer", "schwacher", "mehr schwach"], richtig: 0,
+          regel: "Komparativ mit Umlaut: schwach → schwächer, stark → stärker."
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Die KI ___ viele Berufe. (ersetzen, Präsens)",
+          antworten: ["ersetzt"],
+          regel: "ersetzen = remplacer: ich ersetze, du ersetzt, er/sie/es ersetzt."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Alle sind schon nach Hause gegangen. Das Meeting ist ___ vorbei.",
+          optionen: ["offenbar", "offen", "überall"], richtig: 0,
+          regel: "offenbar = apparemment (man sieht es). offen = ouvert."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "In der Medizin gibt es große ___.",
+          optionen: ["Fortschritte", "Fortschritten", "Fortschritts"], richtig: 0,
+          regel: "der Fortschritt → die Fortschritte (Plural). Fortschritte machen = faire des progrès."
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Die", "KI", "ersetzt", "viele", "Berufe"],
+          loesung: "Die KI ersetzt viele Berufe",
+          regel: "Hauptsatz: Das Verb steht auf Position 2."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Viele Leute sind ___ der Regierung enttäuscht.",
+          optionen: ["von", "vom", "mit"], richtig: 0,
+          regel: "Wiederholung (20.11.): enttäuscht von + Dativ: die Regierung → von der Regierung."
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Morgen ___ es den ganzen Tag schütten. (werden)",
+          antworten: ["wird"],
+          regel: "Wiederholung (20.11.): Futur: werden + Infinitiv am Ende: es wird schütten."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ich ___ Kaffee, weil Tee zu schwach ist.",
+          optionen: ["bevorzuge", "bevorzugt", "bevorzugen"], richtig: 0,
+          regel: "Wiederholung (20.11.): bevorzugen = préférer: ich bevorzuge."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Für die Ausstellung gibt es keine Karten mehr. Sie ist ___.",
+          optionen: ["ausverkauft", "überall", "sauber"], richtig: 0,
+          regel: "Wiederholung (20.11.): ausverkauft = complet."
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Wenn", "es", "regnet,", "gehe", "ich", "ins", "Museum"],
+          loesung: "Wenn es regnet, gehe ich ins Museum",
+          regel: "Wiederholung (06.10.): Nach dem wenn-Satz kommt zuerst das Verb: …, gehe ich …"
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Stell dir vor: Die KI ersetzt viele Berufe. Welche Berufe? Was ist gut, was ist schlecht? Sprich etwa 1 Minute. Nimm dich auf und höre dich an.",
+          hinweis: "Ich kann mir vorstellen, dass … / Offenbar … / Die KI ersetzt … / Das ist ein Fortschritt, aber …"
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Schreibe 5 Sätze über eine politische Nachricht: Wer hat was angekündigt? Was denkst du darüber?",
+          checkliste: [
+            "Ich habe ankündigen oder bestätigen im Perfekt benutzt (hat angekündigt / hat bestätigt).",
+            "Ich habe sich (Dativ) etwas vorstellen benutzt (Ich kann mir … vorstellen).",
+            "Ich habe offenbar oder der/die Vorsitzende benutzt.",
+            "Ich habe einen Komparativ benutzt (schwächer, stärker …)."
+          ],
+          muster: "Der Präsident hat gestern eine neue Reform angekündigt. Offenbar will die Regierung die Wirtschaft stärken, denn sie ist schwächer als letztes Jahr. Die Vorsitzende der Partei hat die Pläne bestätigt. Ich kann mir aber nicht vorstellen, dass die Reform schnell Fortschritte bringt. Viele Menschen sind enttäuscht."
+        }
+      ]
     }
   ]
 };

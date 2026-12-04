@@ -616,6 +616,162 @@ window.HEFT = {
           uebers: { fr: "Un ami a eu un accident. Écris-lui un message de 4 phrases." }
         }
       ]
+    },
+    {
+      id: "2026-12-04",
+      titel: "wegen, wie, wenn-Satz, Farben und Wetter, nett und böse",
+      vokabeln: [
+        { de: "der Monat, die Monate", fr: "le mois, les mois", en: "the month", beispiel: "Ein Jahr hat zwölf Monate." },
+        { de: "stark", fr: "fort", en: "strong", beispiel: "Ich hatte starke Schmerzen." },
+        { de: "wegen", fr: "à cause de", en: "because of", beispiel: "Ich mache keinen Sport wegen meiner Verletzung." },
+        { de: "sich verletzen", fr: "se blesser", en: "to get hurt", beispiel: "Ich habe mich vor drei Wochen verletzt." },
+        { de: "der Saft", fr: "le jus", en: "the juice", beispiel: "Ich trinke gern Orangensaft." },
+        { de: "die Farbe", fr: "la couleur", en: "the colour", beispiel: "Welche Farbe hat dein Saft?" },
+        { de: "wie", fr: "comme", en: "like, as", beispiel: "Der Saft ist gelb wie die Sonne." },
+        { de: "kühl", fr: "frais", en: "cool", beispiel: "Heute ist es kühl." },
+        { de: "die Kunst", fr: "l'art", en: "art", beispiel: "In der Schule haben wir Kunst." },
+        { de: "nett / böse", fr: "sympa, gentil / méchant", en: "nice / mean", beispiel: "Mein Sportlehrer ist sehr nett." },
+        { de: "ohne", fr: "sans", en: "without", beispiel: "Französisch war das einzige Fach ohne Test." },
+        { de: "die Angst", fr: "la peur", en: "the fear", beispiel: "Ich habe keine Angst." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["der Saft", "le jus"], ["die Farbe", "la couleur"], ["die Kunst", "l'art"], ["die Angst", "la peur"]],
+          regel: "Vier Wörter aus der Stunde.",
+          uebers: { fr: "Associe les mots allemands aux mots français." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ein Jahr hat zwölf ___.",
+          optionen: ["Monate", "Monat", "Monaten"], richtig: 0,
+          regel: "der Monat → die Monate (Plural).",
+          uebers: { fr: "Choisis le bon pluriel (« les mois »)." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich mache keinen Sport ___ meiner Verletzung.",
+          optionen: ["wegen", "ohne", "mit"], richtig: 0,
+          regel: "wegen = à cause de: wegen meiner Verletzung.",
+          uebers: { fr: "Choisis le bon mot (« à cause de »)." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ich habe mich vor drei Wochen ___. (verletzen)",
+          antworten: ["verletzt"],
+          regel: "Perfekt: sich verletzen → ich habe mich verletzt (= je me suis blessé).",
+          uebers: { fr: "Complète au passé composé (« je me suis blessé »)." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Die Sonne ist gelb. In der Nacht ist der Himmel ___.",
+          optionen: ["schwarz", "gelb", "nett"], richtig: 0,
+          regel: "schwarz = noir, gelb = jaune.",
+          uebers: { fr: "Choisis la bonne couleur (« noir »)." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Der Saft ist gelb ___ die Sonne.",
+          optionen: ["wie", "als", "mit"], richtig: 0,
+          regel: "wie = comme: gelb wie die Sonne.",
+          uebers: { fr: "Choisis le bon mot (« comme »)." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Was ist dein ___? – Orangensaft!",
+          optionen: ["Lieblingssaft", "Lieblingsfarbe", "Lieblingsfach"], richtig: 0,
+          regel: "Lieblings- + Nomen = préféré: der Lieblingssaft, die Lieblingsfarbe, das Lieblingsfach.",
+          uebers: { fr: "Choisis le bon mot (« ton jus préféré »)." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Wenn es kühl ist, ___ Ski.",
+          optionen: ["fahre ich", "ich fahre", "fahren ich"], richtig: 0,
+          regel: "Nach dem wenn-Satz kommt zuerst das Verb: …, fahre ich Ski. Ski fahren = faire du ski.",
+          uebers: { fr: "Choisis le bon ordre (« je fais du ski »)." }
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["In", "der", "Schule", "haben", "wir", "Kunst"],
+          loesung: "In der Schule haben wir Kunst",
+          regel: "Das Verb steht auf Position 2: In der Schule haben wir …",
+          uebers: { fr: "Mets les mots dans le bon ordre." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Mein Sportlehrer ist nicht böse, er ist sehr ___.",
+          optionen: ["nett", "böse", "schwarz"], richtig: 0,
+          regel: "nett = sympa, gentil. böse = méchant.",
+          uebers: { fr: "Choisis le bon mot (« sympa »)." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Französisch war das einzige Fach ___ Test.",
+          optionen: ["ohne", "wegen", "mit"], richtig: 0,
+          regel: "ohne = sans: ohne Test.",
+          uebers: { fr: "Choisis le bon mot (« sans »)." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Welcher Tag kommt nach Mittwoch?",
+          optionen: ["Donnerstag", "Dienstag", "Freitag"], richtig: 0,
+          regel: "Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag.",
+          uebers: { fr: "Quel jour vient après mercredi ?" }
+        },
+        {
+          typ: "luecke", stufe: 3,
+          text: "Ivan ist der ___ Lehrer! (gut → le meilleur)",
+          antworten: ["beste"],
+          regel: "gut – besser – am besten. der beste Lehrer = le meilleur professeur.",
+          uebers: { fr: "Complète : « le meilleur professeur »." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Jetzt habe ich ein bisschen Schmerzen, aber vorher ___ starke Schmerzen.",
+          optionen: ["hatte ich", "ich hatte", "ich habe"], richtig: 0,
+          regel: "Wiederholung (20.11.): vorher steht vorne, dann kommt das Verb: vorher hatte ich …",
+          uebers: { fr: "Choisis le bon ordre (« avant, j'avais »)." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Du hast eine Verletzung? Gute ___!",
+          antworten: ["Besserung"],
+          regel: "Wiederholung (20.11.): Gute Besserung! = Bon rétablissement !",
+          uebers: { fr: "Complète : « Bon rétablissement ! »" }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Welche ___ hast du heute? – Mathe und Physik.",
+          optionen: ["Fächer", "Fach", "Fachs"], richtig: 0,
+          regel: "Wiederholung (20.11.): das Fach → die Fächer.",
+          uebers: { fr: "Choisis le bon pluriel (« les matières »)." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Pass auf! Das Eis ist ___.",
+          optionen: ["rutschig", "nett", "kühl"], richtig: 0,
+          regel: "Wiederholung (20.11.): rutschig = glissant.",
+          uebers: { fr: "Choisis le bon mot (« glissant »)." }
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Welchen Sport machst du im Winter und welchen im Sommer? Was ist dein Lieblingssaft und welche Farbe hat er? Sprich 4 Sätze. Nimm dich auf und höre dich an.",
+          hinweis: "Im Winter fahre ich … / Im Sommer spiele ich … / Mein Lieblingssaft ist … / Er ist gelb wie …",
+          uebers: { fr: "Quel sport fais-tu en hiver et en été ? Quel est ton jus préféré et de quelle couleur est-il ? Dis 4 phrases. Enregistre-toi et écoute-toi." }
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Wie ist das Wetter heute? Schreibe 4 Sätze.",
+          checkliste: [
+            "Ich habe eine Farbe benutzt (schwarz, gelb, grau …).",
+            "Ich habe kühl oder warm benutzt.",
+            "Ich habe einen wenn-Satz geschrieben (Wenn es …, … ich …).",
+            "Jeder Satz beginnt groß und endet mit einem Punkt."
+          ],
+          muster: "Heute ist der Himmel schwarz. Es ist kühl und es regnet ein bisschen. Wenn es kühl ist, trinke ich Tee. Morgen ist das Wetter vielleicht besser.",
+          uebers: { fr: "Quel temps fait-il aujourd'hui ? Écris 4 phrases." }
+        }
+      ]
     }
   ]
 };

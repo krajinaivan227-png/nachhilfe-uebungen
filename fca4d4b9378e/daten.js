@@ -2180,6 +2180,147 @@ window.HEFT = {
           muster: "Am Samstag gehe ich zuerst in die Bäckerei und kaufe frisches Brot. Danach gehe ich in die Metzgerei, denn dort gibt es ein Sonderangebot für Lammfleisch. Am Abend brate ich das Fleisch im Ofen, und meine Schwester bäckt einen Kuchen. Vor dem Essen trinken wir einen Glühwein. Meine Gäste haben großes Interesse an der französischen Küche!"
         }
       ]
+    },
+    {
+      id: "2026-12-04",
+      titel: "nach oder zu, Reparatur, Glätte, erraten, sich verbessern",
+      vokabeln: [
+        { de: "die Reparatur / reparieren", fr: "la réparation / réparer", en: "the repair / to repair", beispiel: "Die Reparatur von meinem Handy war teuer." },
+        { de: "die Klingel", fr: "la sonnette", en: "the doorbell", beispiel: "Die Klingel an der Tür ist kaputt." },
+        { de: "die Glocke", fr: "la cloche", en: "the bell", beispiel: "Im Turm der Kirche hängt eine Glocke." },
+        { de: "glatt", fr: "glissant (verglacé), lisse", en: "slippery, smooth", beispiel: "Pass auf, die Straße ist glatt!" },
+        { de: "die Glätte", fr: "le verglas", en: "black ice", beispiel: "Bei Glätte fahre ich langsam." },
+        { de: "raten / erraten", fr: "deviner / deviner (juste)", en: "to guess / to guess correctly", beispiel: "Rate mal, wer heute kommt! – Du hast es erraten!" },
+        { de: "das Gebirge", fr: "la montagne, le massif", en: "the mountains", beispiel: "Im Winter fahre ich gern ins Gebirge." },
+        { de: "der Berg, die Berge", fr: "la montagne, les montagnes", en: "the mountain", beispiel: "Am Wochenende fahren wir in die Berge." },
+        { de: "die Verbesserung", fr: "l'amélioration", en: "the improvement", beispiel: "Das ist eine große Verbesserung." },
+        { de: "sich verbessern", fr: "s'améliorer", en: "to improve", beispiel: "Mein Deutsch hat sich verbessert." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["die Reparatur", "la réparation"], ["die Glätte", "le verglas"], ["das Gebirge", "le massif, la montagne"], ["die Verbesserung", "l'amélioration"], ["die Klingel", "la sonnette"]],
+          regel: "Neue Wörter der Stunde."
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Mein Fahrrad ist kaputt. Ich muss es ___. (réparer)",
+          antworten: ["reparieren"],
+          regel: "reparieren = réparer. Verben auf -ieren: Perfekt ohne ge- (hat repariert)."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Mein Handy ist kaputt. Die ___ kostet 80 Euro.",
+          optionen: ["Reparatur", "Reparation", "Reparieren"], richtig: 0,
+          regel: "die Reparatur = la réparation (Achtung: nicht „Reparation“)."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Heute Abend fahre ich ___ Hause.",
+          optionen: ["nach", "zu", "zum"], richtig: 0,
+          regel: "nach Hause = Richtung (wohin?). zu Hause = Ort (wo?): Ich bin zu Hause."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Im Sommer fliege ich ___ Spanien.",
+          optionen: ["nach", "zu", "in"], richtig: 0,
+          regel: "nach + Länder und Städte ohne Artikel: nach Spanien, nach Wien."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Am Sonntag gehe ich ___ Kirche.",
+          optionen: ["zur", "zum", "nach"], richtig: 0,
+          regel: "zu + Dativ: die Kirche → zu der = zur. der Markt → zu dem = zum."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Heute Nachmittag gehe ich ___ Arzt. (zu + der)",
+          antworten: ["zum"],
+          regel: "zu + Dativ: der Arzt → zu dem Arzt = zum Arzt."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Im Winter fahre ich gern in ___ Berge.",
+          optionen: ["die", "den", "der"], richtig: 0,
+          regel: "in + Akkusativ (wohin?): die Berge (Plural) → in die Berge; das Gebirge → ins Gebirge."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Bei ___ fahre ich sehr langsam.",
+          optionen: ["Glätte", "Glatt", "Glocke"], richtig: 0,
+          regel: "glatt (Adjektiv) → die Glätte (Nomen) = le verglas."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Richtig! Du hast es ___. (erraten, Perfekt)",
+          antworten: ["erraten"],
+          regel: "erraten – erriet – hat erraten: kein ge-, weil er- (Partizip = Infinitiv)."
+        },
+        {
+          typ: "mc", stufe: 3,
+          frage: "Mein Deutsch hat ___ stark verbessert.",
+          optionen: ["sich", "mich", "es"], richtig: 0,
+          regel: "sich verbessern = s'améliorer: Mein Deutsch verbessert sich. Ich verbessere mich."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "An der Tür ist eine ___. Drück bitte darauf!",
+          optionen: ["Klingel", "Glocke", "Glätte"], richtig: 0,
+          regel: "die Klingel = la sonnette (an der Tür). die Glocke = la cloche (in der Kirche)."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Im Turm der Kirche hängt eine große ___.",
+          optionen: ["Glocke", "Klingel", "Reparatur"], richtig: 0,
+          regel: "die Glocke = la cloche. Die Glocken läuten."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ich interessiere mich ___ Fußball.",
+          optionen: ["für", "an", "auf"], richtig: 0,
+          regel: "Wiederholung (03.12.): sich interessieren für + Akkusativ, aber Interesse haben an + Dativ."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Meine Mutter ___ heute einen Kuchen. (backen, Präsens)",
+          antworten: ["backt", "bäckt"],
+          regel: "Wiederholung (03.12.): backen: sie backt (heute üblich) oder sie bäckt. braten: sie brät."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ich vertraue ___ Schwester.",
+          optionen: ["meiner", "meine", "meinen"], richtig: 0,
+          regel: "Wiederholung (30.11.): vertrauen + Dativ: die Schwester → meiner Schwester."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Kinder ahmen ihre Eltern oft ___. (nachahmen)",
+          antworten: ["nach"],
+          regel: "Wiederholung (30.11.): nachahmen ist trennbar: Kinder ahmen … nach."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wir treffen uns ___ dem Kino.",
+          optionen: ["vor", "für", "seit"], richtig: 0,
+          regel: "Wiederholung (03.12.): vor + Dativ (wo?): vor dem Kino = devant le cinéma."
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Was hast du schon einmal reparieren lassen? Und: Was hat sich in deinem Deutsch verbessert? Sprich etwa 1 Minute. Nimm dich auf und höre dich an.",
+          hinweis: "Die Reparatur von … war teuer. / Ich bin zum … gegangen. / Mein Deutsch hat sich verbessert, weil … / Das ist eine große Verbesserung."
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Du planst einen Ausflug in die Berge im Winter. Schreibe 5 Sätze.",
+          checkliste: [
+            "Ich habe nach und zu richtig benutzt (nach Hause, zum Bahnhof …).",
+            "Ich habe in die Berge oder ins Gebirge benutzt.",
+            "Ich habe glatt oder die Glätte benutzt.",
+            "Jeder Satz hat das Verb auf Position 2 (oder am Ende im Nebensatz)."
+          ],
+          muster: "Am Samstag fahre ich mit Freunden in die Berge. Zuerst gehen wir zum Bahnhof und fahren mit dem Zug ins Gebirge. Dort ist es sehr kalt, und auf den Wegen gibt es oft Glätte. Deshalb passen wir gut auf, weil die Straßen glatt sind. Am Abend fahren wir müde, aber glücklich nach Hause."
+        }
+      ]
     }
   ]
 };
