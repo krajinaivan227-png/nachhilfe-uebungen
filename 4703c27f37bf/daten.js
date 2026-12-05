@@ -599,6 +599,126 @@ window.HEFT = {
           muster: "Gestern Abend hat ein Räuber in der Innenstadt eine Straftat begangen. Er hat eine kleine Bäckerei überfallen und Geld gestohlen. Nach dem Raub ist er zu Fuß geflohen. Die Polizei hat ihn eine Stunde später gefunden. Zuerst hat er gelogen und gesagt, er sei den ganzen Abend zu Hause gewesen. Aber eine Kamera hatte ihn gefilmt, und die Lüge war schnell klar. Der Polizei gegenüber war er am Ende ehrlich."
         }
       ]
+    },
+    {
+      id: "2026-12-05",
+      titel: "Gesetz, Beschwerde und Sorgen",
+      vokabeln: [
+        { de: "angsteinflößend", en: "scary, frightening", fr: "effrayant", beispiel: "Die erste Woche an der Uni war nicht so angsteinflößend, wie ich gedacht habe." },
+        { de: "sich mit jemandem anfreunden", en: "to make friends with sb", fr: "se lier d'amitié avec qn", beispiel: "Ich habe mich in der Mensa mit einem Studenten angefreundet." },
+        { de: "das Gesetz", en: "the law", fr: "la loi", beispiel: "Das Gesetz gilt für alle." },
+        { de: "gesetzlich", en: "legal, by law, statutory", fr: "légal", beispiel: "Der 1. Mai ist ein gesetzlicher Feiertag." },
+        { de: "sich beschweren (über + Akk.)", en: "to complain (about)", fr: "se plaindre (de)", beispiel: "Die Nachbarn beschweren sich über den Lärm." },
+        { de: "die Beschwerde", en: "the complaint", fr: "la plainte, la réclamation", beispiel: "Die Nachbarn haben viele Beschwerden." },
+        { de: "lügen (log, hat gelogen)", en: "to lie", fr: "mentir", beispiel: "Ich habe nicht gelogen." },
+        { de: "sich Sorgen um jemanden machen / sich um jemanden sorgen", en: "to worry about sb", fr: "s'inquiéter pour qn", beispiel: "Ich sorge mich um meine Schüler." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["angsteinflößend", "scary"], ["sich anfreunden", "to make friends"], ["das Gesetz", "the law"], ["sich beschweren", "to complain"], ["die Beschwerde", "the complaint"]],
+          regel: "Neue Wörter der Stunde."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Der Film war nicht so ___, wie ich gedacht habe.",
+          optionen: ["angsteinflößend", "angsteinflößt", "angstgeflößt"], richtig: 0,
+          regel: "jemandem Angst einflößen → angsteinflößend (Partizip I als Adjektiv) = scary."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ich habe mich in der Mensa mit einem Studenten ___. (sich anfreunden, Perfekt)",
+          antworten: ["angefreundet"],
+          regel: "sich anfreunden ist trennbar: Ich freunde mich an → Ich habe mich angefreundet."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Sie hat sich schnell mit ___ neuen Kollegin angefreundet.",
+          optionen: ["der", "die", "den"], richtig: 0,
+          regel: "sich mit jemandem anfreunden: mit + Dativ → die Kollegin → mit der Kollegin."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Die Nachbarn beschweren sich ___ den Lärm.",
+          optionen: ["über", "an", "von"], richtig: 0,
+          regel: "sich (bei jemandem) über etwas (Akkusativ) beschweren."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Wir haben uns beim Vermieter ___. (sich beschweren, Perfekt)",
+          antworten: ["beschwert"],
+          regel: "beschweren ist nicht trennbar (Vorsilbe be-), deshalb ohne ge-: hat sich beschwert."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Die Nachbarn haben viele ___.",
+          optionen: ["Beschwerden", "Beschwerde", "Beschwerds"], richtig: 0,
+          regel: "die Beschwerde → die Beschwerden (Plural mit -n)."
+        },
+        {
+          typ: "mc", stufe: 3,
+          frage: "Was bedeutet „gesetzlich“ in „ein gesetzlicher Feiertag“?",
+          optionen: ["durch das Gesetz festgelegt", "sehr streng", "nur für Beamte"], richtig: 0,
+          regel: "gesetzlich = durch das Gesetz geregelt (z. B. gesetzlicher Feiertag, gesetzliche Krankenversicherung)."
+        },
+        {
+          typ: "mc", stufe: 3,
+          frage: "Mein Freund hat mich ___.",
+          optionen: ["angelogen", "gelogen", "gelügt"], richtig: 0,
+          regel: "lügen hat kein Akkusativobjekt (Er hat gelogen). Mit Person: jemanden anlügen → Er hat mich angelogen."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich mache mir Sorgen ___ meine Schüler.",
+          optionen: ["um", "für", "über"], richtig: 0,
+          regel: "sich Sorgen um jemanden (Akkusativ) machen = sich um jemanden sorgen. Das Reflexivpronomen (mir/mich) nicht vergessen."
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Ich", "sorge", "mich", "um", "meine", "Schüler."],
+          loesung: "Ich sorge mich um meine Schüler.",
+          regel: "sich um jemanden sorgen: Reflexivpronomen (mich) direkt nach dem Verb."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Er hat eine Straftat ___.",
+          optionen: ["begangen", "begeht", "gebegangen"], richtig: 0,
+          regel: "Wiederholung (29.11.): eine Straftat begehen – beging – hat begangen."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Die Werbung ___ uns, dass wir das Produkt unbedingt brauchen.",
+          optionen: ["suggeriert", "suggestiert", "schlägt vor"], richtig: 0,
+          regel: "Wiederholung (29.11.): suggerieren = jemanden (indirekt) etwas glauben lassen."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Er ist immer freundlich ___ Mutter gegenüber. (seine)",
+          antworten: ["seiner"],
+          regel: "Wiederholung (14.11.): gegenüber + Dativ, oft nachgestellt: die Mutter → seiner Mutter gegenüber."
+        },
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["verwandt", "related (family)"], ["sich einschleichen", "to sneak in"], ["Auskunft geben über", "to give information about"], ["jemanden anstiften", "to incite sb"]],
+          regel: "Wiederholung (14.11.): Wörter von damals."
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Neu in einer Stadt oder an der Uni: Was war am Anfang angsteinflößend? Mit wem hast du dich angefreundet? Worüber beschweren sich Leute bei dir im Haus oder an der Uni? Sprich 1–2 Minuten. Nimm dich auf und höre dich an.",
+          hinweis: "Am Anfang fand ich … angsteinflößend. / Ich habe mich mit … angefreundet. / Viele beschweren sich über … / Ich mache mir manchmal Sorgen um …"
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Schreibe eine kurze Beschwerde-E-Mail an die Hausverwaltung wegen Lärm (6–8 Sätze).",
+          checkliste: [
+            "Ich habe sich beschweren über + Akkusativ benutzt.",
+            "Ich habe das Wort die Beschwerde benutzt.",
+            "Ich habe sich Sorgen machen um oder sich sorgen um benutzt.",
+            "Ich habe das Gesetz oder gesetzlich benutzt."
+          ],
+          muster: "Sehr geehrte Damen und Herren, ich möchte mich über den Lärm in unserem Haus beschweren. Seit zwei Wochen gibt es im zweiten Stock fast jede Nacht laute Partys. Ich habe schon zweimal mit den Nachbarn gesprochen, aber leider hat sich nichts geändert. Ich weiß nicht genau, was das Gesetz dazu sagt, aber laut Hausordnung ist ab 22 Uhr Nachtruhe. Ich mache mir Sorgen um meine Prüfungen, weil ich kaum schlafen kann. Bitte kümmern Sie sich um meine Beschwerde. Mit freundlichen Grüßen"
+        }
+      ]
     }
   ]
 };
