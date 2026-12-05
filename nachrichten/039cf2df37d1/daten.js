@@ -4,6 +4,991 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-05",
+   "nachrichten": [
+    {
+     "kategorie": "Energie",
+     "titel": "„Ultranet“: Windstrom für den Süden",
+     "text": "Seit Freitag ist in Deutschland eine wichtige neue Stromleitung in Betrieb: „Ultranet“. Die Gleichstromleitung ist rund 340 Kilometer lang und verbindet Meerbusch-Osterath in Nordrhein-Westfalen mit Philippsburg in Baden-Württemberg. Sie kann bis zu 2.000 Megawatt übertragen.\n\nDas Ziel: Windstrom, der vor allem im Norden produziert wird, soll in den Süden und Südwesten kommen. Dort verbrauchen Industrie und Städte besonders viel Energie. Gleichzeitig soll die Leitung das bestehende Netz entlasten. Anders als andere große Projekte wurde Ultranet nicht als Erdkabel gebaut, sondern nutzt vorhandene Masten. Die Kosten liegen bei rund 2,4 Milliarden Euro. Ultranet ist das erste von vier großen Gleichstromprojekten, das fertig ist. Die Leitung A-Nord wird gerade gebaut und schließt direkt an.",
+     "vokabeln": [
+      {
+       "de": "in Betrieb sein",
+       "im_text": "in Betrieb",
+       "erkl": "funktionieren, arbeiten"
+      },
+      {
+       "de": "verbinden",
+       "im_text": "verbindet",
+       "erkl": "zwei Orte zusammenbringen"
+      },
+      {
+       "de": "übertragen",
+       "im_text": "übertragen",
+       "erkl": "von einem Ort zum anderen schicken"
+      },
+      {
+       "de": "verbrauchen",
+       "im_text": "verbrauchen",
+       "erkl": "benutzen, sodass es danach weg ist"
+      },
+      {
+       "de": "entlasten",
+       "im_text": "entlasten",
+       "erkl": "weniger Arbeit oder Druck geben"
+      },
+      {
+       "de": "das Erdkabel",
+       "im_text": "Erdkabel",
+       "erkl": "ein Kabel, das unter der Erde liegt"
+      },
+      {
+       "de": "anschließen an",
+       "im_text": "schließt direkt an",
+       "erkl": "direkt danach weitergehen, verbunden sein"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was ist das Ziel von Ultranet?",
+       "optionen": [
+        "Strom aus dem Süden in den Norden bringen",
+        "Windstrom aus dem Norden in den Süden bringen",
+        "Strom ins Ausland verkaufen"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Ultranet wurde als Erdkabel gebaut.",
+       "richtig": false,
+       "erkl": "Die Leitung nutzt vorhandene Masten."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Ultranet ist das erste von vier großen Gleichstromprojekten, das fertig ist.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie lang ist die Leitung?",
+         "rund 340 Kilometer"
+        ],
+        [
+         "Wie viel Leistung kann sie übertragen?",
+         "bis zu 2.000 Megawatt"
+        ],
+        [
+         "Wie hoch sind die Kosten?",
+         "rund 2,4 Milliarden Euro"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Welche zwei Aufgaben hat die Leitung?",
+       "loesung": "Sie bringt Windstrom in den Süden und entlastet das bestehende Netz."
+      }
+     ],
+     "diskussion": [
+      "Hättest du lieber Strommasten oder ein Erdkabel in deiner Nähe? Warum?",
+      "Wie wichtig ist Windenergie in deinem Land?",
+      "Sollte jeder Haushalt selbst Strom produzieren, zum Beispiel mit Solarzellen?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -ung",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "planen → die ___",
+         "loesung": [
+          "Planung"
+         ]
+        },
+        {
+         "text": "verbinden → die ___",
+         "loesung": [
+          "Verbindung"
+         ]
+        },
+        {
+         "text": "entlasten → die ___",
+         "loesung": [
+          "Entlastung"
+         ]
+        },
+        {
+         "text": "leiten → die ___",
+         "loesung": [
+          "Leitung"
+         ]
+        },
+        {
+         "text": "reparieren → die ___",
+         "loesung": [
+          "Reparatur"
+         ]
+        }
+       ],
+       "regel": "Verb → Nomen mit -ung (immer feminin). Achtung, Wiederholung (04.12.): reparieren → die Reparatur."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Trennbare Verben im Nebensatz",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Man hofft, dass A-Nord bald direkt …",
+         "optionen": [
+          "schließt an.",
+          "anschließt."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ultranet ist wichtig, weil die Leitung viel Strom …",
+         "optionen": [
+          "überträgt.",
+          "trägt über."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich weiß, dass ich mein Handy heute noch …",
+         "optionen": [
+          "auflade.",
+          "lade auf."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Im Nebensatz steht das Verb am Ende; trennbare Verben bleiben dort zusammen (anschließen, aufladen). übertragen ist nicht trennbar. Wiederholung (04.12.): aufladen."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Präpositionen und Fälle",
+       "anweisung": "Wähle den richtigen Artikel.",
+       "items": [
+        {
+         "text": "Die Leitung bringt Strom in ___ Süden.",
+         "optionen": [
+          "den",
+          "dem"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Der Windstrom kommt aus ___ Norden.",
+         "optionen": [
+          "den",
+          "dem"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Kabel hängen an ___ Masten.",
+         "optionen": [
+          "den",
+          "die"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "in (wohin?) + Akkusativ, aus + Dativ, an (wo?) + Dativ: an den Masten (Dativ Plural)."
+      }
+     ]
+    },
+    {
+     "kategorie": "Politik",
+     "titel": "Venezuela: González kehrt aus dem Exil zurück",
+     "text": "Nach mehr als zwei Jahren im Exil ist der venezolanische Oppositionspolitiker Edmundo González in seine Heimat zurückgekehrt. Am Donnerstagabend landete sein Flugzeug aus Madrid in der Nähe der Hauptstadt Caracas. Vor dem Abflug hatte er geschrieben, dass er endlich nach Hause kommt. Viele Anhänger und die bekannte Oppositionsführerin María Corina Machado begrüßten ihn.\n\nGonzález war 2024 bei der Präsidentenwahl gegen Nicolás Maduro angetreten. Die Opposition und mehrere Regierungen, auch die der USA, sehen ihn als Sieger. Nachdem ein Haftbefehl gegen ihn erlassen worden war, floh er im September 2024 nach Spanien. Inzwischen ist Maduro nicht mehr an der Macht, aber der politische Übergang ist noch nicht geklärt. Die Regierung reagierte auf die Rückkehr zurückhaltend.",
+     "vokabeln": [
+      {
+       "de": "das Exil",
+       "im_text": "Exil",
+       "erkl": "das Leben im Ausland, weil man im eigenen Land nicht sicher ist"
+      },
+      {
+       "de": "zurückkehren",
+       "im_text": "zurückgekehrt",
+       "erkl": "wieder an einen Ort kommen"
+      },
+      {
+       "de": "der Anhänger",
+       "im_text": "Anhänger",
+       "erkl": "eine Person, die eine Partei oder einen Politiker unterstützt"
+      },
+      {
+       "de": "antreten",
+       "im_text": "angetreten",
+       "erkl": "hier: bei einer Wahl kandidieren"
+      },
+      {
+       "de": "der Haftbefehl",
+       "im_text": "Haftbefehl",
+       "erkl": "ein Dokument: Die Polizei darf eine Person festnehmen"
+      },
+      {
+       "de": "fliehen",
+       "im_text": "floh",
+       "erkl": "schnell weggehen, weil man in Gefahr ist"
+      },
+      {
+       "de": "zurückhaltend",
+       "im_text": "zurückhaltend",
+       "erkl": "ruhig, ohne starke Reaktion"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Von wo flog González nach Caracas?",
+       "optionen": [
+        "aus Paris",
+        "aus Madrid",
+        "aus Bogotá"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Mehrere Regierungen sehen González als Sieger der Wahl 2024.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Regierung hat die Rückkehr groß gefeiert.",
+       "richtig": false,
+       "erkl": "Sie reagierte zurückhaltend."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wann floh er nach Spanien?",
+         "im September 2024"
+        ],
+        [
+         "Wer begrüßte ihn?",
+         "Anhänger und María Corina Machado"
+        ],
+        [
+         "Gegen wen trat er 2024 an?",
+         "gegen Nicolás Maduro"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum floh González 2024 nach Spanien?",
+       "loesung": "Weil ein Haftbefehl gegen ihn erlassen worden war."
+      }
+     ],
+     "diskussion": [
+      "Was bedeutet es für ein Land, wenn Politiker ins Exil gehen müssen?",
+      "Würdest du in deine Heimat zurückkehren, wenn die Lage dort noch unsicher ist?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Setze „hat“ oder „ist“ ein.",
+       "items": [
+        {
+         "text": "González ___ nach Venezuela zurückgekehrt.",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Viele Anhänger ___ ihn begrüßt.",
+         "loesung": [
+          "haben"
+         ]
+        },
+        {
+         "text": "Er ___ 2024 nach Spanien geflohen.",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Er ___ lange in Madrid gelebt.",
+         "loesung": [
+          "hat"
+         ]
+        },
+        {
+         "text": "Das Flugzeug ___ in der Nähe von Caracas gelandet.",
+         "loesung": [
+          "ist"
+         ]
+        }
+       ],
+       "regel": "sein bei Bewegung und Ortswechsel (zurückkehren, fliehen, landen); haben bei den meisten anderen Verben."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wortstellung im Nebensatz",
+       "anweisung": "Wähle die richtige Fortsetzung.",
+       "items": [
+        {
+         "text": "Er schrieb, dass er endlich …",
+         "optionen": [
+          "nach Hause kommt.",
+          "kommt nach Hause."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Viele sind froh, weil González …",
+         "optionen": [
+          "ist zurückgekehrt.",
+          "zurückgekehrt ist."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Es ist unklar, wie es in Venezuela …",
+         "optionen": [
+          "weitergeht.",
+          "geht weiter."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Im Nebensatz (dass, weil, wie, ob) steht das konjugierte Verb am Ende."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter aus dem Text",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Anhänger",
+         "unterstützt einen Politiker"
+        ],
+        [
+         "der Haftbefehl",
+         "die Polizei darf festnehmen"
+        ],
+        [
+         "fliehen",
+         "wegen Gefahr weggehen"
+        ],
+        [
+         "zurückhaltend",
+         "ohne starke Reaktion"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Sport",
+     "titel": "Ersatztorwart Ulreich rettet Bayern den Sieg",
+     "text": "Der FC Bayern München hat am Freitagabend den 12. Spieltag der Bundesliga eröffnet und gegen den SC Paderborn 1:0 gewonnen. Das einzige Tor schoss Michael Olise bereits in der 11. Minute. Damit steht Bayern mit 26 Punkten wieder an der Tabellenspitze.\n\nEinfach war der Sieg nicht, denn bei den Münchnern fehlten viele Spieler. Auch Torhüter Jonas Urbig war verletzt. Ersetzt wurde er vom erfahrenen Sven Ulreich, der mit mehreren starken Paraden zum Matchwinner wurde. Viele Zeitungen lobten ihn am nächsten Tag. Für Bayern war es ein wichtiger Sieg. Ob Bayern Tabellenführer bleibt, ist offen: Am Sonntag kann Borussia Dortmund im Revierderby gegen Schalke 04 wieder vorbeiziehen.",
+     "vokabeln": [
+      {
+       "de": "eröffnen",
+       "im_text": "eröffnet",
+       "erkl": "beginnen lassen, als Erster spielen"
+      },
+      {
+       "de": "bereits",
+       "im_text": "bereits",
+       "erkl": "schon"
+      },
+      {
+       "de": "die Tabellenspitze",
+       "im_text": "Tabellenspitze",
+       "erkl": "Platz 1 in der Tabelle"
+      },
+      {
+       "de": "der Torhüter",
+       "im_text": "Torhüter",
+       "erkl": "der Torwart"
+      },
+      {
+       "de": "ersetzen",
+       "im_text": "Ersetzt",
+       "erkl": "an die Stelle von jemandem treten"
+      },
+      {
+       "de": "die Parade",
+       "im_text": "Paraden",
+       "erkl": "wenn der Torwart einen schweren Ball hält"
+      },
+      {
+       "de": "loben",
+       "im_text": "lobten",
+       "erkl": "sagen, dass jemand etwas gut gemacht hat"
+      },
+      {
+       "de": "vorbeiziehen",
+       "im_text": "vorbeiziehen",
+       "erkl": "jemanden überholen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer schoss das Tor?",
+       "optionen": [
+        "Sven Ulreich",
+        "Michael Olise",
+        "Jonas Urbig"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Bayern hatte alle Spieler zur Verfügung.",
+       "richtig": false,
+       "erkl": "Viele Spieler fehlten."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Dortmund kann am Sonntag wieder an Bayern vorbeiziehen.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "In welcher Minute fiel das Tor?",
+         "in der 11. Minute"
+        ],
+        [
+         "Wie viele Punkte hat Bayern?",
+         "26"
+        ],
+        [
+         "Gegen wen spielt Dortmund?",
+         "gegen Schalke 04"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum wurde Sven Ulreich zum Matchwinner?",
+       "loesung": "Weil er den verletzten Urbig ersetzte und mehrere starke Paraden zeigte."
+      }
+     ],
+     "diskussion": [
+      "Wie wichtig ist ein guter Ersatztorwart für ein Team?",
+      "Was ist für einen Schiedsrichter schwieriger: ein enges 1:0 oder ein klares 5:0? Warum?",
+      "Wer wird deiner Meinung nach Meister?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung: ersetzen und Besserung",
+       "anweisung": "Ergänze das Wort.",
+       "items": [
+        {
+         "text": "Ulreich hat den verletzten Urbig ___. (ersetzen)",
+         "loesung": [
+          "ersetzt"
+         ]
+        },
+        {
+         "text": "Ein Spieler, der für einen anderen ins Spiel kommt, ist ein ___.",
+         "loesung": [
+          "Ersatzspieler"
+         ]
+        },
+        {
+         "text": "Wir wünschen Jonas Urbig gute ___!",
+         "loesung": [
+          "Besserung"
+         ]
+        },
+        {
+         "text": "Hoffentlich ___ sich Bayern in den nächsten Spielen. (sich verbessern)",
+         "loesung": [
+          "verbessert"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (04.12.): ersetzen → der Ersatzspieler; Gute Besserung!; sich verbessern → die Verbesserung."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle das Hilfsverb.",
+       "items": [
+        {
+         "text": "Olise ___ in der 11. Minute getroffen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Bayern ___ an Dortmund vorbeigezogen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Urbig ___ sich verletzt.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ulreich ___ ins Tor gegangen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "vorbeiziehen, gehen → sein (Bewegung). Reflexive Verben (sich verletzen) → haben."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -heit, -keit, -ung",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "schwierig → die ___",
+         "loesung": [
+          "Schwierigkeit"
+         ]
+        },
+        {
+         "text": "sicher → die ___",
+         "loesung": [
+          "Sicherheit"
+         ]
+        },
+        {
+         "text": "führen → die ___",
+         "loesung": [
+          "Führung"
+         ]
+        },
+        {
+         "text": "verletzen → die ___",
+         "loesung": [
+          "Verletzung"
+         ]
+        }
+       ],
+       "regel": "Adjektiv → -heit/-keit, Verb → -ung. Alle sind feminin."
+      }
+     ]
+    },
+    {
+     "kategorie": "Medizin",
+     "titel": "Vitamin D: Wann ist der beste Zeitpunkt für den Test?",
+     "text": "Im Winter bildet der Körper wegen der fehlenden Sonne weniger Vitamin D. Eine neue Studie aus Schweden zeigt nun, dass der Zeitpunkt eines Bluttests sehr wichtig ist. Ein Team der Universität Uppsala hat die Daten von rund 12.000 älteren Erwachsenen ausgewertet.\n\nWer im Sommer, also zwischen Juli und September, einen sehr niedrigen Vitamin-D-Wert hatte, hatte ein etwa dreimal so hohes Sterberisiko wie Menschen mit hohen Werten. Bei Messungen im Winter war dieser Zusammenhang deutlich schwächer. Die Forscher vermuten, dass niedrige Werte im Sommer eher auf einen dauerhaften Mangel hinweisen. Ein Experte der Deutschen Gesellschaft für Ernährung hält es deshalb für sinnvoll, Risikopatienten eher im Sommer zu testen. Wichtig: Es handelt sich um eine Beobachtungsstudie. Sie zeigt Zusammenhänge, aber keine Ursachen.",
+     "vokabeln": [
+      {
+       "de": "fehlend",
+       "im_text": "fehlenden",
+       "erkl": "nicht da"
+      },
+      {
+       "de": "auswerten",
+       "im_text": "ausgewertet",
+       "erkl": "Daten genau prüfen und Ergebnisse finden"
+      },
+      {
+       "de": "das Sterberisiko",
+       "im_text": "Sterberisiko",
+       "erkl": "die Gefahr, früher zu sterben"
+      },
+      {
+       "de": "der Mangel",
+       "im_text": "Mangel",
+       "erkl": "wenn etwas fehlt oder nicht genug da ist"
+      },
+      {
+       "de": "hinweisen auf",
+       "im_text": "hinweisen",
+       "erkl": "ein Zeichen für etwas sein"
+      },
+      {
+       "de": "sinnvoll",
+       "im_text": "sinnvoll",
+       "erkl": "vernünftig, mit gutem Grund"
+      },
+      {
+       "de": "die Ursache",
+       "im_text": "Ursachen",
+       "erkl": "der Grund für etwas"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele Menschen wurden untersucht?",
+       "optionen": [
+        "rund 1.200",
+        "rund 12.000",
+        "rund 120.000"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Im Winter war der Zusammenhang deutlich stärker.",
+       "richtig": false,
+       "erkl": "Er war im Winter deutlich schwächer."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Studie zeigt keine Ursachen.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wann misst man im Sommer?",
+         "zwischen Juli und September"
+        ],
+        [
+         "Wo wurde die Studie gemacht?",
+         "an der Universität Uppsala"
+        ],
+        [
+         "Wer hält einen Test im Sommer für sinnvoll?",
+         "ein Experte der Deutschen Gesellschaft für Ernährung"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Worauf weisen niedrige Werte im Sommer laut den Forschern hin?",
+       "loesung": "Eher auf einen dauerhaften Mangel."
+      }
+     ],
+     "diskussion": [
+      "Hast du schon einmal deinen Vitamin-D-Wert testen lassen?",
+      "Warum ist eine Beobachtungsstudie kein Beweis für eine Ursache?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -heit, -keit, -ung",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "gesund → die ___",
+         "loesung": [
+          "Gesundheit"
+         ]
+        },
+        {
+         "text": "messen → die ___",
+         "loesung": [
+          "Messung"
+         ]
+        },
+        {
+         "text": "untersuchen → die ___",
+         "loesung": [
+          "Untersuchung"
+         ]
+        },
+        {
+         "text": "krank → die ___",
+         "loesung": [
+          "Krankheit"
+         ]
+        },
+        {
+         "text": "möglich → die ___",
+         "loesung": [
+          "Möglichkeit"
+         ]
+        }
+       ],
+       "regel": "Adjektiv → -heit/-keit (gesund → Gesundheit, möglich → Möglichkeit). Verb → -ung (messen → Messung)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wortstellung im Nebensatz",
+       "anweisung": "Wähle die richtige Fortsetzung.",
+       "items": [
+        {
+         "text": "Die Studie zeigt, dass der Zeitpunkt …",
+         "optionen": [
+          "sehr wichtig ist.",
+          "ist sehr wichtig."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Forscher vermuten, dass niedrige Sommerwerte auf einen Mangel …",
+         "optionen": [
+          "hinweisen.",
+          "weisen hin."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Es ist wichtig, dass man im Winter oft nach draußen …",
+         "optionen": [
+          "geht.",
+          "geht man."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Im Nebensatz steht das Verb am Ende, trennbare Verben bleiben zusammen (hinweisen)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Präpositionen und Fälle",
+       "anweisung": "Wähle den richtigen Artikel.",
+       "items": [
+        {
+         "text": "Das Team arbeitet an ___ Universität Uppsala.",
+         "optionen": [
+          "der",
+          "die"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Das Ergebnis hängt von ___ Jahreszeit ab.",
+         "optionen": [
+          "der",
+          "die"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Wegen ___ fehlenden Sonne bildet der Körper weniger Vitamin D.",
+         "optionen": [
+          "der",
+          "die"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "an (wo?) + Dativ, abhängen von + Dativ, wegen + Genitiv (wegen der fehlenden Sonne)."
+      }
+     ]
+    },
+    {
+     "kategorie": "Natur",
+     "titel": "Alpen: Erst Sonne, dann vielleicht viel Schnee",
+     "text": "Wer am Wochenende in die Berge fährt, kann sich auf viel Sonne freuen. Das Hoch „Ottfried“ sorgt in den Alpen für ruhiges Winterwetter. In den Tälern und im Flachland hält sich dagegen oft zäher Hochnebel, und es bleibt frostig. Auf feuchten Straßen kann es deshalb glatt werden.\n\nIn der kommenden Woche könnte sich das Wetter ändern. Für Donnerstag sagt der ORF Regen und Schnee voraus, andere Prognosen erwarten dagegen weiter Hochdruckwetter. Mehrere Wettermodelle zeigen zwischen dem 8. und 13. Dezember neue Schneefälle, zum Beispiel am Arlberg – einzelne Modelle sogar mehr als einen Meter. Die Meteorologen betonen aber, dass diese Prognosen noch sehr unsicher sind. Für Skifahrer bleibt es also spannend.",
+     "vokabeln": [
+      {
+       "de": "sich freuen auf",
+       "im_text": "freuen",
+       "erkl": "positiv an etwas denken, das noch kommt"
+      },
+      {
+       "de": "sorgen für",
+       "im_text": "sorgt",
+       "erkl": "bewirken, dass etwas passiert"
+      },
+      {
+       "de": "der Hochnebel",
+       "im_text": "Hochnebel",
+       "erkl": "eine graue Nebelschicht etwas über dem Boden"
+      },
+      {
+       "de": "zäh",
+       "im_text": "zäher",
+       "erkl": "hier: geht lange nicht weg"
+      },
+      {
+       "de": "glatt",
+       "im_text": "glatt",
+       "erkl": "rutschig, zum Beispiel durch Eis"
+      },
+      {
+       "de": "die Prognose",
+       "im_text": "Prognosen",
+       "erkl": "eine Vorhersage für die Zukunft"
+      },
+      {
+       "de": "betonen",
+       "im_text": "betonen",
+       "erkl": "etwas deutlich sagen, weil es wichtig ist"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie ist das Wetter am Wochenende in den Alpen?",
+       "optionen": [
+        "oft sonnig",
+        "sehr stürmisch",
+        "viel Schnee"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "In den Tälern hält sich oft Hochnebel.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Alle Prognosen sagen für Donnerstag Schnee voraus.",
+       "richtig": false,
+       "erkl": "Andere Prognosen erwarten weiter Hochdruckwetter."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie heißt das Hoch?",
+         "Ottfried"
+        ],
+        [
+         "Wann zeigen Modelle neue Schneefälle?",
+         "zwischen dem 8. und 13. Dezember"
+        ],
+        [
+         "Wo könnte es besonders viel schneien?",
+         "zum Beispiel am Arlberg"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum bleibt es für Skifahrer spannend?",
+       "loesung": "Weil die Prognosen für den Schnee noch sehr unsicher sind."
+      }
+     ],
+     "diskussion": [
+      "Fährst du lieber Ski, oder wanderst du lieber im Gebirge?",
+      "Wie bereitest du dich auf glatte Straßen im Winter vor?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung: glatt, Gebirge, nach/zu",
+       "anweisung": "Ergänze das Wort.",
+       "items": [
+        {
+         "text": "Vorsicht, die Straße ist ___! (rutschig)",
+         "loesung": [
+          "glatt"
+         ]
+        },
+        {
+         "text": "Wenn Eis auf der Straße ist, spricht man von ___.",
+         "loesung": [
+          "Glätte"
+         ]
+        },
+        {
+         "text": "Am Wochenende fahre ich ins ___. (viele Berge zusammen)",
+         "loesung": [
+          "Gebirge"
+         ]
+        },
+        {
+         "text": "Mittags gehen wir ___ Skihütte. (zu + die)",
+         "loesung": [
+          "zur"
+         ]
+        },
+        {
+         "text": "Am Sonntag fahre ich wieder ___ Hause.",
+         "loesung": [
+          "nach"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (04.12.): glatt → die Glätte; das Gebirge; nach Hause, nach + Länder/Städte; sonst zu + Dativ (zum, zur)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Trennbare Verben",
+       "anweisung": "Ergänze das Wort.",
+       "items": [
+        {
+         "text": "Morgen stehe ich früh ___. (aufstehen)",
+         "loesung": [
+          "auf"
+         ]
+        },
+        {
+         "text": "Der ORF sagt Regen und Schnee ___. (voraussagen)",
+         "loesung": [
+          "voraus"
+         ]
+        },
+        {
+         "text": "Wir fahren um 7 Uhr in die Berge ___. (losfahren)",
+         "loesung": [
+          "los"
+         ]
+        },
+        {
+         "text": "Ich hoffe, dass der Nebel bald ___. (aufhören)",
+         "loesung": [
+          "aufhört"
+         ]
+        }
+       ],
+       "regel": "Hauptsatz: Die Vorsilbe geht ans Ende (Ich stehe früh auf). Nebensatz: Das Verb bleibt zusammen (…, dass der Nebel aufhört)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle das Hilfsverb.",
+       "items": [
+        {
+         "text": "Letzten Winter ___ ich viel Ski gefahren.",
+         "optionen": [
+          "habe",
+          "bin"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Der Nebel ___ den ganzen Tag geblieben.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Es ___ die ganze Nacht geschneit.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "fahren, bleiben → sein. Wetterverben (schneien, regnen) → haben."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-04",
    "nachrichten": [
     {
@@ -4053,988 +5038,6 @@ window.NACHRICHTEN = {
         }
        ],
        "regel": "Im Nebensatz (weil, wenn, dass, ob, wann, warum …) steht das konjugierte Verb am Ende."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-27",
-   "nachrichten": [
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Ein Spanier wird Chef der EZB",
-     "text": "Die Europäische Zentralbank (EZB) in Frankfurt bekommt einen neuen Präsidenten. Beim EU-Gipfel in Brüssel haben sich die Staats- und Regierungschefs am Donnerstag auf den Spanier Pablo Hernández de Cos geeinigt. Das hat unter anderem Frankreichs Präsident Emmanuel Macron bestätigt. Hernández de Cos ist der erste Spanier an der Spitze der EZB. Er hat sich gegen den Niederländer Klaas Knot durchgesetzt.\n\nDie EZB entscheidet über die Zinsen im Euroraum und soll die Preise stabil halten. Die jetzige Präsidentin Christine Lagarde gibt ihr Amt früher ab als geplant, nämlich am 7. Februar 2027. Ihr Nachfolger kennt die Arbeit gut: Von 2018 bis 2024 war er Chef der spanischen Zentralbank. Zurzeit leitet er die Bank für Internationalen Zahlungsausgleich in Basel.",
-     "vokabeln": [
-      {
-       "de": "der Gipfel",
-       "im_text": "EU-Gipfel",
-       "erkl": "ein Treffen der wichtigsten Politiker"
-      },
-      {
-       "de": "sich einigen auf",
-       "im_text": "geeinigt",
-       "erkl": "nach einer Diskussion gemeinsam dieselbe Lösung wählen"
-      },
-      {
-       "de": "bestätigen",
-       "im_text": "bestätigt",
-       "erkl": "sagen, dass etwas wirklich stimmt"
-      },
-      {
-       "de": "sich durchsetzen",
-       "im_text": "durchgesetzt",
-       "erkl": "am Ende gewinnen, obwohl es andere Kandidaten oder Meinungen gab"
-      },
-      {
-       "de": "der Zins",
-       "im_text": "Zinsen",
-       "erkl": "das Geld, das man für einen Kredit zusätzlich bezahlt oder für Erspartes bekommt"
-      },
-      {
-       "de": "das Amt",
-       "im_text": "Amt",
-       "erkl": "eine offizielle Position mit Aufgaben und Verantwortung"
-      },
-      {
-       "de": "der Nachfolger",
-       "im_text": "Nachfolger",
-       "erkl": "die Person, die eine Arbeit oder Position nach jemand anderem übernimmt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer hat die Einigung unter anderem bestätigt?",
-       "optionen": [
-        "Christine Lagarde",
-        "Emmanuel Macron",
-        "Klaas Knot"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Hernández de Cos ist schon der dritte Spanier an der Spitze der EZB.",
-       "richtig": false,
-       "erkl": "Er ist der erste Spanier."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Lagarde gibt ihr Amt früher ab als geplant.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo hat die EZB ihren Sitz?",
-         "in Frankfurt"
-        ],
-        [
-         "Wann gibt Lagarde ihr Amt ab?",
-         "am 7. Februar 2027"
-        ],
-        [
-         "Welche Bank leitet Hernández de Cos zurzeit?",
-         "die Bank für Internationalen Zahlungsausgleich"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Was sind die Aufgaben der EZB?",
-       "loesung": "Sie entscheidet über die Zinsen im Euroraum und soll die Preise stabil halten."
-      }
-     ],
-     "diskussion": [
-      "Ist es wichtig, aus welchem Land der EZB-Chef kommt? Warum (nicht)?",
-      "Wie merkst du im Alltag, ob die Zinsen hoch oder niedrig sind?",
-      "Würdest du gern ein so wichtiges Amt haben?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "früher",
-         "später"
-        ],
-        [
-         "stabil",
-         "unsicher"
-        ],
-        [
-         "abgeben",
-         "übernehmen"
-        ],
-        [
-         "der Nachfolger",
-         "der Vorgänger"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: Nomen",
-       "anweisung": "Bilde das Nomen mit -ung.",
-       "items": [
-        {
-         "text": "einigen → die ___",
-         "loesung": [
-          "Einigung"
-         ]
-        },
-        {
-         "text": "bestätigen → die ___",
-         "loesung": [
-          "Bestätigung"
-         ]
-        },
-        {
-         "text": "entscheiden → die ___",
-         "loesung": [
-          "Entscheidung"
-         ]
-        },
-        {
-         "text": "leiten → die ___",
-         "loesung": [
-          "Leitung"
-         ]
-        }
-       ],
-       "regel": "Verbstamm + -ung = Nomen. Alle Nomen auf -ung sind feminin."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Hernández de Cos ___ von 2018 bis 2024 Chef gewesen.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Regierungschefs ___ sich geeinigt.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Viele Politiker ___ nach Brüssel gereist.",
-         "optionen": [
-          "sind",
-          "haben"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Macron ___ die Einigung bestätigt.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "sein: Bewegung (reisen) und sein selbst (ist gewesen). haben: die meisten anderen Verben und alle reflexiven Verben."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Klimawandel: Viel mehr Blitze möglich",
-     "text": "Der Klimawandel verändert auch Gewitter. Forscher der Technischen Universität München haben berechnet, wie sich die Zahl der Blitzeinschläge an Land entwickeln könnte. Ihre Studie ist in der Fachzeitschrift „Earth's Future“ erschienen.\n\nDas Ergebnis: Wenn weiterhin sehr viele Treibhausgase ausgestoßen werden, könnte die Zahl der Einschläge bis Ende des Jahrhunderts um 76 bis 140 Prozent steigen – je nach Klimamodell. Für Deutschland rechnen die Forscher mit einem Plus von 32 bis 83 Prozent. Besonders stark wäre die Zunahme in kalten Regionen wie Alaska. Schon seit Anfang des 20. Jahrhunderts ist die Zahl der Blitze um etwa elf Prozent gestiegen. Mehr Blitze können zum Beispiel auch mehr Waldbrände auslösen.",
-     "vokabeln": [
-      {
-       "de": "berechnen",
-       "im_text": "berechnet",
-       "erkl": "mit Zahlen und Formeln herausfinden"
-      },
-      {
-       "de": "der Einschlag",
-       "im_text": "Blitzeinschläge",
-       "erkl": "der Moment, in dem ein Blitz den Boden oder ein Objekt trifft"
-      },
-      {
-       "de": "die Fachzeitschrift",
-       "im_text": "Fachzeitschrift",
-       "erkl": "eine Zeitschrift für Experten eines bestimmten Gebiets"
-      },
-      {
-       "de": "das Treibhausgas",
-       "im_text": "Treibhausgase",
-       "erkl": "ein Gas wie CO2, das die Erde wärmer macht"
-      },
-      {
-       "de": "je nach",
-       "im_text": "je nach",
-       "erkl": "abhängig von"
-      },
-      {
-       "de": "die Zunahme",
-       "im_text": "Zunahme",
-       "erkl": "das Mehrwerden; das Gegenteil ist die Abnahme"
-      },
-      {
-       "de": "auslösen",
-       "im_text": "auslösen",
-       "erkl": "der Grund sein, dass etwas beginnt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo ist die Studie erschienen?",
-       "optionen": [
-        "in einer Tageszeitung",
-        "in der Fachzeitschrift „Earth's Future“",
-        "im Fernsehen"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Für Deutschland rechnen die Forscher mit 32 bis 83 Prozent mehr Blitzen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "In kalten Regionen wie Alaska ändert sich fast nichts.",
-       "richtig": false,
-       "erkl": "Dort wäre die Zunahme besonders stark."
-      },
-      {
-       "typ": "mc",
-       "frage": "Warum gibt es zwei Zahlen (76 und 140 Prozent)?",
-       "optionen": [
-        "Die Forscher haben zwei verschiedene Klimamodelle benutzt.",
-        "Es gibt zwei Studien.",
-        "Die Zahlen gelten für zwei Länder."
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "offen",
-       "frage": "Welche Folge können mehr Blitze haben?",
-       "loesung": "Sie können zum Beispiel mehr Waldbrände auslösen."
-      }
-     ],
-     "diskussion": [
-      "Hast du schon einmal ein sehr starkes Gewitter erlebt? Erzähl.",
-      "Welche Folgen des Klimawandels sieht man schon in deiner Region?",
-      "Glaubst du, dass solche Studien das Verhalten der Menschen ändern?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Konjunktiv II: könnte / wäre",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Die Zahl der Blitze ___ stark steigen.",
-         "optionen": [
-          "könnte",
-          "wäre"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Zunahme ___ in Alaska besonders stark.",
-         "optionen": [
-          "könnte",
-          "wäre"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Mehr Blitze ___ mehr Waldbrände auslösen.",
-         "optionen": [
-          "könnten",
-          "wären"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Das ___ ein großes Problem für die Wälder.",
-         "optionen": [
-          "wäre",
-          "könnte"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "könnte + Infinitiv = etwas ist möglich. wäre = Konjunktiv II von sein. So spricht man über mögliche Folgen."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen und Fälle",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Die Studie ist in ___ Fachzeitschrift erschienen.",
-         "optionen": [
-          "einer",
-          "eine"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Seit ___ Anfang des Jahrhunderts steigt die Zahl.",
-         "optionen": [
-          "dem",
-          "den"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Zahl steigt durch ___ Klimawandel.",
-         "optionen": [
-          "den",
-          "dem"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Blitze schlagen oft in ___ Bäume ein.",
-         "optionen": [
-          "die",
-          "den"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "in + Dativ (Wo?) / Akkusativ (Wohin?); seit + Dativ; durch + Akkusativ."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben",
-       "anweisung": "Ergänze die Vorsilbe.",
-       "items": [
-        {
-         "text": "Ein Blitz löst einen Waldbrand ___. (auslösen)",
-         "loesung": [
-          "aus"
-         ]
-        },
-        {
-         "text": "Der Blitz schlägt in den Baum ___. (einschlagen)",
-         "loesung": [
-          "ein"
-         ]
-        },
-        {
-         "text": "Die Zahl nimmt stark ___. (zunehmen)",
-         "loesung": [
-          "zu"
-         ]
-        },
-        {
-         "text": "Die Forscher stellen ihre Studie ___. (vorstellen)",
-         "loesung": [
-          "vor"
-         ]
-        }
-       ],
-       "regel": "Im Hauptsatz steht die Vorsilbe am Ende."
-      }
-     ]
-    },
-    {
-     "kategorie": "Medizin",
-     "titel": "ADHS-Medikamente in der Schwangerschaft: Studie beruhigt",
-     "text": "Viele Frauen mit ADHS fragen sich: Darf ich meine Medikamente in der Schwangerschaft weiter nehmen? Eine große Studie aus Nordeuropa gibt jetzt eine beruhigende Antwort. Sie ist in der Fachzeitschrift „The BMJ“ erschienen.\n\nDie Forscher haben die Daten von mehr als 3,6 Millionen Kindern ausgewertet, die zwischen 2000 und 2021 in Schweden, Norwegen und Dänemark geboren wurden. Kinder, deren Mütter in der Schwangerschaft ADHS-Medikamente genommen hatten, hatten kein höheres Risiko für Entwicklungsstörungen wie ADHS, Autismus, Epilepsie oder Lernstörungen. Die Forscher weisen aber auch auf Grenzen ihrer Studie hin. Über Medikamente in der Schwangerschaft sollte man deshalb immer zusammen mit der Ärztin oder dem Arzt entscheiden.",
-     "vokabeln": [
-      {
-       "de": "die Schwangerschaft",
-       "im_text": "Schwangerschaft",
-       "erkl": "die Zeit, in der eine Frau ein Baby im Bauch trägt"
-      },
-      {
-       "de": "beruhigend",
-       "im_text": "beruhigende",
-       "erkl": "so, dass man weniger Angst oder Sorgen hat"
-      },
-      {
-       "de": "auswerten",
-       "im_text": "ausgewertet",
-       "erkl": "Daten genau analysieren, um ein Ergebnis zu bekommen"
-      },
-      {
-       "de": "das Risiko",
-       "im_text": "Risiko",
-       "erkl": "die Möglichkeit, dass etwas Schlechtes passiert"
-      },
-      {
-       "de": "die Entwicklungsstörung",
-       "im_text": "Entwicklungsstörungen",
-       "erkl": "ein Problem bei der Entwicklung des Gehirns oder Körpers eines Kindes"
-      },
-      {
-       "de": "hinweisen auf",
-       "im_text": "weisen",
-       "erkl": "jemanden auf etwas aufmerksam machen"
-      },
-      {
-       "de": "die Grenze",
-       "im_text": "Grenzen",
-       "erkl": "hier: das, was eine Studie nicht sicher zeigen kann"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Kinder wurden in der Studie untersucht?",
-       "optionen": [
-        "rund 36 000",
-        "mehr als 3,6 Millionen",
-        "genau 2021"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Kinder wurden in Schweden, Norwegen und Dänemark geboren.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Studie zeigt ein höheres Risiko für Autismus.",
-       "richtig": false,
-       "erkl": "Sie zeigt kein höheres Risiko."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "In welcher Fachzeitschrift ist die Studie erschienen?",
-         "in „The BMJ“"
-        ],
-        [
-         "Zwischen welchen Jahren wurden die Kinder geboren?",
-         "zwischen 2000 und 2021"
-        ],
-        [
-         "Mit wem sollte man über Medikamente entscheiden?",
-         "mit der Ärztin oder dem Arzt"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Warum sind große Studien mit Millionen von Daten wichtig?",
-      "Sollten Länder Gesundheitsdaten für die Forschung teilen? Was spricht dafür, was dagegen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortfamilien",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "beruhigen",
-         "die Beruhigung"
-        ],
-        [
-         "auswerten",
-         "die Auswertung"
-        ],
-        [
-         "schwanger",
-         "die Schwangerschaft"
-        ],
-        [
-         "entwickeln",
-         "die Entwicklung"
-        ]
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Die",
-          "Forscher",
-          "zeigen,",
-          "dass",
-          "die",
-          "Kinder",
-          "haben",
-          "kein",
-          "höheres",
-          "Risiko."
-         ],
-         "fehler": 6,
-         "korrektur": "Die Forscher zeigen, dass die Kinder kein höheres Risiko haben.",
-         "erkl": "Im Nebensatz mit „dass“ steht das konjugierte Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Viele",
-          "Frauen",
-          "fragen,",
-          "ob",
-          "sie",
-          "dürfen",
-          "die",
-          "Medikamente",
-          "nehmen."
-         ],
-         "fehler": 5,
-         "korrektur": "Viele Frauen fragen, ob sie die Medikamente nehmen dürfen.",
-         "erkl": "Im Nebensatz mit „ob“ steht das Modalverb ganz am Ende."
-        },
-        {
-         "woerter": [
-          "Die",
-          "Kinder,",
-          "die",
-          "wurden",
-          "zwischen",
-          "2000",
-          "und",
-          "2021",
-          "geboren,",
-          "sind",
-          "Teil",
-          "der",
-          "Studie."
-         ],
-         "fehler": 3,
-         "korrektur": "Die Kinder, die zwischen 2000 und 2021 geboren wurden, sind Teil der Studie.",
-         "erkl": "Auch im Relativsatz steht das konjugierte Verb am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Als Arzt …",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Als Arzt ___ eine große Verantwortung.",
-         "optionen": [
-          "habe ich",
-          "ich habe"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Als Forscherin ___ viele Daten aus.",
-         "optionen": [
-          "wertet sie",
-          "sie wertet"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich lasse mich jedes Jahr gegen Grippe ___.",
-         "optionen": [
-          "impfen",
-          "Impfung"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die ___ schützt vor einer schweren Krankheit.",
-         "optionen": [
-          "Impfung",
-          "impfen"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (26.11.): „Als + Beruf“ auf Position 1 → danach sofort das Verb: Als Arzt habe ich … impfen (Verb) → die Impfung (Nomen)."
-      }
-     ]
-    },
-    {
-     "kategorie": "Natur",
-     "titel": "Die Wintersaison in den Bergen beginnt",
-     "text": "In Österreichs Bergen beginnt die Wintersaison. Nach den starken Schneefällen der letzten Tage öffnen an diesem Wochenende viele Skigebiete. In Schladming in der Steiermark laufen ab Samstag alle Lifte auf der Planai und der Hochwurzen. In Oberösterreich starten Hinterstoder und die Wurzeralm, nachdem der Saisonbeginn wegen des milden Wetters lange unsicher war. Ischgl in Tirol ist schon am Donnerstag in die Saison gestartet.\n\nFür das Wochenende sagen die Meteorologen viel Sonne und wenig Wind voraus. Gleichzeitig wird es aber sehr kalt: In klaren Nächten sind vielerorts bis zu minus zehn Grad möglich. Manche Skigebiete öffnen nur, wenn genug Schnee liegt.",
-     "vokabeln": [
-      {
-       "de": "der Schneefall",
-       "im_text": "Schneefällen",
-       "erkl": "das Fallen von Schnee; wenn es schneit"
-      },
-      {
-       "de": "das Skigebiet",
-       "im_text": "Skigebiete",
-       "erkl": "ein Gebiet in den Bergen mit Pisten und Liften"
-      },
-      {
-       "de": "mild",
-       "im_text": "milden",
-       "erkl": "nicht sehr kalt, angenehm"
-      },
-      {
-       "de": "unsicher",
-       "im_text": "unsicher",
-       "erkl": "nicht klar, ob etwas passiert"
-      },
-      {
-       "de": "voraussagen",
-       "im_text": "sagen",
-       "erkl": "sagen, was in der Zukunft passiert, zum Beispiel beim Wetter"
-      },
-      {
-       "de": "gleichzeitig",
-       "im_text": "Gleichzeitig",
-       "erkl": "zur selben Zeit"
-      },
-      {
-       "de": "vielerorts",
-       "im_text": "vielerorts",
-       "erkl": "an vielen Orten"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Warum war der Saisonbeginn in Oberösterreich lange unsicher?",
-       "optionen": [
-        "wegen des milden Wetters",
-        "wegen eines Streiks",
-        "wegen zu viel Schnee"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Ischgl ist schon am Donnerstag in die Saison gestartet.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Für das Wochenende ist starker Wind vorausgesagt.",
-       "richtig": false,
-       "erkl": "Die Meteorologen sagen wenig Wind voraus."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo liegt Schladming?",
-         "in der Steiermark"
-        ],
-        [
-         "Wie kalt kann es in klaren Nächten werden?",
-         "bis zu minus zehn Grad"
-        ],
-        [
-         "Wann öffnen manche Skigebiete nur?",
-         "wenn genug Schnee liegt"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Was machst du lieber im Winter: Skifahren, Wandern oder zu Hause bleiben?",
-      "Ist Skifahren in Zeiten des Klimawandels noch sinnvoll?",
-      "Welche Berge oder Wintergebiete kennst du?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "mild",
-         "streng"
-        ],
-        [
-         "unsicher",
-         "sicher"
-        ],
-        [
-         "klar",
-         "bewölkt"
-        ],
-        [
-         "öffnen",
-         "schließen"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen mit Genitiv und Dativ",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Der Start war wegen ___ Wetters unsicher.",
-         "optionen": [
-          "des milden",
-          "dem milden"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Nach ___ Schneefällen öffnen die Skigebiete.",
-         "optionen": [
-          "den starken",
-          "die starken"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Lifte laufen auf ___ Planai.",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ischgl ist in ___ Saison gestartet.",
-         "optionen": [
-          "die",
-          "der"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "wegen + Genitiv, nach + Dativ. auf/in: Wo? → Dativ (auf der Planai), Wohin? → Akkusativ (in die Saison starten)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Ergänze die Form von haben oder sein.",
-       "items": [
-        {
-         "text": "Es ___ viel geschneit.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Ischgl ___ schon am Donnerstag gestartet.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Die Temperaturen ___ stark gesunken.",
-         "loesung": [
-          "sind"
-         ]
-        },
-        {
-         "text": "Wir ___ den ersten Lift genommen.",
-         "loesung": [
-          "haben"
-         ]
-        }
-       ],
-       "regel": "sein bei Veränderung des Zustands oder Ortes (starten, sinken); haben bei den meisten anderen Verben (schneien, nehmen)."
-      }
-     ]
-    },
-    {
-     "kategorie": "Technik",
-     "titel": "Kunst von der Maschine: Wer bezahlt?",
-     "text": "Wer bezahlt, wenn eine Maschine Kunst macht? Die deutsche Bundesregierung hat dazu einen Vorschlag gemacht. Anbieter von generativer KI sollen Geld zahlen, wenn ihre Programme Texte, Musik oder Videos erzeugen, die mit Werken von Menschen konkurrieren. Das Geld soll über Verwertungsgesellschaften an die Urheber gehen.\n\nAußerdem sollen Künstler einfacher widersprechen können, wenn ihre Werke zum Training einer KI benutzt werden. KI-Firmen, die in der EU tätig sind, sollen zeigen, dass sie das europäische Urheberrecht einhalten – egal, wo sie ihre Modelle trainiert haben. Das Papier ist ein Beitrag zu einer Befragung der EU-Kommission. Ein Gesetz könnte frühestens 2027 kommen.",
-     "vokabeln": [
-      {
-       "de": "der Vorschlag",
-       "im_text": "Vorschlag",
-       "erkl": "eine Idee, die man anderen zur Entscheidung gibt"
-      },
-      {
-       "de": "der Anbieter",
-       "im_text": "Anbieter",
-       "erkl": "eine Firma, die ein Produkt oder einen Dienst anbietet"
-      },
-      {
-       "de": "erzeugen",
-       "im_text": "erzeugen",
-       "erkl": "herstellen, produzieren"
-      },
-      {
-       "de": "der Urheber",
-       "im_text": "Urheber",
-       "erkl": "die Person, die ein Werk geschaffen hat"
-      },
-      {
-       "de": "widersprechen",
-       "im_text": "widersprechen",
-       "erkl": "sagen, dass man nicht einverstanden ist"
-      },
-      {
-       "de": "einhalten",
-       "im_text": "einhalten",
-       "erkl": "eine Regel befolgen, sich an etwas halten"
-      },
-      {
-       "de": "frühestens",
-       "im_text": "frühestens",
-       "erkl": "nicht früher als; vielleicht auch später"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann sollen KI-Anbieter zahlen?",
-       "optionen": [
-        "immer, wenn jemand KI benutzt",
-        "wenn ihre Inhalte mit Werken von Menschen konkurrieren",
-        "nur für Videos"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Geld soll über Verwertungsgesellschaften an die Urheber gehen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Regeln sollen nur für Modelle gelten, die in Europa trainiert wurden.",
-       "richtig": false,
-       "erkl": "Sie sollen gelten, egal wo die Modelle trainiert wurden."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wogegen sollen Künstler leichter widersprechen können?",
-       "loesung": "Dagegen, dass ihre Werke zum Training einer KI benutzt werden."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wann könnte ein Gesetz kommen?",
-       "loesung": "Frühestens 2027."
-      }
-     ],
-     "diskussion": [
-      "Ist ein Bild oder Lied von einer KI für dich echte Kunst?",
-      "Sollten Künstler Geld bekommen, wenn eine KI mit ihren Werken lernt?",
-      "Wofür benutzt du selbst KI?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortfamilien",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "vorschlagen",
-         "der Vorschlag"
-        ],
-        [
-         "anbieten",
-         "der Anbieter"
-        ],
-        [
-         "widersprechen",
-         "der Widerspruch"
-        ],
-        [
-         "befragen",
-         "die Befragung"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben",
-       "anweisung": "Ergänze die Vorsilbe.",
-       "items": [
-        {
-         "text": "Die Regierung schlägt eine neue Regel ___. (vorschlagen)",
-         "loesung": [
-          "vor"
-         ]
-        },
-        {
-         "text": "Viele Firmen bieten KI-Programme ___. (anbieten)",
-         "loesung": [
-          "an"
-         ]
-        },
-        {
-         "text": "Halten die Firmen das Urheberrecht ___? (einhalten)",
-         "loesung": [
-          "ein"
-         ]
-        },
-        {
-         "text": "Die EU legt das Gesetz frühestens 2027 ___. (vorlegen)",
-         "loesung": [
-          "vor"
-         ]
-        }
-       ],
-       "regel": "Bei trennbaren Verben steht die Vorsilbe im Hauptsatz am Ende."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Künstler",
-          "sollen",
-          "widersprechen",
-          "können,",
-          "wenn",
-          "ihre",
-          "Werke",
-          "werden",
-          "benutzt."
-         ],
-         "fehler": 7,
-         "korrektur": "Künstler sollen widersprechen können, wenn ihre Werke benutzt werden.",
-         "erkl": "Im Nebensatz steht das konjugierte Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Firmen",
-          "müssen",
-          "zeigen,",
-          "dass",
-          "sie",
-          "halten",
-          "das",
-          "Urheberrecht",
-          "ein."
-         ],
-         "fehler": 5,
-         "korrektur": "Firmen müssen zeigen, dass sie das Urheberrecht einhalten.",
-         "erkl": "Im Nebensatz steht das trennbare Verb zusammen am Ende: einhalten."
-        },
-        {
-         "woerter": [
-          "Ich",
-          "weiß",
-          "nicht,",
-          "ob",
-          "das",
-          "Gesetz",
-          "kommt",
-          "2027."
-         ],
-         "fehler": 6,
-         "korrektur": "Ich weiß nicht, ob das Gesetz 2027 kommt.",
-         "erkl": "Auch nach „ob“ steht das Verb am Ende."
-        }
-       ]
       }
      ]
     }

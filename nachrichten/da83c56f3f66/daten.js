@@ -4,6 +4,909 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-05",
+   "nachrichten": [
+    {
+     "kategorie": "Energie",
+     "titel": "Eine neue Stromleitung für den Süden",
+     "text": "In Deutschland gibt es seit Freitag eine neue, große Stromleitung. Sie heißt „Ultranet“ und ist rund 340 Kilometer lang. Sie geht von Nordrhein-Westfalen bis nach Baden-Württemberg.\n\nIm Norden gibt es viel Wind. Dort produzieren Windräder viel Strom. Im Süden brauchen aber besonders viele Firmen und Menschen Strom. Die neue Leitung bringt den Windstrom jetzt dorthin. Für die Leitung hat man schon vorhandene Strommasten benutzt. Das Projekt hat rund 2,4 Milliarden Euro gekostet. Es ist das erste von vier großen Projekten dieser Art in Deutschland.",
+     "vokabeln": [
+      {
+       "de": "die Stromleitung",
+       "im_text": "Stromleitung",
+       "erkl": "ein langes Kabel, das Strom von einem Ort zum anderen bringt"
+      },
+      {
+       "de": "produzieren",
+       "im_text": "produzieren",
+       "erkl": "herstellen, machen"
+      },
+      {
+       "de": "das Windrad",
+       "im_text": "Windräder",
+       "erkl": "eine hohe Maschine, die mit Wind Strom macht"
+      },
+      {
+       "de": "vorhanden",
+       "im_text": "vorhandene",
+       "erkl": "schon da"
+      },
+      {
+       "de": "der Strommast",
+       "im_text": "Strommasten",
+       "erkl": "ein hoher Turm aus Metall, an dem Stromleitungen hängen"
+      },
+      {
+       "de": "kosten",
+       "im_text": "gekostet",
+       "erkl": "einen Preis haben"
+      },
+      {
+       "de": "das Projekt",
+       "im_text": "Projekt",
+       "erkl": "eine große geplante Arbeit"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie lang ist die Leitung?",
+       "optionen": [
+        "rund 34 Kilometer",
+        "rund 340 Kilometer",
+        "rund 3.400 Kilometer"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Im Norden gibt es viel Wind.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Für die Leitung hat man nur neue Masten gebaut.",
+       "richtig": false,
+       "erkl": "Man hat schon vorhandene Strommasten benutzt."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie heißt die Leitung?",
+         "Ultranet"
+        ],
+        [
+         "Wohin bringt sie den Strom?",
+         "in den Süden"
+        ],
+        [
+         "Was hat das Projekt gekostet?",
+         "rund 2,4 Milliarden Euro"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum braucht man die Leitung?",
+       "loesung": "Im Norden gibt es viel Windstrom, aber im Süden brauchen viele Firmen und Menschen Strom."
+      }
+     ],
+     "diskussion": [
+      "Woher kommt der Strom in deinem Land?",
+      "Findest du Windräder schön oder hässlich? Warum?",
+      "Wie kann man im Alltag Strom sparen?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Inversion nach Adverbien",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Ab sofort …",
+         "optionen": [
+          "bringt die Leitung Windstrom in den Süden.",
+          "die Leitung bringt Windstrom in den Süden."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Hoffentlich …",
+         "optionen": [
+          "wird der Strom billiger.",
+          "der Strom wird billiger."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Dann …",
+         "optionen": [
+          "die Firmen im Süden haben mehr Windstrom.",
+          "haben die Firmen im Süden mehr Windstrom."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Nach ab sofort, hoffentlich, dann … steht das Verb auf Position 2, das Subjekt kommt danach. Wiederholung (20.11.): ab sofort."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Nomen mit -zeug",
+       "anweisung": "Ergänze das Wort.",
+       "items": [
+        {
+         "text": "Mit dem ___ fliegt man in die USA.",
+         "loesung": [
+          "Flugzeug"
+         ]
+        },
+        {
+         "text": "Ein Auto ist ein ___.",
+         "loesung": [
+          "Fahrzeug"
+         ]
+        },
+        {
+         "text": "Kinder spielen mit ___.",
+         "loesung": [
+          "Spielzeug"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (20.11.): das Flugzeug, das Fahrzeug, das Spielzeug – Nomen mit -zeug sind neutral (das)."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter aus dem Text",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Stromleitung",
+         "bringt Strom von A nach B"
+        ],
+        [
+         "das Windrad",
+         "macht Strom mit Wind"
+        ],
+        [
+         "der Strommast",
+         "ein hoher Turm für Kabel"
+        ],
+        [
+         "das Projekt",
+         "eine große geplante Arbeit"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Politik",
+     "titel": "Venezuela: Ein Politiker kommt nach Hause",
+     "text": "Edmundo González ist ein bekannter Politiker aus Venezuela. Er hat mehr als zwei Jahre im Exil in Spanien gelebt. Am Donnerstagabend ist er nach Venezuela zurückgekommen. Sein Flugzeug ist in der Nähe der Hauptstadt Caracas gelandet. Viele Menschen haben ihn begrüßt.\n\nIm Jahr 2024 hat González bei der Präsidentenwahl gegen Nicolás Maduro kandidiert. Die Opposition sagt: González hat die Wahl gewonnen. Danach hat er das Land verlassen, denn die Polizei hat ihn gesucht. Heute ist Maduro nicht mehr an der Macht. Die Zukunft ist aber noch unklar.",
+     "vokabeln": [
+      {
+       "de": "das Exil",
+       "im_text": "Exil",
+       "erkl": "das Leben in einem fremden Land, weil man im eigenen Land nicht sicher ist"
+      },
+      {
+       "de": "landen",
+       "im_text": "gelandet",
+       "erkl": "mit dem Flugzeug auf den Boden kommen"
+      },
+      {
+       "de": "begrüßen",
+       "im_text": "begrüßt",
+       "erkl": "Hallo sagen, wenn jemand ankommt"
+      },
+      {
+       "de": "die Opposition",
+       "im_text": "Opposition",
+       "erkl": "die Parteien und Politiker, die nicht in der Regierung sind"
+      },
+      {
+       "de": "kandidieren",
+       "im_text": "kandidiert",
+       "erkl": "bei einer Wahl mitmachen, weil man gewählt werden will"
+      },
+      {
+       "de": "an der Macht sein",
+       "im_text": "an der Macht",
+       "erkl": "regieren, das Land führen"
+      },
+      {
+       "de": "unklar",
+       "im_text": "unklar",
+       "erkl": "man weiß es noch nicht genau"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo hat González im Exil gelebt?",
+       "optionen": [
+        "in den USA",
+        "in Spanien",
+        "in Argentinien"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "González ist am Donnerstagabend zurückgekommen.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Niemand hat ihn begrüßt.",
+       "richtig": false,
+       "erkl": "Viele Menschen haben ihn begrüßt."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wann war die Präsidentenwahl?",
+         "2024"
+        ],
+        [
+         "Gegen wen hat González kandidiert?",
+         "gegen Nicolás Maduro"
+        ],
+        [
+         "Wo ist das Flugzeug gelandet?",
+         "in der Nähe von Caracas"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum hat González das Land verlassen?",
+       "loesung": "Weil die Polizei ihn gesucht hat."
+      }
+     ],
+     "diskussion": [
+      "Wie fühlt man sich, wenn man nach langer Zeit nach Hause kommt?",
+      "Möchtest du einmal in einem anderen Land leben? Wo und warum?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "um … zu",
+       "anweisung": "Ergänze den Satz mit um … zu.",
+       "items": [
+        {
+         "text": "González fliegt nach Caracas. Er will nach Hause kommen. → González fliegt nach Caracas, um nach Hause ___",
+         "loesung": [
+          "zu kommen"
+         ]
+        },
+        {
+         "text": "Viele Menschen gehen zum Flughafen. Sie wollen ihn begrüßen. → Viele Menschen gehen zum Flughafen, um ihn ___",
+         "loesung": [
+          "zu begrüßen"
+         ]
+        },
+        {
+         "text": "Viele Leute fahren nach Caracas. Sie wollen González sehen. → Viele Leute fahren nach Caracas, um González ___",
+         "loesung": [
+          "zu sehen"
+         ]
+        }
+       ],
+       "regel": "Satz + Komma + um … zu + Infinitiv am Ende."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "dass-Sätze",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Die Opposition sagt, dass …",
+         "optionen": [
+          "González hat die Wahl gewonnen.",
+          "González die Wahl gewonnen hat."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Viele Menschen freuen sich, dass …",
+         "optionen": [
+          "er zurückgekommen ist.",
+          "er ist zurückgekommen."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich glaube, dass …",
+         "optionen": [
+          "Venezuela eine schwere Zeit hat.",
+          "Venezuela hat eine schwere Zeit."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Im dass-Satz steht das Verb am Ende. Wiederholung (20.11.): sich freuen, dass …"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter aus dem Text",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Exil",
+         "Leben in einem fremden Land"
+        ],
+        [
+         "landen",
+         "mit dem Flugzeug ankommen"
+        ],
+        [
+         "kandidieren",
+         "bei einer Wahl mitmachen"
+        ],
+        [
+         "die Opposition",
+         "nicht in der Regierung"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Sport",
+     "titel": "Bayern ist wieder auf Platz 1",
+     "text": "Der FC Bayern München hat am Freitagabend gegen den SC Paderborn gespielt und 1:0 gewonnen. Michael Olise hat das Tor schon in der 11. Minute geschossen.\n\nBei Bayern haben viele Spieler gefehlt. Auch der Torwart Jonas Urbig ist verletzt. Deshalb hat Sven Ulreich im Tor gestanden. Er hat mehrere Bälle sehr gut gehalten und ist der Held des Abends. Jetzt hat Bayern 26 Punkte und ist wieder Tabellenführer. Aber vielleicht nicht lange: Am Sonntag spielt Borussia Dortmund gegen Schalke. Wenn Dortmund gewinnt, kann es wieder auf Platz 1 kommen.",
+     "vokabeln": [
+      {
+       "de": "das Tor",
+       "im_text": "Tor",
+       "erkl": "1. ein Punkt im Fußball; 2. der Ort, wo der Torwart steht"
+      },
+      {
+       "de": "fehlen",
+       "im_text": "gefehlt",
+       "erkl": "nicht da sein"
+      },
+      {
+       "de": "verletzt",
+       "im_text": "verletzt",
+       "erkl": "man hat sich wehgetan und kann nicht spielen"
+      },
+      {
+       "de": "der Torwart",
+       "im_text": "Torwart",
+       "erkl": "der Spieler, der den Ball mit den Händen halten darf"
+      },
+      {
+       "de": "halten",
+       "im_text": "gehalten",
+       "erkl": "hier: den Ball fangen, damit kein Tor fällt"
+      },
+      {
+       "de": "der Held",
+       "im_text": "Held",
+       "erkl": "eine Person, die etwas Tolles macht"
+      },
+      {
+       "de": "der Tabellenführer",
+       "im_text": "Tabellenführer",
+       "erkl": "das Team auf Platz 1"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie ist das Spiel ausgegangen?",
+       "optionen": [
+        "0:1",
+        "1:0",
+        "2:1"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Olise hat das Tor geschossen.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Jonas Urbig hat im Tor gestanden.",
+       "richtig": false,
+       "erkl": "Urbig ist verletzt. Sven Ulreich hat im Tor gestanden."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie viele Punkte hat Bayern?",
+         "26"
+        ],
+        [
+         "Wann spielt Dortmund?",
+         "am Sonntag"
+        ],
+        [
+         "Gegen wen spielt Dortmund?",
+         "gegen Schalke"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum ist Sven Ulreich der Held des Abends?",
+       "loesung": "Weil er mehrere Bälle sehr gut gehalten hat."
+      }
+     ],
+     "diskussion": [
+      "Wer gewinnt in dieser Saison die Bundesliga? Warum?",
+      "Möchtest du lieber Torwart oder Stürmer sein?"
+     ],
+     "uebungen": [
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden: Wortstellung",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke darauf.",
+       "items": [
+        {
+         "woerter": [
+          "Ich",
+          "glaube,",
+          "dass",
+          "Bayern",
+          "wird",
+          "Meister."
+         ],
+         "fehler": 4,
+         "korrektur": "Ich glaube, dass Bayern Meister wird.",
+         "erkl": "Im dass-Satz steht das Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Hoffentlich",
+          "Ulreich",
+          "spielt",
+          "wieder",
+          "so",
+          "gut."
+         ],
+         "fehler": 1,
+         "korrektur": "Hoffentlich spielt Ulreich wieder so gut.",
+         "erkl": "Nach hoffentlich kommt zuerst das Verb."
+        },
+        {
+         "woerter": [
+          "Dann",
+          "Dortmund",
+          "ist",
+          "wieder",
+          "auf",
+          "Platz",
+          "1."
+         ],
+         "fehler": 1,
+         "korrektur": "Dann ist Dortmund wieder auf Platz 1.",
+         "erkl": "Nach dann steht das Verb auf Position 2."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "um … zu",
+       "anweisung": "Ergänze den Satz mit um … zu.",
+       "items": [
+        {
+         "text": "Bayern will Meister werden. → Bayern kämpft, um Meister ___",
+         "loesung": [
+          "zu werden"
+         ]
+        },
+        {
+         "text": "Ulreich will fit bleiben. → Ulreich trainiert viel, um fit ___",
+         "loesung": [
+          "zu bleiben"
+         ]
+        },
+        {
+         "text": "Ich will das Spiel sehen. → Ich gehe ins Stadion, um das Spiel ___",
+         "loesung": [
+          "zu sehen"
+         ]
+        }
+       ],
+       "regel": "um … zu + Infinitiv: Ich gehe ins Stadion, um das Spiel zu sehen."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter aus dem Text",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Torwart",
+         "hält die Bälle"
+        ],
+        [
+         "der Tabellenführer",
+         "das Team auf Platz 1"
+        ],
+        [
+         "verletzt",
+         "kann nicht spielen"
+        ],
+        [
+         "der Held",
+         "macht etwas Tolles"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Sport",
+     "titel": "10:0! Deutschlands Fußballerinnen in Rio",
+     "text": "Die deutsche Fußball-Nationalmannschaft der Frauen hat am Freitag in Rio de Janeiro gegen Peru gespielt. Es war das erste Spiel zwischen den beiden Teams. Deutschland hat 10:0 gewonnen! Schon nach der ersten Halbzeit hat es 6:0 gestanden.\n\nDie Spielerin Alara hat zum ersten Mal von Anfang an gespielt und gleich drei Tore geschossen. Kurz vorher hat das Team in Südamerika gegen Argentinien verloren. Jetzt ist die Freude groß. Für Deutschland war es das letzte Länderspiel in diesem Jahr. Der Trainer heißt Christian Wück.",
+     "vokabeln": [
+      {
+       "de": "die Nationalmannschaft",
+       "im_text": "Nationalmannschaft",
+       "erkl": "das Team mit den besten Spielerinnen oder Spielern eines Landes"
+      },
+      {
+       "de": "die Halbzeit",
+       "im_text": "Halbzeit",
+       "erkl": "eine Hälfte vom Spiel, 45 Minuten"
+      },
+      {
+       "de": "von Anfang an",
+       "im_text": "von Anfang an",
+       "erkl": "vom Start an"
+      },
+      {
+       "de": "verlieren",
+       "im_text": "verloren",
+       "erkl": "nicht gewinnen"
+      },
+      {
+       "de": "die Freude",
+       "im_text": "Freude",
+       "erkl": "das Gefühl, wenn man glücklich ist"
+      },
+      {
+       "de": "das Länderspiel",
+       "im_text": "Länderspiel",
+       "erkl": "ein Spiel zwischen zwei Ländern"
+      },
+      {
+       "de": "der Trainer",
+       "im_text": "Trainer",
+       "erkl": "die Person, die das Team trainiert und führt"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo war das Spiel?",
+       "optionen": [
+        "in Lima",
+        "in Rio de Janeiro",
+        "in Buenos Aires"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Deutschland hat schon oft gegen Peru gespielt.",
+       "richtig": false,
+       "erkl": "Es war das erste Spiel zwischen den beiden Teams."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Alara hat drei Tore geschossen.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie war das Ergebnis?",
+         "10:0"
+        ],
+        [
+         "Wie hat es zur Halbzeit gestanden?",
+         "6:0"
+        ],
+        [
+         "Gegen wen hat das Team vorher verloren?",
+         "gegen Argentinien"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Was war für Alara besonders?",
+       "loesung": "Sie hat zum ersten Mal von Anfang an gespielt und drei Tore geschossen."
+      }
+     ],
+     "diskussion": [
+      "Schaust du Frauenfußball? Warum (nicht)?",
+      "Ist ein 10:0 noch spannend? Was denkst du?",
+      "In welches Land in Südamerika möchtest du reisen?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Inversion",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Zur Halbzeit …",
+         "optionen": [
+          "es hat 6:0 gestanden.",
+          "hat es 6:0 gestanden."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Danach …",
+         "optionen": [
+          "hat Deutschland noch vier Tore geschossen.",
+          "Deutschland hat noch vier Tore geschossen."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ab sofort …",
+         "optionen": [
+          "ist Alara eine wichtige Spielerin.",
+          "Alara ist eine wichtige Spielerin."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Steht ein Adverb oder eine Zeitangabe am Anfang, kommt das Verb auf Position 2."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "dass-Sätze im Perfekt",
+       "anweisung": "Ergänze den dass-Satz.",
+       "items": [
+        {
+         "text": "Alara hat drei Tore geschossen. → Ich finde toll, dass Alara drei Tore ___",
+         "loesung": [
+          "geschossen hat"
+         ]
+        },
+        {
+         "text": "Das Team hat gegen Argentinien verloren. → Es ist schade, dass das Team gegen Argentinien ___",
+         "loesung": [
+          "verloren hat"
+         ]
+        },
+        {
+         "text": "Deutschland hat 10:0 gewonnen. → Die Fans freuen sich, dass Deutschland 10:0 ___",
+         "loesung": [
+          "gewonnen hat"
+         ]
+        }
+       ],
+       "regel": "Im dass-Satz stehen Partizip und hat am Ende: …, dass sie gewonnen hat."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter aus dem Text",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Halbzeit",
+         "45 Minuten"
+        ],
+        [
+         "das Länderspiel",
+         "Spiel zwischen zwei Ländern"
+        ],
+        [
+         "der Trainer",
+         "führt das Team"
+        ],
+        [
+         "die Freude",
+         "man ist glücklich"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "USA",
+     "titel": "Sechs Monate Gefängnis für John Bolton",
+     "text": "John Bolton war früher Sicherheitsberater von US-Präsident Donald Trump. Am Freitag hat ein Gericht in Maryland ihn zu sechs Monaten Gefängnis verurteilt. Der Grund: Bolton hat geheime Informationen über die Verteidigung der USA bei sich behalten. Das ist verboten. Bolton hat zugegeben, dass er das gemacht hat.\n\nDie Staatsanwaltschaft hat fünf Jahre Gefängnis gefordert. Boltons Anwälte waren gegen eine Gefängnisstrafe. Der Richter hat sich für sechs Monate entschieden. Außerdem muss Bolton eine hohe Geldstrafe zahlen. Ins Gefängnis muss er im Februar. Trump hat Bolton im Internet scharf kritisiert.",
+     "vokabeln": [
+      {
+       "de": "der Sicherheitsberater",
+       "im_text": "Sicherheitsberater",
+       "erkl": "eine Person, die den Präsidenten bei Fragen zur Sicherheit berät"
+      },
+      {
+       "de": "verurteilen",
+       "im_text": "verurteilt",
+       "erkl": "ein Gericht sagt: Du bist schuldig und bekommst eine Strafe"
+      },
+      {
+       "de": "geheim",
+       "im_text": "geheime",
+       "erkl": "nur wenige Menschen dürfen es wissen"
+      },
+      {
+       "de": "zugeben",
+       "im_text": "zugegeben",
+       "erkl": "sagen, dass man etwas Falsches gemacht hat"
+      },
+      {
+       "de": "fordern",
+       "im_text": "gefordert",
+       "erkl": "etwas sehr deutlich verlangen"
+      },
+      {
+       "de": "die Geldstrafe",
+       "im_text": "Geldstrafe",
+       "erkl": "eine Strafe: Man muss Geld bezahlen"
+      },
+      {
+       "de": "kritisieren",
+       "im_text": "kritisiert",
+       "erkl": "sagen, was man schlecht findet"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie lange muss Bolton ins Gefängnis?",
+       "optionen": [
+        "sechs Wochen",
+        "sechs Monate",
+        "fünf Jahre"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Bolton hat gesagt, dass er nichts gemacht hat.",
+       "richtig": false,
+       "erkl": "Er hat zugegeben, dass er das gemacht hat."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Staatsanwaltschaft hat eine längere Strafe gefordert.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wo war das Gericht?",
+         "in Maryland"
+        ],
+        [
+         "Wann muss Bolton ins Gefängnis?",
+         "im Februar"
+        ],
+        [
+         "Was muss er außerdem zahlen?",
+         "eine hohe Geldstrafe"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum hat das Gericht Bolton verurteilt?",
+       "loesung": "Weil er geheime Informationen über die Verteidigung der USA bei sich behalten hat."
+      }
+     ],
+     "diskussion": [
+      "Sind sechs Monate Gefängnis für so etwas zu viel, zu wenig oder richtig?",
+      "Sollen Politiker die gleichen Strafen bekommen wie alle anderen Menschen?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "dass-Sätze",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Bolton hat zugegeben, dass …",
+         "optionen": [
+          "er hat geheime Informationen behalten.",
+          "er geheime Informationen behalten hat."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Der Richter sagt, dass …",
+         "optionen": [
+          "sechs Monate genug sind.",
+          "sechs Monate sind genug."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Viele Leute finden, dass …",
+         "optionen": [
+          "die Strafe richtig ist.",
+          "die Strafe ist richtig."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Im dass-Satz steht das Verb am Ende."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wörter aus dem Text",
+       "anweisung": "Setze das richtige Wort ein.",
+       "items": [
+        {
+         "text": "Ein Gericht hat Bolton zu sechs Monaten Gefängnis ___. (verurteilen)",
+         "loesung": [
+          "verurteilt"
+         ]
+        },
+        {
+         "text": "Bolton hat alles ___. (zugeben)",
+         "loesung": [
+          "zugegeben"
+         ]
+        },
+        {
+         "text": "Die Staatsanwaltschaft hat fünf Jahre ___. (fordern)",
+         "loesung": [
+          "gefordert"
+         ]
+        },
+        {
+         "text": "Was ist der ___ für die Strafe? – Er hat geheime Informationen behalten.",
+         "loesung": [
+          "Grund"
+         ]
+        }
+       ],
+       "regel": "Perfekt: hat + Partizip. zugeben → zugegeben (trennbar), verurteilen → verurteilt (ohne ge-). Wiederholung (20.11.): der Grund."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter aus dem Text",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "geheim",
+         "nur wenige dürfen es wissen"
+        ],
+        [
+         "die Geldstrafe",
+         "man muss Geld zahlen"
+        ],
+        [
+         "kritisieren",
+         "sagen, was man schlecht findet"
+        ],
+        [
+         "der Sicherheitsberater",
+         "berät den Präsidenten"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-04",
    "nachrichten": [
     {
@@ -1866,964 +2769,6 @@ window.NACHRICHTEN = {
      "diskussion": [
       "Was machst du, wenn dein Flug ausfällt?",
       "Fliegst du gern? Wohin möchtest du in den USA reisen?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-27",
-   "nachrichten": [
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Die EZB bekommt einen neuen Chef",
-     "text": "Die Europäische Zentralbank (EZB) bekommt einen neuen Chef. Die Regierungschefs der EU haben sich am Donnerstag auf den Spanier Pablo Hernández de Cos geeinigt. Er ist der erste Spanier an der Spitze der EZB.\n\nDie EZB passt auf den Euro auf. Sie soll dafür sorgen, dass die Preise nicht zu schnell steigen. Die jetzige Chefin Christine Lagarde hört früher auf als geplant: am 7. Februar 2027. Hernández de Cos war von 2018 bis 2024 Chef der spanischen Zentralbank. Jetzt arbeitet er in Basel in der Schweiz.",
-     "vokabeln": [
-      {
-       "de": "die Zentralbank",
-       "im_text": "Zentralbank",
-       "erkl": "die wichtigste Bank eines Landes oder einer Währung; sie macht keine Geschäfte mit normalen Kunden"
-      },
-      {
-       "de": "sich einigen",
-       "im_text": "geeinigt",
-       "erkl": "nach einem Gespräch dieselbe Meinung haben"
-      },
-      {
-       "de": "die Spitze",
-       "im_text": "Spitze",
-       "erkl": "hier: die höchste Position, der Chefposten"
-      },
-      {
-       "de": "aufpassen auf",
-       "im_text": "passt",
-       "erkl": "auf etwas achten, damit nichts Schlimmes passiert"
-      },
-      {
-       "de": "sorgen für",
-       "im_text": "sorgen",
-       "erkl": "etwas tun, damit etwas passiert"
-      },
-      {
-       "de": "steigen",
-       "im_text": "steigen",
-       "erkl": "höher werden, mehr werden"
-      },
-      {
-       "de": "aufhören",
-       "im_text": "hört",
-       "erkl": "mit etwas Schluss machen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Woher kommt der neue Chef der EZB?",
-       "optionen": [
-        "aus Frankreich",
-        "aus Spanien",
-        "aus der Schweiz"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Christine Lagarde bleibt länger als geplant.",
-       "richtig": false,
-       "erkl": "Sie hört früher auf, am 7. Februar 2027."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die EZB soll dafür sorgen, dass die Preise nicht zu schnell steigen.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann haben sich die Regierungschefs geeinigt?",
-         "am Donnerstag"
-        ],
-        [
-         "Wann hört Lagarde auf?",
-         "am 7. Februar 2027"
-        ],
-        [
-         "Wo arbeitet Hernández de Cos jetzt?",
-         "in Basel"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Was hat Hernández de Cos von 2018 bis 2024 gemacht?",
-       "loesung": "Er war Chef der spanischen Zentralbank."
-      }
-     ],
-     "diskussion": [
-      "Merkst du, dass die Preise steigen? Wo?",
-      "Würdest du gern in einer Bank arbeiten? Warum (nicht)?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "steigen",
-         "sinken"
-        ],
-        [
-         "aufhören",
-         "anfangen"
-        ],
-        [
-         "früher",
-         "später"
-        ],
-        [
-         "der Chef",
-         "der Mitarbeiter"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben",
-       "anweisung": "Schreib das Verb in der richtigen Form.",
-       "items": [
-        {
-         "text": "Lagarde ___ im Februar auf. (aufhören)",
-         "loesung": [
-          "hört"
-         ]
-        },
-        {
-         "text": "Die EZB ___ auf den Euro auf. (aufpassen)",
-         "loesung": [
-          "passt"
-         ]
-        },
-        {
-         "text": "Der neue Chef ___ im Februar an. (anfangen)",
-         "loesung": [
-          "fängt"
-         ]
-        },
-        {
-         "text": "Wann ___ du heute mit der Arbeit auf? (aufhören)",
-         "loesung": [
-          "hörst"
-         ]
-        }
-       ],
-       "regel": "Trennbare Verben: Der Verbteil steht auf Position 2, die Vorsilbe (auf, an) steht am Ende. anfangen: er fängt … an (mit Umlaut)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Adverb am Anfang",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Hoffentlich ___ nicht so schnell.",
-         "optionen": [
-          "steigen die Preise",
-          "die Preise steigen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ab Februar ___ einen neuen Chef.",
-         "optionen": [
-          "hat die EZB",
-          "die EZB hat"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Dann ___ auf.",
-         "optionen": [
-          "hört Lagarde",
-          "Lagarde hört"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ab sofort ___ mehr Geld.",
-         "optionen": [
-          "spare ich",
-          "ich spare"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Steht ein Adverb wie „hoffentlich“, „dann“ oder „ab sofort“ auf Position 1, kommt danach sofort das Verb."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Klimawandel: Bald viel mehr Blitze?",
-     "text": "Forscher der Technischen Universität München haben untersucht, wie der Klimawandel die Blitze verändert. Das Ergebnis: Wenn die Menschen weiter sehr viel CO2 ausstoßen, kann es um das Jahr 2100 an Land 76 bis 140 Prozent mehr Blitzeinschläge geben als heute.\n\nIn Deutschland rechnen die Forscher mit 32 bis 83 Prozent mehr Blitzen. Besonders stark steigt die Zahl im kalten Norden, zum Beispiel in Alaska. Schon seit Anfang des 20. Jahrhunderts ist die Zahl der Blitze um etwa elf Prozent gestiegen.",
-     "vokabeln": [
-      {
-       "de": "untersuchen",
-       "im_text": "untersucht",
-       "erkl": "etwas genau prüfen, um es zu verstehen"
-      },
-      {
-       "de": "der Klimawandel",
-       "im_text": "Klimawandel",
-       "erkl": "das Klima auf der Erde ändert sich, es wird wärmer"
-      },
-      {
-       "de": "verändern",
-       "im_text": "verändert",
-       "erkl": "anders machen"
-      },
-      {
-       "de": "ausstoßen",
-       "im_text": "ausstoßen",
-       "erkl": "Gas oder Rauch in die Luft geben"
-      },
-      {
-       "de": "der Blitzeinschlag",
-       "im_text": "Blitzeinschläge",
-       "erkl": "ein Blitz trifft den Boden, einen Baum oder ein Haus"
-      },
-      {
-       "de": "rechnen mit",
-       "im_text": "rechnen",
-       "erkl": "glauben, dass etwas wahrscheinlich passiert"
-      },
-      {
-       "de": "das Jahrhundert",
-       "im_text": "Jahrhunderts",
-       "erkl": "eine Zeit von hundert Jahren"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo arbeiten die Forscher?",
-       "optionen": [
-        "in Alaska",
-        "in München",
-        "in Wien"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "In Deutschland gibt es laut Studie bald weniger Blitze.",
-       "richtig": false,
-       "erkl": "Die Forscher rechnen mit 32 bis 83 Prozent mehr Blitzen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im kalten Norden steigt die Zahl besonders stark.",
-       "richtig": true
-      },
-      {
-       "typ": "mc",
-       "frage": "Um wie viel Prozent ist die Zahl der Blitze seit Anfang des 20. Jahrhunderts gestiegen?",
-       "optionen": [
-        "um etwa elf Prozent",
-        "um 76 Prozent",
-        "um 140 Prozent"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "offen",
-       "frage": "Wann gibt es besonders viele Blitze?",
-       "loesung": "Wenn die Menschen weiter sehr viel CO2 ausstoßen."
-      }
-     ],
-     "diskussion": [
-      "Wie ist das Wetter im Sommer in deiner Heimat? Gibt es viele Gewitter?",
-      "Was kann man gegen den Klimawandel tun?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wetter-Wörter",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Blitz",
-         "helles Licht am Himmel"
-        ],
-        [
-         "der Donner",
-         "lautes Geräusch nach dem Blitz"
-        ],
-        [
-         "das Gewitter",
-         "Blitz, Donner und Regen"
-        ],
-        [
-         "der Sturm",
-         "sehr starker Wind"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Komparativ",
-       "anweisung": "Ergänze die Form mit -er.",
-       "items": [
-        {
-         "text": "Die Erde wird ___. (warm)",
-         "loesung": [
-          "wärmer"
-         ]
-        },
-        {
-         "text": "Im Norden ist es ___ als im Süden. (kalt)",
-         "loesung": [
-          "kälter"
-         ]
-        },
-        {
-         "text": "Die Gewitter werden ___. (stark)",
-         "loesung": [
-          "stärker"
-         ]
-        },
-        {
-         "text": "Die Zahl wird ___. (groß)",
-         "loesung": [
-          "größer"
-         ]
-        }
-       ],
-       "regel": "Komparativ: Adjektiv + -er. Kurze Adjektive mit a, o, u bekommen oft einen Umlaut: warm → wärmer, groß → größer."
-      },
-      {
-       "typ": "fehler",
-       "titel": "dass-Sätze",
-       "anweisung": "Ein Wort steht an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Die",
-          "Forscher",
-          "sagen,",
-          "dass",
-          "es",
-          "gibt",
-          "bald",
-          "mehr",
-          "Blitze."
-         ],
-         "fehler": 5,
-         "korrektur": "Die Forscher sagen, dass es bald mehr Blitze gibt.",
-         "erkl": "Im dass-Satz steht das konjugierte Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Ich",
-          "glaube,",
-          "dass",
-          "der",
-          "Klimawandel",
-          "ist",
-          "ein",
-          "Problem."
-         ],
-         "fehler": 5,
-         "korrektur": "Ich glaube, dass der Klimawandel ein Problem ist.",
-         "erkl": "Im dass-Satz steht das konjugierte Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Es",
-          "ist",
-          "klar,",
-          "dass",
-          "die",
-          "Erde",
-          "wird",
-          "wärmer."
-         ],
-         "fehler": 6,
-         "korrektur": "Es ist klar, dass die Erde wärmer wird.",
-         "erkl": "Im dass-Satz steht das konjugierte Verb am Ende."
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Technik",
-     "titel": "KI soll für Inhalte bezahlen",
-     "text": "Künstliche Intelligenz (KI) kann heute Texte, Musik und Videos erstellen. Die deutsche Bundesregierung will, dass KI-Firmen dafür bezahlen – zumindest dann, wenn ihre Inhalte mit den Werken von Menschen konkurrieren. Das Geld sollen Künstlerinnen und Künstler bekommen.\n\nAußerdem sollen Autoren und Musiker leichter Nein sagen können, wenn eine KI mit ihren Werken lernen will. Deutschland und 14 andere EU-Länder wünschen sich schnell ein neues EU-Gesetz. Die EU-Kommission plant ein Gesetzespaket für 2027.",
-     "vokabeln": [
-      {
-       "de": "erstellen",
-       "im_text": "erstellen",
-       "erkl": "machen, produzieren"
-      },
-      {
-       "de": "die Bundesregierung",
-       "im_text": "Bundesregierung",
-       "erkl": "die Regierung von ganz Deutschland"
-      },
-      {
-       "de": "der Inhalt",
-       "im_text": "Inhalte",
-       "erkl": "das, was in einem Text, Lied oder Video ist"
-      },
-      {
-       "de": "das Werk",
-       "im_text": "Werken",
-       "erkl": "etwas, das ein Künstler geschaffen hat: ein Buch, ein Lied, ein Bild"
-      },
-      {
-       "de": "konkurrieren",
-       "im_text": "konkurrieren",
-       "erkl": "gegeneinander kämpfen, zum Beispiel um Kunden"
-      },
-      {
-       "de": "leichter",
-       "im_text": "leichter",
-       "erkl": "einfacher, mit weniger Problemen"
-      },
-      {
-       "de": "sich wünschen",
-       "im_text": "wünschen",
-       "erkl": "gern haben wollen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer soll bezahlen?",
-       "optionen": [
-        "die Künstler",
-        "die KI-Firmen",
-        "die EU-Kommission"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Geld sollen Künstlerinnen und Künstler bekommen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Nur Deutschland wünscht sich ein neues EU-Gesetz.",
-       "richtig": false,
-       "erkl": "Auch 14 andere EU-Länder wünschen es sich."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Was kann KI erstellen?",
-         "Texte, Musik und Videos"
-        ],
-        [
-         "Wann plant die EU-Kommission ein Gesetzespaket?",
-         "für 2027"
-        ],
-        [
-         "Wer soll leichter Nein sagen können?",
-         "Autoren und Musiker"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Wann sollen die KI-Firmen bezahlen?",
-       "loesung": "Wenn ihre Inhalte mit den Werken von Menschen konkurrieren."
-      }
-     ],
-     "diskussion": [
-      "Hast du schon einmal Musik oder Bilder von einer KI gesehen oder gehört? Wie findest du das?",
-      "Sollen KI-Firmen Künstler bezahlen? Warum (nicht)?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wer macht was?",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "der Autor",
-         "schreibt Bücher"
-        ],
-        [
-         "die Musikerin",
-         "macht Musik"
-        ],
-        [
-         "die Regierung",
-         "macht Politik"
-        ],
-        [
-         "die Firma",
-         "verkauft Produkte"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Nomen auf -ung",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "regieren → die ___",
-         "loesung": [
-          "Regierung"
-         ]
-        },
-        {
-         "text": "bezahlen → die ___",
-         "loesung": [
-          "Bezahlung"
-         ]
-        },
-        {
-         "text": "planen → die ___",
-         "loesung": [
-          "Planung"
-         ]
-        },
-        {
-         "text": "erstellen → die ___",
-         "loesung": [
-          "Erstellung"
-         ]
-        }
-       ],
-       "regel": "Verb ohne -en + -ung = Nomen. Nomen auf -ung sind immer feminin: die Regierung."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "um … zu oder dass?",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Die Firmen benutzen Werke, ___ ihre KI zu trainieren.",
-         "optionen": [
-          "um",
-          "dass"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich benutze KI, ___ Bilder für mein Spiel zu machen.",
-         "optionen": [
-          "um",
-          "weil"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Regierung sagt, ___ die Firmen zahlen sollen.",
-         "optionen": [
-          "dass",
-          "um"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Künstler brauchen Geld, ___ leben zu können.",
-         "optionen": [
-          "um",
-          "dass"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "um … zu + Infinitiv = Ziel (Wofür?). dass + Nebensatz: Das Verb steht am Ende."
-      }
-     ]
-    },
-    {
-     "kategorie": "Feste",
-     "titel": "Lüttich: Das Weihnachtsdorf öffnet",
-     "text": "In Lüttich in Belgien öffnet heute, am Freitag, das „Village de Noël“, das Weihnachtsdorf. Am Abend um 19 Uhr wird es offiziell eröffnet.\n\nIm Zentrum der Stadt stehen rund 200 kleine Holzhütten. Mehr als 300 Handwerker verkaufen dort ihre Produkte, und natürlich kann man auch essen und trinken. Der Markt ist bis zum 2. Januar 2027 offen. Die Veranstalter erwarten fast 1,5 Millionen Besucher. Lüttich selbst hat nur rund 200 000 Einwohner.",
-     "vokabeln": [
-      {
-       "de": "das Weihnachtsdorf",
-       "im_text": "Weihnachtsdorf",
-       "erkl": "ein großer Weihnachtsmarkt mit vielen kleinen Häusern"
-      },
-      {
-       "de": "offiziell",
-       "im_text": "offiziell",
-       "erkl": "so, wie es die Stadt oder die Chefs offiziell sagen; mit Feier und Rede"
-      },
-      {
-       "de": "das Zentrum",
-       "im_text": "Zentrum",
-       "erkl": "die Mitte einer Stadt"
-      },
-      {
-       "de": "die Hütte",
-       "im_text": "Holzhütten",
-       "erkl": "ein kleines, einfaches Haus"
-      },
-      {
-       "de": "der Handwerker",
-       "im_text": "Handwerker",
-       "erkl": "eine Person, die Dinge mit den Händen herstellt"
-      },
-      {
-       "de": "der Veranstalter",
-       "im_text": "Veranstalter",
-       "erkl": "die Person oder Firma, die ein Fest organisiert"
-      },
-      {
-       "de": "erwarten",
-       "im_text": "erwarten",
-       "erkl": "glauben, dass etwas oder jemand kommt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann wird das Weihnachtsdorf offiziell eröffnet?",
-       "optionen": [
-        "am Freitag um 19 Uhr",
-        "am Samstag um 10 Uhr",
-        "am 2. Januar"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im Weihnachtsdorf gibt es rund 200 Holzhütten.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Veranstalter erwarten etwa 15 000 Besucher.",
-       "richtig": false,
-       "erkl": "Sie erwarten fast 1,5 Millionen Besucher."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo steht das Weihnachtsdorf?",
-         "im Zentrum der Stadt"
-        ],
-        [
-         "Wer verkauft dort Produkte?",
-         "mehr als 300 Handwerker"
-        ],
-        [
-         "Bis wann ist der Markt offen?",
-         "bis zum 2. Januar 2027"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Was kaufst oder isst du gern auf einem Weihnachtsmarkt?",
-      "Wie feiert man in deiner Heimat das Ende des Jahres?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortfamilien",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "verkaufen",
-         "der Verkäufer"
-        ],
-        [
-         "besuchen",
-         "der Besucher"
-        ],
-        [
-         "veranstalten",
-         "der Veranstalter"
-        ],
-        [
-         "eröffnen",
-         "die Eröffnung"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen",
-       "anweisung": "Wähle die richtige Präposition.",
-       "items": [
-        {
-         "text": "Das Weihnachtsdorf ist ___ Zentrum der Stadt.",
-         "optionen": [
-          "im",
-          "am"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Es öffnet ___ 19 Uhr.",
-         "optionen": [
-          "um",
-          "am"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der Markt ist ___ 2. Januar offen.",
-         "optionen": [
-          "bis zum",
-          "seit dem"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Lüttich liegt ___ Belgien.",
-         "optionen": [
-          "in",
-          "nach"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "um + Uhrzeit, am + Tag, bis zum + Datum, in + Land (Wo?)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Adverb am Anfang",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Am Abend ___ den Markt.",
-         "optionen": [
-          "eröffnet die Stadt",
-          "die Stadt eröffnet"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Dann ___ etwas Warmes.",
-         "optionen": [
-          "trinken wir",
-          "wir trinken"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Hoffentlich ___ schön.",
-         "optionen": [
-          "ist das Wetter",
-          "das Wetter ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ab sofort ___ offen.",
-         "optionen": [
-          "ist der Markt",
-          "der Markt ist"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Steht ein Adverb wie „hoffentlich“, „dann“ oder „ab sofort“ auf Position 1, kommt danach sofort das Verb."
-      }
-     ]
-    },
-    {
-     "kategorie": "Freizeit",
-     "titel": "Österreich: Die Skisaison beginnt",
-     "text": "In Österreich beginnt die Skisaison. Nach dem vielen Schnee der letzten Tage öffnen an diesem Wochenende viele Skigebiete. In Schladming fahren ab Samstag alle Lifte auf der Planai und der Hochwurzen. Auch in Hinterstoder und auf der Wurzeralm in Oberösterreich geht es am Samstag los. In Ischgl hat die Saison schon am Donnerstag begonnen.\n\nDas Wetter am Wochenende: oft sonnig, aber sehr kalt. Laut Prognosen sinken die Temperaturen in der Nacht vielerorts bis auf minus zehn Grad.",
-     "vokabeln": [
-      {
-       "de": "die Skisaison",
-       "im_text": "Skisaison",
-       "erkl": "die Zeit im Jahr, in der man Ski fahren kann"
-      },
-      {
-       "de": "das Skigebiet",
-       "im_text": "Skigebiete",
-       "erkl": "ein Ort in den Bergen mit Pisten und Liften"
-      },
-      {
-       "de": "der Lift",
-       "im_text": "Lifte",
-       "erkl": "er bringt die Leute auf den Berg"
-      },
-      {
-       "de": "losgehen",
-       "im_text": "geht",
-       "erkl": "anfangen, beginnen"
-      },
-      {
-       "de": "sonnig",
-       "im_text": "sonnig",
-       "erkl": "mit viel Sonne"
-      },
-      {
-       "de": "sinken",
-       "im_text": "sinken",
-       "erkl": "niedriger werden, weniger werden"
-      },
-      {
-       "de": "vielerorts",
-       "im_text": "vielerorts",
-       "erkl": "an vielen Orten"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo hat die Saison schon am Donnerstag begonnen?",
-       "optionen": [
-        "in Schladming",
-        "in Ischgl",
-        "in Hinterstoder"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "In Schladming fahren ab Samstag alle Lifte.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Am Wochenende wird es warm.",
-       "richtig": false,
-       "erkl": "Es wird sehr kalt, in der Nacht bis minus zehn Grad."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann öffnen viele Skigebiete?",
-         "an diesem Wochenende"
-        ],
-        [
-         "Wo liegt die Wurzeralm?",
-         "in Oberösterreich"
-        ],
-        [
-         "Wie wird das Wetter?",
-         "sonnig, aber sehr kalt"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum können die Skigebiete jetzt öffnen?",
-       "loesung": "Weil es in den letzten Tagen viel geschneit hat."
-      }
-     ],
-     "diskussion": [
-      "Fährst du Ski oder Snowboard? Wenn nein: Möchtest du es lernen?",
-      "Was machst du gern an einem kalten Wintertag?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "sinken",
-         "steigen"
-        ],
-        [
-         "kalt",
-         "warm"
-        ],
-        [
-         "öffnen",
-         "schließen"
-        ],
-        [
-         "beginnen",
-         "enden"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt mit sein",
-       "anweisung": "Ergänze die Form von „sein“.",
-       "items": [
-        {
-         "text": "Wir ___ am Samstag nach Schladming gefahren.",
-         "loesung": [
-          "sind"
-         ]
-        },
-        {
-         "text": "Ich ___ mit dem Lift auf den Berg gefahren.",
-         "loesung": [
-          "bin"
-         ]
-        },
-        {
-         "text": "Die Saison ___ am Donnerstag losgegangen.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "___ du schon einmal Ski gefahren?",
-         "loesung": [
-          "Bist"
-         ]
-        }
-       ],
-       "regel": "Verben der Bewegung (fahren, gehen, losgehen) bilden das Perfekt mit „sein“."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "um … zu oder dass?",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Viele fahren nach Ischgl, ___ Ski zu fahren.",
-         "optionen": [
-          "um",
-          "dass"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich kaufe eine Jacke, ___ nicht zu frieren.",
-         "optionen": [
-          "um",
-          "weil"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Man braucht einen Lift, ___ auf den Berg zu kommen.",
-         "optionen": [
-          "um",
-          "dass"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Meteorologen sagen, ___ es kalt wird.",
-         "optionen": [
-          "dass",
-          "um"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "um … zu + Infinitiv = Ziel (Wofür?). dass + Nebensatz: Das Verb steht am Ende."
-      }
      ]
     }
    ]

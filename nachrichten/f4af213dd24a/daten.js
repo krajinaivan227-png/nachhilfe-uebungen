@@ -4,6 +4,929 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-05",
+   "nachrichten": [
+    {
+     "kategorie": "Energie",
+     "titel": "Stromautobahn „Ultranet“ geht in Betrieb",
+     "text": "Nach jahrelanger Planung und Bauzeit ist am Freitag die Stromautobahn „Ultranet“ in Betrieb gegangen. Die rund 340 Kilometer lange Gleichstromleitung verbindet Meerbusch-Osterath in Nordrhein-Westfalen mit Philippsburg in Baden-Württemberg und kann bis zu 2.000 Megawatt übertragen. Ihr Zweck ist es, Windstrom aus dem Norden in die großen Verbrauchszentren im Südwesten zu bringen und zugleich das bestehende Netz zu entlasten. Für die Stromversorgung Süddeutschlands gilt die Leitung daher als wichtiger Baustein.\n\nUltranet ist das erste von vier großen Gleichstromprojekten der Energiewende, das fertiggestellt wurde. Anders als die übrigen drei, die überwiegend als Erdkabel geplant sind, nutzt die Leitung eine bestehende Trasse mit Strommasten. Die Kosten belaufen sich auf rund 2,4 Milliarden Euro. Direkt anschließen soll das Projekt A-Nord, das sich derzeit im Bau befindet. Die Betreiber rechnen damit, dass beide Leitungen zusammen jährlich bis zu 700 Millionen Euro an sogenannten Redispatch-Kosten einsparen könnten – also an Kosten, die entstehen, wenn Netzbetreiber wegen Engpässen kurzfristig in die Stromproduktion eingreifen müssen.",
+     "vokabeln": [
+      {
+       "de": "in Betrieb gehen",
+       "im_text": "in Betrieb gegangen",
+       "erkl": "anfangen zu funktionieren"
+      },
+      {
+       "de": "das Verbrauchszentrum",
+       "im_text": "Verbrauchszentren",
+       "erkl": "eine Region, in der besonders viel Energie gebraucht wird"
+      },
+      {
+       "de": "entlasten",
+       "im_text": "entlasten",
+       "erkl": "Druck oder Belastung verringern"
+      },
+      {
+       "de": "die Trasse",
+       "im_text": "Trasse",
+       "erkl": "der festgelegte Weg einer Leitung oder Straße durch das Land"
+      },
+      {
+       "de": "sich belaufen auf",
+       "im_text": "belaufen sich",
+       "erkl": "eine bestimmte Summe ergeben, betragen"
+      },
+      {
+       "de": "der Engpass",
+       "im_text": "Engpässen",
+       "erkl": "eine Stelle, an der die Kapazität nicht reicht"
+      },
+      {
+       "de": "eingreifen in",
+       "im_text": "eingreifen",
+       "erkl": "aktiv handeln, um eine Situation zu verändern"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was sind Redispatch-Kosten?",
+       "optionen": [
+        "Kosten für den Bau neuer Masten",
+        "Kosten, wenn Netzbetreiber wegen Engpässen in die Stromproduktion eingreifen",
+        "Kosten für den Export von Strom"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die drei anderen Gleichstromprojekte sind überwiegend als Erdkabel geplant.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "A-Nord ist bereits fertig.",
+       "richtig": false,
+       "erkl": "A-Nord befindet sich noch im Bau."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Welche Orte verbindet Ultranet?",
+         "Meerbusch-Osterath und Philippsburg"
+        ],
+        [
+         "Wie viel könnten beide Leitungen jährlich sparen?",
+         "bis zu 700 Millionen Euro"
+        ],
+        [
+         "Welche Leistung kann übertragen werden?",
+         "bis zu 2.000 Megawatt"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Welchen Vorteil hat es vermutlich, eine bestehende Trasse zu nutzen?",
+       "loesung": "Man braucht keinen neuen Weg durch das Land; das kann Zeit, Kosten und Konflikte sparen."
+      }
+     ],
+     "diskussion": [
+      "Sollten Stromleitungen eher unter die Erde verlegt werden, auch wenn das teurer ist?",
+      "Wer sollte die Kosten der Energiewende tragen – der Staat, die Unternehmen oder die Verbraucher?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Verben mit Präpositionen",
+       "anweisung": "Ergänze die Präposition.",
+       "items": [
+        {
+         "text": "Die Betreiber rechnen ___ Einsparungen in Millionenhöhe.",
+         "loesung": [
+          "mit"
+         ]
+        },
+        {
+         "text": "Manche Bürger protestieren ___ neue Strommasten.",
+         "loesung": [
+          "gegen"
+         ]
+        },
+        {
+         "text": "Die Energiewende hängt stark ___ dem Netzausbau ab.",
+         "loesung": [
+          "von"
+         ]
+        },
+        {
+         "text": "Die Netzbetreiber müssen manchmal ___ die Stromproduktion eingreifen.",
+         "loesung": [
+          "in"
+         ]
+        }
+       ],
+       "regel": "rechnen mit + D, protestieren gegen + A, abhängen von + D, eingreifen in + A."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Präpositionen mit Genitiv",
+       "anweisung": "Wähle die passende Präposition.",
+       "items": [
+        {
+         "text": "___ der hohen Kosten gilt das Projekt als wichtig.",
+         "optionen": [
+          "Trotz",
+          "Wegen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "___ eines Erdkabels nutzt man bestehende Masten.",
+         "optionen": [
+          "Anstelle",
+          "Wegen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "___ des Netzausbaus könnten die Redispatch-Kosten sinken.",
+         "optionen": [
+          "Aufgrund",
+          "Trotz"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "trotz, wegen, aufgrund, anstelle + Genitiv."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter aus dem Text",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Trasse",
+         "festgelegter Weg einer Leitung"
+        ],
+        [
+         "der Engpass",
+         "Stelle mit zu wenig Kapazität"
+        ],
+        [
+         "sich belaufen auf",
+         "betragen"
+        ],
+        [
+         "das Verbrauchszentrum",
+         "Region mit hohem Energiebedarf"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Politik",
+     "titel": "Venezuela: Edmundo González kehrt aus dem Exil zurück",
+     "text": "Mehr als zwei Jahre nach seiner Flucht ins spanische Exil ist der venezolanische Oppositionspolitiker Edmundo González in seine Heimat zurückgekehrt. Am Donnerstagabend landete der frühere Diplomat in der Nähe von Caracas. Vor dem Abflug in Madrid hatte er geschrieben, er komme endlich nach Hause. Obwohl Sicherheitskräfte den Zugang zum Flughafen absperrten, wurde er von einer großen Menschenmenge und von Oppositionsführerin María Corina Machado empfangen, die bereits im Oktober zurückgekehrt war.\n\nGonzález war 2024 als Kandidat der Opposition gegen Nicolás Maduro angetreten. Während die Wahlbehörde damals Maduro zum Sieger erklärte, erkannten die Opposition und mehrere Regierungen – darunter die der USA – González als Wahlsieger an. Nachdem ein Haftbefehl gegen ihn erlassen worden war, verließ er im September 2024 das Land. Vor seiner Rückkehr betonte er, er verstehe sich weiterhin als Hüter des Wählerwillens. Maduro ist inzwischen nicht mehr an der Macht, doch der Übergang zu einer neuen Regierung ist nach wie vor ungeklärt. Die Regierung in Caracas reagierte auf die Rückkehr auffallend zurückhaltend.",
+     "vokabeln": [
+      {
+       "de": "das Exil",
+       "im_text": "Exil",
+       "erkl": "das Leben im Ausland, weil man in der Heimat verfolgt wird"
+      },
+      {
+       "de": "absperren",
+       "im_text": "absperrten",
+       "erkl": "den Zugang blockieren"
+      },
+      {
+       "de": "empfangen",
+       "im_text": "empfangen",
+       "erkl": "jemanden bei seiner Ankunft begrüßen"
+      },
+      {
+       "de": "anerkennen",
+       "im_text": "erkannten",
+       "erkl": "offiziell als gültig akzeptieren"
+      },
+      {
+       "de": "der Hüter",
+       "im_text": "Hüter",
+       "erkl": "jemand, der etwas schützt und bewahrt"
+      },
+      {
+       "de": "ungeklärt",
+       "im_text": "ungeklärt",
+       "erkl": "noch nicht entschieden oder gelöst"
+      },
+      {
+       "de": "zurückhaltend",
+       "im_text": "zurückhaltend",
+       "erkl": "vorsichtig, ohne starke Reaktion"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wann kehrte Machado zurück?",
+       "optionen": [
+        "im September",
+        "im Oktober",
+        "im Dezember"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Wahlbehörde erklärte 2024 González zum Sieger.",
+       "richtig": false,
+       "erkl": "Die Wahlbehörde erklärte Maduro zum Sieger."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Sicherheitskräfte sperrten den Zugang zum Flughafen ab.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Was war González früher von Beruf?",
+         "Diplomat"
+        ],
+        [
+         "Wann verließ er das Land?",
+         "im September 2024"
+        ],
+        [
+         "Wie reagierte die Regierung?",
+         "auffallend zurückhaltend"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Was meint González, wenn er sich als „Hüter des Wählerwillens“ versteht?",
+       "loesung": "Er sieht sich als jemand, der das Wahlergebnis und den Willen der Wähler schützt."
+      }
+     ],
+     "diskussion": [
+      "Welche Rolle sollten andere Staaten spielen, wenn ein Wahlergebnis umstritten ist?",
+      "Was braucht ein Land, damit ein politischer Übergang friedlich gelingt?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Wer, Wen, Wem …, der/den/dem …",
+       "anweisung": "Wähle das richtige Fragewort.",
+       "items": [
+        {
+         "text": "___ die Freiheit wichtig ist, der unterstützt die Demokratie.",
+         "optionen": [
+          "Wem",
+          "Wer"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "___ ins Exil gehen muss, der verliert viel.",
+         "optionen": [
+          "Wem",
+          "Wer"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "___ man nicht vertraut, den wählt man nicht.",
+         "optionen": [
+          "Wem",
+          "Wen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "___ die Opposition unterstützt, der hofft auf einen Wandel.",
+         "optionen": [
+          "Wer",
+          "Wen"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Das Verb im ersten Teil bestimmt den Fall: wichtig sein + Dativ → Wem; vertrauen + Dativ → Wem; müssen/unterstützen (Subjekt) → Wer."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Verben mit Präpositionen",
+       "anweisung": "Ergänze die Präposition.",
+       "items": [
+        {
+         "text": "Die Opposition setzt sich ___ freie Wahlen ein.",
+         "loesung": [
+          "für"
+         ]
+        },
+        {
+         "text": "González kehrte ___ seine Heimat zurück.",
+         "loesung": [
+          "in"
+         ]
+        },
+        {
+         "text": "Viele Menschen warten ___ einen friedlichen Übergang.",
+         "loesung": [
+          "auf"
+         ]
+        },
+        {
+         "text": "Die Regierung reagierte zurückhaltend ___ die Rückkehr.",
+         "loesung": [
+          "auf"
+         ]
+        }
+       ],
+       "regel": "sich einsetzen für + A, zurückkehren in + A, warten auf + A, reagieren auf + A."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter aus dem Text",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "absperren",
+         "den Zugang blockieren"
+        ],
+        [
+         "anerkennen",
+         "offiziell akzeptieren"
+        ],
+        [
+         "der Hüter",
+         "jemand, der etwas schützt"
+        ],
+        [
+         "ungeklärt",
+         "noch nicht gelöst"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Gesundheitssystem",
+     "titel": "Pflegereform: Koalition entschärft Sparpläne",
+     "text": "Nach langen Verhandlungen haben sich Union und SPD am Freitag auf Änderungen an der umstrittenen Pflegereform geeinigt. Mit der Reform will die schwarz-rote Koalition die finanziell angeschlagene Pflegeversicherung stabilisieren, ohne Pflegebedürftige und ihre Angehörigen zu stark zu belasten.\n\nDer Kompromiss entschärft mehrere Sparpläne. So soll bei der Verhinderungspflege – also wenn pflegende Angehörige wegen Urlaub oder Krankheit vorübergehend ersetzt werden müssen – der bisherige Leistungsanspruch für selbst organisierte Ersatzpflege wieder eingeführt werden. Menschen mit Pflegegrad 1, die bereits 2026 Anspruch auf den sogenannten Entlastungsbetrag hatten, erhalten Bestandsschutz bis Mitte 2028. Zur Gegenfinanzierung verzichtet die Koalition vorerst auf die geplante Erhöhung der Pflegesachleistungen und auf Verbesserungen beim Pflegegeld. Die Einsparungen dürften damit geringer ausfallen als im ursprünglichen Gesetzentwurf. Unverändert bleibt, dass der Beitragszuschlag für Kinderlose zum 1. Januar 2027 steigt. Zu diesem Datum soll die Reform in wesentlichen Teilen in Kraft treten. Der Spitzenverband der Kranken- und Pflegekassen begrüßte die Einigung. Ob der Bundestag die geänderte Fassung beschließt, steht noch aus.",
+     "vokabeln": [
+      {
+       "de": "umstritten",
+       "im_text": "umstrittenen",
+       "erkl": "es gibt viele unterschiedliche Meinungen dazu"
+      },
+      {
+       "de": "angeschlagen",
+       "im_text": "angeschlagene",
+       "erkl": "geschwächt, in schlechtem Zustand"
+      },
+      {
+       "de": "der/die Angehörige",
+       "im_text": "Angehörigen",
+       "erkl": "ein Familienmitglied"
+      },
+      {
+       "de": "entschärfen",
+       "im_text": "entschärft",
+       "erkl": "weniger hart machen"
+      },
+      {
+       "de": "der Bestandsschutz",
+       "im_text": "Bestandsschutz",
+       "erkl": "ein Recht, das man schon hat, bleibt erhalten"
+      },
+      {
+       "de": "die Gegenfinanzierung",
+       "im_text": "Gegenfinanzierung",
+       "erkl": "Geld, das man an anderer Stelle spart, um etwas Neues zu bezahlen"
+      },
+      {
+       "de": "in Kraft treten",
+       "im_text": "in Kraft treten",
+       "erkl": "gültig werden"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer begrüßte die Einigung?",
+       "optionen": [
+        "die Opposition",
+        "der Spitzenverband der Kranken- und Pflegekassen",
+        "die Gewerkschaften"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Beitragszuschlag für Kinderlose steigt nicht mehr.",
+       "richtig": false,
+       "erkl": "Er steigt wie geplant zum 1. Januar 2027."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Bisherige Empfänger mit Pflegegrad 1 erhalten Bestandsschutz bis Mitte 2028.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Was ist Verhinderungspflege?",
+         "Ersatz, wenn pflegende Angehörige vorübergehend ausfallen"
+        ],
+        [
+         "Worauf verzichtet die Koalition vorerst?",
+         "auf höhere Pflegesachleistungen und ein besseres Pflegegeld"
+        ],
+        [
+         "Wann soll die Reform in Kraft treten?",
+         "zum 1. Januar 2027"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum ist eine Gegenfinanzierung nötig?",
+       "loesung": "Weil die Änderungen Geld kosten und die Pflegeversicherung trotzdem stabil bleiben soll."
+      }
+     ],
+     "diskussion": [
+      "Wer sollte sich um alte Menschen kümmern – die Familie oder der Staat?",
+      "Ist es gerecht, dass Kinderlose einen höheren Beitrag zahlen?",
+      "Wie ist die Pflege in deinem Herkunftsland organisiert?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung: gegenüber (nachgestellt)",
+       "anweisung": "Setze den Artikel im Dativ ein.",
+       "items": [
+        {
+         "text": "Der Spitzenverband zeigte sich ___ Einigung gegenüber offen. (die)",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "Viele Kritiker sind ___ Sparplänen gegenüber skeptisch. (die, Plural)",
+         "loesung": [
+          "den"
+         ]
+        },
+        {
+         "text": "Der Staat hat ___ Pflegebedürftigen gegenüber eine Verantwortung. (die, Plural)",
+         "loesung": [
+          "den"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (29.11.): gegenüber + Dativ, oft nachgestellt: der Einigung gegenüber, den Plänen gegenüber."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Präpositionen mit Genitiv",
+       "anweisung": "Wähle die passende Präposition.",
+       "items": [
+        {
+         "text": "___ der Kritik steigt der Zuschlag für Kinderlose.",
+         "optionen": [
+          "Trotz",
+          "Wegen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "___ der Einigung können viele Angehörige aufatmen.",
+         "optionen": [
+          "Dank",
+          "Trotz"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "___ des umstrittenen Entwurfs gab es lange Streit.",
+         "optionen": [
+          "Innerhalb",
+          "Wegen"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "___ der Gegenfinanzierung soll die Pflegeversicherung stabil bleiben.",
+         "optionen": [
+          "Mithilfe",
+          "Statt"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "trotz, wegen, dank, mithilfe + Genitiv."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter aus dem Text",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "entschärfen",
+         "weniger hart machen"
+        ],
+        [
+         "der Bestandsschutz",
+         "ein bestehendes Recht bleibt"
+        ],
+        [
+         "die Angehörigen",
+         "Familienmitglieder"
+        ],
+        [
+         "in Kraft treten",
+         "gültig werden"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Gesundheit",
+     "titel": "Vitamin-D-Test: Die Jahreszeit entscheidet",
+     "text": "Ob jemand an einem Vitamin-D-Mangel leidet, hängt offenbar stark davon ab, wann das Blut abgenommen wird. Zu diesem Ergebnis kommt ein Forschungsteam der schwedischen Universität Uppsala, das die Daten von rund 12.000 älteren Erwachsenen ausgewertet hat. Die Studie erschien in der Fachzeitschrift PLOS Medicine.\n\nWurde der Wert zwischen Juli und September gemessen, ging ein Spiegel unter 40 nmol/L mit einem etwa dreifach erhöhten Sterberisiko einher – verglichen mit Werten über 80 nmol/L. Bei Messungen zwischen Januar und März fiel dieser Zusammenhang deutlich schwächer aus. Als Mangel gelten nach deutschen Fachgesellschaften erst Werte unter 30 nmol/L; die Grenze von 40 nmol/L war lediglich eine Kategorie der Studie. Die Forschenden vermuten, dass ein niedriger Sommerwert eher auf eine dauerhaft unzureichende Versorgung hindeutet, während niedrige Winterwerte wegen der fehlenden Sonne weit verbreitet sind. Ein nicht beteiligter Experte der Deutschen Gesellschaft für Ernährung hält die Ergebnisse für plausibel. Allerdings handelt es sich um eine Beobachtungsstudie mit nur einer Messung pro Person: Sie belegt statistische Zusammenhänge, aber keinen ursächlichen Effekt.",
+     "vokabeln": [
+      {
+       "de": "leiden an",
+       "im_text": "leidet",
+       "erkl": "eine Krankheit oder ein gesundheitliches Problem haben"
+      },
+      {
+       "de": "auswerten",
+       "im_text": "ausgewertet",
+       "erkl": "Daten analysieren und Ergebnisse ableiten"
+      },
+      {
+       "de": "die Fachzeitschrift",
+       "im_text": "Fachzeitschrift",
+       "erkl": "eine Zeitschrift für Expertinnen und Experten"
+      },
+      {
+       "de": "einhergehen mit",
+       "im_text": "einher",
+       "erkl": "gleichzeitig auftreten, verbunden sein"
+      },
+      {
+       "de": "unzureichend",
+       "im_text": "unzureichende",
+       "erkl": "nicht ausreichend, zu wenig"
+      },
+      {
+       "de": "plausibel",
+       "im_text": "plausibel",
+       "erkl": "logisch und gut nachvollziehbar"
+      },
+      {
+       "de": "ursächlich",
+       "im_text": "ursächlichen",
+       "erkl": "als Ursache, als eigentlicher Grund"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "In welcher Zeitschrift erschien die Studie?",
+       "optionen": [
+        "The Lancet",
+        "PLOS Medicine",
+        "Nature"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Studie beweist, dass Vitamin-D-Mangel den Tod verursacht.",
+       "richtig": false,
+       "erkl": "Sie zeigt nur statistische Zusammenhänge, keinen ursächlichen Effekt."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Pro Person wurde nur einmal gemessen.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wann ist der Zusammenhang stark?",
+         "bei Messungen zwischen Juli und September"
+        ],
+        [
+         "Um welche Art von Studie handelt es sich?",
+         "um eine Beobachtungsstudie"
+        ],
+        [
+         "Wer hält die Ergebnisse für plausibel?",
+         "ein nicht beteiligter Experte der DGE"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum sind niedrige Winterwerte weniger aussagekräftig?",
+       "loesung": "Weil im Winter wegen der fehlenden Sonne viele Menschen niedrige Werte haben."
+      }
+     ],
+     "diskussion": [
+      "Sollten Vitamin-D-Tests von der Krankenkasse bezahlt werden?",
+      "Wie kritisch liest du Gesundheitsmeldungen in den Medien?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Verben mit Präpositionen",
+       "anweisung": "Ergänze das Wort.",
+       "items": [
+        {
+         "text": "Manche Schlagzeilen ___, dass man im Winter automatisch krank wird. (suggerieren)",
+         "loesung": [
+          "suggerieren"
+         ]
+        },
+        {
+         "text": "Viele Menschen leiden ___ einem Vitamin-D-Mangel.",
+         "loesung": [
+          "an",
+          "unter"
+         ]
+        },
+        {
+         "text": "Die Forschenden weisen ___ die Grenzen ihrer Studie hin.",
+         "loesung": [
+          "auf"
+         ]
+        },
+        {
+         "text": "Die Bewertung hängt ___ der Jahreszeit ab.",
+         "loesung": [
+          "von"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (29.11.): suggerieren. leiden an/unter + D, hinweisen auf + A, abhängen von + D."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wer, Wen, Wem …, der/den/dem …",
+       "anweisung": "Wähle das richtige Fragewort.",
+       "items": [
+        {
+         "text": "___ im Sommer zu wenig Vitamin D hat, der sollte ärztlichen Rat suchen.",
+         "optionen": [
+          "Wer",
+          "Wem"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "___ die Sonne fehlt, dem fehlt oft auch Vitamin D.",
+         "optionen": [
+          "Wem",
+          "Wer"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "___ die Studie überzeugt, der lässt sich im Sommer testen.",
+         "optionen": [
+          "Wen",
+          "Wem"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "haben → Wer (Nominativ); fehlen + Dativ → Wem; überzeugen + Akkusativ → Wen."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter aus dem Text",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "plausibel",
+         "logisch nachvollziehbar"
+        ],
+        [
+         "unzureichend",
+         "nicht genug"
+        ],
+        [
+         "die Fachzeitschrift",
+         "Zeitschrift für Experten"
+        ],
+        [
+         "ursächlich",
+         "als eigentlicher Grund"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Bildung",
+     "titel": "Europarat: Bildungsminister beraten über die Zukunft des Lehrberufs",
+     "text": "Die Bildungsministerinnen und -minister des Europarats sind am Donnerstag und Freitag in Podgorica, der Hauptstadt Montenegros, zusammengekommen. Dabei verabschiedeten sie ein sogenanntes Weißbuch zur Zukunft des Lehrberufs. Darin geht es darum, wie der Beruf der Lehrkraft in Europa gestärkt werden kann. Verbindliche Vorgaben enthält ein solches Weißbuch in der Regel nicht; es dient vielmehr als Orientierung für die nationale Politik.\n\nAußerdem verständigten sich die Ministerinnen und Minister darauf, die Wissenschaftsfreiheit zu stärken, und riefen einen „Europäischen Raum für Demokratiebildung“ ins Leben. Demokratiebildung bedeutet, dass Schulen junge Menschen darauf vorbereiten, sich aktiv an einer demokratischen Gesellschaft zu beteiligen. Für Deutschland nahm eine Delegation der Bildungsministerkonferenz der Länder teil.\n\nDer Europarat ist nicht mit der Europäischen Union zu verwechseln: Er ist eine eigenständige internationale Organisation mit Sitz in Straßburg, der 46 Staaten angehören. Er setzt sich vor allem für Menschenrechte, Demokratie und Rechtsstaatlichkeit ein. Da viele europäische Länder derzeit mit einem Mangel an Lehrkräften kämpfen, gewinnt das Thema politisch an Bedeutung.",
+     "vokabeln": [
+      {
+       "de": "verabschieden",
+       "im_text": "verabschiedeten",
+       "erkl": "hier: offiziell beschließen"
+      },
+      {
+       "de": "das Weißbuch",
+       "im_text": "Weißbuch",
+       "erkl": "ein Dokument mit Vorschlägen zu einem politischen Thema"
+      },
+      {
+       "de": "sich verständigen auf",
+       "im_text": "verständigten sich",
+       "erkl": "sich einigen"
+      },
+      {
+       "de": "etwas ins Leben rufen",
+       "im_text": "ins Leben",
+       "erkl": "etwas neu gründen oder starten"
+      },
+      {
+       "de": "eigenständig",
+       "im_text": "eigenständige",
+       "erkl": "unabhängig, selbstständig"
+      },
+      {
+       "de": "die Rechtsstaatlichkeit",
+       "im_text": "Rechtsstaatlichkeit",
+       "erkl": "alle, auch der Staat, müssen sich an die Gesetze halten"
+      },
+      {
+       "de": "an Bedeutung gewinnen",
+       "im_text": "an Bedeutung",
+       "erkl": "wichtiger werden"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo trafen sich die Minister?",
+       "optionen": [
+        "in Straßburg",
+        "in Podgorica",
+        "in Brüssel"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Europarat ist ein Organ der Europäischen Union.",
+       "richtig": false,
+       "erkl": "Er ist eine eigenständige internationale Organisation mit 46 Mitgliedstaaten."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Minister verabschiedeten ein Weißbuch zur Zukunft des Lehrberufs.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Was wurde ins Leben gerufen?",
+         "ein Europäischer Raum für Demokratiebildung"
+        ],
+        [
+         "Wo hat der Europarat seinen Sitz?",
+         "in Straßburg"
+        ],
+        [
+         "Wie viele Staaten gehören ihm an?",
+         "46"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum gewinnt das Thema Lehrberuf an Bedeutung?",
+       "loesung": "Weil viele europäische Länder einen Mangel an Lehrkräften haben."
+      }
+     ],
+     "diskussion": [
+      "Was macht den Lehrberuf attraktiv – und was nicht?",
+      "Sollte Demokratiebildung ein eigenes Schulfach sein?",
+      "Welche Rolle sollte Religion in einer demokratischen Schule spielen?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Präpositionen mit Genitiv",
+       "anweisung": "Wähle die passende Präposition.",
+       "items": [
+        {
+         "text": "___ des Lehrermangels wird das Thema wichtiger.",
+         "optionen": [
+          "Angesichts",
+          "Trotz"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "___ der Europäischen Union arbeitet der Europarat eigenständig.",
+         "optionen": [
+          "Außerhalb",
+          "Wegen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "___ des Treffens verabschiedeten die Minister ein Weißbuch.",
+         "optionen": [
+          "Während",
+          "Trotz"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "angesichts, außerhalb, während + Genitiv."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Verben mit Präpositionen",
+       "anweisung": "Ergänze die Präposition.",
+       "items": [
+        {
+         "text": "Der Europarat setzt sich ___ Menschenrechte ein.",
+         "loesung": [
+          "für"
+         ]
+        },
+        {
+         "text": "Die Minister verständigten sich ___ ein gemeinsames Papier.",
+         "loesung": [
+          "auf"
+         ]
+        },
+        {
+         "text": "Junge Menschen sollen sich aktiv ___ der Gesellschaft beteiligen.",
+         "loesung": [
+          "an"
+         ]
+        },
+        {
+         "text": "Viele Länder kämpfen ___ einem Mangel an Lehrkräften.",
+         "loesung": [
+          "mit"
+         ]
+        }
+       ],
+       "regel": "sich einsetzen für + A, sich verständigen auf + A, sich beteiligen an + D, kämpfen mit + D."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter aus dem Text",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "verabschieden",
+         "offiziell beschließen"
+        ],
+        [
+         "das Weißbuch",
+         "Dokument mit politischen Vorschlägen"
+        ],
+        [
+         "eigenständig",
+         "unabhängig"
+        ],
+        [
+         "die Rechtsstaatlichkeit",
+         "alle halten sich an Gesetze"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-04",
    "nachrichten": [
     {
@@ -2055,890 +2978,6 @@ window.NACHRICHTEN = {
         }
        ],
        "regel": "Wiederholung (14.11.): Bei Dativ-Ausdrücken (am Herzen liegen, wichtig sein, gefallen) beginnt der Satz mit „Wem“, sonst mit „Wer“. Der zweite Teil beginnt mit „der“."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-27",
-   "nachrichten": [
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "EZB: Hernández de Cos soll auf Lagarde folgen",
-     "text": "Die Europäische Zentralbank bekommt erstmals einen spanischen Präsidenten. Beim EU-Gipfel in Brüssel haben sich die Staats- und Regierungschefs am Donnerstag darauf verständigt, Pablo Hernández de Cos für das Amt zu nominieren; Frankreichs Präsident Emmanuel Macron bestätigte die Einigung. Damit setzte sich der Spanier gegen den Niederländer Klaas Knot durch, den einzigen anderen Kandidaten.\n\nNötig wird der Wechsel, weil Christine Lagarde ihr Amt vorzeitig abgibt: Sie hatte Ende Oktober angekündigt, am 7. Februar 2027 zurückzutreten – rund neun Monate vor dem regulären Ende ihrer Amtszeit. Ihr designierter Nachfolger bringt viel Erfahrung mit. Von 2018 bis 2024 leitete er die spanische Notenbank und saß in dieser Zeit im EZB-Rat. Seit Juli 2025 ist er Generaldirektor der Bank für Internationalen Zahlungsausgleich in Basel. Analysten der Commerzbank zählen ihn nach einer Auswertung seiner Reden eher zu den „Tauben“, also zu jenen Notenbankern, die tendenziell niedrigere Zinsen bevorzugen. Für Sparer und Kreditnehmer im Euroraum ist das keine Nebensache.",
-     "vokabeln": [
-      {
-       "de": "sich verständigen auf",
-       "im_text": "verständigt",
-       "erkl": "sich nach Verhandlungen auf etwas einigen"
-      },
-      {
-       "de": "nominieren",
-       "im_text": "nominieren",
-       "erkl": "offiziell als Kandidaten für ein Amt vorschlagen"
-      },
-      {
-       "de": "vorzeitig",
-       "im_text": "vorzeitig",
-       "erkl": "früher als geplant oder vorgesehen"
-      },
-      {
-       "de": "designiert",
-       "im_text": "designierter",
-       "erkl": "für ein Amt bereits ausgewählt, aber noch nicht im Amt"
-      },
-      {
-       "de": "die Notenbank",
-       "im_text": "Notenbank",
-       "erkl": "die Zentralbank eines Landes, die das Geld ausgibt"
-      },
-      {
-       "de": "tendenziell",
-       "im_text": "tendenziell",
-       "erkl": "meistens, in der Regel, mit einer bestimmten Neigung"
-      },
-      {
-       "de": "die Nebensache",
-       "im_text": "Nebensache",
-       "erkl": "etwas Unwichtiges"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer war der einzige andere Kandidat?",
-       "optionen": [
-        "Christine Lagarde",
-        "Klaas Knot",
-        "Emmanuel Macron"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Lagarde tritt rund neun Monate vor dem regulären Ende ihrer Amtszeit zurück.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Hernández de Cos gilt laut Commerzbank als Befürworter hoher Zinsen.",
-       "richtig": false,
-       "erkl": "Er wird eher zu den „Tauben“ gezählt, die niedrigere Zinsen bevorzugen."
-      },
-      {
-       "typ": "offen",
-       "frage": "Welche Erfahrung bringt Hernández de Cos mit?",
-       "loesung": "Er leitete 2018–2024 die spanische Notenbank, saß im EZB-Rat und ist seit Juli 2025 Generaldirektor der BIZ in Basel."
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist die Personalie für Sparer und Kreditnehmer wichtig?",
-       "loesung": "Weil die EZB über die Zinsen entscheidet und ein „Tauben“-Präsident eher niedrigere Zinsen bevorzugt."
-      }
-     ],
-     "diskussion": [
-      "Sollte die Herkunft eines Kandidaten bei der Besetzung solcher Ämter eine Rolle spielen?",
-      "Wer profitiert von niedrigen Zinsen, wer verliert?",
-      "Wie transparent sollten solche Personalentscheidungen in der EU sein?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Synonyme",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "vorzeitig",
-         "früher als geplant"
-        ],
-        [
-         "die Notenbank",
-         "die Zentralbank"
-        ],
-        [
-         "sich verständigen",
-         "sich einigen"
-        ],
-        [
-         "bevorzugen",
-         "lieber mögen"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präpositionen",
-       "anweisung": "Ergänze die Präposition.",
-       "items": [
-        {
-         "text": "Die Regierungschefs haben sich ___ einen Kandidaten verständigt.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Der Spanier setzte sich ___ den Niederländer durch.",
-         "loesung": [
-          "gegen"
-         ]
-        },
-        {
-         "text": "Analysten zählen ihn ___ den „Tauben“.",
-         "loesung": [
-          "zu"
-         ]
-        },
-        {
-         "text": "Die Zinsen hängen stark ___ der EZB ab.",
-         "loesung": [
-          "von"
-         ]
-        }
-       ],
-       "regel": "sich verständigen auf + Akk., sich durchsetzen gegen + Akk., zählen zu + Dat., abhängen von + Dat."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "gegenüber (nachgestellt)",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Die Analysten sind ___ eher positiv eingestellt.",
-         "optionen": [
-          "ihm gegenüber",
-          "gegenüber ihm"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die EZB hat ___ eine große Verantwortung.",
-         "optionen": [
-          "uns gegenüber",
-          "gegenüber uns"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Macron äußerte sich ___ zufrieden.",
-         "optionen": [
-          "ihnen gegenüber",
-          "gegenüber ihnen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wie verhalten sich die Märkte ___?",
-         "optionen": [
-          "ihr gegenüber",
-          "gegenüber ihr"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "gegenüber + Dativ. Mit einem Personalpronomen steht „gegenüber“ immer danach: ihm gegenüber."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Mehr Blitze durch den Klimawandel",
-     "text": "Der Klimawandel könnte die Zahl der Blitzeinschläge an Land bis zum Ende des Jahrhunderts deutlich erhöhen. Zu diesem Ergebnis kommt ein Team der Technischen Universität München, das seine Studie in der Fachzeitschrift „Earth's Future“ veröffentlicht hat. Die Forscher rekonstruierten zunächst die Vergangenheit: Zwischen den Zeiträumen 1901–1920 und 1995–2014 nahm die Zahl der Einschläge bereits um rund elf Prozent zu.\n\nFür die Zukunft rechneten sie mit einem Szenario hoher Treibhausgasemissionen. Je nach verwendetem Klimamodell könnten die Einschläge im Zeitraum 2081–2100 um 76 bis 140 Prozent über dem Niveau von 1995–2014 liegen. Für Deutschland ergibt sich ein Plus von 32 bis 83 Prozent – auch hierzulande müsste man sich also auf deutlich mehr Einschläge einstellen. Besonders stark fiele der Anstieg in kalten Regionen aus, etwa in Alaska, wo bislang vergleichsweise selten Blitze einschlagen. Die Ergebnisse sind keine sichere Vorhersage, sondern zeigen, was bei ungebremsten Emissionen droht. Relevant ist das unter anderem für den Schutz von Wäldern, Stromnetzen und Gebäuden.",
-     "vokabeln": [
-      {
-       "de": "rekonstruieren",
-       "im_text": "rekonstruierten",
-       "erkl": "aus vorhandenen Daten nachbilden, wie etwas früher war"
-      },
-      {
-       "de": "das Szenario",
-       "im_text": "Szenario",
-       "erkl": "eine angenommene mögliche Entwicklung"
-      },
-      {
-       "de": "die Emission",
-       "im_text": "Treibhausgasemissionen",
-       "erkl": "das Ausstoßen von Stoffen in die Luft"
-      },
-      {
-       "de": "das Niveau",
-       "im_text": "Niveau",
-       "erkl": "die Höhe, der Stand"
-      },
-      {
-       "de": "vergleichsweise",
-       "im_text": "vergleichsweise",
-       "erkl": "im Vergleich mit anderen"
-      },
-      {
-       "de": "ungebremst",
-       "im_text": "ungebremsten",
-       "erkl": "ohne dass etwas gestoppt oder verringert wird"
-      },
-      {
-       "de": "drohen",
-       "im_text": "droht",
-       "erkl": "als Gefahr bevorstehen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Um wie viel nahm die Zahl der Einschläge im 20. Jahrhundert schon zu?",
-       "optionen": [
-        "um rund elf Prozent",
-        "um 32 Prozent",
-        "um 140 Prozent"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Studie geht von einem Szenario niedriger Emissionen aus.",
-       "richtig": false,
-       "erkl": "Sie rechnet mit einem Szenario hoher Treibhausgasemissionen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "In Alaska schlagen bislang vergleichsweise selten Blitze ein.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum gibt es eine Spanne von 76 bis 140 Prozent?",
-       "loesung": "Weil die Forscher verschiedene Klimamodelle verwendet haben."
-      },
-      {
-       "typ": "offen",
-       "frage": "Für welche Bereiche ist die Studie relevant?",
-       "loesung": "Unter anderem für den Schutz von Wäldern, Stromnetzen und Gebäuden."
-      }
-     ],
-     "diskussion": [
-      "Wie sollte man über solche Szenarien berichten, ohne Panik zu machen?",
-      "Welche Schutzmaßnahmen gegen Unwetter kennst du aus deiner Stadt?",
-      "Ändern Studien wie diese politische Entscheidungen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortfamilien",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "zunehmen",
-         "die Zunahme"
-        ],
-        [
-         "ansteigen",
-         "der Anstieg"
-        ],
-        [
-         "vorhersagen",
-         "die Vorhersage"
-        ],
-        [
-         "veröffentlichen",
-         "die Veröffentlichung"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen mit Genitiv",
-       "anweisung": "Wähle die richtige Präposition.",
-       "items": [
-        {
-         "text": "___ des Klimawandels gibt es mehr Gewitter.",
-         "optionen": [
-          "Infolge",
-          "Trotz"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ aller Unsicherheiten sind die Ergebnisse wichtig.",
-         "optionen": [
-          "Trotz",
-          "Wegen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ des Zeitraums 2081–2100 könnten die Einschläge stark steigen.",
-         "optionen": [
-          "Innerhalb",
-          "Statt"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ sicherer Vorhersagen liefert die Studie Szenarien.",
-         "optionen": [
-          "Statt",
-          "Infolge"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "infolge, trotz, innerhalb, statt, wegen + Genitiv."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präpositionen",
-       "anweisung": "Ergänze die Präposition.",
-       "items": [
-        {
-         "text": "Die Forscher rechnen ___ einem starken Anstieg.",
-         "loesung": [
-          "mit"
-         ]
-        },
-        {
-         "text": "Das hängt stark ___ den Emissionen ab.",
-         "loesung": [
-          "von"
-         ]
-        },
-        {
-         "text": "Die Studie beschäftigt sich ___ Blitzeinschlägen.",
-         "loesung": [
-          "mit"
-         ]
-        },
-        {
-         "text": "Städte müssen sich ___ mehr Unwetter einstellen.",
-         "loesung": [
-          "auf"
-         ]
-        }
-       ],
-       "regel": "rechnen mit + Dat., abhängen von + Dat., sich beschäftigen mit + Dat., sich einstellen auf + Akk."
-      }
-     ]
-    },
-    {
-     "kategorie": "Gesundheit",
-     "titel": "ADHS-Medikamente in der Schwangerschaft: kein erhöhtes Risiko",
-     "text": "Für viele Frauen mit ADHS ist eine Schwangerschaft mit einer schwierigen Abwägung verbunden: Setzen sie ihre Medikamente ab, können die Beschwerden zurückkehren; nehmen sie sie weiter, sorgen sie sich um das Kind. Eine große Studie aus Skandinavien, die in der Fachzeitschrift „The BMJ“ erschienen ist, liefert nun beruhigende Daten. Sie passt damit zu früheren, kleineren Untersuchungen.\n\nDie Forschenden werteten Registerdaten von mehr als 3,6 Millionen Kindern aus, die zwischen 2000 und 2021 in Schweden, Norwegen und Dänemark geboren wurden. Kinder, die im Mutterleib ADHS-Medikamenten ausgesetzt waren, hatten demnach kein erhöhtes Risiko für neurologische Entwicklungsstörungen – weder für ADHS noch für Autismus, geistige Behinderung, Epilepsie oder Lernstörungen. Die Autoren betonen allerdings, dass ihre Beobachtungsstudie Grenzen hat und keine absolute Sicherheit bieten kann. Dennoch dürfte das Ergebnis Ärztinnen, Ärzten und Hebammen helfen, Schwangere besser zu beraten. Die Entscheidung bleibt eine individuelle, die gemeinsam mit Ärztinnen und Ärzten getroffen werden sollte.",
-     "vokabeln": [
-      {
-       "de": "die Abwägung",
-       "im_text": "Abwägung",
-       "erkl": "das genaue Vergleichen von Vor- und Nachteilen"
-      },
-      {
-       "de": "absetzen",
-       "im_text": "Setzen",
-       "erkl": "ein Medikament nicht mehr nehmen"
-      },
-      {
-       "de": "die Beschwerden",
-       "im_text": "Beschwerden",
-       "erkl": "gesundheitliche Probleme, Symptome"
-      },
-      {
-       "de": "ausgesetzt sein",
-       "im_text": "ausgesetzt",
-       "erkl": "von etwas betroffen sein, mit etwas in Kontakt kommen"
-      },
-      {
-       "de": "das Register",
-       "im_text": "Registerdaten",
-       "erkl": "eine offizielle, geordnete Sammlung von Daten"
-      },
-      {
-       "de": "die Beobachtungsstudie",
-       "im_text": "Beobachtungsstudie",
-       "erkl": "eine Studie, die vorhandene Daten auswertet, ohne selbst etwas zu testen"
-      },
-      {
-       "de": "beraten",
-       "im_text": "beraten",
-       "erkl": "jemandem mit Wissen und Tipps helfen, eine Entscheidung zu treffen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Welche Daten wurden ausgewertet?",
-       "optionen": [
-        "Umfragen unter Ärzten",
-        "Registerdaten von mehr als 3,6 Millionen Kindern",
-        "Daten aus Laborversuchen"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Studie fand ein erhöhtes Risiko für Epilepsie.",
-       "richtig": false,
-       "erkl": "Sie fand kein erhöhtes Risiko, auch nicht für Epilepsie."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Autoren sagen, dass ihre Studie Grenzen hat.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Worin besteht die schwierige Abwägung für schwangere Frauen mit ADHS?",
-       "loesung": "Ohne Medikamente können die Beschwerden zurückkehren, mit Medikamenten sorgen sie sich um das Kind."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie sollte die Entscheidung über Medikamente getroffen werden?",
-       "loesung": "Individuell und gemeinsam mit Ärztinnen und Ärzten."
-      }
-     ],
-     "diskussion": [
-      "Sollten Gesundheitsdaten der Bevölkerung für Forschung genutzt werden dürfen?",
-      "Wie offen wird in deinem Umfeld über ADHS gesprochen?",
-      "Wie gut ist Beratung im Gesundheitssystem, das du kennst?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Synonyme",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "die Beschwerden",
-         "die Symptome"
-        ],
-        [
-         "absetzen",
-         "nicht mehr nehmen"
-        ],
-        [
-         "betonen",
-         "hervorheben"
-        ],
-        [
-         "dennoch",
-         "trotzdem"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präpositionen",
-       "anweisung": "Ergänze die Präposition.",
-       "items": [
-        {
-         "text": "Viele Frauen sorgen sich ___ ihr Kind.",
-         "loesung": [
-          "um"
-         ]
-        },
-        {
-         "text": "Eine Schwangerschaft ist oft ___ einer schwierigen Abwägung verbunden.",
-         "loesung": [
-          "mit"
-         ]
-        },
-        {
-         "text": "Die Autoren weisen ___ die Grenzen der Studie hin.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Ärzte sollten Schwangere ___ Medikamente beraten.",
-         "loesung": [
-          "über",
-          "zu"
-         ]
-        }
-       ],
-       "regel": "sich sorgen um + Akk., verbunden sein mit + Dat., hinweisen auf + Akk., beraten über/zu."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wer …, der …",
-       "anweisung": "Ergänze das passende Pronomen (der/den/dem).",
-       "items": [
-        {
-         "text": "Wer Medikamente absetzt, ___ sollte vorher mit dem Arzt sprechen.",
-         "loesung": [
-          "der"
-         ]
-        },
-        {
-         "text": "Wem die Studie hilft, ___ gibt sie mehr Sicherheit.",
-         "loesung": [
-          "dem"
-         ]
-        },
-        {
-         "text": "Wen das Thema betrifft, ___ beraten Ärztinnen und Ärzte.",
-         "loesung": [
-          "den"
-         ]
-        },
-        {
-         "text": "Wer schwanger ist, ___ hat oft viele Fragen.",
-         "loesung": [
-          "der"
-         ]
-        }
-       ],
-       "regel": "Das zweite Pronomen richtet sich nach dem Verb im Hauptsatz: geben + Dativ (dem), beraten + Akkusativ (den), Subjekt (der)."
-      }
-     ]
-    },
-    {
-     "kategorie": "Gesellschaft",
-     "titel": "Bundesregierung will KI-Anbieter zur Kasse bitten",
-     "text": "Wer mit generativer künstlicher Intelligenz Geld verdient, soll künftig auch Kreative dafür entschädigen. Das schlägt die Bundesregierung in einem Positionspapier vor, das sie im Rahmen einer Konsultation der EU-Kommission zum Urheberrecht eingereicht hat. Demnach sollen Anbieter zahlen, wenn ihre Systeme Texte, Musik oder Videos erzeugen, die mit menschlichen Werken konkurrieren. Das Geld soll über Verwertungsgesellschaften an die Rechteinhaber fließen.\n\nZudem sollen Urheber leichter widersprechen können, wenn ihre Werke zum Training genutzt werden. Wer KI-Dienste in der EU anbietet, soll nachweisen, dass er das europäische Urheberrecht einhält – unabhängig davon, wo das Modell trainiert wurde. Justizministerin Stefanie Hubig hatte den Ansatz bereits Anfang November in einer Rede angekündigt. Angestoßen hatte die Initiative Kulturstaatsminister Wolfram Weimer; gemeinsam mit 14 weiteren Mitgliedstaaten fordert Deutschland einen raschen Gesetzesvorschlag. Das Papier räumt allerdings ein, dass neue Regeln Basismodelle verteuern oder ihre Verfügbarkeit einschränken könnten. Laut Arbeitsprogramm will die Kommission ein entsprechendes Gesetzespaket im zweiten Quartal 2027 vorlegen.",
-     "vokabeln": [
-      {
-       "de": "die Initiative",
-       "im_text": "Initiative",
-       "erkl": "ein Vorstoß, mit dem jemand etwas in Gang bringt"
-      },
-      {
-       "de": "entschädigen",
-       "im_text": "entschädigen",
-       "erkl": "jemandem für einen Nachteil oder eine Leistung Geld geben"
-      },
-      {
-       "de": "die Konsultation",
-       "im_text": "Konsultation",
-       "erkl": "eine offizielle Befragung von Betroffenen und Experten"
-      },
-      {
-       "de": "der Rechteinhaber",
-       "im_text": "Rechteinhaber",
-       "erkl": "die Person oder Firma, der die Rechte an einem Werk gehören"
-      },
-      {
-       "de": "nachweisen",
-       "im_text": "nachweisen",
-       "erkl": "mit Belegen zeigen, dass etwas stimmt"
-      },
-      {
-       "de": "einräumen",
-       "im_text": "räumt",
-       "erkl": "zugeben, dass ein Gegenargument berechtigt ist"
-      },
-      {
-       "de": "die Verfügbarkeit",
-       "im_text": "Verfügbarkeit",
-       "erkl": "die Möglichkeit, etwas zu bekommen oder zu nutzen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "In welchem Rahmen hat die Bundesregierung das Papier eingereicht?",
-       "optionen": [
-        "bei einer Konsultation der EU-Kommission",
-        "bei einer Bundestagswahl",
-        "bei einem Gericht"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Regeln sollen nur für Modelle gelten, die in der EU trainiert wurden.",
-       "richtig": false,
-       "erkl": "Sie sollen unabhängig vom Trainingsort gelten."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Papier räumt mögliche Nachteile für Basismodelle ein.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie soll das Geld zu den Kreativen kommen?",
-       "loesung": "Über Verwertungsgesellschaften an die Rechteinhaber."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wann will die EU-Kommission ein Gesetzespaket vorlegen?",
-       "loesung": "Im zweiten Quartal 2027."
-      }
-     ],
-     "diskussion": [
-      "Ist eine Vergütung für Kreative fair, oder bremst sie Innovation?",
-      "Welche Rolle sollte KI in Schule und Universität spielen?",
-      "Wem gehört ein Text, den eine KI geschrieben hat?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Synonyme",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "einräumen",
-         "zugeben"
-        ],
-        [
-         "rasch",
-         "schnell"
-        ],
-        [
-         "entschädigen",
-         "bezahlen für"
-        ],
-        [
-         "künftig",
-         "in Zukunft"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wer …, der …",
-       "anweisung": "Ergänze das passende Pronomen (der/den/dem).",
-       "items": [
-        {
-         "text": "Wer KI-Dienste anbietet, ___ muss das Urheberrecht einhalten.",
-         "loesung": [
-          "der"
-         ]
-        },
-        {
-         "text": "Wem ein Werk gehört, ___ steht eine Vergütung zu.",
-         "loesung": [
-          "dem"
-         ]
-        },
-        {
-         "text": "Wen die neuen Regeln betreffen, ___ informiert die Kommission.",
-         "loesung": [
-          "den"
-         ]
-        },
-        {
-         "text": "Wer mit KI Geld verdient, ___ soll Kreative entschädigen.",
-         "loesung": [
-          "der"
-         ]
-        }
-       ],
-       "regel": "Wer …, der … / Wem …, dem … / Wen …, den …: Das zweite Pronomen richtet sich nach dem Verb im Hauptsatz (zustehen + Dat., informieren + Akk.)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen mit Genitiv",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "___ der Bedenken fordern 15 Staaten ein Gesetz.",
-         "optionen": [
-          "Trotz",
-          "Statt"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ eines Gesetzes gibt es bisher nur ein Positionspapier.",
-         "optionen": [
-          "Statt",
-          "Wegen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ der neuen Regeln könnten Modelle teurer werden.",
-         "optionen": [
-          "Wegen",
-          "Trotz"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ der EU sollen dann dieselben Regeln gelten.",
-         "optionen": [
-          "Innerhalb",
-          "Statt"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "trotz, statt, wegen, innerhalb + Genitiv."
-      }
-     ]
-    },
-    {
-     "kategorie": "Politik",
-     "titel": "Bundestag stimmt über den Haushalt 2027 ab",
-     "text": "Der Bundestag entscheidet heute abschließend über den Bundeshaushalt für das kommende Jahr. Nach der letzten Sitzung des Haushaltsausschusses sieht der Etat Ausgaben von rund 561 Milliarden Euro vor – ein Rekord. Die neuen Schulden summieren sich einschließlich der Kredite aus den Sondervermögen für Verteidigung, Infrastruktur und Klimaschutz auf etwa 210 Milliarden Euro.\n\nDie Schuldenbremse gilt trotzdem als eingehalten, weil Kredite aus Sondervermögen dabei nicht angerechnet werden. Genau das kritisiert die Opposition: Die Grünen sprechen von verfassungswidrigen Buchungstricks, was die Regierung zurückweist. Innerhalb der schwarz-roten Koalition gab es bis zuletzt Streit über Prioritäten. Gegenüber dem Entwurf von Finanzminister Lars Klingbeil aus dem September sind die Zahlen noch einmal gestiegen: Damals waren Ausgaben von 555,4 Milliarden Euro geplant, im Kernhaushalt mit einer Neuverschuldung von 118 Milliarden Euro. Nach dem Bundestag muss sich noch der Bundesrat mit dem Gesetz befassen. Für die Bürgerinnen und Bürger ist der Haushalt mehr als eine Zahl: Er legt fest, wie viel Geld etwa für Bildung, Rente oder Straßen zur Verfügung steht.",
-     "vokabeln": [
-      {
-       "de": "abschließend",
-       "im_text": "abschließend",
-       "erkl": "zum letzten Mal, am Ende eines Prozesses"
-      },
-      {
-       "de": "der Etat",
-       "im_text": "Etat",
-       "erkl": "der Haushalt, das geplante Budget"
-      },
-      {
-       "de": "das Sondervermögen",
-       "im_text": "Sondervermögen",
-       "erkl": "ein eigener Geldtopf neben dem normalen Haushalt, meist über Kredite finanziert"
-      },
-      {
-       "de": "anrechnen",
-       "im_text": "angerechnet",
-       "erkl": "bei einer Rechnung mitzählen"
-      },
-      {
-       "de": "zurückweisen",
-       "im_text": "zurückweist",
-       "erkl": "eine Kritik oder Behauptung als falsch ablehnen"
-      },
-      {
-       "de": "der Entwurf",
-       "im_text": "Entwurf",
-       "erkl": "eine erste Version eines Plans oder Textes, die noch geändert werden kann"
-      },
-      {
-       "de": "sich befassen mit",
-       "im_text": "befassen",
-       "erkl": "sich mit einem Thema beschäftigen, es beraten"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie hoch sind die geplanten Ausgaben ungefähr?",
-       "optionen": [
-        "rund 210 Milliarden Euro",
-        "rund 561 Milliarden Euro",
-        "rund 118 Milliarden Euro"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Kredite aus Sondervermögen werden bei der Schuldenbremse mitgezählt.",
-       "richtig": false,
-       "erkl": "Sie werden nicht angerechnet."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Grünen sprechen von verfassungswidrigen Buchungstricks.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wofür gibt es die Sondervermögen?",
-       "loesung": "Für Verteidigung, Infrastruktur und Klimaschutz."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie haben sich die Zahlen seit dem Entwurf vom September verändert?",
-       "loesung": "Sie sind gestiegen: Im September waren 555,4 Milliarden Euro Ausgaben geplant, jetzt sind es rund 561 Milliarden."
-      }
-     ],
-     "diskussion": [
-      "Sind hohe Schulden für Investitionen gerechtfertigt?",
-      "In welche Bereiche sollte ein Staat vor allem investieren: Bildung, Gesundheit, Wohnen oder Verteidigung?",
-      "Wie viel weißt du über den Haushalt deiner Stadt oder deines Landes?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Synonyme",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "der Etat",
-         "der Haushalt"
-        ],
-        [
-         "abschließend",
-         "zum Schluss"
-        ],
-        [
-         "zurückweisen",
-         "ablehnen"
-        ],
-        [
-         "sich befassen mit",
-         "sich beschäftigen mit"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen mit Genitiv",
-       "anweisung": "Wähle die richtige Präposition.",
-       "items": [
-        {
-         "text": "___ der Koalition gab es Streit.",
-         "optionen": [
-          "Innerhalb",
-          "Trotz"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ der Kritik hält die Regierung an ihrem Kurs fest.",
-         "optionen": [
-          "Trotz",
-          "Innerhalb"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ der hohen Zinsen warnen Ökonomen.",
-         "optionen": [
-          "Wegen",
-          "Statt"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ der Kredite aus Sondervermögen liegen die Schulden bei 210 Milliarden.",
-         "optionen": [
-          "Einschließlich",
-          "Anstatt"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "innerhalb, trotz, wegen, einschließlich, statt + Genitiv."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präpositionen",
-       "anweisung": "Ergänze die Präposition.",
-       "items": [
-        {
-         "text": "Die Grünen kritisieren die Regierung ___ ihre Buchungstricks.",
-         "loesung": [
-          "für"
-         ]
-        },
-        {
-         "text": "In der Koalition gab es Streit ___ Prioritäten.",
-         "loesung": [
-          "über",
-          "um"
-         ]
-        },
-        {
-         "text": "Der Bundesrat befasst sich ___ dem Gesetz.",
-         "loesung": [
-          "mit"
-         ]
-        },
-        {
-         "text": "Die Regierung hält ___ ihrem Kurs fest.",
-         "loesung": [
-          "an"
-         ]
-        }
-       ],
-       "regel": "kritisieren für + Akk., Streit über/um + Akk., sich befassen mit + Dat., festhalten an + Dat."
       }
      ]
     }

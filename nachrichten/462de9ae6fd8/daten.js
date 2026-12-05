@@ -4,6 +4,934 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-05",
+   "nachrichten": [
+    {
+     "kategorie": "Energie",
+     "titel": "Eine neue Stromleitung für den Süden",
+     "text": "In Deutschland gibt es seit Freitag eine neue, große Stromleitung. Sie heißt „Ultranet“ und ist rund 340 Kilometer lang. Sie geht von Nordrhein-Westfalen bis nach Baden-Württemberg.\n\nIm Norden gibt es viel Wind. Dort produzieren Windräder viel Strom. Im Süden brauchen aber besonders viele Firmen und Menschen Strom. Die neue Leitung bringt den Windstrom jetzt dorthin. Für die Leitung hat man schon vorhandene Strommasten benutzt. Das Projekt hat rund 2,4 Milliarden Euro gekostet. Es ist das erste von vier großen Projekten dieser Art in Deutschland.",
+     "vokabeln": [
+      {
+       "de": "die Stromleitung",
+       "im_text": "Stromleitung",
+       "erkl": "ein langes Kabel, das Strom von einem Ort zum anderen bringt"
+      },
+      {
+       "de": "produzieren",
+       "im_text": "produzieren",
+       "erkl": "herstellen, machen"
+      },
+      {
+       "de": "das Windrad",
+       "im_text": "Windräder",
+       "erkl": "eine hohe Maschine, die mit Wind Strom macht"
+      },
+      {
+       "de": "vorhanden",
+       "im_text": "vorhandene",
+       "erkl": "schon da"
+      },
+      {
+       "de": "der Strommast",
+       "im_text": "Strommasten",
+       "erkl": "ein hoher Turm aus Metall, an dem Stromleitungen hängen"
+      },
+      {
+       "de": "kosten",
+       "im_text": "gekostet",
+       "erkl": "einen Preis haben"
+      },
+      {
+       "de": "das Projekt",
+       "im_text": "Projekt",
+       "erkl": "eine große geplante Arbeit"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie lang ist die Leitung?",
+       "optionen": [
+        "rund 34 Kilometer",
+        "rund 340 Kilometer",
+        "rund 3.400 Kilometer"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Im Norden gibt es viel Wind.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Für die Leitung hat man nur neue Masten gebaut.",
+       "richtig": false,
+       "erkl": "Man hat schon vorhandene Strommasten benutzt."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie heißt die Leitung?",
+         "Ultranet"
+        ],
+        [
+         "Wohin bringt sie den Strom?",
+         "in den Süden"
+        ],
+        [
+         "Was hat das Projekt gekostet?",
+         "rund 2,4 Milliarden Euro"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum braucht man die Leitung?",
+       "loesung": "Im Norden gibt es viel Windstrom, aber im Süden brauchen viele Firmen und Menschen Strom."
+      }
+     ],
+     "diskussion": [
+      "Woher kommt der Strom in deinem Land?",
+      "Findest du Windräder schön oder hässlich? Warum?",
+      "Wie kann man im Alltag Strom sparen?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "mit + Dativ",
+       "anweisung": "Wähle den richtigen Artikel.",
+       "items": [
+        {
+         "text": "Windräder machen Strom mit ___ Wind.",
+         "optionen": [
+          "den",
+          "dem"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ich fahre mit ___ Zug nach Lüttich.",
+         "optionen": [
+          "der",
+          "dem"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Sie spricht mit ___ Ingenieurin.",
+         "optionen": [
+          "der",
+          "die"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Man arbeitet mit ___ alten Masten.",
+         "optionen": [
+          "die",
+          "den"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "mit + Dativ: dem (maskulin/neutral), der (feminin), den + -n (Plural)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Komparativ",
+       "anweisung": "Bilde den Komparativ.",
+       "items": [
+        {
+         "text": "Im Norden gibt es mehr Wind. Im Norden ist es ___. (windig)",
+         "loesung": [
+          "windiger"
+         ]
+        },
+        {
+         "text": "Ultranet ist lang. Eine Leitung mit 500 Kilometern ist ___. (lang)",
+         "loesung": [
+          "länger"
+         ]
+        },
+        {
+         "text": "Windstrom ist sauber. Er ist ___ als Strom aus Kohle. (sauber)",
+         "loesung": [
+          "sauberer"
+         ]
+        }
+       ],
+       "regel": "Komparativ: Adjektiv + -er (windig → windiger). Kurze Adjektive oft mit Umlaut: lang → länger."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter aus dem Text",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Stromleitung",
+         "bringt Strom von A nach B"
+        ],
+        [
+         "das Windrad",
+         "macht Strom mit Wind"
+        ],
+        [
+         "der Strommast",
+         "ein hoher Turm für Kabel"
+        ],
+        [
+         "vorhanden",
+         "schon da"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Politik",
+     "titel": "Venezuela: Ein Politiker kommt nach Hause",
+     "text": "Edmundo González ist ein bekannter Politiker aus Venezuela. Er hat mehr als zwei Jahre im Exil in Spanien gelebt. Am Donnerstagabend ist er nach Venezuela zurückgekommen. Sein Flugzeug ist in der Nähe der Hauptstadt Caracas gelandet. Viele Menschen haben ihn begrüßt.\n\nIm Jahr 2024 hat González bei der Präsidentenwahl gegen Nicolás Maduro kandidiert. Die Opposition sagt: González hat die Wahl gewonnen. Danach hat er das Land verlassen, denn die Polizei hat ihn gesucht. Heute ist Maduro nicht mehr an der Macht. Die Zukunft ist aber noch unklar.",
+     "vokabeln": [
+      {
+       "de": "das Exil",
+       "im_text": "Exil",
+       "erkl": "das Leben in einem fremden Land, weil man im eigenen Land nicht sicher ist"
+      },
+      {
+       "de": "landen",
+       "im_text": "gelandet",
+       "erkl": "mit dem Flugzeug auf den Boden kommen"
+      },
+      {
+       "de": "begrüßen",
+       "im_text": "begrüßt",
+       "erkl": "Hallo sagen, wenn jemand ankommt"
+      },
+      {
+       "de": "die Opposition",
+       "im_text": "Opposition",
+       "erkl": "die Parteien und Politiker, die nicht in der Regierung sind"
+      },
+      {
+       "de": "kandidieren",
+       "im_text": "kandidiert",
+       "erkl": "bei einer Wahl mitmachen, weil man gewählt werden will"
+      },
+      {
+       "de": "an der Macht sein",
+       "im_text": "an der Macht",
+       "erkl": "regieren, das Land führen"
+      },
+      {
+       "de": "unklar",
+       "im_text": "unklar",
+       "erkl": "man weiß es noch nicht genau"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo hat González im Exil gelebt?",
+       "optionen": [
+        "in den USA",
+        "in Spanien",
+        "in Argentinien"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "González ist am Donnerstagabend zurückgekommen.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Niemand hat ihn begrüßt.",
+       "richtig": false,
+       "erkl": "Viele Menschen haben ihn begrüßt."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wann war die Präsidentenwahl?",
+         "2024"
+        ],
+        [
+         "Gegen wen hat González kandidiert?",
+         "gegen Nicolás Maduro"
+        ],
+        [
+         "Wo ist das Flugzeug gelandet?",
+         "in der Nähe von Caracas"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum hat González das Land verlassen?",
+       "loesung": "Weil die Polizei ihn gesucht hat."
+      }
+     ],
+     "diskussion": [
+      "Wie fühlt man sich, wenn man nach langer Zeit nach Hause kommt?",
+      "Möchtest du einmal in einem anderen Land leben? Wo und warum?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Genitiv",
+       "anweisung": "Wähle den richtigen Artikel.",
+       "items": [
+        {
+         "text": "Caracas ist die Hauptstadt ___ Landes.",
+         "optionen": [
+          "des",
+          "dem"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Rückkehr ___ Politikers war ein großes Ereignis.",
+         "optionen": [
+          "des",
+          "der"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Freude ___ Menschen war groß.",
+         "optionen": [
+          "der",
+          "den"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Genitiv: des + -s/-es (maskulin/neutral), der (feminin und Plural)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wer oder Wen?",
+       "anweisung": "Wähle das richtige Fragewort.",
+       "items": [
+        {
+         "text": "___ ist zurückgekommen? – González.",
+         "optionen": [
+          "Wer",
+          "Wen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "___ haben die Menschen begrüßt? – González.",
+         "optionen": [
+          "Wer",
+          "Wen"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "___ hat ihn begrüßt? – Machado.",
+         "optionen": [
+          "Wer",
+          "Wen"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (01.12.): Wer = Subjekt (Nominativ), Wen = Objekt (Akkusativ)."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter aus dem Text",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Exil",
+         "Leben in einem fremden Land"
+        ],
+        [
+         "landen",
+         "mit dem Flugzeug ankommen"
+        ],
+        [
+         "begrüßen",
+         "Hallo sagen"
+        ],
+        [
+         "unklar",
+         "man weiß es noch nicht"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Reisen",
+     "titel": "KLM streicht fast 100 Flüge",
+     "text": "Die niederländische Fluggesellschaft KLM streicht in der zweiten Dezemberhälfte 92 Langstreckenflüge. Das hat die Firma am Freitag gesagt. Es sind 46 Flüge ab Amsterdam und 46 Flüge nach Amsterdam.\n\nDer Grund: KLM hat nicht genug Flugzeuge. Einige Flugzeuge sind beschädigt, und es fehlen Ersatzteile. Deshalb dauern die Reparaturen lange. Die Sicherheit ist aber nicht in Gefahr, sagen KLM und die zuständige Behörde. Die Firma hat die Passagiere schon informiert und ihnen andere Flüge angeboten. Sie hat vor allem Strecken gestrichen, auf denen es mehrere Flüge pro Tag gibt.",
+     "vokabeln": [
+      {
+       "de": "die Fluggesellschaft",
+       "im_text": "Fluggesellschaft",
+       "erkl": "eine Firma mit Flugzeugen, die Passagiere transportiert"
+      },
+      {
+       "de": "streichen",
+       "im_text": "streicht",
+       "erkl": "hier: absagen, nicht stattfinden lassen"
+      },
+      {
+       "de": "der Langstreckenflug",
+       "im_text": "Langstreckenflüge",
+       "erkl": "ein sehr langer Flug, zum Beispiel nach Asien oder Amerika"
+      },
+      {
+       "de": "beschädigt",
+       "im_text": "beschädigt",
+       "erkl": "kaputt, nicht ganz in Ordnung"
+      },
+      {
+       "de": "das Ersatzteil",
+       "im_text": "Ersatzteile",
+       "erkl": "ein neues Teil für eine Maschine, wenn ein altes kaputt ist"
+      },
+      {
+       "de": "die Reparatur",
+       "im_text": "Reparaturen",
+       "erkl": "die Arbeit, wenn man etwas Kaputtes wieder gut macht"
+      },
+      {
+       "de": "anbieten",
+       "im_text": "angeboten",
+       "erkl": "sagen: Das kannst du haben"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele Flüge streicht KLM?",
+       "optionen": [
+        "29",
+        "92",
+        "192"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Flüge sind im Januar.",
+       "richtig": false,
+       "erkl": "Sie sind in der zweiten Dezemberhälfte."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Laut KLM ist die Sicherheit nicht in Gefahr.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Woher kommt KLM?",
+         "aus den Niederlanden"
+        ],
+        [
+         "Was fehlt für die Reparaturen?",
+         "Ersatzteile"
+        ],
+        [
+         "Welche Strecken hat KLM vor allem gestrichen?",
+         "Strecken mit mehreren Flügen pro Tag"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum hat KLM nicht genug Flugzeuge?",
+       "loesung": "Einige Flugzeuge sind beschädigt und es fehlen Ersatzteile, deshalb dauern die Reparaturen lange."
+      }
+     ],
+     "diskussion": [
+      "Was machst du, wenn dein Flug gestrichen wird?",
+      "Fliegst du gern? Wohin war dein längster Flug?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung: Strecke und erwarten",
+       "anweisung": "Ergänze das Wort.",
+       "items": [
+        {
+         "text": "Amsterdam – New York ist eine lange ___.",
+         "loesung": [
+          "Strecke"
+         ]
+        },
+        {
+         "text": "KLM hat vor allem ___ mit mehreren Flügen pro Tag gestrichen.",
+         "loesung": [
+          "Strecken"
+         ]
+        },
+        {
+         "text": "Ich ___, dass mein Flug pünktlich ist. (erwarten)",
+         "loesung": [
+          "erwarte"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (01.12.): die Strecke – die Strecken; ich erwarte, dass …"
+      },
+      {
+       "typ": "auswahl",
+       "titel": "gefallen + Dativ",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Fliegen ___ mir nicht.",
+         "optionen": [
+          "gefällt",
+          "gefallen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Lange Flüge ___ meinen Kindern nicht.",
+         "optionen": [
+          "gefällt",
+          "gefallen"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "___ dir Amsterdam?",
+         "optionen": [
+          "Gefällt",
+          "Gefallen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Nachricht gefällt ___ Passagieren nicht.",
+         "optionen": [
+          "den",
+          "die"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "gefallen + Dativ: Etwas gefällt mir. Plural: Die Flüge gefallen mir."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Komparativ",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Ein Flug nach Asien ist ___ als ein Flug nach Paris.",
+         "optionen": [
+          "länger",
+          "langer"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Im Dezember sind Flüge oft ___ als im November.",
+         "optionen": [
+          "teurer",
+          "teuerer"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Mit dem Zug ist die Reise oft ___ als mit dem Flugzeug.",
+         "optionen": [
+          "ruhiger",
+          "ruhig"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "lang → länger, teuer → teurer, ruhig → ruhiger. Nach dem Komparativ: als."
+      }
+     ]
+    },
+    {
+     "kategorie": "Gesundheit",
+     "titel": "Vitamin D: Der Test im Sommer ist besser",
+     "text": "Im Winter gibt es wenig Sonne. Deshalb bildet unser Körper dann weniger Vitamin D. Forscher aus Uppsala in Schweden haben jetzt eine Studie gemacht. Sie haben die Daten von rund 12.000 älteren Menschen untersucht.\n\nDas Ergebnis: Der Zeitpunkt vom Bluttest ist wichtig. Menschen mit wenig Vitamin D im Sommer sind öfter früher gestorben. Im Winter war dieser Zusammenhang viel schwächer. Die Forscher glauben: Ein Test im Sommer zeigt besser, ob jemand lange zu wenig Vitamin D hat. Aber die Studie zeigt nur einen Zusammenhang, keinen sicheren Grund.",
+     "vokabeln": [
+      {
+       "de": "bilden",
+       "im_text": "bildet",
+       "erkl": "hier: herstellen, machen"
+      },
+      {
+       "de": "der Forscher",
+       "im_text": "Forscher",
+       "erkl": "eine Person, die wissenschaftlich etwas untersucht"
+      },
+      {
+       "de": "die Studie",
+       "im_text": "Studie",
+       "erkl": "eine wissenschaftliche Untersuchung"
+      },
+      {
+       "de": "untersuchen",
+       "im_text": "untersucht",
+       "erkl": "genau prüfen und anschauen"
+      },
+      {
+       "de": "der Zeitpunkt",
+       "im_text": "Zeitpunkt",
+       "erkl": "der Moment, wann etwas passiert"
+      },
+      {
+       "de": "der Bluttest",
+       "im_text": "Bluttest",
+       "erkl": "man nimmt Blut und prüft es im Labor"
+      },
+      {
+       "de": "der Zusammenhang",
+       "im_text": "Zusammenhang",
+       "erkl": "eine Verbindung zwischen zwei Dingen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Woher kommen die Forscher?",
+       "optionen": [
+        "aus Norwegen",
+        "aus Schweden",
+        "aus Finnland"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Im Winter bildet der Körper mehr Vitamin D.",
+       "richtig": false,
+       "erkl": "Im Winter gibt es wenig Sonne, deshalb bildet der Körper weniger Vitamin D."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Forscher haben die Daten von älteren Menschen untersucht.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie viele Menschen?",
+         "rund 12.000"
+        ],
+        [
+         "Wann ist ein Test besser?",
+         "im Sommer"
+        ],
+        [
+         "Was zeigt die Studie?",
+         "nur einen Zusammenhang"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Was zeigt ein Test im Sommer besser?",
+       "loesung": "Ob jemand lange zu wenig Vitamin D hat."
+      }
+     ],
+     "diskussion": [
+      "Bist du im Winter oft draußen in der Sonne?",
+      "Was machst du, damit du im Winter gesund bleibst?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Jahreszeiten",
+       "anweisung": "Ergänze die Jahreszeit.",
+       "items": [
+        {
+         "text": "Ein Test im ___ zeigt besser, ob jemand zu wenig Vitamin D hat.",
+         "loesung": [
+          "Sommer"
+         ]
+        },
+        {
+         "text": "Von Januar bis März ist ___.",
+         "loesung": [
+          "Winter"
+         ]
+        },
+        {
+         "text": "Nach dem Winter kommt der ___.",
+         "loesung": [
+          "Frühling"
+         ]
+        },
+        {
+         "text": "Vor dem Winter kommt der ___.",
+         "loesung": [
+          "Herbst"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (01.12.): der Frühling, der Sommer, der Herbst, der Winter – im Sommer, im Winter."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Komparativ",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Im Sommer scheint die Sonne ___ als im Winter.",
+         "optionen": [
+          "mehr",
+          "viel"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Im Winter ist der Zusammenhang ___ als im Sommer.",
+         "optionen": [
+          "schwächer",
+          "schwach"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Tage im Winter sind ___ als im Sommer.",
+         "optionen": [
+          "kürzer",
+          "kurz"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Komparativ + als: schwach → schwächer, kurz → kürzer, viel → mehr."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "mit + Dativ",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Ich gehe mit ___ Hund in der Sonne spazieren.",
+         "optionen": [
+          "meinem",
+          "meinen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Forscher arbeiten mit ___ Daten von 12.000 Menschen.",
+         "optionen": [
+          "den",
+          "die"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich spreche mit ___ Ärztin über Vitamin D.",
+         "optionen": [
+          "der",
+          "die"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "mit + Dativ: meinem Hund, den Daten (Plural), der Ärztin."
+      }
+     ]
+    },
+    {
+     "kategorie": "Sport",
+     "titel": "10:0! Deutschlands Fußballerinnen in Rio",
+     "text": "Die deutsche Fußball-Nationalmannschaft der Frauen hat am Freitag in Rio de Janeiro gegen Peru gespielt. Es war das erste Spiel zwischen den beiden Teams. Deutschland hat 10:0 gewonnen! Schon nach der ersten Halbzeit hat es 6:0 gestanden.\n\nDie Spielerin Alara hat zum ersten Mal von Anfang an gespielt und gleich drei Tore geschossen. Kurz vorher hat das Team in Südamerika gegen Argentinien verloren. Jetzt ist die Freude groß. Für Deutschland war es das letzte Länderspiel in diesem Jahr. Der Trainer heißt Christian Wück.",
+     "vokabeln": [
+      {
+       "de": "die Nationalmannschaft",
+       "im_text": "Nationalmannschaft",
+       "erkl": "das Team mit den besten Spielerinnen oder Spielern eines Landes"
+      },
+      {
+       "de": "die Halbzeit",
+       "im_text": "Halbzeit",
+       "erkl": "eine Hälfte vom Spiel, 45 Minuten"
+      },
+      {
+       "de": "von Anfang an",
+       "im_text": "von Anfang an",
+       "erkl": "vom Start an"
+      },
+      {
+       "de": "verlieren",
+       "im_text": "verloren",
+       "erkl": "nicht gewinnen"
+      },
+      {
+       "de": "die Freude",
+       "im_text": "Freude",
+       "erkl": "das Gefühl, wenn man glücklich ist"
+      },
+      {
+       "de": "das Länderspiel",
+       "im_text": "Länderspiel",
+       "erkl": "ein Spiel zwischen zwei Ländern"
+      },
+      {
+       "de": "der Trainer",
+       "im_text": "Trainer",
+       "erkl": "die Person, die das Team trainiert und führt"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo war das Spiel?",
+       "optionen": [
+        "in Lima",
+        "in Rio de Janeiro",
+        "in Buenos Aires"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Deutschland hat schon oft gegen Peru gespielt.",
+       "richtig": false,
+       "erkl": "Es war das erste Spiel zwischen den beiden Teams."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Alara hat drei Tore geschossen.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie war das Ergebnis?",
+         "10:0"
+        ],
+        [
+         "Wie hat es zur Halbzeit gestanden?",
+         "6:0"
+        ],
+        [
+         "Gegen wen hat das Team vorher verloren?",
+         "gegen Argentinien"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Was war für Alara besonders?",
+       "loesung": "Sie hat zum ersten Mal von Anfang an gespielt und drei Tore geschossen."
+      }
+     ],
+     "diskussion": [
+      "Schaust du Frauenfußball? Warum (nicht)?",
+      "Ist ein 10:0 noch spannend? Was denkst du?",
+      "In welches Land in Südamerika möchtest du reisen?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "gefallen + Dativ",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Das Spiel hat den Fans sehr gut ___.",
+         "optionen": [
+          "gefallen",
+          "gefällt"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Rio ___ mir sehr.",
+         "optionen": [
+          "gefällt",
+          "gefallen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Hat ___ das Spiel gefallen?",
+         "optionen": [
+          "dich",
+          "dir"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "gefallen + Dativ (mir, dir, den Fans). Perfekt: hat gefallen."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "beeindruckt von + Dativ",
+       "anweisung": "Ergänze das Wort.",
+       "items": [
+        {
+         "text": "Ich bin beeindruckt ___ Alara.",
+         "loesung": [
+          "von"
+         ]
+        },
+        {
+         "text": "Die Fans waren beeindruckt von ___ Team. (das)",
+         "loesung": [
+          "dem"
+         ]
+        },
+        {
+         "text": "Der Trainer ist beeindruckt von ___ Spielerin. (die)",
+         "loesung": [
+          "der"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (01.12.): beeindruckt sein von + Dativ."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter aus dem Text",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Halbzeit",
+         "45 Minuten"
+        ],
+        [
+         "das Länderspiel",
+         "Spiel zwischen zwei Ländern"
+        ],
+        [
+         "verlieren",
+         "nicht gewinnen"
+        ],
+        [
+         "von Anfang an",
+         "vom Start an"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-04",
    "nachrichten": [
     {
@@ -4822,968 +5750,6 @@ window.NACHRICHTEN = {
         }
        ],
        "regel": "Vergleich mit „als“: Komparativ (größer als, kleiner als)."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-27",
-   "nachrichten": [
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Die EZB bekommt einen neuen Chef",
-     "text": "Die Europäische Zentralbank (EZB) bekommt einen neuen Chef. Die Regierungschefs der EU haben sich am Donnerstag auf den Spanier Pablo Hernández de Cos geeinigt. Er ist der erste Spanier an der Spitze der EZB.\n\nDie EZB passt auf den Euro auf. Sie soll dafür sorgen, dass die Preise nicht zu schnell steigen. Die jetzige Chefin Christine Lagarde hört früher auf als geplant: am 7. Februar 2027. Hernández de Cos war von 2018 bis 2024 Chef der spanischen Zentralbank. Jetzt arbeitet er in Basel in der Schweiz.",
-     "vokabeln": [
-      {
-       "de": "die Zentralbank",
-       "im_text": "Zentralbank",
-       "erkl": "die wichtigste Bank eines Landes oder einer Währung; sie macht keine Geschäfte mit normalen Kunden"
-      },
-      {
-       "de": "sich einigen",
-       "im_text": "geeinigt",
-       "erkl": "nach einem Gespräch dieselbe Meinung haben"
-      },
-      {
-       "de": "die Spitze",
-       "im_text": "Spitze",
-       "erkl": "hier: die höchste Position, der Chefposten"
-      },
-      {
-       "de": "aufpassen auf",
-       "im_text": "passt",
-       "erkl": "auf etwas achten, damit nichts Schlimmes passiert"
-      },
-      {
-       "de": "sorgen für",
-       "im_text": "sorgen",
-       "erkl": "etwas tun, damit etwas passiert"
-      },
-      {
-       "de": "steigen",
-       "im_text": "steigen",
-       "erkl": "höher werden, mehr werden"
-      },
-      {
-       "de": "aufhören",
-       "im_text": "hört",
-       "erkl": "mit etwas Schluss machen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Woher kommt der neue Chef der EZB?",
-       "optionen": [
-        "aus Frankreich",
-        "aus Spanien",
-        "aus der Schweiz"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Christine Lagarde bleibt länger als geplant.",
-       "richtig": false,
-       "erkl": "Sie hört früher auf, am 7. Februar 2027."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die EZB soll dafür sorgen, dass die Preise nicht zu schnell steigen.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann haben sich die Regierungschefs geeinigt?",
-         "am Donnerstag"
-        ],
-        [
-         "Wann hört Lagarde auf?",
-         "am 7. Februar 2027"
-        ],
-        [
-         "Wo arbeitet Hernández de Cos jetzt?",
-         "in Basel"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Was hat Hernández de Cos von 2018 bis 2024 gemacht?",
-       "loesung": "Er war Chef der spanischen Zentralbank."
-      }
-     ],
-     "diskussion": [
-      "Merkst du, dass die Preise steigen? Wo?",
-      "Würdest du gern in einer Bank arbeiten? Warum (nicht)?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "steigen",
-         "sinken"
-        ],
-        [
-         "aufhören",
-         "anfangen"
-        ],
-        [
-         "früher",
-         "später"
-        ],
-        [
-         "der Chef",
-         "der Mitarbeiter"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Genitiv",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Er war Chef ___ spanischen Zentralbank.",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Das ist das Büro ___ Chefs.",
-         "optionen": [
-          "des",
-          "dem"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der Wert ___ Euros ist stabil.",
-         "optionen": [
-          "des",
-          "der"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Spitze ___ EZB ist in Frankfurt.",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Genitiv: der → des (+ -s), die → der, das → des (+ -s)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Welcher Artikel?",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "___ Regierung",
-         "optionen": [
-          "die",
-          "der"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ Mitarbeiter",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ Mädchen",
-         "optionen": [
-          "das",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ Wahrheit",
-         "optionen": [
-          "die",
-          "das"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (26.11.): -ung, -heit → feminin; -er (Personen, Geräte) → maskulin; -chen → immer neutral: das Mädchen."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Klimawandel: Bald viel mehr Blitze?",
-     "text": "Forscher der Technischen Universität München haben untersucht, wie der Klimawandel die Blitze verändert. Das Ergebnis: Wenn die Menschen weiter sehr viel CO2 ausstoßen, kann es um das Jahr 2100 an Land 76 bis 140 Prozent mehr Blitzeinschläge geben als heute.\n\nIn Deutschland rechnen die Forscher mit 32 bis 83 Prozent mehr Blitzen. Besonders stark steigt die Zahl im kalten Norden, zum Beispiel in Alaska. Schon seit Anfang des 20. Jahrhunderts ist die Zahl der Blitze um etwa elf Prozent gestiegen.",
-     "vokabeln": [
-      {
-       "de": "untersuchen",
-       "im_text": "untersucht",
-       "erkl": "etwas genau prüfen, um es zu verstehen"
-      },
-      {
-       "de": "der Klimawandel",
-       "im_text": "Klimawandel",
-       "erkl": "das Klima auf der Erde ändert sich, es wird wärmer"
-      },
-      {
-       "de": "verändern",
-       "im_text": "verändert",
-       "erkl": "anders machen"
-      },
-      {
-       "de": "ausstoßen",
-       "im_text": "ausstoßen",
-       "erkl": "Gas oder Rauch in die Luft geben"
-      },
-      {
-       "de": "der Blitzeinschlag",
-       "im_text": "Blitzeinschläge",
-       "erkl": "ein Blitz trifft den Boden, einen Baum oder ein Haus"
-      },
-      {
-       "de": "rechnen mit",
-       "im_text": "rechnen",
-       "erkl": "glauben, dass etwas wahrscheinlich passiert"
-      },
-      {
-       "de": "das Jahrhundert",
-       "im_text": "Jahrhunderts",
-       "erkl": "eine Zeit von hundert Jahren"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo arbeiten die Forscher?",
-       "optionen": [
-        "in Alaska",
-        "in München",
-        "in Wien"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "In Deutschland gibt es laut Studie bald weniger Blitze.",
-       "richtig": false,
-       "erkl": "Die Forscher rechnen mit 32 bis 83 Prozent mehr Blitzen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im kalten Norden steigt die Zahl besonders stark.",
-       "richtig": true
-      },
-      {
-       "typ": "mc",
-       "frage": "Um wie viel Prozent ist die Zahl der Blitze seit Anfang des 20. Jahrhunderts gestiegen?",
-       "optionen": [
-        "um etwa elf Prozent",
-        "um 76 Prozent",
-        "um 140 Prozent"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "offen",
-       "frage": "Wann gibt es besonders viele Blitze?",
-       "loesung": "Wenn die Menschen weiter sehr viel CO2 ausstoßen."
-      }
-     ],
-     "diskussion": [
-      "Wie ist das Wetter im Sommer in deiner Heimat? Gibt es viele Gewitter?",
-      "Was kann man gegen den Klimawandel tun?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wetter-Wörter",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Blitz",
-         "helles Licht am Himmel"
-        ],
-        [
-         "der Donner",
-         "lautes Geräusch nach dem Blitz"
-        ],
-        [
-         "das Gewitter",
-         "Blitz, Donner und Regen"
-        ],
-        [
-         "der Sturm",
-         "sehr starker Wind"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Komparativ",
-       "anweisung": "Ergänze die Form mit -er.",
-       "items": [
-        {
-         "text": "Die Erde wird ___. (warm)",
-         "loesung": [
-          "wärmer"
-         ]
-        },
-        {
-         "text": "Im Norden ist es ___ als im Süden. (kalt)",
-         "loesung": [
-          "kälter"
-         ]
-        },
-        {
-         "text": "Die Gewitter werden ___. (stark)",
-         "loesung": [
-          "stärker"
-         ]
-        },
-        {
-         "text": "Die Zahl wird ___. (groß)",
-         "loesung": [
-          "größer"
-         ]
-        }
-       ],
-       "regel": "Komparativ: Adjektiv + -er. Kurze Adjektive mit a, o, u bekommen oft einen Umlaut: warm → wärmer, groß → größer."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "gefallen",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Gewitter ___ mir nicht.",
-         "optionen": [
-          "gefallen",
-          "gefällt"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der Sommer ___ meinem Sohn.",
-         "optionen": [
-          "gefällt",
-          "gefallen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ gefällt das Meer?",
-         "optionen": [
-          "Wem",
-          "Wer"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Das Wetter in Belgien gefällt ___ nicht immer.",
-         "optionen": [
-          "mir",
-          "ich"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "gefallen + Dativ: Das gefällt mir. Die Person steht im Dativ, die Sache ist das Subjekt."
-      }
-     ]
-    },
-    {
-     "kategorie": "Freizeit",
-     "titel": "Österreich: Die Skisaison beginnt",
-     "text": "In Österreich beginnt die Skisaison. Nach dem vielen Schnee der letzten Tage öffnen an diesem Wochenende viele Skigebiete. In Schladming fahren ab Samstag alle Lifte auf der Planai und der Hochwurzen. Auch in Hinterstoder und auf der Wurzeralm in Oberösterreich geht es am Samstag los. In Ischgl hat die Saison schon am Donnerstag begonnen.\n\nDas Wetter am Wochenende: oft sonnig, aber sehr kalt. Laut Prognosen sinken die Temperaturen in der Nacht vielerorts bis auf minus zehn Grad.",
-     "vokabeln": [
-      {
-       "de": "die Skisaison",
-       "im_text": "Skisaison",
-       "erkl": "die Zeit im Jahr, in der man Ski fahren kann"
-      },
-      {
-       "de": "das Skigebiet",
-       "im_text": "Skigebiete",
-       "erkl": "ein Ort in den Bergen mit Pisten und Liften"
-      },
-      {
-       "de": "der Lift",
-       "im_text": "Lifte",
-       "erkl": "er bringt die Leute auf den Berg"
-      },
-      {
-       "de": "losgehen",
-       "im_text": "geht",
-       "erkl": "anfangen, beginnen"
-      },
-      {
-       "de": "sonnig",
-       "im_text": "sonnig",
-       "erkl": "mit viel Sonne"
-      },
-      {
-       "de": "sinken",
-       "im_text": "sinken",
-       "erkl": "niedriger werden, weniger werden"
-      },
-      {
-       "de": "vielerorts",
-       "im_text": "vielerorts",
-       "erkl": "an vielen Orten"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo hat die Saison schon am Donnerstag begonnen?",
-       "optionen": [
-        "in Schladming",
-        "in Ischgl",
-        "in Hinterstoder"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "In Schladming fahren ab Samstag alle Lifte.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Am Wochenende wird es warm.",
-       "richtig": false,
-       "erkl": "Es wird sehr kalt, in der Nacht bis minus zehn Grad."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann öffnen viele Skigebiete?",
-         "an diesem Wochenende"
-        ],
-        [
-         "Wo liegt die Wurzeralm?",
-         "in Oberösterreich"
-        ],
-        [
-         "Wie wird das Wetter?",
-         "sonnig, aber sehr kalt"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum können die Skigebiete jetzt öffnen?",
-       "loesung": "Weil es in den letzten Tagen viel geschneit hat."
-      }
-     ],
-     "diskussion": [
-      "Fährst du Ski oder Snowboard? Wenn nein: Möchtest du es lernen?",
-      "Was machst du gern an einem kalten Wintertag?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt mit sein",
-       "anweisung": "Ergänze die Form von „sein“.",
-       "items": [
-        {
-         "text": "Wir ___ am Samstag nach Schladming gefahren.",
-         "loesung": [
-          "sind"
-         ]
-        },
-        {
-         "text": "Ich ___ mit dem Lift auf den Berg gefahren.",
-         "loesung": [
-          "bin"
-         ]
-        },
-        {
-         "text": "Die Saison ___ am Donnerstag losgegangen.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "___ du schon einmal Ski gefahren?",
-         "loesung": [
-          "Bist"
-         ]
-        }
-       ],
-       "regel": "Verben der Bewegung (fahren, gehen, losgehen) bilden das Perfekt mit „sein“."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "mit + Dativ",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Ich fahre mit ___ Lift auf den Berg.",
-         "optionen": [
-          "dem",
-          "den"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wir fahren mit ___ Familie nach Schladming.",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Mit ___ warmen Jacke ist es besser.",
-         "optionen": [
-          "einer",
-          "eine"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Er fährt mit ___ Kindern Ski.",
-         "optionen": [
-          "seinen",
-          "seine"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "mit + Dativ: dem (der/das), der (die), den + -n (Plural)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "helfen und danken",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Ich helfe ___ Sohn beim Skifahren.",
-         "optionen": [
-          "meinem",
-          "meinen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wir danken ___ Skilehrer.",
-         "optionen": [
-          "dem",
-          "den"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Kannst du ___ helfen?",
-         "optionen": [
-          "mir",
-          "mich"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich danke ___ Eltern.",
-         "optionen": [
-          "meinen",
-          "meine"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (26.11.): helfen und danken + Dativ: Ich helfe meiner Schwester. Ich danke meinen Eltern."
-      }
-     ]
-    },
-    {
-     "kategorie": "Feste",
-     "titel": "Lüttich: Das Weihnachtsdorf öffnet",
-     "text": "In Lüttich in Belgien öffnet heute, am Freitag, das „Village de Noël“, das Weihnachtsdorf. Am Abend um 19 Uhr wird es offiziell eröffnet.\n\nIm Zentrum der Stadt stehen rund 200 kleine Holzhütten. Mehr als 300 Handwerker verkaufen dort ihre Produkte, und natürlich kann man auch essen und trinken. Der Markt ist bis zum 2. Januar 2027 offen. Die Veranstalter erwarten fast 1,5 Millionen Besucher. Lüttich selbst hat nur rund 200 000 Einwohner.",
-     "vokabeln": [
-      {
-       "de": "das Weihnachtsdorf",
-       "im_text": "Weihnachtsdorf",
-       "erkl": "ein großer Weihnachtsmarkt mit vielen kleinen Häusern"
-      },
-      {
-       "de": "offiziell",
-       "im_text": "offiziell",
-       "erkl": "so, wie es die Stadt oder die Chefs offiziell sagen; mit Feier und Rede"
-      },
-      {
-       "de": "das Zentrum",
-       "im_text": "Zentrum",
-       "erkl": "die Mitte einer Stadt"
-      },
-      {
-       "de": "die Hütte",
-       "im_text": "Holzhütten",
-       "erkl": "ein kleines, einfaches Haus"
-      },
-      {
-       "de": "der Handwerker",
-       "im_text": "Handwerker",
-       "erkl": "eine Person, die Dinge mit den Händen herstellt"
-      },
-      {
-       "de": "der Veranstalter",
-       "im_text": "Veranstalter",
-       "erkl": "die Person oder Firma, die ein Fest organisiert"
-      },
-      {
-       "de": "erwarten",
-       "im_text": "erwarten",
-       "erkl": "glauben, dass etwas oder jemand kommt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann wird das Weihnachtsdorf offiziell eröffnet?",
-       "optionen": [
-        "am Freitag um 19 Uhr",
-        "am Samstag um 10 Uhr",
-        "am 2. Januar"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im Weihnachtsdorf gibt es rund 200 Holzhütten.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Veranstalter erwarten etwa 15 000 Besucher.",
-       "richtig": false,
-       "erkl": "Sie erwarten fast 1,5 Millionen Besucher."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo steht das Weihnachtsdorf?",
-         "im Zentrum der Stadt"
-        ],
-        [
-         "Wer verkauft dort Produkte?",
-         "mehr als 300 Handwerker"
-        ],
-        [
-         "Bis wann ist der Markt offen?",
-         "bis zum 2. Januar 2027"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Was kaufst oder isst du gern auf einem Weihnachtsmarkt?",
-      "Wie feiert man in deiner Heimat das Ende des Jahres?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortfamilien",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "verkaufen",
-         "der Verkäufer"
-        ],
-        [
-         "besuchen",
-         "der Besucher"
-        ],
-        [
-         "veranstalten",
-         "der Veranstalter"
-        ],
-        [
-         "eröffnen",
-         "die Eröffnung"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Komparativ",
-       "anweisung": "Ergänze die Form mit -er.",
-       "items": [
-        {
-         "text": "Im Dezember ist es ___ als im Oktober. (kalt)",
-         "loesung": [
-          "kälter"
-         ]
-        },
-        {
-         "text": "Waffeln sind ___ als Brot. (süß)",
-         "loesung": [
-          "süßer"
-         ]
-        },
-        {
-         "text": "Die Hütten sind ___ als ein Haus. (klein)",
-         "loesung": [
-          "kleiner"
-         ]
-        },
-        {
-         "text": "Lüttich ist ___ als Lommel. (groß)",
-         "loesung": [
-          "größer"
-         ]
-        }
-       ],
-       "regel": "Komparativ: Adjektiv + -er + als. Oft mit Umlaut: kalt → kälter, groß → größer."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "gegenüber",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Er sitzt ___.",
-         "optionen": [
-          "mir gegenüber",
-          "gegenüber mir"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Hütte steht ___.",
-         "optionen": [
-          "uns gegenüber",
-          "gegenüber uns"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Sie wohnt ___.",
-         "optionen": [
-          "ihm gegenüber",
-          "gegenüber ihm"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wir sitzen ___ am Tisch.",
-         "optionen": [
-          "euch gegenüber",
-          "gegenüber euch"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (26.11.): gegenüber + Dativ. Mit einem Pronomen steht „gegenüber“ immer danach: mir gegenüber."
-      }
-     ]
-    },
-    {
-     "kategorie": "Technik",
-     "titel": "KI soll für Inhalte bezahlen",
-     "text": "Künstliche Intelligenz (KI) kann heute Texte, Musik und Videos erstellen. Die deutsche Bundesregierung will, dass KI-Firmen dafür bezahlen – zumindest dann, wenn ihre Inhalte mit den Werken von Menschen konkurrieren. Das Geld sollen Künstlerinnen und Künstler bekommen.\n\nAußerdem sollen Autoren und Musiker leichter Nein sagen können, wenn eine KI mit ihren Werken lernen will. Deutschland und 14 andere EU-Länder wünschen sich schnell ein neues EU-Gesetz. Die EU-Kommission plant ein Gesetzespaket für 2027.",
-     "vokabeln": [
-      {
-       "de": "erstellen",
-       "im_text": "erstellen",
-       "erkl": "machen, produzieren"
-      },
-      {
-       "de": "die Bundesregierung",
-       "im_text": "Bundesregierung",
-       "erkl": "die Regierung von ganz Deutschland"
-      },
-      {
-       "de": "der Inhalt",
-       "im_text": "Inhalte",
-       "erkl": "das, was in einem Text, Lied oder Video ist"
-      },
-      {
-       "de": "das Werk",
-       "im_text": "Werken",
-       "erkl": "etwas, das ein Künstler geschaffen hat: ein Buch, ein Lied, ein Bild"
-      },
-      {
-       "de": "konkurrieren",
-       "im_text": "konkurrieren",
-       "erkl": "gegeneinander kämpfen, zum Beispiel um Kunden"
-      },
-      {
-       "de": "leichter",
-       "im_text": "leichter",
-       "erkl": "einfacher, mit weniger Problemen"
-      },
-      {
-       "de": "sich wünschen",
-       "im_text": "wünschen",
-       "erkl": "gern haben wollen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer soll bezahlen?",
-       "optionen": [
-        "die Künstler",
-        "die KI-Firmen",
-        "die EU-Kommission"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Geld sollen Künstlerinnen und Künstler bekommen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Nur Deutschland wünscht sich ein neues EU-Gesetz.",
-       "richtig": false,
-       "erkl": "Auch 14 andere EU-Länder wünschen es sich."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Was kann KI erstellen?",
-         "Texte, Musik und Videos"
-        ],
-        [
-         "Wann plant die EU-Kommission ein Gesetzespaket?",
-         "für 2027"
-        ],
-        [
-         "Wer soll leichter Nein sagen können?",
-         "Autoren und Musiker"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Wann sollen die KI-Firmen bezahlen?",
-       "loesung": "Wenn ihre Inhalte mit den Werken von Menschen konkurrieren."
-      }
-     ],
-     "diskussion": [
-      "Hast du schon einmal Musik oder Bilder von einer KI gesehen oder gehört? Wie findest du das?",
-      "Sollen KI-Firmen Künstler bezahlen? Warum (nicht)?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wer macht was?",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "der Autor",
-         "schreibt Bücher"
-        ],
-        [
-         "die Musikerin",
-         "macht Musik"
-        ],
-        [
-         "die Regierung",
-         "macht Politik"
-        ],
-        [
-         "die Firma",
-         "verkauft Produkte"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Nomen auf -ung",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "regieren → die ___",
-         "loesung": [
-          "Regierung"
-         ]
-        },
-        {
-         "text": "bezahlen → die ___",
-         "loesung": [
-          "Bezahlung"
-         ]
-        },
-        {
-         "text": "planen → die ___",
-         "loesung": [
-          "Planung"
-         ]
-        },
-        {
-         "text": "erstellen → die ___",
-         "loesung": [
-          "Erstellung"
-         ]
-        }
-       ],
-       "regel": "Verb ohne -en + -ung = Nomen. Nomen auf -ung sind immer feminin: die Regierung."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "durch oder um?",
-       "anweisung": "Wähle die richtige Präposition.",
-       "items": [
-        {
-         "text": "Ich laufe ___ den Wald.",
-         "optionen": [
-          "durch",
-          "um"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ 10 Uhr gehe ich schlafen.",
-         "optionen": [
-          "Um",
-          "Durch"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wir sitzen ___ den Tisch.",
-         "optionen": [
-          "um",
-          "durch"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die KI lernt ___ viele Beispiele.",
-         "optionen": [
-          "durch",
-          "um"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (26.11.): durch + Akk. (durch den Wald); um + Akk. (um den Tisch) oder um + Uhrzeit."
       }
      ]
     }
