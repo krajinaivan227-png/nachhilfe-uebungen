@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Theo: Satzstruktur (06.12.)</title>
+<style>
+  :root { --bg:#fafaf7; --card:#fff; --text:#1f2328; --muted:#6a7078; --line:#e3e1da;
+          --accent:#2f6fed; --ok:#1d8a4c; --bad:#c43b3b; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; }
+  main { max-width:680px; margin:0 auto; padding:18px 16px 60px; }
+  h1 { font-size:1.4rem; margin:6px 0 2px; }
+  .muted { color:var(--muted); font-size:.92rem; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; margin:14px 0; }
+  button { font:inherit; border:1px solid var(--line); background:#fff; border-radius:10px; padding:10px 14px; cursor:pointer; color:var(--text); }
+  button.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+  button:disabled { opacity:.5; cursor:default; }
+  .bar { height:8px; background:var(--line); border-radius:6px; overflow:hidden; margin-top:10px; }
+  .bar > div { height:100%; background:var(--accent); width:0; transition:width .3s; }
+  .tag { display:inline-block; font-size:.8rem; color:var(--muted); border:1px solid var(--line); border-radius:20px; padding:1px 10px; margin-bottom:8px; }
+  .anw { font-weight:600; margin:0; }
+  .fr { color:var(--muted); font-style:italic; font-size:.92rem; margin:2px 0 12px; }
+  .vorlage { background:#f3f1ea; border-radius:10px; padding:8px 12px; margin:0 0 12px; }
+  .satz { display:flex; flex-wrap:wrap; align-items:center; gap:6px; min-height:52px; padding:8px; border:2px dashed var(--line); border-radius:10px; margin-bottom:12px; }
+  .fest { font-weight:600; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px; min-height:44px; }
+  .chip { background:#eef3fe; border-color:#c9d8fb; }
+  .satz .chip { background:#fff; }
+  .opts { display:flex; flex-direction:column; gap:8px; margin-bottom:14px; }
+  .opts button { text-align:left; }
+  .opts button.sel { border-color:var(--accent); box-shadow:0 0 0 2px #2f6fed33; }
+  .opts button.richtig { border-color:var(--ok); background:#e8f5ee; }
+  .opts button.falsch { border-color:var(--bad); background:#fbeaea; }
+  input[type=text] { font:inherit; width:100%; padding:10px 12px; border:1px solid var(--line); border-radius:10px; margin-bottom:14px; }
+  .fb { border-radius:10px; padding:10px 12px; margin:4px 0 14px; }
+  .fb.ok { background:#e8f5ee; border:1px solid #b6dfc6; }
+  .fb.bad { background:#fbeaea; border:1px solid #efc0c0; }
+  .fb b { display:block; margin-bottom:2px; }
+  .row { display:flex; gap:10px; flex-wrap:wrap; }
+  .gross { font-size:2.4rem; font-weight:700; margin:6px 0; }
+  ul.fehler { padding-left:20px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Satzstruktur – Wortstellung</h1>
+  <div class="muted">Theo · Übung zur Stunde vom 06.12.</div>
+  <div class="bar"><div id="bar"></div></div>
+  <div id="app"></div>
+</main>
+<script>
+// Typen: "ordnen" (Satzteile in Reihenfolge), "mc" (Auswahl), "pronomen" (zwei Pronomen tippen)
+const FR = {
+  ordnen: "Mets les groupes de mots dans le bon ordre.",
+  mcOrdnung: "Quelle phrase a l'ordre normal ?",
+  pronomen: "Remplace les deux noms par des pronoms.",
+  mcPronomen: "Choisis les bons pronoms."
+};
+
+const AUFGABEN = [
+  // A: Dativ vor Akkusativ
+  { block: "Dativ vor Akkusativ", typ: "ordnen", anw: "Bring die Satzteile in die richtige Reihenfolge.", fr: FR.ordnen,
+    vor: "Ich gebe", teile: ["meinem Freund", "das Buch"], nach: ".",
+    regel: "Zwei Nomen: zuerst Dativ (wem? → meinem Freund), dann Akkusativ (was? → das Buch)." },
+  { block: "Dativ vor Akkusativ", typ: "mc", anw: "Welcher Satz hat die normale Reihenfolge?", fr: FR.mcOrdnung,
+    optionen: ["Der Koch gibt dem Gast die Suppe.", "Der Koch gibt die Suppe dem Gast.", "Der Koch dem Gast gibt die Suppe."], richtig: 0,
+    regel: "Dativ (dem Gast) vor Akkusativ (die Suppe). Das Verb steht an Position 2." },
+  { block: "Dativ vor Akkusativ", typ: "ordnen", anw: "Bring die Satzteile in die richtige Reihenfolge.", fr: FR.ordnen,
+    vor: "Der Tauchlehrer zeigt", teile: ["dem Schüler", "den Fisch"], nach: ".",
+    regel: "Wem zeigt er etwas? → dem Schüler (Dativ). Was? → den Fisch (Akkusativ). Dativ zuerst." },
+  { block: "Dativ vor Akkusativ", typ: "ordnen", anw: "Bring die Satzteile in die richtige Reihenfolge.", fr: FR.ordnen,
+    vor: "Ich erkläre", teile: ["meiner Kollegin", "die KI"], nach: ".",
+    regel: "Dativ (meiner Kollegin) vor Akkusativ (die KI)." },
+
+  // B: zwei Pronomen
+  { block: "Zwei Pronomen: Akkusativ vor Dativ", typ: "pronomen", anw: "Ersetze die Nomen durch Pronomen.", fr: FR.pronomen,
+    vorlage: "Ich gebe meiner Katze den Käse.", vor: "Ich gebe", nach: ".", loesung: "ihn ihr",
+    regel: "Zwei Pronomen: Akkusativ vor Dativ! den Käse → ihn, meiner Katze → ihr: Ich gebe ihn ihr." },
+  { block: "Zwei Pronomen: Akkusativ vor Dativ", typ: "pronomen", anw: "Ersetze die Nomen durch Pronomen.", fr: FR.pronomen,
+    vorlage: "Der Koch gibt dem Gast die Suppe.", vor: "Der Koch gibt", nach: ".", loesung: "sie ihm",
+    regel: "die Suppe → sie (Akkusativ), dem Gast → ihm (Dativ). Akkusativ zuerst: Der Koch gibt sie ihm." },
+  { block: "Zwei Pronomen: Akkusativ vor Dativ", typ: "mc", anw: "Ich schenke meinem Bruder das Buch. → Ich schenke ___.", fr: FR.mcPronomen,
+    optionen: ["es ihm", "ihm es", "es ihn"], richtig: 0,
+    regel: "das Buch → es (Akkusativ), meinem Bruder → ihm (Dativ). Akkusativ vor Dativ: es ihm." },
+  { block: "Zwei Pronomen: Akkusativ vor Dativ", typ: "pronomen", anw: "Ersetze die Nomen durch Pronomen.", fr: FR.pronomen,
+    vorlage: "Ich zeige meinen Freunden den Film.", vor: "Ich zeige", nach: ".", loesung: "ihn ihnen",
+    regel: "den Film → ihn (Akkusativ), meinen Freunden → ihnen (Dativ Plural). Ich zeige ihn ihnen." },
+
+  // C: temporal vor lokal
+  { block: "Temporal vor lokal", typ: "ordnen", anw: "Bring die Satzteile in die richtige Reihenfolge.", fr: FR.ordnen,
+    vor: "Ich tauche", teile: ["im Sommer", "im Meer"], nach: ".",
+    regel: "Zuerst wann? (im Sommer), dann wo? (im Meer)." },
+  { block: "Temporal vor lokal", typ: "mc", anw: "Welcher Satz hat die normale Reihenfolge?", fr: FR.mcOrdnung,
+    optionen: ["Ich arbeite jeden Tag im Büro.", "Ich arbeite im Büro jeden Tag.", "Jeden Tag ich arbeite im Büro."], richtig: 0,
+    regel: "Temporal (jeden Tag) vor lokal (im Büro). Und: Das Verb steht immer an Position 2." },
+  { block: "Temporal vor lokal", typ: "ordnen", anw: "Bring die Satzteile in die richtige Reihenfolge.", fr: FR.ordnen,
+    vor: "Wir essen", teile: ["am Sonntag", "in einem Restaurant"], nach: ".",
+    regel: "Wann? (am Sonntag) vor wo? (in einem Restaurant)." },
+
+  // D: temporal – Objekt – lokal
+  { block: "Temporal – Objekt – lokal", typ: "ordnen", anw: "Bring die Satzteile in die richtige Reihenfolge.", fr: FR.ordnen,
+    vor: "Ich gehe", teile: ["nächste Woche", "mit meiner Mutter", "ins Kino"], nach: ".",
+    regel: "Wann? (nächste Woche) – mit wem? (mit meiner Mutter) – wohin? (ins Kino)." },
+  { block: "Temporal – Objekt – lokal", typ: "ordnen", anw: "Bring die Satzteile in die richtige Reihenfolge.", fr: FR.ordnen,
+    vor: "Ich koche", teile: ["heute Abend", "mit meinem Bruder", "in der Küche"], nach: ".",
+    regel: "Wann? (heute Abend) – mit wem? (mit meinem Bruder) – wo? (in der Küche)." },
+  { block: "Temporal – Objekt – lokal", typ: "ordnen", anw: "Bring die Satzteile in die richtige Reihenfolge.", fr: FR.ordnen,
+    vor: "Ich höre", teile: ["im Januar", "mit meinem Abo"], nach: "auf.",
+    regel: "Wann? (im Januar) vor dem Objekt (mit meinem Abo). „auf“ von aufhören steht am Ende." },
+  { block: "Temporal – Objekt – lokal", typ: "mc", anw: "Welcher Satz hat die normale Reihenfolge?", fr: FR.mcOrdnung,
+    optionen: ["Wir sehen morgen ein Theaterstück in Wien.", "Wir sehen ein Theaterstück morgen in Wien.", "Wir sehen in Wien morgen ein Theaterstück."], richtig: 0,
+    regel: "Temporal (morgen) – Objekt (ein Theaterstück) – lokal (in Wien)." },
+  { block: "Alles zusammen", typ: "ordnen", anw: "Bring die Satzteile in die richtige Reihenfolge.", fr: FR.ordnen,
+    vor: "Ich gebe", teile: ["morgen", "meiner Mutter", "das Geschenk"], nach: ".",
+    regel: "Temporal (morgen) zuerst, dann Dativ (meiner Mutter) vor Akkusativ (das Geschenk)." }
+];
+
+const app = document.getElementById("app");
+const bar = document.getElementById("bar");
+let reihe = [], pos = 0, punkte = 0, fehler = [], runde = 1;
+
+function el(tag, attrs, kinder) {
+  const e = document.createElement(tag);
+  for (const k in (attrs || {})) {
+    if (k === "on") for (const ev in attrs.on) e.addEventListener(ev, attrs.on[ev]);
+    else if (k === "text") e.textContent = attrs.text;
+    else e.setAttribute(k, attrs[k]);
+  }
+  (kinder || []).forEach(c => e.appendChild(typeof c === "string" ? document.createTextNode(c) : c));
+  return e;
+}
+function mischen(a) {
+  const b = a.slice();
+  for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; }
+  if (b.length > 1 && b.every((x, i) => x === a[i])) return mischen(a);
+  return b;
+}
+function norm(s) { return s.toLowerCase().replace(/[.,!?;:]/g, " ").replace(/\s+/g, " ").trim(); }
+function loesungText(a) {
+  if (a.typ === "ordnen") return [a.vor, ...a.teile].join(" ") + (a.nach === "." ? "." : " " + a.nach);
+  if (a.typ === "pronomen") return a.vor + " " + a.loesung + a.nach;
+  return a.optionen[a.richtig];
+}
+
+function start(liste, r) {
+  reihe = liste; pos = 0; punkte = 0; fehler = []; runde = r;
+  zeige();
+}
+
+function zeige() {
+  bar.style.width = (pos / reihe.length * 100) + "%";
+  if (pos >= reihe.length) return ende();
+  const a = AUFGABEN[reihe[pos]];
+  app.innerHTML = "";
+  const karte = el("div", { class: "card" });
+  karte.appendChild(el("div", { class: "tag", text: (runde > 1 ? "Wiederholung · " : "") + "Aufgabe " + (pos + 1) + " von " + reihe.length + " · " + a.block }));
+  karte.appendChild(el("p", { class: "anw", text: a.anw }));
+  karte.appendChild(el("p", { class: "fr", text: a.fr }));
+  const fb = el("div");
+  const pruefen = el("button", { class: "primary", text: "Prüfen" });
+  const weiter = el("button", { class: "primary", text: pos + 1 < reihe.length ? "Weiter →" : "Ergebnis →" });
+  weiter.style.display = "none";
+  weiter.addEventListener("click", () => { pos++; zeige(); });
+
+  let auswerten;
+  if (a.typ === "ordnen") auswerten = baueOrdnen(a, karte, pruefen);
+  else if (a.typ === "mc") auswerten = baueMC(a, karte, pruefen);
+  else auswerten = bauePronomen(a, karte, pruefen);
+
+  pruefen.addEventListener("click", () => {
+    const ok = auswerten();
+    if (ok === null) return;
+    if (ok) punkte++; else fehler.push(reihe[pos]);
+    fb.className = "fb " + (ok ? "ok" : "bad");
+    fb.innerHTML = "";
+    fb.appendChild(el("b", { text: ok ? "✓ Richtig!" : "✗ Leider falsch." }));
+    if (!ok) fb.appendChild(el("div", {}, ["Richtig: ", el("strong", { text: loesungText(a) })]));
+    fb.appendChild(el("div", { text: a.regel }));
+    pruefen.style.display = "none";
+    weiter.style.display = "";
+    weiter.focus();
+  });
+
+  karte.appendChild(fb);
+  karte.appendChild(el("div", { class: "row" }, [pruefen, weiter]));
+  app.appendChild(karte);
+}
+
+function baueOrdnen(a, karte, pruefen) {
+  const satz = el("div", { class: "satz" });
+  const chips = el("div", { class: "chips" });
+  const gewaehlt = [];
+  let fertig = false;
+  const vorEl = el("span", { class: "fest", text: a.vor });
+  const nachEl = el("span", { class: "fest", text: a.nach });
+  function rendern() {
+    satz.innerHTML = ""; satz.appendChild(vorEl);
+    gewaehlt.forEach((t, i) => satz.appendChild(el("button", { class: "chip", text: t, on: { click: () => { if (fertig) return; gewaehlt.splice(i, 1); rendern(); } } })));
+    satz.appendChild(nachEl);
+    chips.innerHTML = "";
+    offen.forEach(t => { if (!gewaehlt.includes(t)) chips.appendChild(el("button", { class: "chip", text: t, on: { click: () => { if (fertig) return; gewaehlt.push(t); rendern(); } } })); });
+    pruefen.disabled = gewaehlt.length !== a.teile.length;
+  }
+  const offen = mischen(a.teile);
+  karte.appendChild(satz);
+  karte.appendChild(chips);
+  rendern();
+  return () => {
+    fertig = true;
+    satz.querySelectorAll("button").forEach(b => b.disabled = true);
+    return gewaehlt.every((t, i) => t === a.teile[i]);
+  };
+}
+
+function baueMC(a, karte, pruefen) {
+  const reihenfolge = mischen(a.optionen.map((_, i) => i));
+  let wahl = null;
+  const box = el("div", { class: "opts" });
+  const knoepfe = reihenfolge.map(i => {
+    const b = el("button", { text: a.optionen[i], on: { click: () => { wahl = i; knoepfe.forEach(k => k.classList.remove("sel")); b.classList.add("sel"); pruefen.disabled = false; } } });
+    b.dataset.i = i; box.appendChild(b); return b;
+  });
+  pruefen.disabled = true;
+  karte.appendChild(box);
+  return () => {
+    knoepfe.forEach(k => { k.disabled = true; const i = +k.dataset.i; if (i === a.richtig) k.classList.add("richtig"); else if (i === wahl) k.classList.add("falsch"); });
+    return wahl === a.richtig;
+  };
+}
+
+function bauePronomen(a, karte, pruefen) {
+  karte.appendChild(el("div", { class: "vorlage", text: a.vorlage }));
+  karte.appendChild(el("div", { class: "fest", text: a.vor + " ___ ___" + a.nach }));
+  const inp = el("input", { type: "text", placeholder: "zwei Pronomen, z. B. … …", autocomplete: "off", autocapitalize: "off", spellcheck: "false" });
+  inp.style.marginTop = "8px";
+  inp.addEventListener("input", () => { pruefen.disabled = norm(inp.value) === ""; });
+  inp.addEventListener("keydown", e => { if (e.key === "Enter" && !pruefen.disabled && pruefen.style.display !== "none") pruefen.click(); });
+  pruefen.disabled = true;
+  karte.appendChild(inp);
+  setTimeout(() => inp.focus(), 0);
+  return () => {
+    inp.disabled = true;
+    let x = norm(inp.value);
+    const v = norm(a.vor);
+    if (x.startsWith(v + " ")) x = x.slice(v.length + 1);
+    return x === norm(a.loesung);
+  };
+}
+
+function ende() {
+  bar.style.width = "100%";
+  app.innerHTML = "";
+  const karte = el("div", { class: "card" });
+  karte.appendChild(el("div", { class: "tag", text: runde > 1 ? "Wiederholung fertig" : "Fertig!" }));
+  karte.appendChild(el("div", { class: "gross", text: punkte + " / " + reihe.length }));
+  const anteil = punkte / reihe.length;
+  karte.appendChild(el("p", { text: anteil === 1 ? "Super, alles richtig! 🎉" : anteil >= 0.75 ? "Sehr gut! Nur noch ein paar Fehler." : "Gut gemacht! Wiederhole die Fehler noch einmal." }));
+  if (fehler.length) {
+    karte.appendChild(el("p", { class: "muted", text: "Diese Sätze waren falsch:" }));
+    karte.appendChild(el("ul", { class: "fehler" }, fehler.map(i => el("li", { text: loesungText(AUFGABEN[i]) }))));
+  }
+  const row = el("div", { class: "row" });
+  if (fehler.length) row.appendChild(el("button", { class: "primary", text: "Fehler wiederholen", on: { click: () => start(fehler.slice(), runde + 1) } }));
+  row.appendChild(el("button", { text: "Alles neu starten", on: { click: () => start(AUFGABEN.map((_, i) => i), 1) } }));
+  karte.appendChild(row);
+  app.appendChild(karte);
+}
+
+start(AUFGABEN.map((_, i) => i), 1);
+</script>
+</body>
+</html>
