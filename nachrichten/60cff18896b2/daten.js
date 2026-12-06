@@ -4,6 +4,891 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-06",
+   "nachrichten": [
+    {
+     "kategorie": "Wirtschaft",
+     "titel": "Mercedes-Benz: Kompromiss sichert die Werke",
+     "text": "Nach monatelangem Streit um die Arbeitskosten haben Mercedes-Benz, der Gesamtbetriebsrat und die IG Metall eine Einigung erzielt. Zuletzt standen sogar Werksschließungen in Deutschland im Raum. Nun heißt es: Alle deutschen Produktionsstandorte bleiben erhalten. Für den Betriebsratsvorsitzenden Ergun Lümali war genau das das wichtigste Ziel.\n\nDer Preis dafür: Die Beschäftigten arbeiten pro Woche zweieinhalb Stunden mehr, ohne dafür bezahlt zu werden. Im Gegenzug hat sich das Unternehmen verbindlich verpflichtet, in die Zukunft der Standorte zu investieren – insgesamt mehr als sieben Milliarden Euro in die deutschen Montage- und Komponentenwerke. Ganz fertig ist der Kompromiss allerdings noch nicht: Die zuständigen Gremien beider Seiten müssen noch zustimmen.",
+     "vokabeln": [
+      {
+       "de": "eine Einigung erzielen",
+       "im_text": "eine Einigung erzielt",
+       "erkl": "zu einem gemeinsamen Ergebnis kommen"
+      },
+      {
+       "de": "im Raum stehen",
+       "im_text": "im Raum",
+       "erkl": "als Möglichkeit diskutiert werden"
+      },
+      {
+       "de": "der Standort",
+       "im_text": "Standorte",
+       "erkl": "der Ort, an dem eine Firma arbeitet oder produziert"
+      },
+      {
+       "de": "der/die Vorsitzende",
+       "im_text": "Betriebsratsvorsitzenden",
+       "erkl": "die Person, die eine Gruppe leitet"
+      },
+      {
+       "de": "im Gegenzug",
+       "im_text": "Im Gegenzug",
+       "erkl": "als Gegenleistung, dafür"
+      },
+      {
+       "de": "sich verpflichten",
+       "im_text": "verpflichtet",
+       "erkl": "fest versprechen, etwas zu tun"
+      },
+      {
+       "de": "das Gremium",
+       "im_text": "Gremien",
+       "erkl": "eine Gruppe von Personen, die Entscheidungen trifft"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was war für den Betriebsrat das wichtigste Ziel?",
+       "optionen": [
+        "mehr Lohn",
+        "keine Werksschließungen in Deutschland",
+        "kürzere Arbeitszeiten"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Beschäftigten bekommen für die zusätzlichen Stunden mehr Geld.",
+       "richtig": false,
+       "erkl": "Sie arbeiten zweieinhalb Stunden mehr, ohne dafür bezahlt zu werden."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Kompromiss gilt schon endgültig.",
+       "richtig": false,
+       "erkl": "Die Gremien beider Seiten müssen noch zustimmen."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was verspricht Mercedes im Gegenzug?",
+       "loesung": "Mercedes verpflichtet sich, mehr als sieben Milliarden Euro in die deutschen Werke zu investieren."
+      }
+     ],
+     "diskussion": [
+      "Ist unbezahlte Mehrarbeit ein fairer Preis für sichere Arbeitsplätze?",
+      "Welche Rolle spielen Gewerkschaften in deinem Land?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -ung",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "sich einigen → die ___",
+         "loesung": [
+          "Einigung"
+         ]
+        },
+        {
+         "text": "schließen → die ___",
+         "loesung": [
+          "Schließung"
+         ]
+        },
+        {
+         "text": "bezahlen → die ___",
+         "loesung": [
+          "Bezahlung"
+         ]
+        },
+        {
+         "text": "sich verpflichten → die ___",
+         "loesung": [
+          "Verpflichtung"
+         ]
+        },
+        {
+         "text": "zustimmen → die ___",
+         "loesung": [
+          "Zustimmung"
+         ]
+        }
+       ],
+       "regel": "Verb → Nomen mit -ung (immer feminin)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Partizip II",
+       "anweisung": "Schreib das Partizip II.",
+       "items": [
+        {
+         "text": "Die Gewerkschaft hat lange ___. (verhandeln)",
+         "loesung": [
+          "verhandelt"
+         ]
+        },
+        {
+         "text": "Das Unternehmen hat Investitionen ___. (ankündigen)",
+         "loesung": [
+          "angekündigt"
+         ]
+        },
+        {
+         "text": "Die Gremien haben noch nicht ___. (zustimmen)",
+         "loesung": [
+          "zugestimmt"
+         ]
+        },
+        {
+         "text": "Die Beschäftigten haben sich Sorgen ___. (machen)",
+         "loesung": [
+          "gemacht"
+         ]
+        }
+       ],
+       "regel": "Partizip II: ge…t (gemacht); trennbare Verben: an-ge-kündigt, zu-ge-stimmt; Verben mit ver-, be-, er- ohne ge-: verhandelt. Wiederholung (04.12.): ankündigen → angekündigt."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "wenn-Sätze",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Wenn die Gremien zustimmen, …",
+         "optionen": [
+          "bleiben alle Werke offen.",
+          "alle Werke bleiben offen."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Werke schließen vielleicht, wenn …",
+         "optionen": [
+          "gibt es keine Einigung.",
+          "es keine Einigung gibt."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Wenn die Kosten weiter steigen, …",
+         "optionen": [
+          "die Firma muss sparen.",
+          "muss die Firma sparen."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Im wenn-Satz steht das Verb am Ende. Steht der wenn-Satz vorne, beginnt der Hauptsatz mit dem Verb."
+      }
+     ]
+    },
+    {
+     "kategorie": "Musik",
+     "titel": "Ralph Siegel ist tot – der Mann hinter „Ein bisschen Frieden“",
+     "text": "Der Komponist und Musikproduzent Ralph Siegel ist am Freitag im Alter von 81 Jahren in einem Münchner Krankenhaus gestorben. Seine Familie hat die Nachricht bestätigt; er sei friedlich eingeschlafen. Siegel war seit dem Sommer schwer krank: Nach einer Lungenentzündung lag er im Koma, kam danach zwar wieder zu sich, musste aber nach einem Sturz erneut ins Krankenhaus.\n\nSiegel hat Hunderte Schlager komponiert und produziert. Sein größter Erfolg gelang ihm 1982: Mit seinem Lied „Ein bisschen Frieden“ gewann die damals 17-jährige Nicole den Eurovision Song Contest – zum ersten Mal für Deutschland. Danach war er noch sehr oft mit eigenen Liedern beim Wettbewerb dabei.",
+     "vokabeln": [
+      {
+       "de": "der Komponist",
+       "im_text": "Komponist",
+       "erkl": "eine Person, die Musik schreibt"
+      },
+      {
+       "de": "bestätigen",
+       "im_text": "bestätigt",
+       "erkl": "sagen, dass etwas wirklich stimmt"
+      },
+      {
+       "de": "friedlich",
+       "im_text": "friedlich",
+       "erkl": "ruhig, ohne Kampf und ohne Schmerzen"
+      },
+      {
+       "de": "die Lungenentzündung",
+       "im_text": "Lungenentzündung",
+       "erkl": "eine Krankheit, bei der die Lunge entzündet ist"
+      },
+      {
+       "de": "zu sich kommen",
+       "im_text": "wieder zu sich",
+       "erkl": "wieder wach werden, das Bewusstsein zurückbekommen"
+      },
+      {
+       "de": "der Sturz",
+       "im_text": "Sturz",
+       "erkl": "das Hinfallen"
+      },
+      {
+       "de": "gelingen",
+       "im_text": "gelang",
+       "erkl": "etwas mit Erfolg schaffen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Welche Krankheit hatte Siegel im Sommer?",
+       "optionen": [
+        "eine Lungenentzündung",
+        "einen Beinbruch",
+        "eine Grippe"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Nicole war 1982 schon über 30 Jahre alt.",
+       "richtig": false,
+       "erkl": "Sie war damals 17."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Mit „Ein bisschen Frieden“ hat Deutschland zum ersten Mal den ESC gewonnen.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum musste Siegel erneut ins Krankenhaus?",
+       "loesung": "Nach einem Sturz."
+      }
+     ],
+     "diskussion": [
+      "Welche Musik verbindest du mit deiner Kindheit?",
+      "Ist der Eurovision Song Contest heute noch wichtig? Warum (nicht)?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Nomen und Verb",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Sturz",
+         "stürzen"
+        ],
+        [
+         "die Bestätigung",
+         "bestätigen"
+        ],
+        [
+         "der Gewinn",
+         "gewinnen"
+        ],
+        [
+         "die Teilnahme",
+         "teilnehmen"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "sich vorstellen (Wiederholung)",
+       "anweisung": "Ergänze das Reflexivpronomen.",
+       "items": [
+        {
+         "text": "Ich kann ___ den ESC ohne Siegel kaum vorstellen.",
+         "loesung": [
+          "mir"
+         ]
+        },
+        {
+         "text": "Kannst du ___ vorstellen, mit 17 den ESC zu gewinnen?",
+         "loesung": [
+          "dir"
+         ]
+        },
+        {
+         "text": "Nicole hat ___ 1982 dem Publikum vorgestellt.",
+         "loesung": [
+          "sich"
+         ]
+        },
+        {
+         "text": "Wir freuen ___ auf die alten Lieder.",
+         "loesung": [
+          "uns"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (04.12.): sich etwas vorstellen (= s'imaginer) mit Dativ: ich stelle mir vor. sich vorstellen (= se présenter) mit Akkusativ: ich stelle mich vor."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "bestätigen – die Bestätigung (Wiederholung)",
+       "anweisung": "Ergänze.",
+       "items": [
+        {
+         "text": "Die Familie hat den Tod ___.",
+         "loesung": [
+          "bestätigt"
+         ]
+        },
+        {
+         "text": "Wir warten noch auf eine offizielle ___.",
+         "loesung": [
+          "Bestätigung"
+         ]
+        },
+        {
+         "text": "Die Gremien müssen den Kompromiss noch ___.",
+         "loesung": [
+          "bestätigen"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (04.12.): bestätigen → bestätigt → die Bestätigung."
+      }
+     ]
+    },
+    {
+     "kategorie": "Kunst",
+     "titel": "Monet: Paris feiert den 100. Todestag",
+     "text": "Am 5. Dezember 1926 starb Claude Monet mit 86 Jahren in seinem Haus in Giverny. Genau 100 Jahre später erinnert Paris gleich mit Ausstellungen in drei Museen an einen der wichtigsten Vertreter des Impressionismus. Das Musée de l'Orangerie zeigt bis zum 25. Januar rund 40 Gemälde, die meisten als Leihgaben aus dem Musée d'Orsay und dem Musée Marmottan Monet, das die größte Monet-Sammlung der Stadt besitzt.\n\nDie acht monumentalen Seerosen-Bilder gehören dagegen fest zur Sammlung der Orangerie. Wer die Motive im Original erleben will, kann nach Giverny fahren: Der Garten mit dem berühmten Seerosenteich liegt rund 75 Kilometer von Paris entfernt. In Österreich gibt es kein eigenes Jubiläumsprogramm, doch Albertina und Belvedere zeigen Monet-Werke in ihren Dauerausstellungen.",
+     "vokabeln": [
+      {
+       "de": "erinnern an",
+       "im_text": "erinnert",
+       "erkl": "dafür sorgen, dass man an etwas denkt und es nicht vergisst"
+      },
+      {
+       "de": "der Vertreter",
+       "im_text": "Vertreter",
+       "erkl": "eine typische, wichtige Person einer Gruppe oder Richtung"
+      },
+      {
+       "de": "das Gemälde",
+       "im_text": "Gemälde",
+       "erkl": "ein Bild, das mit Farbe gemalt ist"
+      },
+      {
+       "de": "die Leihgabe",
+       "im_text": "Leihgaben",
+       "erkl": "etwas, das man für eine bestimmte Zeit von jemand anderem bekommt"
+      },
+      {
+       "de": "die Sammlung",
+       "im_text": "Sammlung",
+       "erkl": "viele Dinge der gleichen Art, die jemand besitzt"
+      },
+      {
+       "de": "monumental",
+       "im_text": "monumentalen",
+       "erkl": "sehr groß und beeindruckend"
+      },
+      {
+       "de": "die Dauerausstellung",
+       "im_text": "Dauerausstellungen",
+       "erkl": "eine Ausstellung, die man immer sehen kann"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Woher kommen die meisten Bilder der Ausstellung in der Orangerie?",
+       "optionen": [
+        "aus Giverny",
+        "aus dem Musée d'Orsay und dem Musée Marmottan Monet",
+        "aus der Albertina"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Seerosen-Bilder sind nur für die Ausstellung ausgeliehen.",
+       "richtig": false,
+       "erkl": "Sie gehören fest zur Sammlung der Orangerie."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Monet starb in Giverny.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie alt war Monet, als er starb?",
+         "86 Jahre"
+        ],
+        [
+         "Bis wann läuft die Ausstellung?",
+         "bis zum 25. Januar"
+        ],
+        [
+         "Wie weit ist Giverny von Paris entfernt?",
+         "rund 75 Kilometer"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Wo kann man in Österreich Werke von Monet sehen?",
+       "loesung": "In der Albertina und im Belvedere in Wien, in den Dauerausstellungen."
+      }
+     ],
+     "diskussion": [
+      "Welches Kunstwerk hat dich zuletzt beeindruckt?",
+      "Sollten Museen ihre Werke öfter an andere Museen verleihen?",
+      "Warum faszinieren uns Bilder von Natur und Licht bis heute?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -ung",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "ausstellen → die ___",
+         "loesung": [
+          "Ausstellung"
+         ]
+        },
+        {
+         "text": "sammeln → die ___",
+         "loesung": [
+          "Sammlung"
+         ]
+        },
+        {
+         "text": "erinnern → die ___",
+         "loesung": [
+          "Erinnerung"
+         ]
+        },
+        {
+         "text": "darstellen → die ___",
+         "loesung": [
+          "Darstellung"
+         ]
+        }
+       ],
+       "regel": "Verb → Nomen mit -ung (immer feminin). Achtung: sammeln → Sammlung (ohne e)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Futur mit werden",
+       "anweisung": "Ergänze werden in der richtigen Form.",
+       "items": [
+        {
+         "text": "Viele Touristen ___ die Ausstellung besuchen.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "Ich ___ im Januar nach Giverny fahren.",
+         "loesung": [
+          "werde"
+         ]
+        },
+        {
+         "text": "___ du dir die Seerosen ansehen?",
+         "loesung": [
+          "Wirst"
+         ]
+        },
+        {
+         "text": "Die Ausstellung ___ bis zum 25. Januar laufen.",
+         "loesung": [
+          "wird"
+         ]
+        }
+       ],
+       "regel": "Futur I: werden + Infinitiv am Satzende."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "wenn-Sätze",
+       "anweisung": "Ergänze das Verb.",
+       "items": [
+        {
+         "text": "Wenn du nach Paris ___, musst du die Orangerie besuchen. (fahren)",
+         "loesung": [
+          "fährst"
+         ]
+        },
+        {
+         "text": "Wenn das Wetter schön ___, fahre ich nach Giverny. (sein)",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Wenn man früh ___, gibt es weniger Besucher. (kommen)",
+         "loesung": [
+          "kommt"
+         ]
+        }
+       ],
+       "regel": "Im wenn-Satz steht das Verb am Ende; danach beginnt der Hauptsatz mit dem Verb."
+      }
+     ]
+    },
+    {
+     "kategorie": "Politik",
+     "titel": "Belgien: Letzter Versuch für den Haushalt",
+     "text": "In Belgien droht der Regierung von Premierminister Bart De Wever das Aus. Seine Koalition aus fünf Parteien streitet seit Monaten über den Haushalt für das kommende Jahr. Anfang November hatte De Wever deshalb bereits seinen Rücktritt angeboten. Nun hat er die Partner für Montag erneut zu Verhandlungen eingeladen, wie sein Sprecher am Samstag ankündigte.\n\nEs geht um viel Geld: Laut De Wever muss der Staat rund zehn Milliarden Euro sparen. Die flämischen Sozialisten von Vooruit fordern dagegen einen Beitrag von sehr reichen Menschen, um Kürzungen bei Gesundheit und Sozialleistungen abzumildern. Die EU-Kommission rechnet für dieses Jahr mit einem Defizit von 5,2 Prozent. Findet die Koalition bis zum Jahresende keine Lösung, könnte die Regierung zerbrechen.",
+     "vokabeln": [
+      {
+       "de": "das Aus",
+       "im_text": "Aus",
+       "erkl": "das Ende"
+      },
+      {
+       "de": "die Koalition",
+       "im_text": "Koalition",
+       "erkl": "mehrere Parteien, die zusammen regieren"
+      },
+      {
+       "de": "den Rücktritt anbieten",
+       "im_text": "Rücktritt angeboten",
+       "erkl": "sagen, dass man sein Amt abgeben will"
+      },
+      {
+       "de": "ankündigen",
+       "im_text": "ankündigte",
+       "erkl": "öffentlich sagen, dass etwas passieren wird"
+      },
+      {
+       "de": "fordern",
+       "im_text": "fordern",
+       "erkl": "deutlich verlangen"
+      },
+      {
+       "de": "abmildern",
+       "im_text": "abzumildern",
+       "erkl": "weniger stark oder schlimm machen"
+      },
+      {
+       "de": "das Defizit",
+       "im_text": "Defizit",
+       "erkl": "der Staat gibt mehr Geld aus, als er einnimmt"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Worüber streitet die Koalition?",
+       "optionen": [
+        "über den Haushalt für das kommende Jahr",
+        "über eine Wahlreform",
+        "über die Sprachen in Brüssel"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "De Wever hat schon Anfang November seinen Rücktritt angeboten.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Vooruit will vor allem bei der Gesundheit mehr sparen.",
+       "richtig": false,
+       "erkl": "Vooruit will Kürzungen bei Gesundheit und Sozialleistungen abmildern und fordert einen Beitrag der sehr Reichen."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie viel muss der Staat laut De Wever sparen?",
+         "rund zehn Milliarden Euro"
+        ],
+        [
+         "Mit welchem Defizit rechnet die EU-Kommission?",
+         "5,2 Prozent"
+        ],
+        [
+         "Wann verhandeln die Partner wieder?",
+         "am Montag"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was hältst du von einem Beitrag der sehr Reichen in Krisenzeiten?",
+      "Kennst du ähnliche Haushaltsstreits aus Frankreich? Was ist dort anders?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "ankündigen, der/die Vorsitzende (Wiederholung)",
+       "anweisung": "Ergänze.",
+       "items": [
+        {
+         "text": "Der Sprecher hat ein neues Treffen ___.",
+         "loesung": [
+          "angekündigt"
+         ]
+        },
+        {
+         "text": "Die ___ des Treffens kam am Samstag.",
+         "loesung": [
+          "Ankündigung"
+         ]
+        },
+        {
+         "text": "Der ___ von Vooruit stellt Forderungen.",
+         "loesung": [
+          "Vorsitzende"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (04.12.): ankündigen → angekündigt → die Ankündigung; der/die Vorsitzende (Chef einer Partei oder Gruppe)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Futur mit werden",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Am Montag ___ sich die Parteien wieder treffen.",
+         "optionen": [
+          "wird",
+          "werden"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "De Wever ___ alles für eine Einigung tun.",
+         "optionen": [
+          "wird",
+          "werdet"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "___ die Regierung zerbrechen?",
+         "optionen": [
+          "Werden",
+          "Wird"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Futur I: werden + Infinitiv. die Parteien → werden, er/sie/es → wird."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Partizip II",
+       "anweisung": "Schreib das Partizip II.",
+       "items": [
+        {
+         "text": "Die Parteien haben lange ___. (streiten)",
+         "loesung": [
+          "gestritten"
+         ]
+        },
+        {
+         "text": "De Wever hat seinen Rücktritt ___. (anbieten)",
+         "loesung": [
+          "angeboten"
+         ]
+        },
+        {
+         "text": "Vooruit hat einen Beitrag der Reichen ___. (fordern)",
+         "loesung": [
+          "gefordert"
+         ]
+        },
+        {
+         "text": "Die EU-Kommission hat das Defizit ___. (berechnen)",
+         "loesung": [
+          "berechnet"
+         ]
+        }
+       ],
+       "regel": "Partizip II: starke Verben auf -en (gestritten, angeboten), schwache auf -t (gefordert); Verben mit be- ohne ge- (berechnet)."
+      }
+     ]
+    },
+    {
+     "kategorie": "Gesundheit",
+     "titel": "Mittelmeer-Küche und Demenz: Was neue Auswertungen zeigen",
+     "text": "Kann die richtige Ernährung das Gehirn schützen? Darauf deuten neue Auswertungen hin, über die derzeit berichtet wird. Untersucht wurde die sogenannte mediterrane, also entzündungshemmende Ernährung: viel Gemüse, Obst, Hülsenfrüchte, Vollkorn, Fisch, Nüsse und Olivenöl, dafür wenig rotes Fleisch und Zucker.\n\nDas Ergebnis: Menschen, die sich so ernährten, hatten ein um etwa 29 Prozent geringeres Risiko, an Demenz zu erkranken. Der Zusammenhang zeigte sich besonders bei Personen mit erhöhten Werten eines Alzheimer-Biomarkers.\n\nAllerdings handelt es sich um Beobachtungsdaten. Sie beweisen nicht, dass das Essen selbst die Ursache ist. Wer sich mediterran ernährt, lebt vielleicht auch sonst gesünder. Fachleute sprechen deshalb von einem Zusammenhang, nicht von einem Beweis.",
+     "vokabeln": [
+      {
+       "de": "das Gehirn",
+       "im_text": "Gehirn",
+       "erkl": "das Organ im Kopf, mit dem wir denken"
+      },
+      {
+       "de": "entzündungshemmend",
+       "im_text": "entzündungshemmende",
+       "erkl": "so, dass Entzündungen im Körper schwächer werden"
+      },
+      {
+       "de": "die Hülsenfrüchte",
+       "im_text": "Hülsenfrüchte",
+       "erkl": "Bohnen, Linsen, Erbsen"
+      },
+      {
+       "de": "erkranken",
+       "im_text": "erkranken",
+       "erkl": "krank werden"
+      },
+      {
+       "de": "der Zusammenhang",
+       "im_text": "Zusammenhang",
+       "erkl": "eine Verbindung zwischen zwei Dingen"
+      },
+      {
+       "de": "die Ursache",
+       "im_text": "Ursache",
+       "erkl": "der Grund, warum etwas passiert"
+      },
+      {
+       "de": "beweisen",
+       "im_text": "beweisen",
+       "erkl": "zeigen, dass etwas sicher wahr ist"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Um wie viel Prozent war das Demenzrisiko geringer?",
+       "optionen": [
+        "um etwa 9 Prozent",
+        "um etwa 29 Prozent",
+        "um etwa 50 Prozent"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Zur mediterranen Ernährung gehört viel rotes Fleisch.",
+       "richtig": false,
+       "erkl": "Dazu gehört wenig rotes Fleisch, aber viel Gemüse, Fisch und Olivenöl."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Daten beweisen, dass das Essen die Ursache ist.",
+       "richtig": false,
+       "erkl": "Es sind Beobachtungsdaten; sie zeigen nur einen Zusammenhang."
+      },
+      {
+       "typ": "offen",
+       "frage": "Bei welchen Personen war der Zusammenhang besonders deutlich?",
+       "loesung": "Bei Personen mit erhöhten Werten eines Alzheimer-Biomarkers."
+      }
+     ],
+     "diskussion": [
+      "Wie gesund isst du im Alltag – und was würdest du gern ändern?",
+      "Warum kann man mit Beobachtungsdaten keine Ursache beweisen?",
+      "Welche Gerichte aus deinem Land passen zur Mittelmeer-Küche?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Nomen mit -heit, -keit, -ung",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "gesund → die ___",
+         "loesung": [
+          "Gesundheit"
+         ]
+        },
+        {
+         "text": "krank → die ___",
+         "loesung": [
+          "Krankheit"
+         ]
+        },
+        {
+         "text": "erkranken → die ___",
+         "loesung": [
+          "Erkrankung"
+         ]
+        },
+        {
+         "text": "möglich → die ___",
+         "loesung": [
+          "Möglichkeit"
+         ]
+        },
+        {
+         "text": "ernähren → die ___",
+         "loesung": [
+          "Ernährung"
+         ]
+        }
+       ],
+       "regel": "Adjektiv + -heit/-keit, Verb + -ung → feminine Nomen."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Reflexive Verben",
+       "anweisung": "Ergänze das Reflexivpronomen.",
+       "items": [
+        {
+         "text": "Ich ernähre ___ seit Jahren mediterran.",
+         "loesung": [
+          "mich"
+         ]
+        },
+        {
+         "text": "Ernährst du ___ gesund?",
+         "loesung": [
+          "dich"
+         ]
+        },
+        {
+         "text": "Wir sollten ___ mehr bewegen.",
+         "loesung": [
+          "uns"
+         ]
+        },
+        {
+         "text": "Sie hat ___ über die Studie informiert.",
+         "loesung": [
+          "sich"
+         ]
+        }
+       ],
+       "regel": "Reflexive Verben: sich ernähren, sich bewegen, sich informieren – ich … mich, du … dich, wir … uns, er/sie … sich."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "wenn-Sätze",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Wenn man viel Gemüse isst, …",
+         "optionen": [
+          "lebt man oft gesünder.",
+          "man lebt oft gesünder."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Das Risiko sinkt vielleicht, wenn man …",
+         "optionen": [
+          "isst weniger Zucker.",
+          "weniger Zucker isst."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Wenn die Daten stimmen, …",
+         "optionen": [
+          "das ist eine gute Nachricht.",
+          "ist das eine gute Nachricht."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Im wenn-Satz steht das Verb am Ende. Steht der wenn-Satz vorne, beginnt der Hauptsatz mit dem Verb."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-04",
    "nachrichten": [
     {
@@ -3845,944 +4730,6 @@ window.NACHRICHTEN = {
      "diskussion": [
       "Könntest du dir vorstellen, in einer Stadt mit Erdbeben zu wohnen?",
       "Wie sollte sich eine große Stadt auf Naturkatastrophen vorbereiten?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-27",
-   "nachrichten": [
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Ein Spanier wird Chef der EZB",
-     "text": "Die Europäische Zentralbank (EZB) in Frankfurt bekommt einen neuen Präsidenten. Beim EU-Gipfel in Brüssel haben sich die Staats- und Regierungschefs am Donnerstag auf den Spanier Pablo Hernández de Cos geeinigt. Das hat unter anderem Frankreichs Präsident Emmanuel Macron bestätigt. Hernández de Cos ist der erste Spanier an der Spitze der EZB. Er hat sich gegen den Niederländer Klaas Knot durchgesetzt.\n\nDie EZB entscheidet über die Zinsen im Euroraum und soll die Preise stabil halten. Die jetzige Präsidentin Christine Lagarde gibt ihr Amt früher ab als geplant, nämlich am 7. Februar 2027. Ihr Nachfolger kennt die Arbeit gut: Von 2018 bis 2024 war er Chef der spanischen Zentralbank. Zurzeit leitet er die Bank für Internationalen Zahlungsausgleich in Basel.",
-     "vokabeln": [
-      {
-       "de": "der Gipfel",
-       "im_text": "EU-Gipfel",
-       "erkl": "ein Treffen der wichtigsten Politiker"
-      },
-      {
-       "de": "sich einigen auf",
-       "im_text": "geeinigt",
-       "erkl": "nach einer Diskussion gemeinsam dieselbe Lösung wählen"
-      },
-      {
-       "de": "bestätigen",
-       "im_text": "bestätigt",
-       "erkl": "sagen, dass etwas wirklich stimmt"
-      },
-      {
-       "de": "sich durchsetzen",
-       "im_text": "durchgesetzt",
-       "erkl": "am Ende gewinnen, obwohl es andere Kandidaten oder Meinungen gab"
-      },
-      {
-       "de": "der Zins",
-       "im_text": "Zinsen",
-       "erkl": "das Geld, das man für einen Kredit zusätzlich bezahlt oder für Erspartes bekommt"
-      },
-      {
-       "de": "das Amt",
-       "im_text": "Amt",
-       "erkl": "eine offizielle Position mit Aufgaben und Verantwortung"
-      },
-      {
-       "de": "der Nachfolger",
-       "im_text": "Nachfolger",
-       "erkl": "die Person, die eine Arbeit oder Position nach jemand anderem übernimmt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer hat die Einigung unter anderem bestätigt?",
-       "optionen": [
-        "Christine Lagarde",
-        "Emmanuel Macron",
-        "Klaas Knot"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Hernández de Cos ist schon der dritte Spanier an der Spitze der EZB.",
-       "richtig": false,
-       "erkl": "Er ist der erste Spanier."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Lagarde gibt ihr Amt früher ab als geplant.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo hat die EZB ihren Sitz?",
-         "in Frankfurt"
-        ],
-        [
-         "Wann gibt Lagarde ihr Amt ab?",
-         "am 7. Februar 2027"
-        ],
-        [
-         "Welche Bank leitet Hernández de Cos zurzeit?",
-         "die Bank für Internationalen Zahlungsausgleich"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Was sind die Aufgaben der EZB?",
-       "loesung": "Sie entscheidet über die Zinsen im Euroraum und soll die Preise stabil halten."
-      }
-     ],
-     "diskussion": [
-      "Ist es wichtig, aus welchem Land der EZB-Chef kommt? Warum (nicht)?",
-      "Wie merkst du im Alltag, ob die Zinsen hoch oder niedrig sind?",
-      "Würdest du gern ein so wichtiges Amt haben?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "früher",
-         "später"
-        ],
-        [
-         "stabil",
-         "unsicher"
-        ],
-        [
-         "abgeben",
-         "übernehmen"
-        ],
-        [
-         "der Nachfolger",
-         "der Vorgänger"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Futur mit werden",
-       "anweisung": "Ergänze die Form von „werden“.",
-       "items": [
-        {
-         "text": "Hernández de Cos ___ bald Präsident der EZB.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Die Zinsen ___ vielleicht sinken.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "Ich ___ die Nachrichten verfolgen.",
-         "loesung": [
-          "werde"
-         ]
-        },
-        {
-         "text": "Wir ___ sehen, was passiert.",
-         "loesung": [
-          "werden"
-         ]
-        }
-       ],
-       "regel": "Futur I: werden + Infinitiv am Ende (Die Zinsen werden sinken). ich werde, du wirst, er wird, wir werden."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Reflexive Verben",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Die Regierungschefs haben ___ geeinigt.",
-         "optionen": [
-          "sich",
-          "ihnen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Er hat ___ gegen Knot durchgesetzt.",
-         "optionen": [
-          "sich",
-          "ihn"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Kannst du ___ einen Spanier an der Spitze vorstellen?",
-         "optionen": [
-          "dir",
-          "dich"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich stelle ___ die neue Zeit bei der EZB spannend vor.",
-         "optionen": [
-          "mir",
-          "mich"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "sich einigen, sich durchsetzen (Akk.). sich (Dat.) etwas vorstellen = an etwas denken: Ich stelle mir das vor."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Klimawandel: Viel mehr Blitze möglich",
-     "text": "Der Klimawandel verändert auch Gewitter. Forscher der Technischen Universität München haben berechnet, wie sich die Zahl der Blitzeinschläge an Land entwickeln könnte. Ihre Studie ist in der Fachzeitschrift „Earth's Future“ erschienen.\n\nDas Ergebnis: Wenn weiterhin sehr viele Treibhausgase ausgestoßen werden, könnte die Zahl der Einschläge bis Ende des Jahrhunderts um 76 bis 140 Prozent steigen – je nach Klimamodell. Für Deutschland rechnen die Forscher mit einem Plus von 32 bis 83 Prozent. Besonders stark wäre die Zunahme in kalten Regionen wie Alaska. Schon seit Anfang des 20. Jahrhunderts ist die Zahl der Blitze um etwa elf Prozent gestiegen. Mehr Blitze können zum Beispiel auch mehr Waldbrände auslösen.",
-     "vokabeln": [
-      {
-       "de": "berechnen",
-       "im_text": "berechnet",
-       "erkl": "mit Zahlen und Formeln herausfinden"
-      },
-      {
-       "de": "der Einschlag",
-       "im_text": "Blitzeinschläge",
-       "erkl": "der Moment, in dem ein Blitz den Boden oder ein Objekt trifft"
-      },
-      {
-       "de": "die Fachzeitschrift",
-       "im_text": "Fachzeitschrift",
-       "erkl": "eine Zeitschrift für Experten eines bestimmten Gebiets"
-      },
-      {
-       "de": "das Treibhausgas",
-       "im_text": "Treibhausgase",
-       "erkl": "ein Gas wie CO2, das die Erde wärmer macht"
-      },
-      {
-       "de": "je nach",
-       "im_text": "je nach",
-       "erkl": "abhängig von"
-      },
-      {
-       "de": "die Zunahme",
-       "im_text": "Zunahme",
-       "erkl": "das Mehrwerden; das Gegenteil ist die Abnahme"
-      },
-      {
-       "de": "auslösen",
-       "im_text": "auslösen",
-       "erkl": "der Grund sein, dass etwas beginnt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo ist die Studie erschienen?",
-       "optionen": [
-        "in einer Tageszeitung",
-        "in der Fachzeitschrift „Earth's Future“",
-        "im Fernsehen"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Für Deutschland rechnen die Forscher mit 32 bis 83 Prozent mehr Blitzen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "In kalten Regionen wie Alaska ändert sich fast nichts.",
-       "richtig": false,
-       "erkl": "Dort wäre die Zunahme besonders stark."
-      },
-      {
-       "typ": "mc",
-       "frage": "Warum gibt es zwei Zahlen (76 und 140 Prozent)?",
-       "optionen": [
-        "Die Forscher haben zwei verschiedene Klimamodelle benutzt.",
-        "Es gibt zwei Studien.",
-        "Die Zahlen gelten für zwei Länder."
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "offen",
-       "frage": "Welche Folge können mehr Blitze haben?",
-       "loesung": "Sie können zum Beispiel mehr Waldbrände auslösen."
-      }
-     ],
-     "diskussion": [
-      "Hast du schon einmal ein sehr starkes Gewitter erlebt? Erzähl.",
-      "Welche Folgen des Klimawandels sieht man schon in deiner Region?",
-      "Glaubst du, dass solche Studien das Verhalten der Menschen ändern?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Konjunktiv II: könnte / wäre",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Die Zahl der Blitze ___ stark steigen.",
-         "optionen": [
-          "könnte",
-          "wäre"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Zunahme ___ in Alaska besonders stark.",
-         "optionen": [
-          "könnte",
-          "wäre"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Mehr Blitze ___ mehr Waldbrände auslösen.",
-         "optionen": [
-          "könnten",
-          "wären"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Das ___ ein großes Problem für die Wälder.",
-         "optionen": [
-          "wäre",
-          "könnte"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "könnte + Infinitiv = etwas ist möglich. wäre = Konjunktiv II von sein. So spricht man über mögliche Folgen."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "wenn-Sätze",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Wenn es ein Gewitter gibt, ___ zu Hause.",
-         "optionen": [
-          "bleibe ich",
-          "ich bleibe"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wenn die Emissionen steigen, ___ mehr Blitze.",
-         "optionen": [
-          "gibt es",
-          "es gibt"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich schließe die Fenster, wenn ___.",
-         "optionen": [
-          "es blitzt",
-          "blitzt es"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wenn du draußen bist, ___ vorsichtig!",
-         "optionen": [
-          "sei",
-          "du bist"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Steht der wenn-Satz vorne, kommt im Hauptsatz sofort das Verb. Im wenn-Satz selbst steht das Verb am Ende."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Futur mit werden",
-       "anweisung": "Ergänze die Form von „werden“.",
-       "items": [
-        {
-         "text": "Es ___ mehr Gewitter geben.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Die Wälder ___ stärker gefährdet sein.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "Ich ___ bei Gewitter nicht schwimmen gehen.",
-         "loesung": [
-          "werde"
-         ]
-        },
-        {
-         "text": "Die Forscher ___ weiter rechnen.",
-         "loesung": [
-          "werden"
-         ]
-        }
-       ],
-       "regel": "Futur I: werden (Position 2) + Infinitiv am Ende."
-      }
-     ]
-    },
-    {
-     "kategorie": "Technik",
-     "titel": "Kunst von der Maschine: Wer bezahlt?",
-     "text": "Wer bezahlt, wenn eine Maschine Kunst macht? Die deutsche Bundesregierung hat dazu einen Vorschlag gemacht. Anbieter von generativer KI sollen Geld zahlen, wenn ihre Programme Texte, Musik oder Videos erzeugen, die mit Werken von Menschen konkurrieren. Das Geld soll über Verwertungsgesellschaften an die Urheber gehen.\n\nAußerdem sollen Künstler einfacher widersprechen können, wenn ihre Werke zum Training einer KI benutzt werden. KI-Firmen, die in der EU tätig sind, sollen zeigen, dass sie das europäische Urheberrecht einhalten – egal, wo sie ihre Modelle trainiert haben. Das Papier ist ein Beitrag zu einer Befragung der EU-Kommission. Ein Gesetz könnte frühestens 2027 kommen.",
-     "vokabeln": [
-      {
-       "de": "der Vorschlag",
-       "im_text": "Vorschlag",
-       "erkl": "eine Idee, die man anderen zur Entscheidung gibt"
-      },
-      {
-       "de": "der Anbieter",
-       "im_text": "Anbieter",
-       "erkl": "eine Firma, die ein Produkt oder einen Dienst anbietet"
-      },
-      {
-       "de": "erzeugen",
-       "im_text": "erzeugen",
-       "erkl": "herstellen, produzieren"
-      },
-      {
-       "de": "der Urheber",
-       "im_text": "Urheber",
-       "erkl": "die Person, die ein Werk geschaffen hat"
-      },
-      {
-       "de": "widersprechen",
-       "im_text": "widersprechen",
-       "erkl": "sagen, dass man nicht einverstanden ist"
-      },
-      {
-       "de": "einhalten",
-       "im_text": "einhalten",
-       "erkl": "eine Regel befolgen, sich an etwas halten"
-      },
-      {
-       "de": "frühestens",
-       "im_text": "frühestens",
-       "erkl": "nicht früher als; vielleicht auch später"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann sollen KI-Anbieter zahlen?",
-       "optionen": [
-        "immer, wenn jemand KI benutzt",
-        "wenn ihre Inhalte mit Werken von Menschen konkurrieren",
-        "nur für Videos"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Geld soll über Verwertungsgesellschaften an die Urheber gehen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Regeln sollen nur für Modelle gelten, die in Europa trainiert wurden.",
-       "richtig": false,
-       "erkl": "Sie sollen gelten, egal wo die Modelle trainiert wurden."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wogegen sollen Künstler leichter widersprechen können?",
-       "loesung": "Dagegen, dass ihre Werke zum Training einer KI benutzt werden."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wann könnte ein Gesetz kommen?",
-       "loesung": "Frühestens 2027."
-      }
-     ],
-     "diskussion": [
-      "Ist ein Bild oder Lied von einer KI für dich echte Kunst?",
-      "Sollten Künstler Geld bekommen, wenn eine KI mit ihren Werken lernt?",
-      "Wofür benutzt du selbst KI?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortfamilien",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "vorschlagen",
-         "der Vorschlag"
-        ],
-        [
-         "anbieten",
-         "der Anbieter"
-        ],
-        [
-         "widersprechen",
-         "der Widerspruch"
-        ],
-        [
-         "befragen",
-         "die Befragung"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben",
-       "anweisung": "Ergänze die Vorsilbe.",
-       "items": [
-        {
-         "text": "Die Regierung schlägt eine neue Regel ___. (vorschlagen)",
-         "loesung": [
-          "vor"
-         ]
-        },
-        {
-         "text": "Viele Firmen bieten KI-Programme ___. (anbieten)",
-         "loesung": [
-          "an"
-         ]
-        },
-        {
-         "text": "Halten die Firmen das Urheberrecht ___? (einhalten)",
-         "loesung": [
-          "ein"
-         ]
-        },
-        {
-         "text": "Die EU legt das Gesetz frühestens 2027 ___. (vorlegen)",
-         "loesung": [
-          "vor"
-         ]
-        }
-       ],
-       "regel": "Bei trennbaren Verben steht die Vorsilbe im Hauptsatz am Ende."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Ergänze das Partizip II.",
-       "items": [
-        {
-         "text": "Die Regierung hat einen Vorschlag ___. (machen)",
-         "loesung": [
-          "gemacht"
-         ]
-        },
-        {
-         "text": "Das Papier wurde bei der EU ___. (einreichen)",
-         "loesung": [
-          "eingereicht"
-         ]
-        },
-        {
-         "text": "Die Modelle wurden in den USA ___. (trainieren)",
-         "loesung": [
-          "trainiert"
-         ]
-        },
-        {
-         "text": "Viele Künstler haben ___. (widersprechen)",
-         "loesung": [
-          "widersprochen"
-         ]
-        }
-       ],
-       "regel": "Verben auf -ieren ohne ge- (trainiert); trennbare Verben mit -ge- in der Mitte (eingereicht); untrennbare (wider-, ver-, be-) ohne ge- (widersprochen)."
-      }
-     ]
-    },
-    {
-     "kategorie": "Städte",
-     "titel": "Lüttich eröffnet sein Weihnachtsdorf",
-     "text": "In Lüttich beginnt heute die Weihnachtszeit: Am Freitagabend wird das „Village de Noël“ eröffnet, das Weihnachtsdorf im Zentrum der Stadt. Bis zum 2. Januar 2027 stehen dort rund 200 Holzhütten. Mehr als 300 Kunsthandwerker und Händler bieten ihre Produkte an, außerdem gibt es viel zu essen und zu trinken.\n\nDer Markt ist ein wichtiger Termin für die ganze Region. Die Veranstalter erwarten fast 1,5 Millionen Besucher – sehr viele für eine Stadt mit rund 200 000 Einwohnern. Die Öffnungszeiten sind nicht an allen Tagen gleich; man sollte sie vor dem Besuch prüfen. Lüttich trägt übrigens den Spitznamen „Cité ardente“, die „feurige Stadt“.",
-     "vokabeln": [
-      {
-       "de": "eröffnen",
-       "im_text": "eröffnet",
-       "erkl": "offiziell zum ersten Mal öffnen, oft mit einer Feier"
-      },
-      {
-       "de": "der Kunsthandwerker",
-       "im_text": "Kunsthandwerker",
-       "erkl": "eine Person, die schöne Dinge mit der Hand herstellt"
-      },
-      {
-       "de": "anbieten",
-       "im_text": "bieten",
-       "erkl": "etwas zum Kaufen oder Nehmen zeigen"
-      },
-      {
-       "de": "der Termin",
-       "im_text": "Termin",
-       "erkl": "ein fester Zeitpunkt für ein Ereignis"
-      },
-      {
-       "de": "die Öffnungszeit",
-       "im_text": "Öffnungszeiten",
-       "erkl": "die Zeit, in der etwas offen ist"
-      },
-      {
-       "de": "prüfen",
-       "im_text": "prüfen",
-       "erkl": "kontrollieren, nachsehen"
-      },
-      {
-       "de": "der Spitzname",
-       "im_text": "Spitznamen",
-       "erkl": "ein inoffizieller Name, oft lustig oder liebevoll"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie lange bleibt das Weihnachtsdorf?",
-       "optionen": [
-        "bis Weihnachten",
-        "bis zum 2. Januar 2027",
-        "nur ein Wochenende"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im Weihnachtsdorf gibt es rund 200 Holzhütten.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Öffnungszeiten sind jeden Tag gleich.",
-       "richtig": false,
-       "erkl": "Sie sind nicht an allen Tagen gleich."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie viele Besucher erwarten die Veranstalter?",
-         "fast 1,5 Millionen"
-        ],
-        [
-         "Wie viele Einwohner hat Lüttich?",
-         "rund 200 000"
-        ],
-        [
-         "Was bedeutet „Cité ardente“?",
-         "die „feurige Stadt“"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Was gibt es im Weihnachtsdorf außer den Produkten der Handwerker?",
-       "loesung": "Viel zu essen und zu trinken."
-      }
-     ],
-     "diskussion": [
-      "Magst du Weihnachtsmärkte, oder sind sie dir zu voll?",
-      "Welche Stadt in Frankreich hat einen besonders schönen Weihnachtsmarkt?",
-      "Hat deine Stadt einen Spitznamen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortfamilien",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "eröffnen",
-         "die Eröffnung"
-        ],
-        [
-         "besuchen",
-         "der Besuch"
-        ],
-        [
-         "öffnen",
-         "die Öffnungszeit"
-        ],
-        [
-         "handeln",
-         "der Händler"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Ergänze das Partizip II.",
-       "items": [
-        {
-         "text": "Das Weihnachtsdorf wird heute ___. (eröffnen)",
-         "loesung": [
-          "eröffnet"
-         ]
-        },
-        {
-         "text": "Die Hütten wurden aus Holz ___. (bauen)",
-         "loesung": [
-          "gebaut"
-         ]
-        },
-        {
-         "text": "Hast du die Öffnungszeiten schon ___? (prüfen)",
-         "loesung": [
-          "geprüft"
-         ]
-        },
-        {
-         "text": "Wir haben auf dem Markt viel ___. (essen)",
-         "loesung": [
-          "gegessen"
-         ]
-        }
-       ],
-       "regel": "Verben mit untrennbarer Vorsilbe (er-, be-, ver-) bekommen kein ge-: eröffnet. Sonst ge- + Stamm + -t (gebaut) oder unregelmäßig (gegessen)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Reflexive Verben",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Ich freue ___ auf den Weihnachtsmarkt.",
-         "optionen": [
-          "mich",
-          "mir"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Stell ___ vor: 1,5 Millionen Besucher!",
-         "optionen": [
-          "dir",
-          "dich"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wir treffen ___ vor der Hütte.",
-         "optionen": [
-          "uns",
-          "wir"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Besucher wärmen ___ mit heißen Getränken.",
-         "optionen": [
-          "sich",
-          "ihnen"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "sich freuen, sich treffen, sich wärmen: Akkusativ. sich (Dat.) etwas vorstellen: Stell dir vor!"
-      }
-     ]
-    },
-    {
-     "kategorie": "Natur",
-     "titel": "Die Wintersaison in den Bergen beginnt",
-     "text": "In Österreichs Bergen beginnt die Wintersaison. Nach den starken Schneefällen der letzten Tage öffnen an diesem Wochenende viele Skigebiete. In Schladming in der Steiermark laufen ab Samstag alle Lifte auf der Planai und der Hochwurzen. In Oberösterreich starten Hinterstoder und die Wurzeralm, nachdem der Saisonbeginn wegen des milden Wetters lange unsicher war. Ischgl in Tirol ist schon am Donnerstag in die Saison gestartet.\n\nFür das Wochenende sagen die Meteorologen viel Sonne und wenig Wind voraus. Gleichzeitig wird es aber sehr kalt: In klaren Nächten sind vielerorts bis zu minus zehn Grad möglich. Manche Skigebiete öffnen nur, wenn genug Schnee liegt.",
-     "vokabeln": [
-      {
-       "de": "der Schneefall",
-       "im_text": "Schneefällen",
-       "erkl": "das Fallen von Schnee; wenn es schneit"
-      },
-      {
-       "de": "das Skigebiet",
-       "im_text": "Skigebiete",
-       "erkl": "ein Gebiet in den Bergen mit Pisten und Liften"
-      },
-      {
-       "de": "mild",
-       "im_text": "milden",
-       "erkl": "nicht sehr kalt, angenehm"
-      },
-      {
-       "de": "unsicher",
-       "im_text": "unsicher",
-       "erkl": "nicht klar, ob etwas passiert"
-      },
-      {
-       "de": "voraussagen",
-       "im_text": "sagen",
-       "erkl": "sagen, was in der Zukunft passiert, zum Beispiel beim Wetter"
-      },
-      {
-       "de": "gleichzeitig",
-       "im_text": "Gleichzeitig",
-       "erkl": "zur selben Zeit"
-      },
-      {
-       "de": "vielerorts",
-       "im_text": "vielerorts",
-       "erkl": "an vielen Orten"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Warum war der Saisonbeginn in Oberösterreich lange unsicher?",
-       "optionen": [
-        "wegen des milden Wetters",
-        "wegen eines Streiks",
-        "wegen zu viel Schnee"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Ischgl ist schon am Donnerstag in die Saison gestartet.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Für das Wochenende ist starker Wind vorausgesagt.",
-       "richtig": false,
-       "erkl": "Die Meteorologen sagen wenig Wind voraus."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo liegt Schladming?",
-         "in der Steiermark"
-        ],
-        [
-         "Wie kalt kann es in klaren Nächten werden?",
-         "bis zu minus zehn Grad"
-        ],
-        [
-         "Wann öffnen manche Skigebiete nur?",
-         "wenn genug Schnee liegt"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Was machst du lieber im Winter: Skifahren, Wandern oder zu Hause bleiben?",
-      "Ist Skifahren in Zeiten des Klimawandels noch sinnvoll?",
-      "Welche Berge oder Wintergebiete kennst du?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "mild",
-         "streng"
-        ],
-        [
-         "unsicher",
-         "sicher"
-        ],
-        [
-         "klar",
-         "bewölkt"
-        ],
-        [
-         "öffnen",
-         "schließen"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Futur mit werden",
-       "anweisung": "Ergänze die Form von „werden“.",
-       "items": [
-        {
-         "text": "Am Wochenende ___ es sehr kalt.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Viele Skigebiete ___ morgen öffnen.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "Ich ___ eine warme Jacke mitnehmen.",
-         "loesung": [
-          "werde"
-         ]
-        },
-        {
-         "text": "___ ihr Ski fahren?",
-         "loesung": [
-          "Werdet"
-         ]
-        }
-       ],
-       "regel": "werden: ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "wenn-Sätze",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Wenn genug Schnee liegt, ___.",
-         "optionen": [
-          "fahren die Lifte",
-          "die Lifte fahren"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wenn es kalt ist, ___ eine Mütze.",
-         "optionen": [
-          "trage ich",
-          "ich trage"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wenn die Sonne scheint, ___ in die Berge.",
-         "optionen": [
-          "fahren viele Leute",
-          "viele Leute fahren"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich fahre Ski, wenn ___.",
-         "optionen": [
-          "ich Zeit habe",
-          "habe ich Zeit"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "wenn-Satz vorne → Hauptsatz beginnt mit dem Verb. Im wenn-Satz steht das Verb am Ende."
-      }
      ]
     }
    ]

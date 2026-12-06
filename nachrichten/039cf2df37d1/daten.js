@@ -4,6 +4,943 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-06",
+   "nachrichten": [
+    {
+     "kategorie": "Wirtschaft",
+     "titel": "Mercedes-Benz: Kompromiss sichert die Werke",
+     "text": "Nach monatelangem Streit um die Arbeitskosten haben Mercedes-Benz, der Gesamtbetriebsrat und die IG Metall eine Einigung erzielt. Zuletzt standen sogar Werksschließungen in Deutschland im Raum. Nun heißt es: Alle deutschen Produktionsstandorte bleiben erhalten. Für den Betriebsratsvorsitzenden Ergun Lümali war genau das das wichtigste Ziel.\n\nDer Preis dafür: Die Beschäftigten arbeiten pro Woche zweieinhalb Stunden mehr, ohne dafür bezahlt zu werden. Im Gegenzug hat sich das Unternehmen verbindlich verpflichtet, in die Zukunft der Standorte zu investieren – insgesamt mehr als sieben Milliarden Euro in die deutschen Montage- und Komponentenwerke. Ganz fertig ist der Kompromiss allerdings noch nicht: Die zuständigen Gremien beider Seiten müssen noch zustimmen.",
+     "vokabeln": [
+      {
+       "de": "eine Einigung erzielen",
+       "im_text": "eine Einigung erzielt",
+       "erkl": "zu einem gemeinsamen Ergebnis kommen"
+      },
+      {
+       "de": "im Raum stehen",
+       "im_text": "im Raum",
+       "erkl": "als Möglichkeit diskutiert werden"
+      },
+      {
+       "de": "der Standort",
+       "im_text": "Standorte",
+       "erkl": "der Ort, an dem eine Firma arbeitet oder produziert"
+      },
+      {
+       "de": "der/die Vorsitzende",
+       "im_text": "Betriebsratsvorsitzenden",
+       "erkl": "die Person, die eine Gruppe leitet"
+      },
+      {
+       "de": "im Gegenzug",
+       "im_text": "Im Gegenzug",
+       "erkl": "als Gegenleistung, dafür"
+      },
+      {
+       "de": "sich verpflichten",
+       "im_text": "verpflichtet",
+       "erkl": "fest versprechen, etwas zu tun"
+      },
+      {
+       "de": "das Gremium",
+       "im_text": "Gremien",
+       "erkl": "eine Gruppe von Personen, die Entscheidungen trifft"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was war für den Betriebsrat das wichtigste Ziel?",
+       "optionen": [
+        "mehr Lohn",
+        "keine Werksschließungen in Deutschland",
+        "kürzere Arbeitszeiten"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Beschäftigten bekommen für die zusätzlichen Stunden mehr Geld.",
+       "richtig": false,
+       "erkl": "Sie arbeiten zweieinhalb Stunden mehr, ohne dafür bezahlt zu werden."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Kompromiss gilt schon endgültig.",
+       "richtig": false,
+       "erkl": "Die Gremien beider Seiten müssen noch zustimmen."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was verspricht Mercedes im Gegenzug?",
+       "loesung": "Mercedes verpflichtet sich, mehr als sieben Milliarden Euro in die deutschen Werke zu investieren."
+      }
+     ],
+     "diskussion": [
+      "Ist unbezahlte Mehrarbeit ein fairer Preis für sichere Arbeitsplätze?",
+      "Welche Rolle spielen Gewerkschaften in deinem Land?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -ung",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "sich einigen → die ___",
+         "loesung": [
+          "Einigung"
+         ]
+        },
+        {
+         "text": "schließen → die ___",
+         "loesung": [
+          "Schließung"
+         ]
+        },
+        {
+         "text": "bezahlen → die ___",
+         "loesung": [
+          "Bezahlung"
+         ]
+        },
+        {
+         "text": "sich verpflichten → die ___",
+         "loesung": [
+          "Verpflichtung"
+         ]
+        },
+        {
+         "text": "zustimmen → die ___",
+         "loesung": [
+          "Zustimmung"
+         ]
+        }
+       ],
+       "regel": "Verb → Nomen mit -ung (immer feminin)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Trennbare Verben",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Die Gremien müssen noch …",
+         "optionen": [
+          "zustimmen.",
+          "stimmen zu."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich hoffe, dass die Gremien bald …",
+         "optionen": [
+          "stimmen zu.",
+          "zustimmen."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Wenn das Unternehmen sein Versprechen nicht …",
+         "optionen": [
+          "einhält, gibt es Ärger.",
+          "hält ein, gibt es Ärger."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Im Hauptsatz wird das trennbare Verb getrennt (sie stimmen zu). Im Nebensatz und nach Modalverben bleibt es zusammen (dass sie zustimmen, sie müssen zustimmen)."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden: Präpositionen",
+       "anweisung": "In jedem Satz ist ein Wort falsch.",
+       "items": [
+        {
+         "woerter": [
+          "Die",
+          "Beschäftigten",
+          "arbeiten",
+          "ohne",
+          "einem",
+          "Lohnausgleich."
+         ],
+         "fehler": 4,
+         "korrektur": "Die Beschäftigten arbeiten ohne einen Lohnausgleich.",
+         "erkl": "ohne + Akkusativ."
+        },
+        {
+         "woerter": [
+          "Nach",
+          "den",
+          "langen",
+          "Streit",
+          "gibt",
+          "es",
+          "eine",
+          "Einigung."
+         ],
+         "fehler": 1,
+         "korrektur": "Nach dem langen Streit gibt es eine Einigung.",
+         "erkl": "nach + Dativ."
+        },
+        {
+         "woerter": [
+          "Das",
+          "ist",
+          "gut",
+          "für",
+          "den",
+          "Beschäftigten."
+         ],
+         "fehler": 4,
+         "korrektur": "Das ist gut für die Beschäftigten.",
+         "erkl": "für + Akkusativ; Plural: die Beschäftigten."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Musik",
+     "titel": "Ralph Siegel ist tot – der Mann hinter „Ein bisschen Frieden“",
+     "text": "Der Komponist und Musikproduzent Ralph Siegel ist am Freitag im Alter von 81 Jahren in einem Münchner Krankenhaus gestorben. Seine Familie hat die Nachricht bestätigt; er sei friedlich eingeschlafen. Siegel war seit dem Sommer schwer krank: Nach einer Lungenentzündung lag er im Koma, kam danach zwar wieder zu sich, musste aber nach einem Sturz erneut ins Krankenhaus.\n\nSiegel hat Hunderte Schlager komponiert und produziert. Sein größter Erfolg gelang ihm 1982: Mit seinem Lied „Ein bisschen Frieden“ gewann die damals 17-jährige Nicole den Eurovision Song Contest – zum ersten Mal für Deutschland. Danach war er noch sehr oft mit eigenen Liedern beim Wettbewerb dabei.",
+     "vokabeln": [
+      {
+       "de": "der Komponist",
+       "im_text": "Komponist",
+       "erkl": "eine Person, die Musik schreibt"
+      },
+      {
+       "de": "bestätigen",
+       "im_text": "bestätigt",
+       "erkl": "sagen, dass etwas wirklich stimmt"
+      },
+      {
+       "de": "friedlich",
+       "im_text": "friedlich",
+       "erkl": "ruhig, ohne Kampf und ohne Schmerzen"
+      },
+      {
+       "de": "die Lungenentzündung",
+       "im_text": "Lungenentzündung",
+       "erkl": "eine Krankheit, bei der die Lunge entzündet ist"
+      },
+      {
+       "de": "zu sich kommen",
+       "im_text": "wieder zu sich",
+       "erkl": "wieder wach werden, das Bewusstsein zurückbekommen"
+      },
+      {
+       "de": "der Sturz",
+       "im_text": "Sturz",
+       "erkl": "das Hinfallen"
+      },
+      {
+       "de": "gelingen",
+       "im_text": "gelang",
+       "erkl": "etwas mit Erfolg schaffen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Welche Krankheit hatte Siegel im Sommer?",
+       "optionen": [
+        "eine Lungenentzündung",
+        "einen Beinbruch",
+        "eine Grippe"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Nicole war 1982 schon über 30 Jahre alt.",
+       "richtig": false,
+       "erkl": "Sie war damals 17."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Mit „Ein bisschen Frieden“ hat Deutschland zum ersten Mal den ESC gewonnen.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum musste Siegel erneut ins Krankenhaus?",
+       "loesung": "Nach einem Sturz."
+      }
+     ],
+     "diskussion": [
+      "Welche Musik verbindest du mit deiner Kindheit?",
+      "Ist der Eurovision Song Contest heute noch wichtig? Warum (nicht)?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Nomen und Verb",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Sturz",
+         "stürzen"
+        ],
+        [
+         "die Bestätigung",
+         "bestätigen"
+        ],
+        [
+         "der Gewinn",
+         "gewinnen"
+        ],
+        [
+         "die Teilnahme",
+         "teilnehmen"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Ergänze ist oder hat.",
+       "items": [
+        {
+         "text": "Siegel ___ im Alter von 81 Jahren gestorben.",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Nach dem Koma ___ er wieder zu sich gekommen.",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Nicole ___ 1982 den ESC gewonnen.",
+         "loesung": [
+          "hat"
+         ]
+        },
+        {
+         "text": "Er ___ zu Hause gestürzt.",
+         "loesung": [
+          "ist"
+         ]
+        }
+       ],
+       "regel": "Perfekt mit sein: Bewegung oder Veränderung (sterben, kommen, stürzen). Mit haben: die meisten anderen Verben (gewinnen)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Präpositionen und Fälle",
+       "anweisung": "Wähle den richtigen Artikel.",
+       "items": [
+        {
+         "text": "Er ist in ___ Münchner Krankenhaus gestorben.",
+         "optionen": [
+          "ein",
+          "einem"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Nach ___ Sturz musste er ins Krankenhaus.",
+         "optionen": [
+          "einem",
+          "einen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Er hat oft an ___ Wettbewerb teilgenommen.",
+         "optionen": [
+          "den",
+          "dem"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "in (wo?) + Dativ, nach + Dativ, teilnehmen an + Dativ."
+      }
+     ]
+    },
+    {
+     "kategorie": "Sport",
+     "titel": "Joker Schick dreht das Spiel – Ärger über den Videobeweis",
+     "text": "Bayer Leverkusen hat am Samstag Borussia Mönchengladbach mit 3:1 besiegt – dank eines Jokers. Gladbach war nach nur vier Minuten durch Wael Mohya in Führung gegangen und lag lange vorne. Erst in der 56. Minute wurde Patrik Schick eingewechselt. Ab der 80. Minute erzielte der Tscheche dann einen lupenreinen Hattrick: zwei Tore per Elfmeter, eines per Kopf.\n\nVor allem ein Elfmeter sorgte für Ärger. Schiedsrichter Tobias Stieler hatte ein Handspiel gesehen, der Videoassistent griff nicht ein. Gladbachs Trainer Alexander Blessin fragte nach dem Spiel verärgert, wofür man den VAR denn habe. Leverkusen ist nun Tabellenzweiter, Gladbach bleibt Letzter. Auch Leipzig verlor überraschend: 1:3 gegen Mainz, die erste Heimniederlage der Saison.",
+     "vokabeln": [
+      {
+       "de": "in Führung gehen",
+       "im_text": "in Führung gegangen",
+       "erkl": "das erste Tor schießen und vorne liegen"
+      },
+      {
+       "de": "einwechseln",
+       "im_text": "eingewechselt",
+       "erkl": "einen Spieler während des Spiels auf den Platz bringen"
+      },
+      {
+       "de": "der Hattrick",
+       "im_text": "Hattrick",
+       "erkl": "drei Tore von einem Spieler in einem Spiel"
+      },
+      {
+       "de": "für Ärger sorgen",
+       "im_text": "sorgte für Ärger",
+       "erkl": "dazu führen, dass Leute wütend sind"
+      },
+      {
+       "de": "eingreifen",
+       "im_text": "griff nicht ein",
+       "erkl": "aktiv werden, sich einmischen"
+      },
+      {
+       "de": "verärgert",
+       "im_text": "verärgert",
+       "erkl": "wütend, böse"
+      },
+      {
+       "de": "die Heimniederlage",
+       "im_text": "Heimniederlage",
+       "erkl": "ein verlorenes Spiel im eigenen Stadion"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer hat für Gladbach das 1:0 geschossen?",
+       "optionen": [
+        "Patrik Schick",
+        "Wael Mohya",
+        "Alexander Blessin"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Schick stand von Beginn an auf dem Platz.",
+       "richtig": false,
+       "erkl": "Er wurde erst in der 56. Minute eingewechselt."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Videoassistent hat die Entscheidung des Schiedsrichters nicht geändert.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie viele Tore erzielte Schick per Elfmeter?",
+         "zwei"
+        ],
+        [
+         "Gegen wen verlor Leipzig?",
+         "gegen Mainz"
+        ],
+        [
+         "Auf welchem Platz steht Leverkusen jetzt?",
+         "auf Platz zwei"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum war Blessin nach dem Spiel verärgert?",
+       "loesung": "Weil der Videoassistent beim Elfmeter nicht eingegriffen hat."
+      }
+     ],
+     "diskussion": [
+      "Du pfeifst selbst Spiele: Ist der VAR eher eine Hilfe oder ein Problem?",
+      "Sollten Schiedsrichter ihre Entscheidungen nach dem Spiel öffentlich erklären?",
+      "Was macht einen guten Joker aus?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "ersetzen, einwechseln (Wiederholung)",
+       "anweisung": "Ergänze.",
+       "items": [
+        {
+         "text": "Schick hat in der 56. Minute einen Mitspieler ___. (ersetzen)",
+         "loesung": [
+          "ersetzt"
+         ]
+        },
+        {
+         "text": "Ein Spieler, der von der Bank kommt, ist ein ___.",
+         "loesung": [
+          "Ersatzspieler",
+          "Joker",
+          "Einwechselspieler"
+         ]
+        },
+        {
+         "text": "Der Trainer hat ihn ___. (einwechseln)",
+         "loesung": [
+          "eingewechselt"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (04.12.): ersetzen → der Ersatzspieler. einwechseln ist trennbar → eingewechselt."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wortstellung im Nebensatz",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Ich glaube, dass der Schiedsrichter richtig …",
+         "optionen": [
+          "entschieden hat.",
+          "hat entschieden."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Gladbach ist wütend, weil der VAR nicht …",
+         "optionen": [
+          "griff ein.",
+          "eingegriffen hat."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Obwohl Gladbach lange …",
+         "optionen": [
+          "führte, es verlor am Ende.",
+          "führte, verlor es am Ende."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Im Nebensatz steht das konjugierte Verb am Ende. Beginnt der Satz mit dem Nebensatz, folgt direkt das Verb des Hauptsatzes."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden: Präpositionen",
+       "anweisung": "In jedem Satz ist ein Wort falsch.",
+       "items": [
+        {
+         "woerter": [
+          "Leverkusen",
+          "gewann",
+          "gegen",
+          "dem",
+          "Tabellenletzten."
+         ],
+         "fehler": 3,
+         "korrektur": "Leverkusen gewann gegen den Tabellenletzten.",
+         "erkl": "gegen + Akkusativ."
+        },
+        {
+         "woerter": [
+          "Der",
+          "Trainer",
+          "ärgerte",
+          "sich",
+          "über",
+          "dem",
+          "Videoassistenten."
+         ],
+         "fehler": 5,
+         "korrektur": "Der Trainer ärgerte sich über den Videoassistenten.",
+         "erkl": "sich ärgern über + Akkusativ."
+        },
+        {
+         "woerter": [
+          "Nach",
+          "das",
+          "Spiel",
+          "war",
+          "Blessin",
+          "verärgert."
+         ],
+         "fehler": 1,
+         "korrektur": "Nach dem Spiel war Blessin verärgert.",
+         "erkl": "nach + Dativ."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Kunst",
+     "titel": "Monet: Paris feiert den 100. Todestag",
+     "text": "Am 5. Dezember 1926 starb Claude Monet mit 86 Jahren in seinem Haus in Giverny. Genau 100 Jahre später erinnert Paris gleich mit Ausstellungen in drei Museen an einen der wichtigsten Vertreter des Impressionismus. Das Musée de l'Orangerie zeigt bis zum 25. Januar rund 40 Gemälde, die meisten als Leihgaben aus dem Musée d'Orsay und dem Musée Marmottan Monet, das die größte Monet-Sammlung der Stadt besitzt.\n\nDie acht monumentalen Seerosen-Bilder gehören dagegen fest zur Sammlung der Orangerie. Wer die Motive im Original erleben will, kann nach Giverny fahren: Der Garten mit dem berühmten Seerosenteich liegt rund 75 Kilometer von Paris entfernt. In Österreich gibt es kein eigenes Jubiläumsprogramm, doch Albertina und Belvedere zeigen Monet-Werke in ihren Dauerausstellungen.",
+     "vokabeln": [
+      {
+       "de": "erinnern an",
+       "im_text": "erinnert",
+       "erkl": "dafür sorgen, dass man an etwas denkt und es nicht vergisst"
+      },
+      {
+       "de": "der Vertreter",
+       "im_text": "Vertreter",
+       "erkl": "eine typische, wichtige Person einer Gruppe oder Richtung"
+      },
+      {
+       "de": "das Gemälde",
+       "im_text": "Gemälde",
+       "erkl": "ein Bild, das mit Farbe gemalt ist"
+      },
+      {
+       "de": "die Leihgabe",
+       "im_text": "Leihgaben",
+       "erkl": "etwas, das man für eine bestimmte Zeit von jemand anderem bekommt"
+      },
+      {
+       "de": "die Sammlung",
+       "im_text": "Sammlung",
+       "erkl": "viele Dinge der gleichen Art, die jemand besitzt"
+      },
+      {
+       "de": "monumental",
+       "im_text": "monumentalen",
+       "erkl": "sehr groß und beeindruckend"
+      },
+      {
+       "de": "die Dauerausstellung",
+       "im_text": "Dauerausstellungen",
+       "erkl": "eine Ausstellung, die man immer sehen kann"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Woher kommen die meisten Bilder der Ausstellung in der Orangerie?",
+       "optionen": [
+        "aus Giverny",
+        "aus dem Musée d'Orsay und dem Musée Marmottan Monet",
+        "aus der Albertina"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Seerosen-Bilder sind nur für die Ausstellung ausgeliehen.",
+       "richtig": false,
+       "erkl": "Sie gehören fest zur Sammlung der Orangerie."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Monet starb in Giverny.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie alt war Monet, als er starb?",
+         "86 Jahre"
+        ],
+        [
+         "Bis wann läuft die Ausstellung?",
+         "bis zum 25. Januar"
+        ],
+        [
+         "Wie weit ist Giverny von Paris entfernt?",
+         "rund 75 Kilometer"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Wo kann man in Österreich Werke von Monet sehen?",
+       "loesung": "In der Albertina und im Belvedere in Wien, in den Dauerausstellungen."
+      }
+     ],
+     "diskussion": [
+      "Welches Kunstwerk hat dich zuletzt beeindruckt?",
+      "Sollten Museen ihre Werke öfter an andere Museen verleihen?",
+      "Warum faszinieren uns Bilder von Natur und Licht bis heute?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -ung",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "ausstellen → die ___",
+         "loesung": [
+          "Ausstellung"
+         ]
+        },
+        {
+         "text": "sammeln → die ___",
+         "loesung": [
+          "Sammlung"
+         ]
+        },
+        {
+         "text": "erinnern → die ___",
+         "loesung": [
+          "Erinnerung"
+         ]
+        },
+        {
+         "text": "darstellen → die ___",
+         "loesung": [
+          "Darstellung"
+         ]
+        }
+       ],
+       "regel": "Verb → Nomen mit -ung (immer feminin). Achtung: sammeln → Sammlung (ohne e)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Präpositionen und Fälle",
+       "anweisung": "Wähle den richtigen Artikel.",
+       "items": [
+        {
+         "text": "Paris erinnert an ___ Maler.",
+         "optionen": [
+          "den",
+          "dem"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Bilder kommen aus ___ Musée d'Orsay.",
+         "optionen": [
+          "das",
+          "dem"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Viele Touristen fahren nach Giverny, zu ___ berühmten Garten.",
+         "optionen": [
+          "den",
+          "dem"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Am Sonntag gehe ich in ___ Museum.",
+         "optionen": [
+          "das",
+          "dem"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "erinnern an + Akkusativ, aus + Dativ, zu + Dativ, in (wohin?) + Akkusativ. Wiederholung (04.12.): nach + Städte/Länder, zu + Personen/Orte."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Interesse an / sich interessieren für (Wiederholung)",
+       "anweisung": "Ergänze.",
+       "items": [
+        {
+         "text": "Ich habe Interesse an ___ Malerei.",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "Viele haben Interesse an ___ Impressionismus.",
+         "loesung": [
+          "dem"
+         ]
+        },
+        {
+         "text": "Hast du Interesse an ___ Ausstellung?",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "Er interessiert sich ___ Monet.",
+         "loesung": [
+          "für"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (04.12.): Interesse haben an + Dativ; sich interessieren für + Akkusativ."
+      }
+     ]
+    },
+    {
+     "kategorie": "Gesundheit",
+     "titel": "Mittelmeer-Küche und Demenz: Was neue Auswertungen zeigen",
+     "text": "Kann die richtige Ernährung das Gehirn schützen? Darauf deuten neue Auswertungen hin, über die derzeit berichtet wird. Untersucht wurde die sogenannte mediterrane, also entzündungshemmende Ernährung: viel Gemüse, Obst, Hülsenfrüchte, Vollkorn, Fisch, Nüsse und Olivenöl, dafür wenig rotes Fleisch und Zucker.\n\nDas Ergebnis: Menschen, die sich so ernährten, hatten ein um etwa 29 Prozent geringeres Risiko, an Demenz zu erkranken. Der Zusammenhang zeigte sich besonders bei Personen mit erhöhten Werten eines Alzheimer-Biomarkers.\n\nAllerdings handelt es sich um Beobachtungsdaten. Sie beweisen nicht, dass das Essen selbst die Ursache ist. Wer sich mediterran ernährt, lebt vielleicht auch sonst gesünder. Fachleute sprechen deshalb von einem Zusammenhang, nicht von einem Beweis.",
+     "vokabeln": [
+      {
+       "de": "das Gehirn",
+       "im_text": "Gehirn",
+       "erkl": "das Organ im Kopf, mit dem wir denken"
+      },
+      {
+       "de": "entzündungshemmend",
+       "im_text": "entzündungshemmende",
+       "erkl": "so, dass Entzündungen im Körper schwächer werden"
+      },
+      {
+       "de": "die Hülsenfrüchte",
+       "im_text": "Hülsenfrüchte",
+       "erkl": "Bohnen, Linsen, Erbsen"
+      },
+      {
+       "de": "erkranken",
+       "im_text": "erkranken",
+       "erkl": "krank werden"
+      },
+      {
+       "de": "der Zusammenhang",
+       "im_text": "Zusammenhang",
+       "erkl": "eine Verbindung zwischen zwei Dingen"
+      },
+      {
+       "de": "die Ursache",
+       "im_text": "Ursache",
+       "erkl": "der Grund, warum etwas passiert"
+      },
+      {
+       "de": "beweisen",
+       "im_text": "beweisen",
+       "erkl": "zeigen, dass etwas sicher wahr ist"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Um wie viel Prozent war das Demenzrisiko geringer?",
+       "optionen": [
+        "um etwa 9 Prozent",
+        "um etwa 29 Prozent",
+        "um etwa 50 Prozent"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Zur mediterranen Ernährung gehört viel rotes Fleisch.",
+       "richtig": false,
+       "erkl": "Dazu gehört wenig rotes Fleisch, aber viel Gemüse, Fisch und Olivenöl."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Daten beweisen, dass das Essen die Ursache ist.",
+       "richtig": false,
+       "erkl": "Es sind Beobachtungsdaten; sie zeigen nur einen Zusammenhang."
+      },
+      {
+       "typ": "offen",
+       "frage": "Bei welchen Personen war der Zusammenhang besonders deutlich?",
+       "loesung": "Bei Personen mit erhöhten Werten eines Alzheimer-Biomarkers."
+      }
+     ],
+     "diskussion": [
+      "Wie gesund isst du im Alltag – und was würdest du gern ändern?",
+      "Warum kann man mit Beobachtungsdaten keine Ursache beweisen?",
+      "Welche Gerichte aus deinem Land passen zur Mittelmeer-Küche?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Nomen mit -heit, -keit, -ung",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "gesund → die ___",
+         "loesung": [
+          "Gesundheit"
+         ]
+        },
+        {
+         "text": "krank → die ___",
+         "loesung": [
+          "Krankheit"
+         ]
+        },
+        {
+         "text": "erkranken → die ___",
+         "loesung": [
+          "Erkrankung"
+         ]
+        },
+        {
+         "text": "möglich → die ___",
+         "loesung": [
+          "Möglichkeit"
+         ]
+        },
+        {
+         "text": "ernähren → die ___",
+         "loesung": [
+          "Ernährung"
+         ]
+        }
+       ],
+       "regel": "Adjektiv + -heit/-keit, Verb + -ung → feminine Nomen."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wortstellung im Nebensatz",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Ich esse viel Fisch, weil …",
+         "optionen": [
+          "er ist gesund.",
+          "er gesund ist."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Obwohl die Studie interessant ist, …",
+         "optionen": [
+          "beweist sie nichts.",
+          "sie beweist nichts."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Wer sich mediterran ernährt, …",
+         "optionen": [
+          "oft gesünder lebt.",
+          "lebt oft gesünder."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Im Nebensatz steht das Verb am Ende. Nach einem Nebensatz am Satzanfang kommt sofort das Verb des Hauptsatzes."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Ergänze haben, ist oder sind.",
+       "items": [
+        {
+         "text": "Die Forscher ___ die Daten ausgewertet.",
+         "loesung": [
+          "haben"
+         ]
+        },
+        {
+         "text": "Das Risiko ___ um etwa 29 Prozent gesunken.",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Viele Teilnehmer ___ nicht an Demenz erkrankt.",
+         "loesung": [
+          "sind"
+         ]
+        }
+       ],
+       "regel": "Perfekt mit sein bei Veränderung (sinken, erkranken), sonst mit haben."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-05",
    "nachrichten": [
     {
@@ -4016,1029 +4953,6 @@ window.NACHRICHTEN = {
      "diskussion": [
       "Fährst du lieber Ski, oder wanderst du im Winter lieber in den Bergen?",
       "Ist es richtig, ein Rennen bei schlechtem Wetter abzusagen?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-28",
-   "nachrichten": [
-    {
-     "kategorie": "Politik",
-     "titel": "Neuseeland: Eine kleine Partei entscheidet",
-     "text": "Drei Wochen nach der Parlamentswahl in Neuseeland liegt jetzt das amtliche Endergebnis vor. Für Premierminister Christopher Luxon ist es eine schlechte Nachricht: Sein Bündnis aus drei Parteien hat nur noch 65 der 130 Sitze. Für eine Mehrheit braucht es aber mindestens 66. Die Opposition aus Labour, Grünen und Te Pāti Māori kommt auf 58 Sitze.\n\nDeshalb spielt jetzt eine neue Partei die wichtigste Rolle: Die Opportunity Party ist zum ersten Mal im Parlament und hat sieben Sitze. Ihre Chefin Qiulae Wong verhandelt nun mit Luxon. Besonders wichtig ist der Partei eine Steuer auf den Wert von Grundstücken. Wenn die Verhandlungen scheitern, sind sogar Neuwahlen möglich.",
-     "vokabeln": [
-      {
-       "de": "amtlich",
-       "im_text": "amtliche",
-       "erkl": "offiziell, von einer staatlichen Stelle bestätigt"
-      },
-      {
-       "de": "das Endergebnis",
-       "im_text": "Endergebnis",
-       "erkl": "das letzte, offizielle Ergebnis"
-      },
-      {
-       "de": "das Bündnis",
-       "im_text": "Bündnis",
-       "erkl": "mehrere Parteien oder Länder arbeiten zusammen"
-      },
-      {
-       "de": "die Mehrheit",
-       "im_text": "Mehrheit",
-       "erkl": "mehr als die Hälfte der Stimmen oder Sitze"
-      },
-      {
-       "de": "verhandeln",
-       "im_text": "verhandelt",
-       "erkl": "lange miteinander sprechen, um eine Lösung zu finden"
-      },
-      {
-       "de": "das Grundstück",
-       "im_text": "Grundstücken",
-       "erkl": "ein Stück Land, das jemandem gehört"
-      },
-      {
-       "de": "scheitern",
-       "im_text": "scheitern",
-       "erkl": "nicht funktionieren, kein Erfolg haben"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Sitze braucht man für eine Mehrheit?",
-       "optionen": [
-        "58",
-        "65",
-        "66"
-       ],
-       "richtig": 2
-      },
-      {
-       "typ": "rf",
-       "aussage": "Luxons Bündnis besteht aus zwei Parteien.",
-       "richtig": false,
-       "erkl": "Es besteht aus drei Parteien."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Opportunity Party ist zum ersten Mal im Parlament.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie viele Sitze hat die Opposition?",
-         "58"
-        ],
-        [
-         "Wer ist die Chefin der Opportunity Party?",
-         "Qiulae Wong"
-        ],
-        [
-         "Was ist der Partei besonders wichtig?",
-         "eine Steuer auf den Wert von Grundstücken"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Was passiert, wenn die Verhandlungen scheitern?",
-       "loesung": "Dann sind sogar Neuwahlen möglich."
-      }
-     ],
-     "diskussion": [
-      "Ist es gut, wenn eine kleine Partei so viel Macht hat? Warum (nicht)?",
-      "Würdest du eine ganz neue Partei wählen?",
-      "Wie schwierig ist es in Frankreich, eine Regierung zu bilden?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: Nomen mit -ung",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "verhandeln → die ___",
-         "loesung": [
-          "Verhandlung"
-         ]
-        },
-        {
-         "text": "regieren → die ___",
-         "loesung": [
-          "Regierung"
-         ]
-        },
-        {
-         "text": "bilden → die ___",
-         "loesung": [
-          "Bildung"
-         ]
-        },
-        {
-         "text": "meinen → die ___",
-         "loesung": [
-          "Meinung"
-         ]
-        }
-       ],
-       "regel": "Verbstamm + -ung = Nomen. Alle Nomen auf -ung sind feminin (die)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "Wähle die richtige Satzergänzung.",
-       "items": [
-        {
-         "text": "Luxon muss verhandeln, weil …",
-         "optionen": [
-          "sein Bündnis keine Mehrheit hat.",
-          "sein Bündnis hat keine Mehrheit."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Es gibt vielleicht Neuwahlen, wenn …",
-         "optionen": [
-          "die Verhandlungen scheitern.",
-          "scheitern die Verhandlungen."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Viele glauben, dass …",
-         "optionen": [
-          "die neue Partei jetzt sehr wichtig ist.",
-          "die neue Partei ist jetzt sehr wichtig."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Man weiß noch nicht, ob …",
-         "optionen": [
-          "Luxon eine Mehrheit findet.",
-          "Luxon findet eine Mehrheit."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Im Nebensatz (weil, wenn, dass, ob, wann, warum …) steht das konjugierte Verb am Ende."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen und Fälle",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Die Chefin verhandelt mit ___ Premierminister.",
-         "optionen": [
-          "dem",
-          "den",
-          "der"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Drei Wochen nach ___ Wahl liegt das Ergebnis vor.",
-         "optionen": [
-          "der",
-          "die",
-          "dem"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Opposition stimmt gegen ___ Regierung.",
-         "optionen": [
-          "die",
-          "der",
-          "den"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Partei kämpft für ___ neue Steuer.",
-         "optionen": [
-          "eine",
-          "einer",
-          "einem"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "mit, nach + Dativ. für, gegen + Akkusativ."
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Davis Cup: Italien zittert sich ins Finale",
-     "text": "Titelverteidiger Italien steht wieder im Finale des Davis Cups. Im Halbfinale in Bologna hat das Team am Freitag Tschechien mit 2:1 besiegt. Zuerst hat Lorenzo Musetti sein Einzel gegen Jakub Menšík klar mit 6:3 und 6:4 gewonnen. Im zweiten Einzel hat Tschechien ausgeglichen.\n\nDie Entscheidung ist deshalb im Doppel gefallen: Musetti und Andrea Vavassori haben nach einem verlorenen ersten Satz noch mit 3:6, 6:1 und 7:6 gewonnen. Für Italien ist es das vierte Finale hintereinander – und das ohne Jannik Sinner, der nicht mitgespielt hat. Am Sonntag trifft Italien auf den Sieger des zweiten Halbfinales zwischen Spanien und Großbritannien, das heute stattfindet.",
-     "vokabeln": [
-      {
-       "de": "der Titelverteidiger",
-       "im_text": "Titelverteidiger",
-       "erkl": "das Team, das den Pokal zuletzt gewonnen hat und ihn wieder gewinnen will"
-      },
-      {
-       "de": "besiegen",
-       "im_text": "besiegt",
-       "erkl": "gegen jemanden gewinnen"
-      },
-      {
-       "de": "ausgleichen",
-       "im_text": "ausgeglichen",
-       "erkl": "so viele Punkte schaffen wie der Gegner"
-      },
-      {
-       "de": "die Entscheidung",
-       "im_text": "Entscheidung",
-       "erkl": "der Moment, in dem klar wird, wer gewinnt"
-      },
-      {
-       "de": "der Satz",
-       "im_text": "Satz",
-       "erkl": "ein Teil eines Tennisspiels"
-      },
-      {
-       "de": "hintereinander",
-       "im_text": "hintereinander",
-       "erkl": "ohne Pause, eins nach dem anderen"
-      },
-      {
-       "de": "stattfinden",
-       "im_text": "stattfindet",
-       "erkl": "passieren, an einem bestimmten Ort und zu einer bestimmten Zeit"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo hat das Halbfinale stattgefunden?",
-       "optionen": [
-        "in Bologna",
-        "in Rom",
-        "in Prag"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Musetti hat sein Einzel knapp verloren.",
-       "richtig": false,
-       "erkl": "Er hat es klar mit 6:3 und 6:4 gewonnen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Doppel hat das Spiel entschieden.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie hat Italien das Doppel gewonnen?",
-         "mit 3:6, 6:1 und 7:6"
-        ],
-        [
-         "Wer spielt heute?",
-         "Spanien und Großbritannien"
-        ],
-        [
-         "Das wievielte Finale hintereinander ist es?",
-         "das vierte"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum war das Doppel so wichtig?",
-       "loesung": "Weil Tschechien im zweiten Einzel ausgeglichen hatte und es 1:1 stand."
-      }
-     ],
-     "diskussion": [
-      "Ist Tennis für dich ein spannender Sport? Warum (nicht)?",
-      "Was ist wichtiger: ein Star oder ein starkes Team?",
-      "Du kennst das als Schiedsrichter: Wie bleibt man in einem sehr knappen Spiel ruhig?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle das richtige Hilfsverb.",
-       "items": [
-        {
-         "text": "Die Entscheidung ___ im Doppel gefallen.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Italien ___ Tschechien besiegt.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Viele Fans ___ nach Bologna gekommen.",
-         "optionen": [
-          "sind",
-          "haben"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Tschechien ___ im zweiten Einzel ausgeglichen.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "sein: Bewegung (kommen) und Veränderung (fallen). haben: die meisten anderen Verben (besiegen, ausgleichen)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben",
-       "anweisung": "Ergänze das Verb.",
-       "items": [
-        {
-         "text": "Sinner hat nicht ___. (mitspielen)",
-         "loesung": [
-          "mitgespielt"
-         ]
-        },
-        {
-         "text": "Das zweite Halbfinale findet heute ___. (stattfinden)",
-         "loesung": [
-          "statt"
-         ]
-        },
-        {
-         "text": "Tschechien hat im zweiten Einzel ___. (ausgleichen)",
-         "loesung": [
-          "ausgeglichen"
-         ]
-        },
-        {
-         "text": "Musetti hat nach dem ersten Satz nicht ___. (aufgeben)",
-         "loesung": [
-          "aufgegeben"
-         ]
-        }
-       ],
-       "regel": "Präsens: die Vorsilbe steht am Ende (findet … statt). Perfekt: -ge- steht in der Mitte (mitgespielt, ausgeglichen)."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "gewinnen",
-         "verlieren"
-        ],
-        [
-         "der Sieger",
-         "der Verlierer"
-        ],
-        [
-         "klar",
-         "knapp"
-        ],
-        [
-         "zuerst",
-         "zuletzt"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Cyberangriff auf die FIFA",
-     "text": "Der Fußball-Weltverband FIFA ist Opfer eines Cyberangriffs geworden. Das hat die FIFA diese Woche bestätigt. Kriminelle haben sich Zugang zu persönlichen und geschäftlichen Daten verschafft. Laut FIFA geht es nur um eine begrenzte Menge an Daten. Der Verband arbeitet eng mit den Behörden zusammen, auch mit der Polizei.\n\nViele Fragen sind aber noch offen. Die FIFA hat nicht gesagt, wann der Angriff passiert ist und wie viele Personen betroffen sind. Eine Hackergruppe behauptet, mehr als zwölf Gigabyte Daten gestohlen zu haben. Ob das stimmt, ist nicht bestätigt. Laut einer Person, die den Fall kennt, sind weniger als 0,1 Prozent aller FIFA-Daten betroffen. Der Fall zeigt: Auch große Sportverbände müssen ihre Daten besser schützen.",
-     "vokabeln": [
-      {
-       "de": "das Opfer",
-       "im_text": "Opfer",
-       "erkl": "eine Person oder Organisation, der etwas Schlimmes passiert ist"
-      },
-      {
-       "de": "sich Zugang verschaffen",
-       "im_text": "verschafft",
-       "erkl": "in einen Ort oder ein System hineinkommen, oft ohne Erlaubnis"
-      },
-      {
-       "de": "begrenzt",
-       "im_text": "begrenzte",
-       "erkl": "nicht sehr groß, mit einer Grenze"
-      },
-      {
-       "de": "zusammenarbeiten",
-       "im_text": "zusammen",
-       "erkl": "gemeinsam an einer Aufgabe arbeiten"
-      },
-      {
-       "de": "betroffen",
-       "im_text": "betroffen",
-       "erkl": "ein Problem hat direkt mit einer Person zu tun"
-      },
-      {
-       "de": "behaupten",
-       "im_text": "behauptet",
-       "erkl": "etwas sagen, ohne dass es bewiesen ist"
-      },
-      {
-       "de": "schützen",
-       "im_text": "schützen",
-       "erkl": "dafür sorgen, dass nichts Schlimmes passiert"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was hat die FIFA bestätigt?",
-       "optionen": [
-        "einen Cyberangriff",
-        "einen neuen Präsidenten",
-        "ein neues Turnier"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die FIFA hat gesagt, wann der Angriff passiert ist.",
-       "richtig": false,
-       "erkl": "Das hat sie nicht gesagt."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Eine Hackergruppe behauptet, viele Daten gestohlen zu haben.",
-       "richtig": true
-      },
-      {
-       "typ": "mc",
-       "frage": "Mit wem arbeitet die FIFA zusammen?",
-       "optionen": [
-        "mit den Behörden und der Polizei",
-        "mit den Hackern",
-        "mit den Fans"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "offen",
-       "frage": "Welche Fragen sind noch offen?",
-       "loesung": "Wann der Angriff passiert ist und wie viele Personen betroffen sind."
-      }
-     ],
-     "diskussion": [
-      "Was würdest du tun, wenn jemand deine Daten gestohlen hätte?",
-      "Wie schützt du deine Daten im Internet?",
-      "Sollten Hacker härter bestraft werden?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: -heit, -keit, -ung",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "sicher → die ___",
-         "loesung": [
-          "Sicherheit"
-         ]
-        },
-        {
-         "text": "möglich → die ___",
-         "loesung": [
-          "Möglichkeit"
-         ]
-        },
-        {
-         "text": "frei → die ___",
-         "loesung": [
-          "Freiheit"
-         ]
-        },
-        {
-         "text": "bestätigen → die ___",
-         "loesung": [
-          "Bestätigung"
-         ]
-        }
-       ],
-       "regel": "Nomen auf -heit, -keit und -ung sind immer feminin. Wiederholung (27.11.): Achtung, vorsichtig → die Vorsicht (ohne -keit)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "Wähle die richtige Satzergänzung.",
-       "items": [
-        {
-         "text": "Die FIFA hat nicht gesagt, wann …",
-         "optionen": [
-          "der Angriff passiert ist.",
-          "ist der Angriff passiert."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Man weiß nicht, wie viele Personen …",
-         "optionen": [
-          "betroffen sind.",
-          "sind betroffen."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Es ist nicht bestätigt, ob …",
-         "optionen": [
-          "die Hacker die Wahrheit sagen.",
-          "sagen die Hacker die Wahrheit."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die FIFA sagt, dass …",
-         "optionen": [
-          "nur wenige Daten betroffen sind.",
-          "nur wenige Daten sind betroffen."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Im Nebensatz (weil, wenn, dass, ob, wann, warum …) steht das konjugierte Verb am Ende."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden",
-       "anweisung": "In jedem Satz ist ein Wort falsch.",
-       "items": [
-        {
-         "woerter": [
-          "Die",
-          "FIFA",
-          "hat",
-          "mit",
-          "die",
-          "Polizei",
-          "zusammengearbeitet."
-         ],
-         "fehler": 4,
-         "korrektur": "Die FIFA hat mit der Polizei zusammengearbeitet.",
-         "erkl": "mit + Dativ: mit der Polizei."
-        },
-        {
-         "woerter": [
-          "Die",
-          "Hacker",
-          "haben",
-          "Zugang",
-          "zu",
-          "die",
-          "Daten",
-          "bekommen."
-         ],
-         "fehler": 5,
-         "korrektur": "Die Hacker haben Zugang zu den Daten bekommen.",
-         "erkl": "zu + Dativ: zu den Daten."
-        },
-        {
-         "woerter": [
-          "Ohne",
-          "meinem",
-          "Pass",
-          "kann",
-          "ich",
-          "nicht",
-          "reisen."
-         ],
-         "fehler": 1,
-         "korrektur": "Ohne meinen Pass kann ich nicht reisen.",
-         "erkl": "ohne + Akkusativ. Wiederholung (27.11.): der Pass, der Ausweis."
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Wetter",
-     "titel": "Erster Advent: Kälte und Glätte",
-     "text": "Österreich erwartet ein eiskaltes erstes Adventwochenende. Nach dem Wintereinbruch der vergangenen Woche bleibt es frostig: In manchen Alpentälern können die Temperaturen laut Prognose auf bis zu minus zwölf Grad sinken. Heute sorgt ein Zwischenhoch für ruhiges Wetter, allerdings bremsen Nebel und Hochnebel vielerorts die Sonne.\n\nAm Sonntag scheint im Westen und im Gebirge oft die Sonne. Im Süden und Osten warnen die Meteorologen dagegen vor gefrierender Nässe und Glätte auf Straßen und Gehwegen. Wer zu Fuß oder mit dem Auto unterwegs ist, sollte also vorsichtig sein. Größere Mengen Neuschnee sind vorerst nicht in Sicht. Ab Sonntagabend ziehen von Nordwesten neue Niederschläge auf.",
-     "vokabeln": [
-      {
-       "de": "der Wintereinbruch",
-       "im_text": "Wintereinbruch",
-       "erkl": "der Moment, in dem plötzlich Schnee und Kälte kommen"
-      },
-      {
-       "de": "frostig",
-       "im_text": "frostig",
-       "erkl": "sehr kalt, unter null Grad"
-      },
-      {
-       "de": "das Zwischenhoch",
-       "im_text": "Zwischenhoch",
-       "erkl": "eine kurze Zeit mit ruhigem, trockenem Wetter zwischen zwei Wetterwechseln"
-      },
-      {
-       "de": "gefrieren",
-       "im_text": "gefrierender",
-       "erkl": "durch Kälte zu Eis werden"
-      },
-      {
-       "de": "die Glätte",
-       "im_text": "Glätte",
-       "erkl": "Eis oder Schnee machen den Boden rutschig"
-      },
-      {
-       "de": "vorsichtig",
-       "im_text": "vorsichtig",
-       "erkl": "aufmerksam und langsam, damit nichts passiert"
-      },
-      {
-       "de": "der Niederschlag",
-       "im_text": "Niederschläge",
-       "erkl": "Regen, Schnee oder Hagel"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was bremst heute die Sonne?",
-       "optionen": [
-        "Nebel und Hochnebel",
-        "starker Wind",
-        "Gewitter"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im Süden und Osten kann es glatt werden.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Es kommt bald sehr viel Neuschnee.",
-       "richtig": false,
-       "erkl": "Größere Mengen Neuschnee sind vorerst nicht in Sicht."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie kalt kann es in manchen Alpentälern werden?",
-         "bis zu minus zwölf Grad"
-        ],
-        [
-         "Wo scheint am Sonntag oft die Sonne?",
-         "im Westen und im Gebirge"
-        ],
-        [
-         "Woher kommen ab Sonntagabend neue Niederschläge?",
-         "von Nordwesten"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Was sollte man tun, wenn man unterwegs ist?",
-       "loesung": "Man sollte vorsichtig sein."
-      }
-     ],
-     "diskussion": [
-      "Wie ist der Winter dort, wo du wohnst?",
-      "Gehst du bei Kälte lieber in die Berge oder bleibst du zu Hause?",
-      "Was gehört für dich zum Advent?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung: Wörter aus der Stunde",
-       "anweisung": "Ergänze das passende Wort.",
-       "items": [
-        {
-         "text": "___, auf der Straße ist es glatt! (Nomen von „vorsichtig“)",
-         "loesung": [
-          "Vorsicht"
-         ]
-        },
-        {
-         "text": "Im Dezember ___ es in den Alpen oft. (schneien)",
-         "loesung": [
-          "schneit"
-         ]
-        },
-        {
-         "text": "Nach der Uni gehe ich zu ___ nach Hause.",
-         "loesung": [
-          "Fuß"
-         ]
-        },
-        {
-         "text": "In Österreich ist es im Dezember ___ kalt. (wie immer, normalerweise)",
-         "loesung": [
-          "üblicherweise",
-          "normalerweise"
-         ]
-        },
-        {
-         "text": "Du bist beim Fahren sehr ___.",
-         "loesung": [
-          "vorsichtig"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (27.11.): vorsichtig – die Vorsicht, zu Fuß, üblicherweise, schneien → es schneit."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen und Fälle",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Nach ___ Wintereinbruch bleibt es kalt.",
-         "optionen": [
-          "dem",
-          "den",
-          "der"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Meteorologen warnen vor ___ Glätte.",
-         "optionen": [
-          "der",
-          "die",
-          "den"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Am Wochenende fahren wir in ___ Berge.",
-         "optionen": [
-          "die",
-          "den",
-          "der"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Trotz ___ Kälte scheint im Gebirge die Sonne.",
-         "optionen": [
-          "der",
-          "die",
-          "dem"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "nach, vor (warnen vor) + Dativ. in + Akkusativ bei einer Richtung (wohin?). trotz + Genitiv."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle das richtige Hilfsverb.",
-       "items": [
-        {
-         "text": "Letzte Woche ___ der Winter gekommen.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "In Wien ___ es viel geschneit.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Temperaturen ___ stark gesunken.",
-         "optionen": [
-          "sind",
-          "haben"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich ___ auf dem Gehweg ausgerutscht.",
-         "optionen": [
-          "bin",
-          "habe"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "sein: Bewegung und Veränderung (kommen, sinken, ausrutschen). haben: Wetterverben wie schneien und regnen."
-      }
-     ]
-    },
-    {
-     "kategorie": "Umwelt",
-     "titel": "Tanker sinkt vor Ibiza – Sorge um das Mittelmeer",
-     "text": "Vor der spanischen Insel Ibiza ist am Donnerstag der Tanker „Med Emre“ gesunken. Das Schiff fuhr unter maltesischer Flagge und war mit rund 7000 Tonnen Diesel auf dem Weg von Algeciras nach Barcelona. Etwa 46 Kilometer vor der Küste drang aus bisher ungeklärter Ursache Wasser in den Rumpf ein. Ein Seemann kam ums Leben.\n\nDie Behörden haben einen knapp fünf Kilometer langen Ölfilm entdeckt und einen Notfallplan aktiviert. Die Regierung betont aber, dass bisher keine Verschmutzung an der Küste festgestellt wurde. Umweltschützer sind trotzdem besorgt: Das Mittelmeer ist ein fast geschlossenes Meer mit viel Schiffsverkehr, und Öl kann Fischen, Vögeln und Pflanzen lange schaden.",
-     "vokabeln": [
-      {
-       "de": "die Flagge",
-       "im_text": "Flagge",
-       "erkl": "ein Stück Stoff mit den Farben eines Landes"
-      },
-      {
-       "de": "rund",
-       "im_text": "rund",
-       "erkl": "ungefähr, etwa"
-      },
-      {
-       "de": "eindringen",
-       "im_text": "drang",
-       "erkl": "in etwas hineinkommen, obwohl es nicht sein soll"
-      },
-      {
-       "de": "die Ursache",
-       "im_text": "Ursache",
-       "erkl": "der Grund, warum etwas passiert"
-      },
-      {
-       "de": "der Rumpf",
-       "im_text": "Rumpf",
-       "erkl": "der untere Hauptteil eines Schiffes"
-      },
-      {
-       "de": "die Verschmutzung",
-       "im_text": "Verschmutzung",
-       "erkl": "etwas wird schmutzig, zum Beispiel durch Öl"
-      },
-      {
-       "de": "besorgt",
-       "im_text": "besorgt",
-       "erkl": "man hat Angst, dass etwas Schlimmes passiert"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was hatte der Tanker geladen?",
-       "optionen": [
-        "Diesel",
-        "Rohöl",
-        "Autos"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Man weiß schon genau, warum das Schiff gesunken ist.",
-       "richtig": false,
-       "erkl": "Die Ursache ist bisher ungeklärt."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Bisher hat man an der Küste keine Verschmutzung festgestellt.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie weit war das Schiff von der Küste entfernt?",
-         "etwa 46 Kilometer"
-        ],
-        [
-         "Wohin wollte das Schiff fahren?",
-         "nach Barcelona"
-        ],
-        [
-         "Wie lang ist der Ölfilm?",
-         "knapp fünf Kilometer"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum sind Umweltschützer besorgt?",
-       "loesung": "Weil das Mittelmeer fast geschlossen ist, viel Schiffsverkehr hat und Öl den Tieren und Pflanzen lange schaden kann."
-      }
-     ],
-     "diskussion": [
-      "Isst du gern Fisch aus dem Mittelmeer? Macht dir so eine Nachricht Sorgen?",
-      "Wer sollte für solche Schäden bezahlen?",
-      "Sollte man alte Tanker verbieten?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben im Perfekt",
-       "anweisung": "Schreib das Partizip.",
-       "items": [
-        {
-         "text": "Wasser ist in den Rumpf ___. (eindringen)",
-         "loesung": [
-          "eingedrungen"
-         ]
-        },
-        {
-         "text": "Die Behörden haben einen Ölfilm ___. (feststellen)",
-         "loesung": [
-          "festgestellt"
-         ]
-        },
-        {
-         "text": "Ich habe den Schnee vor dem Haus ___. (wegräumen)",
-         "loesung": [
-          "weggeräumt"
-         ]
-        },
-        {
-         "text": "Das Schiff ist in Algeciras ___. (abfahren)",
-         "loesung": [
-          "abgefahren"
-         ]
-        }
-       ],
-       "regel": "Trennbare Verben: -ge- steht zwischen Vorsilbe und Stamm (eingedrungen, festgestellt, abgefahren)."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Verb und Nomen",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "verschmutzen",
-         "die Verschmutzung"
-        ],
-        [
-         "entdecken",
-         "die Entdeckung"
-        ],
-        [
-         "warnen",
-         "die Warnung"
-        ],
-        [
-         "bedrohen",
-         "die Bedrohung"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "Wähle die richtige Satzergänzung.",
-       "items": [
-        {
-         "text": "Die Regierung betont, dass …",
-         "optionen": [
-          "bisher keine Verschmutzung festgestellt wurde.",
-          "bisher wurde keine Verschmutzung festgestellt."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Man weiß noch nicht, warum …",
-         "optionen": [
-          "das Schiff gesunken ist.",
-          "ist das Schiff gesunken."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Umweltschützer sind besorgt, weil …",
-         "optionen": [
-          "Öl den Tieren lange schaden kann.",
-          "Öl kann den Tieren lange schaden."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wenn …, ist das schlimm für die Strände.",
-         "optionen": [
-          "das Öl an die Küste kommt",
-          "kommt das Öl an die Küste"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Im Nebensatz (weil, wenn, dass, ob, wann, warum …) steht das konjugierte Verb am Ende."
-      }
      ]
     }
    ]

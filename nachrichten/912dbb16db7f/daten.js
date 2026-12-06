@@ -4,6 +4,911 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-06",
+   "nachrichten": [
+    {
+     "kategorie": "Wirtschaft",
+     "titel": "Mercedes: Alle Werke bleiben offen",
+     "text": "Monatelang hat es bei Mercedes-Benz Streit gegeben. Die Firma wollte Kosten sparen, und viele Beschäftigte hatten Angst um ihre Arbeit. Man hat sogar über die Schließung von Werken gesprochen.\n\nJetzt haben Mercedes, der Betriebsrat und die Gewerkschaft IG Metall einen Kompromiss gefunden: Alle Werke in Deutschland bleiben. Dafür arbeiten die Beschäftigten pro Woche zweieinhalb Stunden mehr, ohne zusätzliches Geld. Mercedes will im Gegenzug über sieben Milliarden Euro in die deutschen Werke investieren. Beide Seiten müssen noch zustimmen.",
+     "vokabeln": [
+      {
+       "de": "das Werk",
+       "im_text": "Werke",
+       "erkl": "eine große Fabrik"
+      },
+      {
+       "de": "die Beschäftigten",
+       "im_text": "Beschäftigte",
+       "erkl": "Menschen, die in einer Firma arbeiten"
+      },
+      {
+       "de": "die Schließung",
+       "im_text": "Schließung",
+       "erkl": "etwas wird für immer zugemacht, zum Beispiel ein Werk"
+      },
+      {
+       "de": "der Betriebsrat",
+       "im_text": "Betriebsrat",
+       "erkl": "eine Gruppe in einer Firma, sie spricht für die Arbeiter"
+      },
+      {
+       "de": "die Gewerkschaft",
+       "im_text": "Gewerkschaft",
+       "erkl": "eine Organisation, sie kämpft für die Rechte von Arbeitern"
+      },
+      {
+       "de": "der Kompromiss",
+       "im_text": "Kompromiss",
+       "erkl": "jede Seite bekommt einen Teil von dem, was sie will"
+      },
+      {
+       "de": "investieren",
+       "im_text": "investieren",
+       "erkl": "Geld in etwas stecken, damit es besser wird"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Worüber hat es Streit gegeben?",
+       "optionen": [
+        "über Kosten und die Zukunft der Werke",
+        "über neue Automodelle",
+        "über den Urlaub"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Ein Werk in Deutschland macht zu.",
+       "richtig": false,
+       "erkl": "Alle Werke in Deutschland bleiben."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Beschäftigten bekommen für die Mehrarbeit kein zusätzliches Geld.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie viele Stunden mehr arbeiten sie?",
+         "zweieinhalb Stunden pro Woche"
+        ],
+        [
+         "Wie viel Geld will Mercedes investieren?",
+         "über sieben Milliarden Euro"
+        ],
+        [
+         "Wer muss noch zustimmen?",
+         "beide Seiten"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Was bekommen die Beschäftigten, und was bekommt Mercedes?",
+       "loesung": "Die Beschäftigten behalten ihre Werke, Mercedes bekommt mehr Arbeitszeit ohne zusätzliches Geld."
+      }
+     ],
+     "diskussion": [
+      "Würdest du mehr arbeiten, damit dein Job sicher ist?",
+      "Ist ein Kompromiss immer gut? Warum (nicht)?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Gegenteile",
+       "anweisung": "Schreib das Gegenteil.",
+       "items": [
+        {
+         "text": "mehr ↔ ___",
+         "loesung": [
+          "weniger"
+         ]
+        },
+        {
+         "text": "offen ↔ ___",
+         "loesung": [
+          "geschlossen",
+          "zu"
+         ]
+        },
+        {
+         "text": "sparen ↔ Geld ___",
+         "loesung": [
+          "ausgeben"
+         ]
+        },
+        {
+         "text": "alle ↔ ___",
+         "loesung": [
+          "keine",
+          "niemand"
+         ]
+        }
+       ],
+       "regel": "Gegenteile helfen beim Lernen: mehr ↔ weniger, sparen ↔ ausgeben."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "weil: Verb am Ende",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Die Beschäftigten hatten Angst, weil …",
+         "optionen": [
+          "die Firma wollte Kosten sparen.",
+          "die Firma Kosten sparen wollte."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Mercedes investiert, weil die Werke modern …",
+         "optionen": [
+          "bleiben sollen.",
+          "sollen bleiben."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Alle sind froh, weil kein Werk …",
+         "optionen": [
+          "zumacht.",
+          "macht zu."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Nach weil steht das Verb am Ende. Trennbare Verben bleiben dann zusammen: weil kein Werk zumacht."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "deswegen + Verb",
+       "anweisung": "Ergänze das Verb.",
+       "items": [
+        {
+         "text": "Die Firma will sparen. Deswegen ___ die Beschäftigten mehr. (arbeiten)",
+         "loesung": [
+          "arbeiten"
+         ]
+        },
+        {
+         "text": "Kein Werk macht zu. Deswegen ___ viele Menschen froh. (sein)",
+         "loesung": [
+          "sind"
+         ]
+        },
+        {
+         "text": "Ich habe eine Kündigung bekommen. Deswegen ___ ich einen neuen Job. (suchen)",
+         "loesung": [
+          "suche"
+         ]
+        }
+       ],
+       "regel": "Nach deswegen kommt sofort das Verb, dann das Subjekt. Wiederholung (15.11.): die Kündigung."
+      }
+     ]
+    },
+    {
+     "kategorie": "Musik",
+     "titel": "Ralph Siegel ist gestorben",
+     "text": "Der Komponist Ralph Siegel ist am Freitag in München gestorben. Er war 81 Jahre alt. Seine Familie hat die Nachricht bestätigt. Im Sommer war er schwer krank und lange im Krankenhaus.\n\nSiegel hat sehr viele Schlager geschrieben. Besonders bekannt ist er für den Eurovision Song Contest: 1982 hat die junge Sängerin Nicole mit seinem Lied „Ein bisschen Frieden“ gewonnen. Das war der erste Sieg für Deutschland. Danach hat Siegel noch viele Male Lieder für den Wettbewerb geschrieben.",
+     "vokabeln": [
+      {
+       "de": "der Komponist",
+       "im_text": "Komponist",
+       "erkl": "eine Person, sie schreibt Musik"
+      },
+      {
+       "de": "bestätigen",
+       "im_text": "bestätigt",
+       "erkl": "sagen: Ja, das stimmt."
+      },
+      {
+       "de": "schwer krank",
+       "im_text": "schwer krank",
+       "erkl": "sehr krank"
+      },
+      {
+       "de": "der Schlager",
+       "im_text": "Schlager",
+       "erkl": "ein einfaches, deutsches Pop-Lied"
+      },
+      {
+       "de": "besonders",
+       "im_text": "Besonders",
+       "erkl": "mehr als normal"
+      },
+      {
+       "de": "der Sieg",
+       "im_text": "Sieg",
+       "erkl": "man gewinnt"
+      },
+      {
+       "de": "der Wettbewerb",
+       "im_text": "Wettbewerb",
+       "erkl": "viele machen mit, und einer gewinnt"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was war Ralph Siegel von Beruf?",
+       "optionen": [
+        "Sänger",
+        "Komponist",
+        "Schauspieler"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Siegel ist 81 Jahre alt geworden.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Nicole hat 1982 den Eurovision Song Contest verloren.",
+       "richtig": false,
+       "erkl": "Sie hat mit „Ein bisschen Frieden“ gewonnen."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wo ist Siegel gestorben?",
+         "in München"
+        ],
+        [
+         "Wer hat die Nachricht bestätigt?",
+         "seine Familie"
+        ],
+        [
+         "Wann hat Nicole gewonnen?",
+         "1982"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Siehst du den Eurovision Song Contest gern? Warum (nicht)?",
+      "Welches Lied aus deinem Land kennt dort jeder?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Musik-Wörter",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Komponist",
+         "schreibt die Musik"
+        ],
+        [
+         "die Sängerin",
+         "singt das Lied"
+        ],
+        [
+         "das Publikum",
+         "hört zu und klatscht"
+        ],
+        [
+         "der Wettbewerb",
+         "am Ende gibt es einen Sieger"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "werden",
+       "anweisung": "Ergänze die richtige Form von werden.",
+       "items": [
+        {
+         "text": "Ich ___ nächstes Jahr 22.",
+         "loesung": [
+          "werde"
+         ]
+        },
+        {
+         "text": "Du ___ sicher ein guter Sänger.",
+         "loesung": [
+          "wirst"
+         ]
+        },
+        {
+         "text": "Wir ___ dieses Lied nie vergessen.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "Das alte Lied ___ wieder populär.",
+         "loesung": [
+          "wird"
+         ]
+        }
+       ],
+       "regel": "werden: ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden. Wiederholung (15.11.)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: sein oder haben?",
+       "anweisung": "Wähle das richtige Hilfsverb.",
+       "items": [
+        {
+         "text": "Siegel ___ in München gestorben.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Nicole ___ 1982 gewonnen.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Er ___ viele Lieder geschrieben.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich ___ nach Wien gefahren.",
+         "optionen": [
+          "habe",
+          "bin"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Perfekt mit sein: Bewegung (fahren) oder Veränderung (sterben). Sonst meistens mit haben."
+      }
+     ]
+    },
+    {
+     "kategorie": "Arbeit",
+     "titel": "USA: Weniger Jobs im November",
+     "text": "In den USA gibt es neue Zahlen zum Arbeitsmarkt. Im November ist die Zahl der Jobs um etwa 6.000 gesunken. Experten haben mit einem Plus von über 80.000 Jobs gerechnet. Die Arbeitslosenquote ist trotzdem leicht gesunken: von 4,1 auf 4,0 Prozent. Der Grund: Weniger Menschen suchen überhaupt eine Arbeit.\n\nWer arbeitslos ist, sucht im Durchschnitt über 27 Wochen nach einem neuen Job. Auch die Löhne steigen langsamer: Sie sind nur um drei Prozent höher als vor einem Jahr.",
+     "vokabeln": [
+      {
+       "de": "der Arbeitsmarkt",
+       "im_text": "Arbeitsmarkt",
+       "erkl": "alle Jobs und alle Menschen, die Arbeit suchen"
+      },
+      {
+       "de": "sinken",
+       "im_text": "gesunken",
+       "erkl": "weniger werden"
+      },
+      {
+       "de": "rechnen mit",
+       "im_text": "gerechnet",
+       "erkl": "etwas erwarten"
+      },
+      {
+       "de": "die Arbeitslosenquote",
+       "im_text": "Arbeitslosenquote",
+       "erkl": "wie viel Prozent der Menschen keine Arbeit haben"
+      },
+      {
+       "de": "der Durchschnitt",
+       "im_text": "Durchschnitt",
+       "erkl": "der normale, mittlere Wert"
+      },
+      {
+       "de": "der Lohn",
+       "im_text": "Löhne",
+       "erkl": "das Geld, das man für die Arbeit bekommt"
+      },
+      {
+       "de": "steigen",
+       "im_text": "steigen",
+       "erkl": "mehr werden"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was ist im November mit der Zahl der Jobs passiert?",
+       "optionen": [
+        "Sie ist stark gestiegen.",
+        "Sie ist leicht gesunken.",
+        "Sie ist gleich geblieben."
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Experten haben mit weniger Jobs gerechnet.",
+       "richtig": false,
+       "erkl": "Sie haben mit einem Plus von über 80.000 Jobs gerechnet."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Arbeitslosenquote ist auf 4,0 Prozent gesunken.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum ist die Arbeitslosenquote gesunken?",
+       "loesung": "Weil weniger Menschen überhaupt eine Arbeit suchen."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie lange sucht man im Durchschnitt einen Job?",
+         "über 27 Wochen"
+        ],
+        [
+         "Um wie viel sind die Löhne höher?",
+         "um drei Prozent"
+        ],
+        [
+         "Um wie viele ist die Zahl der Jobs gesunken?",
+         "um etwa 6.000"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Ist es in Österreich leicht, einen Job zu finden?",
+      "Möchtest du einmal in den USA arbeiten? Warum (nicht)?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Gegenteile",
+       "anweisung": "Schreib das Gegenteil.",
+       "items": [
+        {
+         "text": "steigen ↔ ___",
+         "loesung": [
+          "sinken"
+         ]
+        },
+        {
+         "text": "arbeitslos ↔ ___",
+         "loesung": [
+          "beschäftigt",
+          "berufstätig"
+         ]
+        },
+        {
+         "text": "langsamer ↔ ___",
+         "loesung": [
+          "schneller"
+         ]
+        },
+        {
+         "text": "höher ↔ ___",
+         "loesung": [
+          "niedriger",
+          "tiefer"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (15.11.): beschäftigt = hat Arbeit, ist angestellt."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "weil: Verb am Ende",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Die Quote ist gesunken, weil weniger Menschen …",
+         "optionen": [
+          "eine Arbeit suchen.",
+          "suchen eine Arbeit."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Viele sind unzufrieden, weil …",
+         "optionen": [
+          "die Löhne steigen langsam.",
+          "die Löhne langsam steigen."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Er sucht schon lange, weil er keinen Job …",
+         "optionen": [
+          "findet.",
+          "hat gefunden."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Nach weil steht das konjugierte Verb ganz am Ende."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt mit sein oder haben",
+       "anweisung": "Schreib ist, sind, hat oder haben.",
+       "items": [
+        {
+         "text": "Die Zahl der Jobs ___ gesunken.",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Die Experten ___ mit mehr Jobs gerechnet.",
+         "loesung": [
+          "haben"
+         ]
+        },
+        {
+         "text": "Die Löhne ___ um drei Prozent gestiegen.",
+         "loesung": [
+          "sind"
+         ]
+        }
+       ],
+       "regel": "sinken und steigen sind Veränderungen → Perfekt mit sein."
+      }
+     ]
+    },
+    {
+     "kategorie": "Politik",
+     "titel": "Belgien: Streit um das Geld",
+     "text": "In Belgien gibt es eine Regierungskrise. In der Regierung von Premierminister Bart De Wever sind fünf Parteien. Seit Monaten streiten sie über den Haushalt für das nächste Jahr. Der Staat muss rund zehn Milliarden Euro sparen.\n\nDie Partei Vooruit will lieber höhere Steuern für sehr reiche Menschen. So muss man weniger bei der Gesundheit sparen. Am Montag treffen sich die Parteien wieder. De Wever sagt: Ohne Einigung bis Ende des Jahres ist die Regierung am Ende.",
+     "vokabeln": [
+      {
+       "de": "die Regierungskrise",
+       "im_text": "Regierungskrise",
+       "erkl": "die Regierung hat große Probleme und kann vielleicht nicht weiterarbeiten"
+      },
+      {
+       "de": "die Partei",
+       "im_text": "Parteien",
+       "erkl": "eine Gruppe in der Politik mit gleichen Ideen"
+      },
+      {
+       "de": "der Haushalt",
+       "im_text": "Haushalt",
+       "erkl": "hier: der Plan, wie viel Geld der Staat ausgibt"
+      },
+      {
+       "de": "die Steuern",
+       "im_text": "Steuern",
+       "erkl": "Geld, das man an den Staat zahlen muss"
+      },
+      {
+       "de": "reich",
+       "im_text": "reiche",
+       "erkl": "mit sehr viel Geld"
+      },
+      {
+       "de": "sich treffen",
+       "im_text": "treffen sich",
+       "erkl": "zusammenkommen"
+      },
+      {
+       "de": "die Einigung",
+       "im_text": "Einigung",
+       "erkl": "am Ende sagen alle Ja zu einer Lösung"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Worüber streiten die Parteien?",
+       "optionen": [
+        "über den Haushalt",
+        "über Fußball",
+        "über eine neue Hauptstadt"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "In der Regierung sind drei Parteien.",
+       "richtig": false,
+       "erkl": "Es sind fünf Parteien."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Vooruit will höhere Steuern für sehr reiche Menschen.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie viel muss der Staat sparen?",
+         "rund zehn Milliarden Euro"
+        ],
+        [
+         "Wann treffen sich die Parteien wieder?",
+         "am Montag"
+        ],
+        [
+         "Bis wann braucht man eine Einigung?",
+         "bis Ende des Jahres"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Sollen reiche Menschen mehr Steuern zahlen? Warum (nicht)?",
+      "Wo sollte ein Staat zuerst sparen – und wo nie?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -ung",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "sich einigen → die ___",
+         "loesung": [
+          "Einigung"
+         ]
+        },
+        {
+         "text": "regieren → die ___",
+         "loesung": [
+          "Regierung"
+         ]
+        },
+        {
+         "text": "zahlen → die ___",
+         "loesung": [
+          "Zahlung"
+         ]
+        },
+        {
+         "text": "kürzen → die ___",
+         "loesung": [
+          "Kürzung"
+         ]
+        }
+       ],
+       "regel": "Verb → Nomen mit -ung. Diese Nomen sind immer feminin: die Einigung."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "deswegen + Verb",
+       "anweisung": "Ergänze das Verb.",
+       "items": [
+        {
+         "text": "Der Staat hat zu wenig Geld. Deswegen ___ er sparen. (müssen)",
+         "loesung": [
+          "muss"
+         ]
+        },
+        {
+         "text": "Die Parteien sind nicht einig. Deswegen ___ sie sich am Montag wieder. (treffen)",
+         "loesung": [
+          "treffen"
+         ]
+        },
+        {
+         "text": "Ich zahle viele Steuern. Deswegen ___ ich wenig Geld übrig. (haben)",
+         "loesung": [
+          "habe"
+         ]
+        }
+       ],
+       "regel": "deswegen steht auf Position 1, das Verb auf Position 2: Deswegen muss er sparen."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt mit haben",
+       "anweisung": "Ergänze hat oder haben.",
+       "items": [
+        {
+         "text": "Die Parteien ___ lange gestritten.",
+         "loesung": [
+          "haben"
+         ]
+        },
+        {
+         "text": "Die Regierung ___ keine Einigung gefunden.",
+         "loesung": [
+          "hat"
+         ]
+        },
+        {
+         "text": "De Wever ___ ein neues Treffen geplant.",
+         "loesung": [
+          "hat"
+         ]
+        }
+       ],
+       "regel": "Perfekt: haben + Partizip II (gestritten, gefunden, geplant)."
+      }
+     ]
+    },
+    {
+     "kategorie": "Kunst",
+     "titel": "100 Jahre nach Monets Tod",
+     "text": "Am 5. Dezember 1926 ist der französische Maler Claude Monet in Giverny gestorben, 86 Jahre alt. Jetzt, genau 100 Jahre später, feiert Paris ihn mit Ausstellungen in drei Museen. Im Musée de l'Orangerie kann man bis zum 25. Januar rund 40 Bilder von Monet sehen. Dort hängen auch seine acht riesigen Seerosen-Bilder.\n\nMonet war einer der wichtigsten Maler des Impressionismus. Er hat oft draußen gemalt und das Licht zu verschiedenen Tageszeiten gezeigt. Sein Garten in Giverny liegt etwa 75 Kilometer von Paris entfernt.",
+     "vokabeln": [
+      {
+       "de": "der Maler",
+       "im_text": "Maler",
+       "erkl": "eine Person, sie malt Bilder"
+      },
+      {
+       "de": "die Ausstellung",
+       "im_text": "Ausstellungen",
+       "erkl": "Bilder oder Dinge, die ein Museum für eine Zeit zeigt"
+      },
+      {
+       "de": "riesig",
+       "im_text": "riesigen",
+       "erkl": "sehr, sehr groß"
+      },
+      {
+       "de": "die Seerose",
+       "im_text": "Seerosen",
+       "erkl": "eine Blume, sie schwimmt auf dem Wasser"
+      },
+      {
+       "de": "draußen",
+       "im_text": "draußen",
+       "erkl": "nicht im Haus"
+      },
+      {
+       "de": "das Licht",
+       "im_text": "Licht",
+       "erkl": "das Helle, zum Beispiel von der Sonne"
+      },
+      {
+       "de": "entfernt",
+       "im_text": "entfernt",
+       "erkl": "mit Abstand, weg von einem Ort"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Warum feiert Paris Monet gerade jetzt?",
+       "optionen": [
+        "Er hat Geburtstag.",
+        "Er ist vor 100 Jahren gestorben.",
+        "Man hat ein neues Bild gefunden."
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Monet ist mit 86 Jahren gestorben.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Ausstellung in der Orangerie läuft bis Ende Dezember.",
+       "richtig": false,
+       "erkl": "Sie läuft bis zum 25. Januar."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie viele Bilder zeigt die Orangerie?",
+         "rund 40"
+        ],
+        [
+         "Wie viele Seerosen-Bilder hängen dort?",
+         "acht"
+        ],
+        [
+         "Wie weit ist Giverny von Paris entfernt?",
+         "etwa 75 Kilometer"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welche Bilder oder Maler gefallen dir?",
+      "Gehst du im Urlaub gern ins Museum? Warum (nicht)?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Kunst-Wörter",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Maler",
+         "malt Bilder"
+        ],
+        [
+         "das Museum",
+         "zeigt Kunst"
+        ],
+        [
+         "die Ausstellung",
+         "Bilder für eine bestimmte Zeit"
+        ],
+        [
+         "der Garten",
+         "Blumen und Bäume"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Partizip II",
+       "anweisung": "Schreib das Partizip.",
+       "items": [
+        {
+         "text": "malen → Monet hat viel ___.",
+         "loesung": [
+          "gemalt"
+         ]
+        },
+        {
+         "text": "sterben → Er ist 1926 ___.",
+         "loesung": [
+          "gestorben"
+         ]
+        },
+        {
+         "text": "zeigen → Er hat das Licht ___.",
+         "loesung": [
+          "gezeigt"
+         ]
+        },
+        {
+         "text": "fahren → Wir sind nach Giverny ___.",
+         "loesung": [
+          "gefahren"
+         ]
+        }
+       ],
+       "regel": "Partizip II: ge…t (gemalt, gezeigt) oder ge…en (gestorben, gefahren)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "deswegen + Verb",
+       "anweisung": "Ergänze das Verb.",
+       "items": [
+        {
+         "text": "Monet ist vor 100 Jahren gestorben. Deswegen ___ Paris ihn jetzt. (feiern)",
+         "loesung": [
+          "feiert"
+         ]
+        },
+        {
+         "text": "Die Ausstellung ist sehr beliebt. Deswegen ___ man die Tickets früh kaufen. (sollen)",
+         "loesung": [
+          "sollte",
+          "soll"
+         ]
+        },
+        {
+         "text": "Giverny liegt nicht weit von Paris. Deswegen ___ viele Touristen dorthin. (fahren)",
+         "loesung": [
+          "fahren"
+         ]
+        }
+       ],
+       "regel": "Nach deswegen: zuerst das Verb, dann das Subjekt."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-05",
    "nachrichten": [
     {
@@ -1866,953 +2771,6 @@ window.NACHRICHTEN = {
         }
        ],
        "regel": "Wiederholung (15.11.): Norden, Süden, Osten, Westen. die Küste – die Ostküste."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-28",
-   "nachrichten": [
-    {
-     "kategorie": "Politik",
-     "titel": "Neuseeland: Die Wahl hat keinen klaren Sieger",
-     "text": "Neuseeland hat am 7. November ein neues Parlament gewählt. Jetzt, drei Wochen später, ist das Endergebnis da. Die Regierung von Premierminister Christopher Luxon hat ein Problem: Sie hat 65 von 130 Sitzen. Für eine Mehrheit braucht sie aber 66 Sitze.\n\nDie Opposition hat 58 Sitze. Eine kleine Partei ist jetzt sehr wichtig: die Opportunity Party. Sie ist zum ersten Mal im Parlament und hat sieben Sitze. Jetzt muss Luxon mit ihr sprechen. Wenn die Gespräche nicht funktionieren, gibt es vielleicht eine neue Wahl.",
-     "vokabeln": [
-      {
-       "de": "wählen",
-       "im_text": "gewählt",
-       "erkl": "bei einer Wahl seine Stimme für eine Person oder Partei abgeben"
-      },
-      {
-       "de": "das Parlament",
-       "im_text": "Parlament",
-       "erkl": "die Gruppe von Politikern, die die Gesetze für ein Land macht"
-      },
-      {
-       "de": "das Endergebnis",
-       "im_text": "Endergebnis",
-       "erkl": "das letzte, offizielle Ergebnis"
-      },
-      {
-       "de": "der Sitz",
-       "im_text": "Sitzen",
-       "erkl": "ein Platz für einen Politiker im Parlament"
-      },
-      {
-       "de": "die Mehrheit",
-       "im_text": "Mehrheit",
-       "erkl": "mehr als die Hälfte"
-      },
-      {
-       "de": "die Opposition",
-       "im_text": "Opposition",
-       "erkl": "die Parteien, die nicht in der Regierung sind"
-      },
-      {
-       "de": "das Gespräch",
-       "im_text": "Gespräche",
-       "erkl": "Menschen reden miteinander über ein Thema"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Sitze hat die Regierung?",
-       "optionen": [
-        "58",
-        "65",
-        "66"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Opportunity Party ist schon lange im Parlament.",
-       "richtig": false,
-       "erkl": "Sie ist zum ersten Mal im Parlament."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Für eine Mehrheit braucht man 66 Sitze.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann hat Neuseeland gewählt?",
-         "am 7. November"
-        ],
-        [
-         "Wie viele Sitze hat die Opposition?",
-         "58"
-        ],
-        [
-         "Wer ist Premierminister?",
-         "Christopher Luxon"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Was passiert vielleicht, wenn die Gespräche nicht funktionieren?",
-       "loesung": "Es gibt vielleicht eine neue Wahl."
-      }
-     ],
-     "diskussion": [
-      "Wie oft wählt man in deinem Land ein neues Parlament?",
-      "Findest du es gut, wenn eine kleine Partei so wichtig ist? Warum (nicht)?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "klein",
-         "groß"
-        ],
-        [
-         "neu",
-         "alt"
-        ],
-        [
-         "die Mehrheit",
-         "die Minderheit"
-        ],
-        [
-         "später",
-         "früher"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Schreib „hat“, „haben“ oder „ist“.",
-       "items": [
-        {
-         "text": "Neuseeland ___ ein neues Parlament gewählt.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Die Partei ___ zum ersten Mal ins Parlament gekommen.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Die Menschen ___ drei Wochen auf das Ergebnis gewartet.",
-         "loesung": [
-          "haben"
-         ]
-        },
-        {
-         "text": "Luxon ___ mit der Partei gesprochen.",
-         "loesung": [
-          "hat"
-         ]
-        }
-       ],
-       "regel": "sein: Bewegung (kommen, gehen, fahren). haben: die meisten anderen Verben (wählen, warten, sprechen)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "weil: Verb am Ende",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Luxon muss mit der Partei sprechen, weil …",
-         "optionen": [
-          "er keine Mehrheit hat.",
-          "er hat keine Mehrheit."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Partei ist wichtig, weil …",
-         "optionen": [
-          "sie sieben Sitze hat.",
-          "sie hat sieben Sitze."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Es gibt vielleicht eine neue Wahl, weil …",
-         "optionen": [
-          "die Regierung zu wenig Sitze hat.",
-          "die Regierung hat zu wenig Sitze."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich lese die Nachrichten, weil …",
-         "optionen": [
-          "ich Politik interessant finde.",
-          "ich finde Politik interessant."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (15.11.): Nach „weil“ steht das Verb immer am Ende."
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Tennis: Italien steht wieder im Finale",
-     "text": "Im Davis Cup in Bologna hat Italien am Freitag gegen Tschechien gespielt. Das Spiel war sehr spannend. Am Ende hat Italien 2:1 gewonnen. Der Held war Lorenzo Musetti: Er hat zuerst sein Einzel gewonnen und dann mit Andrea Vavassori auch das Doppel. Der Star Jannik Sinner hat nicht mitgespielt.\n\nItalien steht jetzt schon zum vierten Mal hintereinander im Finale. Das Finale ist am Sonntag. Der Gegner kommt heute: Spanien spielt gegen Großbritannien.",
-     "vokabeln": [
-      {
-       "de": "spannend",
-       "im_text": "spannend",
-       "erkl": "so interessant, dass man unbedingt wissen will, wie es weitergeht"
-      },
-      {
-       "de": "gewinnen",
-       "im_text": "gewonnen",
-       "erkl": "in einem Spiel besser sein als der andere und Erster werden"
-      },
-      {
-       "de": "der Held",
-       "im_text": "Held",
-       "erkl": "eine Person, die etwas Großes geschafft hat"
-      },
-      {
-       "de": "das Einzel",
-       "im_text": "Einzel",
-       "erkl": "ein Spiel mit nur einem Spieler auf jeder Seite"
-      },
-      {
-       "de": "das Doppel",
-       "im_text": "Doppel",
-       "erkl": "ein Spiel mit zwei Spielern auf jeder Seite"
-      },
-      {
-       "de": "hintereinander",
-       "im_text": "hintereinander",
-       "erkl": "ohne Pause, eins nach dem anderen"
-      },
-      {
-       "de": "der Gegner",
-       "im_text": "Gegner",
-       "erkl": "die Person oder das Team, gegen das man spielt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Gegen wen hat Italien gespielt?",
-       "optionen": [
-        "gegen Spanien",
-        "gegen Tschechien",
-        "gegen Großbritannien"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Jannik Sinner hat für Italien gespielt.",
-       "richtig": false,
-       "erkl": "Er hat nicht mitgespielt."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Finale ist am Sonntag.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo ist der Davis Cup?",
-         "in Bologna"
-        ],
-        [
-         "Wie ist das Ergebnis?",
-         "2:1 für Italien"
-        ],
-        [
-         "Wer spielt heute?",
-         "Spanien und Großbritannien"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Was hat Musetti gewonnen?",
-       "loesung": "Er hat sein Einzel und das Doppel gewonnen."
-      }
-     ],
-     "diskussion": [
-      "Spielst du gern Tennis oder schaust du gern Tennis?",
-      "Für wen bist du im Finale? Warum?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "gewinnen",
-         "verlieren"
-        ],
-        [
-         "spannend",
-         "langweilig"
-        ],
-        [
-         "der Gegner",
-         "der Mitspieler"
-        ],
-        [
-         "zuerst",
-         "zum Schluss"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Schreib das Partizip.",
-       "items": [
-        {
-         "text": "gewinnen → hat ___",
-         "loesung": [
-          "gewonnen"
-         ]
-        },
-        {
-         "text": "spielen → hat ___",
-         "loesung": [
-          "gespielt"
-         ]
-        },
-        {
-         "text": "mitspielen → hat ___",
-         "loesung": [
-          "mitgespielt"
-         ]
-        },
-        {
-         "text": "kommen → ist ___",
-         "loesung": [
-          "gekommen"
-         ]
-        }
-       ],
-       "regel": "Regelmäßig: ge- + Stamm + -t (gespielt). Unregelmäßig oft mit -en (gewonnen, gekommen). Trennbar: ge in der Mitte (mitgespielt)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "deswegen + Verb",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Italien hat gewonnen, deswegen …",
-         "optionen": [
-          "steht Italien im Finale.",
-          "Italien steht im Finale."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Musetti hat super gespielt, deswegen …",
-         "optionen": [
-          "sind die Fans glücklich.",
-          "die Fans sind glücklich."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Das Spiel war spannend, deswegen …",
-         "optionen": [
-          "haben viele Leute zugeschaut.",
-          "viele Leute haben zugeschaut."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich mag Tennis, deswegen …",
-         "optionen": [
-          "schaue ich das Finale.",
-          "ich schaue das Finale."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (15.11.): Nach „deswegen“ kommt zuerst das Verb, dann das Subjekt."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Deutschland: Weniger Arbeitslose als im Oktober",
-     "text": "In Deutschland sind im November 2,936 Millionen Menschen arbeitslos. Das sind 19.000 weniger als im Oktober. Das hat die Bundesagentur für Arbeit am Freitag gesagt. Die Arbeitslosenquote ist jetzt 6,2 Prozent.\n\nIst das eine gute Nachricht? Nicht ganz. Im Herbst sinkt die Zahl fast jedes Jahr ein bisschen. Im Vergleich zum letzten Jahr sind es sogar 51.000 Arbeitslose mehr. Die Wirtschaft wächst ein bisschen, aber auf dem Arbeitsmarkt merkt man das noch nicht.",
-     "vokabeln": [
-      {
-       "de": "arbeitslos",
-       "im_text": "arbeitslos",
-       "erkl": "ohne Arbeit, man hat keinen Job"
-      },
-      {
-       "de": "die Bundesagentur für Arbeit",
-       "im_text": "Bundesagentur für Arbeit",
-       "erkl": "das Amt in Deutschland, das Menschen bei der Jobsuche hilft"
-      },
-      {
-       "de": "die Arbeitslosenquote",
-       "im_text": "Arbeitslosenquote",
-       "erkl": "wie viel Prozent der Menschen keine Arbeit haben"
-      },
-      {
-       "de": "der Vergleich",
-       "im_text": "Vergleich",
-       "erkl": "man schaut, was gleich und was anders ist"
-      },
-      {
-       "de": "die Wirtschaft",
-       "im_text": "Wirtschaft",
-       "erkl": "alle Firmen, Arbeit, Geld und Handel in einem Land"
-      },
-      {
-       "de": "wachsen",
-       "im_text": "wächst",
-       "erkl": "größer werden"
-      },
-      {
-       "de": "merken",
-       "im_text": "merkt",
-       "erkl": "etwas sehen oder fühlen und es verstehen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Menschen sind im November arbeitslos?",
-       "optionen": [
-        "2,936 Millionen",
-        "19.000",
-        "6,2 Millionen"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "mc",
-       "frage": "Wie hoch ist die Arbeitslosenquote?",
-       "optionen": [
-        "6,2 Prozent",
-        "2,9 Prozent",
-        "51 Prozent"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im Vergleich zum letzten Jahr gibt es weniger Arbeitslose.",
-       "richtig": false,
-       "erkl": "Es gibt 51.000 Arbeitslose mehr."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Zahlen kommen von der Bundesagentur für Arbeit.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist es nicht ganz eine gute Nachricht?",
-       "loesung": "Im Herbst sinkt die Zahl fast jedes Jahr, und im Vergleich zum letzten Jahr gibt es mehr Arbeitslose."
-      }
-     ],
-     "diskussion": [
-      "Ist es in deinem Land leicht, eine Arbeit zu finden?",
-      "Was ist dir bei einer Arbeit am wichtigsten?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "weniger",
-         "mehr"
-        ],
-        [
-         "arbeitslos",
-         "berufstätig"
-        ],
-        [
-         "wachsen",
-         "kleiner werden"
-        ],
-        [
-         "die Arbeit",
-         "die Freizeit"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: Nomen mit -ung",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "kündigen → die ___",
-         "loesung": [
-          "Kündigung"
-         ]
-        },
-        {
-         "text": "drohen → die ___",
-         "loesung": [
-          "Drohung"
-         ]
-        },
-        {
-         "text": "bewerben → die ___",
-         "loesung": [
-          "Bewerbung"
-         ]
-        },
-        {
-         "text": "beschäftigen → die ___",
-         "loesung": [
-          "Beschäftigung"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (15.11.): kündigen → die Kündigung, drohen → die Drohung. Nomen auf -ung sind immer feminin (die)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "werden",
-       "anweisung": "Setze die richtige Form von „werden“ ein.",
-       "items": [
-        {
-         "text": "Die Zahl ___ im Winter vielleicht größer.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Ich ___ bald Chef in meiner Firma.",
-         "loesung": [
-          "werde"
-         ]
-        },
-        {
-         "text": "Du ___ bei dieser Arbeit sehr müde.",
-         "loesung": [
-          "wirst"
-         ]
-        },
-        {
-         "text": "Wir ___ jedes Jahr ein bisschen älter.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "Ihr ___ sicher bald Kollegen.",
-         "loesung": [
-          "werdet"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (15.11.): ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie/Sie werden."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wetter",
-     "titel": "Österreich: Der erste Advent wird eiskalt",
-     "text": "Morgen ist der erste Advent. In Österreich wird das Wochenende sehr kalt. In manchen Tälern in den Alpen sind bis zu minus zwölf Grad möglich. Heute gibt es in vielen Regionen Nebel. Viel Neuschnee kommt aber nicht.\n\nAm Sonntag scheint im Westen und in den Bergen oft die Sonne. Im Süden und Osten kann es aber glatt werden. Dann muss man auf der Straße und auf dem Gehweg vorsichtig sein. Ab Sonntagabend kommt von Nordwesten neuer Regen oder Schnee.",
-     "vokabeln": [
-      {
-       "de": "der Advent",
-       "im_text": "Advent",
-       "erkl": "die vier Wochen vor Weihnachten"
-      },
-      {
-       "de": "das Tal",
-       "im_text": "Tälern",
-       "erkl": "das tiefe Land zwischen zwei Bergen"
-      },
-      {
-       "de": "der Nebel",
-       "im_text": "Nebel",
-       "erkl": "eine graue Wolke ganz unten; man sieht nicht weit"
-      },
-      {
-       "de": "der Neuschnee",
-       "im_text": "Neuschnee",
-       "erkl": "Schnee, der gerade neu gefallen ist"
-      },
-      {
-       "de": "glatt",
-       "im_text": "glatt",
-       "erkl": "so rutschig, dass man leicht hinfällt"
-      },
-      {
-       "de": "vorsichtig",
-       "im_text": "vorsichtig",
-       "erkl": "langsam und aufmerksam, damit nichts passiert"
-      },
-      {
-       "de": "der Gehweg",
-       "im_text": "Gehweg",
-       "erkl": "der Teil der Straße für Fußgänger"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie kalt kann es in manchen Tälern werden?",
-       "optionen": [
-        "minus zwei Grad",
-        "minus zwölf Grad",
-        "null Grad"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Es kommt sehr viel Neuschnee.",
-       "richtig": false,
-       "erkl": "Viel Neuschnee kommt nicht."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Am Sonntag scheint in den Bergen oft die Sonne.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann ist der erste Advent?",
-         "morgen"
-        ],
-        [
-         "Wo kann es glatt werden?",
-         "im Süden und Osten"
-        ],
-        [
-         "Was gibt es heute in vielen Regionen?",
-         "Nebel"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Magst du kaltes Wetter? Warum (nicht)?",
-      "Was machst du am Wochenende, wenn es so kalt ist?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "kalt",
-         "heiß"
-        ],
-        [
-         "der Westen",
-         "der Osten"
-        ],
-        [
-         "der Süden",
-         "der Norden"
-        ],
-        [
-         "vorsichtig",
-         "unvorsichtig"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "werden",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Das Wochenende ___ sehr kalt.",
-         "optionen": [
-          "wird",
-          "werden",
-          "wirst"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Straßen ___ glatt.",
-         "optionen": [
-          "werden",
-          "wird",
-          "werdet"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Du ___ krank, wenn du keine Jacke trägst.",
-         "optionen": [
-          "wirst",
-          "wird",
-          "werde"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich ___ bei diesem Wetter schnell müde.",
-         "optionen": [
-          "werde",
-          "wird",
-          "wirst"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (15.11.): ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "deswegen + Verb",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Es ist glatt, deswegen …",
-         "optionen": [
-          "fahre ich langsam.",
-          "ich fahre langsam."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Heute gibt es Nebel, deswegen …",
-         "optionen": [
-          "sieht man nicht viel.",
-          "man sieht nicht viel."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Es ist eiskalt, deswegen …",
-         "optionen": [
-          "bleibe ich zu Hause.",
-          "ich bleibe zu Hause."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "In den Bergen scheint die Sonne, deswegen …",
-         "optionen": [
-          "gehen wir wandern.",
-          "wir gehen wandern."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (15.11.): Nach „deswegen“ kommt zuerst das Verb, dann das Subjekt."
-      }
-     ]
-    },
-    {
-     "kategorie": "Umwelt",
-     "titel": "Ibiza: Ein Tanker ist gesunken",
-     "text": "Vor der spanischen Insel Ibiza ist am Donnerstag ein Tanker gesunken. Das Schiff war auf dem Weg von Algeciras nach Barcelona. Es hatte etwa 7000 Tonnen Diesel an Bord. Warum Wasser in das Schiff gekommen ist, weiß man noch nicht.\n\nIm Meer gibt es jetzt einen Ölfilm. Er ist fast fünf Kilometer lang. Spanien hat einen Notfallplan gestartet. Die Behörden sagen aber: Bis jetzt hat man an der Küste noch kein Öl gefunden. Viele Menschen haben Angst um die Tiere im Mittelmeer.",
-     "vokabeln": [
-      {
-       "de": "der Tanker",
-       "im_text": "Tanker",
-       "erkl": "ein großes Schiff, das Öl oder Benzin transportiert"
-      },
-      {
-       "de": "sinken",
-       "im_text": "gesunken",
-       "erkl": "unter das Wasser gehen"
-      },
-      {
-       "de": "an Bord",
-       "im_text": "an Bord",
-       "erkl": "auf einem Schiff oder in einem Flugzeug"
-      },
-      {
-       "de": "der Ölfilm",
-       "im_text": "Ölfilm",
-       "erkl": "eine dünne Schicht Öl auf dem Wasser"
-      },
-      {
-       "de": "der Notfallplan",
-       "im_text": "Notfallplan",
-       "erkl": "ein Plan, was man bei einem großen Problem sofort machen muss"
-      },
-      {
-       "de": "die Behörde",
-       "im_text": "Behörden",
-       "erkl": "ein Amt des Staates, zum Beispiel die Polizei oder die Küstenwache"
-      },
-      {
-       "de": "die Küste",
-       "im_text": "Küste",
-       "erkl": "der Ort, wo das Land das Meer trifft"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was hatte das Schiff an Bord?",
-       "optionen": [
-        "Wasser",
-        "Diesel",
-        "Autos"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Man weiß schon, warum das Schiff gesunken ist.",
-       "richtig": false,
-       "erkl": "Man weiß es noch nicht."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Ölfilm ist fast fünf Kilometer lang.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wohin ist das Schiff gefahren?",
-         "nach Barcelona"
-        ],
-        [
-         "Wie viel Diesel war an Bord?",
-         "etwa 7000 Tonnen"
-        ],
-        [
-         "Was hat Spanien gestartet?",
-         "einen Notfallplan"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum haben viele Menschen Angst?",
-       "loesung": "Sie haben Angst um die Tiere im Mittelmeer."
-      }
-     ],
-     "diskussion": [
-      "Warst du schon einmal am Mittelmeer? Wo?",
-      "Was kann man tun, damit so ein Unfall nicht passiert?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Was passt zusammen?",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "das Schiff",
-         "Es fährt auf dem Meer."
-        ],
-        [
-         "die Insel",
-         "Land mit Wasser rundherum"
-        ],
-        [
-         "der Hafen",
-         "Hier kommen die Schiffe an."
-        ],
-        [
-         "die Küste",
-         "Hier trifft das Land das Meer."
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Schreib „hat“ oder „ist“.",
-       "items": [
-        {
-         "text": "Das Schiff ___ gesunken.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Wasser ___ in das Schiff gekommen.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Spanien ___ einen Notfallplan gestartet.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Man ___ noch kein Öl an der Küste gefunden.",
-         "loesung": [
-          "hat"
-         ]
-        }
-       ],
-       "regel": "sein: Bewegung oder Veränderung (kommen, sinken). haben: die meisten anderen Verben (starten, finden)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "weil: Verb am Ende",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Viele Menschen haben Angst, weil …",
-         "optionen": [
-          "das Öl gefährlich für die Tiere ist.",
-          "das Öl ist gefährlich für die Tiere."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Spanien hat einen Notfallplan gestartet, weil …",
-         "optionen": [
-          "es einen Ölfilm gibt.",
-          "es gibt einen Ölfilm."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich fahre gern nach Ibiza, weil …",
-         "optionen": [
-          "das Meer dort schön ist.",
-          "das Meer ist dort schön."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Behörden sind vorsichtig, weil …",
-         "optionen": [
-          "sie die Küste schützen wollen.",
-          "sie wollen die Küste schützen."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (15.11.): Nach „weil“ steht das Verb immer am Ende."
       }
      ]
     }

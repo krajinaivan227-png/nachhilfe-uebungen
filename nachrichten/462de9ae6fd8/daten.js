@@ -4,6 +4,903 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-06",
+   "nachrichten": [
+    {
+     "kategorie": "Wirtschaft",
+     "titel": "Mercedes: Alle Werke bleiben offen",
+     "text": "Monatelang hat es bei Mercedes-Benz Streit gegeben. Die Firma wollte Kosten sparen, und viele Beschäftigte hatten Angst um ihre Arbeit. Man hat sogar über die Schließung von Werken gesprochen.\n\nJetzt haben Mercedes, der Betriebsrat und die Gewerkschaft IG Metall einen Kompromiss gefunden: Alle Werke in Deutschland bleiben. Dafür arbeiten die Beschäftigten pro Woche zweieinhalb Stunden mehr, ohne zusätzliches Geld. Mercedes will im Gegenzug über sieben Milliarden Euro in die deutschen Werke investieren. Beide Seiten müssen noch zustimmen.",
+     "vokabeln": [
+      {
+       "de": "das Werk",
+       "im_text": "Werke",
+       "erkl": "eine große Fabrik"
+      },
+      {
+       "de": "die Beschäftigten",
+       "im_text": "Beschäftigte",
+       "erkl": "Menschen, die in einer Firma arbeiten"
+      },
+      {
+       "de": "die Schließung",
+       "im_text": "Schließung",
+       "erkl": "etwas wird für immer zugemacht, zum Beispiel ein Werk"
+      },
+      {
+       "de": "der Betriebsrat",
+       "im_text": "Betriebsrat",
+       "erkl": "eine Gruppe in einer Firma, sie spricht für die Arbeiter"
+      },
+      {
+       "de": "die Gewerkschaft",
+       "im_text": "Gewerkschaft",
+       "erkl": "eine Organisation, sie kämpft für die Rechte von Arbeitern"
+      },
+      {
+       "de": "der Kompromiss",
+       "im_text": "Kompromiss",
+       "erkl": "jede Seite bekommt einen Teil von dem, was sie will"
+      },
+      {
+       "de": "investieren",
+       "im_text": "investieren",
+       "erkl": "Geld in etwas stecken, damit es besser wird"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Worüber hat es Streit gegeben?",
+       "optionen": [
+        "über Kosten und die Zukunft der Werke",
+        "über neue Automodelle",
+        "über den Urlaub"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Ein Werk in Deutschland macht zu.",
+       "richtig": false,
+       "erkl": "Alle Werke in Deutschland bleiben."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Beschäftigten bekommen für die Mehrarbeit kein zusätzliches Geld.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie viele Stunden mehr arbeiten sie?",
+         "zweieinhalb Stunden pro Woche"
+        ],
+        [
+         "Wie viel Geld will Mercedes investieren?",
+         "über sieben Milliarden Euro"
+        ],
+        [
+         "Wer muss noch zustimmen?",
+         "beide Seiten"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Was bekommen die Beschäftigten, und was bekommt Mercedes?",
+       "loesung": "Die Beschäftigten behalten ihre Werke, Mercedes bekommt mehr Arbeitszeit ohne zusätzliches Geld."
+      }
+     ],
+     "diskussion": [
+      "Würdest du mehr arbeiten, damit dein Job sicher ist?",
+      "Ist ein Kompromiss immer gut? Warum (nicht)?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Gegenteile",
+       "anweisung": "Schreib das Gegenteil.",
+       "items": [
+        {
+         "text": "mehr ↔ ___",
+         "loesung": [
+          "weniger"
+         ]
+        },
+        {
+         "text": "offen ↔ ___",
+         "loesung": [
+          "geschlossen",
+          "zu"
+         ]
+        },
+        {
+         "text": "sparen ↔ Geld ___",
+         "loesung": [
+          "ausgeben"
+         ]
+        },
+        {
+         "text": "alle ↔ ___",
+         "loesung": [
+          "keine",
+          "niemand"
+         ]
+        }
+       ],
+       "regel": "Gegenteile helfen beim Lernen: mehr ↔ weniger, sparen ↔ ausgeben."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "mit + Dativ",
+       "anweisung": "Ergänze den Artikel.",
+       "items": [
+        {
+         "text": "Mercedes hat mit ___ Gewerkschaft verhandelt.",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "Die Firma hat auch mit ___ Betriebsrat gesprochen.",
+         "loesung": [
+          "dem"
+         ]
+        },
+        {
+         "text": "Die Werke bleiben – mit ___ Beschäftigten.",
+         "loesung": [
+          "den"
+         ]
+        }
+       ],
+       "regel": "mit + Dativ: dem (der/das), der (die), den …n (Plural)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Genitiv",
+       "anweisung": "Wähle den richtigen Artikel.",
+       "items": [
+        {
+         "text": "die Werke ___ Firma",
+         "optionen": [
+          "der",
+          "die"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "die Angst ___ Beschäftigten",
+         "optionen": [
+          "die",
+          "der"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "die Zukunft ___ Werks",
+         "optionen": [
+          "des",
+          "dem"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Genitiv: die → der (feminin und Plural), der/das → des …(e)s."
+      }
+     ]
+    },
+    {
+     "kategorie": "Musik",
+     "titel": "Ralph Siegel ist gestorben",
+     "text": "Der Komponist Ralph Siegel ist am Freitag in München gestorben. Er war 81 Jahre alt. Seine Familie hat die Nachricht bestätigt. Im Sommer war er schwer krank und lange im Krankenhaus.\n\nSiegel hat sehr viele Schlager geschrieben. Besonders bekannt ist er für den Eurovision Song Contest: 1982 hat die junge Sängerin Nicole mit seinem Lied „Ein bisschen Frieden“ gewonnen. Das war der erste Sieg für Deutschland. Danach hat Siegel noch viele Male Lieder für den Wettbewerb geschrieben.",
+     "vokabeln": [
+      {
+       "de": "der Komponist",
+       "im_text": "Komponist",
+       "erkl": "eine Person, sie schreibt Musik"
+      },
+      {
+       "de": "bestätigen",
+       "im_text": "bestätigt",
+       "erkl": "sagen: Ja, das stimmt."
+      },
+      {
+       "de": "schwer krank",
+       "im_text": "schwer krank",
+       "erkl": "sehr krank"
+      },
+      {
+       "de": "der Schlager",
+       "im_text": "Schlager",
+       "erkl": "ein einfaches, deutsches Pop-Lied"
+      },
+      {
+       "de": "besonders",
+       "im_text": "Besonders",
+       "erkl": "mehr als normal"
+      },
+      {
+       "de": "der Sieg",
+       "im_text": "Sieg",
+       "erkl": "man gewinnt"
+      },
+      {
+       "de": "der Wettbewerb",
+       "im_text": "Wettbewerb",
+       "erkl": "viele machen mit, und einer gewinnt"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was war Ralph Siegel von Beruf?",
+       "optionen": [
+        "Sänger",
+        "Komponist",
+        "Schauspieler"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Siegel ist 81 Jahre alt geworden.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Nicole hat 1982 den Eurovision Song Contest verloren.",
+       "richtig": false,
+       "erkl": "Sie hat mit „Ein bisschen Frieden“ gewonnen."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wo ist Siegel gestorben?",
+         "in München"
+        ],
+        [
+         "Wer hat die Nachricht bestätigt?",
+         "seine Familie"
+        ],
+        [
+         "Wann hat Nicole gewonnen?",
+         "1982"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Siehst du den Eurovision Song Contest gern? Warum (nicht)?",
+      "Welches Lied aus deinem Land kennt dort jeder?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Musik-Wörter",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Komponist",
+         "schreibt die Musik"
+        ],
+        [
+         "die Sängerin",
+         "singt das Lied"
+        ],
+        [
+         "das Publikum",
+         "hört zu und klatscht"
+        ],
+        [
+         "der Wettbewerb",
+         "am Ende gibt es einen Sieger"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wer oder Wen? (Wiederholung)",
+       "anweisung": "Wähle das richtige Fragewort.",
+       "items": [
+        {
+         "text": "___ hat das Lied geschrieben? – Ralph Siegel.",
+         "optionen": [
+          "Wer",
+          "Wen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "___ kennst du aus dem ESC? – Nicole.",
+         "optionen": [
+          "Wer",
+          "Wen"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "___ hat 1982 gewonnen? – Nicole.",
+         "optionen": [
+          "Wen",
+          "Wer"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "___ findest du toll? – Ralph Siegel.",
+         "optionen": [
+          "Wen",
+          "Wer"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (01.12.): Wer? fragt nach dem Subjekt (Nominativ), Wen? nach dem Objekt (Akkusativ)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Komparativ",
+       "anweisung": "Ergänze den Komparativ.",
+       "items": [
+        {
+         "text": "Schlager sind ___ (alt) als Hip-Hop.",
+         "loesung": [
+          "älter"
+         ]
+        },
+        {
+         "text": "Dieses Lied ist ___ (bekannt) als viele andere.",
+         "loesung": [
+          "bekannter"
+         ]
+        },
+        {
+         "text": "Ich singe ___ (gern) als mein Bruder.",
+         "loesung": [
+          "lieber"
+         ]
+        }
+       ],
+       "regel": "Komparativ: alt → älter, bekannt → bekannter, gern → lieber (+ als)."
+      }
+     ]
+    },
+    {
+     "kategorie": "Politik",
+     "titel": "Belgien: Streit um das Geld",
+     "text": "In Belgien gibt es eine Regierungskrise. In der Regierung von Premierminister Bart De Wever sind fünf Parteien. Seit Monaten streiten sie über den Haushalt für das nächste Jahr. Der Staat muss rund zehn Milliarden Euro sparen.\n\nDie Partei Vooruit will lieber höhere Steuern für sehr reiche Menschen. So muss man weniger bei der Gesundheit sparen. Am Montag treffen sich die Parteien wieder. De Wever sagt: Ohne Einigung bis Ende des Jahres ist die Regierung am Ende.",
+     "vokabeln": [
+      {
+       "de": "die Regierungskrise",
+       "im_text": "Regierungskrise",
+       "erkl": "die Regierung hat große Probleme und kann vielleicht nicht weiterarbeiten"
+      },
+      {
+       "de": "die Partei",
+       "im_text": "Parteien",
+       "erkl": "eine Gruppe in der Politik mit gleichen Ideen"
+      },
+      {
+       "de": "der Haushalt",
+       "im_text": "Haushalt",
+       "erkl": "hier: der Plan, wie viel Geld der Staat ausgibt"
+      },
+      {
+       "de": "die Steuern",
+       "im_text": "Steuern",
+       "erkl": "Geld, das man an den Staat zahlen muss"
+      },
+      {
+       "de": "reich",
+       "im_text": "reiche",
+       "erkl": "mit sehr viel Geld"
+      },
+      {
+       "de": "sich treffen",
+       "im_text": "treffen sich",
+       "erkl": "zusammenkommen"
+      },
+      {
+       "de": "die Einigung",
+       "im_text": "Einigung",
+       "erkl": "am Ende sagen alle Ja zu einer Lösung"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Worüber streiten die Parteien?",
+       "optionen": [
+        "über den Haushalt",
+        "über Fußball",
+        "über eine neue Hauptstadt"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "In der Regierung sind drei Parteien.",
+       "richtig": false,
+       "erkl": "Es sind fünf Parteien."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Vooruit will höhere Steuern für sehr reiche Menschen.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie viel muss der Staat sparen?",
+         "rund zehn Milliarden Euro"
+        ],
+        [
+         "Wann treffen sich die Parteien wieder?",
+         "am Montag"
+        ],
+        [
+         "Bis wann braucht man eine Einigung?",
+         "bis Ende des Jahres"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Sollen reiche Menschen mehr Steuern zahlen? Warum (nicht)?",
+      "Wo sollte ein Staat zuerst sparen – und wo nie?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -ung",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "sich einigen → die ___",
+         "loesung": [
+          "Einigung"
+         ]
+        },
+        {
+         "text": "regieren → die ___",
+         "loesung": [
+          "Regierung"
+         ]
+        },
+        {
+         "text": "zahlen → die ___",
+         "loesung": [
+          "Zahlung"
+         ]
+        },
+        {
+         "text": "kürzen → die ___",
+         "loesung": [
+          "Kürzung"
+         ]
+        }
+       ],
+       "regel": "Verb → Nomen mit -ung. Diese Nomen sind immer feminin: die Einigung."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "gefallen",
+       "anweisung": "Ergänze gefällt oder gefallen.",
+       "items": [
+        {
+         "text": "Der Sparplan ___ der Partei Vooruit nicht.",
+         "loesung": [
+          "gefällt"
+         ]
+        },
+        {
+         "text": "Höhere Steuern ___ vielen Reichen nicht.",
+         "loesung": [
+          "gefallen"
+         ]
+        },
+        {
+         "text": "Mir ___ Lüttich sehr.",
+         "loesung": [
+          "gefällt"
+         ]
+        }
+       ],
+       "regel": "gefallen + Dativ: Das gefällt mir. – Die Steuern gefallen ihnen nicht. (Singular: gefällt, Plural: gefallen)"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "mit + Dativ",
+       "anweisung": "Ergänze den Artikel.",
+       "items": [
+        {
+         "text": "De Wever spricht mit ___ Parteien.",
+         "loesung": [
+          "den"
+         ]
+        },
+        {
+         "text": "Er hat mit ___ Sprecher alles geplant.",
+         "loesung": [
+          "dem"
+         ]
+        },
+        {
+         "text": "Belgien diskutiert mit ___ EU-Kommission.",
+         "loesung": [
+          "der"
+         ]
+        }
+       ],
+       "regel": "mit + Dativ: dem (der/das), der (die), den (Plural)."
+      }
+     ]
+    },
+    {
+     "kategorie": "Kunst",
+     "titel": "100 Jahre nach Monets Tod",
+     "text": "Am 5. Dezember 1926 ist der französische Maler Claude Monet in Giverny gestorben, 86 Jahre alt. Jetzt, genau 100 Jahre später, feiert Paris ihn mit Ausstellungen in drei Museen. Im Musée de l'Orangerie kann man bis zum 25. Januar rund 40 Bilder von Monet sehen. Dort hängen auch seine acht riesigen Seerosen-Bilder.\n\nMonet war einer der wichtigsten Maler des Impressionismus. Er hat oft draußen gemalt und das Licht zu verschiedenen Tageszeiten gezeigt. Sein Garten in Giverny liegt etwa 75 Kilometer von Paris entfernt.",
+     "vokabeln": [
+      {
+       "de": "der Maler",
+       "im_text": "Maler",
+       "erkl": "eine Person, sie malt Bilder"
+      },
+      {
+       "de": "die Ausstellung",
+       "im_text": "Ausstellungen",
+       "erkl": "Bilder oder Dinge, die ein Museum für eine Zeit zeigt"
+      },
+      {
+       "de": "riesig",
+       "im_text": "riesigen",
+       "erkl": "sehr, sehr groß"
+      },
+      {
+       "de": "die Seerose",
+       "im_text": "Seerosen",
+       "erkl": "eine Blume, sie schwimmt auf dem Wasser"
+      },
+      {
+       "de": "draußen",
+       "im_text": "draußen",
+       "erkl": "nicht im Haus"
+      },
+      {
+       "de": "das Licht",
+       "im_text": "Licht",
+       "erkl": "das Helle, zum Beispiel von der Sonne"
+      },
+      {
+       "de": "entfernt",
+       "im_text": "entfernt",
+       "erkl": "mit Abstand, weg von einem Ort"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Warum feiert Paris Monet gerade jetzt?",
+       "optionen": [
+        "Er hat Geburtstag.",
+        "Er ist vor 100 Jahren gestorben.",
+        "Man hat ein neues Bild gefunden."
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Monet ist mit 86 Jahren gestorben.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Ausstellung in der Orangerie läuft bis Ende Dezember.",
+       "richtig": false,
+       "erkl": "Sie läuft bis zum 25. Januar."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie viele Bilder zeigt die Orangerie?",
+         "rund 40"
+        ],
+        [
+         "Wie viele Seerosen-Bilder hängen dort?",
+         "acht"
+        ],
+        [
+         "Wie weit ist Giverny von Paris entfernt?",
+         "etwa 75 Kilometer"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welche Bilder oder Maler gefallen dir?",
+      "Gehst du im Urlaub gern ins Museum? Warum (nicht)?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Kunst-Wörter",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Maler",
+         "malt Bilder"
+        ],
+        [
+         "das Museum",
+         "zeigt Kunst"
+        ],
+        [
+         "die Ausstellung",
+         "Bilder für eine bestimmte Zeit"
+        ],
+        [
+         "der Garten",
+         "Blumen und Bäume"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "beeindruckt von (Wiederholung)",
+       "anweisung": "Wähle den richtigen Artikel.",
+       "items": [
+        {
+         "text": "Ich bin beeindruckt von ___ Seerosen-Bildern.",
+         "optionen": [
+          "die",
+          "den"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Viele sind beeindruckt von ___ Licht in Monets Bildern.",
+         "optionen": [
+          "dem",
+          "das"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Wir sind beeindruckt von ___ Ausstellung.",
+         "optionen": [
+          "die",
+          "der"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Wiederholung (01.12.): beeindruckt von + Dativ."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Genitiv",
+       "anweisung": "Wähle den richtigen Artikel.",
+       "items": [
+        {
+         "text": "die Bilder ___ Malers",
+         "optionen": [
+          "des",
+          "dem"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "die Farben ___ Seerosen",
+         "optionen": [
+          "die",
+          "der"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "der Garten ___ Künstlers",
+         "optionen": [
+          "des",
+          "der"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Genitiv: der Maler → des Malers, die Seerosen → der Seerosen."
+      }
+     ]
+    },
+    {
+     "kategorie": "Wetter",
+     "titel": "Bald bis zu einem Meter Neuschnee",
+     "text": "In den österreichischen Alpen wird es bald richtig winterlich. Die Wettermodelle erwarten für nächste Woche viel Schnee, vor allem auf der Alpennordseite. Ab Mittwoch soll es intensiv schneien. An manchen Orten, zum Beispiel zwischen dem Tennengau und dem Salzkammergut oder am Arlberg, kann es über einen Meter Neuschnee geben.\n\nOb der Schnee auch bis ins Tal kommt, ist noch unklar. Die Meteorologen sagen außerdem: Die genauen Mengen können sich noch ändern. Für die Skigebiete ist das trotzdem eine gute Nachricht.",
+     "vokabeln": [
+      {
+       "de": "winterlich",
+       "im_text": "winterlich",
+       "erkl": "wie im Winter: kalt, mit Schnee"
+      },
+      {
+       "de": "erwarten",
+       "im_text": "erwarten",
+       "erkl": "glauben, dass etwas kommt"
+      },
+      {
+       "de": "intensiv",
+       "im_text": "intensiv",
+       "erkl": "sehr stark"
+      },
+      {
+       "de": "der Neuschnee",
+       "im_text": "Neuschnee",
+       "erkl": "frischer Schnee, er ist gerade gefallen"
+      },
+      {
+       "de": "das Tal",
+       "im_text": "Tal",
+       "erkl": "der tiefe Teil zwischen den Bergen"
+      },
+      {
+       "de": "unklar",
+       "im_text": "unklar",
+       "erkl": "man weiß es noch nicht genau"
+      },
+      {
+       "de": "das Skigebiet",
+       "im_text": "Skigebiete",
+       "erkl": "ein Ort in den Bergen zum Skifahren"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo soll besonders viel Schnee fallen?",
+       "optionen": [
+        "auf der Alpennordseite",
+        "in Wien",
+        "am Meer"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Man weiß schon sicher, dass der Schnee bis ins Tal kommt.",
+       "richtig": false,
+       "erkl": "Das ist noch unklar."
+      },
+      {
+       "typ": "rf",
+       "aussage": "An manchen Orten kann es über einen Meter Neuschnee geben.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Ab wann soll es intensiv schneien?",
+         "ab Mittwoch"
+        ],
+        [
+         "Für wen ist das eine gute Nachricht?",
+         "für die Skigebiete"
+        ],
+        [
+         "Was kann sich noch ändern?",
+         "die genauen Mengen"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Magst du den Winter? Warum (nicht)?",
+      "Was machst du gern, wenn es viel Schnee gibt?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Gegenteile",
+       "anweisung": "Schreib das Gegenteil.",
+       "items": [
+        {
+         "text": "viel ↔ ___",
+         "loesung": [
+          "wenig"
+         ]
+        },
+        {
+         "text": "unklar ↔ ___",
+         "loesung": [
+          "klar"
+         ]
+        },
+        {
+         "text": "gut ↔ ___",
+         "loesung": [
+          "schlecht"
+         ]
+        },
+        {
+         "text": "warm ↔ ___",
+         "loesung": [
+          "kalt"
+         ]
+        }
+       ],
+       "regel": "viel ↔ wenig, klar ↔ unklar (un- macht das Gegenteil)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "erwarten (Wiederholung)",
+       "anweisung": "Ergänze die richtige Form.",
+       "items": [
+        {
+         "text": "Die Wettermodelle ___ viel Schnee.",
+         "loesung": [
+          "erwarten"
+         ]
+        },
+        {
+         "text": "Ich ___ einen schönen Skiurlaub.",
+         "loesung": [
+          "erwarte"
+         ]
+        },
+        {
+         "text": "Was ___ du vom Winter?",
+         "loesung": [
+          "erwartest"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (01.12.): erwarten = glauben, dass etwas kommt."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Komparativ",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "In den Bergen ist es ___ als im Tal.",
+         "optionen": [
+          "kalter",
+          "kälter"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ein Meter Schnee ist ___ als zehn Zentimeter.",
+         "optionen": [
+          "mehr",
+          "vieler"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Der Arlberg liegt ___ als Wien.",
+         "optionen": [
+          "hocher",
+          "höher"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Komparativ: kalt → kälter, viel → mehr, hoch → höher (+ als)."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-05",
    "nachrichten": [
     {
@@ -4792,965 +5689,6 @@ window.NACHRICHTEN = {
      "diskussion": [
       "Möchtest du einmal nach Kalifornien reisen? Warum (nicht)?",
       "Hast du schon einmal ein Erdbeben gespürt?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-28",
-   "nachrichten": [
-    {
-     "kategorie": "Politik",
-     "titel": "Neuseeland: Die Wahl hat keinen klaren Sieger",
-     "text": "Neuseeland hat am 7. November ein neues Parlament gewählt. Jetzt, drei Wochen später, ist das Endergebnis da. Die Regierung von Premierminister Christopher Luxon hat ein Problem: Sie hat 65 von 130 Sitzen. Für eine Mehrheit braucht sie aber 66 Sitze.\n\nDie Opposition hat 58 Sitze. Eine kleine Partei ist jetzt sehr wichtig: die Opportunity Party. Sie ist zum ersten Mal im Parlament und hat sieben Sitze. Jetzt muss Luxon mit ihr sprechen. Wenn die Gespräche nicht funktionieren, gibt es vielleicht eine neue Wahl.",
-     "vokabeln": [
-      {
-       "de": "wählen",
-       "im_text": "gewählt",
-       "erkl": "bei einer Wahl seine Stimme für eine Person oder Partei abgeben"
-      },
-      {
-       "de": "das Parlament",
-       "im_text": "Parlament",
-       "erkl": "die Gruppe von Politikern, die die Gesetze für ein Land macht"
-      },
-      {
-       "de": "das Endergebnis",
-       "im_text": "Endergebnis",
-       "erkl": "das letzte, offizielle Ergebnis"
-      },
-      {
-       "de": "der Sitz",
-       "im_text": "Sitzen",
-       "erkl": "ein Platz für einen Politiker im Parlament"
-      },
-      {
-       "de": "die Mehrheit",
-       "im_text": "Mehrheit",
-       "erkl": "mehr als die Hälfte"
-      },
-      {
-       "de": "die Opposition",
-       "im_text": "Opposition",
-       "erkl": "die Parteien, die nicht in der Regierung sind"
-      },
-      {
-       "de": "das Gespräch",
-       "im_text": "Gespräche",
-       "erkl": "Menschen reden miteinander über ein Thema"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Sitze hat die Regierung?",
-       "optionen": [
-        "58",
-        "65",
-        "66"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Opportunity Party ist schon lange im Parlament.",
-       "richtig": false,
-       "erkl": "Sie ist zum ersten Mal im Parlament."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Für eine Mehrheit braucht man 66 Sitze.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann hat Neuseeland gewählt?",
-         "am 7. November"
-        ],
-        [
-         "Wie viele Sitze hat die Opposition?",
-         "58"
-        ],
-        [
-         "Wer ist Premierminister?",
-         "Christopher Luxon"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Was passiert vielleicht, wenn die Gespräche nicht funktionieren?",
-       "loesung": "Es gibt vielleicht eine neue Wahl."
-      }
-     ],
-     "diskussion": [
-      "Wie oft wählt man in deinem Land ein neues Parlament?",
-      "Findest du es gut, wenn eine kleine Partei so wichtig ist? Warum (nicht)?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "klein",
-         "groß"
-        ],
-        [
-         "neu",
-         "alt"
-        ],
-        [
-         "die Mehrheit",
-         "die Minderheit"
-        ],
-        [
-         "später",
-         "früher"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Schreib „hat“, „haben“ oder „ist“.",
-       "items": [
-        {
-         "text": "Neuseeland ___ ein neues Parlament gewählt.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Die Partei ___ zum ersten Mal ins Parlament gekommen.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Die Menschen ___ drei Wochen auf das Ergebnis gewartet.",
-         "loesung": [
-          "haben"
-         ]
-        },
-        {
-         "text": "Luxon ___ mit der Partei gesprochen.",
-         "loesung": [
-          "hat"
-         ]
-        }
-       ],
-       "regel": "sein: Bewegung (kommen, gehen, fahren). haben: die meisten anderen Verben (wählen, warten, sprechen)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "gefallen + Dativ",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Das Ergebnis gefällt ___ Premierminister nicht.",
-         "optionen": [
-          "dem",
-          "den",
-          "der"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die neue Partei gefällt ___ Wählern.",
-         "optionen": [
-          "vielen",
-          "viele",
-          "vieler"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Gefällt ___ die Politik in deinem Land?",
-         "optionen": [
-          "dir",
-          "dich",
-          "du"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Wahl hat ___ Opposition nicht gefallen.",
-         "optionen": [
-          "der",
-          "die",
-          "den"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (24.11.): gefallen + Dativ. Wem gefällt etwas? → dem Premierminister, der Opposition, mir, dir."
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Tennis: Italien steht wieder im Finale",
-     "text": "Im Davis Cup in Bologna hat Italien am Freitag gegen Tschechien gespielt. Das Spiel war sehr spannend. Am Ende hat Italien 2:1 gewonnen. Der Held war Lorenzo Musetti: Er hat zuerst sein Einzel gewonnen und dann mit Andrea Vavassori auch das Doppel. Der Star Jannik Sinner hat nicht mitgespielt.\n\nItalien steht jetzt schon zum vierten Mal hintereinander im Finale. Das Finale ist am Sonntag. Der Gegner kommt heute: Spanien spielt gegen Großbritannien.",
-     "vokabeln": [
-      {
-       "de": "spannend",
-       "im_text": "spannend",
-       "erkl": "so interessant, dass man unbedingt wissen will, wie es weitergeht"
-      },
-      {
-       "de": "gewinnen",
-       "im_text": "gewonnen",
-       "erkl": "in einem Spiel besser sein als der andere und Erster werden"
-      },
-      {
-       "de": "der Held",
-       "im_text": "Held",
-       "erkl": "eine Person, die etwas Großes geschafft hat"
-      },
-      {
-       "de": "das Einzel",
-       "im_text": "Einzel",
-       "erkl": "ein Spiel mit nur einem Spieler auf jeder Seite"
-      },
-      {
-       "de": "das Doppel",
-       "im_text": "Doppel",
-       "erkl": "ein Spiel mit zwei Spielern auf jeder Seite"
-      },
-      {
-       "de": "hintereinander",
-       "im_text": "hintereinander",
-       "erkl": "ohne Pause, eins nach dem anderen"
-      },
-      {
-       "de": "der Gegner",
-       "im_text": "Gegner",
-       "erkl": "die Person oder das Team, gegen das man spielt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Gegen wen hat Italien gespielt?",
-       "optionen": [
-        "gegen Spanien",
-        "gegen Tschechien",
-        "gegen Großbritannien"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Jannik Sinner hat für Italien gespielt.",
-       "richtig": false,
-       "erkl": "Er hat nicht mitgespielt."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Finale ist am Sonntag.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo ist der Davis Cup?",
-         "in Bologna"
-        ],
-        [
-         "Wie ist das Ergebnis?",
-         "2:1 für Italien"
-        ],
-        [
-         "Wer spielt heute?",
-         "Spanien und Großbritannien"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Was hat Musetti gewonnen?",
-       "loesung": "Er hat sein Einzel und das Doppel gewonnen."
-      }
-     ],
-     "diskussion": [
-      "Spielst du gern Tennis oder schaust du gern Tennis?",
-      "Für wen bist du im Finale? Warum?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "gewinnen",
-         "verlieren"
-        ],
-        [
-         "spannend",
-         "langweilig"
-        ],
-        [
-         "der Gegner",
-         "der Mitspieler"
-        ],
-        [
-         "zuerst",
-         "zum Schluss"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Schreib das Partizip.",
-       "items": [
-        {
-         "text": "gewinnen → hat ___",
-         "loesung": [
-          "gewonnen"
-         ]
-        },
-        {
-         "text": "spielen → hat ___",
-         "loesung": [
-          "gespielt"
-         ]
-        },
-        {
-         "text": "mitspielen → hat ___",
-         "loesung": [
-          "mitgespielt"
-         ]
-        },
-        {
-         "text": "kommen → ist ___",
-         "loesung": [
-          "gekommen"
-         ]
-        }
-       ],
-       "regel": "Regelmäßig: ge- + Stamm + -t (gespielt). Unregelmäßig oft mit -en (gewonnen, gekommen). Trennbar: ge in der Mitte (mitgespielt)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Komparativ",
-       "anweisung": "Schreib den Komparativ.",
-       "items": [
-        {
-         "text": "Italien war heute ___ als Tschechien. (stark)",
-         "loesung": [
-          "stärker"
-         ]
-        },
-        {
-         "text": "Musetti hat ___ gespielt als sein Gegner. (gut)",
-         "loesung": [
-          "besser"
-         ]
-        },
-        {
-         "text": "Ein Doppel hat ___ Spieler als ein Einzel. (viel)",
-         "loesung": [
-          "mehr"
-         ]
-        },
-        {
-         "text": "Im Finale ist die Spannung noch ___. (groß)",
-         "loesung": [
-          "größer"
-         ]
-        }
-       ],
-       "regel": "Komparativ: Adjektiv + -er. Achtung: gut → besser, viel → mehr, stark → stärker, groß → größer."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Belgien: Die Preise steigen etwas langsamer",
-     "text": "In Belgien ist das Leben weiter teuer. Die Inflation war im November 5,09 Prozent. Das hat das Statistikamt Statbel am Freitag gesagt. Im Oktober waren es noch 5,26 Prozent. Die Preise steigen also etwas langsamer.\n\nDas größte Problem ist die Energie. Gas ist in einem Jahr fast 66 Prozent teurer geworden, Strom etwa 26 Prozent. Benzin und Diesel sind dagegen billiger geworden. Für viele Familien ist die Heizung im Winter jetzt ein großes Thema.",
-     "vokabeln": [
-      {
-       "de": "die Inflation",
-       "im_text": "Inflation",
-       "erkl": "die Preise steigen, und man bekommt für das gleiche Geld weniger"
-      },
-      {
-       "de": "das Statistikamt",
-       "im_text": "Statistikamt",
-       "erkl": "ein Amt, das Zahlen über ein Land sammelt"
-      },
-      {
-       "de": "langsam",
-       "im_text": "langsamer",
-       "erkl": "nicht schnell"
-      },
-      {
-       "de": "die Energie",
-       "im_text": "Energie",
-       "erkl": "zum Beispiel Strom und Gas; man braucht sie für Licht, Wärme und Maschinen"
-      },
-      {
-       "de": "der Strom",
-       "im_text": "Strom",
-       "erkl": "die Energie aus der Steckdose"
-      },
-      {
-       "de": "dagegen",
-       "im_text": "dagegen",
-       "erkl": "im Gegensatz dazu; hier ist es anders"
-      },
-      {
-       "de": "die Heizung",
-       "im_text": "Heizung",
-       "erkl": "das Gerät, das die Wohnung warm macht"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie hoch war die Inflation im November?",
-       "optionen": [
-        "5,26 Prozent",
-        "5,09 Prozent",
-        "66 Prozent"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im Oktober war die Inflation höher als im November.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Strom ist billiger geworden.",
-       "richtig": false,
-       "erkl": "Strom ist etwa 26 Prozent teurer geworden."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer hat die Zahlen gesagt?",
-         "das Statistikamt Statbel"
-        ],
-        [
-         "Was ist das größte Problem?",
-         "die Energie"
-        ],
-        [
-         "Was ist billiger geworden?",
-         "Benzin und Diesel"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist die Heizung für viele Familien ein Thema?",
-       "loesung": "Weil Gas und Strom viel teurer geworden sind."
-      }
-     ],
-     "diskussion": [
-      "Was ist in deinem Land in diesem Jahr teurer geworden?",
-      "Wie kann man im Winter Energie sparen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "teuer",
-         "billig"
-        ],
-        [
-         "steigen",
-         "sinken"
-        ],
-        [
-         "langsam",
-         "schnell"
-        ],
-        [
-         "warm",
-         "kalt"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Komparativ",
-       "anweisung": "Schreib den Komparativ.",
-       "items": [
-        {
-         "text": "teuer → ___",
-         "loesung": [
-          "teurer"
-         ]
-        },
-        {
-         "text": "billig → ___",
-         "loesung": [
-          "billiger"
-         ]
-        },
-        {
-         "text": "langsam → ___",
-         "loesung": [
-          "langsamer"
-         ]
-        },
-        {
-         "text": "hoch → ___",
-         "loesung": [
-          "höher"
-         ]
-        },
-        {
-         "text": "groß → ___",
-         "loesung": [
-          "größer"
-         ]
-        }
-       ],
-       "regel": "Komparativ: Adjektiv + -er. Achtung: teuer → teurer, hoch → höher, groß → größer."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Genitiv",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "die Preise ___ Energie",
-         "optionen": [
-          "der",
-          "des",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "die Zahlen ___ Statistikamts",
-         "optionen": [
-          "des",
-          "der",
-          "dem"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "die Heizung ___ Familie",
-         "optionen": [
-          "der",
-          "des",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "der Preis ___ Stroms",
-         "optionen": [
-          "des",
-          "der",
-          "den"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Genitiv: der/das → des (+ -s/-es), die → der."
-      }
-     ]
-    },
-    {
-     "kategorie": "Umwelt",
-     "titel": "Ibiza: Ein Tanker ist gesunken",
-     "text": "Vor der spanischen Insel Ibiza ist am Donnerstag ein Tanker gesunken. Das Schiff war auf dem Weg von Algeciras nach Barcelona. Es hatte etwa 7000 Tonnen Diesel an Bord. Warum Wasser in das Schiff gekommen ist, weiß man noch nicht.\n\nIm Meer gibt es jetzt einen Ölfilm. Er ist fast fünf Kilometer lang. Spanien hat einen Notfallplan gestartet. Die Behörden sagen aber: Bis jetzt hat man an der Küste noch kein Öl gefunden. Viele Menschen haben Angst um die Tiere im Mittelmeer.",
-     "vokabeln": [
-      {
-       "de": "der Tanker",
-       "im_text": "Tanker",
-       "erkl": "ein großes Schiff, das Öl oder Benzin transportiert"
-      },
-      {
-       "de": "sinken",
-       "im_text": "gesunken",
-       "erkl": "unter das Wasser gehen"
-      },
-      {
-       "de": "an Bord",
-       "im_text": "an Bord",
-       "erkl": "auf einem Schiff oder in einem Flugzeug"
-      },
-      {
-       "de": "der Ölfilm",
-       "im_text": "Ölfilm",
-       "erkl": "eine dünne Schicht Öl auf dem Wasser"
-      },
-      {
-       "de": "der Notfallplan",
-       "im_text": "Notfallplan",
-       "erkl": "ein Plan, was man bei einem großen Problem sofort machen muss"
-      },
-      {
-       "de": "die Behörde",
-       "im_text": "Behörden",
-       "erkl": "ein Amt des Staates, zum Beispiel die Polizei oder die Küstenwache"
-      },
-      {
-       "de": "die Küste",
-       "im_text": "Küste",
-       "erkl": "der Ort, wo das Land das Meer trifft"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was hatte das Schiff an Bord?",
-       "optionen": [
-        "Wasser",
-        "Diesel",
-        "Autos"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Man weiß schon, warum das Schiff gesunken ist.",
-       "richtig": false,
-       "erkl": "Man weiß es noch nicht."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Ölfilm ist fast fünf Kilometer lang.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wohin ist das Schiff gefahren?",
-         "nach Barcelona"
-        ],
-        [
-         "Wie viel Diesel war an Bord?",
-         "etwa 7000 Tonnen"
-        ],
-        [
-         "Was hat Spanien gestartet?",
-         "einen Notfallplan"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum haben viele Menschen Angst?",
-       "loesung": "Sie haben Angst um die Tiere im Mittelmeer."
-      }
-     ],
-     "diskussion": [
-      "Warst du schon einmal am Mittelmeer? Wo?",
-      "Was kann man tun, damit so ein Unfall nicht passiert?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Was passt zusammen?",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "das Schiff",
-         "Es fährt auf dem Meer."
-        ],
-        [
-         "die Insel",
-         "Land mit Wasser rundherum"
-        ],
-        [
-         "der Hafen",
-         "Hier kommen die Schiffe an."
-        ],
-        [
-         "die Küste",
-         "Hier trifft das Land das Meer."
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Schreib „hat“ oder „ist“.",
-       "items": [
-        {
-         "text": "Das Schiff ___ gesunken.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Wasser ___ in das Schiff gekommen.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Spanien ___ einen Notfallplan gestartet.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Man ___ noch kein Öl an der Küste gefunden.",
-         "loesung": [
-          "hat"
-         ]
-        }
-       ],
-       "regel": "sein: Bewegung oder Veränderung (kommen, sinken). haben: die meisten anderen Verben (starten, finden)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "mit + Dativ",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Die Helfer arbeiten mit ___ Boot.",
-         "optionen": [
-          "dem",
-          "das",
-          "den"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Behörden sprechen mit ___ Fischern.",
-         "optionen": [
-          "den",
-          "die",
-          "der"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Man sucht das Öl mit ___ Flugzeug.",
-         "optionen": [
-          "einem",
-          "ein",
-          "einen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich tauche gern mit ___ Freundin.",
-         "optionen": [
-          "meiner",
-          "meine",
-          "mein"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (24.11.): mit + Dativ. der/das → dem, die → der, Plural → den (+ -n)."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Die Sonde Hera schickt Bilder von einem Asteroiden",
-     "text": "Die europäische Raumsonde Hera ist bei zwei Asteroiden angekommen: Didymos und sein kleiner Mond Dimorphos. Jetzt hat sie die ersten Bilder geschickt. Die Forscher haben sie diese Woche in Berlin gezeigt.\n\nIm Jahr 2022 ist eine Sonde der NASA absichtlich in Dimorphos geflogen. Das war ein Test: Kann man einen Asteroiden von seinem Weg wegschieben? Auf den Bildern sieht man jetzt einen Krater, so groß wie ein Stadion. Dimorphos dreht sich seitdem nicht mehr ruhig, er taumelt.",
-     "vokabeln": [
-      {
-       "de": "die Raumsonde",
-       "im_text": "Raumsonde",
-       "erkl": "eine Maschine ohne Menschen, die ins Weltall fliegt"
-      },
-      {
-       "de": "der Asteroid",
-       "im_text": "Asteroiden",
-       "erkl": "ein großer Stein, der durch das Weltall fliegt"
-      },
-      {
-       "de": "ankommen",
-       "im_text": "angekommen",
-       "erkl": "am Ziel sein"
-      },
-      {
-       "de": "absichtlich",
-       "im_text": "absichtlich",
-       "erkl": "mit Plan, nicht aus Versehen"
-      },
-      {
-       "de": "der Krater",
-       "im_text": "Krater",
-       "erkl": "ein großes, rundes Loch im Boden"
-      },
-      {
-       "de": "sich drehen",
-       "im_text": "dreht sich",
-       "erkl": "sich im Kreis bewegen"
-      },
-      {
-       "de": "taumeln",
-       "im_text": "taumelt",
-       "erkl": "sich unruhig und ohne Ordnung bewegen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo haben die Forscher die Bilder gezeigt?",
-       "optionen": [
-        "in Paris",
-        "in Berlin",
-        "in Brüssel"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die NASA-Sonde ist aus Versehen in Dimorphos geflogen.",
-       "richtig": false,
-       "erkl": "Sie ist absichtlich hineingeflogen. Es war ein Test."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Krater ist so groß wie ein Stadion.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie heißt der kleine Mond?",
-         "Dimorphos"
-        ],
-        [
-         "Wann war der Test?",
-         "im Jahr 2022"
-        ],
-        [
-         "Was macht Dimorphos jetzt?",
-         "Er taumelt."
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Möchtest du gern einmal ins Weltall fliegen? Warum (nicht)?",
-      "Findest du so einen Test gut? Warum?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "ankommen",
-         "abfahren"
-        ],
-        [
-         "klein",
-         "groß"
-        ],
-        [
-         "ruhig",
-         "unruhig"
-        ],
-        [
-         "absichtlich",
-         "aus Versehen"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Schreib die richtige Form von „haben“ oder „sein“.",
-       "items": [
-        {
-         "text": "Dimorphos ___ sich früher ruhig gedreht.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Ich ___ mich schnell gedreht.",
-         "loesung": [
-          "habe"
-         ]
-        },
-        {
-         "text": "Die Sonde ___ angekommen.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Die NASA-Sonde ___ in den Asteroiden geflogen.",
-         "loesung": [
-          "ist"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (26.11.): sich drehen → Ich habe mich gedreht. Reflexive Verben: Perfekt mit haben. Bewegung (fliegen, ankommen): mit sein."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Komparativ",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Didymos ist ___ als Dimorphos.",
-         "optionen": [
-          "größer",
-          "groß",
-          "am größten"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Dimorphos ist ___ als Didymos.",
-         "optionen": [
-          "kleiner",
-          "klein",
-          "am kleinsten"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Eine Raumsonde fliegt ___ als ein Flugzeug.",
-         "optionen": [
-          "schneller",
-          "schnell",
-          "am schnellsten"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Das Weltall ist ___ als die Erde.",
-         "optionen": [
-          "größer",
-          "groß",
-          "großer"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Vergleich mit „als“: Komparativ (größer als, kleiner als)."
-      }
      ]
     }
    ]
