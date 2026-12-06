@@ -2321,6 +2321,141 @@ window.HEFT = {
           muster: "Am Samstag fahre ich mit Freunden in die Berge. Zuerst gehen wir zum Bahnhof und fahren mit dem Zug ins Gebirge. Dort ist es sehr kalt, und auf den Wegen gibt es oft Glätte. Deshalb passen wir gut auf, weil die Straßen glatt sind. Am Abend fahren wir müde, aber glücklich nach Hause."
         }
       ]
+    },
+    {
+      id: "2026-12-06",
+      titel: "warum/weil, Perfekt mit sein, behalten, still/leise, Wortbildung",
+      vokabeln: [
+        { de: "behalten", fr: "garder", en: "to keep", beispiel: "Der Techniker muss meinen Computer zwei Tage behalten." },
+        { de: "aus Spaß", fr: "pour rire, pour rigoler", en: "for fun", beispiel: "Das habe ich nur aus Spaß gesagt." },
+        { de: "die Stille / still", fr: "le silence / silencieux, calme", en: "the silence / quiet, still", beispiel: "In der Nacht ist die Glocke still." },
+        { de: "leise", fr: "doucement, à voix basse", en: "quiet, quietly", beispiel: "Sprich bitte leise, das Baby schläft." },
+        { de: "der Knochenbruch", fr: "la fracture", en: "the bone fracture", beispiel: "Nach dem Unfall hatte er einen Knochenbruch." },
+        { de: "der Fahrradfahrer / die Fahrradfahrerin", fr: "le cycliste / la cycliste", en: "the cyclist", beispiel: "Tadej Pogačar ist ein sehr bekannter Fahrradfahrer." },
+        { de: "die Präsidentschaft", fr: "la présidence", en: "the presidency", beispiel: "Die Präsidentschaft dauert in Frankreich fünf Jahre." },
+        { de: "die Präsidentschaftswahl", fr: "l'élection présidentielle", en: "the presidential election", beispiel: "Weißt du, wann die Präsidentschaftswahl stattfindet?" },
+        { de: "stattfinden", fr: "avoir lieu", en: "to take place", beispiel: "Das Turnier findet im Mai statt." },
+        { de: "die Kultur", fr: "la culture", en: "the culture", beispiel: "Ich interessiere mich für die französische Kultur." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["behalten", "garder"], ["stattfinden", "avoir lieu"], ["aus Spaß", "pour rire"], ["der Knochenbruch", "la fracture"], ["die Präsidentschaftswahl", "l'élection présidentielle"]],
+          regel: "Neue Wörter der Stunde."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Welcher Artikel passt? ___ Kultur, ___ Reparatur, ___ Natur",
+          optionen: ["die", "der", "das"], richtig: 0,
+          regel: "Nomen auf -tur sind feminin: die Kultur, die Reparatur, die Natur, die Temperatur."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Der Techniker ist mit meinem Computer nach Hause ___. (kommen, Perfekt)",
+          antworten: ["gekommen"],
+          regel: "kommen ist ein Bewegungsverb: Perfekt mit sein → er ist gekommen."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Der Techniker sagt: „Ich muss deinen Computer ___.“",
+          optionen: ["behalten", "behält", "behaltet"], richtig: 0,
+          regel: "Modalverb (muss) + Infinitiv am Ende: … behalten. Präsens: ich behalte, du behältst, er behält."
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Die", "Straße", "ist", "glatt,", "weil", "es", "Eis", "gibt."],
+          loesung: "Die Straße ist glatt, weil es Eis gibt.",
+          regel: "weil = parce que: Im weil-Satz steht das konjugierte Verb am Ende: …, weil es Eis gibt."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Warum bleibst du heute zu Hause? – Weil ich ___.",
+          optionen: ["krank bin", "bin krank", "krank sein"], richtig: 0,
+          regel: "Auch eine kurze Antwort mit weil ist ein Nebensatz: Verb am Ende → Weil ich krank bin."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "In der Bibliothek muss man ___ sprechen.",
+          optionen: ["leise", "still", "Stille"], richtig: 0,
+          regel: "leise = nicht laut (beim Sprechen, bei Musik). still = ohne Geräusch oder ohne Bewegung: Die Glocke ist still. Sei still!"
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Von 22 Uhr bis 8 Uhr ist die Glocke der Kirche ___.",
+          optionen: ["still", "leise", "Stille"], richtig: 0,
+          regel: "still = man hört gar nichts. die Stille ist das Nomen: In der Nacht herrscht Stille."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Das war kein Ernst. Ich habe das nur aus ___ gesagt.",
+          optionen: ["Spaß", "Spaßen", "spaßig"], richtig: 0,
+          regel: "aus Spaß = pour rire. Gegenteil: im Ernst."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Die Präsidentschaftswahl ___ im Frühling statt. (stattfinden)",
+          antworten: ["findet"],
+          regel: "stattfinden ist trennbar: Die Wahl findet … statt."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Wer Fahrrad fährt, ist ein ___.",
+          optionen: ["Fahrradfahrer", "Fahrradfahrt", "Fahrradfahren"], richtig: 0,
+          regel: "Wortbildung: fahren → der Fahrer (Person), die Fahrt (Reise). Fahrrad + Fahrer = der Fahrradfahrer."
+        },
+        {
+          typ: "mc", stufe: 3,
+          frage: "Der Präsident → die ___ (la présidence)",
+          optionen: ["Präsidentschaft", "Präsidentheit", "Präsidentung"], richtig: 0,
+          regel: "-schaft bildet feminine Nomen: die Präsidentschaft, die Freundschaft, die Mannschaft."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ich bin gestern ___ Hause geblieben.",
+          optionen: ["zu", "nach", "zum"], richtig: 0,
+          regel: "Wiederholung (04.12.): zu Hause = wo? nach Hause = wohin?"
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "An der Tür ist eine ___, in der Kirche ist eine Glocke.",
+          optionen: ["Klingel", "Glätte", "Reparatur"], richtig: 0,
+          regel: "Wiederholung (04.12.): die Klingel = la sonnette (an der Tür), die Glocke = la cloche."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Mein Deutsch hat ___ stark verbessert.",
+          antworten: ["sich"],
+          regel: "Wiederholung (04.12.): sich verbessern ist reflexiv."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ich interessiere mich ___ Geschichte.",
+          optionen: ["für", "an", "auf"], richtig: 0,
+          regel: "Wiederholung (03.12.): sich interessieren für + Akkusativ."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich vertraue ___ Arzt.",
+          optionen: ["meinem", "meinen", "mein"], richtig: 0,
+          regel: "Wiederholung (30.11.): vertrauen + Dativ: der Arzt → meinem Arzt."
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Hattest du schon einmal einen Unfall oder einen Knochenbruch (beim Sport, beim Skifahren …)? Erzähle etwa 1 Minute: Was ist passiert und warum?",
+          hinweis: "Ich bin … gefahren/gelaufen. / Ich bin gefallen, weil … / Ich hatte einen Knochenbruch. / Seitdem passe ich besser auf."
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Ein Ereignis, das bald stattfindet (Turnier, Wahl, Konzert …): Schreibe 5 Sätze.",
+          checkliste: [
+            "Ich habe stattfinden richtig benutzt (findet … statt).",
+            "Ich habe einen Satz mit warum/weil geschrieben (Verb am Ende).",
+            "Ich habe einen Satz im Perfekt mit sein geschrieben (bin gekommen/gefahren …).",
+            "Ich habe ein Nomen auf -tur oder -schaft benutzt."
+          ],
+          muster: "Im Mai findet in meiner Stadt ein Fußballturnier statt. Ich freue mich sehr darauf, weil ich als Schiedsrichter pfeifen darf. Letztes Jahr bin ich mit meinen Freunden zum Turnier gefahren. Die Mannschaften kamen aus ganz Frankreich. Warum ich das mag? Weil Fußball für mich ein Teil der Kultur ist."
+        }
+      ]
     }
   ]
 };

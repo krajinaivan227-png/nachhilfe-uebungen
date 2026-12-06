@@ -1556,6 +1556,160 @@ window.HEFT = {
           uebers: { fr: "Un événement impressionnant : écris 4–5 phrases." }
         }
       ]
+    },
+    {
+      id: "2026-12-06",
+      titel: "Wortstellung (Dativ/Akkusativ, temporal vor lokal), KI und Arbeit",
+      vokabeln: [
+        { de: "die Farbe", en: "the colour", fr: "la couleur", beispiel: "Im Herbst finde ich die Farben im Wald sehr schön." },
+        { de: "humorvoll", en: "humorous, witty", fr: "plein d'humour", beispiel: "Mein Kollege ist sehr humorvoll." },
+        { de: "das Theaterstück", en: "the play", fr: "la pièce de théâtre", beispiel: "Ich habe ein Theaterstück gesehen, und es war lustig." },
+        { de: "der Unterschied", en: "the difference", fr: "la différence", beispiel: "Siehst du den Unterschied?" },
+        { de: "unterschiedlich", en: "different", fr: "différent", beispiel: "Die Meinungen sind sehr unterschiedlich." },
+        { de: "die künstliche Intelligenz (KI)", en: "artificial intelligence (AI)", fr: "l'intelligence artificielle (IA)", beispiel: "Viele Firmen benutzen KI." },
+        { de: "ersetzen", en: "to replace", fr: "remplacer", beispiel: "Kann KI Menschen bei der Arbeit ersetzen?" },
+        { de: "wechseln", en: "to change, to switch", fr: "changer (de)", beispiel: "Viele Menschen wechseln die Arbeit." },
+        { de: "urteilen", en: "to judge", fr: "juger", beispiel: "Man soll nicht zu schnell urteilen." },
+        { de: "verrückt", en: "crazy", fr: "fou", beispiel: "Er ist ein bisschen verrückt." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["die Farbe", "la couleur"], ["der Unterschied", "la différence"], ["ersetzen", "remplacer"], ["urteilen", "juger"], ["verrückt", "fou"]],
+          regel: "Neue Wörter der Stunde.",
+          uebers: { fr: "Relie les mots à leur traduction." }
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Ich", "gebe", "meiner", "Katze", "den", "Käse."],
+          loesung: "Ich gebe meiner Katze den Käse.",
+          regel: "Zwei Nomen: Dativ (Person/Tier) vor Akkusativ (Sache): meiner Katze den Käse.",
+          uebers: { fr: "Mets les mots dans le bon ordre." }
+        },
+        {
+          typ: "mc", stufe: 3,
+          frage: "Ich gebe meiner Katze den Käse. → Ich gebe ___.",
+          optionen: ["ihn ihr", "ihr ihn", "ihm sie"], richtig: 0,
+          regel: "Zwei Pronomen: Akkusativ vor Dativ! den Käse → ihn, meiner Katze → ihr: Ich gebe ihn ihr.",
+          uebers: { fr: "Remplace les deux noms par des pronoms." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Welcher Satz ist richtig?",
+          optionen: ["Ich studiere jeden Tag in meinem Büro.", "Ich studiere in meinem Büro jeden Tag.", "Jeden Tag ich studiere in meinem Büro."], richtig: 0,
+          regel: "Temporal (wann?) vor lokal (wo?): jeden Tag in meinem Büro.",
+          uebers: { fr: "Quelle phrase est correcte ?" }
+        },
+        {
+          typ: "satz", stufe: 3,
+          woerter: ["Ich", "gehe", "nächste", "Woche", "mit", "meiner", "Mutter", "ins", "Kino."],
+          loesung: "Ich gehe nächste Woche mit meiner Mutter ins Kino.",
+          regel: "Reihenfolge im Mittelfeld: wann? (nächste Woche) – mit wem? (mit meiner Mutter) – wohin? (ins Kino).",
+          uebers: { fr: "Mets les mots dans le bon ordre." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ich höre im Januar mit meinem Abo ___. (arrêter)",
+          antworten: ["auf"],
+          regel: "aufhören ist trennbar: Ich höre … auf. aufhören mit + Dativ: mit meinem Abo.",
+          uebers: { fr: "Complète avec la particule du verbe « aufhören »." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich bereue nicht, dass ich mit meinem Abo ___.",
+          optionen: ["aufhöre", "höre auf", "aufhören"], richtig: 0,
+          regel: "Im dass-Satz steht das Verb am Ende, und trennbare Verben bleiben zusammen: …, dass ich aufhöre.",
+          uebers: { fr: "Choisis la bonne forme." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Siehst du den ___ zwischen den zwei Bildern?",
+          optionen: ["Unterschied", "unterschiedlich", "Unterschiede"], richtig: 0,
+          regel: "der Unterschied (Nomen, Akkusativ: den Unterschied). unterschiedlich ist das Adjektiv.",
+          uebers: { fr: "Choisis le bon mot." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Die Meinungen über KI sind sehr ___.",
+          optionen: ["unterschiedlich", "Unterschied", "unterschieden"], richtig: 0,
+          regel: "Nach „sein“ steht das Adjektiv: Die Meinungen sind unterschiedlich.",
+          uebers: { fr: "Choisis le bon mot (adjectif)." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Viele Menschen ___ die Arbeit. (wechseln)",
+          antworten: ["wechseln"],
+          regel: "wechseln = changer de: die Arbeit wechseln (Akkusativ, ohne Präposition).",
+          uebers: { fr: "Conjugue le verbe « wechseln »." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Kann KI Menschen bei der Arbeit ___?",
+          optionen: ["ersetzen", "ersetzt", "Ersatz"], richtig: 0,
+          regel: "Modalverb (kann) + Infinitiv am Ende: … ersetzen. der Ersatz ist das Nomen.",
+          uebers: { fr: "Choisis la bonne forme." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Wie sagt man „c'est pourquoi …“?",
+          optionen: ["Deshalb wechseln viele Menschen die Arbeit.", "Das ist, warum viele Menschen die Arbeit wechseln.", "Weil wechseln viele Menschen die Arbeit."], richtig: 0,
+          regel: "„Das ist, warum …“ ist Französisch auf Deutsch. Besser: Deshalb / Darum + Verb an Position 2: Deshalb wechseln viele …",
+          uebers: { fr: "Comment dit-on « c'est pourquoi … » ?" }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ich ___ meine Entscheidung nicht.",
+          optionen: ["bereue", "bereuen", "bereut"], richtig: 0,
+          regel: "Wiederholung (01.12.): bereuen + Akkusativ: ich bereue, du bereust, er bereut.",
+          uebers: { fr: "Choisis la bonne forme du verbe." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "___ hörst du gern?",
+          optionen: ["Wen", "Wer", "Wem"], richtig: 0,
+          regel: "Wiederholung (01.12.): Wen? fragt nach dem Akkusativ (Objekt): Ich höre den Rapper gern.",
+          uebers: { fr: "Choisis le bon mot interrogatif." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Morgen ___ es kalt. (werden, es)",
+          antworten: ["wird"],
+          regel: "Wiederholung (29.11.): werden: ich werde, du wirst, es wird.",
+          uebers: { fr: "Conjugue « werden »." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich war beeindruckt ___ dem Theaterstück.",
+          optionen: ["von", "mit", "über"], richtig: 0,
+          regel: "Wiederholung (01.12.): beeindruckt sein von + Dativ.",
+          uebers: { fr: "Choisis la bonne préposition." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Nach dem Laufen dehne ich ___.",
+          optionen: ["mich", "mir", "sich"], richtig: 0,
+          regel: "Wiederholung (29.11.): sich dehnen ist reflexiv: ich dehne mich.",
+          uebers: { fr: "Choisis le pronom réfléchi." }
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Kann KI Menschen bei der Arbeit ersetzen? Was denkst du? Sprich 4 Sätze. Nimm dich auf und höre dich an.",
+          hinweis: "Ich denke, dass … / KI kann … , aber … / Deshalb … / Der Unterschied ist …",
+          uebers: { fr: "L'IA peut-elle remplacer les humains au travail ? Dis 4 phrases. Enregistre-toi et écoute-toi." }
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Deine nächste Woche: Schreibe 4–5 Sätze. Achte auf die Reihenfolge: wann? – mit wem? – wo/wohin?",
+          checkliste: [
+            "Ich habe die Reihenfolge temporal vor lokal benutzt (z. B. am Montag ins Kino).",
+            "Ich habe einen Satz mit Dativ und Akkusativ geschrieben (Ich gebe meiner … den …).",
+            "Ich habe einen Satz mit „deshalb“ geschrieben (Verb an Position 2).",
+            "Ich habe ein neues Wort benutzt (Theaterstück, humorvoll, wechseln …)."
+          ],
+          muster: "Am Montag gehe ich mit meiner Mutter ins Theater. Wir sehen ein humorvolles Theaterstück. Am Mittwoch arbeite ich den ganzen Tag im Büro. Am Freitag gebe ich meinem Freund sein Buch zurück. Am Wochenende ist das Wetter schlecht, deshalb bleibe ich zu Hause.",
+          uebers: { fr: "Ta semaine prochaine : écris 4–5 phrases." }
+        }
+      ]
     }
   ]
 };
