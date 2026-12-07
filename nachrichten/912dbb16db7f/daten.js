@@ -4,6 +4,839 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-07",
+   "nachrichten": [
+    {
+     "kategorie": "Sport",
+     "titel": "Formel 1: Verstappen gewinnt das Finale",
+     "text": "Das letzte Formel-1-Rennen der Saison hat am Sonntag in Abu Dhabi stattgefunden. Lange war der Australier Oscar Piastri (McLaren) vorne. Aber in der vorletzten Runde hat Max Verstappen (Red Bull) ihn überholt und das Rennen gewonnen. Piastri ist Zweiter geworden.\n\nDritter war Kimi Antonelli von Mercedes. Für ihn war das Rennen nicht mehr so wichtig: Er ist schon seit Anfang November Weltmeister. Antonelli ist erst 20 Jahre alt und damit der jüngste Weltmeister in der Geschichte der Formel 1. Jetzt beginnt für die Fahrer die Winterpause.",
+     "vokabeln": [
+      {
+       "de": "die Saison",
+       "im_text": "Saison",
+       "erkl": "die Zeit im Jahr, in der die Rennen stattfinden"
+      },
+      {
+       "de": "stattfinden",
+       "im_text": "stattgefunden",
+       "erkl": "passieren (bei Terminen und Veranstaltungen)"
+      },
+      {
+       "de": "die Runde",
+       "im_text": "Runde",
+       "erkl": "einmal um die ganze Strecke"
+      },
+      {
+       "de": "überholen",
+       "im_text": "überholt",
+       "erkl": "an jemandem vorbeifahren"
+      },
+      {
+       "de": "der Weltmeister",
+       "im_text": "Weltmeister",
+       "erkl": "der beste Sportler der Welt in einem Jahr"
+      },
+      {
+       "de": "jung – am jüngsten",
+       "im_text": "jüngste",
+       "erkl": "am wenigsten alt"
+      },
+      {
+       "de": "die Winterpause",
+       "im_text": "Winterpause",
+       "erkl": "die freie Zeit im Winter ohne Rennen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer hat das Rennen gewonnen?",
+       "optionen": [
+        "Piastri",
+        "Verstappen",
+        "Antonelli"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Antonelli ist in Abu Dhabi Weltmeister geworden.",
+       "richtig": false,
+       "erkl": "Er ist schon seit Anfang November Weltmeister."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Verstappen hat Piastri kurz vor dem Ende überholt.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum ist Antonelli etwas Besonderes?",
+       "loesung": "Er ist mit 20 Jahren der jüngste Weltmeister in der Geschichte der Formel 1."
+      }
+     ],
+     "diskussion": [
+      "Schaust du Formel 1 oder einen anderen Sport im Fernsehen?",
+      "Sind Autorennen heute noch zeitgemäß? Warum (nicht)?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "weil: Verb am Ende",
+       "anweisung": "Wähle die richtige Wortstellung.",
+       "items": [
+        {
+         "text": "Antonelli ist glücklich, weil er …",
+         "optionen": [
+          "ist Weltmeister.",
+          "Weltmeister ist."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Verstappen hat gewonnen, weil er Piastri …",
+         "optionen": [
+          "überholt hat.",
+          "hat überholt."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich schaue Formel 1, weil die Rennen …",
+         "optionen": [
+          "sind spannend.",
+          "spannend sind."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Im weil-Satz steht das konjugierte Verb ganz am Ende."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "deswegen + Verb",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Die Saison ist vorbei, deswegen …",
+         "optionen": [
+          "die Fahrer machen Pause.",
+          "machen die Fahrer Pause."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Verstappen war schneller, deswegen …",
+         "optionen": [
+          "hat er gewonnen.",
+          "er hat gewonnen."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Antonelli ist erst 20, deswegen …",
+         "optionen": [
+          "ist sein Rekord besonders.",
+          "sein Rekord ist besonders."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Nach deswegen kommt sofort das Verb (Position 2), dann das Subjekt."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter zum Rennen",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "überholen",
+         "an jemandem vorbeifahren"
+        ],
+        [
+         "gewinnen",
+         "Erster werden"
+        ],
+        [
+         "die Runde",
+         "einmal um die Strecke"
+        ],
+        [
+         "die Saison",
+         "alle Rennen eines Jahres"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Welt",
+     "titel": "Flug MH370: Die Suche geht weiter",
+     "text": "Im März 2014 ist ein Flugzeug von Malaysia Airlines verschwunden. Es war auf dem Weg von Kuala Lumpur nach Peking. Bis heute weiß niemand genau, wo es liegt. Man vermutet es tief im südlichen Indischen Ozean.\n\nSeit dem Wochenende sucht die Firma Ocean Infinity wieder mit einem Spezialschiff. Das berichten Angehörige und mehrere Medien. Die Firma bekommt nur Geld, wenn sie das Wrack findet. Schon 2025 hat sie gesucht – ohne Erfolg. Für die Familien bedeutet die Suche neue Hoffnung.",
+     "vokabeln": [
+      {
+       "de": "verschwinden",
+       "im_text": "verschwunden",
+       "erkl": "plötzlich weg sein"
+      },
+      {
+       "de": "vermuten",
+       "im_text": "vermutet",
+       "erkl": "denken, dass etwas so ist, aber es nicht sicher wissen"
+      },
+      {
+       "de": "die Angehörigen",
+       "im_text": "Angehörige",
+       "erkl": "die Familie einer Person"
+      },
+      {
+       "de": "das Wrack",
+       "im_text": "Wrack",
+       "erkl": "die kaputten Teile von einem Flugzeug oder Schiff"
+      },
+      {
+       "de": "der Erfolg",
+       "im_text": "Erfolg",
+       "erkl": "ein gutes Ergebnis; man schafft, was man will"
+      },
+      {
+       "de": "die Hoffnung",
+       "im_text": "Hoffnung",
+       "erkl": "der Wunsch, dass etwas Gutes passiert"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wohin wollte das Flugzeug fliegen?",
+       "optionen": [
+        "nach Kuala Lumpur",
+        "nach Peking",
+        "nach Wien"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Man hat das Flugzeug 2025 gefunden.",
+       "richtig": false,
+       "erkl": "2025 hat man ohne Erfolg gesucht."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Firma bekommt nur Geld, wenn sie das Wrack findet.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wo liegt das Flugzeug wahrscheinlich?",
+       "loesung": "Tief im südlichen Indischen Ozean."
+      }
+     ],
+     "diskussion": [
+      "Fliegst du gern oder bist du im Flugzeug nervös?",
+      "Sollte man nach so vielen Jahren weiter suchen? Warum (nicht)?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle haben oder sein.",
+       "items": [
+        {
+         "text": "Das Flugzeug … 2014 verschwunden.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Firma … schon 2025 gesucht.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Das Flugzeug … in Kuala Lumpur losgeflogen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Man … das Wrack nie gefunden.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Perfekt mit sein: Bewegung von A nach B und Veränderung (fahren, kommen, werden, verschwinden, bleiben). Sonst meistens haben."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Himmelsrichtungen und Küste (Wiederholung)",
+       "anweisung": "Schreib das richtige Wort.",
+       "items": [
+        {
+         "text": "Das Flugzeug wollte von Malaysia nach China, also nach ___.",
+         "loesung": [
+          "Norden"
+         ]
+        },
+        {
+         "text": "Man sucht im ___ des Indischen Ozeans.",
+         "loesung": [
+          "Süden"
+         ]
+        },
+        {
+         "text": "Das Land direkt am Meer heißt die ___.",
+         "loesung": [
+          "Küste"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (15.11.): Norden, Süden, Osten, Westen; die Küste."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "werden",
+       "anweisung": "Schreib die richtige Form von werden.",
+       "items": [
+        {
+         "text": "Die Suche ___ vielleicht lange dauern.",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Ich ___ nervös, wenn ich fliege.",
+         "loesung": [
+          "werde"
+         ]
+        },
+        {
+         "text": "___ du auch nervös im Flugzeug?",
+         "loesung": [
+          "Wirst"
+         ]
+        },
+        {
+         "text": "Die Familien ___ hoffentlich bald Antworten bekommen.",
+         "loesung": [
+          "werden"
+         ]
+        }
+       ],
+       "regel": "werden: ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden."
+      }
+     ]
+    },
+    {
+     "kategorie": "Wirtschaft",
+     "titel": "Fiskalrat warnt: Bald größere Sparpakete?",
+     "text": "Christoph Badelt ist der Chef des Fiskalrats. Dieser Rat kontrolliert, wie Österreich mit seinem Geld umgeht. Am Sonntag hat Badelt im ORF gewarnt: Ohne große Reformen kommen in etwa fünf Jahren noch viel größere Sparpakete.\n\nDer Staat gibt zu viel Geld aus und macht neue Schulden. Die Zinsen kosten in drei Jahren wohl fast doppelt so viel. Am meisten Sorgen machen Badelt die Spitäler. Bei den Pensionen wünscht er sich unter anderem ein höheres Pensionsalter. Am Donnerstag präsentiert der Fiskalrat neue Zahlen.",
+     "vokabeln": [
+      {
+       "de": "mit etwas umgehen",
+       "im_text": "umgeht",
+       "erkl": "etwas auf eine bestimmte Art behandeln"
+      },
+      {
+       "de": "warnen",
+       "im_text": "gewarnt",
+       "erkl": "sagen, dass etwas Schlechtes kommen kann"
+      },
+      {
+       "de": "die Reform",
+       "im_text": "Reformen",
+       "erkl": "eine große Änderung, damit etwas besser funktioniert"
+      },
+      {
+       "de": "das Sparpaket",
+       "im_text": "Sparpakete",
+       "erkl": "viele Maßnahmen auf einmal, damit der Staat weniger Geld ausgibt"
+      },
+      {
+       "de": "die Schulden",
+       "im_text": "Schulden",
+       "erkl": "Geld, das man geliehen hat und zurückzahlen muss"
+      },
+      {
+       "de": "die Zinsen",
+       "im_text": "Zinsen",
+       "erkl": "Geld, das man extra bezahlt, wenn man Geld leiht"
+      },
+      {
+       "de": "das Spital",
+       "im_text": "Spitäler",
+       "erkl": "österreichisch für Krankenhaus"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer ist Christoph Badelt?",
+       "optionen": [
+        "der Finanzminister",
+        "der Chef des Fiskalrats",
+        "ein Arzt"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Badelt sagt: Ohne Reformen werden die Sparpakete kleiner.",
+       "richtig": false,
+       "erkl": "Ohne Reformen kommen noch viel größere Sparpakete."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Badelt macht sich große Sorgen wegen der Spitäler.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was wünscht sich Badelt bei den Pensionen?",
+       "loesung": "Unter anderem ein höheres Pensionsalter."
+      }
+     ],
+     "diskussion": [
+      "Wo sollte der Staat sparen – und wo auf keinen Fall?",
+      "Zahlst du lieber mehr Steuern oder bekommst du lieber weniger Leistungen vom Staat?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wörter aus der Stunde (Wiederholung)",
+       "anweisung": "Schreib das richtige Wort.",
+       "items": [
+        {
+         "text": "Der Staat muss besser mit seinem Geld ___.",
+         "loesung": [
+          "umgehen"
+         ]
+        },
+        {
+         "text": "Badelt macht keine Witze. Er nimmt die Schulden sehr ___.",
+         "loesung": [
+          "ernst"
+         ]
+        },
+        {
+         "text": "Wenn man Geld leiht, muss man extra ___ zahlen.",
+         "loesung": [
+          "Zinsen"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (15.11.): mit etwas umgehen; ernst."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "weil: Verb am Ende",
+       "anweisung": "Wähle die richtige Wortstellung.",
+       "items": [
+        {
+         "text": "Badelt warnt, weil der Staat zu viel Geld …",
+         "optionen": [
+          "ausgibt.",
+          "gibt aus."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Zinsen steigen, weil Österreich neue Schulden …",
+         "optionen": [
+          "macht.",
+          "macht es."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Viele sind unzufrieden, weil sie vielleicht länger …",
+         "optionen": [
+          "müssen arbeiten.",
+          "arbeiten müssen."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Im weil-Satz steht das Verb am Ende. Trennbare Verben bleiben dann zusammen (ausgibt)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "deswegen + Verb",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Die Zinsen steigen, deswegen …",
+         "optionen": [
+          "muss der Staat sparen.",
+          "der Staat muss sparen."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Spitäler kosten viel Geld, deswegen …",
+         "optionen": [
+          "Badelt macht sich Sorgen.",
+          "macht sich Badelt Sorgen."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ohne Reformen fehlt Geld, deswegen …",
+         "optionen": [
+          "kommen größere Sparpakete.",
+          "größere Sparpakete kommen."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Nach deswegen: Verb auf Position 2, dann das Subjekt."
+      }
+     ]
+    },
+    {
+     "kategorie": "Wetter",
+     "titel": "Österreich: Der Winter kommt",
+     "text": "Der Winter kommt mit voller Kraft nach Österreich – zumindest laut den Wetterprognosen. Am Montag ist es noch ruhig, mit Nebel und Sonne. Ab Dienstag oder Mittwoch soll sich das ändern. Ein Tief über dem Mittelmeer bringt wahrscheinlich feuchte Luft, gleichzeitig kommt kalte Luft nach Österreich.\n\nIn den Alpen kann regional bis zu einem Meter Neuschnee fallen, zum Beispiel am Arlberg. In Wien sind bis zu zehn Zentimeter möglich. Aber die Meteorologen sind vorsichtig: Wie viel Schnee wirklich kommt, ist noch unsicher.",
+     "vokabeln": [
+      {
+       "de": "die Prognose",
+       "im_text": "Wetterprognosen",
+       "erkl": "eine Vorhersage: So wird es wahrscheinlich"
+      },
+      {
+       "de": "der Nebel",
+       "im_text": "Nebel",
+       "erkl": "eine graue Wolke ganz unten; man sieht nicht weit"
+      },
+      {
+       "de": "das Tief",
+       "im_text": "Tief",
+       "erkl": "ein Wettergebiet, das oft Regen oder Schnee bringt"
+      },
+      {
+       "de": "feucht",
+       "im_text": "feuchte",
+       "erkl": "ein bisschen nass"
+      },
+      {
+       "de": "der Neuschnee",
+       "im_text": "Neuschnee",
+       "erkl": "frischer Schnee, der gerade gefallen ist"
+      },
+      {
+       "de": "vorsichtig",
+       "im_text": "vorsichtig",
+       "erkl": "man passt auf und verspricht nichts"
+      },
+      {
+       "de": "unsicher",
+       "im_text": "unsicher",
+       "erkl": "man weiß es noch nicht genau"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie ist das Wetter am Montag?",
+       "optionen": [
+        "Schneesturm",
+        "ruhig, mit Nebel und Sonne",
+        "sehr heiß"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "In Wien kann bis zu einem Meter Schnee fallen.",
+       "richtig": false,
+       "erkl": "In Wien sind bis zu zehn Zentimeter möglich, ein Meter nur in den Alpen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Meteorologen wissen schon genau, wie viel Schnee kommt.",
+       "richtig": false,
+       "erkl": "Das ist noch unsicher."
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum kann so viel Schnee kommen?",
+       "loesung": "Ein Tief über dem Mittelmeer bringt feuchte Luft, und gleichzeitig kommt kalte Luft nach Österreich."
+      }
+     ],
+     "diskussion": [
+      "Magst du Schnee? Was machst du gern im Winter?",
+      "Wie ist der Winter in deinem Heimatland?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "werden",
+       "anweisung": "Schreib die richtige Form von werden.",
+       "items": [
+        {
+         "text": "Das Wetter ___ ab Mittwoch kalt.",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Die Straßen ___ glatt.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "Ich ___ im Winter oft krank.",
+         "loesung": [
+          "werde"
+         ]
+        },
+        {
+         "text": "Ihr ___ nass, wenn ihr keinen Schirm habt.",
+         "loesung": [
+          "werdet"
+         ]
+        }
+       ],
+       "regel": "werden: ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "deswegen + Verb",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "In den Alpen kommt viel Schnee, deswegen …",
+         "optionen": [
+          "freuen sich die Skifahrer.",
+          "die Skifahrer freuen sich."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Prognose ist unsicher, deswegen …",
+         "optionen": [
+          "die Meteorologen sind vorsichtig.",
+          "sind die Meteorologen vorsichtig."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Es wird kalt, deswegen …",
+         "optionen": [
+          "ziehe ich eine Jacke an.",
+          "ich ziehe eine Jacke an."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Nach deswegen: Verb auf Position 2."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wetter-Wörter",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Nebel",
+         "man sieht nicht weit"
+        ],
+        [
+         "der Neuschnee",
+         "frischer Schnee"
+        ],
+        [
+         "feucht",
+         "ein bisschen nass"
+        ],
+        [
+         "die Prognose",
+         "eine Vorhersage"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Natur",
+     "titel": "Malediven: Eine Kinderstube für Mantas",
+     "text": "Auf den Malediven haben Forscherinnen und Forscher eine besondere Lagune untersucht: Maamunagau im Norden des Landes. Ihr Ergebnis: Die Lagune ist eine Kinderstube für Riffmantas. Das ist die erste bestätigte Kinderstube dieser Art auf den Malediven und eine von nur sechs auf der ganzen Welt.\n\nDas Team hat 354 Mantas erkannt – mehr als die Hälfte davon sind junge Tiere. Die jungen Mantas finden in der ruhigen Lagune Schutz. Die Forscher wünschen sich deshalb mehr Regeln: Boote sollen dort langsamer fahren.",
+     "vokabeln": [
+      {
+       "de": "untersuchen",
+       "im_text": "untersucht",
+       "erkl": "genau prüfen und anschauen"
+      },
+      {
+       "de": "die Kinderstube",
+       "im_text": "Kinderstube",
+       "erkl": "ein Ort, an dem junge Tiere sicher aufwachsen"
+      },
+      {
+       "de": "bestätigen",
+       "im_text": "bestätigte",
+       "erkl": "zeigen, dass etwas wirklich stimmt"
+      },
+      {
+       "de": "erkennen",
+       "im_text": "erkannt",
+       "erkl": "sehen und wissen, wer oder was es ist"
+      },
+      {
+       "de": "der Schutz",
+       "im_text": "Schutz",
+       "erkl": "Sicherheit vor Gefahr"
+      },
+      {
+       "de": "die Regel",
+       "im_text": "Regeln",
+       "erkl": "das, was man machen muss oder nicht machen darf"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was ist die Lagune Maamunagau?",
+       "optionen": [
+        "ein Hotel",
+        "eine Kinderstube für Mantas",
+        "ein Hafen"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Es gibt auf der Welt nur sechs bestätigte Kinderstuben für Riffmantas.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die meisten Mantas in der Lagune sind alt.",
+       "richtig": false,
+       "erkl": "Mehr als die Hälfte sind junge Tiere."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was wünschen sich die Forscher?",
+       "loesung": "Mehr Regeln: Boote sollen in der Lagune langsamer fahren."
+      }
+     ],
+     "diskussion": [
+      "Warst du schon einmal tauchen oder schnorcheln? Was hast du gesehen?",
+      "Sollen Touristen mit Booten in solche Lagunen fahren dürfen?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle haben oder sein.",
+       "items": [
+        {
+         "text": "Die Forscher … eine Lagune untersucht.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Viele Taucher … auf die Malediven gereist.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Das Team … 354 Mantas erkannt.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die jungen Mantas … in der Lagune geblieben.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Perfekt mit sein: Bewegung von A nach B und Veränderung (fahren, kommen, werden, verschwinden, bleiben). Sonst meistens haben."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "weil: Verb am Ende",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Die Lagune ist wichtig, …",
+         "optionen": [
+          "weil junge Mantas dort Schutz finden.",
+          "weil junge Mantas finden dort Schutz."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Boote sollen langsam fahren, …",
+         "optionen": [
+          "weil sie können die Tiere verletzen.",
+          "weil sie die Tiere verletzen können."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Viele Touristen reisen auf die Malediven, …",
+         "optionen": [
+          "weil sie Mantas sehen wollen.",
+          "weil sie wollen Mantas sehen."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "weil + … + Verb am Ende (mit Modalverb: Infinitiv + Modalverb am Ende)."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter zur Nachricht",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "untersuchen",
+         "genau prüfen"
+        ],
+        [
+         "der Schutz",
+         "Sicherheit vor Gefahr"
+        ],
+        [
+         "die Kinderstube",
+         "Ort, an dem junge Tiere aufwachsen"
+        ],
+        [
+         "erkennen",
+         "sehen und wissen, wer es ist"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-06",
    "nachrichten": [
     {

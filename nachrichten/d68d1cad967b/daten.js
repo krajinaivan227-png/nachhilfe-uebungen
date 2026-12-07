@@ -4,6 +4,824 @@ window.NACHRICHTEN = {
  "spiel": true,
  "tage": [
   {
+   "datum": "2026-12-07",
+   "nachrichten": [
+    {
+     "kategorie": "Sport",
+     "titel": "Verstappen gewinnt das letzte Rennen",
+     "text": "Am Sonntag war das letzte Formel-1-Rennen in diesem Jahr. Es war in Abu Dhabi. Max Verstappen hat gewonnen. Lange war Oscar Piastri vorne. Aber in der vorletzten Runde hat Verstappen ihn überholt. Piastri ist Zweiter geworden.\n\nDer Weltmeister ist Kimi Antonelli. Er ist erst 20 Jahre alt. Kein Weltmeister war jemals so jung. Im Rennen ist er Dritter geworden.",
+     "vokabeln": [
+      {
+       "de": "das Rennen",
+       "im_text": "Rennen",
+       "erkl": "ein Wettkampf: Wer ist am schnellsten?"
+      },
+      {
+       "de": "gewinnen",
+       "im_text": "gewonnen",
+       "erkl": "Erster sein"
+      },
+      {
+       "de": "vorne",
+       "im_text": "vorne",
+       "erkl": "ganz am Anfang, an erster Stelle"
+      },
+      {
+       "de": "die Runde",
+       "im_text": "Runde",
+       "erkl": "einmal ganz um die Strecke herum"
+      },
+      {
+       "de": "überholen",
+       "im_text": "überholt",
+       "erkl": "an jemandem vorbeifahren"
+      },
+      {
+       "de": "der Weltmeister",
+       "im_text": "Weltmeister",
+       "erkl": "der Beste von der ganzen Welt"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo war das Rennen?",
+       "optionen": [
+        "in Wien",
+        "in Abu Dhabi",
+        "in Paris"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Piastri hat gewonnen.",
+       "richtig": false,
+       "erkl": "Verstappen hat gewonnen. Piastri ist Zweiter."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Antonelli ist 20 Jahre alt.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wann war das Rennen?",
+         "am Sonntag"
+        ],
+        [
+         "Wer ist Weltmeister?",
+         "Kimi Antonelli"
+        ],
+        [
+         "Wann hat Verstappen überholt?",
+         "in der vorletzten Runde"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welchen Sport schaust du gern?",
+      "Möchtest du einmal in einem Rennauto sitzen?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wer ist wo?",
+       "anweisung": "Wer ist Erster, Zweiter, Dritter?",
+       "paare": [
+        [
+         "Verstappen",
+         "Erster"
+        ],
+        [
+         "Piastri",
+         "Zweiter"
+        ],
+        [
+         "Antonelli",
+         "Dritter"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Riesenrad oder Karussell? (Wiederholung)",
+       "anweisung": "Wähle das richtige Wort.",
+       "items": [
+        {
+         "text": "Es ist ein großes Rad, ganz hoch. Das ist ein …",
+         "optionen": [
+          "Riesenrad",
+          "Karussell"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Kleine Kinder fahren im Kreis auf Pferden. Das ist ein …",
+         "optionen": [
+          "Riesenrad",
+          "Karussell"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ein Rennauto fährt schnell. Ein Karussell fährt …",
+         "optionen": [
+          "langsam",
+          "schnell"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (30.11.): das Riesenrad, das Karussell – am Weihnachtsmarkt."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wochentage",
+       "anweisung": "Schreib den Wochentag.",
+       "items": [
+        {
+         "text": "Das Rennen war am ___. (der Tag nach Samstag)",
+         "loesung": [
+          "Sonntag"
+         ]
+        },
+        {
+         "text": "Nach Sonntag kommt ___.",
+         "loesung": [
+          "Montag"
+         ]
+        },
+        {
+         "text": "Vor Sonntag kommt ___.",
+         "loesung": [
+          "Samstag"
+         ]
+        }
+       ],
+       "regel": "Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag."
+      }
+     ]
+    },
+    {
+     "kategorie": "Welt",
+     "titel": "Ein Schiff sucht ein Flugzeug",
+     "text": "Im Jahr 2014 ist ein Flugzeug verschwunden. Es war auf dem Weg von Malaysia nach China. Niemand weiß, wo es heute ist. Wahrscheinlich liegt es tief im Indischen Ozean.\n\nJetzt sucht wieder ein Schiff mit Unterwasser-Robotern. Die Roboter tauchen ganz tief. Die Firma bekommt nur Geld, wenn sie das Flugzeug findet. Viele Familien warten seit Jahren auf eine Antwort.",
+     "vokabeln": [
+      {
+       "de": "verschwinden",
+       "im_text": "verschwunden",
+       "erkl": "weg sein, man sieht es nicht mehr"
+      },
+      {
+       "de": "der Ozean",
+       "im_text": "Ozean",
+       "erkl": "ein sehr, sehr großes Meer"
+      },
+      {
+       "de": "suchen",
+       "im_text": "sucht",
+       "erkl": "etwas finden wollen"
+      },
+      {
+       "de": "das Schiff",
+       "im_text": "Schiff",
+       "erkl": "ein großes Boot"
+      },
+      {
+       "de": "tauchen",
+       "im_text": "tauchen",
+       "erkl": "unter Wasser gehen"
+      },
+      {
+       "de": "tief",
+       "im_text": "tief",
+       "erkl": "weit nach unten"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wann ist das Flugzeug verschwunden?",
+       "optionen": [
+        "2004",
+        "2014",
+        "2024"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Man weiß genau, wo das Flugzeug ist.",
+       "richtig": false,
+       "erkl": "Niemand weiß, wo es ist."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Firma bekommt immer Geld.",
+       "richtig": false,
+       "erkl": "Sie bekommt nur Geld, wenn sie das Flugzeug findet."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wohin wollte das Flugzeug?",
+         "nach China"
+        ],
+        [
+         "Was sucht das Schiff?",
+         "das Flugzeug"
+        ],
+        [
+         "Wer wartet auf eine Antwort?",
+         "viele Familien"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Warst du schon einmal auf einem Schiff?",
+      "Was möchtest du gern unter Wasser sehen?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Was ist das Gegenteil?",
+       "paare": [
+        [
+         "tief",
+         "hoch"
+        ],
+        [
+         "finden",
+         "verlieren"
+        ],
+        [
+         "viel",
+         "wenig"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "nah oder weit?",
+       "anweisung": "Wähle das richtige Wort.",
+       "items": [
+        {
+         "text": "Malaysia ist von Wien sehr …",
+         "optionen": [
+          "nah",
+          "weit"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Der Spielplatz ist neben unserem Haus. Er ist ganz …",
+         "optionen": [
+          "nah",
+          "weit"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Der Indische Ozean ist … weg von Österreich.",
+         "optionen": [
+          "nah",
+          "weit"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "nah = nicht viele Kilometer; weit = viele Kilometer."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "empfehlen",
+       "anweisung": "Schreib die richtige Form von empfehlen.",
+       "items": [
+        {
+         "text": "Ich ___ dir ein Buch über das Meer.",
+         "loesung": [
+          "empfehle"
+         ]
+        },
+        {
+         "text": "Mama ___ uns einen Film über Schiffe.",
+         "loesung": [
+          "empfiehlt"
+         ]
+        },
+        {
+         "text": "Was ___ du mir?",
+         "loesung": [
+          "empfiehlst"
+         ]
+        }
+       ],
+       "regel": "empfehlen: ich empfehle, du empfiehlst, er/sie empfiehlt."
+      }
+     ]
+    },
+    {
+     "kategorie": "Tiere",
+     "titel": "Ein Kindergarten für Mantas",
+     "text": "Mantas sind große, flache Fische. Im Wasser sehen sie aus wie Vögel. Auf den Malediven gibt es eine Lagune. Dort leben sehr viele junge Mantas.\n\nForscher haben 354 Mantas gezählt. Viele sind noch Babys oder Kinder. Die Lagune ist wie ein Kindergarten für die Tiere. Die Forscher sagen: Die Boote sollen hier langsam fahren.",
+     "vokabeln": [
+      {
+       "de": "flach",
+       "im_text": "flache",
+       "erkl": "nicht dick, wie ein Blatt Papier"
+      },
+      {
+       "de": "die Lagune",
+       "im_text": "Lagune",
+       "erkl": "ruhiges, flaches Meerwasser, fast wie ein See"
+      },
+      {
+       "de": "jung",
+       "im_text": "junge",
+       "erkl": "noch nicht alt"
+      },
+      {
+       "de": "der Forscher",
+       "im_text": "Forscher",
+       "erkl": "eine Person, die Neues herausfindet"
+      },
+      {
+       "de": "zählen",
+       "im_text": "gezählt",
+       "erkl": "1, 2, 3 … sagen und schauen: Wie viele sind es?"
+      },
+      {
+       "de": "langsam",
+       "im_text": "langsam",
+       "erkl": "nicht schnell"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo ist die Lagune?",
+       "optionen": [
+        "auf den Malediven",
+        "in Österreich",
+        "in Paris"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "In der Lagune leben nur alte Mantas.",
+       "richtig": false,
+       "erkl": "Dort leben viele junge Mantas."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Boote sollen langsam fahren.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie viele Mantas haben die Forscher gezählt?",
+         "354"
+        ],
+        [
+         "Wie sehen Mantas im Wasser aus?",
+         "wie Vögel"
+        ],
+        [
+         "Was ist die Lagune für die Tiere?",
+         "wie ein Kindergarten"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welches Tier im Meer findest du toll?",
+      "Möchtest du einmal mit Fischen tauchen?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Was ist das Gegenteil?",
+       "paare": [
+        [
+         "jung",
+         "alt"
+        ],
+        [
+         "langsam",
+         "schnell"
+        ],
+        [
+         "groß",
+         "klein"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "sich entspannen",
+       "anweisung": "Schreib das richtige Wort: mich, dich oder sich.",
+       "items": [
+        {
+         "text": "Die Mantas schwimmen ruhig. Sie entspannen ___.",
+         "loesung": [
+          "sich"
+         ]
+        },
+        {
+         "text": "Im Urlaub entspanne ich ___ am Meer.",
+         "loesung": [
+          "mich"
+         ]
+        },
+        {
+         "text": "Wo entspannst du ___ gern?",
+         "loesung": [
+          "dich"
+         ]
+        }
+       ],
+       "regel": "sich entspannen: ich entspanne mich, du entspannst dich, er/sie/es entspannt sich, sie entspannen sich."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Welche Wissenschaft? (Wiederholung)",
+       "anweisung": "Wähle das richtige Wort.",
+       "items": [
+        {
+         "text": "Man lernt über Tiere und Pflanzen. Das ist …",
+         "optionen": [
+          "Biologie",
+          "Mathe"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Man rechnet mit Zahlen. Das ist …",
+         "optionen": [
+          "Physik",
+          "Mathe"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Man lernt über Licht und Strom. Das ist …",
+         "optionen": [
+          "Physik",
+          "Biologie"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (30.11.): die Wissenschaft – Biologie, Mathe, Physik, Chemie."
+      }
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Drei Sterne – ein Rätsel",
+     "text": "Forscher haben drei Sterne zusammen gefunden. Sie sind 28 Lichtjahre von der Erde weg. Das ist für Sterne nah.\n\nEin Stern ist ein kleiner roter Stern. Die anderen zwei Sterne sind schon „tot“. Ein toter Stern war früher viel größer. Er hat den roten Stern fast gefressen. Aber der rote Stern lebt noch. Warum? Das wissen die Forscher noch nicht.",
+     "vokabeln": [
+      {
+       "de": "der Stern",
+       "im_text": "Sterne",
+       "erkl": "ein Licht am Himmel in der Nacht"
+      },
+      {
+       "de": "das Lichtjahr",
+       "im_text": "Lichtjahre",
+       "erkl": "so weit fliegt Licht in einem Jahr – sehr, sehr weit"
+      },
+      {
+       "de": "die Erde",
+       "im_text": "Erde",
+       "erkl": "unser Planet, hier leben wir"
+      },
+      {
+       "de": "tot",
+       "im_text": "tot",
+       "erkl": "nicht mehr lebendig"
+      },
+      {
+       "de": "früher",
+       "im_text": "früher",
+       "erkl": "vor langer Zeit"
+      },
+      {
+       "de": "fressen",
+       "im_text": "gefressen",
+       "erkl": "essen – so sagt man bei Tieren und Monstern"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele Sterne haben die Forscher gefunden?",
+       "optionen": [
+        "zwei",
+        "drei",
+        "vier"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Alle drei Sterne sind tot.",
+       "richtig": false,
+       "erkl": "Der kleine rote Stern lebt noch."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Forscher wissen alles über die Sterne.",
+       "richtig": false,
+       "erkl": "Sie wissen noch nicht, warum der rote Stern noch lebt."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie weit sind die Sterne weg?",
+         "28 Lichtjahre"
+        ],
+        [
+         "Welche Farbe hat der kleine Stern?",
+         "rot"
+        ],
+        [
+         "Wie war ein toter Stern früher?",
+         "viel größer"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Schaust du gern in der Nacht die Sterne an?",
+      "Möchtest du einmal ins Weltall fliegen?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "nah oder weit?",
+       "anweisung": "Wähle das richtige Wort.",
+       "items": [
+        {
+         "text": "28 Lichtjahre – für uns Menschen ist das sehr …",
+         "optionen": [
+          "nah",
+          "weit"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Für Sterne sind 28 Lichtjahre …",
+         "optionen": [
+          "nah",
+          "weit"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Schule ist zwei Minuten von meinem Haus. Sie ist …",
+         "optionen": [
+          "weit",
+          "nah"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "nah = nicht weit weg; weit = weit weg."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Farben (Wiederholung)",
+       "anweisung": "Schreib die Farbe.",
+       "items": [
+        {
+         "text": "Der kleine Stern ist ___.",
+         "loesung": [
+          "rot"
+         ]
+        },
+        {
+         "text": "Die Sonne ist ___.",
+         "loesung": [
+          "gelb"
+         ]
+        },
+        {
+         "text": "Der Himmel in der Nacht ist ___.",
+         "loesung": [
+          "schwarz",
+          "dunkel",
+          "dunkelblau"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (30.11.): die Farbe – rot, gelb, blau, schwarz, grün …"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Was ist das Gegenteil?",
+       "paare": [
+        [
+         "tot",
+         "lebendig"
+        ],
+        [
+         "früher",
+         "heute"
+        ],
+        [
+         "dunkel",
+         "hell"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Kultur",
+     "titel": "Ein Museum hat Geburtstag",
+     "text": "Das Musée d’Orsay in Paris ist ein berühmtes Museum. Früher war es ein Bahnhof. Jetzt hängen dort viele bekannte Bilder.\n\nDas Museum ist 40 Jahre alt geworden. Am Samstag und am Sonntag gab es ein großes Fest. Der Eintritt war gratis. Es gab Konzerte im Museum. Am 12. Dezember gibt es noch eine Party.",
+     "vokabeln": [
+      {
+       "de": "berühmt",
+       "im_text": "berühmtes",
+       "erkl": "sehr viele Menschen kennen es"
+      },
+      {
+       "de": "der Bahnhof",
+       "im_text": "Bahnhof",
+       "erkl": "dort kommen Züge an und fahren ab"
+      },
+      {
+       "de": "das Bild",
+       "im_text": "Bilder",
+       "erkl": "ein Kunstwerk mit Farben"
+      },
+      {
+       "de": "das Fest",
+       "im_text": "Fest",
+       "erkl": "eine Feier, eine Party"
+      },
+      {
+       "de": "der Eintritt",
+       "im_text": "Eintritt",
+       "erkl": "das Geld für die Karte, dann darf man hinein"
+      },
+      {
+       "de": "gratis",
+       "im_text": "gratis",
+       "erkl": "es kostet nichts"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was war das Museum früher?",
+       "optionen": [
+        "ein Bahnhof",
+        "eine Schule",
+        "ein Schloss"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Museum ist 40 Jahre alt.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Eintritt am Wochenende war teuer.",
+       "richtig": false,
+       "erkl": "Der Eintritt war gratis."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wo ist das Museum?",
+         "in Paris"
+        ],
+        [
+         "Wann war das Fest?",
+         "am Samstag und am Sonntag"
+        ],
+        [
+         "Wann gibt es noch eine Party?",
+         "am 12. Dezember"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was machst du gern an deinem Geburtstag?",
+      "Welches Museum in Wien kennst du?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "verboten oder erlaubt?",
+       "anweisung": "Wähle das richtige Wort.",
+       "items": [
+        {
+         "text": "Im Museum darf man nicht laut schreien. Das ist …",
+         "optionen": [
+          "verboten",
+          "erlaubt"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Man darf die Bilder anschauen. Das ist …",
+         "optionen": [
+          "erlaubt",
+          "verboten"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Man darf die Bilder nicht anfassen. Das ist …",
+         "optionen": [
+          "erlaubt",
+          "verboten"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "verboten = man darf es nicht machen; erlaubt = man darf es machen."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Was ist das Gegenteil?",
+       "paare": [
+        [
+         "berühmt",
+         "unbekannt"
+        ],
+        [
+         "gratis",
+         "teuer"
+        ],
+        [
+         "laut",
+         "leise"
+        ],
+        [
+         "offen",
+         "zu"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wochentage",
+       "anweisung": "Schreib den Wochentag.",
+       "items": [
+        {
+         "text": "Das Fest war am Samstag und am ___.",
+         "loesung": [
+          "Sonntag"
+         ]
+        },
+        {
+         "text": "Heute ist Montag. Morgen ist ___.",
+         "loesung": [
+          "Dienstag"
+         ]
+        },
+        {
+         "text": "Der Tag nach Mittwoch heißt ___.",
+         "loesung": [
+          "Donnerstag"
+         ]
+        }
+       ],
+       "regel": "Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-06",
    "nachrichten": [
     {

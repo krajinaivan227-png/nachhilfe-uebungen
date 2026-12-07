@@ -59,12 +59,8 @@
   .pairs button.done { border-color:var(--ok); background:var(--okSoft); opacity:.75; }
   .disk { padding-left:1.2rem; } .disk li { margin:.5rem 0; }
   .hud { display:flex; gap:16px; font-size:.95rem; font-weight:600; margin:10px 0; }
-  .memory { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; margin-top:10px; }
-  .memory button { min-height:66px; font-size:.85rem; padding:6px; }
-  .memory button.zu { background:var(--soft); color:transparent; }
-  .memory button.done { background:var(--okSoft); border-color:var(--ok); }
   .ende { border-top:1px solid var(--line); padding-top:16px; margin-top:8px; }
-  @media (max-width:420px) { .memory { grid-template-columns:repeat(3,1fr); } .pairs { grid-template-columns:1fr; } h1 { font-size:1.6rem; } }
+  @media (max-width:420px) { .pairs { grid-template-columns:1fr; } h1 { font-size:1.6rem; } }
   @media print { button, .tabs, .hud { display:none !important; } }
 </style>
 </head>
@@ -101,6 +97,8 @@
   var WT = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"];
   function wochentag(d) { var p = d.split("-"); return WT[new Date(+p[0], +p[1] - 1, +p[2]).getDay()]; }
   function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  /* Antworten bei jedem Anzeigen mischen (j = Index in den Daten), damit die richtige nicht immer an derselben Stelle steht */
+  function mische(opts) { return shuffle(opts.map(function (o, j) { return { o: o, j: j }; })); }
   function norm(s) { return String(s).replace(/[„“"'.!?,;:]+/g, "").replace(/\s+/g, " ").trim(); }
   function nkey(d, i) { return d + "#" + i; }
   function punkte(n) {
@@ -156,10 +154,11 @@
       ]));
     });
     if (N.spiel) {
-      var alle = []; tag.nachrichten.forEach(function (n) { (n.vokabeln || []).forEach(function (v) { alle.push(v); }); });
-      if (alle.length >= 4) app.appendChild(el("div", { class: "card" }, [
-        el("h2", {}, ["Wörter-Memory"]), el("p", { class: "muted" }, ["Finde immer das Wort und die passende Erklärung."]),
-        el("button", { class: "primary", onclick: function () { memory(alle); } }, ["Spiel starten"])
+      var alle = []; tage.forEach(function (t, ti) { if (ti <= tagIdx + 2 && ti >= tagIdx) t.nachrichten.forEach(function (n) { (n.vokabeln || []).forEach(function (v) { alle.push({ de: v.de, hinweis: v.erkl }); }); }); });
+      var ww = brWoerter(alle);
+      if (ww.length >= 4) app.appendChild(el("div", { class: "card" }, [
+        el("h2", {}, ["🎈 Ballon-Rätsel"]), el("p", { class: "muted" }, ["Errate das Wort Buchstabe für Buchstabe. Jeder falsche Buchstabe lässt einen Ballon platzen!"]),
+        el("button", { class: "primary", onclick: function () { ballonSpiel({ woerter: ww, spieler: N.vorname.split(/\s+und\s+/), punkte: punkte, zurueck: start }); } }, ["Spiel starten"])
       ]));
     }
     app.appendChild(el("div", { class: "row", style: "margin-top:20px" }, [el("button", { class: "link", onclick: function () { window.print(); } }, ["Drucken"])]));
@@ -231,7 +230,8 @@
     mc: function (a, box) {
       box.appendChild(el("div", {}, [a.frage]));
       var done = false;
-      a.optionen.forEach(function (o, j) {
+      mische(a.optionen).forEach(function (x) {
+        var o = x.o, j = x.j;
         var b = el("button", { class: "opt" }, [o]);
         b.addEventListener("click", function () {
           if (done) return;
@@ -290,7 +290,8 @@
         var line = el("div", { style: "margin-top:10px" }, [el("div", {}, [it.text.replace("___", "____")])]);
         var row = el("div", { class: "row", style: "margin-top:4px" }); var done = false;
         var info = el("div", { class: "muted" });
-        it.optionen.forEach(function (o, j) {
+        mische(it.optionen).forEach(function (x) {
+          var o = x.o, j = x.j;
           var b = el("button", { class: "small" }, [o]);
           b.addEventListener("click", function () {
             if (done) return;
@@ -344,33 +345,111 @@
   };
   TYP.wfragen = TYP.zuordnen;
 
-  /* ---------- Memory (nur Spielmodus) ---------- */
-  function memory(vok) {
-    app.innerHTML = "";
-    app.appendChild(el("div", { class: "row" }, [el("button", { class: "link", onclick: start }, ["← Zurück"])]));
-    var h = hud(); if (h) app.appendChild(h);
-    var paare = shuffle(vok).slice(0, 6), karten = [];
-    paare.forEach(function (v, j) { karten.push({ t: v.de, j: j }); karten.push({ t: v.erkl, j: j }); });
-    karten = shuffle(karten);
-    var c = el("div", { class: "card" }, [el("h2", {}, ["Wörter-Memory"])]);
-    var info = el("p", { class: "muted" }, ["Züge: 0"]); c.appendChild(info);
-    var grid = el("div", { class: "memory" }), offen = [], zuege = 0, gefunden = 0;
-    karten.forEach(function (k) {
-      var b = el("button", { class: "zu" }, [k.t]);
-      b.addEventListener("click", function () {
-        if (!b.classList.contains("zu") || offen.length === 2) return;
-        b.classList.remove("zu"); offen.push([b, k]);
-        if (offen.length === 2) {
-          zuege++; info.textContent = "Züge: " + zuege;
-          var a1 = offen[0], a2 = offen[1];
-          if (a1[1].j === a2[1].j) { a1[0].classList.add("done"); a2[0].classList.add("done"); offen = []; gefunden++; punkte(3);
-            if (gefunden === paare.length) info.textContent = "Super! Alle Paare in " + zuege + " Zügen gefunden."; }
-          else setTimeout(function () { a1[0].classList.add("zu"); a2[0].classList.add("zu"); offen = []; }, 900);
-        }
-      });
-      grid.appendChild(b);
+  /* ---------- Ballon-Rätsel (nur Spielmodus; gut beim Bildschirm-Teilen: Kinder rufen Buchstaben, Ivan klickt oder tippt) ---------- */
+  var BR_TASTEN = "ABCDEFGHIJKLMNOPQRSTUVWXYZÄÖÜß".split("");
+  var brAktiv = null;
+  document.addEventListener("keydown", function (e) {
+    if (!brAktiv || e.ctrlKey || e.metaKey || e.altKey) return;
+    var t = e.target && e.target.tagName; if (t === "INPUT" || t === "TEXTAREA") return;
+    if (e.key === "Enter") { brAktiv.enter(); e.preventDefault(); return; }
+    if (e.key && e.key.length === 1) { var b = brGross(e.key); if (BR_TASTEN.indexOf(b) >= 0) { brAktiv.rate(b); e.preventDefault(); } }
+  });
+  function brGross(c) { return c === "ß" ? "ß" : c.toUpperCase(); }
+  function brKern(de) { return String(de).replace(/^(der|die|das|sich)\s+/i, "").replace(/\s*\(.*\)\s*$/, "").trim(); }
+  function brWoerter(liste) {
+    var seen = {}, out = [];
+    liste.forEach(function (w) {
+      var kern = brKern(w.de), buch = kern.replace(/[^A-Za-zÄÖÜäöüß]/g, "");
+      if (!w.hinweis || buch.length < 3 || kern.length > 18 || seen[kern.toLowerCase()]) return;
+      seen[kern.toLowerCase()] = 1; out.push({ kern: kern, de: w.de, hinweis: w.hinweis });
     });
-    c.appendChild(grid); app.appendChild(c);
+    return out;
+  }
+  function ballonSpiel(opt) {
+    var CSS = ".br{text-align:center}.br .who{font-size:1.5rem;font-weight:700;margin:6px 0}.br .score{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;font-size:1.1rem;margin:4px 0 10px}"
+      + ".br .score span{padding:4px 12px;border:2px solid var(--line);border-radius:20px}.br .score span.dran{border-color:#f0a500;background:#fff6dd;color:#1a1a1a}"
+      + ".br .ballons{font-size:2.6rem;letter-spacing:4px;min-height:3.4rem;line-height:1.2}.br .ballons i{font-style:normal;display:inline-block;transition:transform .3s,opacity .3s}"
+      + ".br .ballons i.pop{transform:scale(1.8);opacity:0}.br .ballons i.weg{opacity:.18;filter:grayscale(1)}"
+      + ".br .hint{font-size:1.35rem;margin:10px 0 4px}.br .wort{font:700 2.4rem/1.3 ui-monospace,Consolas,monospace;letter-spacing:.35em;margin:14px 0;word-break:break-word}"
+      + ".br .tasten{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;max-width:620px;margin:12px auto 0}"
+      + ".br .tasten button{font-size:1.3rem;font-weight:700;padding:10px 0;border-radius:8px}.br .tasten button.ja{background:#dff3e4;border-color:#2d8a4a;color:#1a1a1a}.br .tasten button.nein{background:#f6dede;border-color:#b33;color:#1a1a1a}"
+      + ".br .msg{font-size:1.5rem;font-weight:700;margin:10px 0}.br .row{justify-content:center}"
+      + "@media (max-width:520px){.br .tasten{grid-template-columns:repeat(6,1fr)}.br .wort{font-size:1.7rem}}";
+    if (!document.getElementById("br-css")) document.head.appendChild(el("style", { id: "br-css" }, [CSS]));
+    var spieler = opt.spieler.length ? opt.spieler : ["Du"], pkt = spieler.map(function () { return 0; });
+    var runde = shuffle(opt.woerter).slice(0, opt.anzahl || 6), nr = 0;
+    var MAX = 7;
+    function ende() {
+      brAktiv = null; app.innerHTML = "";
+      var c = el("div", { class: "card br" }, [el("h2", {}, ["🎉 Spiel zu Ende!"])]);
+      if (spieler.length > 1) {
+        var best = Math.max.apply(null, pkt), sieger = spieler.filter(function (s, i) { return pkt[i] === best; });
+        c.appendChild(el("div", { class: "msg" }, [sieger.length > 1 ? "Unentschieden! 🤝" : "🏆 " + sieger[0] + " gewinnt!"]));
+      }
+      c.appendChild(el("div", { class: "score" }, spieler.map(function (s, i) { return el("span", {}, [s + ": " + pkt[i] + " 🎈"]); })));
+      c.appendChild(el("div", { class: "row" }, [
+        el("button", { class: "primary", onclick: function () { ballonSpiel(opt); } }, ["Nochmal spielen"]),
+        el("button", { onclick: function () { brAktiv = null; opt.zurueck(); } }, ["Zurück"])
+      ]));
+      app.appendChild(c);
+    }
+    function wort() {
+      if (nr >= runde.length) return ende();
+      var w = runde[nr], dran = nr % spieler.length, geraten = {}, falsch = 0, fertig = false;
+      var buch = w.kern.split("");
+      app.innerHTML = ""; window.scrollTo(0, 0);
+      app.appendChild(el("div", { class: "row" }, [el("button", { class: "link", onclick: function () { brAktiv = null; opt.zurueck(); } }, ["← Zurück"])]));
+      var c = el("div", { class: "card br" }); app.appendChild(c);
+      c.appendChild(el("div", { class: "muted" }, ["🎈 Ballon-Rätsel · Wort " + (nr + 1) + " von " + runde.length]));
+      if (spieler.length > 1) c.appendChild(el("div", { class: "who" }, [spieler[dran] + " ist dran!"]));
+      c.appendChild(el("div", { class: "score" }, spieler.map(function (s, i) { return el("span", { class: i === dran && spieler.length > 1 ? "dran" : "" }, [s + ": " + pkt[i]]); })));
+      var bal = el("div", { class: "ballons" }); var bs = [];
+      for (var i = 0; i < MAX; i++) { var b = el("i", {}, ["🎈"]); bs.push(b); bal.appendChild(b); }
+      c.appendChild(bal);
+      c.appendChild(el("div", { class: "hint" }, ["💡 " + w.hinweis]));
+      var anz = el("div", { class: "wort" }); c.appendChild(anz);
+      var msg = el("div", { class: "msg" }); c.appendChild(msg);
+      var tasten = el("div", { class: "tasten" }), tb = {};
+      BR_TASTEN.forEach(function (t) { var b = el("button", { onclick: function () { rate(t); } }, [t]); tb[t] = b; tasten.appendChild(b); });
+      c.appendChild(tasten);
+      var unten = el("div", { class: "row" }); c.appendChild(unten);
+      var tipp = el("button", { onclick: function () {
+        var offen = buch.filter(function (ch) { return BR_TASTEN.indexOf(brGross(ch)) >= 0 && !geraten[brGross(ch)]; });
+        if (!offen.length || fertig) return;
+        verlier(); if (!fertig) rate(brGross(offen[0]), true);
+      } }, ["Tipp (kostet 1 🎈)"]);
+      var loes = el("button", { onclick: function () { if (!fertig) { falsch = MAX; abschluss(false); } } }, ["Lösung zeigen"]);
+      unten.appendChild(tipp); unten.appendChild(loes);
+      function zeichne(alles) {
+        anz.textContent = buch.map(function (ch) { var g = brGross(ch); return BR_TASTEN.indexOf(g) < 0 || geraten[g] || alles ? ch : "_"; }).join("");
+      }
+      function verlier() {
+        var b = bs[falsch]; if (b) { b.className = "pop"; setTimeout(function () { b.className = "weg"; }, 320); }
+        falsch++; if (falsch >= MAX) abschluss(false);
+      }
+      function rate(t, gratis) {
+        if (fertig || geraten[t]) return;
+        geraten[t] = 1;
+        var drin = buch.some(function (ch) { return brGross(ch) === t; });
+        tb[t].className = drin ? "ja" : "nein"; tb[t].disabled = true;
+        if (!drin && !gratis) verlier();
+        if (fertig) return;
+        zeichne(false);
+        if (!fertig && buch.every(function (ch) { var g = brGross(ch); return BR_TASTEN.indexOf(g) < 0 || geraten[g]; })) abschluss(true);
+      }
+      function abschluss(ok) {
+        fertig = true; zeichne(true);
+        var p = ok ? Math.max(MAX - falsch, 1) : 0; pkt[dran] += p; if (p && opt.punkte) opt.punkte(p);
+        msg.textContent = ok ? "Super! 🎉 +" + p + " Punkte" : "Schade! 💥 Das Wort ist:";
+        if (w.de !== w.kern) msg.appendChild(el("div", { style: "font-size:1.2rem;font-weight:400;margin-top:4px" }, [w.de]));
+        tasten.style.display = "none"; unten.innerHTML = "";
+        unten.appendChild(el("button", { class: "primary", onclick: weiter }, [nr + 1 < runde.length ? "Nächstes Wort →" : "Ergebnis"]));
+      }
+      function weiter() { nr++; wort(); }
+      zeichne(false);
+      brAktiv = { rate: function (t) { rate(t); }, enter: function () { if (fertig) weiter(); } };
+    }
+    wort();
   }
 
   if ("speechSynthesis" in window) speechSynthesis.getVoices();

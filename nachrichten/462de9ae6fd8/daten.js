@@ -4,6 +4,831 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-07",
+   "nachrichten": [
+    {
+     "kategorie": "Sport",
+     "titel": "Formel 1: Verstappen gewinnt das Finale",
+     "text": "Das letzte Formel-1-Rennen der Saison hat am Sonntag in Abu Dhabi stattgefunden. Lange war der Australier Oscar Piastri (McLaren) vorne. Aber in der vorletzten Runde hat Max Verstappen (Red Bull) ihn überholt und das Rennen gewonnen. Piastri ist Zweiter geworden.\n\nDritter war Kimi Antonelli von Mercedes. Für ihn war das Rennen nicht mehr so wichtig: Er ist schon seit Anfang November Weltmeister. Antonelli ist erst 20 Jahre alt und damit der jüngste Weltmeister in der Geschichte der Formel 1. Jetzt beginnt für die Fahrer die Winterpause.",
+     "vokabeln": [
+      {
+       "de": "die Saison",
+       "im_text": "Saison",
+       "erkl": "die Zeit im Jahr, in der die Rennen stattfinden"
+      },
+      {
+       "de": "stattfinden",
+       "im_text": "stattgefunden",
+       "erkl": "passieren (bei Terminen und Veranstaltungen)"
+      },
+      {
+       "de": "die Runde",
+       "im_text": "Runde",
+       "erkl": "einmal um die ganze Strecke"
+      },
+      {
+       "de": "überholen",
+       "im_text": "überholt",
+       "erkl": "an jemandem vorbeifahren"
+      },
+      {
+       "de": "der Weltmeister",
+       "im_text": "Weltmeister",
+       "erkl": "der beste Sportler der Welt in einem Jahr"
+      },
+      {
+       "de": "jung – am jüngsten",
+       "im_text": "jüngste",
+       "erkl": "am wenigsten alt"
+      },
+      {
+       "de": "die Winterpause",
+       "im_text": "Winterpause",
+       "erkl": "die freie Zeit im Winter ohne Rennen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer hat das Rennen gewonnen?",
+       "optionen": [
+        "Piastri",
+        "Verstappen",
+        "Antonelli"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Antonelli ist in Abu Dhabi Weltmeister geworden.",
+       "richtig": false,
+       "erkl": "Er ist schon seit Anfang November Weltmeister."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Verstappen hat Piastri kurz vor dem Ende überholt.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum ist Antonelli etwas Besonderes?",
+       "loesung": "Er ist mit 20 Jahren der jüngste Weltmeister in der Geschichte der Formel 1."
+      }
+     ],
+     "diskussion": [
+      "Schaust du Formel 1 oder einen anderen Sport im Fernsehen?",
+      "Sind Autorennen heute noch zeitgemäß? Warum (nicht)?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Komparativ",
+       "anweisung": "Schreib den Komparativ.",
+       "items": [
+        {
+         "text": "Verstappen war am Ende ___ als Piastri. (schnell)",
+         "loesung": [
+          "schneller"
+         ]
+        },
+        {
+         "text": "Antonelli ist ___ als alle Weltmeister vor ihm. (jung)",
+         "loesung": [
+          "jünger"
+         ]
+        },
+        {
+         "text": "Dieses Rennen war ___ als viele andere. (spannend)",
+         "loesung": [
+          "spannender"
+         ]
+        },
+        {
+         "text": "Ein Formel-1-Auto ist ___ als ein normales Auto. (teuer)",
+         "loesung": [
+          "teurer"
+         ]
+        }
+       ],
+       "regel": "Komparativ: Adjektiv + -er + als. Oft mit Umlaut (jung → jünger); teuer → teurer."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Deshalb statt „Das ist, warum“ (Wiederholung)",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Antonelli ist schon Weltmeister. … war das Rennen für ihn nicht wichtig.",
+         "optionen": [
+          "Deshalb",
+          "Das ist, warum"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Verstappen war schneller. …",
+         "optionen": [
+          "Deshalb hat er gewonnen.",
+          "Deshalb er hat gewonnen."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Saison ist vorbei. …",
+         "optionen": [
+          "Darum die Fahrer machen Pause.",
+          "Darum machen die Fahrer Pause."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Wiederholung (06.12.): Nicht „Das ist, warum …“, sondern „Deshalb/Darum“ + Verb auf Position 2."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter zum Rennen",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "überholen",
+         "an jemandem vorbeifahren"
+        ],
+        [
+         "gewinnen",
+         "Erster werden"
+        ],
+        [
+         "die Runde",
+         "einmal um die Strecke"
+        ],
+        [
+         "die Saison",
+         "alle Rennen eines Jahres"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Welt",
+     "titel": "Flug MH370: Die Suche geht weiter",
+     "text": "Im März 2014 ist ein Flugzeug von Malaysia Airlines verschwunden. Es war auf dem Weg von Kuala Lumpur nach Peking. Bis heute weiß niemand genau, wo es liegt. Man vermutet es tief im südlichen Indischen Ozean.\n\nSeit dem Wochenende sucht die Firma Ocean Infinity wieder mit einem Spezialschiff. Das berichten Angehörige und mehrere Medien. Die Firma bekommt nur Geld, wenn sie das Wrack findet. Schon 2025 hat sie gesucht – ohne Erfolg. Für die Familien bedeutet die Suche neue Hoffnung.",
+     "vokabeln": [
+      {
+       "de": "verschwinden",
+       "im_text": "verschwunden",
+       "erkl": "plötzlich weg sein"
+      },
+      {
+       "de": "vermuten",
+       "im_text": "vermutet",
+       "erkl": "denken, dass etwas so ist, aber es nicht sicher wissen"
+      },
+      {
+       "de": "die Angehörigen",
+       "im_text": "Angehörige",
+       "erkl": "die Familie einer Person"
+      },
+      {
+       "de": "das Wrack",
+       "im_text": "Wrack",
+       "erkl": "die kaputten Teile von einem Flugzeug oder Schiff"
+      },
+      {
+       "de": "der Erfolg",
+       "im_text": "Erfolg",
+       "erkl": "ein gutes Ergebnis; man schafft, was man will"
+      },
+      {
+       "de": "die Hoffnung",
+       "im_text": "Hoffnung",
+       "erkl": "der Wunsch, dass etwas Gutes passiert"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wohin wollte das Flugzeug fliegen?",
+       "optionen": [
+        "nach Kuala Lumpur",
+        "nach Peking",
+        "nach Wien"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Man hat das Flugzeug 2025 gefunden.",
+       "richtig": false,
+       "erkl": "2025 hat man ohne Erfolg gesucht."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Firma bekommt nur Geld, wenn sie das Wrack findet.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wo liegt das Flugzeug wahrscheinlich?",
+       "loesung": "Tief im südlichen Indischen Ozean."
+      }
+     ],
+     "diskussion": [
+      "Fliegst du gern oder bist du im Flugzeug nervös?",
+      "Sollte man nach so vielen Jahren weiter suchen? Warum (nicht)?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Genitiv",
+       "anweisung": "Wähle den richtigen Artikel.",
+       "items": [
+        {
+         "text": "das Wrack … Flugzeugs",
+         "optionen": [
+          "des",
+          "dem"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "die Familien … Passagiere",
+         "optionen": [
+          "den",
+          "der"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "im Süden … Indischen Ozeans",
+         "optionen": [
+          "des",
+          "dem"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "die Suche … Firma",
+         "optionen": [
+          "die",
+          "der"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Genitiv: des …(e)s (maskulin und neutral), der (feminin und Plural)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "mit + Dativ",
+       "anweisung": "Schreib die richtige Form.",
+       "items": [
+        {
+         "text": "Die Firma sucht mit ___ Spezialschiff. (ein)",
+         "loesung": [
+          "einem"
+         ]
+        },
+        {
+         "text": "Ich fliege gern mit ___ Familie. (meine)",
+         "loesung": [
+          "meiner"
+         ]
+        },
+        {
+         "text": "Man sucht mit ___ Robotern. (die, Plural)",
+         "loesung": [
+          "den"
+         ]
+        }
+       ],
+       "regel": "mit + Dativ: dem/einem (maskulin, neutral), der/einer (feminin), den …n (Plural)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "aufhören und bereuen (Wiederholung)",
+       "anweisung": "Schreib das richtige Wort.",
+       "items": [
+        {
+         "text": "2025 hat die Firma ohne Erfolg mit der Suche ___.",
+         "loesung": [
+          "aufgehört"
+         ]
+        },
+        {
+         "text": "Die Familien hören nicht ___, Fragen zu stellen.",
+         "loesung": [
+          "auf"
+         ]
+        },
+        {
+         "text": "Die Firma sucht wieder. Sie ___ das nicht. (bereuen)",
+         "loesung": [
+          "bereut"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (06.12.): aufhören (mit + Dativ), bereuen."
+      }
+     ]
+    },
+    {
+     "kategorie": "Natur",
+     "titel": "Malediven: Eine Kinderstube für Mantas",
+     "text": "Auf den Malediven haben Forscherinnen und Forscher eine besondere Lagune untersucht: Maamunagau im Norden des Landes. Ihr Ergebnis: Die Lagune ist eine Kinderstube für Riffmantas. Das ist die erste bestätigte Kinderstube dieser Art auf den Malediven und eine von nur sechs auf der ganzen Welt.\n\nDas Team hat 354 Mantas erkannt – mehr als die Hälfte davon sind junge Tiere. Die jungen Mantas finden in der ruhigen Lagune Schutz. Die Forscher wünschen sich deshalb mehr Regeln: Boote sollen dort langsamer fahren.",
+     "vokabeln": [
+      {
+       "de": "untersuchen",
+       "im_text": "untersucht",
+       "erkl": "genau prüfen und anschauen"
+      },
+      {
+       "de": "die Kinderstube",
+       "im_text": "Kinderstube",
+       "erkl": "ein Ort, an dem junge Tiere sicher aufwachsen"
+      },
+      {
+       "de": "bestätigen",
+       "im_text": "bestätigte",
+       "erkl": "zeigen, dass etwas wirklich stimmt"
+      },
+      {
+       "de": "erkennen",
+       "im_text": "erkannt",
+       "erkl": "sehen und wissen, wer oder was es ist"
+      },
+      {
+       "de": "der Schutz",
+       "im_text": "Schutz",
+       "erkl": "Sicherheit vor Gefahr"
+      },
+      {
+       "de": "die Regel",
+       "im_text": "Regeln",
+       "erkl": "das, was man machen muss oder nicht machen darf"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was ist die Lagune Maamunagau?",
+       "optionen": [
+        "ein Hotel",
+        "eine Kinderstube für Mantas",
+        "ein Hafen"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Es gibt auf der Welt nur sechs bestätigte Kinderstuben für Riffmantas.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die meisten Mantas in der Lagune sind alt.",
+       "richtig": false,
+       "erkl": "Mehr als die Hälfte sind junge Tiere."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was wünschen sich die Forscher?",
+       "loesung": "Mehr Regeln: Boote sollen in der Lagune langsamer fahren."
+      }
+     ],
+     "diskussion": [
+      "Warst du schon einmal tauchen oder schnorcheln? Was hast du gesehen?",
+      "Sollen Touristen mit Booten in solche Lagunen fahren dürfen?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "gefallen",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Die Mantas … mir sehr.",
+         "optionen": [
+          "gefällt",
+          "gefallen"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Lagune … den Tauchern.",
+         "optionen": [
+          "gefällt",
+          "gefallen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "… dir das Tauchen?",
+         "optionen": [
+          "Gefällt",
+          "Gefallen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Mir … Mantas besser als Haie.",
+         "optionen": [
+          "gefällt",
+          "gefallen"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "gefallen + Dativ: Die Sache ist das Subjekt. Die Lagune gefällt mir. Die Mantas gefallen mir."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Komparativ",
+       "anweisung": "Schreib den Komparativ.",
+       "items": [
+        {
+         "text": "Boote sollen in der Lagune ___ fahren. (langsam)",
+         "loesung": [
+          "langsamer"
+         ]
+        },
+        {
+         "text": "Junge Mantas sind ___ als erwachsene. (klein)",
+         "loesung": [
+          "kleiner"
+         ]
+        },
+        {
+         "text": "Die Lagune ist ___ als das offene Meer. (ruhig)",
+         "loesung": [
+          "ruhiger"
+         ]
+        }
+       ],
+       "regel": "Komparativ: Adjektiv + -er (+ als)."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter zur Nachricht",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "untersuchen",
+         "genau prüfen"
+        ],
+        [
+         "der Schutz",
+         "Sicherheit vor Gefahr"
+        ],
+        [
+         "die Kinderstube",
+         "Ort, an dem junge Tiere aufwachsen"
+        ],
+        [
+         "erkennen",
+         "sehen und wissen, wer es ist"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Kultur",
+     "titel": "40 Jahre Musée d’Orsay",
+     "text": "Das Musée d’Orsay in Paris feiert seinen 40. Geburtstag. Das Museum ist in einem alten Bahnhof an der Seine. Es ist besonders für Bilder der Impressionisten bekannt, zum Beispiel von Monet.\n\nAm Samstag und Sonntag war der Eintritt gratis. Normalerweise kostet ein Ticket 16 Euro. Es gab Konzerte in der großen Halle und ein Treffen mit der Künstlerin Sophie Calle. Die Feier ist aber noch nicht vorbei: Am 12. Dezember gibt es eine große Party im Stil von 1986.",
+     "vokabeln": [
+      {
+       "de": "feiern",
+       "im_text": "feiert",
+       "erkl": "ein Fest machen, weil etwas Schönes passiert ist"
+      },
+      {
+       "de": "der Bahnhof",
+       "im_text": "Bahnhof",
+       "erkl": "ein Ort, wo Züge ankommen und abfahren"
+      },
+      {
+       "de": "bekannt für",
+       "im_text": "bekannt",
+       "erkl": "viele Leute kennen es wegen …"
+      },
+      {
+       "de": "der Eintritt",
+       "im_text": "Eintritt",
+       "erkl": "das Recht, hineinzugehen; oft muss man dafür bezahlen"
+      },
+      {
+       "de": "gratis",
+       "im_text": "gratis",
+       "erkl": "kostenlos"
+      },
+      {
+       "de": "die Künstlerin",
+       "im_text": "Künstlerin",
+       "erkl": "eine Frau, die Kunst macht"
+      },
+      {
+       "de": "vorbei",
+       "im_text": "vorbei",
+       "erkl": "zu Ende"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was war das Gebäude früher?",
+       "optionen": [
+        "ein Bahnhof",
+        "ein Schloss",
+        "eine Kirche"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Am Wochenende hat ein Ticket 16 Euro gekostet.",
+       "richtig": false,
+       "erkl": "Am Wochenende war der Eintritt gratis. Normalerweise kostet ein Ticket 16 Euro."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Museum ist für Bilder der Impressionisten bekannt.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was passiert am 12. Dezember?",
+       "loesung": "Es gibt eine große Party im Stil von 1986."
+      }
+     ],
+     "diskussion": [
+      "Welches Museum gefällt dir am besten? Warum?",
+      "Sollten Museen immer gratis sein?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Genitiv",
+       "anweisung": "Wähle den richtigen Artikel.",
+       "items": [
+        {
+         "text": "der Geburtstag … Museums",
+         "optionen": [
+          "des",
+          "dem"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "die Bilder … Impressionisten",
+         "optionen": [
+          "den",
+          "der"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "das Ufer … Seine",
+         "optionen": [
+          "der",
+          "die"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "die Geschichte … Hauses",
+         "optionen": [
+          "dem",
+          "des"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Genitiv: des …(e)s (maskulin und neutral), der (feminin und Plural)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wortstellung im Satz (Wiederholung)",
+       "anweisung": "Wähle die richtige Reihenfolge.",
+       "items": [
+        {
+         "text": "Sophie Calle erklärt …",
+         "optionen": [
+          "den Besuchern ihre Kunst.",
+          "ihre Kunst den Besuchern."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Sie erklärt …",
+         "optionen": [
+          "ihnen sie.",
+          "sie ihnen."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ich gehe …",
+         "optionen": [
+          "am Samstag ins Museum.",
+          "ins Museum am Samstag."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (06.12.): Zwei Nomen: Dativ vor Akkusativ. Zwei Pronomen: Akkusativ vor Dativ. Zeit (wann?) vor Ort (wohin?)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "gefallen",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Das Museum … mir.",
+         "optionen": [
+          "gefällt",
+          "gefallen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Bilder von Monet … Theo.",
+         "optionen": [
+          "gefällt",
+          "gefallen"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Hat dir die Party …?",
+         "optionen": [
+          "gefallen",
+          "gefällt"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "gefallen + Dativ; im Perfekt: hat … gefallen."
+      }
+     ]
+    },
+    {
+     "kategorie": "Politik",
+     "titel": "Le Pen trifft Meloni in Rom",
+     "text": "Am Sonntag hat Marine Le Pen in Rom Giorgia Meloni getroffen. Le Pen ist eine bekannte rechte Politikerin aus Frankreich, Meloni ist die Regierungschefin von Italien. Die beiden Frauen hatten lange ein schwieriges Verhältnis. Jetzt war es ihr erstes öffentliches Treffen seit etwa zehn Jahren.\n\nLe Pen war Gast beim Fest „Atreju“ von Melonis Partei. Zuerst haben die beiden zusammen zu Mittag gegessen. Danach hat Le Pen eine Rede gehalten. Sie wünscht sich, dass rechte Parteien in Europa enger zusammenarbeiten. Einen gemeinsamen Wahlkampf planen sie aber im Moment nicht.",
+     "vokabeln": [
+      {
+       "de": "treffen",
+       "im_text": "getroffen",
+       "erkl": "mit jemandem zusammenkommen"
+      },
+      {
+       "de": "die Regierungschefin",
+       "im_text": "Regierungschefin",
+       "erkl": "die Frau, die die Regierung eines Landes leitet"
+      },
+      {
+       "de": "das Verhältnis",
+       "im_text": "Verhältnis",
+       "erkl": "die Beziehung zwischen zwei Personen"
+      },
+      {
+       "de": "öffentlich",
+       "im_text": "öffentliches",
+       "erkl": "so, dass alle es sehen oder wissen können"
+      },
+      {
+       "de": "die Rede",
+       "im_text": "Rede",
+       "erkl": "ein Text, den man vor vielen Menschen spricht"
+      },
+      {
+       "de": "zusammenarbeiten",
+       "im_text": "zusammenarbeiten",
+       "erkl": "gemeinsam an etwas arbeiten"
+      },
+      {
+       "de": "der Wahlkampf",
+       "im_text": "Wahlkampf",
+       "erkl": "die Zeit vor einer Wahl, in der Parteien um Stimmen kämpfen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo haben sich Le Pen und Meloni getroffen?",
+       "optionen": [
+        "in Paris",
+        "in Rom",
+        "in Brüssel"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Le Pen und Meloni hatten immer ein sehr gutes Verhältnis.",
+       "richtig": false,
+       "erkl": "Sie hatten lange ein schwieriges Verhältnis."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die beiden planen im Moment keinen gemeinsamen Wahlkampf.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was wünscht sich Le Pen?",
+       "loesung": "Dass rechte Parteien in Europa enger zusammenarbeiten."
+      }
+     ],
+     "diskussion": [
+      "Interessierst du dich für Politik in anderen Ländern Europas? Warum (nicht)?",
+      "Sollten Parteien aus verschiedenen Ländern enger zusammenarbeiten?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "mit + Dativ",
+       "anweisung": "Schreib die richtige Form.",
+       "items": [
+        {
+         "text": "Le Pen hat mit ___ Regierungschefin gegessen. (die)",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "Sie spricht mit ___ Publikum. (das)",
+         "loesung": [
+          "dem"
+         ]
+        },
+        {
+         "text": "Die Parteien wollen mit ___ Partnern zusammenarbeiten. (ihre, Plural)",
+         "loesung": [
+          "ihren"
+         ]
+        }
+       ],
+       "regel": "mit + Dativ: dem (maskulin, neutral), der (feminin), den/ihren …n (Plural)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Unterschied / unterschiedlich (Wiederholung)",
+       "anweisung": "Schreib das richtige Wort.",
+       "items": [
+        {
+         "text": "Die Parteien haben ___ Meinungen zur Ukraine.",
+         "loesung": [
+          "unterschiedliche"
+         ]
+        },
+        {
+         "text": "Was ist der ___ zwischen den beiden Parteien?",
+         "loesung": [
+          "Unterschied"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (06.12.): der Unterschied (Nomen), unterschiedlich (Adjektiv)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Genitiv",
+       "anweisung": "Wähle den richtigen Artikel.",
+       "items": [
+        {
+         "text": "die Partei … Regierungschefin",
+         "optionen": [
+          "der",
+          "die"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "das Fest … Partei",
+         "optionen": [
+          "die",
+          "der"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "die Politik … Landes",
+         "optionen": [
+          "des",
+          "dem"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Genitiv: des …(e)s (maskulin und neutral), der (feminin und Plural)."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-06",
    "nachrichten": [
     {

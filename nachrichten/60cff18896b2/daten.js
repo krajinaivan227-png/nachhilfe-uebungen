@@ -4,6 +4,853 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-07",
+   "nachrichten": [
+    {
+     "kategorie": "Sport",
+     "titel": "Formel 1: Verstappen siegt im Finale, Antonelli feiert den Titel",
+     "text": "Mit einem spannenden Rennen ist am Sonntag in Abu Dhabi die Formel-1-Saison zu Ende gegangen. Lange sah alles nach einem Sieg für den Australier Oscar Piastri aus, der für McLaren fährt. Doch in der vorletzten Runde gelang Max Verstappen ein Überholmanöver, mit dem er sich den Sieg sicherte. Piastri wurde Zweiter, Kimi Antonelli von Mercedes Dritter.\n\nFür Antonelli ging es in Abu Dhabi um nichts mehr: Der Italiener steht schon seit Anfang November als Weltmeister fest. Mit 20 Jahren ist er der jüngste Champion in der Geschichte der Formel 1 und hat damit den bisherigen Rekord von Sebastian Vettel gebrochen. Für Verstappen war der Sieg immerhin ein versöhnliches Ende einer Saison, in der er den Titel verpasst hat.",
+     "vokabeln": [
+      {
+       "de": "zu Ende gehen",
+       "im_text": "zu Ende gegangen",
+       "erkl": "aufhören, vorbei sein"
+      },
+      {
+       "de": "das Überholmanöver",
+       "im_text": "Überholmanöver",
+       "erkl": "die Aktion, bei der man an einem anderen Fahrer vorbeifährt"
+      },
+      {
+       "de": "sich etwas sichern",
+       "im_text": "sicherte",
+       "erkl": "etwas fest bekommen, sodass man es nicht mehr verlieren kann"
+      },
+      {
+       "de": "feststehen",
+       "im_text": "als Weltmeister fest",
+       "erkl": "sicher sein, sich nicht mehr ändern"
+      },
+      {
+       "de": "einen Rekord brechen",
+       "im_text": "Rekord von Sebastian Vettel gebrochen",
+       "erkl": "eine bisher beste Leistung übertreffen"
+      },
+      {
+       "de": "versöhnlich",
+       "im_text": "versöhnliches",
+       "erkl": "so, dass man am Ende doch zufrieden sein kann"
+      },
+      {
+       "de": "verpassen",
+       "im_text": "verpasst",
+       "erkl": "etwas nicht bekommen oder nicht erreichen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "In welcher Runde überholte Verstappen Piastri?",
+       "optionen": [
+        "in der ersten Runde",
+        "in der vorletzten Runde",
+        "in der letzten Kurve"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Antonelli wurde in Abu Dhabi Weltmeister.",
+       "richtig": false,
+       "erkl": "Er steht schon seit Anfang November als Weltmeister fest."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Vor Antonelli hielt Sebastian Vettel den Rekord als jüngster Weltmeister.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Für welches Team fährt Piastri?",
+         "für McLaren"
+        ],
+        [
+         "Wie alt ist Antonelli?",
+         "20 Jahre"
+        ],
+        [
+         "Welchen Platz belegte Antonelli im Rennen?",
+         "den dritten Platz"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Ist es gut, wenn Sportler schon sehr jung so erfolgreich sind?",
+      "Welcher Sport begeistert dich am meisten – und warum?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Futur mit werden",
+       "anweisung": "Schreib die richtige Form von werden.",
+       "items": [
+        {
+         "text": "Verstappen ___ nächstes Jahr wieder angreifen.",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Die Fahrer ___ jetzt erst einmal Urlaub machen.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "Ich glaube, du ___ Antonelli noch oft im Fernsehen sehen.",
+         "loesung": [
+          "wirst"
+         ]
+        },
+        {
+         "text": "Wir ___ die nächste Saison sicher wieder anschauen.",
+         "loesung": [
+          "werden"
+         ]
+        }
+       ],
+       "regel": "Futur: werden (konjugiert, Position 2) + Infinitiv am Ende."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Partizip II",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Verstappen hat das Rennen …",
+         "optionen": [
+          "gewinnt.",
+          "gewonnen."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Er hat Piastri …",
+         "optionen": [
+          "überholt.",
+          "geüberholt."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Saison ist zu Ende …",
+         "optionen": [
+          "gegangen.",
+          "gegeht."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Antonelli hat den Rekord …",
+         "optionen": [
+          "gebrecht.",
+          "gebrochen."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Unregelmäßig: gewonnen, gegangen, gebrochen. Untrennbare Vorsilbe (über-): kein ge- → überholt."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter zur Nachricht",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "verpassen",
+         "nicht erreichen"
+        ],
+        [
+         "versöhnlich",
+         "am Ende doch zufrieden"
+        ],
+        [
+         "feststehen",
+         "sicher sein"
+        ],
+        [
+         "das Überholmanöver",
+         "das Vorbeifahren"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Welt",
+     "titel": "Flug MH370: Neue Suche nach dem Wrack",
+     "text": "Mehr als zwölf Jahre nach dem Verschwinden von Flug MH370 wird wieder nach dem Wrack gesucht. Die Maschine von Malaysia Airlines war im März 2014 auf dem Weg von Kuala Lumpur nach Peking vom Radar verschwunden. Man vermutet, dass sie im südlichen Indischen Ozean abgestürzt ist, doch gefunden wurde sie nie.\n\nLaut Angehörigen und mehreren Medien hat die Firma Ocean Infinity die Suche am Wochenende mit einem Spezialschiff wieder aufgenommen. Eine offizielle Bestätigung gab es zunächst nicht. Das Unternehmen arbeitet nach dem Prinzip „kein Fund, kein Geld“: Nur wenn es das Flugzeug findet, wird es bezahlt. Eine frühere Suche im Jahr 2025 war erfolglos geblieben. Für die Familien ist die neue Suche ein Zeichen der Hoffnung.",
+     "vokabeln": [
+      {
+       "de": "das Verschwinden",
+       "im_text": "Verschwinden",
+       "erkl": "die Situation, dass jemand oder etwas plötzlich weg ist"
+      },
+      {
+       "de": "das Wrack",
+       "im_text": "Wrack",
+       "erkl": "die kaputten Reste eines Flugzeugs oder Schiffs"
+      },
+      {
+       "de": "vermuten",
+       "im_text": "vermutet",
+       "erkl": "glauben, dass etwas so ist, ohne es sicher zu wissen"
+      },
+      {
+       "de": "abstürzen",
+       "im_text": "abgestürzt",
+       "erkl": "aus der Luft nach unten fallen"
+      },
+      {
+       "de": "wieder aufnehmen",
+       "im_text": "wieder aufgenommen",
+       "erkl": "nach einer Pause neu beginnen"
+      },
+      {
+       "de": "die Bestätigung",
+       "im_text": "Bestätigung",
+       "erkl": "die Information, dass etwas wirklich stimmt"
+      },
+      {
+       "de": "erfolglos",
+       "im_text": "erfolglos",
+       "erkl": "ohne Ergebnis, ohne Erfolg"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Nach welchem Prinzip arbeitet Ocean Infinity?",
+       "optionen": [
+        "Bezahlung pro Tag",
+        "kein Fund, kein Geld",
+        "Bezahlung im Voraus"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Behörden haben den Start der Suche sofort offiziell bestätigt.",
+       "richtig": false,
+       "erkl": "Eine offizielle Bestätigung gab es zunächst nicht."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Schon 2025 wurde ohne Erfolg gesucht.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wohin war die Maschine unterwegs?",
+       "loesung": "Von Kuala Lumpur nach Peking."
+      }
+     ],
+     "diskussion": [
+      "Warum ist es für die Familien so wichtig, dass das Wrack gefunden wird?",
+      "Ist das Prinzip „kein Fund, kein Geld“ fair? Warum (nicht)?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "wenn-Sätze",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Wenn die Firma das Wrack findet, …",
+         "optionen": [
+          "bekommt sie Geld.",
+          "sie bekommt Geld."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "…, wenn sie nichts findet.",
+         "optionen": [
+          "Bekommt die Firma kein Geld",
+          "Die Firma bekommt kein Geld"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Wenn man das Wrack findet, …",
+         "optionen": [
+          "die Familien bekommen Antworten.",
+          "bekommen die Familien Antworten."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Im wenn-Satz steht das Verb am Ende. Steht der wenn-Satz vorne, beginnt der Hauptsatz mit dem Verb: Wenn …, bekommt sie …"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "offenbar, Fortschritt, ersetzen (Wiederholung)",
+       "anweisung": "Schreib das richtige Wort.",
+       "items": [
+        {
+         "text": "Das Wrack liegt ___ sehr tief im Meer. (= anscheinend)",
+         "loesung": [
+          "offenbar"
+         ]
+        },
+        {
+         "text": "Die Technik von heute ist ein großer ___ im Vergleich zu 2014.",
+         "loesung": [
+          "Fortschritt"
+         ]
+        },
+        {
+         "text": "Unterwasser-Roboter ___ heute oft die Taucher.",
+         "loesung": [
+          "ersetzen"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (04.12.): offenbar (= anscheinend), der Fortschritt, ersetzen."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Partizip II",
+       "anweisung": "Schreib das Partizip II.",
+       "items": [
+        {
+         "text": "Das Flugzeug ist 2014 ___. (verschwinden)",
+         "loesung": [
+          "verschwunden"
+         ]
+        },
+        {
+         "text": "Man hat die Suche wieder ___. (aufnehmen)",
+         "loesung": [
+          "aufgenommen"
+         ]
+        },
+        {
+         "text": "Niemand hat das Wrack ___. (finden)",
+         "loesung": [
+          "gefunden"
+         ]
+        },
+        {
+         "text": "Die Familien haben lange ___. (warten)",
+         "loesung": [
+          "gewartet"
+         ]
+        }
+       ],
+       "regel": "Trennbare Verben: auf-ge-nommen. Unregelmäßig: verschwunden, gefunden. Regelmäßig: gewartet."
+      }
+     ]
+    },
+    {
+     "kategorie": "Politik",
+     "titel": "Le Pen und Meloni: Annäherung in Rom",
+     "text": "Nach Jahren der Distanz sind Marine Le Pen und Giorgia Meloni am Sonntag in Rom öffentlich aufeinander zugegangen. Die bekannteste Politikerin des französischen Rassemblement National war Gast bei „Atreju“, dem jährlichen Fest von Melonis Partei Fratelli d’Italia. Laut Berichten war es das erste öffentlich bekannte Treffen der beiden Politikerinnen seit rund zehn Jahren. Vor ihrem Auftritt aßen sie gemeinsam zu Mittag.\n\nIn ihrer Rede warb Le Pen für eine engere Zusammenarbeit der rechten Parteien in Europa. Eine gemeinsame Wahlkampagne sei aber derzeit nicht vorgesehen. Die Parteien der beiden Frauen gehören im Europäischen Parlament zu unterschiedlichen Fraktionen; vor allem in der Ukraine-Politik waren sie sich lange uneinig. Beobachter sehen das Treffen deshalb eher als taktischen Schritt.",
+     "vokabeln": [
+      {
+       "de": "aufeinander zugehen",
+       "im_text": "aufeinander zugegangen",
+       "erkl": "versuchen, sich nach einem Streit wieder anzunähern"
+      },
+      {
+       "de": "der Auftritt",
+       "im_text": "Auftritt",
+       "erkl": "das Erscheinen und Sprechen vor Publikum"
+      },
+      {
+       "de": "werben für",
+       "im_text": "warb",
+       "erkl": "andere von einer Idee überzeugen wollen"
+      },
+      {
+       "de": "vorsehen",
+       "im_text": "vorgesehen",
+       "erkl": "planen"
+      },
+      {
+       "de": "die Fraktion",
+       "im_text": "Fraktionen",
+       "erkl": "eine Gruppe von Abgeordneten im Parlament"
+      },
+      {
+       "de": "uneinig",
+       "im_text": "uneinig",
+       "erkl": "nicht der gleichen Meinung"
+      },
+      {
+       "de": "taktisch",
+       "im_text": "taktischen",
+       "erkl": "geplant, um einen Vorteil zu bekommen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was ist „Atreju“?",
+       "optionen": [
+        "eine Zeitung",
+        "das Fest von Melonis Partei",
+        "eine Fraktion im EU-Parlament"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Le Pen und Meloni planen eine gemeinsame Wahlkampagne.",
+       "richtig": false,
+       "erkl": "Eine gemeinsame Wahlkampagne ist derzeit nicht vorgesehen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Vor allem bei der Ukraine-Politik waren die beiden lange uneinig.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wofür warb Le Pen in ihrer Rede?",
+       "loesung": "Für eine engere Zusammenarbeit der rechten Parteien in Europa."
+      }
+     ],
+     "diskussion": [
+      "Wie wird dieses Treffen wohl in Frankreich wahrgenommen?",
+      "Was würde eine engere Zusammenarbeit der rechten Parteien für Europa bedeuten?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Reflexive Verben",
+       "anweisung": "Schreib das Reflexivpronomen.",
+       "items": [
+        {
+         "text": "Le Pen und Meloni haben ___ in Rom getroffen.",
+         "loesung": [
+          "sich"
+         ]
+        },
+        {
+         "text": "Ich kann ___ eine gemeinsame Kampagne im Moment nicht vorstellen.",
+         "loesung": [
+          "mir"
+         ]
+        },
+        {
+         "text": "Kannst du ___ vorstellen, dass die beiden zusammenarbeiten?",
+         "loesung": [
+          "dir"
+         ]
+        },
+        {
+         "text": "Wir stellen ___ vor, wie Europa in zehn Jahren aussieht.",
+         "loesung": [
+          "uns"
+         ]
+        }
+       ],
+       "regel": "sich etwas vorstellen (= im Kopf sehen): Dativ – ich stelle mir vor, du stellst dir vor. sich treffen: sie treffen sich."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter zur Nachricht",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "uneinig",
+         "nicht der gleichen Meinung"
+        ],
+        [
+         "die Fraktion",
+         "eine Gruppe im Parlament"
+        ],
+        [
+         "werben für",
+         "andere überzeugen wollen"
+        ],
+        [
+         "taktisch",
+         "geplant, um einen Vorteil zu bekommen"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Futur mit werden",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Vielleicht … Le Pen in Zukunft enger mit Meloni zusammenarbeiten.",
+         "optionen": [
+          "wird",
+          "werden"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die beiden Parteien … wohl in verschiedenen Fraktionen bleiben.",
+         "optionen": [
+          "wird",
+          "werden"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "… du die nächste Europawahl verfolgen?",
+         "optionen": [
+          "Wirst",
+          "Werdet"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Futur: werden + Infinitiv. ich werde, du wirst, er/sie wird, wir/sie werden, ihr werdet."
+      }
+     ]
+    },
+    {
+     "kategorie": "Kultur",
+     "titel": "Das Musée d’Orsay wird 40",
+     "text": "Das Musée d’Orsay feiert in diesen Tagen seinen 40. Geburtstag. Das Museum wurde im Dezember 1986 in einem ehemaligen Bahnhof am Ufer der Seine eröffnet und ist heute vor allem für seine Sammlung impressionistischer Kunst bekannt. Zum Jubiläum öffnete es am vergangenen Wochenende kostenlos seine Türen – normalerweise kostet ein Ticket 16 Euro.\n\nDie Besucherinnen und Besucher erwartete ein volles Programm: Konzerte in der großen Halle des Museums, ein Gespräch mit der Künstlerin Sophie Calle und ein Rundgang zur Geschichte des Hauses. Bereits Anfang Dezember hatten Fachleute bei einem internationalen Kolloquium über die vergangenen 40 Jahre diskutiert. Der Höhepunkt der Feiern steht allerdings noch bevor: Am 12. Dezember lädt das Museum zu einer großen Party im Stil von 1986 ein.",
+     "vokabeln": [
+      {
+       "de": "ehemalig",
+       "im_text": "ehemaligen",
+       "erkl": "früher, aber heute nicht mehr"
+      },
+      {
+       "de": "das Ufer",
+       "im_text": "Ufer",
+       "erkl": "das Land direkt am Rand eines Flusses oder Sees"
+      },
+      {
+       "de": "die Sammlung",
+       "im_text": "Sammlung",
+       "erkl": "viele Kunstwerke, die zusammen aufbewahrt werden"
+      },
+      {
+       "de": "das Jubiläum",
+       "im_text": "Jubiläum",
+       "erkl": "ein runder Jahrestag, z. B. 10, 25 oder 40 Jahre"
+      },
+      {
+       "de": "der Rundgang",
+       "im_text": "Rundgang",
+       "erkl": "ein Weg durch ein Gebäude, bei dem man vieles anschaut"
+      },
+      {
+       "de": "der Höhepunkt",
+       "im_text": "Höhepunkt",
+       "erkl": "der schönste oder wichtigste Moment"
+      },
+      {
+       "de": "bevorstehen",
+       "im_text": "steht allerdings noch bevor",
+       "erkl": "bald kommen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wann wurde das Museum eröffnet?",
+       "optionen": [
+        "1968",
+        "1986",
+        "2006"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Am Wochenende kostete der Eintritt 16 Euro.",
+       "richtig": false,
+       "erkl": "Am Wochenende war der Eintritt kostenlos; normalerweise kostet ein Ticket 16 Euro."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die große Party findet erst noch statt.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wofür ist das Museum vor allem bekannt?",
+       "loesung": "Für seine Sammlung impressionistischer Kunst."
+      }
+     ],
+     "diskussion": [
+      "Welches Werk im Musée d’Orsay gefällt dir am besten?",
+      "Ist es eine gute Idee, alte Gebäude wie Bahnhöfe in Museen umzubauen?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Partizip II",
+       "anweisung": "Schreib das Partizip II.",
+       "items": [
+        {
+         "text": "Das Museum wurde 1986 ___. (eröffnen)",
+         "loesung": [
+          "eröffnet"
+         ]
+        },
+        {
+         "text": "Viele Besucher sind am Wochenende ___. (kommen)",
+         "loesung": [
+          "gekommen"
+         ]
+        },
+        {
+         "text": "Sophie Calle hat mit dem Publikum ___. (sprechen)",
+         "loesung": [
+          "gesprochen"
+         ]
+        },
+        {
+         "text": "Der Bahnhof wurde zu einem Museum ___. (umbauen)",
+         "loesung": [
+          "umgebaut"
+         ]
+        }
+       ],
+       "regel": "Regelmäßig: ge-…-t (umgebaut). Unregelmäßig: ge-…-en (gekommen, gesprochen). Untrennbare Vorsilbe (er-): kein ge- → eröffnet."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "wenn-Sätze",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Wenn der Eintritt gratis ist, …",
+         "optionen": [
+          "kommen viele Menschen.",
+          "viele Menschen kommen."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Wenn du am 12. Dezember in Paris bist, …",
+         "optionen": [
+          "du kannst zur Party gehen.",
+          "kannst du zur Party gehen."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ich gehe ins Museum, wenn ich Zeit …",
+         "optionen": [
+          "habe.",
+          "habe ich."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Im wenn-Satz steht das Verb am Ende. Steht der wenn-Satz vorne, beginnt der Hauptsatz mit dem Verb."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "offenbar, leiten, Fortschritt (Wiederholung)",
+       "anweisung": "Schreib das richtige Wort.",
+       "items": [
+        {
+         "text": "Das Museum war am Wochenende ___ sehr voll. (= anscheinend)",
+         "loesung": [
+          "offenbar"
+         ]
+        },
+        {
+         "text": "Eine Direktorin oder ein Direktor ___ das Museum.",
+         "loesung": [
+          "leitet"
+         ]
+        },
+        {
+         "text": "Die Impressionisten haben die Malerei verändert – das war ein großer ___.",
+         "loesung": [
+          "Fortschritt"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (04.12.): offenbar, leiten, der Fortschritt."
+      }
+     ]
+    },
+    {
+     "kategorie": "Natur",
+     "titel": "Malediven: Erste bestätigte Kinderstube für Mantas",
+     "text": "Auf den Malediven hat ein Forschungsteam zum ersten Mal offiziell eine Kinderstube für Riffmantas nachgewiesen. Die Lagune Maamunagau im Norden des Inselstaates erfüllt alle drei Kriterien, die Fachleute für eine solche Kinderstube festgelegt haben. Weltweit sind damit nur sechs bestätigte Kinderstuben dieser Art bekannt. Die Ergebnisse wurden im „Journal of Fish Biology“ veröffentlicht.\n\nDie Forschenden haben in dem Gebiet 354 einzelne Mantas identifiziert, darunter 42 Tiere im ersten Lebensjahr und 146 Jungtiere. So viele junge Mantas wurden an einem solchen Ort noch nie gezählt. Da die Malediven die größte bekannte Population von Riffmantas haben, empfiehlt das Team besseren Schutz: Boote sollen in der Lagune langsamer fahren, und die Zahl der Boote soll begrenzt werden.",
+     "vokabeln": [
+      {
+       "de": "nachweisen",
+       "im_text": "nachgewiesen",
+       "erkl": "mit Fakten zeigen, dass etwas stimmt"
+      },
+      {
+       "de": "erfüllen",
+       "im_text": "erfüllt",
+       "erkl": "hier: allen Bedingungen entsprechen"
+      },
+      {
+       "de": "das Kriterium",
+       "im_text": "Kriterien",
+       "erkl": "eine Bedingung, nach der man etwas beurteilt"
+      },
+      {
+       "de": "veröffentlichen",
+       "im_text": "veröffentlicht",
+       "erkl": "für alle zugänglich machen, z. B. in einer Zeitschrift"
+      },
+      {
+       "de": "identifizieren",
+       "im_text": "identifiziert",
+       "erkl": "genau erkennen, wer jemand ist"
+      },
+      {
+       "de": "der Schutz",
+       "im_text": "Schutz",
+       "erkl": "Maßnahmen gegen Gefahr"
+      },
+      {
+       "de": "begrenzen",
+       "im_text": "begrenzt",
+       "erkl": "eine Grenze festlegen, nicht mehr erlauben als …"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele bestätigte Kinderstuben für Riffmantas gibt es weltweit?",
+       "optionen": [
+        "drei",
+        "sechs",
+        "42"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Forschenden haben in der Lagune nur erwachsene Mantas gefunden.",
+       "richtig": false,
+       "erkl": "Darunter waren 42 Tiere im ersten Lebensjahr und 146 Jungtiere."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Malediven haben die größte bekannte Population von Riffmantas.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was empfiehlt das Team zum Schutz der Mantas?",
+       "loesung": "Boote sollen in der Lagune langsamer fahren, und die Zahl der Boote soll begrenzt werden."
+      }
+     ],
+     "diskussion": [
+      "Darf Tourismus der Natur schaden, wenn er den Menschen vor Ort Geld bringt?",
+      "Welches Tier würdest du gern einmal in freier Natur sehen?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "werden",
+       "anweisung": "Schreib die richtige Form von werden.",
+       "items": [
+        {
+         "text": "Die Boote ___ in Zukunft langsamer fahren müssen.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "Die jungen Mantas ___ in der Lagune groß.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "Der Schutz der Tiere ___ hoffentlich besser.",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Ich ___ eines Tages auf den Malediven tauchen.",
+         "loesung": [
+          "werde"
+         ]
+        }
+       ],
+       "regel": "werden + Infinitiv = Futur (ich werde tauchen). werden + Adjektiv = sich verändern (groß werden)."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Nomen und Verb",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Schutz",
+         "schützen"
+        ],
+        [
+         "die Zählung",
+         "zählen"
+        ],
+        [
+         "der Nachweis",
+         "nachweisen"
+        ],
+        [
+         "die Forschung",
+         "forschen"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Reflexive Verben",
+       "anweisung": "Wähle das richtige Pronomen.",
+       "items": [
+        {
+         "text": "Die jungen Mantas fühlen … in der Lagune sicher.",
+         "optionen": [
+          "sich",
+          "ihnen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich kann … gut vorstellen, dort zu tauchen.",
+         "optionen": [
+          "mich",
+          "mir"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Interessierst du … für Meerestiere?",
+         "optionen": [
+          "dich",
+          "dir"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "sich fühlen, sich interessieren: Akkusativ (mich, dich). sich etwas vorstellen: Dativ (mir, dir)."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-06",
    "nachrichten": [
     {

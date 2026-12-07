@@ -4,6 +4,792 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-07",
+   "nachrichten": [
+    {
+     "kategorie": "Sport",
+     "titel": "Formel 1: Verstappen gewinnt das Finale",
+     "text": "Das letzte Formel-1-Rennen der Saison hat am Sonntag in Abu Dhabi stattgefunden. Lange war der Australier Oscar Piastri (McLaren) vorne. Aber in der vorletzten Runde hat Max Verstappen (Red Bull) ihn überholt und das Rennen gewonnen. Piastri ist Zweiter geworden.\n\nDritter war Kimi Antonelli von Mercedes. Für ihn war das Rennen nicht mehr so wichtig: Er ist schon seit Anfang November Weltmeister. Antonelli ist erst 20 Jahre alt und damit der jüngste Weltmeister in der Geschichte der Formel 1. Jetzt beginnt für die Fahrer die Winterpause.",
+     "vokabeln": [
+      {
+       "de": "die Saison",
+       "im_text": "Saison",
+       "erkl": "die Zeit im Jahr, in der die Rennen stattfinden"
+      },
+      {
+       "de": "stattfinden",
+       "im_text": "stattgefunden",
+       "erkl": "passieren (bei Terminen und Veranstaltungen)"
+      },
+      {
+       "de": "die Runde",
+       "im_text": "Runde",
+       "erkl": "einmal um die ganze Strecke"
+      },
+      {
+       "de": "überholen",
+       "im_text": "überholt",
+       "erkl": "an jemandem vorbeifahren"
+      },
+      {
+       "de": "der Weltmeister",
+       "im_text": "Weltmeister",
+       "erkl": "der beste Sportler der Welt in einem Jahr"
+      },
+      {
+       "de": "jung – am jüngsten",
+       "im_text": "jüngste",
+       "erkl": "am wenigsten alt"
+      },
+      {
+       "de": "die Winterpause",
+       "im_text": "Winterpause",
+       "erkl": "die freie Zeit im Winter ohne Rennen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer hat das Rennen gewonnen?",
+       "optionen": [
+        "Piastri",
+        "Verstappen",
+        "Antonelli"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Antonelli ist in Abu Dhabi Weltmeister geworden.",
+       "richtig": false,
+       "erkl": "Er ist schon seit Anfang November Weltmeister."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Verstappen hat Piastri kurz vor dem Ende überholt.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum ist Antonelli etwas Besonderes?",
+       "loesung": "Er ist mit 20 Jahren der jüngste Weltmeister in der Geschichte der Formel 1."
+      }
+     ],
+     "diskussion": [
+      "Schaust du Formel 1 oder einen anderen Sport im Fernsehen?",
+      "Sind Autorennen heute noch zeitgemäß? Warum (nicht)?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "dass und weil: Verb am Ende",
+       "anweisung": "Wähle die richtige Wortstellung.",
+       "items": [
+        {
+         "text": "Ich finde, dass das Rennen …",
+         "optionen": [
+          "spannend war.",
+          "war spannend."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Verstappen freut sich, weil er …",
+         "optionen": [
+          "hat gewonnen.",
+          "gewonnen hat."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Viele wissen nicht, dass Antonelli erst 20 Jahre …",
+         "optionen": [
+          "alt ist.",
+          "ist alt."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Im dass- und weil-Satz steht das konjugierte Verb am Ende."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wörter aus der Stunde (Wiederholung)",
+       "anweisung": "Schreib das richtige Wort.",
+       "items": [
+        {
+         "text": "F1 ist die ___ für Formel 1.",
+         "loesung": [
+          "Abkürzung"
+         ]
+        },
+        {
+         "text": "Antonelli hat eine gute ___ zu seinem Team.",
+         "loesung": [
+          "Beziehung"
+         ]
+        },
+        {
+         "text": "Nach dem Rennen ___ Verstappen den Pokal auf den Tisch. (stellen)",
+         "loesung": [
+          "stellt"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (01.12.): die Abkürzung, die Beziehung, stellen."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter zum Rennen",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "überholen",
+         "an jemandem vorbeifahren"
+        ],
+        [
+         "gewinnen",
+         "Erster werden"
+        ],
+        [
+         "die Runde",
+         "einmal um die Strecke"
+        ],
+        [
+         "die Saison",
+         "alle Rennen eines Jahres"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Welt",
+     "titel": "Flug MH370: Die Suche geht weiter",
+     "text": "Im März 2014 ist ein Flugzeug von Malaysia Airlines verschwunden. Es war auf dem Weg von Kuala Lumpur nach Peking. Bis heute weiß niemand genau, wo es liegt. Man vermutet es tief im südlichen Indischen Ozean.\n\nSeit dem Wochenende sucht die Firma Ocean Infinity wieder mit einem Spezialschiff. Das berichten Angehörige und mehrere Medien. Die Firma bekommt nur Geld, wenn sie das Wrack findet. Schon 2025 hat sie gesucht – ohne Erfolg. Für die Familien bedeutet die Suche neue Hoffnung.",
+     "vokabeln": [
+      {
+       "de": "verschwinden",
+       "im_text": "verschwunden",
+       "erkl": "plötzlich weg sein"
+      },
+      {
+       "de": "vermuten",
+       "im_text": "vermutet",
+       "erkl": "denken, dass etwas so ist, aber es nicht sicher wissen"
+      },
+      {
+       "de": "die Angehörigen",
+       "im_text": "Angehörige",
+       "erkl": "die Familie einer Person"
+      },
+      {
+       "de": "das Wrack",
+       "im_text": "Wrack",
+       "erkl": "die kaputten Teile von einem Flugzeug oder Schiff"
+      },
+      {
+       "de": "der Erfolg",
+       "im_text": "Erfolg",
+       "erkl": "ein gutes Ergebnis; man schafft, was man will"
+      },
+      {
+       "de": "die Hoffnung",
+       "im_text": "Hoffnung",
+       "erkl": "der Wunsch, dass etwas Gutes passiert"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wohin wollte das Flugzeug fliegen?",
+       "optionen": [
+        "nach Kuala Lumpur",
+        "nach Peking",
+        "nach Wien"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Man hat das Flugzeug 2025 gefunden.",
+       "richtig": false,
+       "erkl": "2025 hat man ohne Erfolg gesucht."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Firma bekommt nur Geld, wenn sie das Wrack findet.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wo liegt das Flugzeug wahrscheinlich?",
+       "loesung": "Tief im südlichen Indischen Ozean."
+      }
+     ],
+     "diskussion": [
+      "Fliegst du gern oder bist du im Flugzeug nervös?",
+      "Sollte man nach so vielen Jahren weiter suchen? Warum (nicht)?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle haben oder sein.",
+       "items": [
+        {
+         "text": "Das Schiff … in den Süden gefahren.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Firma … wieder mit der Suche begonnen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Das Flugzeug … verschwunden.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Perfekt mit sein: Bewegung von A nach B und Veränderung (fahren, kommen, werden, verschwinden, bleiben). Sonst meistens haben."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Nomen mit -heit und -keit",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "möglich → die ___",
+         "loesung": [
+          "Möglichkeit"
+         ]
+        },
+        {
+         "text": "sicher → die ___",
+         "loesung": [
+          "Sicherheit"
+         ]
+        },
+        {
+         "text": "schwierig → die ___",
+         "loesung": [
+          "Schwierigkeit"
+         ]
+        },
+        {
+         "text": "wahr → die ___",
+         "loesung": [
+          "Wahrheit"
+         ]
+        }
+       ],
+       "regel": "Adjektiv + -heit/-keit → Nomen, immer feminin (die). -ig und -lich bekommen meistens -keit."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "dass: Verb am Ende",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Die Familien hoffen, …",
+         "optionen": [
+          "dass man findet das Wrack bald.",
+          "dass man das Wrack bald findet."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Man glaubt, …",
+         "optionen": [
+          "dass das Flugzeug im Ozean liegt.",
+          "dass liegt das Flugzeug im Ozean."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Es ist komisch, …",
+         "optionen": [
+          "dass niemand weiß, wo es ist.",
+          "dass niemand weiß, wo ist es."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Im dass-Satz steht das Verb am Ende. Auch nach wo (Nebensatz): wo es ist."
+      }
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Drei Sterne und ein Rätsel",
+     "text": "Astronominnen und Astronomen haben ein seltsames System aus drei Sternen entdeckt. Es heißt Welopōʻai und ist nur etwa 28 Lichtjahre von der Erde entfernt – für das Weltall ist das sehr nah. In dem System gibt es einen kleinen roten Stern und zwei sogenannte Weiße Zwerge. Das sind die Reste von alten Sternen.\n\nDas Rätsel: Einer dieser Sterne war früher riesig und hat den roten Stern fast verschluckt. Trotzdem hat der rote Stern überlebt. Wie das möglich war, wissen die Forscher noch nicht.",
+     "vokabeln": [
+      {
+       "de": "seltsam",
+       "im_text": "seltsames",
+       "erkl": "komisch, anders als normal"
+      },
+      {
+       "de": "entdecken",
+       "im_text": "entdeckt",
+       "erkl": "etwas Neues zum ersten Mal finden"
+      },
+      {
+       "de": "entfernt",
+       "im_text": "entfernt",
+       "erkl": "weit weg"
+      },
+      {
+       "de": "der Rest",
+       "im_text": "Reste",
+       "erkl": "das, was übrig bleibt"
+      },
+      {
+       "de": "das Rätsel",
+       "im_text": "Rätsel",
+       "erkl": "eine Frage, auf die man noch keine Antwort hat"
+      },
+      {
+       "de": "verschlucken",
+       "im_text": "verschluckt",
+       "erkl": "ganz in sich aufnehmen, wie beim Schlucken"
+      },
+      {
+       "de": "überleben",
+       "im_text": "überlebt",
+       "erkl": "nicht sterben, am Leben bleiben"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele Sterne gibt es im System Welopōʻai?",
+       "optionen": [
+        "zwei",
+        "drei",
+        "vier"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Weiße Zwerge sind die Reste von alten Sternen.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Forscher wissen genau, warum der rote Stern überlebt hat.",
+       "richtig": false,
+       "erkl": "Das wissen sie noch nicht."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie weit ist das System von der Erde entfernt?",
+       "loesung": "Etwa 28 Lichtjahre."
+      }
+     ],
+     "diskussion": [
+      "Interessierst du dich für das Weltall? Was findest du spannend?",
+      "Glaubst du, dass es irgendwo anders im Weltall Leben gibt?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Partizip II",
+       "anweisung": "Schreib das Partizip II.",
+       "items": [
+        {
+         "text": "Forscher haben drei Sterne ___. (entdecken)",
+         "loesung": [
+          "entdeckt"
+         ]
+        },
+        {
+         "text": "Der rote Stern hat ___. (überleben)",
+         "loesung": [
+          "überlebt"
+         ]
+        },
+        {
+         "text": "Ein Stern ist früher riesig ___. (werden)",
+         "loesung": [
+          "geworden"
+         ]
+        },
+        {
+         "text": "Er hat den roten Stern fast ___. (verschlucken)",
+         "loesung": [
+          "verschluckt"
+         ]
+        }
+       ],
+       "regel": "Verben mit ent-, über-, ver- haben kein ge-: entdeckt, überlebt, verschluckt. werden → ist geworden."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "weil: Verb am Ende",
+       "anweisung": "Wähle die richtige Wortstellung.",
+       "items": [
+        {
+         "text": "Das System ist ein Rätsel, weil der rote Stern …",
+         "optionen": [
+          "überlebt hat.",
+          "hat überlebt."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Forscher sind überrascht, weil so ein System sehr …",
+         "optionen": [
+          "ist selten.",
+          "selten ist."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Im weil-Satz steht das konjugierte Verb am Ende."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter zur Nachricht",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "seltsam",
+         "komisch"
+        ],
+        [
+         "entdecken",
+         "zum ersten Mal finden"
+        ],
+        [
+         "überleben",
+         "am Leben bleiben"
+        ],
+        [
+         "das Rätsel",
+         "eine Frage ohne Antwort"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Natur",
+     "titel": "Malediven: Eine Kinderstube für Mantas",
+     "text": "Auf den Malediven haben Forscherinnen und Forscher eine besondere Lagune untersucht: Maamunagau im Norden des Landes. Ihr Ergebnis: Die Lagune ist eine Kinderstube für Riffmantas. Das ist die erste bestätigte Kinderstube dieser Art auf den Malediven und eine von nur sechs auf der ganzen Welt.\n\nDas Team hat 354 Mantas erkannt – mehr als die Hälfte davon sind junge Tiere. Die jungen Mantas finden in der ruhigen Lagune Schutz. Die Forscher wünschen sich deshalb mehr Regeln: Boote sollen dort langsamer fahren.",
+     "vokabeln": [
+      {
+       "de": "untersuchen",
+       "im_text": "untersucht",
+       "erkl": "genau prüfen und anschauen"
+      },
+      {
+       "de": "die Kinderstube",
+       "im_text": "Kinderstube",
+       "erkl": "ein Ort, an dem junge Tiere sicher aufwachsen"
+      },
+      {
+       "de": "bestätigen",
+       "im_text": "bestätigte",
+       "erkl": "zeigen, dass etwas wirklich stimmt"
+      },
+      {
+       "de": "erkennen",
+       "im_text": "erkannt",
+       "erkl": "sehen und wissen, wer oder was es ist"
+      },
+      {
+       "de": "der Schutz",
+       "im_text": "Schutz",
+       "erkl": "Sicherheit vor Gefahr"
+      },
+      {
+       "de": "die Regel",
+       "im_text": "Regeln",
+       "erkl": "das, was man machen muss oder nicht machen darf"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was ist die Lagune Maamunagau?",
+       "optionen": [
+        "ein Hotel",
+        "eine Kinderstube für Mantas",
+        "ein Hafen"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Es gibt auf der Welt nur sechs bestätigte Kinderstuben für Riffmantas.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die meisten Mantas in der Lagune sind alt.",
+       "richtig": false,
+       "erkl": "Mehr als die Hälfte sind junge Tiere."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was wünschen sich die Forscher?",
+       "loesung": "Mehr Regeln: Boote sollen in der Lagune langsamer fahren."
+      }
+     ],
+     "diskussion": [
+      "Warst du schon einmal tauchen oder schnorcheln? Was hast du gesehen?",
+      "Sollen Touristen mit Booten in solche Lagunen fahren dürfen?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Nomen mit -heit und -keit",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "frei → die ___",
+         "loesung": [
+          "Freiheit"
+         ]
+        },
+        {
+         "text": "gesund → die ___",
+         "loesung": [
+          "Gesundheit"
+         ]
+        },
+        {
+         "text": "selten → die ___",
+         "loesung": [
+          "Seltenheit"
+         ]
+        },
+        {
+         "text": "ehrlich → die ___",
+         "loesung": [
+          "Ehrlichkeit"
+         ]
+        }
+       ],
+       "regel": "Adjektiv + -heit/-keit → Nomen, immer feminin (die)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "dass: Verb am Ende",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Die Forscher sagen, …",
+         "optionen": [
+          "dass Boote langsamer fahren sollen.",
+          "dass Boote sollen langsamer fahren."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Toll ist, …",
+         "optionen": [
+          "dass gibt es so viele junge Mantas.",
+          "dass es so viele junge Mantas gibt."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Im dass-Satz steht das konjugierte Verb am Ende."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter zur Nachricht",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "untersuchen",
+         "genau prüfen"
+        ],
+        [
+         "der Schutz",
+         "Sicherheit vor Gefahr"
+        ],
+        [
+         "die Kinderstube",
+         "Ort, an dem junge Tiere aufwachsen"
+        ],
+        [
+         "erkennen",
+         "sehen und wissen, wer es ist"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Kultur",
+     "titel": "40 Jahre Musée d’Orsay",
+     "text": "Das Musée d’Orsay in Paris feiert seinen 40. Geburtstag. Das Museum ist in einem alten Bahnhof an der Seine. Es ist besonders für Bilder der Impressionisten bekannt, zum Beispiel von Monet.\n\nAm Samstag und Sonntag war der Eintritt gratis. Normalerweise kostet ein Ticket 16 Euro. Es gab Konzerte in der großen Halle und ein Treffen mit der Künstlerin Sophie Calle. Die Feier ist aber noch nicht vorbei: Am 12. Dezember gibt es eine große Party im Stil von 1986.",
+     "vokabeln": [
+      {
+       "de": "feiern",
+       "im_text": "feiert",
+       "erkl": "ein Fest machen, weil etwas Schönes passiert ist"
+      },
+      {
+       "de": "der Bahnhof",
+       "im_text": "Bahnhof",
+       "erkl": "ein Ort, wo Züge ankommen und abfahren"
+      },
+      {
+       "de": "bekannt für",
+       "im_text": "bekannt",
+       "erkl": "viele Leute kennen es wegen …"
+      },
+      {
+       "de": "der Eintritt",
+       "im_text": "Eintritt",
+       "erkl": "das Recht, hineinzugehen; oft muss man dafür bezahlen"
+      },
+      {
+       "de": "gratis",
+       "im_text": "gratis",
+       "erkl": "kostenlos"
+      },
+      {
+       "de": "die Künstlerin",
+       "im_text": "Künstlerin",
+       "erkl": "eine Frau, die Kunst macht"
+      },
+      {
+       "de": "vorbei",
+       "im_text": "vorbei",
+       "erkl": "zu Ende"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was war das Gebäude früher?",
+       "optionen": [
+        "ein Bahnhof",
+        "ein Schloss",
+        "eine Kirche"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Am Wochenende hat ein Ticket 16 Euro gekostet.",
+       "richtig": false,
+       "erkl": "Am Wochenende war der Eintritt gratis. Normalerweise kostet ein Ticket 16 Euro."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Museum ist für Bilder der Impressionisten bekannt.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was passiert am 12. Dezember?",
+       "loesung": "Es gibt eine große Party im Stil von 1986."
+      }
+     ],
+     "diskussion": [
+      "Welches Museum gefällt dir am besten? Warum?",
+      "Sollten Museen immer gratis sein?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle haben oder sein.",
+       "items": [
+        {
+         "text": "Viele Leute … ins Museum gekommen.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Sie … Konzerte gehört.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Das Museum … 40 Jahre alt geworden.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Perfekt mit sein: Bewegung von A nach B und Veränderung (fahren, kommen, werden, verschwinden, bleiben). Sonst meistens haben."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wörter aus der Stunde (Wiederholung)",
+       "anweisung": "Schreib das richtige Wort.",
+       "items": [
+        {
+         "text": "In Paris fährt manchmal keine Metro, weil die Fahrer einen ___ machen.",
+         "loesung": [
+          "Streik"
+         ]
+        },
+        {
+         "text": "Der Wächter sperrt das Museum am Abend mit einem ___ zu.",
+         "loesung": [
+          "Schlüssel"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (01.12.): der Streik, der Schlüssel."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "weil und dass: Verb am Ende",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Der Eintritt war gratis, …",
+         "optionen": [
+          "weil das Museum Geburtstag hatte.",
+          "weil hatte das Museum Geburtstag."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich wusste nicht, …",
+         "optionen": [
+          "dass war das Museum ein Bahnhof.",
+          "dass das Museum ein Bahnhof war."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Im weil- und dass-Satz steht das konjugierte Verb am Ende."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-06",
    "nachrichten": [
     {

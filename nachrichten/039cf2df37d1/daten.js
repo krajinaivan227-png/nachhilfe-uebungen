@@ -4,6 +4,916 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-07",
+   "nachrichten": [
+    {
+     "kategorie": "Sport",
+     "titel": "Formel 1: Verstappen siegt im Finale, Antonelli feiert den Titel",
+     "text": "Mit einem spannenden Rennen ist am Sonntag in Abu Dhabi die Formel-1-Saison zu Ende gegangen. Lange sah alles nach einem Sieg für den Australier Oscar Piastri aus, der für McLaren fährt. Doch in der vorletzten Runde gelang Max Verstappen ein Überholmanöver, mit dem er sich den Sieg sicherte. Piastri wurde Zweiter, Kimi Antonelli von Mercedes Dritter.\n\nFür Antonelli ging es in Abu Dhabi um nichts mehr: Der Italiener steht schon seit Anfang November als Weltmeister fest. Mit 20 Jahren ist er der jüngste Champion in der Geschichte der Formel 1 und hat damit den bisherigen Rekord von Sebastian Vettel gebrochen. Für Verstappen war der Sieg immerhin ein versöhnliches Ende einer Saison, in der er den Titel verpasst hat.",
+     "vokabeln": [
+      {
+       "de": "zu Ende gehen",
+       "im_text": "zu Ende gegangen",
+       "erkl": "aufhören, vorbei sein"
+      },
+      {
+       "de": "das Überholmanöver",
+       "im_text": "Überholmanöver",
+       "erkl": "die Aktion, bei der man an einem anderen Fahrer vorbeifährt"
+      },
+      {
+       "de": "sich etwas sichern",
+       "im_text": "sicherte",
+       "erkl": "etwas fest bekommen, sodass man es nicht mehr verlieren kann"
+      },
+      {
+       "de": "feststehen",
+       "im_text": "als Weltmeister fest",
+       "erkl": "sicher sein, sich nicht mehr ändern"
+      },
+      {
+       "de": "einen Rekord brechen",
+       "im_text": "Rekord von Sebastian Vettel gebrochen",
+       "erkl": "eine bisher beste Leistung übertreffen"
+      },
+      {
+       "de": "versöhnlich",
+       "im_text": "versöhnliches",
+       "erkl": "so, dass man am Ende doch zufrieden sein kann"
+      },
+      {
+       "de": "verpassen",
+       "im_text": "verpasst",
+       "erkl": "etwas nicht bekommen oder nicht erreichen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "In welcher Runde überholte Verstappen Piastri?",
+       "optionen": [
+        "in der ersten Runde",
+        "in der vorletzten Runde",
+        "in der letzten Kurve"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Antonelli wurde in Abu Dhabi Weltmeister.",
+       "richtig": false,
+       "erkl": "Er steht schon seit Anfang November als Weltmeister fest."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Vor Antonelli hielt Sebastian Vettel den Rekord als jüngster Weltmeister.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Für welches Team fährt Piastri?",
+         "für McLaren"
+        ],
+        [
+         "Wie alt ist Antonelli?",
+         "20 Jahre"
+        ],
+        [
+         "Welchen Platz belegte Antonelli im Rennen?",
+         "den dritten Platz"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Ist es gut, wenn Sportler schon sehr jung so erfolgreich sind?",
+      "Welcher Sport begeistert dich am meisten – und warum?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle haben oder sein.",
+       "items": [
+        {
+         "text": "Verstappen … Piastri in der vorletzten Runde überholt.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Piastri … Zweiter geworden.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Antonelli … schon im November Weltmeister geworden.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Saison … am Sonntag zu Ende gegangen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "werden, gehen, kommen → sein. überholen (untrennbar, mit Akkusativ) → haben."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "der Fahrer (Wiederholung)",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "Verstappen fährt Rennen. Er ist ein ___.",
+         "loesung": [
+          "Rennfahrer"
+         ]
+        },
+        {
+         "text": "Pogačar fährt Fahrrad. Er ist ein ___.",
+         "loesung": [
+          "Fahrradfahrer",
+          "Radfahrer"
+         ]
+        },
+        {
+         "text": "Daniel fährt am Mittwoch Ski. Er ist ein ___.",
+         "loesung": [
+          "Skifahrer",
+          "Schifahrer"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (06.12.): fahren → der Fahrer; Rennfahrer, Fahrradfahrer, Skifahrer."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wortstellung im Nebensatz",
+       "anweisung": "Wähle die richtige Wortstellung.",
+       "items": [
+        {
+         "text": "Antonelli ist schon Weltmeister, weil er im November genug Punkte …",
+         "optionen": [
+          "hatte.",
+          "hatte er."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich glaube, dass Verstappen nächstes Jahr wieder stark …",
+         "optionen": [
+          "wird sein.",
+          "sein wird."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Das Rennen war spannend, weil Verstappen erst in der vorletzten Runde …",
+         "optionen": [
+          "überholt hat.",
+          "hat überholt."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Im Nebensatz (weil, dass, wenn …) steht das konjugierte Verb am Ende."
+      }
+     ]
+    },
+    {
+     "kategorie": "Welt",
+     "titel": "Flug MH370: Neue Suche nach dem Wrack",
+     "text": "Mehr als zwölf Jahre nach dem Verschwinden von Flug MH370 wird wieder nach dem Wrack gesucht. Die Maschine von Malaysia Airlines war im März 2014 auf dem Weg von Kuala Lumpur nach Peking vom Radar verschwunden. Man vermutet, dass sie im südlichen Indischen Ozean abgestürzt ist, doch gefunden wurde sie nie.\n\nLaut Angehörigen und mehreren Medien hat die Firma Ocean Infinity die Suche am Wochenende mit einem Spezialschiff wieder aufgenommen. Eine offizielle Bestätigung gab es zunächst nicht. Das Unternehmen arbeitet nach dem Prinzip „kein Fund, kein Geld“: Nur wenn es das Flugzeug findet, wird es bezahlt. Eine frühere Suche im Jahr 2025 war erfolglos geblieben. Für die Familien ist die neue Suche ein Zeichen der Hoffnung.",
+     "vokabeln": [
+      {
+       "de": "das Verschwinden",
+       "im_text": "Verschwinden",
+       "erkl": "die Situation, dass jemand oder etwas plötzlich weg ist"
+      },
+      {
+       "de": "das Wrack",
+       "im_text": "Wrack",
+       "erkl": "die kaputten Reste eines Flugzeugs oder Schiffs"
+      },
+      {
+       "de": "vermuten",
+       "im_text": "vermutet",
+       "erkl": "glauben, dass etwas so ist, ohne es sicher zu wissen"
+      },
+      {
+       "de": "abstürzen",
+       "im_text": "abgestürzt",
+       "erkl": "aus der Luft nach unten fallen"
+      },
+      {
+       "de": "wieder aufnehmen",
+       "im_text": "wieder aufgenommen",
+       "erkl": "nach einer Pause neu beginnen"
+      },
+      {
+       "de": "die Bestätigung",
+       "im_text": "Bestätigung",
+       "erkl": "die Information, dass etwas wirklich stimmt"
+      },
+      {
+       "de": "erfolglos",
+       "im_text": "erfolglos",
+       "erkl": "ohne Ergebnis, ohne Erfolg"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Nach welchem Prinzip arbeitet Ocean Infinity?",
+       "optionen": [
+        "Bezahlung pro Tag",
+        "kein Fund, kein Geld",
+        "Bezahlung im Voraus"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Behörden haben den Start der Suche sofort offiziell bestätigt.",
+       "richtig": false,
+       "erkl": "Eine offizielle Bestätigung gab es zunächst nicht."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Schon 2025 wurde ohne Erfolg gesucht.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wohin war die Maschine unterwegs?",
+       "loesung": "Von Kuala Lumpur nach Peking."
+      }
+     ],
+     "diskussion": [
+      "Warum ist es für die Familien so wichtig, dass das Wrack gefunden wird?",
+      "Ist das Prinzip „kein Fund, kein Geld“ fair? Warum (nicht)?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -ung",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "bestätigen → die ___",
+         "loesung": [
+          "Bestätigung"
+         ]
+        },
+        {
+         "text": "hoffen → die ___",
+         "loesung": [
+          "Hoffnung"
+         ]
+        },
+        {
+         "text": "bezahlen → die ___",
+         "loesung": [
+          "Bezahlung"
+         ]
+        },
+        {
+         "text": "vermuten → die ___",
+         "loesung": [
+          "Vermutung"
+         ]
+        }
+       ],
+       "regel": "Verb → Nomen mit -ung (immer feminin)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Trennbare Verben",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Seit Sonntag …",
+         "optionen": [
+          "nimmt die Firma die Suche wieder auf.",
+          "aufnimmt die Firma die Suche wieder."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Man weiß nicht genau, wo das Flugzeug …",
+         "optionen": [
+          "stürzte ab.",
+          "abstürzte."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Vielleicht muss die Firma die Suche im Sommer …",
+         "optionen": [
+          "abbrechen.",
+          "brechen ab."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Im Hauptsatz wird das trennbare Verb getrennt (nimmt … auf). Im Nebensatz und nach Modalverben bleibt es zusammen (abstürzte, abbrechen)."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden: Präpositionen",
+       "anweisung": "In jedem Satz ist ein Wort falsch.",
+       "items": [
+        {
+         "woerter": [
+          "Das",
+          "Flugzeug",
+          "war",
+          "auf",
+          "den",
+          "Weg",
+          "nach",
+          "Peking."
+         ],
+         "fehler": 4,
+         "korrektur": "Das Flugzeug war auf dem Weg nach Peking.",
+         "erkl": "auf + Dativ (wo?): auf dem Weg."
+        },
+        {
+         "woerter": [
+          "Seit",
+          "zwölf",
+          "Jahre",
+          "sucht",
+          "man",
+          "das",
+          "Wrack."
+         ],
+         "fehler": 2,
+         "korrektur": "Seit zwölf Jahren sucht man das Wrack.",
+         "erkl": "seit + Dativ: Plural mit -n (Jahren)."
+        },
+        {
+         "woerter": [
+          "Die",
+          "Firma",
+          "sucht",
+          "mit",
+          "ein",
+          "Spezialschiff."
+         ],
+         "fehler": 4,
+         "korrektur": "Die Firma sucht mit einem Spezialschiff.",
+         "erkl": "mit + Dativ: mit einem Schiff."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Geschichte",
+     "titel": "85 Jahre nach Pearl Harbor",
+     "text": "Heute vor 85 Jahren, am 7. Dezember 1941, griff Japan den amerikanischen Marinestützpunkt Pearl Harbor auf Hawaii an. Der Angriff kam völlig überraschend, viele Schiffe wurden zerstört und zahlreiche Menschen verloren ihr Leben. Schon am nächsten Tag erklärten die USA Japan den Krieg – damit traten sie in den Zweiten Weltkrieg ein.\n\nAn den Jahrestag wird heute in Hawaii mit einer Gedenkfeier erinnert. Sie beginnt am Morgen um 7:50 Uhr Ortszeit, also ungefähr zu der Zeit, zu der damals der Angriff begann. Auch das Museum zum Zweiten Weltkrieg in New Orleans hält eine Schweigeminute ab und lässt Glocken läuten. Von den Soldaten, die den Angriff damals erlebt haben, leben heute nur noch sehr wenige.",
+     "vokabeln": [
+      {
+       "de": "angreifen",
+       "im_text": "griff",
+       "erkl": "einen Kampf beginnen, mit Waffen gegen jemanden vorgehen"
+      },
+      {
+       "de": "der Stützpunkt",
+       "im_text": "Marinestützpunkt",
+       "erkl": "ein Ort, an dem Soldaten und Schiffe stationiert sind"
+      },
+      {
+       "de": "überraschend",
+       "im_text": "überraschend",
+       "erkl": "ohne dass man es erwartet hat"
+      },
+      {
+       "de": "den Krieg erklären",
+       "im_text": "den Krieg",
+       "erkl": "offiziell sagen, dass man ab jetzt gegen ein Land kämpft"
+      },
+      {
+       "de": "der Jahrestag",
+       "im_text": "Jahrestag",
+       "erkl": "der Tag, an dem etwas genau vor einigen Jahren passiert ist"
+      },
+      {
+       "de": "die Gedenkfeier",
+       "im_text": "Gedenkfeier",
+       "erkl": "eine Feier, bei der man an Menschen oder ein Ereignis denkt"
+      },
+      {
+       "de": "die Schweigeminute",
+       "im_text": "Schweigeminute",
+       "erkl": "eine Minute, in der alle still sind und an etwas denken"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wann fand der Angriff statt?",
+       "optionen": [
+        "am 7. Dezember 1941",
+        "am 7. Dezember 1945",
+        "am 1. September 1939"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die USA traten erst Jahre später in den Krieg ein.",
+       "richtig": false,
+       "erkl": "Schon am nächsten Tag erklärten sie Japan den Krieg."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Heute leben nur noch sehr wenige Soldaten, die den Angriff erlebt haben.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum beginnt die Gedenkfeier um 7:50 Uhr?",
+       "loesung": "Weil damals ungefähr um diese Zeit der Angriff begann."
+      }
+     ],
+     "diskussion": [
+      "Wie wird in Frankreich an die Weltkriege erinnert?",
+      "Warum ist es wichtig, auch nach 85 Jahren noch an solche Ereignisse zu erinnern?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle haben oder sein.",
+       "items": [
+        {
+         "text": "Japan … Pearl Harbor angegriffen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die USA … in den Krieg eingetreten.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Viele Schiffe … gesunken.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Nur wenige Soldaten … bis heute überlebt.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "eintreten, sinken (Bewegung/Veränderung) → sein. angreifen, überleben → haben."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "still, leise, Glocke (Wiederholung)",
+       "anweisung": "Schreib das richtige Wort.",
+       "items": [
+        {
+         "text": "Bei der Schweigeminute sind alle ganz ___.",
+         "loesung": [
+          "still"
+         ]
+        },
+        {
+         "text": "Im Museum läutet eine große ___.",
+         "loesung": [
+          "Glocke"
+         ]
+        },
+        {
+         "text": "Bitte sprich ___, sonst störst du die Feier.",
+         "loesung": [
+          "leise"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (06.12.): still = ohne Geräusch, ohne Bewegung; leise = nicht laut. Die Glocke ist groß (Kirche), die Klingel klein (Tür)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Warum? – Weil … (Wiederholung)",
+       "anweisung": "Wähle die richtige Antwort.",
+       "items": [
+        {
+         "text": "Warum beginnt die Feier um 7:50 Uhr? – Weil der Angriff damals um diese Zeit …",
+         "optionen": [
+          "begann.",
+          "begann er."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Warum erinnert man daran? – Weil man die Opfer nicht …",
+         "optionen": [
+          "will vergessen.",
+          "vergessen will."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Warum gibt es kaum noch Zeitzeugen? – Weil die meisten schon …",
+         "optionen": [
+          "gestorben sind.",
+          "sind gestorben."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (06.12.): Warum? – Weil … + Verb am Ende."
+      }
+     ]
+    },
+    {
+     "kategorie": "Wetter",
+     "titel": "Österreich: Wintereinbruch mit viel Neuschnee erwartet",
+     "text": "Nach ein paar ruhigen Tagen mit Nebel und Sonne steht Österreich offenbar ein kräftiger Wintereinbruch bevor. Laut mehreren Wetterprognosen soll ab Dienstag oder Mittwoch ein Tief über dem Mittelmeer feuchte Luft nach Mitteleuropa schicken. Gleichzeitig strömt kalte Luft ins Land – eine Kombination, die viel Schnee bringen kann.\n\nIn den Alpen sind regional bis zu einem Meter Neuschnee möglich, besonders am Arlberg und zwischen dem Tiroler Unterland und der Obersteiermark. Selbst in Wien könnten bis zu zehn Zentimeter fallen. In tiefen Tälern wie dem Inntal ist dagegen auch Regen möglich. Die Meteorologen betonen allerdings, dass die Prognose noch unsicher ist: Alles hängt davon ab, welchen Weg das Tief nimmt und wie stark es wird.",
+     "vokabeln": [
+      {
+       "de": "bevorstehen",
+       "im_text": "bevor",
+       "erkl": "bald passieren"
+      },
+      {
+       "de": "der Wintereinbruch",
+       "im_text": "Wintereinbruch",
+       "erkl": "plötzlicher Beginn von kaltem Winterwetter mit Schnee"
+      },
+      {
+       "de": "strömen",
+       "im_text": "strömt",
+       "erkl": "sich in großer Menge bewegen, fließen"
+      },
+      {
+       "de": "die Kombination",
+       "im_text": "Kombination",
+       "erkl": "eine Verbindung von zwei oder mehr Dingen"
+      },
+      {
+       "de": "das Tal",
+       "im_text": "Tälern",
+       "erkl": "das tiefe Land zwischen Bergen"
+      },
+      {
+       "de": "betonen",
+       "im_text": "betonen",
+       "erkl": "etwas besonders deutlich sagen"
+      },
+      {
+       "de": "abhängen von",
+       "im_text": "hängt davon ab",
+       "erkl": "durch etwas bestimmt werden"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was bringt das Tief über dem Mittelmeer?",
+       "optionen": [
+        "trockene Luft",
+        "feuchte Luft",
+        "warme Sonne"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "In Wien sind bis zu einem Meter Neuschnee möglich.",
+       "richtig": false,
+       "erkl": "In Wien sind es höchstens etwa zehn Zentimeter."
+      },
+      {
+       "typ": "rf",
+       "aussage": "In tiefen Tälern kann es auch regnen.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wovon hängt ab, wie viel Schnee kommt?",
+       "loesung": "Davon, welchen Weg das Tief nimmt und wie stark es wird."
+      }
+     ],
+     "diskussion": [
+      "Du fährst bald Ski: Freust du dich über den Neuschnee oder macht er dir eher Sorgen?",
+      "Wie bereitet man sich auf starken Schneefall vor?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -ung, -heit, -keit",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "unsicher → die ___",
+         "loesung": [
+          "Unsicherheit"
+         ]
+        },
+        {
+         "text": "feucht → die ___",
+         "loesung": [
+          "Feuchtigkeit"
+         ]
+        },
+        {
+         "text": "möglich → die ___",
+         "loesung": [
+          "Möglichkeit"
+         ]
+        },
+        {
+         "text": "warnen → die ___",
+         "loesung": [
+          "Warnung"
+         ]
+        }
+       ],
+       "regel": "-heit/-keit aus Adjektiven (unsicher → Unsicherheit, möglich → Möglichkeit), -ung aus Verben (warnen → Warnung). Alle feminin."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden: Präpositionen",
+       "anweisung": "In jedem Satz ist ein Wort falsch.",
+       "items": [
+        {
+         "woerter": [
+          "Ein",
+          "Tief",
+          "über",
+          "das",
+          "Mittelmeer",
+          "bringt",
+          "feuchte",
+          "Luft."
+         ],
+         "fehler": 3,
+         "korrektur": "Ein Tief über dem Mittelmeer bringt feuchte Luft.",
+         "erkl": "über + Dativ (wo?): über dem Mittelmeer."
+        },
+        {
+         "woerter": [
+          "Kalte",
+          "Luft",
+          "strömt",
+          "in",
+          "dem",
+          "Land."
+         ],
+         "fehler": 4,
+         "korrektur": "Kalte Luft strömt in das Land (ins Land).",
+         "erkl": "in + Akkusativ (wohin?): in das Land."
+        },
+        {
+         "woerter": [
+          "Nach",
+          "ein",
+          "paar",
+          "ruhigen",
+          "Tage",
+          "kommt",
+          "der",
+          "Winter."
+         ],
+         "fehler": 4,
+         "korrektur": "Nach ein paar ruhigen Tagen kommt der Winter.",
+         "erkl": "nach + Dativ: Plural mit -n (Tagen)."
+        }
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "glatt, Knochenbruch, Reparatur (Wiederholung)",
+       "anweisung": "Wähle das richtige Wort.",
+       "items": [
+        {
+         "text": "Pass auf, die Straße ist …!",
+         "optionen": [
+          "glatt",
+          "still"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Wer auf dem Eis stürzt, kann einen … bekommen.",
+         "optionen": [
+          "Knochenbruch",
+          "Klingel"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Meine Ski sind kaputt. Sie brauchen eine …",
+         "optionen": [
+          "Glocke",
+          "Reparatur"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Wiederholung (06.12.): glatt (Eis), der Knochenbruch, die Reparatur (-tur → immer feminin)."
+      }
+     ]
+    },
+    {
+     "kategorie": "Natur",
+     "titel": "Malediven: Erste bestätigte Kinderstube für Mantas",
+     "text": "Auf den Malediven hat ein Forschungsteam zum ersten Mal offiziell eine Kinderstube für Riffmantas nachgewiesen. Die Lagune Maamunagau im Norden des Inselstaates erfüllt alle drei Kriterien, die Fachleute für eine solche Kinderstube festgelegt haben. Weltweit sind damit nur sechs bestätigte Kinderstuben dieser Art bekannt. Die Ergebnisse wurden im „Journal of Fish Biology“ veröffentlicht.\n\nDie Forschenden haben in dem Gebiet 354 einzelne Mantas identifiziert, darunter 42 Tiere im ersten Lebensjahr und 146 Jungtiere. So viele junge Mantas wurden an einem solchen Ort noch nie gezählt. Da die Malediven die größte bekannte Population von Riffmantas haben, empfiehlt das Team besseren Schutz: Boote sollen in der Lagune langsamer fahren, und die Zahl der Boote soll begrenzt werden.",
+     "vokabeln": [
+      {
+       "de": "nachweisen",
+       "im_text": "nachgewiesen",
+       "erkl": "mit Fakten zeigen, dass etwas stimmt"
+      },
+      {
+       "de": "erfüllen",
+       "im_text": "erfüllt",
+       "erkl": "hier: allen Bedingungen entsprechen"
+      },
+      {
+       "de": "das Kriterium",
+       "im_text": "Kriterien",
+       "erkl": "eine Bedingung, nach der man etwas beurteilt"
+      },
+      {
+       "de": "veröffentlichen",
+       "im_text": "veröffentlicht",
+       "erkl": "für alle zugänglich machen, z. B. in einer Zeitschrift"
+      },
+      {
+       "de": "identifizieren",
+       "im_text": "identifiziert",
+       "erkl": "genau erkennen, wer jemand ist"
+      },
+      {
+       "de": "der Schutz",
+       "im_text": "Schutz",
+       "erkl": "Maßnahmen gegen Gefahr"
+      },
+      {
+       "de": "begrenzen",
+       "im_text": "begrenzt",
+       "erkl": "eine Grenze festlegen, nicht mehr erlauben als …"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele bestätigte Kinderstuben für Riffmantas gibt es weltweit?",
+       "optionen": [
+        "drei",
+        "sechs",
+        "42"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Forschenden haben in der Lagune nur erwachsene Mantas gefunden.",
+       "richtig": false,
+       "erkl": "Darunter waren 42 Tiere im ersten Lebensjahr und 146 Jungtiere."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Malediven haben die größte bekannte Population von Riffmantas.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was empfiehlt das Team zum Schutz der Mantas?",
+       "loesung": "Boote sollen in der Lagune langsamer fahren, und die Zahl der Boote soll begrenzt werden."
+      }
+     ],
+     "diskussion": [
+      "Darf Tourismus der Natur schaden, wenn er den Menschen vor Ort Geld bringt?",
+      "Welches Tier würdest du gern einmal in freier Natur sehen?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Partizip II",
+       "anweisung": "Schreib das Partizip II.",
+       "items": [
+        {
+         "text": "Die Forscher haben die Lagune genau ___. (untersuchen)",
+         "loesung": [
+          "untersucht"
+         ]
+        },
+        {
+         "text": "Sie haben 354 Mantas ___. (zählen)",
+         "loesung": [
+          "gezählt"
+         ]
+        },
+        {
+         "text": "Viele junge Mantas sind in der Lagune ___. (aufwachsen)",
+         "loesung": [
+          "aufgewachsen"
+         ]
+        },
+        {
+         "text": "Das Team hat die Ergebnisse ___. (veröffentlichen)",
+         "loesung": [
+          "veröffentlicht"
+         ]
+        }
+       ],
+       "regel": "Verben auf -ieren und mit untrennbarer Vorsilbe (unter-, ver-) haben kein ge-. Trennbare Verben: auf-ge-wachsen."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Nomen und Verb",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Schutz",
+         "schützen"
+        ],
+        [
+         "die Zählung",
+         "zählen"
+        ],
+        [
+         "der Nachweis",
+         "nachweisen"
+        ],
+        [
+         "die Forschung",
+         "forschen"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wortstellung im Nebensatz",
+       "anweisung": "Wähle die richtige Wortstellung.",
+       "items": [
+        {
+         "text": "Die Lagune ist wichtig, weil dort viele junge Mantas …",
+         "optionen": [
+          "aufwachsen.",
+          "wachsen auf."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Das Team empfiehlt, dass Boote dort langsamer …",
+         "optionen": [
+          "sollen fahren.",
+          "fahren sollen."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Es ist das erste Mal, dass man auf den Malediven eine Kinderstube …",
+         "optionen": [
+          "hat nachgewiesen.",
+          "nachgewiesen hat."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Im Nebensatz (weil, dass, wenn …) steht das konjugierte Verb am Ende. Trennbare Verben bleiben dann zusammen (aufwachsen)."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-06",
    "nachrichten": [
     {
