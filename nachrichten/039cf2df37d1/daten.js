@@ -4,6 +4,901 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-08",
+   "nachrichten": [
+    {
+     "kategorie": "Welt",
+     "titel": "UN-Wasserkonferenz in Abu Dhabi",
+     "text": "In Abu Dhabi hat am Dienstag die UN-Wasserkonferenz begonnen. Bis Donnerstag beraten Regierungen, Fachleute und Organisationen darüber, wie mehr Menschen Zugang zu sauberem Wasser bekommen können. Gastgeber sind die Vereinigten Arabischen Emirate und der Senegal.\n\nDie Zahlen zeigen, wie dringend das Thema ist: Laut UNO haben 2,1 Milliarden Menschen kein sicheres Trinkwasser, und 3,4 Milliarden Menschen haben keine sicheren Toiletten und Abwassersysteme. Bis 2030 sollen eigentlich alle Menschen versorgt sein, doch dafür müsste der Fortschritt etwa viermal so schnell werden. Ein verbindliches Abkommen wird in Abu Dhabi nicht erwartet. Stattdessen sollen die Staaten freiwillige Zusagen machen. Erst bei der nächsten Konferenz 2028 in Tadschikistan soll ein gemeinsamer Text beschlossen werden.",
+     "vokabeln": [
+      {
+       "de": "beraten",
+       "im_text": "beraten",
+       "erkl": "gemeinsam über etwas sprechen und eine Lösung suchen"
+      },
+      {
+       "de": "der Zugang",
+       "im_text": "Zugang",
+       "erkl": "die Möglichkeit, etwas zu bekommen oder zu benutzen"
+      },
+      {
+       "de": "der Gastgeber",
+       "im_text": "Gastgeber",
+       "erkl": "wer Gäste einlädt und ein Treffen organisiert"
+      },
+      {
+       "de": "dringend",
+       "im_text": "dringend",
+       "erkl": "sehr wichtig; man muss schnell handeln"
+      },
+      {
+       "de": "versorgen",
+       "im_text": "versorgt",
+       "erkl": "jemandem geben, was er braucht"
+      },
+      {
+       "de": "verbindlich",
+       "im_text": "verbindliches",
+       "erkl": "so, dass man sich daran halten muss"
+      },
+      {
+       "de": "die Zusage",
+       "im_text": "Zusagen",
+       "erkl": "ein Versprechen, etwas zu tun"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was wird in Abu Dhabi nicht erwartet?",
+       "optionen": [
+        "freiwillige Zusagen",
+        "ein verbindliches Abkommen",
+        "Gespräche über Wasser"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "3,4 Milliarden Menschen haben keine sicheren Toiletten und Abwassersysteme.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Ziele für 2030 werden sicher erreicht.",
+       "richtig": false,
+       "erkl": "Dafür müsste der Fortschritt etwa viermal so schnell werden."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wer sind die Gastgeber?",
+         "die Emirate und der Senegal"
+        ],
+        [
+         "Bis wann dauert die Konferenz?",
+         "bis Donnerstag"
+        ],
+        [
+         "Wo ist die nächste Konferenz?",
+         "2028 in Tadschikistan"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Wie kann man im Alltag Wasser sparen?",
+      "Sollten reiche Länder ärmeren Ländern beim Wasser helfen? Wie?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Nomen und Verb",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Beratung",
+         "beraten"
+        ],
+        [
+         "die Versorgung",
+         "versorgen"
+        ],
+        [
+         "die Zusage",
+         "zusagen"
+        ],
+        [
+         "der Fortschritt",
+         "fortschreiten"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Präpositionen und Fälle",
+       "anweisung": "Ergänze die Endung bzw. den Artikel.",
+       "items": [
+        {
+         "text": "Viele Menschen haben keinen Zugang zu ___ Wasser. (sauber)",
+         "loesung": [
+          "sauberem"
+         ]
+        },
+        {
+         "text": "Die Länder sprechen über ___ Wasserkrise. (die)",
+         "loesung": [
+          "die"
+         ]
+        },
+        {
+         "text": "Laut ___ UNO fehlt vielen Menschen Trinkwasser. (die)",
+         "loesung": [
+          "der"
+         ]
+        }
+       ],
+       "regel": "zu, laut, mit, von → Dativ; über (worüber?) → Akkusativ; zu + dem = zum."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Nebensatz: Verb am Ende",
+       "anweisung": "Wähle die richtige Wortstellung.",
+       "items": [
+        {
+         "text": "Es ist wichtig, dass alle Menschen …",
+         "optionen": [
+          "sauberes Wasser haben.",
+          "haben sauberes Wasser."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Man diskutiert, wie man den Fortschritt …",
+         "optionen": [
+          "kann beschleunigen.",
+          "beschleunigen kann."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Niemand weiß, ob die Staaten ihre Zusagen …",
+         "optionen": [
+          "einhalten werden.",
+          "werden einhalten."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Im Nebensatz (dass, wie, ob …) steht das konjugierte Verb am Ende."
+      }
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Erste Bilder vom Weltraumteleskop „Roman“",
+     "text": "Am Montag hat die US-Weltraumbehörde NASA die ersten Bilder ihres neuen Weltraumteleskops „Nancy Grace Roman“ veröffentlicht. Das Teleskop ist Ende August von Cape Canaveral in Florida gestartet und hat mehr als vier Milliarden Dollar gekostet.\n\nZu sehen sind unter anderem der Carinanebel, eine riesige Gaswolke, in der neue Sterne entstehen, die sogenannte Geistergalaxie Fornax A und ein Ausschnitt der Milchstraße. Das Besondere an Roman: Das Teleskop kann sehr große Bereiche des Himmels auf einmal fotografieren. Forscherinnen und Forscher hoffen, damit Tausende neue Planeten zu entdecken und mehr über die rätselhafte Dunkle Energie zu erfahren. Benannt ist das Teleskop nach der Astronomin Nancy Grace Roman, die als „Mutter des Hubble-Teleskops“ gilt.",
+     "vokabeln": [
+      {
+       "de": "veröffentlichen",
+       "im_text": "veröffentlicht",
+       "erkl": "für alle zugänglich machen"
+      },
+      {
+       "de": "entstehen",
+       "im_text": "entstehen",
+       "erkl": "neu werden, anfangen zu existieren"
+      },
+      {
+       "de": "sogenannt",
+       "im_text": "sogenannte",
+       "erkl": "so nennt man es"
+      },
+      {
+       "de": "der Ausschnitt",
+       "im_text": "Ausschnitt",
+       "erkl": "ein Teil von einem größeren Bild"
+      },
+      {
+       "de": "der Bereich",
+       "im_text": "Bereiche",
+       "erkl": "ein Teil, eine Fläche"
+      },
+      {
+       "de": "entdecken",
+       "im_text": "entdecken",
+       "erkl": "etwas zum ersten Mal finden"
+      },
+      {
+       "de": "rätselhaft",
+       "im_text": "rätselhafte",
+       "erkl": "so, dass man es noch nicht versteht"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was ist der Carinanebel?",
+       "optionen": [
+        "eine Galaxie",
+        "eine riesige Gaswolke",
+        "ein Planet"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Teleskop ist in Europa gestartet.",
+       "richtig": false,
+       "erkl": "Es ist von Cape Canaveral in Florida gestartet."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Roman kann große Bereiche des Himmels auf einmal fotografieren.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was hoffen die Forscher mit dem Teleskop zu erreichen?",
+       "loesung": "Tausende neue Planeten zu entdecken und mehr über die Dunkle Energie zu erfahren."
+      }
+     ],
+     "diskussion": [
+      "Ist es sinnvoll, so viel Geld für Weltraumforschung auszugeben?",
+      "Glaubst du, dass es irgendwo anders im Universum Leben gibt?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortbildung mit -ung",
+       "anweisung": "Welches Verb gehört zum Nomen?",
+       "paare": [
+        [
+         "die Veröffentlichung",
+         "veröffentlichen"
+        ],
+        [
+         "die Entdeckung",
+         "entdecken"
+        ],
+        [
+         "die Entstehung",
+         "entstehen"
+        ],
+        [
+         "die Forschung",
+         "forschen"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle haben oder sein.",
+       "items": [
+        {
+         "text": "Das Teleskop … Ende August gestartet.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die NASA … die Bilder veröffentlicht.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "In der Gaswolke … neue Sterne entstanden.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Das Projekt … über vier Milliarden Dollar gekostet.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Perfekt mit sein: Bewegung und Veränderung (fahren, kommen, wachsen, entstehen, werden) sowie Passiv (ist … worden). Sonst haben."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Trennbare Verben",
+       "anweisung": "Ergänze den fehlenden Teil.",
+       "items": [
+        {
+         "text": "Viele Menschen sehen sich die Bilder ___. (ansehen)",
+         "loesung": [
+          "an"
+         ]
+        },
+        {
+         "text": "Das Teleskop ___ große Bereiche des Himmels auf. (aufnehmen)",
+         "loesung": [
+          "nimmt"
+         ]
+        },
+        {
+         "text": "Die Forscher stellen ihre Ergebnisse bald ___. (vorstellen)",
+         "loesung": [
+          "vor"
+         ]
+        }
+       ],
+       "regel": "Trennbare Verben: Das Präfix (an-, auf-, vor-) steht im Hauptsatz am Ende."
+      }
+     ]
+    },
+    {
+     "kategorie": "Geschichte",
+     "titel": "Rom öffnet eine Gladiatorenschule",
+     "text": "In Rom können Besucherinnen und Besucher jetzt eine antike Gladiatorenschule besichtigen. Der sogenannte Ludus Magnus liegt direkt neben dem Kolosseum und ist ab sofort täglich geöffnet. Laut der Stadt Rom hat die Restaurierung rund 3,5 Millionen Euro gekostet.\n\nGladiatoren waren Kämpfer, die im alten Rom zur Unterhaltung des Publikums auftraten. Der Ludus Magnus war die älteste und größte von vier Gladiatorenschulen in der Stadt. Hier trainierten die Kämpfer, bevor sie ins Kolosseum gingen. Zur Anlage gehörte eine eigene kleine Arena mit Platz für etwa 3.000 Zuschauer. Die Reste der Schule wurden erst 1937 wiederentdeckt. Wer das Kolosseum besucht, kann die Schule nun also gleich mit besichtigen.",
+     "vokabeln": [
+      {
+       "de": "antik",
+       "im_text": "antike",
+       "erkl": "aus der Zeit der alten Griechen und Römer"
+      },
+      {
+       "de": "besichtigen",
+       "im_text": "besichtigen",
+       "erkl": "sich etwas als Besucher genau ansehen"
+      },
+      {
+       "de": "die Restaurierung",
+       "im_text": "Restaurierung",
+       "erkl": "Arbeit, um etwas Altes zu reparieren und zu erhalten"
+      },
+      {
+       "de": "die Unterhaltung",
+       "im_text": "Unterhaltung",
+       "erkl": "etwas, das Spaß macht und die Zeit vertreibt"
+      },
+      {
+       "de": "auftreten",
+       "im_text": "auftraten",
+       "erkl": "vor Publikum erscheinen"
+      },
+      {
+       "de": "die Anlage",
+       "im_text": "Anlage",
+       "erkl": "mehrere Gebäude und Plätze, die zusammengehören"
+      },
+      {
+       "de": "wiederentdecken",
+       "im_text": "wiederentdeckt",
+       "erkl": "etwas Vergessenes wieder finden"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo liegt der Ludus Magnus?",
+       "optionen": [
+        "neben dem Kolosseum",
+        "am Meer",
+        "in Pompeji"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Restaurierung hat etwa 3,5 Millionen Euro gekostet.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Reste der Schule kennt man schon seit dem Mittelalter.",
+       "richtig": false,
+       "erkl": "Man hat sie erst 1937 wiederentdeckt."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie viele Zuschauer passten in die kleine Arena?",
+       "loesung": "Etwa 3.000."
+      }
+     ],
+     "diskussion": [
+      "Welche historischen Orte hast du schon besucht?",
+      "Warum interessieren sich heute so viele Menschen für die Antike?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle haben oder sein.",
+       "items": [
+        {
+         "text": "Die Restaurierung … rund 3,5 Millionen Euro gekostet.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Viele Touristen … nach Rom gereist.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Reste … 1937 entdeckt worden.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Stadt … die Anlage geöffnet.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Perfekt mit sein: Bewegung und Veränderung (fahren, kommen, wachsen, entstehen, werden) sowie Passiv (ist … worden). Sonst haben."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung -ung/-heit/-keit",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "restaurieren → die ___",
+         "loesung": [
+          "Restaurierung"
+         ]
+        },
+        {
+         "text": "öffnen → die ___",
+         "loesung": [
+          "Öffnung"
+         ]
+        },
+        {
+         "text": "unterhalten → die ___",
+         "loesung": [
+          "Unterhaltung"
+         ]
+        },
+        {
+         "text": "frei → die ___",
+         "loesung": [
+          "Freiheit"
+         ]
+        }
+       ],
+       "regel": "Verb + -ung, Adjektiv + -heit/-keit → feminine Nomen (die)."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden: Wortstellung",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle.",
+       "items": [
+        {
+         "woerter": [
+          "Ich",
+          "glaube,",
+          "dass",
+          "die",
+          "Gladiatoren",
+          "hatten",
+          "ein",
+          "hartes",
+          "Leben."
+         ],
+         "fehler": 5,
+         "korrektur": "Ich glaube, dass die Gladiatoren ein hartes Leben hatten.",
+         "erkl": "dass-Satz: Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Man",
+          "weiß",
+          "nicht",
+          "genau,",
+          "wie",
+          "viele",
+          "Kämpfer",
+          "lebten",
+          "dort."
+         ],
+         "fehler": 7,
+         "korrektur": "Man weiß nicht genau, wie viele Kämpfer dort lebten.",
+         "erkl": "Indirekte Frage: Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Wenn",
+          "ich",
+          "nach",
+          "Rom",
+          "fahre,",
+          "ich",
+          "besuche",
+          "das",
+          "Kolosseum."
+         ],
+         "fehler": 5,
+         "korrektur": "Wenn ich nach Rom fahre, besuche ich das Kolosseum.",
+         "erkl": "Nach dem wenn-Satz kommt zuerst das Verb."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Natur",
+     "titel": "280.000 Bäume für einen seltenen Vogel",
+     "text": "Vor mehr als 40 Jahren pflanzten Freiwillige auf der Insel Tiritiri Matangi bei Auckland rund 280.000 Bäume. Heute zeigt sich, wie sehr sich die Arbeit gelohnt hat: Der seltene Hihi, ein kleiner Vogel, der nur in Neuseeland lebt, kommt dort wieder sehr gut zurecht.\n\nIn der Brutsaison 2024/25 flogen auf der Insel 277 junge Hihis aus – ein Rekord. Insgesamt gibt es heute etwa 2.000 Tiere. Das berichtet ein Forschungsteam der Universität Sheffield und der Zoologischen Gesellschaft London im Fachjournal „Journal of Applied Ecology“. Die Fachleute wollen nun herausfinden, wo man weitere Hihi-Gruppen ansiedeln könnte. Das Beispiel zeigt: Naturschutz braucht Geduld.",
+     "vokabeln": [
+      {
+       "de": "die Freiwilligen",
+       "im_text": "Freiwillige",
+       "erkl": "Menschen, die ohne Bezahlung helfen"
+      },
+      {
+       "de": "sich lohnen",
+       "im_text": "gelohnt",
+       "erkl": "einen guten Effekt haben; den Aufwand wert sein"
+      },
+      {
+       "de": "selten",
+       "im_text": "seltene",
+       "erkl": "es gibt nur wenige davon"
+      },
+      {
+       "de": "zurechtkommen",
+       "im_text": "zurecht",
+       "erkl": "mit einer Situation gut leben können"
+      },
+      {
+       "de": "die Brutsaison",
+       "im_text": "Brutsaison",
+       "erkl": "die Zeit, in der Vögel Eier legen und Junge bekommen"
+      },
+      {
+       "de": "ansiedeln",
+       "im_text": "ansiedeln",
+       "erkl": "Tiere an einen neuen Ort bringen, damit sie dort leben"
+      },
+      {
+       "de": "die Geduld",
+       "im_text": "Geduld",
+       "erkl": "warten können, ohne nervös zu werden"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele junge Hihis flogen 2024/25 aus?",
+       "optionen": [
+        "27",
+        "277",
+        "2.000"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Hihi lebt auf der ganzen Welt.",
+       "richtig": false,
+       "erkl": "Er lebt nur in Neuseeland."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Bäume wurden vor mehr als 40 Jahren gepflanzt.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was wollen die Fachleute jetzt herausfinden?",
+       "loesung": "Wo man weitere Hihi-Gruppen ansiedeln könnte."
+      }
+     ],
+     "diskussion": [
+      "Würdest du bei einer Pflanzaktion mitmachen? Warum (nicht)?",
+      "Welche Tiere sind in deinem Land selten geworden?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Ähnliche Bedeutung",
+       "anweisung": "Was bedeutet ungefähr dasselbe?",
+       "paare": [
+        [
+         "selten",
+         "nicht häufig"
+        ],
+        [
+         "sich lohnen",
+         "den Aufwand wert sein"
+        ],
+        [
+         "die Geduld",
+         "ruhig warten können"
+        ],
+        [
+         "ansiedeln",
+         "an einem neuen Ort leben lassen"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Trennbare Verben",
+       "anweisung": "Ergänze den fehlenden Teil.",
+       "items": [
+        {
+         "text": "Die jungen Vögel fliegen im Frühling ___. (ausfliegen)",
+         "loesung": [
+          "aus"
+         ]
+        },
+        {
+         "text": "Die Forscher ___ neue Gruppen auf anderen Inseln an. (ansiedeln)",
+         "loesung": [
+          "siedeln"
+         ]
+        },
+        {
+         "text": "Der Hihi kommt dort gut ___. (zurechtkommen)",
+         "loesung": [
+          "zurecht"
+         ]
+        }
+       ],
+       "regel": "Trennbare Verben: Im Hauptsatz steht das Präfix am Ende."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden: Perfekt",
+       "anweisung": "In jedem Satz ist ein Wort falsch.",
+       "items": [
+        {
+         "woerter": [
+          "Die",
+          "Freiwilligen",
+          "sind",
+          "280.000",
+          "Bäume",
+          "gepflanzt."
+         ],
+         "fehler": 2,
+         "korrektur": "Die Freiwilligen haben 280.000 Bäume gepflanzt.",
+         "erkl": "pflanzen (mit Akkusativ) → haben."
+        },
+        {
+         "woerter": [
+          "277",
+          "junge",
+          "Vögel",
+          "haben",
+          "ausgeflogen."
+         ],
+         "fehler": 3,
+         "korrektur": "277 junge Vögel sind ausgeflogen.",
+         "erkl": "ausfliegen = Bewegung → sein."
+        },
+        {
+         "woerter": [
+          "Der",
+          "Hihi",
+          "ist",
+          "fast",
+          "verschwinden."
+         ],
+         "fehler": 4,
+         "korrektur": "Der Hihi ist fast verschwunden.",
+         "erkl": "Partizip II von verschwinden: verschwunden."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Präpositionen und Fälle",
+       "anweisung": "Ergänze den Artikel.",
+       "items": [
+        {
+         "text": "Die Vögel leben in ___ Wald. (der)",
+         "loesung": [
+          "dem"
+         ]
+        },
+        {
+         "text": "Die Forscher kommen aus ___ Universität Sheffield. (die)",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "Die Studie erschien in ___ Fachjournal. (ein)",
+         "loesung": [
+          "einem"
+         ]
+        }
+       ],
+       "regel": "in (wo?), aus → Dativ."
+      }
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Ein Pilz aus Tschernobyl als Strahlenschutz?",
+     "text": "In der Ruine des Reaktors von Tschernobyl, wo es 1986 zur Atomkatastrophe kam, wächst ein erstaunlicher Pilz. Der schwarze Schimmelpilz Cladosporium sphaerospermum gedeiht dort nicht nur trotz der Strahlung – mit Strahlung wächst er sogar besser. Untersucht hat das die ukrainische Pilzforscherin Nelli Schdanowa in den Jahren 1997 und 1998.\n\nDer Pilz enthält viel Melanin, einen dunklen Farbstoff, den es auch in der menschlichen Haut gibt. Fachleute vermuten, dass er damit Strahlung aufnehmen kann. Deshalb wird jetzt diskutiert, ob solche Pilze eines Tages Astronautinnen und Astronauten im Weltall vor Strahlung schützen könnten. Denn im All gibt es viel Strahlung, und ein guter Schutz für lange Reisen, zum Beispiel zum Mars, ist bis heute ein großes Problem.",
+     "vokabeln": [
+      {
+       "de": "die Ruine",
+       "im_text": "Ruine",
+       "erkl": "die Reste eines zerstörten Gebäudes"
+      },
+      {
+       "de": "erstaunlich",
+       "im_text": "erstaunlicher",
+       "erkl": "überraschend; man staunt"
+      },
+      {
+       "de": "gedeihen",
+       "im_text": "gedeiht",
+       "erkl": "gut wachsen"
+      },
+      {
+       "de": "der Farbstoff",
+       "im_text": "Farbstoff",
+       "erkl": "ein Stoff, der Farbe gibt"
+      },
+      {
+       "de": "vermuten",
+       "im_text": "vermuten",
+       "erkl": "glauben, dass etwas so ist, ohne es sicher zu wissen"
+      },
+      {
+       "de": "aufnehmen",
+       "im_text": "aufnehmen",
+       "erkl": "hier: in sich hineinnehmen"
+      },
+      {
+       "de": "schützen vor",
+       "im_text": "schützen",
+       "erkl": "aufpassen, dass etwas Schlechtes nicht passiert"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was passiert mit dem Pilz bei Strahlung?",
+       "optionen": [
+        "Er stirbt.",
+        "Er wächst besser.",
+        "Er wird weiß."
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Melanin gibt es auch in der menschlichen Haut.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Pilz schützt Astronauten schon heute.",
+       "richtig": false,
+       "erkl": "Man diskutiert erst, ob er das eines Tages könnte."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wer hat den Pilz untersucht?",
+       "loesung": "Die ukrainische Pilzforscherin Nelli Schdanowa."
+      }
+     ],
+     "diskussion": [
+      "Würdest du gern als Astronaut ins All fliegen? Was würde dir Sorgen machen?",
+      "Welche Ideen aus der Natur nutzen Menschen schon in der Technik?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Ähnliche Bedeutung",
+       "anweisung": "Was bedeutet ungefähr dasselbe?",
+       "paare": [
+        [
+         "erstaunlich",
+         "überraschend"
+        ],
+        [
+         "gedeihen",
+         "gut wachsen"
+        ],
+        [
+         "vermuten",
+         "annehmen"
+        ],
+        [
+         "eines Tages",
+         "irgendwann"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Nebensatz: Verb am Ende",
+       "anweisung": "Wähle die richtige Wortstellung.",
+       "items": [
+        {
+         "text": "Man vermutet, dass der Pilz Strahlung …",
+         "optionen": [
+          "aufnehmen kann.",
+          "kann aufnehmen."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Forscherin war überrascht, weil der Pilz …",
+         "optionen": [
+          "wuchs besser.",
+          "besser wuchs."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Es ist noch unklar, ob der Pilz Astronauten …",
+         "optionen": [
+          "schützen kann.",
+          "kann schützen."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Im Nebensatz (dass, weil, ob) steht das konjugierte Verb am Ende."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung",
+       "anweisung": "Schreib das richtige Wort.",
+       "items": [
+        {
+         "text": "Der Reparateur hat meinen Computer einen Tag ___. (garder)",
+         "loesung": [
+          "behalten"
+         ]
+        },
+        {
+         "text": "Strahlung kann ___ und Organe schädigen. (les os)",
+         "loesung": [
+          "Knochen"
+         ]
+        },
+        {
+         "text": "Die ___ filtert das Blut. (le rein)",
+         "loesung": [
+          "Niere"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (07.12.): behalten – behalten; der Knochen – die Knochen; die Niere."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-07",
    "nachrichten": [
     {
@@ -4863,1006 +5758,6 @@ window.NACHRICHTEN = {
      "diskussion": [
       "Ist es eine gute Idee, Tiere nach berühmten Menschen zu benennen?",
       "Warum sollte man die Natur in der Antarktis schützen, obwohl dort kaum Menschen leben?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-30",
-   "nachrichten": [
-    {
-     "kategorie": "Politik",
-     "titel": "Spanien: Klarer Sieg für das rechte Lager",
-     "text": "Spanien hat am Sonntag ein neues Parlament gewählt – und das Ergebnis ist ein klarer Wechsel. Die konservative Volkspartei PP ist mit rund 32 Prozent die stärkste Partei geworden. Zusammen mit der rechtspopulistischen Partei Vox hat sie nach der Auszählung mehr als 180 der 350 Sitze. Für eine absolute Mehrheit braucht man 176.\n\nDie Sozialisten von Ministerpräsident Pedro Sánchez haben nur knapp 29 Prozent bekommen. Sánchez hat seine Niederlage noch am Abend anerkannt. Neuer Regierungschef wird wahrscheinlich PP-Chef Alberto Núñez Feijóo. Noch ist aber offen, ob Vox direkt in der Regierung sitzt oder eine PP-Regierung nur im Parlament unterstützt. Die Wahl war vorgezogen, eigentlich hätte sie erst 2027 stattfinden sollen.",
-     "vokabeln": [
-      {
-       "de": "der Wechsel",
-       "im_text": "Wechsel",
-       "erkl": "eine große Veränderung: etwas Neues kommt statt dem Alten"
-      },
-      {
-       "de": "die Auszählung",
-       "im_text": "Auszählung",
-       "erkl": "das Zählen aller Stimmen nach einer Wahl"
-      },
-      {
-       "de": "die absolute Mehrheit",
-       "im_text": "absolute Mehrheit",
-       "erkl": "mehr als die Hälfte aller Sitze"
-      },
-      {
-       "de": "die Niederlage",
-       "im_text": "Niederlage",
-       "erkl": "das Verlieren, kein Erfolg"
-      },
-      {
-       "de": "anerkennen",
-       "im_text": "anerkannt",
-       "erkl": "offiziell sagen: Ja, das ist so, ich akzeptiere es"
-      },
-      {
-       "de": "offen",
-       "im_text": "offen",
-       "erkl": "hier: noch nicht entschieden"
-      },
-      {
-       "de": "vorgezogen",
-       "im_text": "vorgezogen",
-       "erkl": "früher als geplant"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Sitze braucht man für eine absolute Mehrheit?",
-       "optionen": [
-        "150",
-        "176",
-        "350"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Sozialisten sind die stärkste Partei geworden.",
-       "richtig": false,
-       "erkl": "Die PP ist die stärkste Partei geworden."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Sánchez hat seine Niederlage anerkannt.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie viel Prozent hat die PP bekommen?",
-         "rund 32 Prozent"
-        ],
-        [
-         "Wer wird wahrscheinlich Regierungschef?",
-         "Alberto Núñez Feijóo"
-        ],
-        [
-         "Wann hätte die Wahl eigentlich stattfinden sollen?",
-         "2027"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Was ist nach der Wahl noch offen?",
-       "loesung": "Ob Vox direkt in der Regierung sitzt oder eine PP-Regierung nur im Parlament unterstützt."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Setze „hat“, „haben“, „ist“ oder „sind“ ein.",
-       "items": [
-        {
-         "text": "Spanien ___ am Sonntag ein neues Parlament gewählt.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Die PP ___ die stärkste Partei geworden.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Sánchez ___ seine Niederlage anerkannt.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Viele Menschen ___ am Sonntag ins Wahllokal gegangen.",
-         "loesung": [
-          "sind"
-         ]
-        }
-       ],
-       "regel": "Perfekt mit sein: Bewegung (gehen, fahren, fliegen) und Veränderung (werden, steigen). Auch bleiben → ist geblieben. Die meisten anderen Verben: haben."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wörter aus der Politik",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "die Wahl",
-         "Die Bürger entscheiden, wer regiert."
-        ],
-        [
-         "der Ministerpräsident",
-         "der Chef der Regierung in Spanien"
-        ],
-        [
-         "die Opposition",
-         "die Parteien, die nicht regieren"
-        ],
-        [
-         "das Parlament",
-         "Hier sitzen die gewählten Politiker."
-        ]
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden: Präpositionen",
-       "anweisung": "In jedem Satz ist ein Wort falsch.",
-       "items": [
-        {
-         "woerter": [
-          "Nach",
-          "die",
-          "Wahl",
-          "haben",
-          "alle",
-          "auf",
-          "das",
-          "Ergebnis",
-          "gewartet."
-         ],
-         "fehler": 1,
-         "korrektur": "Nach der Wahl haben alle auf das Ergebnis gewartet.",
-         "erkl": "nach + Dativ: nach der Wahl."
-        },
-        {
-         "woerter": [
-          "Sánchez",
-          "hat",
-          "gegen",
-          "dem",
-          "Kandidaten",
-          "der",
-          "PP",
-          "verloren."
-         ],
-         "fehler": 3,
-         "korrektur": "Sánchez hat gegen den Kandidaten der PP verloren.",
-         "erkl": "gegen + Akkusativ: gegen den Kandidaten."
-        },
-        {
-         "woerter": [
-          "Ich",
-          "muss",
-          "mich",
-          "bei",
-          "die",
-          "Polizei",
-          "ausweisen."
-         ],
-         "fehler": 4,
-         "korrektur": "Ich muss mich bei der Polizei ausweisen.",
-         "erkl": "bei + Dativ. Wiederholung (29.11.): sich ausweisen bei + Dativ."
-        }
-       ]
-      }
-     ],
-     "diskussion": [
-      "Warum wählen Menschen nach einigen Jahren oft eine andere Partei?",
-      "Gibt es in Frankreich auch einen Trend nach rechts? Was denkst du darüber?"
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Davis Cup: Italien holt den vierten Titel in Folge",
-     "text": "Italien hat den Davis Cup zum vierten Mal in Folge gewonnen. Im Finale in Bologna hat das Team am Sonntag Spanien mit 2:1 besiegt. Vier Titel in Folge hat seit über 50 Jahren kein Land mehr geschafft.\n\nSpannend war es trotzdem: Nach dem ersten Einzel hat Italien geführt, dann hat der Spanier Carlos Alcaraz gegen Flavio Cobolli mit 6:2 und 7:6 gewonnen. Die Entscheidung ist deshalb im Doppel gefallen. Dort haben Lorenzo Musetti und Andrea Vavassori gegen Alcaraz und Marcel Granollers mit 6:2 und 7:5 gewonnen. Italien hat auch dieses Mal ohne seinen Star Jannik Sinner gespielt, der eine Verletzung am Knie hat. Für Alcaraz bleibt der Sieg im Davis Cup damit weiter ein Traum.",
-     "vokabeln": [
-      {
-       "de": "in Folge",
-       "im_text": "in Folge",
-       "erkl": "eins nach dem anderen, ohne Unterbrechung"
-      },
-      {
-       "de": "schaffen",
-       "im_text": "geschafft",
-       "erkl": "etwas Schwieriges erfolgreich machen"
-      },
-      {
-       "de": "spannend",
-       "im_text": "Spannend",
-       "erkl": "so, dass man unbedingt wissen will, wie es weitergeht"
-      },
-      {
-       "de": "führen",
-       "im_text": "geführt",
-       "erkl": "im Spiel vorne liegen"
-      },
-      {
-       "de": "das Doppel",
-       "im_text": "Doppel",
-       "erkl": "ein Tennisspiel mit zwei Spielern in jedem Team"
-      },
-      {
-       "de": "die Verletzung",
-       "im_text": "Verletzung",
-       "erkl": "ein Teil des Körpers ist kaputt oder tut weh, z. B. nach einem Unfall"
-      },
-      {
-       "de": "der Traum",
-       "im_text": "Traum",
-       "erkl": "etwas, das man sich sehr wünscht"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo hat das Finale stattgefunden?",
-       "optionen": [
-        "in Madrid",
-        "in Bologna",
-        "in Rom"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Alcaraz hat sein Einzel verloren.",
-       "richtig": false,
-       "erkl": "Er hat gegen Cobolli mit 6:2 und 7:6 gewonnen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Sinner hat im Finale nicht gespielt.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie oft in Folge hat Italien gewonnen?",
-         "viermal"
-        ],
-        [
-         "Wer hat das Doppel für Italien gespielt?",
-         "Musetti und Vavassori"
-        ],
-        [
-         "Warum hat Sinner gefehlt?",
-         "wegen einer Verletzung am Knie"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist der Sieg historisch?",
-       "loesung": "Seit über 50 Jahren hat kein Land vier Titel in Folge gewonnen."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "Wähle die richtige Satzergänzung.",
-       "items": [
-        {
-         "text": "Die Fans jubeln, weil …",
-         "optionen": [
-          "Italien hat wieder gewonnen.",
-          "Italien wieder gewonnen hat."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Alcaraz ist traurig, dass …",
-         "optionen": [
-          "er den Davis Cup nicht gewonnen hat.",
-          "er hat den Davis Cup nicht gewonnen."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Sinner hat nicht gespielt, weil …",
-         "optionen": [
-          "sein Knie verletzt ist.",
-          "ist sein Knie verletzt."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Fans fragen sich, ob …",
-         "optionen": [
-          "Sinner nächstes Jahr wieder spielt.",
-          "spielt Sinner nächstes Jahr wieder."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Im Nebensatz (weil, dass, ob, wenn …) steht das konjugierte Verb am Ende."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "führen",
-         "zurückliegen"
-        ],
-        [
-         "spannend",
-         "langweilig"
-        ],
-        [
-         "verletzt",
-         "gesund"
-        ],
-        [
-         "der Sieg",
-         "die Niederlage"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben",
-       "anweisung": "Setze die richtige Form ein (Präsens).",
-       "items": [
-        {
-         "text": "Am Sonntag ___ das Finale in Bologna statt. (stattfinden)",
-         "loesung": [
-          "findet"
-         ]
-        },
-        {
-         "text": "Sinner ___ wegen seines Knies aus. (ausfallen)",
-         "loesung": [
-          "fällt"
-         ]
-        },
-        {
-         "text": "Die Fans in der Halle ___ laut mit. (mitsingen)",
-         "loesung": [
-          "singen"
-         ]
-        },
-        {
-         "text": "Alcaraz ___ nie auf. (aufgeben)",
-         "loesung": [
-          "gibt"
-         ]
-        }
-       ],
-       "regel": "Trennbare Verben: Im Präsens steht der Verbteil (statt, aus, mit, auf) am Satzende: stattfinden → Das Finale findet … statt."
-      }
-     ],
-     "diskussion": [
-      "Ist ein Teamwettbewerb im Tennis spannender als ein normales Turnier?",
-      "Welche Mannschaft hat in deinem Lieblingssport sehr lange immer wieder gewonnen?"
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Bundesliga: Leverkusen stoppt Dortmund",
-     "text": "In der Fußball-Bundesliga hat Borussia Dortmund am Sonntag zum ersten Mal in dieser Saison verloren. Im Spitzenspiel gegen Bayer Leverkusen hat der BVB vor eigenem Publikum zuerst noch geführt: Felix Nmecha hat schon in der achten Minute das 1:0 geschossen.\n\nLeverkusen hat aber nicht aufgegeben und war danach die bessere Mannschaft. In der 69. Minute hat Patrik Schick ausgeglichen – es war sein hundertstes Tor in der Bundesliga. Zehn Minuten vor dem Ende hat Ezequiel Fernández den 2:1-Sieg für die Gäste geschossen. Dortmund bleibt trotzdem Tabellenführer, aber nur noch mit einem Punkt Vorsprung. Der FC Bayern und Freiburg sind dicht dahinter. Die Bayern haben schon am Samstag beim Hamburger SV nur 0:0 gespielt.",
-     "vokabeln": [
-      {
-       "de": "das Spitzenspiel",
-       "im_text": "Spitzenspiel",
-       "erkl": "ein Spiel zwischen zwei sehr guten Mannschaften oben in der Tabelle"
-      },
-      {
-       "de": "das Publikum",
-       "im_text": "Publikum",
-       "erkl": "alle Zuschauer"
-      },
-      {
-       "de": "aufgeben",
-       "im_text": "aufgegeben",
-       "erkl": "nicht mehr kämpfen, aufhören"
-      },
-      {
-       "de": "der Tabellenführer",
-       "im_text": "Tabellenführer",
-       "erkl": "die Mannschaft auf Platz 1"
-      },
-      {
-       "de": "der Vorsprung",
-       "im_text": "Vorsprung",
-       "erkl": "wie viele Punkte man mehr hat als die anderen"
-      },
-      {
-       "de": "dicht",
-       "im_text": "dicht",
-       "erkl": "hier: sehr nah"
-      },
-      {
-       "de": "die Gäste",
-       "im_text": "Gäste",
-       "erkl": "die Mannschaft, die nicht im eigenen Stadion spielt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer hat das erste Tor geschossen?",
-       "optionen": [
-        "Patrik Schick",
-        "Felix Nmecha",
-        "Ezequiel Fernández"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Dortmund hat in dieser Saison schon oft verloren.",
-       "richtig": false,
-       "erkl": "Es war die erste Niederlage der Saison."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Schick hat sein hundertstes Bundesliga-Tor geschossen.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "In welcher Minute hat Schick getroffen?",
-         "in der 69. Minute"
-        ],
-        [
-         "Gegen wen haben die Bayern gespielt?",
-         "gegen den Hamburger SV"
-        ],
-        [
-         "Wie viele Punkte Vorsprung hat Dortmund noch?",
-         "einen Punkt"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Wer ist jetzt dicht hinter Dortmund?",
-       "loesung": "Der FC Bayern und Freiburg."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen und Fälle",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Nach ___ Spiel waren die Leverkusener sehr glücklich.",
-         "optionen": [
-          "das",
-          "dem",
-          "den"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Zehn Minuten vor ___ Ende fiel das Siegtor.",
-         "optionen": [
-          "dem",
-          "das",
-          "der"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Bayern haben bei ___ Hamburger SV gespielt.",
-         "optionen": [
-          "den",
-          "der",
-          "dem"
-         ],
-         "richtig": 2
-        },
-        {
-         "text": "Leverkusen hat für ___ Sieg hart gekämpft.",
-         "optionen": [
-          "den",
-          "dem",
-          "der"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "nach, vor (Zeit), bei + Dativ. für, gegen + Akkusativ."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Setze das Partizip ein.",
-       "items": [
-        {
-         "text": "Die Fans haben Schick sofort ___. (erkennen)",
-         "loesung": [
-          "erkannt"
-         ]
-        },
-        {
-         "text": "Dortmund hat zum ersten Mal keinen Punkt ___. (bekommen)",
-         "loesung": [
-          "bekommen"
-         ]
-        },
-        {
-         "text": "Hoffentlich hat es vor dem Spiel nicht ___. (schneien)",
-         "loesung": [
-          "geschneit"
-         ]
-        },
-        {
-         "text": "Der Trainer hat den Spielern ein Video ___. (zeigen)",
-         "loesung": [
-          "gezeigt"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (29.11.): erkennen → erkannt, bekommen → bekommen, schneien → geschneit, zeigen → gezeigt."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Fußballwörter",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Schiedsrichter",
-         "leitet das Spiel und pfeift"
-        ],
-        [
-         "der Tabellenführer",
-         "steht auf Platz 1"
-        ],
-        [
-         "die Gäste",
-         "spielen nicht im eigenen Stadion"
-        ],
-        [
-         "der Ausgleich",
-         "Es steht wieder unentschieden."
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Ist es gut für die Bundesliga, wenn es an der Spitze so eng ist?",
-      "Was ist für einen Schiedsrichter in einem Spitzenspiel besonders schwierig?"
-     ]
-    },
-    {
-     "kategorie": "Medizin",
-     "titel": "Vor dem Welt-Aids-Tag: Neue Zahlen zu HIV",
-     "text": "Am 1. Dezember ist Welt-Aids-Tag. Kurz davor hat das Robert Koch-Institut, das wichtigste Institut für Infektionskrankheiten in Deutschland, neue Zahlen veröffentlicht. Demnach haben sich im Jahr 2025 rund 2.400 Menschen in Deutschland neu mit HIV angesteckt. Das sind etwa 100 mehr als im Jahr davor.\n\nInsgesamt haben Ende 2025 ungefähr 100.600 Menschen in Deutschland mit HIV gelebt. Etwa 8.700 von ihnen wissen aber noch nichts von ihrer Infektion. Das ist ein Problem, denn nur wer seine Diagnose kennt, kann auch behandelt werden. Mit den heutigen Medikamenten können Betroffene meistens lange und gut leben. Das Institut wünscht sich außerdem, dass mehr Frauen Zugang zur sogenannten PrEP bekommen. Das ist ein Medikament, das vor einer Ansteckung schützt.",
-     "vokabeln": [
-      {
-       "de": "sich anstecken",
-       "im_text": "angesteckt",
-       "erkl": "eine Krankheit von einer anderen Person bekommen"
-      },
-      {
-       "de": "veröffentlichen",
-       "im_text": "veröffentlicht",
-       "erkl": "für alle öffentlich machen"
-      },
-      {
-       "de": "die Infektion",
-       "im_text": "Infektion",
-       "erkl": "Krankheitserreger, z. B. Viren, sind im Körper"
-      },
-      {
-       "de": "die Diagnose",
-       "im_text": "Diagnose",
-       "erkl": "der Arzt stellt fest, welche Krankheit man hat"
-      },
-      {
-       "de": "behandeln",
-       "im_text": "behandelt",
-       "erkl": "ein Arzt hilft gegen eine Krankheit, z. B. mit Medikamenten"
-      },
-      {
-       "de": "die Betroffenen",
-       "im_text": "Betroffene",
-       "erkl": "die Menschen, die die Krankheit haben"
-      },
-      {
-       "de": "der Zugang",
-       "im_text": "Zugang",
-       "erkl": "die Möglichkeit, etwas zu bekommen oder zu benutzen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann ist Welt-Aids-Tag?",
-       "optionen": [
-        "am 1. November",
-        "am 1. Dezember",
-        "am 1. Januar"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im Jahr 2025 gab es weniger neue Ansteckungen als 2024.",
-       "richtig": false,
-       "erkl": "Es gab etwa 100 mehr."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Viele Menschen mit HIV können heute lange und gut leben.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie viele Menschen haben sich 2025 neu angesteckt?",
-         "rund 2.400"
-        ],
-        [
-         "Wie viele wissen nichts von ihrer Infektion?",
-         "etwa 8.700"
-        ],
-        [
-         "Wovor schützt die PrEP?",
-         "vor einer Ansteckung"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist es ein Problem, wenn Menschen nichts von ihrer Infektion wissen?",
-       "loesung": "Weil man nur behandelt werden kann, wenn man seine Diagnose kennt."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: -ung, -heit",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "anstecken → die ___",
-         "loesung": [
-          "Ansteckung"
-         ]
-        },
-        {
-         "text": "behandeln → die ___",
-         "loesung": [
-          "Behandlung"
-         ]
-        },
-        {
-         "text": "untersuchen → die ___",
-         "loesung": [
-          "Untersuchung"
-         ]
-        },
-        {
-         "text": "krank → die ___",
-         "loesung": [
-          "Krankheit"
-         ]
-        },
-        {
-         "text": "gesund → die ___",
-         "loesung": [
-          "Gesundheit"
-         ]
-        }
-       ],
-       "regel": "Verb + -ung, Adjektiv + -heit/-keit = Nomen. Alle sind feminin (die)."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden: Präpositionen",
-       "anweisung": "In jedem Satz ist ein Wort falsch.",
-       "items": [
-        {
-         "woerter": [
-          "Die",
-          "PrEP",
-          "schützt",
-          "vor",
-          "eine",
-          "Ansteckung."
-         ],
-         "fehler": 4,
-         "korrektur": "Die PrEP schützt vor einer Ansteckung.",
-         "erkl": "schützen vor + Dativ: vor einer Ansteckung."
-        },
-        {
-         "woerter": [
-          "Man",
-          "sollte",
-          "mit",
-          "seinen",
-          "Arzt",
-          "sprechen."
-         ],
-         "fehler": 3,
-         "korrektur": "Man sollte mit seinem Arzt sprechen.",
-         "erkl": "mit + Dativ: mit seinem Arzt."
-        },
-        {
-         "woerter": [
-          "Die",
-          "Zahlen",
-          "kommen",
-          "von",
-          "das",
-          "Robert",
-          "Koch-Institut."
-         ],
-         "fehler": 4,
-         "korrektur": "Die Zahlen kommen vom Robert Koch-Institut.",
-         "erkl": "von + Dativ: von dem = vom."
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle das richtige Hilfsverb.",
-       "items": [
-        {
-         "text": "Die Zahl der Ansteckungen ___ leicht gestiegen.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Das Institut ___ neue Zahlen veröffentlicht.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Viele Menschen ___ zum Test gegangen.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Ärzte ___ viele Patienten behandelt.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Perfekt mit sein: Bewegung (gehen, fahren, fliegen) und Veränderung (werden, steigen). Auch bleiben → ist geblieben. Die meisten anderen Verben: haben."
-      }
-     ],
-     "diskussion": [
-      "Wie kann man junge Menschen gut über Krankheiten wie HIV informieren?",
-      "Sollten solche Tests für alle kostenlos sein? Warum (nicht)?"
-     ]
-    },
-    {
-     "kategorie": "Natur",
-     "titel": "Ski-Weltcup: Schnee, Wind und ein knapper Sieg",
-     "text": "Der alpine Ski-Weltcup ist gerade in den USA unterwegs. Am Samstag hat das Wetter in Copper Mountain im Bundesstaat Colorado allerdings nicht mitgespielt: Der Super-G der Herren ist wegen starken Schneefalls und Windes abgesagt worden.\n\nAm Sonntag konnten die Männer dann einen Riesenslalom fahren. Der Österreicher Stefan Brennsteiner war nach dem ersten Lauf vorne. Im zweiten Lauf hat ihn aber Lucas Pinheiro Braathen noch überholt, der für Brasilien fährt. Am Ende hatte Brennsteiner nur 14 Hundertstelsekunden Rückstand. Dritter ist der Deutsche Anton Grammel geworden. Bei den Frauen hat in Killington im Bundesstaat Vermont die Schweizerin Camille Rast den Slalom gewonnen. Die Amerikanerin Mikaela Shiffrin ist vor ihrem Heimpublikum Dritte geworden.",
-     "vokabeln": [
-      {
-       "de": "unterwegs",
-       "im_text": "unterwegs",
-       "erkl": "auf einer Reise, nicht zu Hause"
-      },
-      {
-       "de": "mitspielen",
-       "im_text": "mitgespielt",
-       "erkl": "hier: Das Wetter spielt nicht mit = das Wetter ist zu schlecht"
-      },
-      {
-       "de": "der Schneefall",
-       "im_text": "Schneefalls",
-       "erkl": "wenn Schnee vom Himmel fällt"
-      },
-      {
-       "de": "absagen",
-       "im_text": "abgesagt",
-       "erkl": "sagen, dass etwas nicht stattfindet"
-      },
-      {
-       "de": "der Lauf",
-       "im_text": "Lauf",
-       "erkl": "hier: eine Fahrt im Rennen"
-      },
-      {
-       "de": "überholen",
-       "im_text": "überholt",
-       "erkl": "an jemandem vorbeikommen und dann vorne sein"
-      },
-      {
-       "de": "der Rückstand",
-       "im_text": "Rückstand",
-       "erkl": "wie viel Zeit man hinter dem Ersten ist"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Warum ist der Super-G abgesagt worden?",
-       "optionen": [
-        "wegen Regen und Nebel",
-        "wegen Schneefall und Wind",
-        "wegen zu wenig Schnee"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Brennsteiner hat den Riesenslalom gewonnen.",
-       "richtig": false,
-       "erkl": "Er ist Zweiter geworden, 14 Hundertstel hinter Braathen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Camille Rast kommt aus der Schweiz.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Für welches Land fährt Braathen?",
-         "für Brasilien"
-        ],
-        [
-         "Wo sind die Frauen gefahren?",
-         "in Killington"
-        ],
-        [
-         "Wer ist bei den Männern Dritter geworden?",
-         "Anton Grammel"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Wann war Brennsteiner vorne?",
-       "loesung": "Nach dem ersten Lauf."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben im Perfekt",
-       "anweisung": "Setze das Partizip ein.",
-       "items": [
-        {
-         "text": "Die Rennleitung hat das Rennen ___. (absagen)",
-         "loesung": [
-          "abgesagt"
-         ]
-        },
-        {
-         "text": "Die Fahrer sind sehr früh ___. (aufstehen)",
-         "loesung": [
-          "aufgestanden"
-         ]
-        },
-        {
-         "text": "Der Wind hat am Samstag nicht ___. (aufhören)",
-         "loesung": [
-          "aufgehört"
-         ]
-        },
-        {
-         "text": "Viele Zuschauer haben am Fernseher ___. (mitfiebern)",
-         "loesung": [
-          "mitgefiebert"
-         ]
-        }
-       ],
-       "regel": "Trennbare Verben im Perfekt: „ge“ steht in der Mitte: absagen → abgesagt, aufstehen → aufgestanden."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Winter und Kleidung",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Bei minus zehn Grad muss man sich warm ___.",
-         "optionen": [
-          "kleiden",
-          "kleidet",
-          "gekleidet"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Im tiefen Schnee brauchst du ___.",
-         "optionen": [
-          "Sandalen",
-          "Schneestiefel",
-          "Badeschuhe"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ich habe mich wegen ___ Wetters gut gekleidet.",
-         "optionen": [
-          "dem",
-          "der",
-          "des"
-         ],
-         "richtig": 2
-        },
-        {
-         "text": "Gestern hat es in den Bergen viel ___.",
-         "optionen": [
-          "geschneit",
-          "geschneien",
-          "schneit"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (29.11.): sich kleiden, die (Schnee-)Stiefel, wegen + Genitiv (wegen des Wetters), schneien → geschneit."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "vorne",
-         "hinten"
-        ],
-        [
-         "absagen",
-         "stattfinden"
-        ],
-        [
-         "der Vorsprung",
-         "der Rückstand"
-        ],
-        [
-         "schnell",
-         "langsam"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Fährst du lieber Ski, oder wanderst du im Winter lieber in den Bergen?",
-      "Ist es richtig, ein Rennen bei schlechtem Wetter abzusagen?"
      ]
     }
    ]

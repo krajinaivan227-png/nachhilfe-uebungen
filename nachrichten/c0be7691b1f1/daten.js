@@ -4,6 +4,788 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-08",
+   "nachrichten": [
+    {
+     "kategorie": "Welt",
+     "titel": "Eine Konferenz über Wasser",
+     "text": "Heute beginnt in Abu Dhabi eine große Konferenz. Das Thema ist Wasser. Viele Länder sind drei Tage lang dabei.\n\nViele Menschen auf der Welt haben kein sauberes Wasser. Es sind 2,1 Milliarden Menschen! Das Ziel: Bis 2030 sollen alle Menschen sauberes Wasser haben. Die Länder sprechen über Geld und Ideen. Die nächste Konferenz ist 2028.",
+     "vokabeln": [
+      {
+       "de": "die Konferenz",
+       "im_text": "Konferenz",
+       "erkl": "ein großes Treffen: Viele Menschen sprechen über ein Thema"
+      },
+      {
+       "de": "das Thema",
+       "im_text": "Thema",
+       "erkl": "darüber spricht man"
+      },
+      {
+       "de": "sauber",
+       "im_text": "sauberes",
+       "erkl": "nicht schmutzig"
+      },
+      {
+       "de": "die Milliarde",
+       "im_text": "Milliarden",
+       "erkl": "tausend Millionen"
+      },
+      {
+       "de": "das Ziel",
+       "im_text": "Ziel",
+       "erkl": "das möchte man erreichen"
+      },
+      {
+       "de": "die Idee",
+       "im_text": "Ideen",
+       "erkl": "ein neuer Gedanke, ein Plan"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo ist die Konferenz?",
+       "optionen": [
+        "in Wien",
+        "in Abu Dhabi",
+        "in Paris"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Konferenz dauert eine Woche.",
+       "richtig": false,
+       "erkl": "Sie dauert drei Tage."
+      },
+      {
+       "typ": "rf",
+       "aussage": "2,1 Milliarden Menschen haben kein sauberes Wasser.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was ist das Ziel?",
+       "loesung": "Bis 2030 sollen alle Menschen sauberes Wasser haben."
+      }
+     ],
+     "diskussion": [
+      "Wie viel Wasser trinkst du am Tag?",
+      "Wofür brauchst du jeden Tag Wasser?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Was ist das Gegenteil?",
+       "paare": [
+        [
+         "sauber",
+         "schmutzig"
+        ],
+        [
+         "groß",
+         "klein"
+        ],
+        [
+         "viele",
+         "wenige"
+        ],
+        [
+         "beginnen",
+         "enden"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Verb auf Position 2",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Heute …",
+         "optionen": [
+          "beginnt die Konferenz.",
+          "die Konferenz beginnt."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Im Jahr 2028 …",
+         "optionen": [
+          "die Länder treffen sich wieder.",
+          "treffen sich die Länder wieder."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Morgen …",
+         "optionen": [
+          "ich trinke viel Wasser.",
+          "trinke ich viel Wasser."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Steht eine Zeitangabe oder ein Wort wie dann, heute, hoffentlich am Anfang, kommt das Verb auf Position 2 – dann das Subjekt."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "wo oder wohin?",
+       "anweisung": "Wähle wo oder wohin.",
+       "items": [
+        {
+         "text": "… ist die Konferenz?",
+         "optionen": [
+          "Wo",
+          "Wohin"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "… fliegen die Politiker?",
+         "optionen": [
+          "Wo",
+          "Wohin"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "… gibt es kein sauberes Wasser?",
+         "optionen": [
+          "Wo",
+          "Wohin"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "wo? = Ort (ich bin in …). wohin? = Richtung (ich fahre nach …)."
+      }
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Neue Bilder aus dem Weltall",
+     "text": "Die NASA hat am Montag neue Bilder aus dem Weltall gezeigt. Sie kommen von einem neuen Teleskop. Es heißt „Roman“. Das Teleskop fliegt seit August im All.\n\nAuf den Bildern sieht man eine große Wolke aus Gas, eine Galaxie und unsere Milchstraße. Forscher wollen mit dem Teleskop viele neue Planeten finden. Das Teleskop hat über 4 Milliarden Dollar gekostet.",
+     "vokabeln": [
+      {
+       "de": "das Weltall",
+       "im_text": "Weltall",
+       "erkl": "der Raum mit Sternen und Planeten, weit über der Erde"
+      },
+      {
+       "de": "das Teleskop",
+       "im_text": "Teleskop",
+       "erkl": "damit sieht man Dinge, die sehr weit weg sind"
+      },
+      {
+       "de": "die Wolke",
+       "im_text": "Wolke",
+       "erkl": "sie ist am Himmel, oft weiß oder grau"
+      },
+      {
+       "de": "die Galaxie",
+       "im_text": "Galaxie",
+       "erkl": "sehr viele Sterne zusammen"
+      },
+      {
+       "de": "die Milchstraße",
+       "im_text": "Milchstraße",
+       "erkl": "unsere Galaxie; hier ist auch die Erde"
+      },
+      {
+       "de": "kosten",
+       "im_text": "gekostet",
+       "erkl": "einen Preis haben"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie heißt das Teleskop?",
+       "optionen": [
+        "Hubble",
+        "Roman",
+        "Webb"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Teleskop ist seit August im All.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Auf den Bildern sieht man den Mond.",
+       "richtig": false,
+       "erkl": "Man sieht eine Wolke aus Gas, eine Galaxie und die Milchstraße."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie viel hat das Teleskop gekostet?",
+       "loesung": "Über 4 Milliarden Dollar."
+      }
+     ],
+     "diskussion": [
+      "Möchtest du einmal ins Weltall fliegen? Warum (nicht)?",
+      "Was siehst du gern am Himmel?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter zum Weltall",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Stern",
+         "er leuchtet in der Nacht"
+        ],
+        [
+         "der Planet",
+         "zum Beispiel die Erde oder der Mars"
+        ],
+        [
+         "das Teleskop",
+         "damit sieht man sehr weit"
+        ],
+        [
+         "der Mond",
+         "er fliegt um die Erde"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle haben oder sein.",
+       "items": [
+        {
+         "text": "Die NASA … neue Bilder gezeigt.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Das Teleskop … ins All geflogen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Es … viel Geld gekostet.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Perfekt mit sein: Bewegung von A nach B und Veränderung (fahren, fliegen, kommen, gehen, werden). Sonst meistens haben."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Verb auf Position 2",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Seit August …",
+         "optionen": [
+          "ist das Teleskop im All.",
+          "das Teleskop ist im All."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Am Montag …",
+         "optionen": [
+          "die NASA hat Bilder gezeigt.",
+          "hat die NASA Bilder gezeigt."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Steht eine Zeitangabe oder ein Wort wie dann, heute, hoffentlich am Anfang, kommt das Verb auf Position 2 – dann das Subjekt."
+      }
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Ein Pilz, der Strahlung mag",
+     "text": "In Tschernobyl in der Ukraine gibt es einen alten Atomreaktor. Dort ist sehr viel Strahlung. Für Menschen ist das gefährlich. Aber ein schwarzer Pilz wächst dort sehr gut. Mit Strahlung wächst er sogar besser! Eine Forscherin hat ihn schon 1997 untersucht. Jetzt haben Forscher eine Idee: Der Pilz kann vielleicht Astronauten im Weltall schützen.",
+     "vokabeln": [
+      {
+       "de": "die Strahlung",
+       "im_text": "Strahlung",
+       "erkl": "unsichtbare Energie; zu viel ist gefährlich"
+      },
+      {
+       "de": "gefährlich",
+       "im_text": "gefährlich",
+       "erkl": "es kann wehtun oder krank machen"
+      },
+      {
+       "de": "der Pilz",
+       "im_text": "Pilz",
+       "erkl": "er wächst im Wald oder an feuchten Orten; er ist keine Pflanze und kein Tier"
+      },
+      {
+       "de": "wachsen",
+       "im_text": "wächst",
+       "erkl": "größer werden"
+      },
+      {
+       "de": "untersuchen",
+       "im_text": "untersucht",
+       "erkl": "genau ansehen und testen"
+      },
+      {
+       "de": "schützen",
+       "im_text": "schützen",
+       "erkl": "aufpassen, dass nichts Schlechtes passiert"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Welche Farbe hat der Pilz?",
+       "optionen": [
+        "grün",
+        "weiß",
+        "schwarz"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Mit Strahlung wächst der Pilz schlechter.",
+       "richtig": false,
+       "erkl": "Mit Strahlung wächst er besser."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Strahlung ist für Menschen gefährlich.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wen kann der Pilz vielleicht schützen?",
+       "loesung": "Astronauten im Weltall."
+      }
+     ],
+     "diskussion": [
+      "Magst du Physik und Chemie? Was findest du spannend?",
+      "Möchtest du einmal Forscher sein? Was möchtest du untersuchen?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Was ist das Gegenteil?",
+       "paare": [
+        [
+         "gefährlich",
+         "sicher"
+        ],
+        [
+         "besser",
+         "schlechter"
+        ],
+        [
+         "alt",
+         "neu"
+        ],
+        [
+         "viel",
+         "wenig"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Ergänze haben oder sein.",
+       "items": [
+        {
+         "text": "Eine Forscherin ___ den Pilz untersucht.",
+         "loesung": [
+          "hat"
+         ]
+        },
+        {
+         "text": "Der Pilz ___ sehr gut gewachsen.",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Die Forscher ___ eine Idee gehabt.",
+         "loesung": [
+          "haben"
+         ]
+        }
+       ],
+       "regel": "Perfekt mit sein: Bewegung von A nach B und Veränderung (fahren, fliegen, kommen, gehen, werden). Sonst meistens haben."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "wo oder wohin?",
+       "anweisung": "Wähle wo oder wohin.",
+       "items": [
+        {
+         "text": "… wächst der Pilz?",
+         "optionen": [
+          "Wo",
+          "Wohin"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "… fliegen die Astronauten?",
+         "optionen": [
+          "Wo",
+          "Wohin"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "… liegt Tschernobyl?",
+         "optionen": [
+          "Wo",
+          "Wohin"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "wo? = Ort (ich bin in …). wohin? = Richtung (ich fahre nach …)."
+      }
+     ]
+    },
+    {
+     "kategorie": "Sport",
+     "titel": "Handball: Österreich gewinnt!",
+     "text": "Österreich spielt bei der Handball-EM der Frauen. Am Sonntag hat Österreich gegen die Niederlande gespielt. Die Niederlande sind sehr stark. Aber Österreich hat 29:28 gewonnen! Johanna Reichert hat elf Tore geworfen. Das letzte Tor war in der letzten Minute.\n\nHeute um 18 Uhr spielt Österreich gegen Tschechien. Viele Fans schauen im Fernsehen zu.",
+     "vokabeln": [
+      {
+       "de": "die EM",
+       "im_text": "EM",
+       "erkl": "die Europameisterschaft: die besten Mannschaften aus Europa spielen"
+      },
+      {
+       "de": "stark",
+       "im_text": "stark",
+       "erkl": "sehr gut, mit viel Kraft"
+      },
+      {
+       "de": "gewinnen",
+       "im_text": "gewonnen",
+       "erkl": "Erster sein, mehr Tore haben"
+      },
+      {
+       "de": "das Tor",
+       "im_text": "Tore",
+       "erkl": "ein Punkt im Handball oder Fußball"
+      },
+      {
+       "de": "werfen",
+       "im_text": "geworfen",
+       "erkl": "den Ball mit der Hand fliegen lassen"
+      },
+      {
+       "de": "letzte",
+       "im_text": "letzten",
+       "erkl": "am Ende; danach kommt nichts mehr"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Gegen wen hat Österreich gewonnen?",
+       "optionen": [
+        "gegen Tschechien",
+        "gegen die Niederlande",
+        "gegen Deutschland"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Österreich hat 29:28 gewonnen.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Johanna Reichert hat zwei Tore geworfen.",
+       "richtig": false,
+       "erkl": "Sie hat elf Tore geworfen."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wann ist das nächste Spiel?",
+         "heute um 18 Uhr"
+        ],
+        [
+         "Wer hat elf Tore geworfen?",
+         "Johanna Reichert"
+        ],
+        [
+         "Wann war das letzte Tor?",
+         "in der letzten Minute"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welchen Sport machst du gern?",
+      "Spielst du lieber in einer Mannschaft oder allein? Warum?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Zahlen",
+       "anweisung": "Schreib die Zahl als Wort fertig.",
+       "items": [
+        {
+         "text": "29 = neunund___",
+         "loesung": [
+          "zwanzig"
+         ]
+        },
+        {
+         "text": "28 = ___undzwanzig",
+         "loesung": [
+          "acht"
+         ]
+        },
+        {
+         "text": "11 = ___",
+         "loesung": [
+          "elf"
+         ]
+        },
+        {
+         "text": "18 Uhr = ___ Uhr",
+         "loesung": [
+          "achtzehn"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Verb auf Position 2",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Am Sonntag …",
+         "optionen": [
+          "hat Österreich gewonnen.",
+          "Österreich hat gewonnen."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Heute um 18 Uhr …",
+         "optionen": [
+          "Österreich spielt gegen Tschechien.",
+          "spielt Österreich gegen Tschechien."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "In der letzten Minute …",
+         "optionen": [
+          "hat Reichert ein Tor geworfen.",
+          "Reichert hat ein Tor geworfen."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Steht eine Zeitangabe oder ein Wort wie dann, heute, hoffentlich am Anfang, kommt das Verb auf Position 2 – dann das Subjekt."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Ergänze haben oder sein.",
+       "items": [
+        {
+         "text": "Österreich ___ 29:28 gewonnen.",
+         "loesung": [
+          "hat"
+         ]
+        },
+        {
+         "text": "Die Spielerinnen ___ nach Brünn gefahren.",
+         "loesung": [
+          "sind"
+         ]
+        },
+        {
+         "text": "Reichert ___ elf Tore geworfen.",
+         "loesung": [
+          "hat"
+         ]
+        }
+       ],
+       "regel": "Perfekt mit sein: Bewegung von A nach B und Veränderung (fahren, fliegen, kommen, gehen, werden). Sonst meistens haben."
+      }
+     ]
+    },
+    {
+     "kategorie": "Schule",
+     "titel": "Medaillen für zwei Schüler",
+     "text": "Zwei Schüler aus Österreich haben bei einer internationalen Olympiade für Astronomie und Astrophysik Medaillen gewonnen. Die Olympiade war in Hanoi in Vietnam. Lukas und Simon haben beide Bronze bekommen. Das ist für Österreich ganz neu: Vorher hat das Land dort nie eine Medaille gewonnen. Lukas hat im Sommer auch bei der Physik-Olympiade Bronze geholt.",
+     "vokabeln": [
+      {
+       "de": "die Olympiade",
+       "im_text": "Olympiade",
+       "erkl": "ein Wettbewerb: Schüler lösen schwere Aufgaben"
+      },
+      {
+       "de": "die Medaille",
+       "im_text": "Medaillen",
+       "erkl": "ein Preis aus Metall: Gold, Silber oder Bronze"
+      },
+      {
+       "de": "die Astronomie",
+       "im_text": "Astronomie",
+       "erkl": "die Wissenschaft von Sternen und Planeten"
+      },
+      {
+       "de": "beide",
+       "im_text": "beide",
+       "erkl": "der eine und der andere"
+      },
+      {
+       "de": "vorher",
+       "im_text": "Vorher",
+       "erkl": "früher, vor dieser Zeit"
+      },
+      {
+       "de": "holen",
+       "im_text": "geholt",
+       "erkl": "hier: gewinnen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo war die Olympiade?",
+       "optionen": [
+        "in Wien",
+        "in Hanoi",
+        "in Paris"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Lukas und Simon haben Gold gewonnen.",
+       "richtig": false,
+       "erkl": "Sie haben beide Bronze gewonnen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Österreich hat dort zum ersten Mal Medaillen gewonnen.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was hat Lukas im Sommer gemacht?",
+       "loesung": "Er hat bei der Physik-Olympiade Bronze geholt."
+      }
+     ],
+     "diskussion": [
+      "Welches Schulfach ist für dich am interessantesten?",
+      "Möchtest du bei einer Olympiade mitmachen? Warum (nicht)?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Medaillen",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "Gold",
+         "der erste Platz"
+        ],
+        [
+         "Silber",
+         "der zweite Platz"
+        ],
+        [
+         "Bronze",
+         "der dritte Platz"
+        ],
+        [
+         "die Olympiade",
+         "ein Wettbewerb für Schüler"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Verb auf Position 2",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Im Juli …",
+         "optionen": [
+          "Lukas hat Bronze geholt.",
+          "hat Lukas Bronze geholt."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Jetzt …",
+         "optionen": [
+          "hat Österreich zwei Medaillen.",
+          "Österreich hat zwei Medaillen."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Steht eine Zeitangabe oder ein Wort wie dann, heute, hoffentlich am Anfang, kommt das Verb auf Position 2 – dann das Subjekt."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung",
+       "anweisung": "Schreib das richtige Wort.",
+       "items": [
+        {
+         "text": "Lukas und Simon fahren ___ nach Hanoi. (ensemble)",
+         "loesung": [
+          "zusammen"
+         ]
+        },
+        {
+         "text": "Ich habe ___ Physik gelernt. (déjà)",
+         "loesung": [
+          "schon"
+         ]
+        },
+        {
+         "text": "Meine Schule ist ___ 8 Uhr und 17 Uhr. (entre)",
+         "loesung": [
+          "zwischen"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (16.10.): zusammen, schon, zwischen, meistens."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-04",
    "nachrichten": [
     {
@@ -1794,1885 +2576,6 @@ window.NACHRICHTEN = {
      "diskussion": [
       "Wie ist das Wetter heute bei dir?",
       "Fährst du auch im Winter mit dem Scooter? Warum (nicht)?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-28",
-   "nachrichten": [
-    {
-     "kategorie": "Wetter",
-     "titel": "Der erste Advent wird kalt",
-     "text": "Morgen ist Sonntag. Das ist der erste Advent. In Österreich ist es sehr kalt. In manchen Tälern in den Alpen sind es bis zu minus zwölf Grad. Heute gibt es viel Nebel.\n\nAm Sonntag scheint in den Bergen die Sonne. Im Süden und im Osten sind die Straßen vielleicht glatt. Bitte langsam gehen und gut aufpassen! Viel Schnee kommt nicht.",
-     "vokabeln": [
-      {
-       "de": "der Advent",
-       "im_text": "Advent",
-       "erkl": "die vier Wochen vor Weihnachten"
-      },
-      {
-       "de": "kalt",
-       "im_text": "kalt",
-       "erkl": "nicht warm; im Winter ist es oft kalt"
-      },
-      {
-       "de": "das Tal",
-       "im_text": "Tälern",
-       "erkl": "das tiefe Land zwischen zwei Bergen"
-      },
-      {
-       "de": "der Nebel",
-       "im_text": "Nebel",
-       "erkl": "eine graue Wolke ganz unten; man sieht nicht weit"
-      },
-      {
-       "de": "der Berg",
-       "im_text": "Bergen",
-       "erkl": "sehr hohes Land, zum Beispiel die Alpen"
-      },
-      {
-       "de": "glatt",
-       "im_text": "glatt",
-       "erkl": "so rutschig, dass man leicht hinfällt"
-      },
-      {
-       "de": "aufpassen",
-       "im_text": "aufpassen",
-       "erkl": "vorsichtig sein und gut schauen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Welcher Tag ist morgen?",
-       "optionen": [
-        "Samstag",
-        "Sonntag",
-        "Montag"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Heute gibt es viel Nebel.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Es kommt viel Schnee.",
-       "richtig": false,
-       "erkl": "Viel Schnee kommt nicht."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie kalt ist es in manchen Tälern?",
-         "bis zu minus zwölf Grad"
-        ],
-        [
-         "Wo scheint am Sonntag die Sonne?",
-         "in den Bergen"
-        ],
-        [
-         "Wo sind die Straßen vielleicht glatt?",
-         "im Süden und im Osten"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Magst du den Winter? Warum (nicht)?",
-      "Was machst du am Sonntag?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "kalt",
-         "warm"
-        ],
-        [
-         "der Süden",
-         "der Norden"
-        ],
-        [
-         "der Osten",
-         "der Westen"
-        ],
-        [
-         "langsam",
-         "schnell"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wortstellung: Verb auf Platz 2",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Heute …",
-         "optionen": [
-          "gibt es viel Nebel.",
-          "es gibt viel Nebel."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Am Sonntag …",
-         "optionen": [
-          "scheint die Sonne in den Bergen.",
-          "die Sonne scheint in den Bergen."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Morgen …",
-         "optionen": [
-          "gehe ich in den Park.",
-          "ich gehe in den Park."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Im Winter …",
-         "optionen": [
-          "trage ich eine Jacke.",
-          "ich trage eine Jacke."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (20.11.): Zeit auf Platz 1 → das Verb steht auf Platz 2. Heute habe ich … / Vorher hatte ich Angst."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "wo oder wohin?",
-       "anweisung": "Wähle das richtige Fragewort.",
-       "items": [
-        {
-         "text": "___ scheint die Sonne? – In den Bergen.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ fährst du am Sonntag? – In die Berge.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ ist es glatt? – Im Süden.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ gehst du heute? – In den Park.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "wo? = Ort (in den Bergen, im Meer). wohin? = Richtung (in die Berge, ans Meer, nach Spanien)."
-      }
-     ]
-    },
-    {
-     "kategorie": "Umwelt",
-     "titel": "Ein Schiff ist im Meer gesunken",
-     "text": "Bei Ibiza in Spanien ist am Donnerstag ein großes Schiff gesunken. Das Schiff hatte viel Diesel dabei. Jetzt ist Öl im Meer. Das Öl ist fast fünf Kilometer lang.\n\nÖl ist schlecht für Fische und Vögel. Spanien hilft jetzt schnell. An der Küste hat man noch kein Öl gefunden. Das ist eine gute Nachricht.",
-     "vokabeln": [
-      {
-       "de": "das Schiff",
-       "im_text": "Schiff",
-       "erkl": "ein großes Boot"
-      },
-      {
-       "de": "sinken",
-       "im_text": "gesunken",
-       "erkl": "unter das Wasser gehen"
-      },
-      {
-       "de": "das Meer",
-       "im_text": "Meer",
-       "erkl": "sehr viel Salzwasser, zum Beispiel das Mittelmeer"
-      },
-      {
-       "de": "das Öl",
-       "im_text": "Öl",
-       "erkl": "eine dicke, schwarze Flüssigkeit; sie ist schlecht für die Natur"
-      },
-      {
-       "de": "der Fisch",
-       "im_text": "Fische",
-       "erkl": "ein Tier, es lebt im Wasser"
-      },
-      {
-       "de": "der Vogel",
-       "im_text": "Vögel",
-       "erkl": "ein Tier mit Federn, es kann fliegen"
-      },
-      {
-       "de": "die Küste",
-       "im_text": "Küste",
-       "erkl": "hier trifft das Land das Meer"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo ist das Schiff gesunken?",
-       "optionen": [
-        "bei Ibiza",
-        "bei Wien",
-        "bei Paris"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Öl ist gut für Fische.",
-       "richtig": false,
-       "erkl": "Öl ist schlecht für Fische und Vögel."
-      },
-      {
-       "typ": "rf",
-       "aussage": "An der Küste hat man noch kein Öl gefunden.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann ist das Schiff gesunken?",
-         "am Donnerstag"
-        ],
-        [
-         "Wie lang ist das Öl im Meer?",
-         "fast fünf Kilometer"
-        ],
-        [
-         "In welchem Land ist Ibiza?",
-         "in Spanien"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Warst du schon einmal am Meer?",
-      "Welche Tiere leben im Meer?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Was passt zusammen?",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "das Meer",
-         "Hier leben Fische."
-        ],
-        [
-         "die Küste",
-         "Hier trifft das Land das Meer."
-        ],
-        [
-         "das Schiff",
-         "Es fährt auf dem Wasser."
-        ],
-        [
-         "der Vogel",
-         "Er kann fliegen."
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Schreib das Partizip.",
-       "items": [
-        {
-         "text": "Das Schiff ist ___. (sinken)",
-         "loesung": [
-          "gesunken"
-         ]
-        },
-        {
-         "text": "Man hat noch kein Öl ___. (finden)",
-         "loesung": [
-          "gefunden"
-         ]
-        },
-        {
-         "text": "Wir sind nach Spanien ___. (fahren)",
-         "loesung": [
-          "gefahren"
-         ]
-        },
-        {
-         "text": "Ich habe einen Fisch ___. (sehen)",
-         "loesung": [
-          "gesehen"
-         ]
-        }
-       ],
-       "regel": "Perfekt: sein + Partizip bei Bewegung (gesunken, gefahren). haben + Partizip bei den meisten Verben (gefunden, gesehen)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "wo oder wohin?",
-       "anweisung": "Wähle das richtige Fragewort.",
-       "items": [
-        {
-         "text": "___ ist das Schiff gesunken? – Bei Ibiza.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ fährst du im Sommer? – Ans Meer.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ leben die Fische? – Im Meer.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ fliegen die Vögel im Winter? – In den Süden.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "wo? = Ort (in den Bergen, im Meer). wohin? = Richtung (in die Berge, ans Meer, nach Spanien)."
-      }
-     ]
-    },
-    {
-     "kategorie": "Weltall",
-     "titel": "Eine Sonde fotografiert einen Asteroiden",
-     "text": "Hera ist eine Raumsonde aus Europa. Sie ist jetzt bei zwei Asteroiden. Der kleine Asteroid heißt Dimorphos. Er ist nur 151 Meter groß.\n\nIm Jahr 2022 ist eine andere Sonde absichtlich in Dimorphos geflogen. Das war ein Test. Jetzt hat Hera Fotos geschickt. Man sieht ein großes Loch, so groß wie ein Stadion. Und Dimorphos dreht sich jetzt ganz wild.",
-     "vokabeln": [
-      {
-       "de": "die Raumsonde",
-       "im_text": "Raumsonde",
-       "erkl": "eine Maschine ohne Menschen; sie fliegt ins Weltall"
-      },
-      {
-       "de": "der Asteroid",
-       "im_text": "Asteroiden",
-       "erkl": "ein großer Stein im Weltall"
-      },
-      {
-       "de": "absichtlich",
-       "im_text": "absichtlich",
-       "erkl": "mit Plan, nicht aus Versehen"
-      },
-      {
-       "de": "der Test",
-       "im_text": "Test",
-       "erkl": "man probiert etwas aus"
-      },
-      {
-       "de": "das Loch",
-       "im_text": "Loch",
-       "erkl": "ein Platz, wo etwas fehlt; er ist tief und leer"
-      },
-      {
-       "de": "das Stadion",
-       "im_text": "Stadion",
-       "erkl": "ein sehr großer Platz für Sport, zum Beispiel für Fußball"
-      },
-      {
-       "de": "sich drehen",
-       "im_text": "dreht sich",
-       "erkl": "sich im Kreis bewegen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie groß ist Dimorphos?",
-       "optionen": [
-        "151 Meter",
-        "15 Kilometer",
-        "1 Meter"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Hera kommt aus Amerika.",
-       "richtig": false,
-       "erkl": "Hera kommt aus Europa."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Hera hat Fotos geschickt.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann war der Test?",
-         "im Jahr 2022"
-        ],
-        [
-         "Wie groß ist das Loch?",
-         "so groß wie ein Stadion"
-        ],
-        [
-         "Wie heißt der kleine Asteroid?",
-         "Dimorphos"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Möchtest du ins Weltall fliegen?",
-      "Lernst du gern Physik? Warum (nicht)?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Was passt zusammen?",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "die Sonne",
-         "ein Stern"
-        ],
-        [
-         "die Erde",
-         "unser Planet"
-        ],
-        [
-         "der Mond",
-         "Er fliegt um die Erde."
-        ],
-        [
-         "der Asteroid",
-         "ein großer Stein im Weltall"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Hera ___ Fotos geschickt.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Sonde ___ in den Asteroiden geflogen.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Forscher ___ die Fotos gezeigt.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Hera ___ bei den Asteroiden angekommen.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "sein: Bewegung (fliegen, ankommen). haben: die meisten anderen Verben (schicken, zeigen)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wortstellung: Verb auf Platz 2",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Im Jahr 2022 …",
-         "optionen": [
-          "ist eine Sonde in Dimorphos geflogen.",
-          "eine Sonde ist in Dimorphos geflogen."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Jetzt …",
-         "optionen": [
-          "hat Hera Fotos geschickt.",
-          "Hera hat Fotos geschickt."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Heute …",
-         "optionen": [
-          "lerne ich Physik.",
-          "ich lerne Physik."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Am Montag …",
-         "optionen": [
-          "habe ich Chemie.",
-          "ich habe Chemie."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (20.11.): Zeit auf Platz 1 → das Verb steht auf Platz 2. Heute habe ich … / Vorher hatte ich Angst."
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Hacker greifen die FIFA an",
-     "text": "Die FIFA ist der Weltverband vom Fußball. Jetzt hat die FIFA gesagt: Hacker haben unsere Computer angegriffen. Sie haben Daten gestohlen. Das sind zum Beispiel Namen und Dokumente.\n\nDie FIFA sagt, es sind nicht viele Daten. Die Polizei hilft jetzt. Man weiß aber noch nicht: Wann war der Angriff? Und wie viele Menschen sind betroffen?",
-     "vokabeln": [
-      {
-       "de": "der Weltverband",
-       "im_text": "Weltverband",
-       "erkl": "eine große Gruppe; sie organisiert einen Sport in der ganzen Welt"
-      },
-      {
-       "de": "der Hacker",
-       "im_text": "Hacker",
-       "erkl": "eine Person, sie geht ohne Erlaubnis in fremde Computer"
-      },
-      {
-       "de": "angreifen",
-       "im_text": "angegriffen",
-       "erkl": "etwas oder jemanden attackieren"
-      },
-      {
-       "de": "die Daten",
-       "im_text": "Daten",
-       "erkl": "Informationen, zum Beispiel Namen und Adressen"
-      },
-      {
-       "de": "stehlen",
-       "im_text": "gestohlen",
-       "erkl": "etwas nehmen, das einem anderen gehört"
-      },
-      {
-       "de": "die Polizei",
-       "im_text": "Polizei",
-       "erkl": "sie hilft, wenn jemand etwas Verbotenes macht"
-      },
-      {
-       "de": "betroffen",
-       "im_text": "betroffen",
-       "erkl": "ein Problem passiert einer Person"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was haben die Hacker gestohlen?",
-       "optionen": [
-        "Fußbälle",
-        "Daten",
-        "Geld"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die FIFA sagt, es sind sehr viele Daten.",
-       "richtig": false,
-       "erkl": "Sie sagt, es sind nicht viele Daten."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Polizei hilft jetzt.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was weiß man noch nicht?",
-       "loesung": "Wann der Angriff war und wie viele Menschen betroffen sind."
-      }
-     ],
-     "diskussion": [
-      "Spielst du Fußball oder schaust du Fußball?",
-      "Was machst du, damit dein Handy sicher ist?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "viel",
-         "wenig"
-        ],
-        [
-         "alt",
-         "neu"
-        ],
-        [
-         "gewinnen",
-         "verlieren"
-        ],
-        [
-         "richtig",
-         "falsch"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Schreib das Partizip.",
-       "items": [
-        {
-         "text": "angreifen → haben ___",
-         "loesung": [
-          "angegriffen"
-         ]
-        },
-        {
-         "text": "stehlen → haben ___",
-         "loesung": [
-          "gestohlen"
-         ]
-        },
-        {
-         "text": "sagen → hat ___",
-         "loesung": [
-          "gesagt"
-         ]
-        },
-        {
-         "text": "helfen → hat ___",
-         "loesung": [
-          "geholfen"
-         ]
-        }
-       ],
-       "regel": "Perfekt: haben/sein + Partizip. sagen → gesagt (regelmäßig). stehlen → gestohlen (unregelmäßig)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wortstellung: Verb auf Platz 2",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Jetzt …",
-         "optionen": [
-          "hilft die Polizei.",
-          "die Polizei hilft."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Gestern …",
-         "optionen": [
-          "habe ich Fußball gespielt.",
-          "ich habe Fußball gespielt."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Am Samstag …",
-         "optionen": [
-          "schaue ich ein Spiel.",
-          "ich schaue ein Spiel."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Heute …",
-         "optionen": [
-          "fahre ich mit dem Scooter.",
-          "ich fahre mit dem Scooter."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (20.11.): Zeit auf Platz 1 → das Verb steht auf Platz 2. Heute habe ich … / Vorher hatte ich Angst."
-      }
-     ]
-    },
-    {
-     "kategorie": "Politik",
-     "titel": "Neuseeland hat gewählt",
-     "text": "Neuseeland ist ein Land weit weg, bei Australien. Im November hat Neuseeland gewählt. Jetzt ist das Ergebnis da. Das Parlament hat 130 Sitze. Die Regierung hat 65 Sitze. Das ist leider zu wenig: Sie braucht 66.\n\nEine kleine Partei hat sieben Sitze. Sie ist neu im Parlament. Jetzt ist sie sehr wichtig.",
-     "vokabeln": [
-      {
-       "de": "wählen",
-       "im_text": "gewählt",
-       "erkl": "bei einer Wahl sagen: Diese Partei will ich"
-      },
-      {
-       "de": "das Ergebnis",
-       "im_text": "Ergebnis",
-       "erkl": "das Ende von einem Spiel oder einer Wahl; man weiß, wer gewinnt"
-      },
-      {
-       "de": "das Parlament",
-       "im_text": "Parlament",
-       "erkl": "hier machen Politiker die Gesetze"
-      },
-      {
-       "de": "der Sitz",
-       "im_text": "Sitze",
-       "erkl": "ein Platz für einen Politiker im Parlament"
-      },
-      {
-       "de": "die Regierung",
-       "im_text": "Regierung",
-       "erkl": "die Politiker, die das Land führen"
-      },
-      {
-       "de": "die Partei",
-       "im_text": "Partei",
-       "erkl": "eine Gruppe von Politikern mit gleichen Ideen"
-      },
-      {
-       "de": "wichtig",
-       "im_text": "wichtig",
-       "erkl": "man braucht es sehr; es ist nicht egal"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo liegt Neuseeland?",
-       "optionen": [
-        "bei Australien",
-        "bei Spanien",
-        "bei Kanada"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Regierung hat genug Sitze.",
-       "richtig": false,
-       "erkl": "Sie hat 65 Sitze, sie braucht 66."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die kleine Partei ist neu im Parlament.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie viele Sitze hat das Parlament?",
-         "130"
-        ],
-        [
-         "Wie viele Sitze hat die kleine Partei?",
-         "sieben"
-        ],
-        [
-         "Wann hat Neuseeland gewählt?",
-         "im November"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Möchtest du einmal nach Neuseeland reisen?",
-      "Was weißt du über Neuseeland?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Zahlen",
-       "anweisung": "Schreib die Zahl als Wort.",
-       "items": [
-        {
-         "text": "7 → ___",
-         "loesung": [
-          "sieben"
-         ]
-        },
-        {
-         "text": "65 → ___",
-         "loesung": [
-          "fünfundsechzig"
-         ]
-        },
-        {
-         "text": "66 → ___",
-         "loesung": [
-          "sechsundsechzig"
-         ]
-        },
-        {
-         "text": "130 → ___",
-         "loesung": [
-          "hundertdreißig",
-          "einhundertdreißig"
-         ]
-        }
-       ],
-       "regel": "Zahlen über 20: zuerst die Einer, dann die Zehner: fünf-und-sechzig."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wortstellung: Verb auf Platz 2",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Im November …",
-         "optionen": [
-          "hat Neuseeland gewählt.",
-          "Neuseeland hat gewählt."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Jetzt …",
-         "optionen": [
-          "ist das Ergebnis da.",
-          "das Ergebnis ist da."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Am Montag …",
-         "optionen": [
-          "habe ich Physik.",
-          "ich habe Physik."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Nach der Schule …",
-         "optionen": [
-          "fahre ich nach Hause.",
-          "ich fahre nach Hause."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (20.11.): Zeit auf Platz 1 → das Verb steht auf Platz 2. Heute habe ich … / Vorher hatte ich Angst."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "wo oder wohin?",
-       "anweisung": "Wähle das richtige Fragewort.",
-       "items": [
-        {
-         "text": "___ liegt Neuseeland? – Bei Australien.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ reist du im Sommer? – Nach Neuseeland.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ sitzen die Politiker? – Im Parlament.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ gehst du nach der Schule? – In den Park.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "wo? = Ort (in den Bergen, im Meer). wohin? = Richtung (in die Berge, ans Meer, nach Spanien)."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-27",
-   "nachrichten": [
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Mehr Blitze in der Zukunft",
-     "text": "Forscher aus München haben eine Studie gemacht. Das Thema sind Blitze. Die Erde wird wärmer. Warme Luft bringt mehr Gewitter.\n\nDas Ergebnis: Im Jahr 2100 gibt es vielleicht fast doppelt so viele Blitze wie heute. In Deutschland sind es vielleicht 30 bis 80 Prozent mehr. Im kalten Norden, zum Beispiel in Alaska, gibt es dann sogar viel mehr Blitze.",
-     "vokabeln": [
-      {
-       "de": "der Forscher",
-       "im_text": "Forscher",
-       "erkl": "eine Person, die etwas genau untersucht und Neues herausfindet"
-      },
-      {
-       "de": "die Studie",
-       "im_text": "Studie",
-       "erkl": "eine genaue Untersuchung von Forschern"
-      },
-      {
-       "de": "der Blitz",
-       "im_text": "Blitze",
-       "erkl": "helles Licht am Himmel bei einem Gewitter"
-      },
-      {
-       "de": "warm",
-       "im_text": "wärmer",
-       "erkl": "nicht kalt; wärmer = mehr warm"
-      },
-      {
-       "de": "das Gewitter",
-       "im_text": "Gewitter",
-       "erkl": "schlechtes Wetter mit Blitz, Donner und viel Regen"
-      },
-      {
-       "de": "doppelt",
-       "im_text": "doppelt",
-       "erkl": "zwei Mal so viel"
-      },
-      {
-       "de": "der Norden",
-       "im_text": "Norden",
-       "erkl": "auf der Landkarte oben"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo arbeiten die Forscher?",
-       "optionen": [
-        "in München",
-        "in Alaska",
-        "in Wien"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Erde wird kälter.",
-       "richtig": false,
-       "erkl": "Sie wird wärmer."
-      },
-      {
-       "typ": "rf",
-       "aussage": "In Alaska gibt es dann viel mehr Blitze.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Was ist das Thema?",
-         "Blitze"
-        ],
-        [
-         "Wann gibt es vielleicht fast doppelt so viele Blitze?",
-         "im Jahr 2100"
-        ],
-        [
-         "Wie viel mehr Blitze gibt es in Deutschland?",
-         "30 bis 80 Prozent"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Hast du schon einmal ein starkes Gewitter erlebt?",
-      "Was machst du bei einem Gewitter?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "warm",
-         "kalt"
-        ],
-        [
-         "viel",
-         "wenig"
-        ],
-        [
-         "hell",
-         "dunkel"
-        ],
-        [
-         "der Norden",
-         "der Süden"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Mehr!",
-       "anweisung": "Schreib das Wort mit -er.",
-       "items": [
-        {
-         "text": "warm → ___",
-         "loesung": [
-          "wärmer"
-         ]
-        },
-        {
-         "text": "kalt → ___",
-         "loesung": [
-          "kälter"
-         ]
-        },
-        {
-         "text": "hell → ___",
-         "loesung": [
-          "heller"
-         ]
-        },
-        {
-         "text": "schnell → ___",
-         "loesung": [
-          "schneller"
-         ]
-        }
-       ],
-       "regel": "Vergleich: Adjektiv + -er. Bei kurzen Wörtern oft mit Umlaut: warm → wärmer, kalt → kälter."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Zeitangabe am Anfang",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Heute ___ ein Gewitter.",
-         "optionen": [
-          "gibt es",
-          "es gibt"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Im Jahr 2100 ___ vielleicht mehr Blitze.",
-         "optionen": [
-          "gibt es",
-          "es gibt"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Gestern ___ einen Blitz gesehen.",
-         "optionen": [
-          "ich habe",
-          "habe ich"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Am Abend ___ Regen.",
-         "optionen": [
-          "kommt",
-          "Regen kommt"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Steht eine Zeitangabe (heute, gestern, am Abend …) auf Position 1, kommt danach sofort das Verb, dann das Subjekt."
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Die Skisaison beginnt",
-     "text": "In Österreich liegt jetzt Schnee. Viele Skigebiete öffnen an diesem Wochenende. In Schladming fahren die Lifte ab Samstag. In Ischgl ist die Saison schon am Donnerstag losgegangen.\n\nAm Wochenende scheint oft die Sonne. Aber es ist sehr kalt: Laut Prognose sind es in der Nacht bis minus zehn Grad. Nimm eine warme Jacke und eine Mütze mit!",
-     "vokabeln": [
-      {
-       "de": "der Schnee",
-       "im_text": "Schnee",
-       "erkl": "weißes, kaltes Wasser, das im Winter vom Himmel fällt"
-      },
-      {
-       "de": "das Skigebiet",
-       "im_text": "Skigebiete",
-       "erkl": "ein Ort in den Bergen, wo man Ski fahren kann"
-      },
-      {
-       "de": "der Lift",
-       "im_text": "Lifte",
-       "erkl": "er bringt die Skifahrer auf den Berg"
-      },
-      {
-       "de": "die Saison",
-       "im_text": "Saison",
-       "erkl": "die Zeit im Jahr, in der etwas offen ist oder stattfindet"
-      },
-      {
-       "de": "losgehen",
-       "im_text": "losgegangen",
-       "erkl": "anfangen, beginnen"
-      },
-      {
-       "de": "die Prognose",
-       "im_text": "Prognose",
-       "erkl": "was die Experten für morgen sagen, zum Beispiel beim Wetter"
-      },
-      {
-       "de": "die Mütze",
-       "im_text": "Mütze",
-       "erkl": "warme Kleidung für den Kopf"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Ab wann fahren die Lifte in Schladming?",
-       "optionen": [
-        "ab Freitag",
-        "ab Samstag",
-        "ab Montag"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "In Ischgl hat die Saison noch nicht begonnen.",
-       "richtig": false,
-       "erkl": "Sie ist schon am Donnerstag losgegangen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "In der Nacht ist es sehr kalt.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Was liegt in Österreich?",
-         "Schnee"
-        ],
-        [
-         "Wie kalt ist es in der Nacht?",
-         "bis minus zehn Grad"
-        ],
-        [
-         "Was soll man mitnehmen?",
-         "eine Jacke und eine Mütze"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Fährst du gern Ski oder Snowboard?",
-      "Was machst du gern im Winter?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Winter-Wörter",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Mütze",
-         "für den Kopf"
-        ],
-        [
-         "die Handschuhe",
-         "für die Hände"
-        ],
-        [
-         "der Lift",
-         "auf den Berg"
-        ],
-        [
-         "der Schnee",
-         "weiß und kalt"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wo oder wohin?",
-       "anweisung": "Wähle das richtige Fragewort.",
-       "items": [
-        {
-         "text": "___ fährst du am Samstag? – Nach Schladming.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ liegt jetzt Schnee? – In Österreich.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ bringt der Lift die Leute? – Auf den Berg.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ ist Ischgl? – In Tirol.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wo? = der Ort (in Österreich). Wohin? = die Richtung (nach Schladming, auf den Berg)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Schreib das Partizip.",
-       "items": [
-        {
-         "text": "Ich bin Ski ___. (fahren)",
-         "loesung": [
-          "gefahren"
-         ]
-        },
-        {
-         "text": "Die Saison ist ___. (losgehen)",
-         "loesung": [
-          "losgegangen"
-         ]
-        },
-        {
-         "text": "Es hat viel ___. (schneien)",
-         "loesung": [
-          "geschneit"
-         ]
-        },
-        {
-         "text": "Wir sind auf den Berg ___. (gehen)",
-         "loesung": [
-          "gegangen"
-         ]
-        }
-       ],
-       "regel": "Perfekt mit „sein“ bei Bewegung (fahren, gehen, losgehen). Mit „haben“: Es hat geschneit."
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Davis Cup: Spanien gewinnt gegen Österreich",
-     "text": "Tennis: Spanien hat gegen Österreich gewonnen. Das Ergebnis ist 2:0. Das Turnier heißt Davis Cup und ist in Bologna.\n\nDer große Star Carlos Alcaraz hat nicht gespielt. Aber zwei junge Spanier haben gewonnen: Daniel Mérida und Rafael Jódar. Österreich ist jetzt draußen. Spanien spielt am Samstag im Halbfinale gegen Großbritannien.",
-     "vokabeln": [
-      {
-       "de": "gewinnen",
-       "im_text": "gewonnen",
-       "erkl": "im Spiel die Nummer eins sein; das Gegenteil von verlieren"
-      },
-      {
-       "de": "das Ergebnis",
-       "im_text": "Ergebnis",
-       "erkl": "wie das Spiel am Ende steht, zum Beispiel 2:0"
-      },
-      {
-       "de": "das Turnier",
-       "im_text": "Turnier",
-       "erkl": "ein Wettkampf mit vielen Spielen und Teams"
-      },
-      {
-       "de": "der Star",
-       "im_text": "Star",
-       "erkl": "ein sehr bekannter Sportler"
-      },
-      {
-       "de": "jung",
-       "im_text": "junge",
-       "erkl": "nicht alt"
-      },
-      {
-       "de": "draußen sein",
-       "im_text": "draußen",
-       "erkl": "hier: nicht mehr im Turnier sein"
-      },
-      {
-       "de": "das Halbfinale",
-       "im_text": "Halbfinale",
-       "erkl": "das Spiel vor dem Finale"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer hat gewonnen?",
-       "optionen": [
-        "Österreich",
-        "Spanien",
-        "Großbritannien"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Carlos Alcaraz hat gespielt.",
-       "richtig": false,
-       "erkl": "Er hat nicht gespielt."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Spanien spielt am Samstag im Halbfinale.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie ist das Ergebnis?",
-         "2:0"
-        ],
-        [
-         "Wo ist das Turnier?",
-         "in Bologna"
-        ],
-        [
-         "Gegen wen spielt Spanien im Halbfinale?",
-         "gegen Großbritannien"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Spielst du Tennis oder einen anderen Sport?",
-      "Welchen Sport siehst du gern?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "gewinnen",
-         "verlieren"
-        ],
-        [
-         "jung",
-         "alt"
-        ],
-        [
-         "draußen",
-         "drinnen"
-        ],
-        [
-         "groß",
-         "klein"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Schreib das Partizip.",
-       "items": [
-        {
-         "text": "Spanien hat ___. (gewinnen)",
-         "loesung": [
-          "gewonnen"
-         ]
-        },
-        {
-         "text": "Alcaraz hat nicht ___. (spielen)",
-         "loesung": [
-          "gespielt"
-         ]
-        },
-        {
-         "text": "Österreich hat ___. (verlieren)",
-         "loesung": [
-          "verloren"
-         ]
-        },
-        {
-         "text": "Wir haben das Spiel ___. (sehen)",
-         "loesung": [
-          "gesehen"
-         ]
-        }
-       ],
-       "regel": "Perfekt: haben + Partizip. spielen → gespielt; gewinnen → gewonnen, verlieren → verloren, sehen → gesehen."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Zeitangabe am Anfang",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Am Samstag ___ gegen Großbritannien.",
-         "optionen": [
-          "spielt Spanien",
-          "Spanien spielt"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Gestern ___ Tennis gespielt.",
-         "optionen": [
-          "habe ich",
-          "ich habe"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Jetzt ___ draußen.",
-         "optionen": [
-          "ist Österreich",
-          "Österreich ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Heute ___ das Spiel im Fernsehen.",
-         "optionen": [
-          "sehe ich",
-          "ich sehe"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Steht eine Zeitangabe (heute, gestern, am Abend …) auf Position 1, kommt danach sofort das Verb, dann das Subjekt."
-      }
-     ]
-    },
-    {
-     "kategorie": "Feste",
-     "titel": "Lüttich: Das Weihnachtsdorf ist offen",
-     "text": "Heute ist ein großer Tag in Lüttich, in Belgien: Das Weihnachtsdorf öffnet. Es gibt rund 200 kleine Holzhäuser. Dort verkaufen mehr als 300 Handwerker ihre Sachen. Man kann dort auch essen und trinken.\n\nDas Weihnachtsdorf ist bis zum 2. Januar offen. Die Stadt erwartet sehr viele Gäste: etwa 1,5 Millionen Menschen!",
-     "vokabeln": [
-      {
-       "de": "das Weihnachtsdorf",
-       "im_text": "Weihnachtsdorf",
-       "erkl": "ein Weihnachtsmarkt mit vielen kleinen Häusern"
-      },
-      {
-       "de": "öffnen",
-       "im_text": "öffnet",
-       "erkl": "aufmachen; dann kann man hineingehen"
-      },
-      {
-       "de": "das Holzhaus",
-       "im_text": "Holzhäuser",
-       "erkl": "ein Haus aus Holz"
-      },
-      {
-       "de": "der Handwerker",
-       "im_text": "Handwerker",
-       "erkl": "eine Person, die Sachen mit den Händen macht"
-      },
-      {
-       "de": "verkaufen",
-       "im_text": "verkaufen",
-       "erkl": "etwas für Geld geben"
-      },
-      {
-       "de": "erwarten",
-       "im_text": "erwartet",
-       "erkl": "denken: Das kommt bald"
-      },
-      {
-       "de": "der Gast",
-       "im_text": "Gäste",
-       "erkl": "eine Person, die zu Besuch kommt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo ist das Weihnachtsdorf?",
-       "optionen": [
-        "in Wien",
-        "in Lüttich",
-        "in Paris"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Es gibt rund 200 kleine Holzhäuser.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Weihnachtsdorf ist nur eine Woche offen.",
-       "richtig": false,
-       "erkl": "Es ist bis zum 2. Januar offen."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie viele Handwerker sind dort?",
-         "mehr als 300"
-        ],
-        [
-         "Bis wann ist es offen?",
-         "bis zum 2. Januar"
-        ],
-        [
-         "Wie viele Gäste kommen?",
-         "etwa 1,5 Millionen"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Gehst du gern auf einen Weihnachtsmarkt?",
-      "Was kaufst du gern auf einem Markt?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Zahlen",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "200",
-         "zweihundert"
-        ],
-        [
-         "300",
-         "dreihundert"
-        ],
-        [
-         "2.",
-         "zweite"
-        ],
-        [
-         "1,5 Millionen",
-         "eineinhalb Millionen"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Verben",
-       "anweisung": "Schreib das Verb richtig.",
-       "items": [
-        {
-         "text": "Das Weihnachtsdorf ___ heute. (öffnen)",
-         "loesung": [
-          "öffnet"
-         ]
-        },
-        {
-         "text": "Die Handwerker ___ ihre Sachen. (verkaufen)",
-         "loesung": [
-          "verkaufen"
-         ]
-        },
-        {
-         "text": "Die Stadt ___ viele Gäste. (erwarten)",
-         "loesung": [
-          "erwartet"
-         ]
-        },
-        {
-         "text": "Wir ___ dort etwas. (essen)",
-         "loesung": [
-          "essen"
-         ]
-        }
-       ],
-       "regel": "er/sie/es: Verb + -t (öffnet, erwartet). sie (Plural)/wir: Verb + -en."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Zeitangabe am Anfang",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Am Freitag ___ nach Lüttich.",
-         "optionen": [
-          "fahren wir",
-          "wir fahren"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Am Abend ___ Waffeln.",
-         "optionen": [
-          "essen wir",
-          "wir essen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Morgen ___ ein Geschenk.",
-         "optionen": [
-          "kaufe ich",
-          "ich kaufe"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Gestern ___ auf dem Markt.",
-         "optionen": [
-          "war ich",
-          "ich war"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Steht eine Zeitangabe (heute, gestern, am Abend …) auf Position 1, kommt danach sofort das Verb, dann das Subjekt."
-      }
-     ]
-    },
-    {
-     "kategorie": "Technik",
-     "titel": "KI: Wer bekommt das Geld?",
-     "text": "Programme mit künstlicher Intelligenz (KI) machen Texte, Musik und Videos. Sie lernen dafür mit Werken von Menschen. Die deutsche Regierung hat jetzt eine Idee: Die KI-Firmen sollen Geld bezahlen. Das Geld bekommen dann Künstler, zum Beispiel Musiker und Autoren.\n\nDeutschland und 14 andere Länder wollen schnell ein neues Gesetz in der EU.",
-     "vokabeln": [
-      {
-       "de": "das Programm",
-       "im_text": "Programme",
-       "erkl": "eine Software auf dem Computer oder Handy"
-      },
-      {
-       "de": "künstlich",
-       "im_text": "künstlicher",
-       "erkl": "nicht natürlich; von Menschen gemacht"
-      },
-      {
-       "de": "das Werk",
-       "im_text": "Werken",
-       "erkl": "etwas, das ein Künstler gemacht hat: ein Buch, ein Lied, ein Bild"
-      },
-      {
-       "de": "die Regierung",
-       "im_text": "Regierung",
-       "erkl": "die Personen, die ein Land führen"
-      },
-      {
-       "de": "die Firma",
-       "im_text": "KI-Firmen",
-       "erkl": "ein Unternehmen; dort arbeiten viele Leute"
-      },
-      {
-       "de": "der Künstler",
-       "im_text": "Künstler",
-       "erkl": "eine Person, die Musik, Bilder oder Bücher macht"
-      },
-      {
-       "de": "das Gesetz",
-       "im_text": "Gesetz",
-       "erkl": "eine Regel für alle Menschen in einem Land"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was macht KI?",
-       "optionen": [
-        "Texte, Musik und Videos",
-        "nur Fotos",
-        "nur Spiele"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die KI-Firmen sollen Geld bezahlen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Geld bekommt die Regierung.",
-       "richtig": false,
-       "erkl": "Das Geld bekommen Künstler."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer hat die Idee?",
-         "die deutsche Regierung"
-        ],
-        [
-         "Wer bekommt das Geld?",
-         "Künstler"
-        ],
-        [
-         "Wie viele andere Länder wollen ein Gesetz?",
-         "14"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Benutzt du KI? Wofür?",
-      "Ist es gut, wenn KI Musik macht?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wer macht was?",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "der Musiker",
-         "macht Musik"
-        ],
-        [
-         "der Autor",
-         "schreibt Bücher"
-        ],
-        [
-         "der Maler",
-         "malt Bilder"
-        ],
-        [
-         "die Regierung",
-         "führt das Land"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "sollen",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Die Firmen ___ bezahlen.",
-         "optionen": [
-          "sollen",
-          "soll"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Regierung ___ ein Gesetz machen.",
-         "optionen": [
-          "sollen",
-          "soll"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Du ___ deine Hausaufgaben selbst machen.",
-         "optionen": [
-          "sollst",
-          "soll"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich ___ heute lernen.",
-         "optionen": [
-          "soll",
-          "sollst"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "sollen: ich soll, du sollst, er/sie/es soll, wir sollen, ihr sollt, sie sollen."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Zeitangabe am Anfang",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Jetzt ___ eine Idee.",
-         "optionen": [
-          "hat die Regierung",
-          "die Regierung hat"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Heute ___ einen Text.",
-         "optionen": [
-          "schreibt die KI",
-          "die KI schreibt"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Am Abend ___ Musik.",
-         "optionen": [
-          "höre ich",
-          "ich höre"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Morgen ___ für die Schule.",
-         "optionen": [
-          "lerne ich",
-          "ich lerne"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Steht eine Zeitangabe (heute, gestern, am Abend …) auf Position 1, kommt danach sofort das Verb, dann das Subjekt."
-      }
      ]
     }
    ]

@@ -4,6 +4,840 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-08",
+   "nachrichten": [
+    {
+     "kategorie": "Welt",
+     "titel": "UN-Wasserkonferenz: viel Druck, wenig Verbindlichkeit",
+     "text": "Seit Dienstag tagt in Abu Dhabi die UN-Wasserkonferenz. Bis Donnerstag beraten Delegationen aus aller Welt darüber, wie sich die globale Wasserkrise eindämmen lässt. Ausgerichtet wird das Treffen gemeinsam von den Vereinigten Arabischen Emiraten und dem Senegal.\n\nDie Ausgangslage ist ernüchternd: Nach UN-Angaben haben 2,1 Milliarden Menschen keinen Zugang zu sicherem Trinkwasser, 3,4 Milliarden Menschen fehlt eine sichere Sanitärversorgung. Zwar haben zwischen 2015 und 2024 mehr als 961 Millionen Menschen neu Zugang zu sauberem Trinkwasser erhalten, doch um die Ziele bis 2030 zu erreichen, müsste sich das Tempo etwa vervierfachen. Hinzu kommt eine gewaltige Finanzierungslücke, die auf rund 6,7 Billionen US-Dollar geschätzt wird.\n\nEin rechtlich bindendes Abkommen ist in Abu Dhabi nicht vorgesehen; stattdessen sollen die Staaten freiwillige Verpflichtungen eingehen. Erst die nächste Konferenz 2028 in Duschanbe soll ein verhandeltes Abschlussdokument verabschieden. Ab 2031 will die UNO ihre Wasserkonferenzen dann alle drei Jahre abhalten. Das Treffen in Abu Dhabi ist erst die dritte Konferenz dieser Art in rund einem halben Jahrhundert.",
+     "vokabeln": [
+      {
+       "de": "tagen",
+       "im_text": "tagt",
+       "erkl": "eine Sitzung oder Konferenz abhalten"
+      },
+      {
+       "de": "eindämmen",
+       "im_text": "eindämmen",
+       "erkl": "begrenzen; verhindern, dass etwas größer wird"
+      },
+      {
+       "de": "ernüchternd",
+       "im_text": "ernüchternd",
+       "erkl": "enttäuschend, weil die Realität schlechter ist als erhofft"
+      },
+      {
+       "de": "sich vervierfachen",
+       "im_text": "vervierfachen",
+       "erkl": "viermal so groß werden"
+      },
+      {
+       "de": "die Finanzierungslücke",
+       "im_text": "Finanzierungslücke",
+       "erkl": "es fehlt Geld für etwas Geplantes"
+      },
+      {
+       "de": "eine Verpflichtung eingehen",
+       "im_text": "Verpflichtungen",
+       "erkl": "sich verbindlich zu etwas bereit erklären"
+      },
+      {
+       "de": "verabschieden",
+       "im_text": "verabschieden",
+       "erkl": "hier: offiziell beschließen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was soll in Abu Dhabi stattdessen passieren?",
+       "optionen": [
+        "ein bindendes Abkommen",
+        "freiwillige Verpflichtungen",
+        "gar nichts"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Zwischen 2015 und 2024 haben über 961 Millionen Menschen neu Zugang zu Trinkwasser erhalten.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Finanzierungslücke beträgt rund 6,7 Milliarden Dollar.",
+       "richtig": false,
+       "erkl": "Sie wird auf rund 6,7 Billionen Dollar geschätzt."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was ändert sich ab 2031?",
+       "loesung": "Die UNO will die Wasserkonferenzen alle drei Jahre abhalten."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wer richtet die Konferenz aus?",
+         "die Emirate und der Senegal"
+        ],
+        [
+         "Wo findet die nächste Konferenz statt?",
+         "2028 in Duschanbe"
+        ],
+        [
+         "Wie stark müsste sich das Tempo erhöhen?",
+         "etwa um das Vierfache"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Ist eine Konferenz ohne bindendes Abkommen sinnvoll?",
+      "Wer sollte die Finanzierungslücke schließen: Staaten, Unternehmen oder internationale Organisationen?",
+      "Welche Rolle spielt Wasser in der Politik deines Herkunftslandes?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Verben mit Präposition",
+       "anweisung": "Welche Präposition gehört zum Verb?",
+       "paare": [
+        [
+         "beraten",
+         "über + Akkusativ"
+        ],
+        [
+         "sich einsetzen",
+         "für + Akkusativ"
+        ],
+        [
+         "abhängen",
+         "von + Dativ"
+        ],
+        [
+         "teilnehmen",
+         "an + Dativ"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Präpositionen mit Genitiv",
+       "anweisung": "Ergänze die passende Präposition.",
+       "items": [
+        {
+         "text": "___ der hohen Kosten fehlt vielen Ländern Geld. (= wegen)",
+         "loesung": [
+          "Aufgrund",
+          "Wegen"
+         ]
+        },
+        {
+         "text": "___ eines Abkommens gibt es freiwillige Zusagen. (= anstelle)",
+         "loesung": [
+          "Statt",
+          "Anstatt",
+          "Anstelle"
+         ]
+        },
+        {
+         "text": "___ der Konferenz finden viele Gespräche statt. (= in der Zeit)",
+         "loesung": [
+          "Während"
+         ]
+        }
+       ],
+       "regel": "Präpositionen mit Genitiv: wegen, aufgrund, trotz, während, statt/anstelle, innerhalb, außerhalb."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung: sich Sorgen machen, sich beschweren",
+       "anweisung": "Ergänze die Präposition.",
+       "items": [
+        {
+         "text": "Viele Fachleute machen sich Sorgen ___ die Wasserversorgung.",
+         "loesung": [
+          "um"
+         ]
+        },
+        {
+         "text": "Einige Organisationen beschweren sich ___ das langsame Tempo.",
+         "loesung": [
+          "über"
+         ]
+        },
+        {
+         "text": "Ein Abkommen, das ___ bindend ist, gibt es nicht. (Adjektiv zu „das Gesetz“)",
+         "loesung": [
+          "gesetzlich",
+          "rechtlich"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (05.12.): sich Sorgen machen um + Akk.; sich beschweren über + Akk.; das Gesetz → gesetzlich."
+      }
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "„Roman“: Ein neuer Blick ins Universum",
+     "text": "Die US-Raumfahrtbehörde NASA hat die ersten Bilder ihres neuen Weltraumteleskops „Nancy Grace Roman“ veröffentlicht. Das Observatorium war Ende August von Cape Canaveral in Florida aus gestartet; die Kosten belaufen sich auf über vier Milliarden US-Dollar. Seine Arbeitsposition liegt rund 1,5 Millionen Kilometer von der Erde entfernt, an einem Punkt, an dem es stabil um die Sonne kreisen kann.\n\nZu sehen sind unter anderem der Carinanebel, eine gewaltige Gas- und Staubwolke, in der neue Sterne entstehen, die sogenannte „Geistergalaxie“ Fornax A sowie ein Ausschnitt der Milchstraße.\n\nDie Stärke des Teleskops liegt in seinem außergewöhnlich großen Sichtfeld: Roman kann auf einer einzigen Aufnahme ein Vielfaches der Himmelsfläche erfassen, die das Hubble-Teleskop abbildet. Forschende erhoffen sich davon Tausende neu entdeckte Exoplaneten sowie neue Erkenntnisse über die Dunkle Energie, die für die beschleunigte Ausdehnung des Universums verantwortlich gemacht wird. Benannt ist das Teleskop nach der Astronomin Nancy Grace Roman, die als „Mutter des Hubble-Teleskops“ gilt. In den kommenden Jahren soll Roman große Teile des Himmels systematisch durchmustern.",
+     "vokabeln": [
+      {
+       "de": "sich belaufen auf",
+       "im_text": "belaufen",
+       "erkl": "betragen (bei Zahlen und Kosten)"
+      },
+      {
+       "de": "gewaltig",
+       "im_text": "gewaltige",
+       "erkl": "sehr groß, enorm"
+      },
+      {
+       "de": "das Sichtfeld",
+       "im_text": "Sichtfeld",
+       "erkl": "der Bereich, den man auf einmal sehen kann"
+      },
+      {
+       "de": "erfassen",
+       "im_text": "erfassen",
+       "erkl": "aufnehmen, registrieren"
+      },
+      {
+       "de": "die Erkenntnis",
+       "im_text": "Erkenntnisse",
+       "erkl": "neues Wissen, eine neue Einsicht"
+      },
+      {
+       "de": "die Ausdehnung",
+       "im_text": "Ausdehnung",
+       "erkl": "das Größerwerden, die Ausweitung"
+      },
+      {
+       "de": "gelten als",
+       "im_text": "gilt",
+       "erkl": "von vielen so gesehen werden"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wonach ist das Teleskop benannt?",
+       "optionen": [
+        "nach einer Astronomin",
+        "nach einer Stadt",
+        "nach einer Galaxie"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Roman hat ein kleineres Sichtfeld als Hubble.",
+       "richtig": false,
+       "erkl": "Es kann ein Vielfaches der Himmelsfläche erfassen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Im Carinanebel entstehen neue Sterne.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was erhoffen sich die Forschenden?",
+       "loesung": "Tausende neue Exoplaneten und neue Erkenntnisse über die Dunkle Energie."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wofür wird die Dunkle Energie verantwortlich gemacht?",
+       "loesung": "Für die beschleunigte Ausdehnung des Universums."
+      }
+     ],
+     "diskussion": [
+      "Rechtfertigt der wissenschaftliche Nutzen die hohen Kosten?",
+      "Sollte Grundlagenforschung vor allem staatlich finanziert werden?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Verben mit Präposition",
+       "anweisung": "Ergänze die Präposition.",
+       "items": [
+        {
+         "text": "Die Forschenden erhoffen sich viel ___ dem Teleskop.",
+         "loesung": [
+          "von"
+         ]
+        },
+        {
+         "text": "Die Kosten belaufen sich ___ über vier Milliarden Dollar.",
+         "loesung": [
+          "auf"
+         ]
+        },
+        {
+         "text": "Die Dunkle Energie wird ___ die Ausdehnung verantwortlich gemacht.",
+         "loesung": [
+          "für"
+         ]
+        },
+        {
+         "text": "Das Teleskop ist ___ einer Astronomin benannt.",
+         "loesung": [
+          "nach"
+         ]
+        }
+       ],
+       "regel": "sich erhoffen von + Dat., sich belaufen auf + Akk., verantwortlich machen für + Akk., benennen nach + Dat."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wer …, der … / Wem …, der …",
+       "anweisung": "Ergänze Wer oder Wem.",
+       "items": [
+        {
+         "text": "___ sich für das All interessiert, sollte sich die Bilder ansehen.",
+         "loesung": [
+          "Wer"
+         ]
+        },
+        {
+         "text": "___ die Bilder gefallen, der wird auch die Milchstraße lieben.",
+         "loesung": [
+          "Wem"
+         ]
+        },
+        {
+         "text": "___ man die Aufnahmen zeigt, der staunt.",
+         "loesung": [
+          "Wem"
+         ]
+        }
+       ],
+       "regel": "Wer … (Nominativ), der …; Wem … (Dativ), der/dem … – das Pronomen im Hauptsatz richtet sich nach dessen Verb."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "gegenüber",
+       "anweisung": "Wähle die richtige Stellung.",
+       "items": [
+        {
+         "text": "Die NASA ist … sehr offen. (wir)",
+         "optionen": [
+          "gegenüber uns",
+          "uns gegenüber"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Viele sind … skeptisch. (das Projekt → es)",
+         "optionen": [
+          "ihm gegenüber",
+          "gegenüber ihm"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich bin … neugierig. (die Bilder → sie)",
+         "optionen": [
+          "gegenüber ihnen",
+          "ihnen gegenüber"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "gegenüber + Pronomen: nachgestellt (ihm gegenüber). Mit Nomen meist davor (gegenüber den Kunden), nachgestellt ist auch möglich."
+      }
+     ]
+    },
+    {
+     "kategorie": "Bildung",
+     "titel": "„Tumo“: Kostenloses Digital-Lernen in Potsdam",
+     "text": "In Potsdam entsteht ein neues Lernzentrum für Jugendliche: „Tumo“. Ab dem kommenden Frühjahr sollen dort Hunderte Teenager kostenlos lernen können, wie man programmiert, digitale Designs gestaltet oder Filme dreht. Das Zentrum wird im neuen Kreativquartier der Stadt eingerichtet. Seit Montag ist die Internetseite online; Jugendliche können sich bereits für kostenlose Kurse und Workshops anmelden. Ein genaues Eröffnungsdatum steht noch nicht fest.\n\nDas Konzept stammt ursprünglich aus Armenien, wo das erste Tumo-Zentrum 2011 in Jerewan eröffnet wurde. Inzwischen gibt es Tumo-Zentren in mehreren Ländern, unter anderem in Frankreich und Deutschland. Angesprochen sind vor allem Jugendliche im Alter von etwa zwölf bis 18 Jahren. Typisch ist, dass die Jugendlichen in ihrer Freizeit kommen und ihren Lernweg weitgehend selbst bestimmen: Sie arbeiten teils selbstständig am Computer, teils in Workshops mit Fachleuten.\n\nDamit greift das Angebot eine bekannte bildungspolitische Frage auf: Wie lassen sich digitale Kompetenzen vermitteln, für die im regulären Schulalltag oft zu wenig Zeit bleibt? Ob das Modell die Erwartungen erfüllt, wird sich ab dem Frühjahr zeigen.",
+     "vokabeln": [
+      {
+       "de": "einrichten",
+       "im_text": "eingerichtet",
+       "erkl": "aufbauen und ausstatten"
+      },
+      {
+       "de": "sich anmelden",
+       "im_text": "anmelden",
+       "erkl": "sich offiziell für etwas eintragen"
+      },
+      {
+       "de": "ursprünglich",
+       "im_text": "ursprünglich",
+       "erkl": "am Anfang, zuerst"
+      },
+      {
+       "de": "weitgehend",
+       "im_text": "weitgehend",
+       "erkl": "zum größten Teil"
+      },
+      {
+       "de": "aufgreifen",
+       "im_text": "greift",
+       "erkl": "ein Thema aufnehmen und behandeln"
+      },
+      {
+       "de": "vermitteln",
+       "im_text": "vermitteln",
+       "erkl": "Wissen an andere weitergeben"
+      },
+      {
+       "de": "die Erwartung",
+       "im_text": "Erwartungen",
+       "erkl": "was man hofft oder glaubt, dass passiert"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was kostet das Angebot für die Jugendlichen?",
+       "optionen": [
+        "nichts",
+        "50 Euro im Monat",
+        "das ist noch unklar"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Tumo-Konzept stammt aus Armenien.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Zentrum ist seit Montag geöffnet.",
+       "richtig": false,
+       "erkl": "Seit Montag ist nur die Internetseite online; das Zentrum startet im Frühjahr."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was können Jugendliche dort lernen?",
+       "loesung": "Programmieren, digitale Designs gestalten und Filme drehen."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie lernen die Jugendlichen bei Tumo?",
+       "loesung": "Sie bestimmen ihren Lernweg weitgehend selbst, teils allein am Computer, teils in Workshops mit Fachleuten."
+      }
+     ],
+     "diskussion": [
+      "Sollte Programmieren ein Pflichtfach in der Schule sein?",
+      "Lernen Jugendliche besser, wenn sie ihren Lernweg selbst bestimmen?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Verben mit Präposition",
+       "anweisung": "Welche Präposition gehört zum Verb?",
+       "paare": [
+        [
+         "sich anmelden",
+         "für + Akkusativ"
+        ],
+        [
+         "sich bewerben",
+         "um + Akkusativ"
+        ],
+        [
+         "teilnehmen",
+         "an + Dativ"
+        ],
+        [
+         "stammen",
+         "aus + Dativ"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung: Verben mit Präposition",
+       "anweisung": "Ergänze die Präposition.",
+       "items": [
+        {
+         "text": "In den Workshops kann man sich ___ anderen Jugendlichen anfreunden.",
+         "loesung": [
+          "mit"
+         ]
+        },
+        {
+         "text": "Eltern machen sich oft Sorgen ___ die Bildschirmzeit ihrer Kinder.",
+         "loesung": [
+          "um"
+         ]
+        },
+        {
+         "text": "Manche Lehrkräfte beschweren sich ___ zu wenig Zeit für digitale Themen.",
+         "loesung": [
+          "über"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (05.12.): sich anfreunden mit + Dat.; sich Sorgen machen um + Akk.; sich beschweren über + Akk."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Präpositionen mit Genitiv",
+       "anweisung": "Wähle die passende Präposition.",
+       "items": [
+        {
+         "text": "… des großen Interesses gibt es schon viele Anmeldungen.",
+         "optionen": [
+          "Aufgrund",
+          "Durch"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "… des regulären Unterrichts bleibt oft wenig Zeit für Digitales.",
+         "optionen": [
+          "Außer",
+          "Innerhalb"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "… eines Schulfachs ist Tumo ein Freizeitangebot.",
+         "optionen": [
+          "Seit",
+          "Statt"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Präpositionen mit Genitiv: wegen, aufgrund, trotz, während, statt/anstelle, innerhalb, außerhalb."
+      }
+     ]
+    },
+    {
+     "kategorie": "Gesellschaft",
+     "titel": "Kalifornien: Recht auf einen Menschen am Telefon",
+     "text": "Wer bei einer Hotline anruft und nur mit einem Sprachcomputer spricht, kennt die Frustration. In Kalifornien sollen Verbraucherinnen und Verbraucher künftig einen Anspruch auf einen echten Menschen haben: Ab dem 1. Januar 2027 gilt dort der „Right to Human Customer Service Act“, auch bekannt als AB 1609. Gouverneur Gavin Newsom hat das Gesetz bereits Ende September unterzeichnet.\n\nDie Regelung betrifft allerdings nur große Unternehmen; kleinere Firmen sind ausgenommen. Im Kern geht es darum, dass Kundinnen und Kunden auf Wunsch mit einem Menschen statt mit einer Maschine sprechen können. Hintergrund ist der zunehmende Einsatz automatisierter Systeme und KI-Chatbots im Kundenservice, mit denen Unternehmen Personalkosten sparen wollen.\n\nDas Gesetz wirft grundsätzliche Fragen auf: Wie viel Automatisierung ist im Umgang mit Kundinnen und Kunden zumutbar? Und wer trägt die Kosten, wenn wieder mehr Personal eingestellt werden muss? Da Kalifornien in der Technologiebranche oft eine Vorreiterrolle spielt, dürfte die Debatte auch in anderen Regionen aufmerksam verfolgt werden. Ob die Regel tatsächlich zu besserem Service führt, wird sich erst in der Praxis zeigen.",
+     "vokabeln": [
+      {
+       "de": "der Anspruch",
+       "im_text": "Anspruch",
+       "erkl": "das Recht, etwas zu bekommen"
+      },
+      {
+       "de": "unterzeichnen",
+       "im_text": "unterzeichnet",
+       "erkl": "offiziell unterschreiben"
+      },
+      {
+       "de": "ausgenommen",
+       "im_text": "ausgenommen",
+       "erkl": "nicht betroffen; die Regel gilt nicht für sie"
+      },
+      {
+       "de": "der Einsatz",
+       "im_text": "Einsatz",
+       "erkl": "die Nutzung, die Verwendung"
+      },
+      {
+       "de": "zumutbar",
+       "im_text": "zumutbar",
+       "erkl": "so, dass man es von jemandem erwarten kann"
+      },
+      {
+       "de": "die Vorreiterrolle",
+       "im_text": "Vorreiterrolle",
+       "erkl": "man macht etwas als Erster, andere folgen"
+      },
+      {
+       "de": "verfolgen",
+       "im_text": "verfolgt",
+       "erkl": "hier: genau beobachten"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Für wen gilt das Gesetz?",
+       "optionen": [
+        "für alle Firmen",
+        "nur für große Unternehmen",
+        "nur für Behörden"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Gesetz gilt schon seit September.",
+       "richtig": false,
+       "erkl": "Unterzeichnet wurde es Ende September; es gilt ab dem 1. Januar 2027."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Gesetz ist auch als AB 1609 bekannt.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Welche grundsätzlichen Fragen wirft das Gesetz auf?",
+       "loesung": "Wie viel Automatisierung zumutbar ist und wer die Kosten für mehr Personal trägt."
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum setzen Unternehmen Chatbots ein?",
+       "loesung": "Um Personalkosten zu sparen."
+      }
+     ],
+     "diskussion": [
+      "Sollte es auch in der EU ein Recht auf menschlichen Kundenservice geben?",
+      "Wo ist KI im Kundenservice hilfreich, wo eher nicht?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung: Beschwerde und Gesetz",
+       "anweisung": "Ergänze das passende Wort.",
+       "items": [
+        {
+         "text": "Viele Kunden ___ sich über lange Warteschleifen. (sich beschweren)",
+         "loesung": [
+          "beschweren"
+         ]
+        },
+        {
+         "text": "Die Zahl der ___ (Nomen zu „sich beschweren“, Plural) ist hoch.",
+         "loesung": [
+          "Beschwerden"
+         ]
+        },
+        {
+         "text": "Ab 2027 ist ein menschlicher Ansprechpartner ___ vorgeschrieben. (Adjektiv zu „das Gesetz“)",
+         "loesung": [
+          "gesetzlich"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (05.12.): sich beschweren über + Akk. → die Beschwerde; das Gesetz → gesetzlich."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wer …, der … / Wem …, der …",
+       "anweisung": "Ergänze Wer oder Wem.",
+       "items": [
+        {
+         "text": "___ ein Chatbot nicht hilft, der kann ab 2027 einen Menschen verlangen.",
+         "loesung": [
+          "Wem"
+         ]
+        },
+        {
+         "text": "___ bei einer Hotline anruft, kennt das Problem.",
+         "loesung": [
+          "Wer"
+         ]
+        },
+        {
+         "text": "___ das Gesetz nicht gefällt, der kann sich beschweren.",
+         "loesung": [
+          "Wem"
+         ]
+        }
+       ],
+       "regel": "Wer … (Nominativ), der …; Wem … (Dativ), der/dem … – das Pronomen im Hauptsatz richtet sich nach dessen Verb."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "gegenüber",
+       "anweisung": "Wähle die richtige Stellung.",
+       "items": [
+        {
+         "text": "Viele Kunden sind … misstrauisch. (die Chatbots → sie)",
+         "optionen": [
+          "ihnen gegenüber",
+          "gegenüber ihnen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Das Unternehmen verhält sich … fair. (der Kunde → er)",
+         "optionen": [
+          "gegenüber ihm",
+          "ihm gegenüber"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Firma war … nicht ehrlich. (ich)",
+         "optionen": [
+          "mir gegenüber",
+          "gegenüber mir"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "gegenüber + Pronomen: nachgestellt (ihm gegenüber). Mit Nomen meist davor (gegenüber den Kunden), nachgestellt ist auch möglich."
+      }
+     ]
+    },
+    {
+     "kategorie": "Technik",
+     "titel": "OpenEuroLLM: Europas offenes Sprachmodell",
+     "text": "Mit „Prelude 9B“ hat das europäische Konsortium OpenEuroLLM sein erstes eigenes KI-Sprachmodell vorgestellt. Das Modell umfasst neun Milliarden Parameter und wurde mit Daten in 35 Sprachen trainiert. Im Unterschied zu vielen kommerziellen Angeboten ist es weitgehend offen: Gewichte, Trainingscode und Trainingsprotokolle sind frei verfügbar, die Trainingsdaten bislang allerdings nur teilweise. Veröffentlicht wurde es unter der freien Lizenz Apache 2.0. Parameter sind, vereinfacht gesagt, die internen Stellgrößen, die ein Modell beim Training lernt.\n\nTrainiert wurde auf 1.024 Grafikprozessoren des Supercomputers Leonardo in Bologna. Dabei wuchs das sogenannte Kontextfenster von rund 4.000 auf etwa 262.000 Tokens – das Modell kann also sehr lange Texte auf einmal verarbeiten. Dem Projekt gehörten zum Start rund 20 europäische Forschungseinrichtungen, Unternehmen und Rechenzentren an; das Budget lag bei 37,4 Millionen Euro, davon 20,6 Millionen aus dem EU-Programm „Digitales Europa“.\n\nAuffällig ist, dass rund 80 Prozent der Trainingsdaten aus englischen Texten, Mathematik und Programmcode bestehen. Zudem handelt es sich zunächst um ein Basismodell und nicht um einen Chatbot; eine weiter trainierte Version soll in den kommenden Wochen folgen.",
+     "vokabeln": [
+      {
+       "de": "das Konsortium",
+       "im_text": "Konsortium",
+       "erkl": "ein Zusammenschluss mehrerer Organisationen für ein Projekt"
+      },
+      {
+       "de": "umfassen",
+       "im_text": "umfasst",
+       "erkl": "enthalten, beinhalten"
+      },
+      {
+       "de": "kommerziell",
+       "im_text": "kommerziellen",
+       "erkl": "mit dem Ziel, Geld zu verdienen"
+      },
+      {
+       "de": "verfügbar",
+       "im_text": "verfügbar",
+       "erkl": "so, dass man es bekommen und benutzen kann"
+      },
+      {
+       "de": "bislang",
+       "im_text": "bislang",
+       "erkl": "bis jetzt"
+      },
+      {
+       "de": "auffällig",
+       "im_text": "Auffällig",
+       "erkl": "so, dass man es bemerkt"
+      },
+      {
+       "de": "sich handeln um",
+       "im_text": "handelt",
+       "erkl": "sein; es geht um"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viel Geld kam aus dem EU-Programm?",
+       "optionen": [
+        "37,4 Millionen Euro",
+        "20,6 Millionen Euro",
+        "9 Millionen Euro"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Alle Trainingsdaten sind vollständig veröffentlicht.",
+       "richtig": false,
+       "erkl": "Die Trainingsdaten sind bislang nur teilweise verfügbar."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Rund 80 Prozent der Daten sind englische Texte, Mathematik und Code.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was soll in den kommenden Wochen folgen?",
+       "loesung": "Eine weiter trainierte Version, die zum Chatten gedacht ist."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wo wurde das Modell trainiert?",
+       "loesung": "Auf dem Supercomputer Leonardo in Bologna."
+      }
+     ],
+     "diskussion": [
+      "Wie wichtig ist es, dass KI-Modelle offen und überprüfbar sind?",
+      "Sollten öffentliche Gelder eher in KI-Entwicklung oder in Bildung fließen?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Verben mit Präposition",
+       "anweisung": "Welche Präposition gehört zum Verb?",
+       "paare": [
+        [
+         "bestehen",
+         "aus + Dativ"
+        ],
+        [
+         "gehören",
+         "zu + Dativ"
+        ],
+        [
+         "sich handeln",
+         "um + Akkusativ"
+        ],
+        [
+         "profitieren",
+         "von + Dativ"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Präpositionen mit Genitiv",
+       "anweisung": "Ergänze die Präposition oder den Artikel.",
+       "items": [
+        {
+         "text": "___ des großen Rechenaufwands brauchte man einen Supercomputer. (= wegen)",
+         "loesung": [
+          "Aufgrund",
+          "Wegen"
+         ]
+        },
+        {
+         "text": "___ des Trainings wuchs das Kontextfenster. (= in der Zeit)",
+         "loesung": [
+          "Während"
+         ]
+        },
+        {
+         "text": "Trotz ___ offenen Lizenz sind nicht alle Daten verfügbar.",
+         "loesung": [
+          "der"
+         ]
+        }
+       ],
+       "regel": "Präpositionen mit Genitiv: wegen, aufgrund, trotz, während, statt/anstelle, innerhalb, außerhalb."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wer …, der … / Wem …, der …",
+       "anweisung": "Ergänze Wer oder Wem.",
+       "items": [
+        {
+         "text": "___ Datenschutz wichtig ist, dem gefällt ein offenes Modell.",
+         "loesung": [
+          "Wem"
+         ]
+        },
+        {
+         "text": "___ das Modell testen will, kann es herunterladen.",
+         "loesung": [
+          "Wer"
+         ]
+        },
+        {
+         "text": "___ Englisch nicht liegt, der hofft auf mehr Daten in anderen Sprachen.",
+         "loesung": [
+          "Wem"
+         ]
+        }
+       ],
+       "regel": "Wer … (Nominativ), der …; Wem … (Dativ), der/dem … – das Pronomen im Hauptsatz richtet sich nach dessen Verb."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-05",
    "nachrichten": [
     {
@@ -1991,993 +2825,6 @@ window.NACHRICHTEN = {
         }
        ],
        "regel": "Der Fall richtet sich nach dem Verb im Nebensatz: haben → Wer (Nom.), einstellen → Wen (Akk.), fehlen / kündigen → Wem (Dat.)."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-28",
-   "nachrichten": [
-    {
-     "kategorie": "Politik",
-     "titel": "Neuseeland: Patt im Parlament macht Newcomer zum Königsmacher",
-     "text": "Drei Wochen nach der Parlamentswahl vom 7. November steht in Neuseeland das amtliche Endergebnis fest – und es verschärft die Lage für Premierminister Christopher Luxon. Sein Mitte-rechts-Bündnis aus National Party, ACT und New Zealand First kommt nur noch auf 65 der 130 Sitze und verfehlt damit die absolute Mehrheit um einen einzigen Sitz. Größte Kraft bleibt Luxons National Party mit 40 Sitzen, ACT und New Zealand First kommen auf 13 beziehungsweise 12. Das linke Lager aus Labour, Grünen und Te Pāti Māori erreicht 58 Sitze. Am Wahlabend hatte es noch nach einer knappen Mehrheit für die Regierung ausgesehen.\n\nZur entscheidenden Kraft wird damit die Opportunity Party, die mit gut sechs Prozent erstmals ins Parlament eingezogen ist und sieben Abgeordnete stellt. Parteichefin Qiulae Wong kann nun Bedingungen stellen. Im Zentrum ihres Programms steht eine Bodenwertsteuer, also eine Abgabe auf den Wert von Grundstücken. Luxon führt die Regierungsgeschäfte vorerst kommissarisch weiter. Sollten die Gespräche scheitern, wären Neuwahlen nicht ausgeschlossen. Wong führt die Partei erst seit November 2025.",
-     "vokabeln": [
-      {
-       "de": "verschärfen",
-       "im_text": "verschärft",
-       "erkl": "eine Situation schwieriger oder ernster machen"
-      },
-      {
-       "de": "verfehlen",
-       "im_text": "verfehlt",
-       "erkl": "ein Ziel knapp nicht erreichen"
-      },
-      {
-       "de": "das Lager",
-       "im_text": "Lager",
-       "erkl": "hier: eine Gruppe von Parteien mit ähnlichen politischen Zielen"
-      },
-      {
-       "de": "einziehen in",
-       "im_text": "eingezogen",
-       "erkl": "hier: nach einer Wahl Mitglied im Parlament werden"
-      },
-      {
-       "de": "die Bedingung",
-       "im_text": "Bedingungen",
-       "erkl": "etwas, das erfüllt sein muss, bevor man zustimmt"
-      },
-      {
-       "de": "kommissarisch",
-       "im_text": "kommissarisch",
-       "erkl": "nur vorübergehend, bis eine neue Lösung gefunden ist"
-      },
-      {
-       "de": "ausgeschlossen sein",
-       "im_text": "ausgeschlossen",
-       "erkl": "unmöglich sein"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Um wie viele Sitze verfehlt Luxons Bündnis die Mehrheit?",
-       "optionen": [
-        "um einen",
-        "um sieben",
-        "um acht"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "mc",
-       "frage": "Welche Parteien gehören zum linken Lager?",
-       "optionen": [
-        "Labour, Grüne und Te Pāti Māori",
-        "National, ACT und New Zealand First",
-        "nur Labour"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Opportunity Party saß schon vor der Wahl im Parlament.",
-       "richtig": false,
-       "erkl": "Sie ist erstmals ins Parlament eingezogen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Luxon führt die Regierungsgeschäfte vorerst weiter.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was ist eine Bodenwertsteuer?",
-       "loesung": "eine Abgabe auf den Wert von Grundstücken"
-      }
-     ],
-     "diskussion": [
-      "Sollten kleine Parteien in einer Koalition so viel Einfluss haben dürfen? Begründe deine Meinung.",
-      "Hältst du eine Steuer auf den Wert von Grundstücken für gerecht?",
-      "Was spricht in so einer Lage für Neuwahlen, was dagegen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präpositionen",
-       "anweisung": "Ergänze die Präposition.",
-       "items": [
-        {
-         "text": "Luxon verhandelt ___ der Opportunity Party.",
-         "loesung": [
-          "mit"
-         ]
-        },
-        {
-         "text": "Die Partei setzt sich ___ eine Bodenwertsteuer ein.",
-         "loesung": [
-          "für"
-         ]
-        },
-        {
-         "text": "Die Mehrheit hängt ___ sieben Abgeordneten ab.",
-         "loesung": [
-          "von"
-         ]
-        },
-        {
-         "text": "Die Partei besteht ___ ihrer wichtigsten Forderung.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Viele Beobachter zweifeln ___ einer schnellen Einigung.",
-         "loesung": [
-          "an"
-         ]
-        }
-       ],
-       "regel": "Verben mit festen Präpositionen immer zusammen lernen: verhandeln mit + D, sich einsetzen für + A, abhängen von + D, bestehen auf + D, zweifeln an + D."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen mit Genitiv",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "___ des knappen Ergebnisses sind Neuwahlen möglich.",
-         "optionen": [
-          "Wegen",
-          "Weil",
-          "Obwohl"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ der Verhandlungen bleibt Luxon im Amt.",
-         "optionen": [
-          "Während",
-          "Als",
-          "Wenn"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ ihres kleinen Wahlergebnisses ist die Partei sehr mächtig.",
-         "optionen": [
-          "Trotz",
-          "Obwohl",
-          "Dass"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ einer Einigung könnte es Neuwahlen geben.",
-         "optionen": [
-          "Statt",
-          "Damit",
-          "Ob"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "wegen, trotz, während, innerhalb, außerhalb, infolge, statt + Genitiv. obwohl, weil, als, dass sind Konjunktionen – danach folgt ein Satz."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wem …, der … / Wer …, der …",
-       "anweisung": "Schreib „Wem“ oder „Wer“.",
-       "items": [
-        {
-         "text": "___ stabile Regierungen wichtig sind, der hofft auf eine schnelle Einigung.",
-         "loesung": [
-          "Wem"
-         ]
-        },
-        {
-         "text": "___ die Bodenwertsteuer nicht gefällt, der wählt eine andere Partei.",
-         "loesung": [
-          "Wem"
-         ]
-        },
-        {
-         "text": "___ neu im Parlament ist, der braucht Erfahrung.",
-         "loesung": [
-          "Wer"
-         ]
-        },
-        {
-         "text": "___ die Demokratie am Herzen liegt, der verfolgt die Verhandlungen genau.",
-         "loesung": [
-          "Wem"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (14.11.): Bei Dativ-Ausdrücken (am Herzen liegen, wichtig sein, gefallen) beginnt der Satz mit „Wem“, sonst mit „Wer“. Der zweite Teil beginnt mit „der“."
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Davis Cup: Italien kämpft sich zum vierten Mal in Folge ins Finale",
-     "text": "Titelverteidiger Italien hat beim Finalturnier des Davis Cups in Bologna erneut das Endspiel erreicht. Im Halbfinale setzten sich die Gastgeber am Freitag vor heimischem Publikum mit 2:1 gegen Tschechien durch – allerdings erst nach einem dramatischen Doppel. Lorenzo Musetti hatte Italien zunächst mit einem souveränen 6:3, 6:4 gegen Jakub Menšík in Führung gebracht, ehe Tschechien im zweiten Einzel ausglich.\n\nIm entscheidenden Doppel lagen Musetti und Andrea Vavassori gegen Jiří Lehečka und Tomáš Macháč zunächst mit einem Satz zurück. Sie drehten die Partie jedoch und gewannen mit 3:6, 6:1 und 7:6, wobei der Tiebreak mit 7:4 an sie ging. Bemerkenswert ist der Erfolg auch deshalb, weil Italien ohne seinen Topspieler Jannik Sinner antritt. Im Finale am Sonntag wartet der Sieger der Partie zwischen Spanien und Großbritannien, die heute ausgetragen wird. Gewinnt Italien, wäre es der vierte Titel in Folge, nachdem die Mannschaft den Pokal bereits 2023, 2024 und 2025 geholt hat.",
-     "vokabeln": [
-      {
-       "de": "der Titelverteidiger",
-       "im_text": "Titelverteidiger",
-       "erkl": "das Team, das den letzten Wettbewerb gewonnen hat"
-      },
-      {
-       "de": "sich durchsetzen",
-       "im_text": "setzten sich",
-       "erkl": "am Ende gegen einen starken Gegner gewinnen"
-      },
-      {
-       "de": "souverän",
-       "im_text": "souveränen",
-       "erkl": "überlegen und ohne große Probleme"
-      },
-      {
-       "de": "ausgleichen",
-       "im_text": "ausglich",
-       "erkl": "den gleichen Spielstand wie der Gegner erreichen"
-      },
-      {
-       "de": "zurückliegen",
-       "im_text": "zurück",
-       "erkl": "im Spielstand hinter dem Gegner sein"
-      },
-      {
-       "de": "eine Partie drehen",
-       "im_text": "drehten die Partie",
-       "erkl": "ein Spiel, das man fast verloren hatte, doch noch gewinnen"
-      },
-      {
-       "de": "austragen",
-       "im_text": "ausgetragen",
-       "erkl": "einen Wettkampf stattfinden lassen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie endete Musettis Einzel?",
-       "optionen": [
-        "6:3, 6:4",
-        "3:6, 6:1, 7:6",
-        "7:4"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Italien lag im Doppel zunächst mit einem Satz zurück.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Jannik Sinner hat im Doppel gespielt.",
-       "richtig": false,
-       "erkl": "Italien tritt ohne Sinner an."
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist der Erfolg besonders bemerkenswert?",
-       "loesung": "Weil Italien ohne seinen Topspieler Jannik Sinner antritt."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer ist Italiens Finalgegner?",
-         "der Sieger aus Spanien gegen Großbritannien"
-        ],
-        [
-         "Wie ging der Tiebreak aus?",
-         "7:4 für Italien"
-        ],
-        [
-         "Wo findet das Finalturnier statt?",
-         "in Bologna"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Ist eine Mannschaft ohne ihren Star manchmal sogar stärker? Warum?",
-      "Welche Rolle spielt das Heimpublikum bei so einem Turnier?",
-      "Interessierst du dich eher für Einzel- oder für Mannschaftssport?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "gegenüber – nachgestellt",
-       "anweisung": "Wähle die richtige Wortstellung.",
-       "items": [
-        {
-         "text": "Die Fans waren ___ sehr freundlich. (er)",
-         "optionen": [
-          "ihm gegenüber",
-          "gegenüber ihm"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der Trainer ist ___ immer ehrlich. (wir)",
-         "optionen": [
-          "uns gegenüber",
-          "gegenüber uns"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Sie war ___ stets respektvoll. (ich)",
-         "optionen": [
-          "mir gegenüber",
-          "gegenüber mir"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Das Publikum hat sich ___ fair verhalten. (sie, Plural)",
-         "optionen": [
-          "ihnen gegenüber",
-          "gegenüber ihnen"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (14.11.): gegenüber steht nach dem Pronomen: mir gegenüber, ihm gegenüber, uns gegenüber."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präpositionen",
-       "anweisung": "Ergänze die Präposition.",
-       "items": [
-        {
-         "text": "Italien trifft im Finale ___ Spanien oder Großbritannien.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Die Fans freuen sich ___ das Finale am Sonntag.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Die Spieler haben lange ___ den Sieg gekämpft.",
-         "loesung": [
-          "um"
-         ]
-        },
-        {
-         "text": "Musetti hat sich ___ dem Publikum bedankt.",
-         "loesung": [
-          "bei"
-         ]
-        }
-       ],
-       "regel": "treffen auf + A, sich freuen auf + A (Zukunft), kämpfen um + A, sich bedanken bei + D."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Synonyme",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "das Endspiel",
-         "das Finale"
-        ],
-        [
-         "souverän",
-         "überlegen"
-        ],
-        [
-         "in Folge",
-         "hintereinander"
-        ],
-        [
-         "die Partie",
-         "das Spiel"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Politik",
-     "titel": "Bundestag beschließt Rekordhaushalt für 2027",
-     "text": "Nach langem Ringen hat der Bundestag am Freitag den Bundeshaushalt für 2027 verabschiedet. In namentlicher Abstimmung votierten 316 Abgeordnete dafür und 260 dagegen; zunächst war im Plenum von 317 Ja-Stimmen die Rede gewesen, die Zahl wurde später korrigiert. Der Etat von Finanzminister Lars Klingbeil (SPD) sieht im Kernhaushalt Ausgaben von rund 556 Milliarden Euro vor – etwas mehr als im Regierungsentwurf vom September, der 555,4 Milliarden Euro vorgesehen hatte. Die Neuverschuldung steigt dort von 98 auf etwa 123 Milliarden Euro. Rechnet man die Sondervermögen für Infrastruktur und Bundeswehr hinzu, sind es mehr als 210 Milliarden Euro.\n\nZusammen mit dem Haushalt wurde das Haushaltsbegleitgesetz beschlossen. Es senkt ab Anfang 2027 die Stromsteuer und führt ab 2028 eine Steuer auf zuckerhaltige Getränke ein. Unterstützt wurde es von CDU/CSU und SPD, während AfD, Grüne und Linke dagegen stimmten. Bis zur Einigung musste die Koalition nach zähen Verhandlungen eine Lücke von 34 Milliarden Euro im Etat schließen.",
-     "vokabeln": [
-      {
-       "de": "verabschieden",
-       "im_text": "verabschiedet",
-       "erkl": "ein Gesetz endgültig beschließen"
-      },
-      {
-       "de": "namentlich",
-       "im_text": "namentlicher",
-       "erkl": "so, dass man von jedem Abgeordneten weiß, wie er abgestimmt hat"
-      },
-      {
-       "de": "der Etat",
-       "im_text": "Etat",
-       "erkl": "der Plan, wie viel Geld ein Staat einnimmt und ausgibt; der Haushalt"
-      },
-      {
-       "de": "die Neuverschuldung",
-       "im_text": "Neuverschuldung",
-       "erkl": "die neuen Schulden, die ein Staat in einem Jahr macht"
-      },
-      {
-       "de": "das Sondervermögen",
-       "im_text": "Sondervermögen",
-       "erkl": "ein eigener Geldtopf außerhalb des normalen Haushalts für bestimmte Aufgaben"
-      },
-      {
-       "de": "zuckerhaltig",
-       "im_text": "zuckerhaltige",
-       "erkl": "mit Zucker darin"
-      },
-      {
-       "de": "die Lücke",
-       "im_text": "Lücke",
-       "erkl": "hier: Geld, das im Plan fehlt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Abgeordnete stimmten für den Haushalt?",
-       "optionen": [
-        "260",
-        "316",
-        "556"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Stromsteuer steigt ab 2027.",
-       "richtig": false,
-       "erkl": "Sie wird ab Anfang 2027 gesenkt."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Ab 2028 soll es eine Steuer auf zuckerhaltige Getränke geben.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie hoch ist die Neuverschuldung mit den Sondervermögen?",
-       "loesung": "mehr als 210 Milliarden Euro"
-      },
-      {
-       "typ": "mc",
-       "frage": "Welche Parteien stimmten gegen das Begleitgesetz?",
-       "optionen": [
-        "AfD, Grüne und Linke",
-        "CDU/CSU und SPD",
-        "nur die AfD"
-       ],
-       "richtig": 0
-      }
-     ],
-     "diskussion": [
-      "Hältst du eine Zuckersteuer für ein gutes Mittel, um die Gesundheit zu fördern?",
-      "Darf ein Staat für Investitionen hohe Schulden machen?",
-      "Wofür sollte der Staat mehr Geld ausgeben – zum Beispiel für Bildung oder für Gesundheit?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen mit Genitiv",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "___ der hohen Schulden hat der Bundestag zugestimmt.",
-         "optionen": [
-          "Trotz",
-          "Obwohl",
-          "Weil"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ der Debatte gab es viel Streit.",
-         "optionen": [
-          "Während",
-          "Als",
-          "Wenn"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ der Lücke im Haushalt musste die Koalition sparen.",
-         "optionen": [
-          "Wegen",
-          "Weil",
-          "Da"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ der niedrigeren Stromsteuer zahlen viele Haushalte ab 2027 weniger.",
-         "optionen": [
-          "Infolge",
-          "Damit",
-          "Dass"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "wegen, trotz, während, innerhalb, außerhalb, infolge, statt + Genitiv. obwohl, weil, als, dass sind Konjunktionen – danach folgt ein Satz."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präpositionen",
-       "anweisung": "Ergänze die Präposition.",
-       "items": [
-        {
-         "text": "316 Abgeordnete haben ___ den Etat gestimmt.",
-         "loesung": [
-          "für"
-         ]
-        },
-        {
-         "text": "Die Opposition stimmte ___ das Gesetz.",
-         "loesung": [
-          "gegen"
-         ]
-        },
-        {
-         "text": "Die Zuckersteuer soll ___ einer gesünderen Ernährung beitragen.",
-         "loesung": [
-          "zu"
-         ]
-        },
-        {
-         "text": "Der Minister gab im Bundestag Auskunft ___ die Zahlen.",
-         "loesung": [
-          "über"
-         ]
-        }
-       ],
-       "regel": "stimmen für/gegen + A, beitragen zu + D. Wiederholung (14.11.): Auskunft geben über + A."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wem …, der … / Wer …, der …",
-       "anweisung": "Schreib „Wem“ oder „Wer“.",
-       "items": [
-        {
-         "text": "___ Gesundheit am Herzen liegt, der begrüßt die Zuckersteuer.",
-         "loesung": [
-          "Wem"
-         ]
-        },
-        {
-         "text": "___ viel Strom verbraucht, der spart ab 2027.",
-         "loesung": [
-          "Wer"
-         ]
-        },
-        {
-         "text": "___ die Schulden zu hoch sind, der kritisiert den Haushalt.",
-         "loesung": [
-          "Wem"
-         ]
-        },
-        {
-         "text": "___ gegen das Gesetz ist, der stimmt mit Nein.",
-         "loesung": [
-          "Wer"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (14.11.): Bei Dativ-Ausdrücken (am Herzen liegen, wichtig sein, gefallen) beginnt der Satz mit „Wem“, sonst mit „Wer“. Der zweite Teil beginnt mit „der“."
-      }
-     ]
-    },
-    {
-     "kategorie": "Gesellschaft",
-     "titel": "Arbeitsmarkt: Saisonaler Rückgang, aber keine Trendwende",
-     "text": "Die Zahl der Arbeitslosen in Deutschland ist im November leicht gesunken. Nach Angaben der Bundesagentur für Arbeit (BA) waren 2,936 Millionen Menschen ohne Job, 19.000 weniger als im Oktober. Die Arbeitslosenquote fiel auf 6,2 Prozent. Ein Grund zur Entwarnung ist das allerdings nicht: Der Rückgang ist vor allem jahreszeitlich bedingt. Ein solches Minus ist im Herbst üblich, bevor die Arbeitslosigkeit im Winter – etwa auf dem Bau – meist wieder zunimmt. Im Vergleich zum Vorjahr gibt es sogar 51.000 Arbeitslose mehr.\n\nBA-Vorstand Daniel Terzenbach erklärte bei der Vorstellung der Zahlen, die leichte konjunkturelle Erholung führe auch im November nicht zu einer Belebung am Arbeitsmarkt. Vielmehr setzten sich die Trends der vergangenen Monate fort. Rund 1,07 Millionen Menschen bezogen nach Hochrechnung der BA Arbeitslosengeld, 84.000 mehr als vor einem Jahr. Bei der Bundesagentur waren zugleich 646.000 offene Stellen gemeldet. Zur Einordnung: Die Quote gibt an, welcher Anteil aller Erwerbspersonen offiziell arbeitslos gemeldet ist.",
-     "vokabeln": [
-      {
-       "de": "die Entwarnung",
-       "im_text": "Entwarnung",
-       "erkl": "die Nachricht, dass eine Gefahr vorbei ist"
-      },
-      {
-       "de": "jahreszeitlich bedingt",
-       "im_text": "jahreszeitlich bedingt",
-       "erkl": "von der Jahreszeit abhängig, jedes Jahr ähnlich"
-      },
-      {
-       "de": "konjunkturell",
-       "im_text": "konjunkturelle",
-       "erkl": "die allgemeine Entwicklung der Wirtschaft betreffend"
-      },
-      {
-       "de": "die Erholung",
-       "im_text": "Erholung",
-       "erkl": "hier: die Wirtschaft wird nach einer schwachen Zeit wieder stärker"
-      },
-      {
-       "de": "die Belebung",
-       "im_text": "Belebung",
-       "erkl": "es kommt wieder mehr Aktivität und Bewegung"
-      },
-      {
-       "de": "beziehen",
-       "im_text": "bezogen",
-       "erkl": "hier: Geld regelmäßig bekommen, zum Beispiel vom Staat"
-      },
-      {
-       "de": "sich fortsetzen",
-       "im_text": "setzten sich",
-       "erkl": "weitergehen, nicht aufhören"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie hoch ist die Arbeitslosenquote?",
-       "optionen": [
-        "6,2 Prozent",
-        "5,09 Prozent",
-        "2,9 Prozent"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im Vergleich zum Vorjahr ist die Arbeitslosigkeit gesunken.",
-       "richtig": false,
-       "erkl": "Es gibt 51.000 Arbeitslose mehr als vor einem Jahr."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Rückgang im November ist vor allem jahreszeitlich bedingt.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was sagt Terzenbach über die Erholung der Wirtschaft?",
-       "loesung": "Sie führt nicht zu einer Belebung am Arbeitsmarkt."
-      },
-      {
-       "typ": "mc",
-       "frage": "Wie viele Menschen bezogen Arbeitslosengeld?",
-       "optionen": [
-        "rund 1,07 Millionen",
-        "2,936 Millionen",
-        "646.000"
-       ],
-       "richtig": 0
-      }
-     ],
-     "diskussion": [
-      "Welche Berufe haben deiner Meinung nach in Zukunft gute Chancen?",
-      "Wie sollte der Staat Menschen helfen, die lange arbeitslos sind?",
-      "Sollten Arbeitsuchende bereit sein, für eine Stelle umzuziehen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präpositionen",
-       "anweisung": "Ergänze die Präposition.",
-       "items": [
-        {
-         "text": "Die Erholung führt nicht ___ einer Belebung.",
-         "loesung": [
-          "zu"
-         ]
-        },
-        {
-         "text": "Die Zahlen beziehen sich ___ den November.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Viele Menschen suchen ___ einer neuen Stelle.",
-         "loesung": [
-          "nach"
-         ]
-        },
-        {
-         "text": "Die BA warnt ___ zu viel Optimismus.",
-         "loesung": [
-          "vor"
-         ]
-        },
-        {
-         "text": "Viele Arbeitslose bewerben sich ___ mehrere Stellen gleichzeitig.",
-         "loesung": [
-          "auf",
-          "um"
-         ]
-        }
-       ],
-       "regel": "führen zu + D, sich beziehen auf + A, suchen nach + D, warnen vor + D, sich bewerben auf/um + A."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen mit Genitiv",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "___ der leichten Erholung steigt die Arbeitslosigkeit im Jahresvergleich.",
-         "optionen": [
-          "Trotz",
-          "Obwohl",
-          "Weil"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ eines Jahres ist die Zahl um 51.000 gestiegen.",
-         "optionen": [
-          "Innerhalb",
-          "Indem",
-          "Inzwischen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ der schwachen Konjunktur stellen viele Firmen weniger ein.",
-         "optionen": [
-          "Wegen",
-          "Weil",
-          "Dass"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ des Winters gibt es in manchen Branchen weniger Arbeit.",
-         "optionen": [
-          "Während",
-          "Als",
-          "Wenn"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "wegen, trotz, während, innerhalb, außerhalb, infolge, statt + Genitiv. obwohl, weil, als, dass sind Konjunktionen – danach folgt ein Satz."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "sinken",
-         "steigen"
-        ],
-        [
-         "die Erholung",
-         "der Abschwung"
-        ],
-        [
-         "befristet",
-         "unbefristet"
-        ],
-        [
-         "einstellen",
-         "entlassen"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Umwelt",
-     "titel": "Tankerunglück vor Ibiza: Spanien aktiviert Notfallplan",
-     "text": "Vor der Baleareninsel Ibiza ist am Donnerstag der unter maltesischer Flagge fahrende Tanker „Med Emre“ gesunken. Das Schiff war mit rund 7000 Tonnen Diesel von Algeciras nach Barcelona unterwegs, als etwa 46 Kilometer vor der Küste aus noch ungeklärter Ursache Wasser in den Rumpf eindrang. Das Schiff geriet in den frühen Morgenstunden in Seenot und ging unter. Ein Besatzungsmitglied kam ums Leben, mehrere weitere wurden leicht verletzt.\n\nDie spanischen Behörden entdeckten einen knapp fünf Kilometer langen Ölfilm und aktivierten den staatlichen Notfallmechanismus gegen Meeresverschmutzung. Die Regierung betonte jedoch, dass damit noch keine Verschmutzung an der Küste festgestellt worden sei. Unklar ist, wie viel Treibstoff sich noch im Wrack befindet; Berichten zufolge könnten die Tanks intakt sein. Experten weisen darauf hin, dass das Mittelmeer als fast geschlossenes und stark befahrenes Meer besonders empfindlich auf Ölverschmutzung reagiert. Für die Balearen, die stark vom Tourismus und von der Fischerei leben, steht damit viel auf dem Spiel.",
-     "vokabeln": [
-      {
-       "de": "eindringen",
-       "im_text": "eindrang",
-       "erkl": "in etwas hineinkommen, obwohl es nicht sein soll"
-      },
-      {
-       "de": "das Besatzungsmitglied",
-       "im_text": "Besatzungsmitglied",
-       "erkl": "eine Person, die auf einem Schiff arbeitet"
-      },
-      {
-       "de": "die Meeresverschmutzung",
-       "im_text": "Meeresverschmutzung",
-       "erkl": "Schmutz und Giftstoffe gelangen ins Meer"
-      },
-      {
-       "de": "das Wrack",
-       "im_text": "Wrack",
-       "erkl": "ein kaputtes, gesunkenes Schiff"
-      },
-      {
-       "de": "intakt",
-       "im_text": "intakt",
-       "erkl": "nicht kaputt, voll funktionsfähig"
-      },
-      {
-       "de": "empfindlich",
-       "im_text": "empfindlich",
-       "erkl": "reagiert schnell und stark auf Störungen"
-      },
-      {
-       "de": "auf dem Spiel stehen",
-       "im_text": "auf dem Spiel",
-       "erkl": "in Gefahr sein, verloren zu gehen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Woher kam der Tanker?",
-       "optionen": [
-        "aus Algeciras",
-        "aus Barcelona",
-        "aus Malta"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Regierung hat bestätigt, dass die Küste schon verschmutzt ist.",
-       "richtig": false,
-       "erkl": "Sie betonte, dass noch keine Verschmutzung an der Küste festgestellt wurde."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Ursache des Unglücks ist noch ungeklärt.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist das Mittelmeer besonders empfindlich?",
-       "loesung": "Weil es fast geschlossen und stark befahren ist."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie lang ist der Ölfilm?",
-         "knapp fünf Kilometer"
-        ],
-        [
-         "Was könnte mit den Tanks sein?",
-         "Sie könnten intakt sein."
-        ],
-        [
-         "Wovon leben die Balearen stark?",
-         "vom Tourismus und von der Fischerei"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Wer sollte bei solchen Unglücken für die Schäden haften?",
-      "Sollte der Schiffsverkehr im Mittelmeer strenger kontrolliert werden?",
-      "Würde dich so ein Unglück davon abhalten, auf den Balearen Urlaub zu machen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präpositionen",
-       "anweisung": "Ergänze die Präposition.",
-       "items": [
-        {
-         "text": "Experten weisen ___ die Gefahr für das Meer hin.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Das Mittelmeer reagiert empfindlich ___ Öl.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Die Behörden kümmern sich ___ den Ölfilm.",
-         "loesung": [
-          "um"
-         ]
-        },
-        {
-         "text": "Die Fischer fürchten sich ___ den Folgen.",
-         "loesung": [
-          "vor"
-         ]
-        }
-       ],
-       "regel": "hinweisen auf + A, reagieren auf + A, sich kümmern um + A, sich fürchten vor + D."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen mit Genitiv",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "___ des Unglücks wurde ein Notfallplan aktiviert.",
-         "optionen": [
-          "Infolge",
-          "Infolgedessen",
-          "Weil"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ der Suche ist die Ursache noch unklar.",
-         "optionen": [
-          "Trotz",
-          "Obwohl",
-          "Dass"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ der Küste liegt das Wrack auf offenem Meer.",
-         "optionen": [
-          "Außerhalb",
-          "Außer",
-          "Außerdem"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ der Gefahr für die Strände sind viele Menschen besorgt.",
-         "optionen": [
-          "Wegen",
-          "Weil",
-          "Damit"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "wegen, trotz, während, innerhalb, außerhalb, infolge, statt + Genitiv. obwohl, weil, als, dass sind Konjunktionen – danach folgt ein Satz."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wem …, der … / Wer …, der …",
-       "anweisung": "Schreib „Wem“ oder „Wer“.",
-       "items": [
-        {
-         "text": "___ das Meer am Herzen liegt, der verfolgt die Nachrichten aus Ibiza.",
-         "loesung": [
-          "Wem"
-         ]
-        },
-        {
-         "text": "___ dort Urlaub machen will, der informiert sich vorher.",
-         "loesung": [
-          "Wer"
-         ]
-        },
-        {
-         "text": "___ der Schutz der Natur wichtig ist, der fordert strengere Regeln.",
-         "loesung": [
-          "Wem"
-         ]
-        },
-        {
-         "text": "___ von der Fischerei lebt, der macht sich große Sorgen.",
-         "loesung": [
-          "Wer"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (14.11.): Bei Dativ-Ausdrücken (am Herzen liegen, wichtig sein, gefallen) beginnt der Satz mit „Wem“, sonst mit „Wer“. Der zweite Teil beginnt mit „der“."
       }
      ]
     }

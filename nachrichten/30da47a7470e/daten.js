@@ -4,6 +4,823 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-08",
+   "nachrichten": [
+    {
+     "kategorie": "Welt",
+     "titel": "Die UN-Wasserkonferenz beginnt",
+     "text": "Heute beginnt in Abu Dhabi die UN-Wasserkonferenz. Bis Donnerstag treffen sich dort Politikerinnen, Politiker und Fachleute aus vielen Ländern. Die Vereinigten Arabischen Emirate und der Senegal organisieren die Konferenz zusammen.\n\nDas Problem ist groß: 2,1 Milliarden Menschen haben kein sicheres Trinkwasser. Die UNO will das bis 2030 ändern, aber es geht zu langsam. Ein festes Abkommen gibt es wahrscheinlich nicht. Die Länder sollen aber freiwillig versprechen, was sie tun. Die nächste Konferenz findet 2028 in Tadschikistan statt.",
+     "vokabeln": [
+      {
+       "de": "die Konferenz",
+       "im_text": "Konferenz",
+       "erkl": "ein großes Treffen, bei dem man über ein Thema spricht"
+      },
+      {
+       "de": "sich treffen",
+       "im_text": "treffen",
+       "erkl": "zusammenkommen"
+      },
+      {
+       "de": "die Fachleute",
+       "im_text": "Fachleute",
+       "erkl": "Menschen, die viel über ein Thema wissen"
+      },
+      {
+       "de": "das Trinkwasser",
+       "im_text": "Trinkwasser",
+       "erkl": "Wasser, das man trinken kann"
+      },
+      {
+       "de": "das Abkommen",
+       "im_text": "Abkommen",
+       "erkl": "ein Vertrag zwischen Ländern"
+      },
+      {
+       "de": "freiwillig",
+       "im_text": "freiwillig",
+       "erkl": "man muss nicht, man will"
+      },
+      {
+       "de": "versprechen",
+       "im_text": "versprechen",
+       "erkl": "sagen: Ich mache das sicher"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer organisiert die Konferenz?",
+       "optionen": [
+        "Österreich und Deutschland",
+        "die Emirate und der Senegal",
+        "die USA"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "2,1 Milliarden Menschen haben kein sicheres Trinkwasser.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Länder unterschreiben sicher ein festes Abkommen.",
+       "richtig": false,
+       "erkl": "Ein festes Abkommen gibt es wahrscheinlich nicht."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wo ist die nächste Konferenz?",
+       "loesung": "2028 in Tadschikistan."
+      }
+     ],
+     "diskussion": [
+      "Sparst du zu Hause Wasser? Wie?",
+      "Was ist für dich wichtiger: Wasser oder Internet? Warum?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wörter mit Wasser",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "Wasser zum Trinken = das ___",
+         "loesung": [
+          "Trinkwasser"
+         ]
+        },
+        {
+         "text": "Wasser aus dem Meer = das ___",
+         "loesung": [
+          "Meerwasser"
+         ]
+        },
+        {
+         "text": "Wasser aus dem Regen = das ___",
+         "loesung": [
+          "Regenwasser"
+         ]
+        }
+       ],
+       "regel": "Bei zusammengesetzten Nomen kommt der Artikel vom letzten Wort: das Wasser → das Trinkwasser."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "weil und dass: Verb am Ende",
+       "anweisung": "Wähle die richtige Wortstellung.",
+       "items": [
+        {
+         "text": "Die Konferenz ist wichtig, weil …",
+         "optionen": [
+          "viele Menschen kein Trinkwasser haben.",
+          "viele Menschen haben kein Trinkwasser."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich denke, dass …",
+         "optionen": [
+          "das Problem ist groß.",
+          "das Problem groß ist."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Wir sparen Wasser, weil …",
+         "optionen": [
+          "es wichtig ist.",
+          "es ist wichtig."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Im weil- und dass-Satz steht das konjugierte Verb ganz am Ende."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Ergänze haben oder sein.",
+       "items": [
+        {
+         "text": "Die Konferenz ___ heute begonnen.",
+         "loesung": [
+          "hat"
+         ]
+        },
+        {
+         "text": "Viele Politiker ___ nach Abu Dhabi geflogen.",
+         "loesung": [
+          "sind"
+         ]
+        },
+        {
+         "text": "Ich ___ heute schon zwei Gläser Wasser getrunken.",
+         "loesung": [
+          "habe"
+         ]
+        }
+       ],
+       "regel": "Perfekt mit sein: Bewegung von A nach B und Veränderung (fahren, fliegen, kommen, gehen, werden). Sonst meistens haben."
+      }
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Die ersten Bilder vom Teleskop „Roman“",
+     "text": "Die US-Weltraumbehörde NASA hat am Montag die ersten Bilder von ihrem neuen Weltraumteleskop gezeigt. Es heißt „Nancy Grace Roman“ und ist Ende August in Florida gestartet. Das Teleskop hat über vier Milliarden Dollar gekostet.\n\nAuf den ersten Bildern sieht man den Carinanebel, eine riesige Wolke aus Gas, und eine Galaxie mit dem Namen Fornax A. Auch die Milchstraße ist zu sehen. Mit dem Teleskop wollen Forscherinnen und Forscher in den nächsten Jahren viele neue Planeten finden.",
+     "vokabeln": [
+      {
+       "de": "die Behörde",
+       "im_text": "Weltraumbehörde",
+       "erkl": "ein Amt vom Staat"
+      },
+      {
+       "de": "starten",
+       "im_text": "gestartet",
+       "erkl": "losfliegen"
+      },
+      {
+       "de": "kosten",
+       "im_text": "gekostet",
+       "erkl": "einen Preis haben"
+      },
+      {
+       "de": "riesig",
+       "im_text": "riesige",
+       "erkl": "sehr, sehr groß"
+      },
+      {
+       "de": "die Galaxie",
+       "im_text": "Galaxie",
+       "erkl": "sehr viele Sterne zusammen, wie die Milchstraße"
+      },
+      {
+       "de": "der Planet",
+       "im_text": "Planeten",
+       "erkl": "ein großer Himmelskörper, der um einen Stern fliegt, wie die Erde"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wann ist das Teleskop gestartet?",
+       "optionen": [
+        "Ende August",
+        "im Januar",
+        "am Montag"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Carinanebel ist eine Wolke aus Gas.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Teleskop hat vier Millionen Dollar gekostet.",
+       "richtig": false,
+       "erkl": "Es hat über vier Milliarden Dollar gekostet."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was wollen die Forscher mit dem Teleskop finden?",
+       "loesung": "Viele neue Planeten."
+      }
+     ],
+     "diskussion": [
+      "Interessierst du dich für das Weltall? Warum (nicht)?",
+      "Soll ein Land so viel Geld für die Raumfahrt ausgeben?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Im Weltall",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Stern",
+         "Die Sonne ist einer."
+        ],
+        [
+         "der Planet",
+         "Die Erde ist einer."
+        ],
+        [
+         "die Galaxie",
+         "Die Milchstraße ist eine."
+        ],
+        [
+         "der Mond",
+         "Er fliegt um die Erde."
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Nomen mit -heit/-keit",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "schön → die ___",
+         "loesung": [
+          "Schönheit"
+         ]
+        },
+        {
+         "text": "genau → die ___",
+         "loesung": [
+          "Genauigkeit"
+         ]
+        },
+        {
+         "text": "möglich → die ___",
+         "loesung": [
+          "Möglichkeit"
+         ]
+        },
+        {
+         "text": "dunkel → die ___",
+         "loesung": [
+          "Dunkelheit"
+         ]
+        }
+       ],
+       "regel": "-heit oder -keit macht aus einem Adjektiv ein Nomen. Diese Nomen sind immer feminin (die). Nach -ig und -lich kommt -keit."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "dass: Verb am Ende",
+       "anweisung": "Wähle die richtige Wortstellung.",
+       "items": [
+        {
+         "text": "Ich wusste nicht, dass es so viele Galaxien …",
+         "optionen": [
+          "gibt.",
+          "gibt es."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die NASA sagt, dass das Teleskop …",
+         "optionen": [
+          "funktioniert gut.",
+          "gut funktioniert."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ich finde toll, dass man die Milchstraße …",
+         "optionen": [
+          "so gut sieht.",
+          "sieht so gut."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Im weil- und dass-Satz steht das konjugierte Verb ganz am Ende."
+      }
+     ]
+    },
+    {
+     "kategorie": "Schule",
+     "titel": "Erste Medaillen bei der Astrophysik-Olympiade",
+     "text": "Zwei Schüler aus Österreich haben bei der internationalen Olympiade für Astronomie und Astrophysik in Hanoi in Vietnam Bronze gewonnen. Lukas Doktor geht in eine HTL in Mattersburg, Simon Spitaler in ein Gymnasium in Hollabrunn. Für Österreich sind das die ersten Medaillen bei diesem Wettbewerb.\n\nLukas ist besonders erfolgreich: Schon im Juli hat er bei der Internationalen Physik-Olympiade in Kolumbien Bronze geholt. Die Aufgaben bei solchen Olympiaden sind sehr schwer. Man braucht viel Wissen in Mathematik und Physik.",
+     "vokabeln": [
+      {
+       "de": "der Wettbewerb",
+       "im_text": "Wettbewerb",
+       "erkl": "viele Personen machen mit und wollen gewinnen"
+      },
+      {
+       "de": "die Medaille",
+       "im_text": "Medaillen",
+       "erkl": "ein Preis aus Metall: Gold, Silber oder Bronze"
+      },
+      {
+       "de": "erfolgreich",
+       "im_text": "erfolgreich",
+       "erkl": "mit gutem Ergebnis"
+      },
+      {
+       "de": "holen",
+       "im_text": "geholt",
+       "erkl": "hier: gewinnen"
+      },
+      {
+       "de": "die Aufgabe",
+       "im_text": "Aufgaben",
+       "erkl": "etwas, das man lösen muss"
+      },
+      {
+       "de": "das Wissen",
+       "im_text": "Wissen",
+       "erkl": "alles, was man weiß"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Welche Medaille haben die beiden gewonnen?",
+       "optionen": [
+        "Gold",
+        "Silber",
+        "Bronze"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Österreich hat dort schon oft Medaillen gewonnen.",
+       "richtig": false,
+       "erkl": "Es sind die ersten Medaillen für Österreich."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Lukas hat auch bei der Physik-Olympiade Bronze geholt.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wo war die Physik-Olympiade?",
+       "loesung": "In Kolumbien."
+      }
+     ],
+     "diskussion": [
+      "Hast du schon bei einer Olympiade oder einem Wettbewerb mitgemacht? Wie war es?",
+      "Was ist für dich schwerer: Mathe oder Physik?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "dass und weil: Verb am Ende",
+       "anweisung": "Wähle die richtige Wortstellung.",
+       "items": [
+        {
+         "text": "Ich glaube, dass die Aufgaben …",
+         "optionen": [
+          "sehr schwer sind.",
+          "sind sehr schwer."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Lukas ist stolz, weil er …",
+         "optionen": [
+          "hat zwei Medaillen.",
+          "zwei Medaillen hat."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ich lerne viel, weil ich bei der Olympiade …",
+         "optionen": [
+          "mitmachen will.",
+          "will mitmachen."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Im weil- und dass-Satz steht das konjugierte Verb ganz am Ende."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Nomen mit -heit/-keit",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "schwierig → die ___",
+         "loesung": [
+          "Schwierigkeit"
+         ]
+        },
+        {
+         "text": "frei → die ___",
+         "loesung": [
+          "Freiheit"
+         ]
+        },
+        {
+         "text": "sicher → die ___",
+         "loesung": [
+          "Sicherheit"
+         ]
+        }
+       ],
+       "regel": "-heit/-keit macht aus einem Adjektiv ein feminines Nomen; nach -ig/-lich steht -keit."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung",
+       "anweisung": "Schreib das richtige Wort.",
+       "items": [
+        {
+         "text": "___ ich eine Medaille bekomme, feiere ich. (= wenn, aber unsicher)",
+         "loesung": [
+          "Falls"
+         ]
+        },
+        {
+         "text": "Lukas hat eine Medaille ___. (recevoir, Partizip)",
+         "loesung": [
+          "bekommen"
+         ]
+        },
+        {
+         "text": "Physik ist für mich nie ___. (= boring)",
+         "loesung": [
+          "langweilig"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (01.12.): falls = wenn (vielleicht); bekommen – bekommen; langweilig."
+      }
+     ]
+    },
+    {
+     "kategorie": "Tiere",
+     "titel": "Gestohlener Hund nach Jahren zurück",
+     "text": "In Berlin haben Unbekannte vor viereinhalb Jahren einen Hund gestohlen. Am Sonntag – am Nikolaustag – hat jemand den Hund als Fundhund bei der Polizei abgegeben. Die Polizisten haben seinen Mikrochip gelesen. So ein Chip ist nur so groß wie ein Reiskorn. Die Telefonnummer im System war alt, deshalb sind sie zu der Adresse gefahren.\n\nDann sind die Besitzer zur Polizei gekommen. Ihr Hund Caspar hat sie sofort erkannt. Für die Polizei war das ein wunderschönes Geschenk zum Nikolaus.",
+     "vokabeln": [
+      {
+       "de": "unbekannt",
+       "im_text": "Unbekannte",
+       "erkl": "hier: Personen, die niemand kennt"
+      },
+      {
+       "de": "stehlen",
+       "im_text": "gestohlen",
+       "erkl": "etwas nehmen, das nicht dir gehört"
+      },
+      {
+       "de": "der Fundhund",
+       "im_text": "Fundhund",
+       "erkl": "ein Hund, den jemand gefunden hat"
+      },
+      {
+       "de": "abgeben",
+       "im_text": "abgegeben",
+       "erkl": "etwas zu jemandem bringen und dort lassen"
+      },
+      {
+       "de": "der Besitzer",
+       "im_text": "Besitzer",
+       "erkl": "die Person, der etwas gehört"
+      },
+      {
+       "de": "erkennen",
+       "im_text": "erkannt",
+       "erkl": "sehen und wissen: Das kenne ich!"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wann hat jemand den Hund zur Polizei gebracht?",
+       "optionen": [
+        "am Nikolaustag",
+        "an Weihnachten",
+        "im Sommer"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Telefonnummer war richtig.",
+       "richtig": false,
+       "erkl": "Sie war alt, deshalb sind die Polizisten zur Adresse gefahren."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Caspar hat seine Besitzer sofort erkannt.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie lange war Caspar weg?",
+       "loesung": "Viereinhalb Jahre."
+      }
+     ],
+     "diskussion": [
+      "Wie fühlt man sich wohl, wenn der eigene Hund nach Jahren zurückkommt?",
+      "Sollen alle Hunde einen Chip haben? Warum (nicht)?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortfamilien",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "stehlen",
+         "der Dieb"
+        ],
+        [
+         "finden",
+         "der Fund"
+        ],
+        [
+         "besitzen",
+         "der Besitzer"
+        ],
+        [
+         "schenken",
+         "das Geschenk"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle haben oder sein.",
+       "items": [
+        {
+         "text": "Die Polizisten … zur Adresse gefahren.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Jemand … den Hund abgegeben.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Besitzer … zur Polizei gekommen.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Caspar … seine Familie erkannt.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Perfekt mit sein: Bewegung von A nach B und Veränderung (fahren, fliegen, kommen, gehen, werden). Sonst meistens haben."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden: Verb am Ende",
+       "anweisung": "In jedem Satz steht ein Wort falsch.",
+       "items": [
+        {
+         "woerter": [
+          "Ich",
+          "bin",
+          "froh,",
+          "weil",
+          "Caspar",
+          "ist",
+          "wieder",
+          "zu",
+          "Hause."
+         ],
+         "fehler": 5,
+         "korrektur": "Ich bin froh, weil Caspar wieder zu Hause ist.",
+         "erkl": "weil: Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Die",
+          "Polizei",
+          "sagt,",
+          "dass",
+          "der",
+          "Hund",
+          "hat",
+          "einen",
+          "Chip."
+         ],
+         "fehler": 6,
+         "korrektur": "Die Polizei sagt, dass der Hund einen Chip hat.",
+         "erkl": "dass: Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Ich",
+          "glaube,",
+          "dass",
+          "Hunde",
+          "sind",
+          "sehr",
+          "treu."
+         ],
+         "fehler": 4,
+         "korrektur": "Ich glaube, dass Hunde sehr treu sind.",
+         "erkl": "dass: Verb am Ende."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Sport",
+     "titel": "Schach-WM: Gukesh gewinnt endlich",
+     "text": "Bei der Schach-WM hat Titelverteidiger Gukesh Dommaraju aus Indien endlich seine erste Partie gewonnen. Am Montag hat er gegen Jawochir Sindarow aus Usbekistan nach mehr als fünf Stunden und 68 Zügen gesiegt. Jetzt steht es 5:6 – Sindarow führt noch.\n\nFür einen Sieg gibt es einen Punkt, für ein Unentschieden einen halben. Wer zuerst 7,5 Punkte hat, ist Weltmeister. Die WM findet in einem Museum am Genfersee statt. Heute um 15 Uhr geht es weiter. Insgesamt gibt es 2,5 Millionen Dollar Preisgeld.",
+     "vokabeln": [
+      {
+       "de": "der Titelverteidiger",
+       "im_text": "Titelverteidiger",
+       "erkl": "der Weltmeister vom letzten Mal"
+      },
+      {
+       "de": "die Partie",
+       "im_text": "Partie",
+       "erkl": "ein Spiel (beim Schach)"
+      },
+      {
+       "de": "der Zug",
+       "im_text": "Zügen",
+       "erkl": "beim Schach: eine Figur bewegen"
+      },
+      {
+       "de": "führen",
+       "im_text": "führt",
+       "erkl": "vorne sein"
+      },
+      {
+       "de": "das Unentschieden",
+       "im_text": "Unentschieden",
+       "erkl": "kein Sieg und keine Niederlage"
+      },
+      {
+       "de": "insgesamt",
+       "im_text": "Insgesamt",
+       "erkl": "alles zusammen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Woher kommt Sindarow?",
+       "optionen": [
+        "aus Indien",
+        "aus Usbekistan",
+        "aus der Schweiz"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Gukesh führt jetzt.",
+       "richtig": false,
+       "erkl": "Es steht 5:6, Sindarow führt."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Wer zuerst 7,5 Punkte hat, ist Weltmeister.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie lange hat die Partie gedauert?",
+       "loesung": "Mehr als fünf Stunden."
+      }
+     ],
+     "diskussion": [
+      "Spielst du Schach oder ein anderes Denkspiel?",
+      "Ist Schach ein Sport? Warum (nicht)?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Was ist das Gegenteil?",
+       "paare": [
+        [
+         "gewinnen",
+         "verlieren"
+        ],
+        [
+         "der Sieg",
+         "die Niederlage"
+        ],
+        [
+         "vorne",
+         "hinten"
+        ],
+        [
+         "schnell",
+         "langsam"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung",
+       "anweisung": "Schreib das richtige Wort.",
+       "items": [
+        {
+         "text": "___ Gukesh heute gewinnt, steht es 6:6. (= wenn, aber unsicher)",
+         "loesung": [
+          "Falls"
+         ]
+        },
+        {
+         "text": "Fünf Stunden Schach? Für mich ist das nicht ___. (= boring)",
+         "loesung": [
+          "langweilig"
+         ]
+        },
+        {
+         "text": "Sindarow hat keine ___ vor Gukesh. (= peur)",
+         "loesung": [
+          "Angst"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (01.12.): falls; langweilig; Angst haben vor + Dativ."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "dass und weil: Verb am Ende",
+       "anweisung": "Wähle die richtige Wortstellung.",
+       "items": [
+        {
+         "text": "Es ist spannend, dass die WM …",
+         "optionen": [
+          "in einem Museum stattfindet.",
+          "findet in einem Museum statt."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Sindarow weiß, dass er …",
+         "optionen": [
+          "führt noch.",
+          "noch führt."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Gukesh ist froh, weil er …",
+         "optionen": [
+          "endlich gewonnen hat.",
+          "hat endlich gewonnen."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Im weil- und dass-Satz steht das konjugierte Verb ganz am Ende."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-07",
    "nachrichten": [
     {
@@ -2706,934 +3523,6 @@ window.NACHRICHTEN = {
      "diskussion": [
       "Wie geht es dir, wenn du mit deinem Hund hinausgehst?",
       "Was ist besser für dich: ein Hund oder eine Katze? Warum?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-30",
-   "nachrichten": [
-    {
-     "kategorie": "Politik",
-     "titel": "Spanien hat gewählt",
-     "text": "In Spanien hat es am Sonntag eine Parlamentswahl gegeben. Die konservative Partei PP hat gewonnen. Sie hat rund 32 Prozent der Stimmen bekommen. Zusammen mit der rechten Partei Vox hat sie jetzt eine Mehrheit im Parlament.\n\nDie Partei von Ministerpräsident Pedro Sánchez hat verloren. Sánchez hat seine Niederlage noch am Abend akzeptiert. Der neue Regierungschef wird wahrscheinlich Alberto Núñez Feijóo von der PP. Noch ist nicht klar, ob Vox auch Minister in der Regierung bekommt.",
-     "vokabeln": [
-      {
-       "de": "die Parlamentswahl",
-       "im_text": "Parlamentswahl",
-       "erkl": "Die Menschen wählen die Politiker für das Parlament."
-      },
-      {
-       "de": "die Stimme",
-       "im_text": "Stimmen",
-       "erkl": "hier: das Kreuz für eine Partei bei der Wahl"
-      },
-      {
-       "de": "die Mehrheit",
-       "im_text": "Mehrheit",
-       "erkl": "mehr als die Hälfte"
-      },
-      {
-       "de": "verlieren",
-       "im_text": "verloren",
-       "erkl": "nicht gewinnen"
-      },
-      {
-       "de": "die Niederlage",
-       "im_text": "Niederlage",
-       "erkl": "Man hat verloren."
-      },
-      {
-       "de": "akzeptieren",
-       "im_text": "akzeptiert",
-       "erkl": "sagen: Ja, das ist so."
-      },
-      {
-       "de": "wahrscheinlich",
-       "im_text": "wahrscheinlich",
-       "erkl": "fast sicher"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Welche Partei hat gewonnen?",
-       "optionen": [
-        "die PP",
-        "die Partei von Sánchez",
-        "Vox"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Sánchez hat die Wahl gewonnen.",
-       "richtig": false,
-       "erkl": "Seine Partei hat verloren."
-      },
-      {
-       "typ": "rf",
-       "aussage": "PP und Vox haben zusammen eine Mehrheit.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann war die Wahl?",
-         "am Sonntag"
-        ],
-        [
-         "Wie viel Prozent hat die PP bekommen?",
-         "rund 32 Prozent"
-        ],
-        [
-         "Wer wird wahrscheinlich Regierungschef?",
-         "Alberto Núñez Feijóo"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "dass, weil, ob: Verb am Ende",
-       "anweisung": "Wähle die richtige Satzergänzung.",
-       "items": [
-        {
-         "text": "Viele Menschen sagen, dass …",
-         "optionen": [
-          "die PP hat klar gewonnen.",
-          "die PP klar gewonnen hat."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Sánchez ist traurig, weil …",
-         "optionen": [
-          "seine Partei verloren hat.",
-          "seine Partei hat verloren."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Es ist noch nicht klar, ob …",
-         "optionen": [
-          "Vox Minister bekommt.",
-          "Vox bekommt Minister."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich glaube, dass …",
-         "optionen": [
-          "Feijóo wird der neue Chef.",
-          "Feijóo der neue Chef wird."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Im Nebensatz (weil, dass, ob, wenn …) steht das konjugierte Verb am Ende."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Setze „hat“, „haben“, „ist“ oder „sind“ ein.",
-       "items": [
-        {
-         "text": "Die PP ___ die Wahl gewonnen.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Viele Menschen ___ zur Wahl gegangen.",
-         "loesung": [
-          "sind"
-         ]
-        },
-        {
-         "text": "Die Partei von Sánchez ___ verloren.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Die Wahl ___ für Sánchez eine große Enttäuschung gewesen.",
-         "loesung": [
-          "ist"
-         ]
-        }
-       ],
-       "regel": "Perfekt mit sein: Bewegung (gehen, fahren, fliegen) und Veränderung (werden, steigen). Auch bleiben → ist geblieben. Die meisten anderen Verben: haben."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Verb auf Position 2",
-       "anweisung": "Wähle die richtige Satzergänzung.",
-       "items": [
-        {
-         "text": "Vielleicht …",
-         "optionen": [
-          "Feijóo wird bald Chef.",
-          "wird Feijóo bald Chef."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die PP hat die meisten Stimmen, also …",
-         "optionen": [
-          "ist sie die stärkste Partei.",
-          "sie ist die stärkste Partei."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Heute …",
-         "optionen": [
-          "lese ich die Nachrichten aus Spanien.",
-          "ich lese die Nachrichten aus Spanien."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (26.11.): Nach „vielleicht“, „also“, „heute“ … steht das Verb auf Position 2: Vielleicht wird Feijóo Chef."
-      }
-     ],
-     "diskussion": [
-      "Ab welchem Alter sollten Jugendliche wählen dürfen?",
-      "Ist es gut, wenn die Regierung nach einigen Jahren wechselt?"
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Tennis: Italien gewinnt wieder den Davis Cup",
-     "text": "Italien hat wieder den Davis Cup im Tennis gewonnen, schon zum vierten Mal hintereinander! Das Finale war am Sonntag in Bologna. Italien hat gegen Spanien mit 2:1 gewonnen.\n\nDer spanische Star Carlos Alcaraz hat sein Einzel gewonnen. Aber im Doppel haben die Italiener Lorenzo Musetti und Andrea Vavassori gegen Alcaraz und Marcel Granollers gewonnen. Das war die Entscheidung. Italiens bester Spieler, Jannik Sinner, hat nicht mitgespielt. Er hat ein Problem mit dem Knie.",
-     "vokabeln": [
-      {
-       "de": "hintereinander",
-       "im_text": "hintereinander",
-       "erkl": "ohne Pause, eins nach dem anderen"
-      },
-      {
-       "de": "das Finale",
-       "im_text": "Finale",
-       "erkl": "das letzte und wichtigste Spiel"
-      },
-      {
-       "de": "der Star",
-       "im_text": "Star",
-       "erkl": "eine sehr bekannte Person"
-      },
-      {
-       "de": "das Einzel",
-       "im_text": "Einzel",
-       "erkl": "ein Spiel: ein Spieler gegen einen Spieler"
-      },
-      {
-       "de": "das Doppel",
-       "im_text": "Doppel",
-       "erkl": "zwei Spieler gegen zwei Spieler"
-      },
-      {
-       "de": "die Entscheidung",
-       "im_text": "Entscheidung",
-       "erkl": "der Moment, in dem klar ist, wer gewinnt"
-      },
-      {
-       "de": "das Knie",
-       "im_text": "Knie",
-       "erkl": "ein Teil vom Bein, in der Mitte"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo war das Finale?",
-       "optionen": [
-        "in Madrid",
-        "in Bologna",
-        "in Lüttich"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Alcaraz hat sein Einzel verloren.",
-       "richtig": false,
-       "erkl": "Er hat sein Einzel gewonnen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Sinner hat nicht mitgespielt.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie oft hintereinander hat Italien gewonnen?",
-         "viermal"
-        ],
-        [
-         "Wie war das Ergebnis?",
-         "2:1"
-        ],
-        [
-         "Warum hat Sinner nicht mitgespielt?",
-         "Er hat ein Problem mit dem Knie."
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Nomen mit -heit und -keit",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "frei → die ___",
-         "loesung": [
-          "Freiheit"
-         ]
-        },
-        {
-         "text": "möglich → die ___",
-         "loesung": [
-          "Möglichkeit"
-         ]
-        },
-        {
-         "text": "sicher → die ___",
-         "loesung": [
-          "Sicherheit"
-         ]
-        },
-        {
-         "text": "schnell → die ___",
-         "loesung": [
-          "Schnelligkeit"
-         ]
-        }
-       ],
-       "regel": "Adjektiv + -heit oder -keit = Nomen, immer „die“. -keit oft nach -lich und -ig: möglich → die Möglichkeit."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "weil und dass: Verb am Ende",
-       "anweisung": "Wähle die richtige Satzergänzung.",
-       "items": [
-        {
-         "text": "Italien feiert, weil …",
-         "optionen": [
-          "es wieder gewonnen hat.",
-          "es hat wieder gewonnen."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Sinner hat nicht mitgespielt, weil …",
-         "optionen": [
-          "er hat ein Problem mit dem Knie.",
-          "er ein Problem mit dem Knie hat."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Alcaraz ist enttäuscht, dass …",
-         "optionen": [
-          "Spanien verloren hat.",
-          "Spanien hat verloren."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Im Nebensatz (weil, dass, ob, wenn …) steht das konjugierte Verb am Ende."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Was passt zusammen?",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "das Einzel",
-         "ein Spieler gegen einen Spieler"
-        ],
-        [
-         "das Doppel",
-         "zwei gegen zwei"
-        ],
-        [
-         "das Finale",
-         "das letzte Spiel"
-        ],
-        [
-         "der Sieger",
-         "Er hat gewonnen."
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Spielst du lieber allein oder im Team?",
-      "Welcher Sportler ist für dich ein Star? Warum?"
-     ]
-    },
-    {
-     "kategorie": "Videospiele",
-     "titel": "Counter-Strike 2: Das Major in Singapur läuft",
-     "text": "Für Fans von Counter-Strike 2 ist gerade eine spannende Zeit: In Singapur läuft ein Major, eines der wichtigsten Turniere im Jahr. Es ist das erste Major in Südostasien.\n\nAm Sonntag haben sich die Teams G2 und FUT als erste für die nächste Runde qualifiziert. Beide haben in dieser Runde keine Map verloren! Die dritte Runde beginnt am Mittwoch. Dann spielen auch die acht besten Teams mit, zum Beispiel Vitality und MOUZ. Viele Fans schauen die Spiele live im Internet.",
-     "vokabeln": [
-      {
-       "de": "spannend",
-       "im_text": "spannende",
-       "erkl": "so interessant, dass man weiter zuschauen will"
-      },
-      {
-       "de": "das Turnier",
-       "im_text": "Turniere",
-       "erkl": "ein Wettbewerb mit vielen Spielen und Teams"
-      },
-      {
-       "de": "laufen",
-       "im_text": "läuft",
-       "erkl": "hier: gerade stattfinden"
-      },
-      {
-       "de": "sich qualifizieren",
-       "im_text": "qualifiziert",
-       "erkl": "gut genug sein für die nächste Runde"
-      },
-      {
-       "de": "die Runde",
-       "im_text": "Runde",
-       "erkl": "ein Teil vom Turnier"
-      },
-      {
-       "de": "verlieren",
-       "im_text": "verloren",
-       "erkl": "nicht gewinnen"
-      },
-      {
-       "de": "live",
-       "im_text": "live",
-       "erkl": "genau dann, wenn es passiert"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo findet das Major statt?",
-       "optionen": [
-        "in Shanghai",
-        "in Singapur",
-        "in Köln"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Es ist das erste Major in Südostasien.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "G2 hat in dieser Runde viele Maps verloren.",
-       "richtig": false,
-       "erkl": "G2 hat in dieser Runde keine Map verloren."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann beginnt die dritte Runde?",
-         "am Mittwoch"
-        ],
-        [
-         "Welche Teams haben sich am Sonntag qualifiziert?",
-         "G2 und FUT"
-        ],
-        [
-         "Wie viele Top-Teams kommen in der dritten Runde dazu?",
-         "acht"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "weil und dass: Verb am Ende",
-       "anweisung": "Wähle die richtige Satzergänzung.",
-       "items": [
-        {
-         "text": "Ich freue mich, weil …",
-         "optionen": [
-          "mein Lieblingsteam hat gewonnen.",
-          "mein Lieblingsteam gewonnen hat."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ich hoffe, dass …",
-         "optionen": [
-          "G2 das Turnier gewinnt.",
-          "G2 gewinnt das Turnier."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Mein Freund schaut live, weil …",
-         "optionen": [
-          "er kein Spiel verpassen will.",
-          "er will kein Spiel verpassen."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich weiß, dass …",
-         "optionen": [
-          "die dritte Runde beginnt am Mittwoch.",
-          "die dritte Runde am Mittwoch beginnt."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Im Nebensatz (weil, dass, ob, wenn …) steht das konjugierte Verb am Ende."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Setze „habe“, „hat“, „sind“ … ein.",
-       "items": [
-        {
-         "text": "Ich ___ gestern Counter-Strike gespielt.",
-         "loesung": [
-          "habe"
-         ]
-        },
-        {
-         "text": "Mein Bruder ___ ein neues Headset bekommen.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Wir ___ nach dem Spiel mit dem Hund hinausgegangen.",
-         "loesung": [
-          "sind"
-         ]
-        },
-        {
-         "text": "Oh nein, ich ___ meinen Schlüssel verloren!",
-         "loesung": [
-          "habe"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (26.11.): bekommen → hat bekommen, verlieren → hat verloren, hinausgehen → ist hinausgegangen."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "versuchen → der ___",
-         "loesung": [
-          "Versuch"
-         ]
-        },
-        {
-         "text": "schwierig → die ___",
-         "loesung": [
-          "Schwierigkeit"
-         ]
-        },
-        {
-         "text": "krank → die ___",
-         "loesung": [
-          "Krankheit"
-         ]
-        },
-        {
-         "text": "gesund → die ___",
-         "loesung": [
-          "Gesundheit"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (26.11.): versuchen → der Versuch. Adjektiv + -heit/-keit: krank → die Krankheit, schwierig → die Schwierigkeit."
-      }
-     ],
-     "diskussion": [
-      "Spielst du lieber allein oder im Team?",
-      "Sollte E-Sport bei den Olympischen Spielen dabei sein?"
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Bundesliga: Leverkusen gewinnt in Dortmund",
-     "text": "In der deutschen Fußball-Bundesliga hat Borussia Dortmund am Sonntag zum ersten Mal in dieser Saison verloren. Bayer Leverkusen hat in Dortmund mit 2:1 gewonnen.\n\nZuerst hat Dortmund geführt: Felix Nmecha hat schon nach acht Minuten ein Tor geschossen. Aber dann hat Patrik Schick ausgeglichen. Für ihn war es das 100. Tor in der Bundesliga! Zehn Minuten vor dem Ende hat Ezequiel Fernández das 2:1 geschossen. Dortmund ist trotzdem noch auf Platz eins, aber nur einen Punkt vor Bayern München und Freiburg.",
-     "vokabeln": [
-      {
-       "de": "die Saison",
-       "im_text": "Saison",
-       "erkl": "die Zeit, in der eine Liga spielt, ungefähr von August bis Mai"
-      },
-      {
-       "de": "führen",
-       "im_text": "geführt",
-       "erkl": "im Spiel vorne sein"
-      },
-      {
-       "de": "das Tor",
-       "im_text": "Tor",
-       "erkl": "hier: der Ball ist im Netz, ein Punkt im Fußball"
-      },
-      {
-       "de": "ausgleichen",
-       "im_text": "ausgeglichen",
-       "erkl": "so viele Tore schießen wie der Gegner"
-      },
-      {
-       "de": "das Ende",
-       "im_text": "Ende",
-       "erkl": "der Schluss"
-      },
-      {
-       "de": "trotzdem",
-       "im_text": "trotzdem",
-       "erkl": "aber es ist doch so"
-      },
-      {
-       "de": "der Punkt",
-       "im_text": "Punkt",
-       "erkl": "Für einen Sieg bekommt man drei Punkte."
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie ist das Spiel ausgegangen?",
-       "optionen": [
-        "1:0 für Dortmund",
-        "2:1 für Leverkusen",
-        "2:2"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Dortmund hat in dieser Saison schon oft verloren.",
-       "richtig": false,
-       "erkl": "Es war die erste Niederlage in dieser Saison."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Für Schick war es das 100. Tor in der Bundesliga.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer hat das erste Tor geschossen?",
-         "Felix Nmecha"
-        ],
-        [
-         "Wer hat das 2:1 geschossen?",
-         "Ezequiel Fernández"
-        ],
-        [
-         "Wer ist noch auf Platz eins?",
-         "Dortmund"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "weil und dass: Verb am Ende",
-       "anweisung": "Wähle die richtige Satzergänzung.",
-       "items": [
-        {
-         "text": "Die Fans aus Leverkusen sind glücklich, weil …",
-         "optionen": [
-          "ihr Team gewonnen hat.",
-          "ihr Team hat gewonnen."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der Trainer sagt, dass …",
-         "optionen": [
-          "die Mannschaft hat super gespielt.",
-          "die Mannschaft super gespielt hat."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Dortmunder sind traurig, weil …",
-         "optionen": [
-          "sie zum ersten Mal verloren haben.",
-          "sie haben zum ersten Mal verloren."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Im Nebensatz (weil, dass, ob, wenn …) steht das konjugierte Verb am Ende."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Setze „hat“, „haben“, „ist“ oder „sind“ ein.",
-       "items": [
-        {
-         "text": "Leverkusen ___ in Dortmund gewonnen.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Viele Fans ___ mit dem Zug nach Dortmund gefahren.",
-         "loesung": [
-          "sind"
-         ]
-        },
-        {
-         "text": "Schick ___ sein 100. Tor geschossen.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Nach dem Spiel ___ die Spieler nach Hause gefahren.",
-         "loesung": [
-          "sind"
-         ]
-        }
-       ],
-       "regel": "Perfekt mit sein: Bewegung (gehen, fahren, fliegen) und Veränderung (werden, steigen). Auch bleiben → ist geblieben. Die meisten anderen Verben: haben."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "gewinnen",
-         "verlieren"
-        ],
-        [
-         "zuerst",
-         "zuletzt"
-        ],
-        [
-         "vorne",
-         "hinten"
-        ],
-        [
-         "oft",
-         "selten"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Für welche Mannschaft bist du? Warum?",
-      "Spielst du Fußball lieber in echt oder am Computer?"
-     ]
-    },
-    {
-     "kategorie": "Weltall",
-     "titel": "Ein Astronaut aus Pakistan ist zurück",
-     "text": "Ein Astronaut aus Pakistan ist wieder auf der Erde. Muhammad Zeeshan Ali war fünf Tage auf der chinesischen Raumstation Tiangong. Er ist der erste Astronaut aus einem anderen Land, der dort war. Für Pakistan ist er auch der erste Astronaut überhaupt.\n\nIn der Nacht auf Montag ist er mit zwei chinesischen Kollegen in einer Kapsel zurückgeflogen. Die Reise zur Erde hat etwa fünfeinhalb Stunden gedauert. Die Kapsel ist in der Inneren Mongolei im Norden von China gelandet.",
-     "vokabeln": [
-      {
-       "de": "der Astronaut",
-       "im_text": "Astronaut",
-       "erkl": "eine Person, die ins Weltall fliegt"
-      },
-      {
-       "de": "die Raumstation",
-       "im_text": "Raumstation",
-       "erkl": "ein großes Haus im Weltall, in dem Astronauten leben und arbeiten"
-      },
-      {
-       "de": "überhaupt",
-       "im_text": "überhaupt",
-       "erkl": "hier: von allen, die es je gab"
-      },
-      {
-       "de": "der Kollege",
-       "im_text": "Kollegen",
-       "erkl": "eine Person, mit der man zusammenarbeitet"
-      },
-      {
-       "de": "die Kapsel",
-       "im_text": "Kapsel",
-       "erkl": "ein kleines Raumschiff"
-      },
-      {
-       "de": "dauern",
-       "im_text": "gedauert",
-       "erkl": "eine bestimmte Zeit brauchen"
-      },
-      {
-       "de": "landen",
-       "im_text": "gelandet",
-       "erkl": "wieder auf den Boden kommen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie lange war Ali auf der Raumstation?",
-       "optionen": [
-        "fünf Tage",
-        "fünf Wochen",
-        "fünf Monate"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Ali ist allein zurückgeflogen.",
-       "richtig": false,
-       "erkl": "Er ist mit zwei chinesischen Kollegen zurückgeflogen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Er ist der erste Astronaut aus Pakistan.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie heißt die Raumstation?",
-         "Tiangong"
-        ],
-        [
-         "Wie lange hat die Reise zur Erde gedauert?",
-         "etwa fünfeinhalb Stunden"
-        ],
-        [
-         "Wo ist die Kapsel gelandet?",
-         "in der Inneren Mongolei"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Setze „hat“, „haben“, „ist“ oder „sind“ ein.",
-       "items": [
-        {
-         "text": "Ali ___ fünf Tage auf der Station geblieben.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Die Reise ___ fünfeinhalb Stunden gedauert.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Die Kapsel ___ in China gelandet.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Die drei Astronauten ___ zusammen zur Erde geflogen.",
-         "loesung": [
-          "sind"
-         ]
-        }
-       ],
-       "regel": "Perfekt mit sein: Bewegung (gehen, fahren, fliegen) und Veränderung (werden, steigen). Auch bleiben → ist geblieben. Die meisten anderen Verben: haben."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "dass und weil: Verb am Ende",
-       "anweisung": "Wähle die richtige Satzergänzung.",
-       "items": [
-        {
-         "text": "Ich finde es toll, dass …",
-         "optionen": [
-          "ein Astronaut aus Pakistan im Weltall war.",
-          "ein Astronaut aus Pakistan war im Weltall."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ali ist glücklich, weil …",
-         "optionen": [
-          "er ist wieder zu Hause.",
-          "er wieder zu Hause ist."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ich habe gelesen, dass …",
-         "optionen": [
-          "die Kapsel in China gelandet ist.",
-          "die Kapsel ist in China gelandet."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Im Nebensatz (weil, dass, ob, wenn …) steht das konjugierte Verb am Ende."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Nomen mit -heit und -keit",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "dunkel → die ___",
-         "loesung": [
-          "Dunkelheit"
-         ]
-        },
-        {
-         "text": "schwerelos → die ___",
-         "loesung": [
-          "Schwerelosigkeit"
-         ]
-        },
-        {
-         "text": "einsam → die ___",
-         "loesung": [
-          "Einsamkeit"
-         ]
-        },
-        {
-         "text": "neu → die ___",
-         "loesung": [
-          "Neuheit"
-         ]
-        }
-       ],
-       "regel": "Adjektiv + -heit/-keit = Nomen, immer „die“. Nach -los und -sam steht -keit: schwerelos → die Schwerelosigkeit."
-      }
-     ],
-     "diskussion": [
-      "Möchtest du einmal ins Weltall fliegen? Warum (nicht)?",
-      "Was würdest du auf eine Raumstation mitnehmen?"
      ]
     }
    ]

@@ -4,538 +4,648 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
-   "datum": "2026-11-27",
+   "datum": "2026-12-08",
    "nachrichten": [
     {
-     "kategorie": "Wirtschaft",
-     "titel": "Ein Spanier wird Chef der EZB",
-     "text": "Die Europäische Zentralbank (EZB) in Frankfurt bekommt einen neuen Präsidenten. Beim EU-Gipfel in Brüssel haben sich die Staats- und Regierungschefs am Donnerstag auf den Spanier Pablo Hernández de Cos geeinigt. Das hat unter anderem Frankreichs Präsident Emmanuel Macron bestätigt. Hernández de Cos ist der erste Spanier an der Spitze der EZB. Er hat sich gegen den Niederländer Klaas Knot durchgesetzt.\n\nDie EZB entscheidet über die Zinsen im Euroraum und soll die Preise stabil halten. Die jetzige Präsidentin Christine Lagarde gibt ihr Amt früher ab als geplant, nämlich am 7. Februar 2027. Ihr Nachfolger kennt die Arbeit gut: Von 2018 bis 2024 war er Chef der spanischen Zentralbank. Zurzeit leitet er die Bank für Internationalen Zahlungsausgleich in Basel.",
+     "kategorie": "Welt",
+     "titel": "UN-Wasserkonferenz in Abu Dhabi",
+     "text": "In Abu Dhabi hat am Dienstag die UN-Wasserkonferenz begonnen. Bis Donnerstag beraten Regierungen, Fachleute und Organisationen darüber, wie mehr Menschen Zugang zu sauberem Wasser bekommen können. Gastgeber sind die Vereinigten Arabischen Emirate und der Senegal.\n\nDie Zahlen zeigen, wie dringend das Thema ist: Laut UNO haben 2,1 Milliarden Menschen kein sicheres Trinkwasser, und 3,4 Milliarden Menschen haben keine sicheren Toiletten und Abwassersysteme. Bis 2030 sollen eigentlich alle Menschen versorgt sein, doch dafür müsste der Fortschritt etwa viermal so schnell werden. Ein verbindliches Abkommen wird in Abu Dhabi nicht erwartet. Stattdessen sollen die Staaten freiwillige Zusagen machen. Erst bei der nächsten Konferenz 2028 in Tadschikistan soll ein gemeinsamer Text beschlossen werden.",
      "vokabeln": [
       {
-       "de": "der Gipfel",
-       "im_text": "EU-Gipfel",
-       "erkl": "ein Treffen der wichtigsten Politiker"
+       "de": "beraten",
+       "im_text": "beraten",
+       "erkl": "gemeinsam über etwas sprechen und eine Lösung suchen"
       },
       {
-       "de": "sich einigen auf",
-       "im_text": "geeinigt",
-       "erkl": "nach einer Diskussion gemeinsam dieselbe Lösung wählen"
+       "de": "der Zugang",
+       "im_text": "Zugang",
+       "erkl": "die Möglichkeit, etwas zu bekommen oder zu benutzen"
       },
       {
-       "de": "bestätigen",
-       "im_text": "bestätigt",
-       "erkl": "sagen, dass etwas wirklich stimmt"
+       "de": "der Gastgeber",
+       "im_text": "Gastgeber",
+       "erkl": "wer Gäste einlädt und ein Treffen organisiert"
       },
       {
-       "de": "sich durchsetzen",
-       "im_text": "durchgesetzt",
-       "erkl": "am Ende gewinnen, obwohl es andere Kandidaten oder Meinungen gab"
+       "de": "dringend",
+       "im_text": "dringend",
+       "erkl": "sehr wichtig; man muss schnell handeln"
       },
       {
-       "de": "der Zins",
-       "im_text": "Zinsen",
-       "erkl": "das Geld, das man für einen Kredit zusätzlich bezahlt oder für Erspartes bekommt"
+       "de": "versorgen",
+       "im_text": "versorgt",
+       "erkl": "jemandem geben, was er braucht"
       },
       {
-       "de": "das Amt",
-       "im_text": "Amt",
-       "erkl": "eine offizielle Position mit Aufgaben und Verantwortung"
+       "de": "verbindlich",
+       "im_text": "verbindliches",
+       "erkl": "so, dass man sich daran halten muss"
       },
       {
-       "de": "der Nachfolger",
-       "im_text": "Nachfolger",
-       "erkl": "die Person, die eine Arbeit oder Position nach jemand anderem übernimmt"
+       "de": "die Zusage",
+       "im_text": "Zusagen",
+       "erkl": "ein Versprechen, etwas zu tun"
       }
      ],
      "fragen": [
       {
        "typ": "mc",
-       "frage": "Wer hat die Einigung unter anderem bestätigt?",
+       "frage": "Was wird in Abu Dhabi nicht erwartet?",
        "optionen": [
-        "Christine Lagarde",
-        "Emmanuel Macron",
-        "Klaas Knot"
+        "freiwillige Zusagen",
+        "ein verbindliches Abkommen",
+        "Gespräche über Wasser"
        ],
        "richtig": 1
       },
       {
        "typ": "rf",
-       "aussage": "Hernández de Cos ist schon der dritte Spanier an der Spitze der EZB.",
-       "richtig": false,
-       "erkl": "Er ist der erste Spanier."
+       "aussage": "3,4 Milliarden Menschen haben keine sicheren Toiletten und Abwassersysteme.",
+       "richtig": true
       },
       {
        "typ": "rf",
-       "aussage": "Lagarde gibt ihr Amt früher ab als geplant.",
-       "richtig": true
+       "aussage": "Die Ziele für 2030 werden sicher erreicht.",
+       "richtig": false,
+       "erkl": "Dafür müsste der Fortschritt etwa viermal so schnell werden."
       },
       {
        "typ": "wfragen",
        "frage": "Ordne die Fragen den Antworten zu.",
        "paare": [
         [
-         "Wo hat die EZB ihren Sitz?",
-         "in Frankfurt"
+         "Wer sind die Gastgeber?",
+         "die Emirate und der Senegal"
         ],
         [
-         "Wann gibt Lagarde ihr Amt ab?",
-         "am 7. Februar 2027"
+         "Bis wann dauert die Konferenz?",
+         "bis Donnerstag"
         ],
         [
-         "Welche Bank leitet Hernández de Cos zurzeit?",
-         "die Bank für Internationalen Zahlungsausgleich"
+         "Wo ist die nächste Konferenz?",
+         "2028 in Tadschikistan"
         ]
        ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Was sind die Aufgaben der EZB?",
-       "loesung": "Sie entscheidet über die Zinsen im Euroraum und soll die Preise stabil halten."
       }
      ],
      "diskussion": [
-      "Ist es wichtig, aus welchem Land der EZB-Chef kommt? Warum (nicht)?",
-      "Wie merkst du im Alltag, ob die Zinsen hoch oder niedrig sind?",
-      "Würdest du gern ein so wichtiges Amt haben?"
+      "Wie kann man im Alltag Wasser sparen?",
+      "Sollten reiche Länder ärmeren Ländern beim Wasser helfen? Wie?"
      ],
      "uebungen": [
       {
        "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
+       "titel": "Nomen und Verb",
+       "anweisung": "Was passt zusammen?",
        "paare": [
         [
-         "früher",
-         "später"
+         "die Beratung",
+         "beraten"
         ],
         [
-         "stabil",
-         "unsicher"
+         "die Versorgung",
+         "versorgen"
         ],
         [
-         "abgeben",
-         "übernehmen"
+         "die Zusage",
+         "zusagen"
         ],
         [
-         "der Nachfolger",
-         "der Vorgänger"
+         "der Fortschritt",
+         "fortschreiten"
         ]
        ]
       },
       {
-       "typ": "eingabe",
-       "titel": "Wortbildung: Nomen",
-       "anweisung": "Bilde das Nomen mit -ung.",
+       "typ": "auswahl",
+       "titel": "als oder wenn?",
+       "anweisung": "Wähle als oder wenn.",
        "items": [
         {
-         "text": "einigen → die ___",
-         "loesung": [
-          "Einigung"
-         ]
+         "text": "… die UNO 1977 eine Wasserkonferenz organisierte, war das etwas Besonderes.",
+         "optionen": [
+          "Als",
+          "Wenn"
+         ],
+         "richtig": 0
         },
         {
-         "text": "bestätigen → die ___",
-         "loesung": [
-          "Bestätigung"
-         ]
+         "text": "Immer … ich Durst habe, trinke ich Leitungswasser.",
+         "optionen": [
+          "als",
+          "wenn"
+         ],
+         "richtig": 1
         },
         {
-         "text": "entscheiden → die ___",
-         "loesung": [
-          "Entscheidung"
-         ]
-        },
-        {
-         "text": "leiten → die ___",
-         "loesung": [
-          "Leitung"
-         ]
+         "text": "… die Konferenz am Donnerstag endet, gibt es kein bindendes Abkommen.",
+         "optionen": [
+          "Als",
+          "Wenn"
+         ],
+         "richtig": 1
         }
        ],
-       "regel": "Verbstamm + -ung = Nomen. Alle Nomen auf -ung sind feminin."
+       "regel": "als: einmal in der Vergangenheit. wenn: Gegenwart/Zukunft oder immer wieder (jedes Mal, wenn …)."
       },
       {
        "typ": "auswahl",
-       "titel": "als oder wenn?",
-       "anweisung": "Wähle das richtige Wort.",
+       "titel": "Verb nach dem wenn-Satz",
+       "anweisung": "Wähle den richtigen Satz.",
        "items": [
         {
-         "text": "___ Hernández de Cos Chef der spanischen Zentralbank war, saß er im EZB-Rat.",
+         "text": "Wenn alle Länder mitmachen, …",
          "optionen": [
-          "Als",
-          "Wenn"
+          "haben bald mehr Menschen sauberes Wasser.",
+          "mehr Menschen haben bald sauberes Wasser."
          ],
          "richtig": 0
         },
         {
-         "text": "___ die Preise stark steigen, erhöht die EZB oft die Zinsen.",
+         "text": "Wenn ich zelte, …",
          "optionen": [
-          "Wenn",
-          "Als"
+          "ich nehme immer genug Wasser mit.",
+          "nehme ich immer genug Wasser mit."
          ],
-         "richtig": 0
-        },
-        {
-         "text": "___ Lagarde 2019 EZB-Präsidentin wurde, war das eine große Nachricht.",
-         "optionen": [
-          "Als",
-          "Wenn"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ ich Geld spare, bekomme ich Zinsen.",
-         "optionen": [
-          "Wenn",
-          "Als"
-         ],
-         "richtig": 0
+         "richtig": 1
         }
        ],
-       "regel": "Wiederholung (30.09.): als = ein Mal in der Vergangenheit; wenn = immer wieder, Gegenwart oder Zukunft."
+       "regel": "Nach dem wenn-Satz kommt im Hauptsatz zuerst das Verb (Inversion)."
       }
      ]
     },
     {
      "kategorie": "Wissenschaft",
-     "titel": "Klimawandel: Viel mehr Blitze möglich",
-     "text": "Der Klimawandel verändert auch Gewitter. Forscher der Technischen Universität München haben berechnet, wie sich die Zahl der Blitzeinschläge an Land entwickeln könnte. Ihre Studie ist in der Fachzeitschrift „Earth's Future“ erschienen.\n\nDas Ergebnis: Wenn weiterhin sehr viele Treibhausgase ausgestoßen werden, könnte die Zahl der Einschläge bis Ende des Jahrhunderts um 76 bis 140 Prozent steigen – je nach Klimamodell. Für Deutschland rechnen die Forscher mit einem Plus von 32 bis 83 Prozent. Besonders stark wäre die Zunahme in kalten Regionen wie Alaska. Schon seit Anfang des 20. Jahrhunderts ist die Zahl der Blitze um etwa elf Prozent gestiegen. Mehr Blitze können zum Beispiel auch mehr Waldbrände auslösen.",
+     "titel": "Erste Bilder vom Weltraumteleskop „Roman“",
+     "text": "Am Montag hat die US-Weltraumbehörde NASA die ersten Bilder ihres neuen Weltraumteleskops „Nancy Grace Roman“ veröffentlicht. Das Teleskop ist Ende August von Cape Canaveral in Florida gestartet und hat mehr als vier Milliarden Dollar gekostet.\n\nZu sehen sind unter anderem der Carinanebel, eine riesige Gaswolke, in der neue Sterne entstehen, die sogenannte Geistergalaxie Fornax A und ein Ausschnitt der Milchstraße. Das Besondere an Roman: Das Teleskop kann sehr große Bereiche des Himmels auf einmal fotografieren. Forscherinnen und Forscher hoffen, damit Tausende neue Planeten zu entdecken und mehr über die rätselhafte Dunkle Energie zu erfahren. Benannt ist das Teleskop nach der Astronomin Nancy Grace Roman, die als „Mutter des Hubble-Teleskops“ gilt.",
      "vokabeln": [
       {
-       "de": "berechnen",
-       "im_text": "berechnet",
-       "erkl": "mit Zahlen und Formeln herausfinden"
+       "de": "veröffentlichen",
+       "im_text": "veröffentlicht",
+       "erkl": "für alle zugänglich machen"
       },
       {
-       "de": "der Einschlag",
-       "im_text": "Blitzeinschläge",
-       "erkl": "der Moment, in dem ein Blitz den Boden oder ein Objekt trifft"
+       "de": "entstehen",
+       "im_text": "entstehen",
+       "erkl": "neu werden, anfangen zu existieren"
       },
       {
-       "de": "die Fachzeitschrift",
-       "im_text": "Fachzeitschrift",
-       "erkl": "eine Zeitschrift für Experten eines bestimmten Gebiets"
+       "de": "sogenannt",
+       "im_text": "sogenannte",
+       "erkl": "so nennt man es"
       },
       {
-       "de": "das Treibhausgas",
-       "im_text": "Treibhausgase",
-       "erkl": "ein Gas wie CO2, das die Erde wärmer macht"
+       "de": "der Ausschnitt",
+       "im_text": "Ausschnitt",
+       "erkl": "ein Teil von einem größeren Bild"
       },
       {
-       "de": "je nach",
-       "im_text": "je nach",
-       "erkl": "abhängig von"
+       "de": "der Bereich",
+       "im_text": "Bereiche",
+       "erkl": "ein Teil, eine Fläche"
       },
       {
-       "de": "die Zunahme",
-       "im_text": "Zunahme",
-       "erkl": "das Mehrwerden; das Gegenteil ist die Abnahme"
+       "de": "entdecken",
+       "im_text": "entdecken",
+       "erkl": "etwas zum ersten Mal finden"
       },
       {
-       "de": "auslösen",
-       "im_text": "auslösen",
-       "erkl": "der Grund sein, dass etwas beginnt"
+       "de": "rätselhaft",
+       "im_text": "rätselhafte",
+       "erkl": "so, dass man es noch nicht versteht"
       }
      ],
      "fragen": [
       {
        "typ": "mc",
-       "frage": "Wo ist die Studie erschienen?",
+       "frage": "Was ist der Carinanebel?",
        "optionen": [
-        "in einer Tageszeitung",
-        "in der Fachzeitschrift „Earth's Future“",
-        "im Fernsehen"
+        "eine Galaxie",
+        "eine riesige Gaswolke",
+        "ein Planet"
        ],
        "richtig": 1
       },
       {
        "typ": "rf",
-       "aussage": "Für Deutschland rechnen die Forscher mit 32 bis 83 Prozent mehr Blitzen.",
-       "richtig": true
+       "aussage": "Das Teleskop ist in Europa gestartet.",
+       "richtig": false,
+       "erkl": "Es ist von Cape Canaveral in Florida gestartet."
       },
       {
        "typ": "rf",
-       "aussage": "In kalten Regionen wie Alaska ändert sich fast nichts.",
-       "richtig": false,
-       "erkl": "Dort wäre die Zunahme besonders stark."
-      },
-      {
-       "typ": "mc",
-       "frage": "Warum gibt es zwei Zahlen (76 und 140 Prozent)?",
-       "optionen": [
-        "Die Forscher haben zwei verschiedene Klimamodelle benutzt.",
-        "Es gibt zwei Studien.",
-        "Die Zahlen gelten für zwei Länder."
-       ],
-       "richtig": 0
+       "aussage": "Roman kann große Bereiche des Himmels auf einmal fotografieren.",
+       "richtig": true
       },
       {
        "typ": "offen",
-       "frage": "Welche Folge können mehr Blitze haben?",
-       "loesung": "Sie können zum Beispiel mehr Waldbrände auslösen."
+       "frage": "Was hoffen die Forscher mit dem Teleskop zu erreichen?",
+       "loesung": "Tausende neue Planeten zu entdecken und mehr über die Dunkle Energie zu erfahren."
       }
      ],
      "diskussion": [
-      "Hast du schon einmal ein sehr starkes Gewitter erlebt? Erzähl.",
-      "Welche Folgen des Klimawandels sieht man schon in deiner Region?",
-      "Glaubst du, dass solche Studien das Verhalten der Menschen ändern?"
+      "Ist es sinnvoll, so viel Geld für Weltraumforschung auszugeben?",
+      "Glaubst du, dass es irgendwo anders im Universum Leben gibt?"
      ],
      "uebungen": [
       {
        "typ": "zuordnen",
-       "titel": "Wortfamilien",
-       "anweisung": "Finde die Paare.",
+       "titel": "Wortbildung mit -ung",
+       "anweisung": "Welches Verb gehört zum Nomen?",
        "paare": [
         [
-         "zunehmen",
-         "die Zunahme"
+         "die Veröffentlichung",
+         "veröffentlichen"
         ],
         [
-         "einschlagen",
-         "der Einschlag"
+         "die Entdeckung",
+         "entdecken"
         ],
         [
-         "erwärmen",
-         "die Erwärmung"
+         "die Entstehung",
+         "entstehen"
         ],
         [
-         "berechnen",
-         "die Berechnung"
+         "die Forschung",
+         "forschen"
         ]
        ]
       },
       {
-       "typ": "auswahl",
-       "titel": "Konjunktiv II: könnte / wäre",
-       "anweisung": "Wähle die richtige Form.",
+       "typ": "eingabe",
+       "titel": "Wortbildung -heit/-keit",
+       "anweisung": "Bilde das Nomen.",
        "items": [
         {
-         "text": "Die Zahl der Blitze ___ stark steigen.",
+         "text": "dunkel → die ___",
+         "loesung": [
+          "Dunkelheit"
+         ]
+        },
+        {
+         "text": "möglich → die ___",
+         "loesung": [
+          "Möglichkeit"
+         ]
+        },
+        {
+         "text": "genau → die ___",
+         "loesung": [
+          "Genauigkeit"
+         ]
+        },
+        {
+         "text": "schön → die ___",
+         "loesung": [
+          "Schönheit"
+         ]
+        }
+       ],
+       "regel": "Adjektiv + -heit/-keit → feminines Nomen; nach -ig/-lich steht -keit."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Verb nach dem wenn-Satz",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Wenn das Teleskop neue Planeten findet, …",
          "optionen": [
-          "könnte",
-          "wäre"
+          "ist das eine Sensation.",
+          "das ist eine Sensation."
          ],
          "richtig": 0
         },
         {
-         "text": "Die Zunahme ___ in Alaska besonders stark.",
+         "text": "Wenn der Himmel klar ist, …",
          "optionen": [
-          "könnte",
-          "wäre"
+          "ich sehe die Milchstraße.",
+          "sehe ich die Milchstraße."
          ],
          "richtig": 1
         },
         {
-         "text": "Mehr Blitze ___ mehr Waldbrände auslösen.",
+         "text": "Wenn ich im Wald zelte, …",
          "optionen": [
-          "könnten",
-          "wären"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Das ___ ein großes Problem für die Wälder.",
-         "optionen": [
-          "wäre",
-          "könnte"
+          "schaue ich nachts in die Sterne.",
+          "ich schaue nachts in die Sterne."
          ],
          "richtig": 0
         }
        ],
-       "regel": "könnte + Infinitiv = etwas ist möglich. wäre = Konjunktiv II von sein. So spricht man über mögliche Folgen."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Ergänze das Partizip II.",
-       "items": [
-        {
-         "text": "Die Forscher haben die Zahlen ___. (berechnen)",
-         "loesung": [
-          "berechnet"
-         ]
-        },
-        {
-         "text": "Die Studie ist im November ___. (erscheinen)",
-         "loesung": [
-          "erschienen"
-         ]
-        },
-        {
-         "text": "Die Zahl der Blitze ist ___. (steigen)",
-         "loesung": [
-          "gestiegen"
-         ]
-        },
-        {
-         "text": "Wir haben beim Zelten ein Gewitter ___. (erleben)",
-         "loesung": [
-          "erlebt"
-         ]
-        }
-       ],
-       "regel": "Verben mit be-, er-, ver- bekommen kein ge-: berechnet, erschienen, erlebt. steigen → ist gestiegen."
+       "regel": "Nach dem wenn-Satz kommt im Hauptsatz zuerst das Verb (Inversion)."
       }
      ]
     },
     {
-     "kategorie": "Sport",
-     "titel": "Europa League: Zwei Remis für Polens Klubs",
-     "text": "Zwei polnische Klubs haben am Donnerstag in der Europa League jeweils ein Remis erreicht und damit einen Punkt geholt. Lech Posen spielte in Belgien bei Royale Union Saint-Gilloise 2:2. Jagiellonia Białystok kam in England beim AFC Sunderland zu einem 1:1.\n\nEs war bereits der fünfte von acht Spieltagen der Ligaphase. Für beide Mannschaften ist die Lage trotzdem schwierig: Polnische Medien schreiben, dass das Weiterkommen nun in Gefahr ist. In den drei letzten Spielen brauchen Lech und Jagiellonia deshalb unbedingt Punkte. Ein Unentschieden auswärts ist zwar ein ordentliches Ergebnis, in der Tabelle hilft es aber nur wenig. Wer am Ende zu wenige Punkte hat, scheidet aus.",
+     "kategorie": "Technik",
+     "titel": "Europa veröffentlicht ein offenes KI-Modell",
+     "text": "Das europäische Projekt OpenEuroLLM hat sein erstes KI-Sprachmodell veröffentlicht. Es heißt „Prelude 9B“, hat neun Milliarden Parameter und wurde mit Texten in 35 Sprachen trainiert. Parameter sind, vereinfacht gesagt, die Stellschrauben, die ein Modell beim Training lernt. Besonders ist, dass das Modell offen ist: Jeder kann die Gewichte, den Trainingscode und die Protokolle des Trainings herunterladen und nutzen.\n\nTrainiert wurde auf dem Supercomputer Leonardo in Bologna mit 1.024 Grafikprozessoren. An dem Projekt sind rund 20 Forschungseinrichtungen, Firmen und Rechenzentren aus Europa beteiligt. Die EU fördert es mit 20,6 Millionen Euro. Noch ist Prelude kein Chatbot, sondern ein sogenanntes Basismodell. Eine Version zum Chatten soll in den nächsten Wochen folgen.",
      "vokabeln": [
       {
-       "de": "das Remis",
-       "im_text": "Remis",
-       "erkl": "ein Unentschieden; beide Teams haben gleich viele Tore"
+       "de": "das Sprachmodell",
+       "im_text": "Sprachmodell",
+       "erkl": "ein KI-Programm, das Texte versteht und schreibt"
       },
       {
-       "de": "jeweils",
-       "im_text": "jeweils",
-       "erkl": "jeder für sich, beide"
+       "de": "trainieren",
+       "im_text": "trainiert",
+       "erkl": "hier: einem Computerprogramm mit vielen Daten etwas beibringen"
       },
       {
-       "de": "der Spieltag",
-       "im_text": "Spieltagen",
-       "erkl": "ein Tag, an dem in einer Liga alle Teams spielen"
+       "de": "herunterladen",
+       "im_text": "herunterladen",
+       "erkl": "Daten aus dem Internet auf den eigenen Computer holen"
       },
       {
-       "de": "das Weiterkommen",
-       "im_text": "Weiterkommen",
-       "erkl": "die nächste Runde eines Wettbewerbs erreichen"
+       "de": "die Einrichtung",
+       "im_text": "Forschungseinrichtungen",
+       "erkl": "eine Institution, z. B. ein Institut"
       },
       {
-       "de": "auswärts",
-       "im_text": "auswärts",
-       "erkl": "nicht im eigenen Stadion, sondern beim Gegner"
+       "de": "beteiligt sein",
+       "im_text": "beteiligt",
+       "erkl": "bei etwas mitmachen"
       },
       {
-       "de": "ordentlich",
-       "im_text": "ordentliches",
-       "erkl": "ziemlich gut, in Ordnung"
+       "de": "fördern",
+       "im_text": "fördert",
+       "erkl": "mit Geld unterstützen"
       },
       {
-       "de": "ausscheiden",
-       "im_text": "scheidet",
-       "erkl": "nicht mehr dabei sein, das Turnier verlassen"
+       "de": "folgen",
+       "im_text": "folgen",
+       "erkl": "danach kommen"
       }
      ],
      "fragen": [
       {
        "typ": "mc",
-       "frage": "Wie hat Lech Posen gespielt?",
+       "frage": "Mit Texten in wie vielen Sprachen wurde das Modell trainiert?",
        "optionen": [
-        "1:1 in England",
-        "2:2 in Belgien",
-        "2:0 zu Hause"
+        "9",
+        "20",
+        "35"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Prelude 9B ist schon ein fertiger Chatbot.",
+       "richtig": false,
+       "erkl": "Es ist ein Basismodell; eine Chat-Version soll folgen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Supercomputer Leonardo steht in Bologna.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was bedeutet hier „offen“?",
+       "loesung": "Jeder kann die Gewichte, den Trainingscode und die Trainingsprotokolle herunterladen und nutzen."
+      }
+     ],
+     "diskussion": [
+      "Sollte Europa eigene KI-Modelle entwickeln? Warum?",
+      "Welche KI-Programme benutzt du im Alltag?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortbildung mit -ung",
+       "anweisung": "Welches Verb gehört zum Nomen?",
+       "paare": [
+        [
+         "die Förderung",
+         "fördern"
+        ],
+        [
+         "die Veröffentlichung",
+         "veröffentlichen"
+        ],
+        [
+         "die Beteiligung",
+         "sich beteiligen"
+        ],
+        [
+         "die Entwicklung",
+         "entwickeln"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Trennbare Verben",
+       "anweisung": "Ergänze den fehlenden Teil.",
+       "items": [
+        {
+         "text": "Das Projekt ___ das Modell kostenlos an. (anbieten)",
+         "loesung": [
+          "bietet"
+         ]
+        },
+        {
+         "text": "Viele Firmen laden das Modell ___. (herunterladen)",
+         "loesung": [
+          "herunter"
+         ]
+        },
+        {
+         "text": "Die Entwickler ___ eine Chat-Version an. (ankündigen)",
+         "loesung": [
+          "kündigen"
+         ]
+        }
+       ],
+       "regel": "Trennbare Verben: Das Präfix (an-, herunter-) steht im Hauptsatz am Ende."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "als oder wenn?",
+       "anweisung": "Wähle als oder wenn.",
+       "items": [
+        {
+         "text": "… das Projekt im Februar 2025 startete, hatte es ein Budget von 37,4 Millionen Euro.",
+         "optionen": [
+          "Als",
+          "Wenn"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Immer … ich eine Frage habe, frage ich eine KI.",
+         "optionen": [
+          "als",
+          "wenn"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "… die Chat-Version kommt, teste ich sie.",
+         "optionen": [
+          "Als",
+          "Wenn"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "als: einmal in der Vergangenheit. wenn: Gegenwart/Zukunft oder immer wieder (jedes Mal, wenn …)."
+      }
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Ein Pilz aus Tschernobyl als Strahlenschutz?",
+     "text": "In der Ruine des Reaktors von Tschernobyl, wo es 1986 zur Atomkatastrophe kam, wächst ein erstaunlicher Pilz. Der schwarze Schimmelpilz Cladosporium sphaerospermum gedeiht dort nicht nur trotz der Strahlung – mit Strahlung wächst er sogar besser. Untersucht hat das die ukrainische Pilzforscherin Nelli Schdanowa in den Jahren 1997 und 1998.\n\nDer Pilz enthält viel Melanin, einen dunklen Farbstoff, den es auch in der menschlichen Haut gibt. Fachleute vermuten, dass er damit Strahlung aufnehmen kann. Deshalb wird jetzt diskutiert, ob solche Pilze eines Tages Astronautinnen und Astronauten im Weltall vor Strahlung schützen könnten. Denn im All gibt es viel Strahlung, und ein guter Schutz für lange Reisen, zum Beispiel zum Mars, ist bis heute ein großes Problem.",
+     "vokabeln": [
+      {
+       "de": "die Ruine",
+       "im_text": "Ruine",
+       "erkl": "die Reste eines zerstörten Gebäudes"
+      },
+      {
+       "de": "erstaunlich",
+       "im_text": "erstaunlicher",
+       "erkl": "überraschend; man staunt"
+      },
+      {
+       "de": "gedeihen",
+       "im_text": "gedeiht",
+       "erkl": "gut wachsen"
+      },
+      {
+       "de": "der Farbstoff",
+       "im_text": "Farbstoff",
+       "erkl": "ein Stoff, der Farbe gibt"
+      },
+      {
+       "de": "vermuten",
+       "im_text": "vermuten",
+       "erkl": "glauben, dass etwas so ist, ohne es sicher zu wissen"
+      },
+      {
+       "de": "aufnehmen",
+       "im_text": "aufnehmen",
+       "erkl": "hier: in sich hineinnehmen"
+      },
+      {
+       "de": "schützen vor",
+       "im_text": "schützen",
+       "erkl": "aufpassen, dass etwas Schlechtes nicht passiert"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was passiert mit dem Pilz bei Strahlung?",
+       "optionen": [
+        "Er stirbt.",
+        "Er wächst besser.",
+        "Er wird weiß."
        ],
        "richtig": 1
       },
       {
        "typ": "rf",
-       "aussage": "Jagiellonia hat in Sunderland gewonnen.",
-       "richtig": false,
-       "erkl": "Das Spiel endete 1:1."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Ligaphase hat acht Spieltage.",
+       "aussage": "Melanin gibt es auch in der menschlichen Haut.",
        "richtig": true
       },
       {
-       "typ": "offen",
-       "frage": "Warum ist die Lage für beide Klubs schwierig?",
-       "loesung": "Weil das Weiterkommen in Gefahr ist und sie in den letzten Spielen unbedingt Punkte brauchen."
+       "typ": "rf",
+       "aussage": "Der Pilz schützt Astronauten schon heute.",
+       "richtig": false,
+       "erkl": "Man diskutiert erst, ob er das eines Tages könnte."
       },
       {
        "typ": "offen",
-       "frage": "Was passiert, wenn ein Team am Ende zu wenige Punkte hat?",
-       "loesung": "Es scheidet aus."
+       "frage": "Wer hat den Pilz untersucht?",
+       "loesung": "Die ukrainische Pilzforscherin Nelli Schdanowa."
       }
      ],
      "diskussion": [
-      "Ist ein Unentschieden auswärts für dich ein gutes Ergebnis?",
-      "Welche polnischen Fußballer oder Klubs findest du besonders interessant?",
-      "Sollte es im Fußball weniger Spiele geben?"
+      "Würdest du gern als Astronaut ins All fliegen? Was würde dir Sorgen machen?",
+      "Welche Ideen aus der Natur nutzen Menschen schon in der Technik?"
      ],
      "uebungen": [
       {
        "typ": "zuordnen",
-       "titel": "Fußball-Wörter",
-       "anweisung": "Finde die Paare.",
+       "titel": "Ähnliche Bedeutung",
+       "anweisung": "Was bedeutet ungefähr dasselbe?",
        "paare": [
         [
-         "das Remis",
-         "das Unentschieden"
+         "erstaunlich",
+         "überraschend"
         ],
         [
-         "auswärts",
-         "beim Gegner"
+         "gedeihen",
+         "gut wachsen"
         ],
         [
-         "ausscheiden",
-         "nicht mehr dabei sein"
+         "vermuten",
+         "annehmen"
         ],
         [
-         "die Mannschaft",
-         "das Team"
+         "eines Tages",
+         "irgendwann"
         ]
        ]
       },
       {
        "typ": "auswahl",
-       "titel": "wenn-Satz am Anfang",
-       "anweisung": "Wähle die richtige Wortstellung.",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle haben oder sein.",
        "items": [
         {
-         "text": "Wenn Lech gewinnt, ___ die Fans glücklich.",
+         "text": "Die Forscherin … die Ruine untersucht.",
          "optionen": [
-          "sind",
-          "die Fans sind"
+          "hat",
+          "ist"
          ],
          "richtig": 0
         },
         {
-         "text": "Wenn ein Team zu wenige Punkte hat, ___ aus.",
+         "text": "Sie … 1997 nach Tschernobyl gefahren.",
          "optionen": [
-          "scheidet es",
-          "es scheidet"
+          "hat",
+          "ist"
          ],
-         "richtig": 0
+         "richtig": 1
         },
         {
-         "text": "Wenn das Spiel auswärts ist, ___ viele Fans mit dem Bus.",
+         "text": "Der Pilz … dort gut gewachsen.",
          "optionen": [
-          "fahren",
-          "viele fahren"
+          "hat",
+          "ist"
          ],
-         "richtig": 0
+         "richtig": 1
         },
         {
-         "text": "Wenn es regnet, ___ schwieriger.",
+         "text": "Viele Forscher … über den Pilz geschrieben.",
          "optionen": [
-          "ist das Spiel",
-          "das Spiel ist"
+          "haben",
+          "sind"
          ],
          "richtig": 0
         }
        ],
-       "regel": "Wiederholung (18.11.): Steht der wenn-Satz auf Position 1, kommt im Hauptsatz sofort das Verb: Wenn …, gibt es …"
+       "regel": "Perfekt mit sein: Bewegung und Veränderung (fahren, kommen, wachsen, entstehen, werden) sowie Passiv (ist … worden). Sonst haben."
       },
       {
        "typ": "eingabe",
-       "titel": "Nomen auf -ung, -heit, -keit",
+       "titel": "Wortbildung -ung/-heit/-keit",
        "anweisung": "Bilde das Nomen.",
        "items": [
         {
-         "text": "schwierig → die ___",
+         "text": "strahlen → die ___",
          "loesung": [
-          "Schwierigkeit"
+          "Strahlung"
          ]
         },
         {
-         "text": "entscheiden → die ___",
+         "text": "forschen → die ___",
          "loesung": [
-          "Entscheidung"
+          "Forschung"
          ]
         },
         {
@@ -551,369 +661,164 @@ window.NACHRICHTEN = {
          ]
         }
        ],
-       "regel": "Wiederholung (30.09.): Verb → -ung; Adjektiv → -heit oder -keit (nach -ig, -lich meist -keit). Alle sind feminin."
-      }
-     ]
-    },
-    {
-     "kategorie": "Technik",
-     "titel": "Kunst von der Maschine: Wer bezahlt?",
-     "text": "Wer bezahlt, wenn eine Maschine Kunst macht? Die deutsche Bundesregierung hat dazu einen Vorschlag gemacht. Anbieter von generativer KI sollen Geld zahlen, wenn ihre Programme Texte, Musik oder Videos erzeugen, die mit Werken von Menschen konkurrieren. Das Geld soll über Verwertungsgesellschaften an die Urheber gehen.\n\nAußerdem sollen Künstler einfacher widersprechen können, wenn ihre Werke zum Training einer KI benutzt werden. KI-Firmen, die in der EU tätig sind, sollen zeigen, dass sie das europäische Urheberrecht einhalten – egal, wo sie ihre Modelle trainiert haben. Das Papier ist ein Beitrag zu einer Befragung der EU-Kommission. Ein Gesetz könnte frühestens 2027 kommen.",
-     "vokabeln": [
-      {
-       "de": "der Vorschlag",
-       "im_text": "Vorschlag",
-       "erkl": "eine Idee, die man anderen zur Entscheidung gibt"
-      },
-      {
-       "de": "der Anbieter",
-       "im_text": "Anbieter",
-       "erkl": "eine Firma, die ein Produkt oder einen Dienst anbietet"
-      },
-      {
-       "de": "erzeugen",
-       "im_text": "erzeugen",
-       "erkl": "herstellen, produzieren"
-      },
-      {
-       "de": "der Urheber",
-       "im_text": "Urheber",
-       "erkl": "die Person, die ein Werk geschaffen hat"
-      },
-      {
-       "de": "widersprechen",
-       "im_text": "widersprechen",
-       "erkl": "sagen, dass man nicht einverstanden ist"
-      },
-      {
-       "de": "einhalten",
-       "im_text": "einhalten",
-       "erkl": "eine Regel befolgen, sich an etwas halten"
-      },
-      {
-       "de": "frühestens",
-       "im_text": "frühestens",
-       "erkl": "nicht früher als; vielleicht auch später"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann sollen KI-Anbieter zahlen?",
-       "optionen": [
-        "immer, wenn jemand KI benutzt",
-        "wenn ihre Inhalte mit Werken von Menschen konkurrieren",
-        "nur für Videos"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Geld soll über Verwertungsgesellschaften an die Urheber gehen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Regeln sollen nur für Modelle gelten, die in Europa trainiert wurden.",
-       "richtig": false,
-       "erkl": "Sie sollen gelten, egal wo die Modelle trainiert wurden."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wogegen sollen Künstler leichter widersprechen können?",
-       "loesung": "Dagegen, dass ihre Werke zum Training einer KI benutzt werden."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wann könnte ein Gesetz kommen?",
-       "loesung": "Frühestens 2027."
-      }
-     ],
-     "diskussion": [
-      "Ist ein Bild oder Lied von einer KI für dich echte Kunst?",
-      "Sollten Künstler Geld bekommen, wenn eine KI mit ihren Werken lernt?",
-      "Wofür benutzt du selbst KI?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortfamilien",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "vorschlagen",
-         "der Vorschlag"
-        ],
-        [
-         "anbieten",
-         "der Anbieter"
-        ],
-        [
-         "widersprechen",
-         "der Widerspruch"
-        ],
-        [
-         "befragen",
-         "die Befragung"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben",
-       "anweisung": "Ergänze die Vorsilbe.",
-       "items": [
-        {
-         "text": "Die Regierung schlägt eine neue Regel ___. (vorschlagen)",
-         "loesung": [
-          "vor"
-         ]
-        },
-        {
-         "text": "Viele Firmen bieten KI-Programme ___. (anbieten)",
-         "loesung": [
-          "an"
-         ]
-        },
-        {
-         "text": "Halten die Firmen das Urheberrecht ___? (einhalten)",
-         "loesung": [
-          "ein"
-         ]
-        },
-        {
-         "text": "Die EU legt das Gesetz frühestens 2027 ___. (vorlegen)",
-         "loesung": [
-          "vor"
-         ]
-        }
-       ],
-       "regel": "Bei trennbaren Verben steht die Vorsilbe im Hauptsatz am Ende."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "wenn-Satz am Anfang",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Wenn eine KI Musik erzeugt, ___ zahlen.",
-         "optionen": [
-          "soll die Firma",
-          "die Firma soll"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wenn Künstler widersprechen, ___ nicht benutzt werden.",
-         "optionen": [
-          "dürfen ihre Werke",
-          "ihre Werke dürfen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wenn ich KI benutze, ___ schneller.",
-         "optionen": [
-          "arbeite ich",
-          "ich arbeite"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wenn das Gesetz kommt, ___ neue Regeln.",
-         "optionen": [
-          "gibt es",
-          "es gibt"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (18.11.): Nach dem wenn-Satz kommt sofort das Verb: Wenn …, gibt es …"
+       "regel": "Verb + -ung, Adjektiv + -heit/-keit → feminine Nomen."
       }
      ]
     },
     {
      "kategorie": "Natur",
-     "titel": "Die Wintersaison in den Bergen beginnt",
-     "text": "In Österreichs Bergen beginnt die Wintersaison. Nach den starken Schneefällen der letzten Tage öffnen an diesem Wochenende viele Skigebiete. In Schladming in der Steiermark laufen ab Samstag alle Lifte auf der Planai und der Hochwurzen. In Oberösterreich starten Hinterstoder und die Wurzeralm, nachdem der Saisonbeginn wegen des milden Wetters lange unsicher war. Ischgl in Tirol ist schon am Donnerstag in die Saison gestartet.\n\nFür das Wochenende sagen die Meteorologen viel Sonne und wenig Wind voraus. Gleichzeitig wird es aber sehr kalt: In klaren Nächten sind vielerorts bis zu minus zehn Grad möglich. Manche Skigebiete öffnen nur, wenn genug Schnee liegt.",
+     "titel": "280.000 Bäume für einen seltenen Vogel",
+     "text": "Vor mehr als 40 Jahren pflanzten Freiwillige auf der Insel Tiritiri Matangi bei Auckland rund 280.000 Bäume. Heute zeigt sich, wie sehr sich die Arbeit gelohnt hat: Der seltene Hihi, ein kleiner Vogel, der nur in Neuseeland lebt, kommt dort wieder sehr gut zurecht.\n\nIn der Brutsaison 2024/25 flogen auf der Insel 277 junge Hihis aus – ein Rekord. Insgesamt gibt es heute etwa 2.000 Tiere. Das berichtet ein Forschungsteam der Universität Sheffield und der Zoologischen Gesellschaft London im Fachjournal „Journal of Applied Ecology“. Die Fachleute wollen nun herausfinden, wo man weitere Hihi-Gruppen ansiedeln könnte. Das Beispiel zeigt: Naturschutz braucht Geduld.",
      "vokabeln": [
       {
-       "de": "der Schneefall",
-       "im_text": "Schneefällen",
-       "erkl": "das Fallen von Schnee; wenn es schneit"
+       "de": "die Freiwilligen",
+       "im_text": "Freiwillige",
+       "erkl": "Menschen, die ohne Bezahlung helfen"
       },
       {
-       "de": "das Skigebiet",
-       "im_text": "Skigebiete",
-       "erkl": "ein Gebiet in den Bergen mit Pisten und Liften"
+       "de": "sich lohnen",
+       "im_text": "gelohnt",
+       "erkl": "einen guten Effekt haben; den Aufwand wert sein"
       },
       {
-       "de": "mild",
-       "im_text": "milden",
-       "erkl": "nicht sehr kalt, angenehm"
+       "de": "selten",
+       "im_text": "seltene",
+       "erkl": "es gibt nur wenige davon"
       },
       {
-       "de": "unsicher",
-       "im_text": "unsicher",
-       "erkl": "nicht klar, ob etwas passiert"
+       "de": "zurechtkommen",
+       "im_text": "zurecht",
+       "erkl": "mit einer Situation gut leben können"
       },
       {
-       "de": "voraussagen",
-       "im_text": "sagen",
-       "erkl": "sagen, was in der Zukunft passiert, zum Beispiel beim Wetter"
+       "de": "die Brutsaison",
+       "im_text": "Brutsaison",
+       "erkl": "die Zeit, in der Vögel Eier legen und Junge bekommen"
       },
       {
-       "de": "gleichzeitig",
-       "im_text": "Gleichzeitig",
-       "erkl": "zur selben Zeit"
+       "de": "ansiedeln",
+       "im_text": "ansiedeln",
+       "erkl": "Tiere an einen neuen Ort bringen, damit sie dort leben"
       },
       {
-       "de": "vielerorts",
-       "im_text": "vielerorts",
-       "erkl": "an vielen Orten"
+       "de": "die Geduld",
+       "im_text": "Geduld",
+       "erkl": "warten können, ohne nervös zu werden"
       }
      ],
      "fragen": [
       {
        "typ": "mc",
-       "frage": "Warum war der Saisonbeginn in Oberösterreich lange unsicher?",
+       "frage": "Wie viele junge Hihis flogen 2024/25 aus?",
        "optionen": [
-        "wegen des milden Wetters",
-        "wegen eines Streiks",
-        "wegen zu viel Schnee"
+        "27",
+        "277",
+        "2.000"
        ],
-       "richtig": 0
+       "richtig": 1
       },
       {
        "typ": "rf",
-       "aussage": "Ischgl ist schon am Donnerstag in die Saison gestartet.",
+       "aussage": "Der Hihi lebt auf der ganzen Welt.",
+       "richtig": false,
+       "erkl": "Er lebt nur in Neuseeland."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Bäume wurden vor mehr als 40 Jahren gepflanzt.",
        "richtig": true
       },
       {
-       "typ": "rf",
-       "aussage": "Für das Wochenende ist starker Wind vorausgesagt.",
-       "richtig": false,
-       "erkl": "Die Meteorologen sagen wenig Wind voraus."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo liegt Schladming?",
-         "in der Steiermark"
-        ],
-        [
-         "Wie kalt kann es in klaren Nächten werden?",
-         "bis zu minus zehn Grad"
-        ],
-        [
-         "Wann öffnen manche Skigebiete nur?",
-         "wenn genug Schnee liegt"
-        ]
-       ]
+       "typ": "offen",
+       "frage": "Was wollen die Fachleute jetzt herausfinden?",
+       "loesung": "Wo man weitere Hihi-Gruppen ansiedeln könnte."
       }
      ],
      "diskussion": [
-      "Was machst du lieber im Winter: Skifahren, Wandern oder zu Hause bleiben?",
-      "Ist Skifahren in Zeiten des Klimawandels noch sinnvoll?",
-      "Welche Berge oder Wintergebiete kennst du?"
+      "Würdest du bei einer Pflanzaktion mitmachen? Warum (nicht)?",
+      "Welche Tiere sind in deinem Land selten geworden?"
      ],
      "uebungen": [
       {
        "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
+       "titel": "Ähnliche Bedeutung",
+       "anweisung": "Was bedeutet ungefähr dasselbe?",
        "paare": [
         [
-         "mild",
-         "streng"
+         "selten",
+         "nicht häufig"
         ],
         [
-         "unsicher",
-         "sicher"
+         "sich lohnen",
+         "den Aufwand wert sein"
         ],
         [
-         "klar",
-         "bewölkt"
+         "die Geduld",
+         "ruhig warten können"
         ],
         [
-         "öffnen",
-         "schließen"
+         "ansiedeln",
+         "an einem neuen Ort leben lassen"
         ]
        ]
       },
       {
        "typ": "auswahl",
-       "titel": "Präpositionen mit Genitiv und Dativ",
-       "anweisung": "Wähle die richtige Form.",
+       "titel": "als oder wenn?",
+       "anweisung": "Wähle als oder wenn.",
        "items": [
         {
-         "text": "Der Start war wegen ___ Wetters unsicher.",
+         "text": "… die Freiwilligen die Bäume pflanzten, gab es dort kaum Hihis.",
          "optionen": [
-          "des milden",
-          "dem milden"
+          "Als",
+          "Wenn"
          ],
          "richtig": 0
         },
         {
-         "text": "Nach ___ Schneefällen öffnen die Skigebiete.",
+         "text": "Immer … ich zelte, höre ich morgens die Vögel.",
          "optionen": [
-          "den starken",
-          "die starken"
+          "als",
+          "wenn"
          ],
-         "richtig": 0
+         "richtig": 1
         },
         {
-         "text": "Die Lifte laufen auf ___ Planai.",
+         "text": "… ich ein Kind war, war ich oft im Wald.",
          "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ischgl ist in ___ Saison gestartet.",
-         "optionen": [
-          "die",
-          "der"
+          "Als",
+          "Wenn"
          ],
          "richtig": 0
         }
        ],
-       "regel": "wegen + Genitiv, nach + Dativ. auf/in: Wo? → Dativ (auf der Planai), Wohin? → Akkusativ (in die Saison starten)."
+       "regel": "als: einmal in der Vergangenheit. wenn: Gegenwart/Zukunft oder immer wieder (jedes Mal, wenn …)."
       },
       {
        "typ": "eingabe",
-       "titel": "Wörter aus der letzten Stunde",
-       "anweisung": "Ergänze das passende Wort.",
+       "titel": "Trennbare Verben",
+       "anweisung": "Ergänze den fehlenden Teil.",
        "items": [
         {
-         "text": "Für den Winter in den Bergen braucht man eine gute ___ (Jacke, Ski, Helm …).",
+         "text": "Viele Freiwillige bieten ihre Hilfe ___. (anbieten)",
          "loesung": [
-          "Ausrüstung"
+          "an"
          ]
         },
         {
-         "text": "Bei minus zehn Grad muss man gut ___ sein. (vorbereiten)",
+         "text": "Die jungen Hihis fliegen im Sommer ___. (ausfliegen)",
          "loesung": [
-          "vorbereitet"
+          "aus"
          ]
         },
         {
-         "text": "Im Zelt schläft man in einem warmen ___.",
-         "loesung": [
-          "Schlafsack"
-         ]
-        },
-        {
-         "text": "Ich biete dir einen heißen Tee ___. (anbieten)",
+         "text": "Man siedelt die Vögel auf anderen Inseln ___. (ansiedeln)",
          "loesung": [
           "an"
          ]
         }
        ],
-       "regel": "Wiederholung (18.11.): die Ausrüstung, vorbereitet sein, der Schlafsack, anbieten (trennbar: Ich biete … an)."
+       "regel": "Trennbare Verben: Im Hauptsatz steht das Präfix am Ende (Wiederholung: anbieten → bietet … an)."
       }
      ]
     }

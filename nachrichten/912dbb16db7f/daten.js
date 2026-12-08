@@ -4,6 +4,831 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-08",
+   "nachrichten": [
+    {
+     "kategorie": "Welt",
+     "titel": "Die UN-Wasserkonferenz beginnt",
+     "text": "Heute beginnt in Abu Dhabi die UN-Wasserkonferenz. Bis Donnerstag treffen sich dort Politikerinnen, Politiker und Fachleute aus vielen Ländern. Die Vereinigten Arabischen Emirate und der Senegal organisieren die Konferenz zusammen.\n\nDas Problem ist groß: 2,1 Milliarden Menschen haben kein sicheres Trinkwasser. Die UNO will das bis 2030 ändern, aber es geht zu langsam. Ein festes Abkommen gibt es wahrscheinlich nicht. Die Länder sollen aber freiwillig versprechen, was sie tun. Die nächste Konferenz findet 2028 in Tadschikistan statt.",
+     "vokabeln": [
+      {
+       "de": "die Konferenz",
+       "im_text": "Konferenz",
+       "erkl": "ein großes Treffen, bei dem man über ein Thema spricht"
+      },
+      {
+       "de": "sich treffen",
+       "im_text": "treffen",
+       "erkl": "zusammenkommen"
+      },
+      {
+       "de": "die Fachleute",
+       "im_text": "Fachleute",
+       "erkl": "Menschen, die viel über ein Thema wissen"
+      },
+      {
+       "de": "das Trinkwasser",
+       "im_text": "Trinkwasser",
+       "erkl": "Wasser, das man trinken kann"
+      },
+      {
+       "de": "das Abkommen",
+       "im_text": "Abkommen",
+       "erkl": "ein Vertrag zwischen Ländern"
+      },
+      {
+       "de": "freiwillig",
+       "im_text": "freiwillig",
+       "erkl": "man muss nicht, man will"
+      },
+      {
+       "de": "versprechen",
+       "im_text": "versprechen",
+       "erkl": "sagen: Ich mache das sicher"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer organisiert die Konferenz?",
+       "optionen": [
+        "Österreich und Deutschland",
+        "die Emirate und der Senegal",
+        "die USA"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "2,1 Milliarden Menschen haben kein sicheres Trinkwasser.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Länder unterschreiben sicher ein festes Abkommen.",
+       "richtig": false,
+       "erkl": "Ein festes Abkommen gibt es wahrscheinlich nicht."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wo ist die nächste Konferenz?",
+       "loesung": "2028 in Tadschikistan."
+      }
+     ],
+     "diskussion": [
+      "Sparst du zu Hause Wasser? Wie?",
+      "Was ist für dich wichtiger: Wasser oder Internet? Warum?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wörter mit Wasser",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "Wasser zum Trinken = das ___",
+         "loesung": [
+          "Trinkwasser"
+         ]
+        },
+        {
+         "text": "Wasser aus dem Meer = das ___",
+         "loesung": [
+          "Meerwasser"
+         ]
+        },
+        {
+         "text": "Wasser aus dem Regen = das ___",
+         "loesung": [
+          "Regenwasser"
+         ]
+        }
+       ],
+       "regel": "Bei zusammengesetzten Nomen kommt der Artikel vom letzten Wort: das Wasser → das Trinkwasser."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "deswegen + Verb",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Viele Menschen haben kein sicheres Trinkwasser, deswegen …",
+         "optionen": [
+          "ist die Konferenz wichtig.",
+          "die Konferenz ist wichtig."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Es gibt kein festes Abkommen, deswegen …",
+         "optionen": [
+          "die Länder versprechen freiwillig etwas.",
+          "versprechen die Länder freiwillig etwas."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ich will Wasser sparen, deswegen …",
+         "optionen": [
+          "dusche ich kurz.",
+          "ich dusche kurz."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Nach deswegen kommt sofort das Verb (Position 2), dann das Subjekt."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "werden",
+       "anweisung": "Schreib die richtige Form von werden.",
+       "items": [
+        {
+         "text": "Bis 2030 ___ es hoffentlich besser.",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Ich ___ ab jetzt Wasser sparen.",
+         "loesung": [
+          "werde"
+         ]
+        },
+        {
+         "text": "Wir ___ sehen, was die Länder versprechen.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "___ du morgen über die Konferenz lesen?",
+         "loesung": [
+          "Wirst"
+         ]
+        }
+       ],
+       "regel": "ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie/Sie werden."
+      }
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Die ersten Bilder vom Teleskop „Roman“",
+     "text": "Die US-Weltraumbehörde NASA hat am Montag die ersten Bilder von ihrem neuen Weltraumteleskop gezeigt. Es heißt „Nancy Grace Roman“ und ist Ende August in Florida gestartet. Das Teleskop hat über vier Milliarden Dollar gekostet.\n\nAuf den ersten Bildern sieht man den Carinanebel, eine riesige Wolke aus Gas, und eine Galaxie mit dem Namen Fornax A. Auch die Milchstraße ist zu sehen. Mit dem Teleskop wollen Forscherinnen und Forscher in den nächsten Jahren viele neue Planeten finden.",
+     "vokabeln": [
+      {
+       "de": "die Behörde",
+       "im_text": "Weltraumbehörde",
+       "erkl": "ein Amt vom Staat"
+      },
+      {
+       "de": "starten",
+       "im_text": "gestartet",
+       "erkl": "losfliegen"
+      },
+      {
+       "de": "kosten",
+       "im_text": "gekostet",
+       "erkl": "einen Preis haben"
+      },
+      {
+       "de": "riesig",
+       "im_text": "riesige",
+       "erkl": "sehr, sehr groß"
+      },
+      {
+       "de": "die Galaxie",
+       "im_text": "Galaxie",
+       "erkl": "sehr viele Sterne zusammen, wie die Milchstraße"
+      },
+      {
+       "de": "der Planet",
+       "im_text": "Planeten",
+       "erkl": "ein großer Himmelskörper, der um einen Stern fliegt, wie die Erde"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wann ist das Teleskop gestartet?",
+       "optionen": [
+        "Ende August",
+        "im Januar",
+        "am Montag"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Carinanebel ist eine Wolke aus Gas.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Teleskop hat vier Millionen Dollar gekostet.",
+       "richtig": false,
+       "erkl": "Es hat über vier Milliarden Dollar gekostet."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was wollen die Forscher mit dem Teleskop finden?",
+       "loesung": "Viele neue Planeten."
+      }
+     ],
+     "diskussion": [
+      "Interessierst du dich für das Weltall? Warum (nicht)?",
+      "Soll ein Land so viel Geld für die Raumfahrt ausgeben?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Im Weltall",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Stern",
+         "Die Sonne ist einer."
+        ],
+        [
+         "der Planet",
+         "Die Erde ist einer."
+        ],
+        [
+         "die Galaxie",
+         "Die Milchstraße ist eine."
+        ],
+        [
+         "der Mond",
+         "Er fliegt um die Erde."
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle haben oder sein.",
+       "items": [
+        {
+         "text": "Das Teleskop … Ende August gestartet.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die NASA … die Bilder gezeigt.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Das Projekt … viel Geld gekostet.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Das Teleskop … ins All geflogen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Perfekt mit sein: Bewegung von A nach B und Veränderung (fahren, fliegen, kommen, gehen, werden). Sonst meistens haben."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "weil: Verb am Ende",
+       "anweisung": "Wähle die richtige Wortstellung.",
+       "items": [
+        {
+         "text": "Die Forscher sind glücklich, weil die Bilder …",
+         "optionen": [
+          "so schön sind.",
+          "sind so schön."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich mag das Weltall, weil es …",
+         "optionen": [
+          "ist so groß.",
+          "so groß ist."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Das Teleskop ist teuer, weil es …",
+         "optionen": [
+          "sehr modern ist.",
+          "ist sehr modern."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Im weil- und dass-Satz steht das konjugierte Verb ganz am Ende."
+      }
+     ]
+    },
+    {
+     "kategorie": "Österreich",
+     "titel": "Einkaufen am Feiertag",
+     "text": "Heute ist in Österreich ein Feiertag: Mariä Empfängnis. Trotzdem haben viele Geschäfte offen. Das ist seit 1995 erlaubt. Viele Menschen kaufen heute Weihnachtsgeschenke ein. Aber nicht alle Geschäfte sind offen: Billa, Penny, Bipa, Adeg und Lidl bleiben zu. Für die Angestellten ist die Arbeit heute freiwillig. Sie bekommen mehr Geld und später freie Zeit.\n\nWien ist übrigens auch bei Touristen beliebt: Das Magazin „Time Out“ zählt die Stadt zu den sechs besten Shoppingstädten Europas.",
+     "vokabeln": [
+      {
+       "de": "der Feiertag",
+       "im_text": "Feiertag",
+       "erkl": "ein freier Tag, zum Beispiel Weihnachten"
+      },
+      {
+       "de": "trotzdem",
+       "im_text": "Trotzdem",
+       "erkl": "aber es ist doch so"
+      },
+      {
+       "de": "erlaubt",
+       "im_text": "erlaubt",
+       "erkl": "man darf es machen"
+      },
+      {
+       "de": "das Geschenk",
+       "im_text": "Weihnachtsgeschenke",
+       "erkl": "etwas, das man jemandem gibt, zum Beispiel zum Geburtstag"
+      },
+      {
+       "de": "die Angestellten",
+       "im_text": "Angestellten",
+       "erkl": "Menschen, die in einer Firma arbeiten"
+      },
+      {
+       "de": "freiwillig",
+       "im_text": "freiwillig",
+       "erkl": "man muss nicht, man will"
+      },
+      {
+       "de": "beliebt",
+       "im_text": "beliebt",
+       "erkl": "viele Menschen mögen es"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Seit wann dürfen die Geschäfte am 8. Dezember offen haben?",
+       "optionen": [
+        "seit 1955",
+        "seit 1995",
+        "seit 2020"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Billa und Lidl haben heute offen.",
+       "richtig": false,
+       "erkl": "Sie bleiben heute zu."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Angestellten müssen heute nicht arbeiten, wenn sie nicht wollen.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was sagt das Magazin „Time Out“ über Wien?",
+       "loesung": "Wien ist eine der sechs besten Shoppingstädte Europas."
+      }
+     ],
+     "diskussion": [
+      "Gehst du an einem Feiertag einkaufen? Warum (nicht)?",
+      "Sollen Geschäfte auch am Sonntag offen haben?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Was bedeutet das?",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Feiertag",
+         "ein freier Tag"
+        ],
+        [
+         "offen",
+         "nicht geschlossen"
+        ],
+        [
+         "zu",
+         "geschlossen"
+        ],
+        [
+         "einkaufen",
+         "Sachen im Geschäft kaufen"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "weil: Verb am Ende",
+       "anweisung": "Wähle die richtige Wortstellung.",
+       "items": [
+        {
+         "text": "Viele Leute gehen heute einkaufen, weil sie …",
+         "optionen": [
+          "Geschenke brauchen.",
+          "brauchen Geschenke."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich bleibe heute zu Hause, weil ich …",
+         "optionen": [
+          "bin müde.",
+          "müde bin."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Verkäuferin arbeitet heute, weil sie mehr Geld …",
+         "optionen": [
+          "bekommt.",
+          "bekommt sie."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Im weil- und dass-Satz steht das konjugierte Verb ganz am Ende."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "das Geschäft (Wiederholung)",
+       "anweisung": "Schreib das richtige Wort.",
+       "items": [
+        {
+         "text": "Ein Laden heißt auch ein ___.",
+         "loesung": [
+          "Geschäft"
+         ]
+        },
+        {
+         "text": "Heute haben viele ___ offen. (Plural)",
+         "loesung": [
+          "Geschäfte"
+         ]
+        },
+        {
+         "text": "Die Verkäufer haben heute viel zu tun. Sie sind sehr ___.",
+         "loesung": [
+          "beschäftigt"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (15.11.): das Geschäft – die Geschäfte; beschäftigt = viel zu tun haben."
+      }
+     ]
+    },
+    {
+     "kategorie": "USA",
+     "titel": "Ein Recht auf echte Menschen",
+     "text": "Kennst du das? Du rufst bei einer Firma an, aber du sprichst nur mit einem Computer. In Kalifornien soll sich das bald ändern. Ab dem 1. Januar 2027 gilt dort ein neues Gesetz: Kundinnen und Kunden haben ein Recht auf einen echten Menschen im Kundenservice.\n\nDer Gouverneur Gavin Newsom hat das Gesetz schon Ende September unterschrieben. Es gilt aber nur für große Firmen. Kleine Firmen müssen nichts ändern. Das Gesetz hat einen langen Namen: „Right to Human Customer Service Act“.",
+     "vokabeln": [
+      {
+       "de": "der Kundenservice",
+       "im_text": "Kundenservice",
+       "erkl": "die Hilfe einer Firma für ihre Kunden"
+      },
+      {
+       "de": "das Gesetz",
+       "im_text": "Gesetz",
+       "erkl": "eine Regel vom Staat"
+      },
+      {
+       "de": "das Recht",
+       "im_text": "Recht",
+       "erkl": "das darf man haben oder verlangen"
+      },
+      {
+       "de": "echt",
+       "im_text": "echten",
+       "erkl": "wirklich, nicht künstlich"
+      },
+      {
+       "de": "unterschreiben",
+       "im_text": "unterschrieben",
+       "erkl": "den Namen auf ein Papier schreiben"
+      },
+      {
+       "de": "gelten",
+       "im_text": "gilt",
+       "erkl": "eine Regel ist aktiv"
+      },
+      {
+       "de": "ändern",
+       "im_text": "ändern",
+       "erkl": "anders machen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Ab wann gilt das Gesetz?",
+       "optionen": [
+        "ab sofort",
+        "ab dem 1. Januar 2027",
+        "ab 2030"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Gesetz gilt für alle Firmen.",
+       "richtig": false,
+       "erkl": "Es gilt nur für große Firmen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Gavin Newsom hat das Gesetz unterschrieben.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Welches Recht haben die Kunden bald?",
+       "loesung": "Ein Recht auf einen echten Menschen im Kundenservice."
+      }
+     ],
+     "diskussion": [
+      "Sprichst du lieber mit einem Menschen oder mit einem Chatbot? Warum?",
+      "Hast du schon einmal mit Kunden gearbeitet? Wie war das?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Was bedeutet das?",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "anrufen",
+         "telefonieren"
+        ],
+        [
+         "unterschreiben",
+         "den Namen schreiben"
+        ],
+        [
+         "ändern",
+         "anders machen"
+        ],
+        [
+         "gelten",
+         "aktiv sein (eine Regel)"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "werden",
+       "anweisung": "Schreib die richtige Form von werden.",
+       "items": [
+        {
+         "text": "Ab 2027 ___ der Kundenservice in Kalifornien anders.",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Ich ___ immer nervös, wenn mich ein Computer nicht versteht.",
+         "loesung": [
+          "werde"
+         ]
+        },
+        {
+         "text": "Die Firmen ___ mehr Mitarbeiter brauchen.",
+         "loesung": [
+          "werden"
+         ]
+        }
+       ],
+       "regel": "ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle haben oder sein.",
+       "items": [
+        {
+         "text": "Newsom … das Gesetz unterschrieben.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Der Kunde … sehr wütend geworden.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ich … gestern beim Kundenservice angerufen.",
+         "optionen": [
+          "habe",
+          "bin"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Wir … zur Firma gefahren.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Perfekt mit sein: Bewegung von A nach B und Veränderung (fahren, fliegen, kommen, gehen, werden). Sonst meistens haben."
+      }
+     ]
+    },
+    {
+     "kategorie": "Sport",
+     "titel": "Sensation bei der Handball-EM",
+     "text": "Österreichs Handballerinnen haben bei der Europameisterschaft eine Sensation geschafft. Am Sonntag haben sie in Brünn in Tschechien gegen die Niederlande 29:28 gewonnen. Die Niederlande sind eine sehr starke Mannschaft. Zur Pause hat Österreich noch 16:17 hinten gelegen. Johanna Reichert hat elf Tore geworfen – das letzte in der letzten Minute.\n\nHeute um 18 Uhr spielt Österreich gegen Tschechien. Es ist das letzte Gruppenspiel, und es geht um die Hauptrunde. Das Spiel kommt live in ORF 1.",
+     "vokabeln": [
+      {
+       "de": "die Handballerin",
+       "im_text": "Handballerinnen",
+       "erkl": "eine Frau, die Handball spielt"
+      },
+      {
+       "de": "die Sensation",
+       "im_text": "Sensation",
+       "erkl": "eine sehr große Überraschung"
+      },
+      {
+       "de": "die Mannschaft",
+       "im_text": "Mannschaft",
+       "erkl": "ein Team"
+      },
+      {
+       "de": "die Pause",
+       "im_text": "Pause",
+       "erkl": "eine kurze Zeit in der Mitte vom Spiel"
+      },
+      {
+       "de": "werfen",
+       "im_text": "geworfen",
+       "erkl": "den Ball mit der Hand fliegen lassen"
+      },
+      {
+       "de": "das Gruppenspiel",
+       "im_text": "Gruppenspiel",
+       "erkl": "ein Spiel in der ersten Runde, in einer Gruppe"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie ist das Spiel ausgegangen?",
+       "optionen": [
+        "28:29 für die Niederlande",
+        "29:28 für Österreich",
+        "unentschieden"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Österreich hat zur Pause vorne gelegen.",
+       "richtig": false,
+       "erkl": "Zur Pause hat Österreich 16:17 hinten gelegen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Johanna Reichert hat das letzte Tor geworfen.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Gegen wen spielt Österreich heute?",
+       "loesung": "Gegen Tschechien."
+      }
+     ],
+     "diskussion": [
+      "Schaust du Sport im Fernsehen? Welchen?",
+      "Warum sind Überraschungen im Sport so spannend?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter zum Sport",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Tor",
+         "ein Punkt im Handball"
+        ],
+        [
+         "die Mannschaft",
+         "das Team"
+        ],
+        [
+         "gewinnen",
+         "Erster sein"
+        ],
+        [
+         "verlieren",
+         "nicht gewinnen"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "deswegen + Verb",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Reichert hat elf Tore geworfen, deswegen …",
+         "optionen": [
+          "ist sie die Heldin.",
+          "sie ist die Heldin."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Das Spiel ist um 18 Uhr, deswegen …",
+         "optionen": [
+          "ich schaue es nach der Arbeit.",
+          "schaue ich es nach der Arbeit."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Niederlande sind sehr stark, deswegen …",
+         "optionen": [
+          "war der Sieg eine Sensation.",
+          "der Sieg war eine Sensation."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Nach deswegen kommt sofort das Verb (Position 2), dann das Subjekt."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle haben oder sein.",
+       "items": [
+        {
+         "text": "Österreich … 29:28 gewonnen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Spielerinnen … nach Brünn gefahren.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Reichert … elf Tore geworfen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Der Sieg … eine Sensation geworden.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Perfekt mit sein: Bewegung von A nach B und Veränderung (fahren, fliegen, kommen, gehen, werden). Sonst meistens haben."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-07",
    "nachrichten": [
     {

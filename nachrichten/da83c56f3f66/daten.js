@@ -4,6 +4,800 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-08",
+   "nachrichten": [
+    {
+     "kategorie": "Welt",
+     "titel": "Die UN-Wasserkonferenz beginnt",
+     "text": "Heute beginnt in Abu Dhabi die UN-Wasserkonferenz. Bis Donnerstag treffen sich dort Politikerinnen, Politiker und Fachleute aus vielen Ländern. Die Vereinigten Arabischen Emirate und der Senegal organisieren die Konferenz zusammen.\n\nDas Problem ist groß: 2,1 Milliarden Menschen haben kein sicheres Trinkwasser. Die UNO will das bis 2030 ändern, aber es geht zu langsam. Ein festes Abkommen gibt es wahrscheinlich nicht. Die Länder sollen aber freiwillig versprechen, was sie tun. Die nächste Konferenz findet 2028 in Tadschikistan statt.",
+     "vokabeln": [
+      {
+       "de": "die Konferenz",
+       "im_text": "Konferenz",
+       "erkl": "ein großes Treffen, bei dem man über ein Thema spricht"
+      },
+      {
+       "de": "sich treffen",
+       "im_text": "treffen",
+       "erkl": "zusammenkommen"
+      },
+      {
+       "de": "die Fachleute",
+       "im_text": "Fachleute",
+       "erkl": "Menschen, die viel über ein Thema wissen"
+      },
+      {
+       "de": "das Trinkwasser",
+       "im_text": "Trinkwasser",
+       "erkl": "Wasser, das man trinken kann"
+      },
+      {
+       "de": "das Abkommen",
+       "im_text": "Abkommen",
+       "erkl": "ein Vertrag zwischen Ländern"
+      },
+      {
+       "de": "freiwillig",
+       "im_text": "freiwillig",
+       "erkl": "man muss nicht, man will"
+      },
+      {
+       "de": "versprechen",
+       "im_text": "versprechen",
+       "erkl": "sagen: Ich mache das sicher"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer organisiert die Konferenz?",
+       "optionen": [
+        "Österreich und Deutschland",
+        "die Emirate und der Senegal",
+        "die USA"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "2,1 Milliarden Menschen haben kein sicheres Trinkwasser.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Länder unterschreiben sicher ein festes Abkommen.",
+       "richtig": false,
+       "erkl": "Ein festes Abkommen gibt es wahrscheinlich nicht."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wo ist die nächste Konferenz?",
+       "loesung": "2028 in Tadschikistan."
+      }
+     ],
+     "diskussion": [
+      "Sparst du zu Hause Wasser? Wie?",
+      "Was ist für dich wichtiger: Wasser oder Internet? Warum?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wörter mit Wasser",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "Wasser zum Trinken = das ___",
+         "loesung": [
+          "Trinkwasser"
+         ]
+        },
+        {
+         "text": "Wasser aus dem Meer = das ___",
+         "loesung": [
+          "Meerwasser"
+         ]
+        },
+        {
+         "text": "Wasser aus dem Regen = das ___",
+         "loesung": [
+          "Regenwasser"
+         ]
+        }
+       ],
+       "regel": "Bei zusammengesetzten Nomen kommt der Artikel vom letzten Wort: das Wasser → das Trinkwasser."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "dass-Sätze",
+       "anweisung": "Schreib das Verb in der richtigen Form.",
+       "items": [
+        {
+         "text": "Ich finde gut, dass die Länder über Wasser ___. (sprechen)",
+         "loesung": [
+          "sprechen"
+         ]
+        },
+        {
+         "text": "Die UNO sagt, dass es zu langsam ___. (gehen)",
+         "loesung": [
+          "geht"
+         ]
+        },
+        {
+         "text": "Es ist traurig, dass so viele Menschen kein Trinkwasser ___. (haben)",
+         "loesung": [
+          "haben"
+         ]
+        }
+       ],
+       "regel": "dass-Satz: Das konjugierte Verb steht am Ende."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Verb auf Position 2",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Hoffentlich …",
+         "optionen": [
+          "gibt es bald mehr Trinkwasser.",
+          "es gibt bald mehr Trinkwasser."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ab sofort …",
+         "optionen": [
+          "ich spare Wasser.",
+          "spare ich Wasser."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Dann …",
+         "optionen": [
+          "sprechen die Länder über Geld.",
+          "die Länder sprechen über Geld."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Steht eine Zeitangabe oder ein Wort wie dann, heute, hoffentlich am Anfang, kommt das Verb auf Position 2 – dann das Subjekt."
+      }
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Die ersten Bilder vom Teleskop „Roman“",
+     "text": "Die US-Weltraumbehörde NASA hat am Montag die ersten Bilder von ihrem neuen Weltraumteleskop gezeigt. Es heißt „Nancy Grace Roman“ und ist Ende August in Florida gestartet. Das Teleskop hat über vier Milliarden Dollar gekostet.\n\nAuf den ersten Bildern sieht man den Carinanebel, eine riesige Wolke aus Gas, und eine Galaxie mit dem Namen Fornax A. Auch die Milchstraße ist zu sehen. Mit dem Teleskop wollen Forscherinnen und Forscher in den nächsten Jahren viele neue Planeten finden.",
+     "vokabeln": [
+      {
+       "de": "die Behörde",
+       "im_text": "Weltraumbehörde",
+       "erkl": "ein Amt vom Staat"
+      },
+      {
+       "de": "starten",
+       "im_text": "gestartet",
+       "erkl": "losfliegen"
+      },
+      {
+       "de": "kosten",
+       "im_text": "gekostet",
+       "erkl": "einen Preis haben"
+      },
+      {
+       "de": "riesig",
+       "im_text": "riesige",
+       "erkl": "sehr, sehr groß"
+      },
+      {
+       "de": "die Galaxie",
+       "im_text": "Galaxie",
+       "erkl": "sehr viele Sterne zusammen, wie die Milchstraße"
+      },
+      {
+       "de": "der Planet",
+       "im_text": "Planeten",
+       "erkl": "ein großer Himmelskörper, der um einen Stern fliegt, wie die Erde"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wann ist das Teleskop gestartet?",
+       "optionen": [
+        "Ende August",
+        "im Januar",
+        "am Montag"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Carinanebel ist eine Wolke aus Gas.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Teleskop hat vier Millionen Dollar gekostet.",
+       "richtig": false,
+       "erkl": "Es hat über vier Milliarden Dollar gekostet."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was wollen die Forscher mit dem Teleskop finden?",
+       "loesung": "Viele neue Planeten."
+      }
+     ],
+     "diskussion": [
+      "Interessierst du dich für das Weltall? Warum (nicht)?",
+      "Soll ein Land so viel Geld für die Raumfahrt ausgeben?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Im Weltall",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Stern",
+         "Die Sonne ist einer."
+        ],
+        [
+         "der Planet",
+         "Die Erde ist einer."
+        ],
+        [
+         "die Galaxie",
+         "Die Milchstraße ist eine."
+        ],
+        [
+         "der Mond",
+         "Er fliegt um die Erde."
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "um … zu",
+       "anweisung": "Ergänze.",
+       "items": [
+        {
+         "text": "Die NASA baut ein Teleskop, um neue Planeten zu ___. (finden)",
+         "loesung": [
+          "finden"
+         ]
+        },
+        {
+         "text": "Man braucht viel Geld, ___ so ein Teleskop zu bauen.",
+         "loesung": [
+          "um"
+         ]
+        },
+        {
+         "text": "Ich schaue die Bilder an, um mehr über das Weltall ___ lernen.",
+         "loesung": [
+          "zu"
+         ]
+        }
+       ],
+       "regel": "um … zu + Infinitiv am Ende: Ich spare, um ein Spiel zu kaufen."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Verb auf Position 2",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Am Montag …",
+         "optionen": [
+          "die NASA hat Bilder gezeigt.",
+          "hat die NASA Bilder gezeigt."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Hoffentlich …",
+         "optionen": [
+          "findet Roman viele Planeten.",
+          "Roman findet viele Planeten."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Steht eine Zeitangabe oder ein Wort wie dann, heute, hoffentlich am Anfang, kommt das Verb auf Position 2 – dann das Subjekt."
+      }
+     ]
+    },
+    {
+     "kategorie": "Österreich",
+     "titel": "Einkaufen am Feiertag",
+     "text": "Heute ist in Österreich ein Feiertag: Mariä Empfängnis. Trotzdem haben viele Geschäfte offen. Das ist seit 1995 erlaubt. Viele Menschen kaufen heute Weihnachtsgeschenke ein. Aber nicht alle Geschäfte sind offen: Billa, Penny, Bipa, Adeg und Lidl bleiben zu. Für die Angestellten ist die Arbeit heute freiwillig. Sie bekommen mehr Geld und später freie Zeit.\n\nWien ist übrigens auch bei Touristen beliebt: Das Magazin „Time Out“ zählt die Stadt zu den sechs besten Shoppingstädten Europas.",
+     "vokabeln": [
+      {
+       "de": "der Feiertag",
+       "im_text": "Feiertag",
+       "erkl": "ein freier Tag, zum Beispiel Weihnachten"
+      },
+      {
+       "de": "trotzdem",
+       "im_text": "Trotzdem",
+       "erkl": "aber es ist doch so"
+      },
+      {
+       "de": "erlaubt",
+       "im_text": "erlaubt",
+       "erkl": "man darf es machen"
+      },
+      {
+       "de": "das Geschenk",
+       "im_text": "Weihnachtsgeschenke",
+       "erkl": "etwas, das man jemandem gibt, zum Beispiel zum Geburtstag"
+      },
+      {
+       "de": "die Angestellten",
+       "im_text": "Angestellten",
+       "erkl": "Menschen, die in einer Firma arbeiten"
+      },
+      {
+       "de": "freiwillig",
+       "im_text": "freiwillig",
+       "erkl": "man muss nicht, man will"
+      },
+      {
+       "de": "beliebt",
+       "im_text": "beliebt",
+       "erkl": "viele Menschen mögen es"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Seit wann dürfen die Geschäfte am 8. Dezember offen haben?",
+       "optionen": [
+        "seit 1955",
+        "seit 1995",
+        "seit 2020"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Billa und Lidl haben heute offen.",
+       "richtig": false,
+       "erkl": "Sie bleiben heute zu."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Angestellten müssen heute nicht arbeiten, wenn sie nicht wollen.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was sagt das Magazin „Time Out“ über Wien?",
+       "loesung": "Wien ist eine der sechs besten Shoppingstädte Europas."
+      }
+     ],
+     "diskussion": [
+      "Gehst du an einem Feiertag einkaufen? Warum (nicht)?",
+      "Sollen Geschäfte auch am Sonntag offen haben?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Was bedeutet das?",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Feiertag",
+         "ein freier Tag"
+        ],
+        [
+         "offen",
+         "nicht geschlossen"
+        ],
+        [
+         "zu",
+         "geschlossen"
+        ],
+        [
+         "einkaufen",
+         "Sachen im Geschäft kaufen"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Verb auf Position 2",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Heute ist ein Feiertag. Hoffentlich …",
+         "optionen": [
+          "ist das Geschäft offen.",
+          "das Geschäft ist offen."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Zuerst kaufe ich Schuhe. Dann …",
+         "optionen": [
+          "ich gehe ins Café.",
+          "gehe ich ins Café."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ab sofort …",
+         "optionen": [
+          "hat das Geschäft länger offen.",
+          "das Geschäft hat länger offen."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Steht eine Zeitangabe oder ein Wort wie dann, heute, hoffentlich am Anfang, kommt das Verb auf Position 2 – dann das Subjekt."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "um … zu",
+       "anweisung": "Ergänze.",
+       "items": [
+        {
+         "text": "Ich gehe in die Stadt, um Kleidung zu ___. (kaufen)",
+         "loesung": [
+          "kaufen"
+         ]
+        },
+        {
+         "text": "Touristen kommen nach Wien, um ___ shoppen.",
+         "loesung": [
+          "zu"
+         ]
+        },
+        {
+         "text": "Ich spare Geld, ___ eine neue Jacke zu kaufen.",
+         "loesung": [
+          "um"
+         ]
+        }
+       ],
+       "regel": "um … zu + Infinitiv am Ende."
+      }
+     ]
+    },
+    {
+     "kategorie": "USA",
+     "titel": "Ein Recht auf echte Menschen",
+     "text": "Kennst du das? Du rufst bei einer Firma an, aber du sprichst nur mit einem Computer. In Kalifornien soll sich das bald ändern. Ab dem 1. Januar 2027 gilt dort ein neues Gesetz: Kundinnen und Kunden haben ein Recht auf einen echten Menschen im Kundenservice.\n\nDer Gouverneur Gavin Newsom hat das Gesetz schon Ende September unterschrieben. Es gilt aber nur für große Firmen. Kleine Firmen müssen nichts ändern. Das Gesetz hat einen langen Namen: „Right to Human Customer Service Act“.",
+     "vokabeln": [
+      {
+       "de": "der Kundenservice",
+       "im_text": "Kundenservice",
+       "erkl": "die Hilfe einer Firma für ihre Kunden"
+      },
+      {
+       "de": "das Gesetz",
+       "im_text": "Gesetz",
+       "erkl": "eine Regel vom Staat"
+      },
+      {
+       "de": "das Recht",
+       "im_text": "Recht",
+       "erkl": "das darf man haben oder verlangen"
+      },
+      {
+       "de": "echt",
+       "im_text": "echten",
+       "erkl": "wirklich, nicht künstlich"
+      },
+      {
+       "de": "unterschreiben",
+       "im_text": "unterschrieben",
+       "erkl": "den Namen auf ein Papier schreiben"
+      },
+      {
+       "de": "gelten",
+       "im_text": "gilt",
+       "erkl": "eine Regel ist aktiv"
+      },
+      {
+       "de": "ändern",
+       "im_text": "ändern",
+       "erkl": "anders machen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Ab wann gilt das Gesetz?",
+       "optionen": [
+        "ab sofort",
+        "ab dem 1. Januar 2027",
+        "ab 2030"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Gesetz gilt für alle Firmen.",
+       "richtig": false,
+       "erkl": "Es gilt nur für große Firmen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Gavin Newsom hat das Gesetz unterschrieben.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Welches Recht haben die Kunden bald?",
+       "loesung": "Ein Recht auf einen echten Menschen im Kundenservice."
+      }
+     ],
+     "diskussion": [
+      "Sprichst du lieber mit einem Menschen oder mit einem Chatbot? Warum?",
+      "Hast du schon einmal mit Kunden gearbeitet? Wie war das?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Was bedeutet das?",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "anrufen",
+         "telefonieren"
+        ],
+        [
+         "unterschreiben",
+         "den Namen schreiben"
+        ],
+        [
+         "ändern",
+         "anders machen"
+        ],
+        [
+         "gelten",
+         "aktiv sein (eine Regel)"
+        ]
+       ]
+      },
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden",
+       "anweisung": "In jedem Satz ist ein Wort falsch.",
+       "items": [
+        {
+         "woerter": [
+          "Ab",
+          "2027",
+          "Kunden",
+          "haben",
+          "ein",
+          "Recht",
+          "auf",
+          "einen",
+          "Menschen."
+         ],
+         "fehler": 2,
+         "korrektur": "Ab 2027 haben Kunden ein Recht auf einen Menschen.",
+         "erkl": "Nach einer Zeitangabe am Anfang kommt das Verb auf Position 2."
+        },
+        {
+         "woerter": [
+          "Ich",
+          "rufe",
+          "an,",
+          "um",
+          "mit",
+          "einem",
+          "Menschen",
+          "zu",
+          "spreche."
+         ],
+         "fehler": 8,
+         "korrektur": "Ich rufe an, um mit einem Menschen zu sprechen.",
+         "erkl": "um … zu + Infinitiv: zu sprechen."
+        },
+        {
+         "woerter": [
+          "Ich",
+          "glaube,",
+          "dass",
+          "das",
+          "Gesetz",
+          "ist",
+          "gut."
+         ],
+         "fehler": 5,
+         "korrektur": "Ich glaube, dass das Gesetz gut ist.",
+         "erkl": "dass-Satz: Verb am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "dass-Sätze",
+       "anweisung": "Schreib das Verb in der richtigen Form.",
+       "items": [
+        {
+         "text": "Das Gesetz sagt, dass Kunden mit einem Menschen sprechen ___. (dürfen)",
+         "loesung": [
+          "dürfen"
+         ]
+        },
+        {
+         "text": "Ich finde gut, dass das Gesetz nur für große Firmen ___. (gelten)",
+         "loesung": [
+          "gilt"
+         ]
+        },
+        {
+         "text": "Ich hoffe, dass der Kundenservice besser ___. (werden)",
+         "loesung": [
+          "wird"
+         ]
+        }
+       ],
+       "regel": "dass-Satz: Das konjugierte Verb steht am Ende."
+      }
+     ]
+    },
+    {
+     "kategorie": "Videospiele",
+     "titel": "Drake gibt ein Konzert in Fortnite",
+     "text": "Der kanadische Rapper Drake hat ein Konzert gegeben – aber nicht in einem Stadion, sondern im Videospiel Fortnite. Die Spielerinnen und Spieler haben das Konzert mit ihren Figuren im Spiel erlebt. Laut dem Schweizer Fernsehen SRF war das ein Rekord.\n\nKonzerte in Videospielen sind aber nicht neu. Schon 2020 hat der US-Rapper Travis Scott in Fortnite ein Konzert gegeben. Für Musikerinnen und Musiker ist das eine Chance: So können sie sehr viele junge Fans auf einmal erreichen.",
+     "vokabeln": [
+      {
+       "de": "das Konzert",
+       "im_text": "Konzert",
+       "erkl": "Musik live für Publikum"
+      },
+      {
+       "de": "das Stadion",
+       "im_text": "Stadion",
+       "erkl": "ein großer Platz für Sport oder Konzerte mit vielen Sitzplätzen"
+      },
+      {
+       "de": "die Figur",
+       "im_text": "Figuren",
+       "erkl": "eine Person im Spiel"
+      },
+      {
+       "de": "erleben",
+       "im_text": "erlebt",
+       "erkl": "dabei sein und etwas sehen und fühlen"
+      },
+      {
+       "de": "der Rekord",
+       "im_text": "Rekord",
+       "erkl": "so viel wie nie vorher"
+      },
+      {
+       "de": "erreichen",
+       "im_text": "erreichen",
+       "erkl": "zu jemandem kommen, Kontakt bekommen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo hat Drake das Konzert gegeben?",
+       "optionen": [
+        "in einem Stadion",
+        "im Spiel Fortnite",
+        "in Kanada"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Konzerte in Videospielen sind ganz neu.",
+       "richtig": false,
+       "erkl": "Schon 2020 hat Travis Scott in Fortnite gespielt."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Drake kommt aus Kanada.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wer hat 2020 in Fortnite ein Konzert gegeben?",
+       "loesung": "Der US-Rapper Travis Scott."
+      }
+     ],
+     "diskussion": [
+      "Würdest du ein Konzert in einem Videospiel besuchen? Warum (nicht)?",
+      "Welches Videospiel spielst du gerade am liebsten?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Musik und Spiele",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Rapper",
+         "er macht Musik mit Text"
+        ],
+        [
+         "das Videospiel",
+         "man spielt es am Computer oder an der Konsole"
+        ],
+        [
+         "der Fan",
+         "er mag einen Star sehr"
+        ],
+        [
+         "das Stadion",
+         "dort spielen Fußballteams"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "dass-Sätze",
+       "anweisung": "Wähle die richtige Wortstellung.",
+       "items": [
+        {
+         "text": "Ich finde toll, dass Drake …",
+         "optionen": [
+          "in Fortnite spielt.",
+          "spielt in Fortnite."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "SRF sagt, dass das Konzert …",
+         "optionen": [
+          "war ein Rekord.",
+          "ein Rekord war."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ich hoffe, dass …",
+         "optionen": [
+          "ich beim nächsten Konzert dabei bin.",
+          "ich bin beim nächsten Konzert dabei."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "dass-Satz: Das konjugierte Verb steht am Ende."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Verb auf Position 2",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Zuerst spiele ich Fortnite. Dann …",
+         "optionen": [
+          "schaue ich das Konzert.",
+          "ich schaue das Konzert."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Hoffentlich …",
+         "optionen": [
+          "Drake macht noch ein Konzert.",
+          "macht Drake noch ein Konzert."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Steht eine Zeitangabe oder ein Wort wie dann, heute, hoffentlich am Anfang, kommt das Verb auf Position 2 – dann das Subjekt."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-05",
    "nachrichten": [
     {

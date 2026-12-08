@@ -4,6 +4,823 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-08",
+   "nachrichten": [
+    {
+     "kategorie": "Welt",
+     "titel": "UN-Wasserkonferenz in Abu Dhabi",
+     "text": "In Abu Dhabi hat am Dienstag die UN-Wasserkonferenz begonnen. Bis Donnerstag beraten Regierungen, Fachleute und Organisationen darüber, wie mehr Menschen Zugang zu sauberem Wasser bekommen können. Gastgeber sind die Vereinigten Arabischen Emirate und der Senegal.\n\nDie Zahlen zeigen, wie dringend das Thema ist: Laut UNO haben 2,1 Milliarden Menschen kein sicheres Trinkwasser, und 3,4 Milliarden Menschen haben keine sicheren Toiletten und Abwassersysteme. Bis 2030 sollen eigentlich alle Menschen versorgt sein, doch dafür müsste der Fortschritt etwa viermal so schnell werden. Ein verbindliches Abkommen wird in Abu Dhabi nicht erwartet. Stattdessen sollen die Staaten freiwillige Zusagen machen. Erst bei der nächsten Konferenz 2028 in Tadschikistan soll ein gemeinsamer Text beschlossen werden.",
+     "vokabeln": [
+      {
+       "de": "beraten",
+       "im_text": "beraten",
+       "erkl": "gemeinsam über etwas sprechen und eine Lösung suchen"
+      },
+      {
+       "de": "der Zugang",
+       "im_text": "Zugang",
+       "erkl": "die Möglichkeit, etwas zu bekommen oder zu benutzen"
+      },
+      {
+       "de": "der Gastgeber",
+       "im_text": "Gastgeber",
+       "erkl": "wer Gäste einlädt und ein Treffen organisiert"
+      },
+      {
+       "de": "dringend",
+       "im_text": "dringend",
+       "erkl": "sehr wichtig; man muss schnell handeln"
+      },
+      {
+       "de": "versorgen",
+       "im_text": "versorgt",
+       "erkl": "jemandem geben, was er braucht"
+      },
+      {
+       "de": "verbindlich",
+       "im_text": "verbindliches",
+       "erkl": "so, dass man sich daran halten muss"
+      },
+      {
+       "de": "die Zusage",
+       "im_text": "Zusagen",
+       "erkl": "ein Versprechen, etwas zu tun"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was wird in Abu Dhabi nicht erwartet?",
+       "optionen": [
+        "freiwillige Zusagen",
+        "ein verbindliches Abkommen",
+        "Gespräche über Wasser"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "3,4 Milliarden Menschen haben keine sicheren Toiletten und Abwassersysteme.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Ziele für 2030 werden sicher erreicht.",
+       "richtig": false,
+       "erkl": "Dafür müsste der Fortschritt etwa viermal so schnell werden."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wer sind die Gastgeber?",
+         "die Emirate und der Senegal"
+        ],
+        [
+         "Bis wann dauert die Konferenz?",
+         "bis Donnerstag"
+        ],
+        [
+         "Wo ist die nächste Konferenz?",
+         "2028 in Tadschikistan"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Wie kann man im Alltag Wasser sparen?",
+      "Sollten reiche Länder ärmeren Ländern beim Wasser helfen? Wie?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Nomen und Verb",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Beratung",
+         "beraten"
+        ],
+        [
+         "die Versorgung",
+         "versorgen"
+        ],
+        [
+         "die Zusage",
+         "zusagen"
+        ],
+        [
+         "der Fortschritt",
+         "fortschreiten"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Futur mit werden",
+       "anweisung": "Ergänze die Form von werden.",
+       "items": [
+        {
+         "text": "Die Konferenz ___ am Donnerstag enden.",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Die Staaten ___ freiwillige Zusagen machen.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "___ ihr in Zukunft mehr Wasser sparen?",
+         "loesung": [
+          "Werdet"
+         ]
+        }
+       ],
+       "regel": "Futur I: werden (konjugiert) + Infinitiv am Ende: ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "wenn-Sätze",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Wenn alle mitmachen, …",
+         "optionen": [
+          "wird es besser.",
+          "es wird besser."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Wenn ich dusche, …",
+         "optionen": [
+          "ich spare Wasser.",
+          "spare ich Wasser."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ich trinke Leitungswasser, wenn ich …",
+         "optionen": [
+          "Durst habe.",
+          "habe Durst."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Nach dem wenn-Satz kommt zuerst das Verb. Im wenn-Satz steht das Verb am Ende."
+      }
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Erste Bilder vom Weltraumteleskop „Roman“",
+     "text": "Am Montag hat die US-Weltraumbehörde NASA die ersten Bilder ihres neuen Weltraumteleskops „Nancy Grace Roman“ veröffentlicht. Das Teleskop ist Ende August von Cape Canaveral in Florida gestartet und hat mehr als vier Milliarden Dollar gekostet.\n\nZu sehen sind unter anderem der Carinanebel, eine riesige Gaswolke, in der neue Sterne entstehen, die sogenannte Geistergalaxie Fornax A und ein Ausschnitt der Milchstraße. Das Besondere an Roman: Das Teleskop kann sehr große Bereiche des Himmels auf einmal fotografieren. Forscherinnen und Forscher hoffen, damit Tausende neue Planeten zu entdecken und mehr über die rätselhafte Dunkle Energie zu erfahren. Benannt ist das Teleskop nach der Astronomin Nancy Grace Roman, die als „Mutter des Hubble-Teleskops“ gilt.",
+     "vokabeln": [
+      {
+       "de": "veröffentlichen",
+       "im_text": "veröffentlicht",
+       "erkl": "für alle zugänglich machen"
+      },
+      {
+       "de": "entstehen",
+       "im_text": "entstehen",
+       "erkl": "neu werden, anfangen zu existieren"
+      },
+      {
+       "de": "sogenannt",
+       "im_text": "sogenannte",
+       "erkl": "so nennt man es"
+      },
+      {
+       "de": "der Ausschnitt",
+       "im_text": "Ausschnitt",
+       "erkl": "ein Teil von einem größeren Bild"
+      },
+      {
+       "de": "der Bereich",
+       "im_text": "Bereiche",
+       "erkl": "ein Teil, eine Fläche"
+      },
+      {
+       "de": "entdecken",
+       "im_text": "entdecken",
+       "erkl": "etwas zum ersten Mal finden"
+      },
+      {
+       "de": "rätselhaft",
+       "im_text": "rätselhafte",
+       "erkl": "so, dass man es noch nicht versteht"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was ist der Carinanebel?",
+       "optionen": [
+        "eine Galaxie",
+        "eine riesige Gaswolke",
+        "ein Planet"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Teleskop ist in Europa gestartet.",
+       "richtig": false,
+       "erkl": "Es ist von Cape Canaveral in Florida gestartet."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Roman kann große Bereiche des Himmels auf einmal fotografieren.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was hoffen die Forscher mit dem Teleskop zu erreichen?",
+       "loesung": "Tausende neue Planeten zu entdecken und mehr über die Dunkle Energie zu erfahren."
+      }
+     ],
+     "diskussion": [
+      "Ist es sinnvoll, so viel Geld für Weltraumforschung auszugeben?",
+      "Glaubst du, dass es irgendwo anders im Universum Leben gibt?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortbildung mit -ung",
+       "anweisung": "Welches Verb gehört zum Nomen?",
+       "paare": [
+        [
+         "die Veröffentlichung",
+         "veröffentlichen"
+        ],
+        [
+         "die Entdeckung",
+         "entdecken"
+        ],
+        [
+         "die Entstehung",
+         "entstehen"
+        ],
+        [
+         "die Forschung",
+         "forschen"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Partizip II",
+       "anweisung": "Bilde das Partizip II.",
+       "items": [
+        {
+         "text": "veröffentlichen → hat ___",
+         "loesung": [
+          "veröffentlicht"
+         ]
+        },
+        {
+         "text": "starten → ist ___",
+         "loesung": [
+          "gestartet"
+         ]
+        },
+        {
+         "text": "entdecken → hat ___",
+         "loesung": [
+          "entdeckt"
+         ]
+        },
+        {
+         "text": "entstehen → sind ___",
+         "loesung": [
+          "entstanden"
+         ]
+        }
+       ],
+       "regel": "Verben mit ver-, ent-, be- und auf -ieren: kein ge-. Unregelmäßig: entstehen → entstanden."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Reflexive Verben",
+       "anweisung": "Ergänze das Reflexivpronomen.",
+       "items": [
+        {
+         "text": "Ich interessiere ___ für Astronomie.",
+         "loesung": [
+          "mich"
+         ]
+        },
+        {
+         "text": "Kannst du ___ vorstellen, wie groß das All ist?",
+         "loesung": [
+          "dir"
+         ]
+        },
+        {
+         "text": "Die Forscher freuen ___ über die Bilder.",
+         "loesung": [
+          "sich"
+         ]
+        }
+       ],
+       "regel": "Akkusativ: mich, dich, sich, uns, euch, sich. Mit einem zweiten Objekt Dativ: Ich stelle mir etwas vor."
+      }
+     ]
+    },
+    {
+     "kategorie": "Geschichte",
+     "titel": "Rom öffnet eine Gladiatorenschule",
+     "text": "In Rom können Besucherinnen und Besucher jetzt eine antike Gladiatorenschule besichtigen. Der sogenannte Ludus Magnus liegt direkt neben dem Kolosseum und ist ab sofort täglich geöffnet. Laut der Stadt Rom hat die Restaurierung rund 3,5 Millionen Euro gekostet.\n\nGladiatoren waren Kämpfer, die im alten Rom zur Unterhaltung des Publikums auftraten. Der Ludus Magnus war die älteste und größte von vier Gladiatorenschulen in der Stadt. Hier trainierten die Kämpfer, bevor sie ins Kolosseum gingen. Zur Anlage gehörte eine eigene kleine Arena mit Platz für etwa 3.000 Zuschauer. Die Reste der Schule wurden erst 1937 wiederentdeckt. Wer das Kolosseum besucht, kann die Schule nun also gleich mit besichtigen.",
+     "vokabeln": [
+      {
+       "de": "antik",
+       "im_text": "antike",
+       "erkl": "aus der Zeit der alten Griechen und Römer"
+      },
+      {
+       "de": "besichtigen",
+       "im_text": "besichtigen",
+       "erkl": "sich etwas als Besucher genau ansehen"
+      },
+      {
+       "de": "die Restaurierung",
+       "im_text": "Restaurierung",
+       "erkl": "Arbeit, um etwas Altes zu reparieren und zu erhalten"
+      },
+      {
+       "de": "die Unterhaltung",
+       "im_text": "Unterhaltung",
+       "erkl": "etwas, das Spaß macht und die Zeit vertreibt"
+      },
+      {
+       "de": "auftreten",
+       "im_text": "auftraten",
+       "erkl": "vor Publikum erscheinen"
+      },
+      {
+       "de": "die Anlage",
+       "im_text": "Anlage",
+       "erkl": "mehrere Gebäude und Plätze, die zusammengehören"
+      },
+      {
+       "de": "wiederentdecken",
+       "im_text": "wiederentdeckt",
+       "erkl": "etwas Vergessenes wieder finden"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo liegt der Ludus Magnus?",
+       "optionen": [
+        "neben dem Kolosseum",
+        "am Meer",
+        "in Pompeji"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Restaurierung hat etwa 3,5 Millionen Euro gekostet.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Reste der Schule kennt man schon seit dem Mittelalter.",
+       "richtig": false,
+       "erkl": "Man hat sie erst 1937 wiederentdeckt."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie viele Zuschauer passten in die kleine Arena?",
+       "loesung": "Etwa 3.000."
+      }
+     ],
+     "diskussion": [
+      "Welche historischen Orte hast du schon besucht?",
+      "Warum interessieren sich heute so viele Menschen für die Antike?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "wenn-Sätze",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Wenn ich nach Rom fahre, …",
+         "optionen": [
+          "ich besuche den Ludus Magnus.",
+          "besuche ich den Ludus Magnus."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Wenn man Geschichte mag, …",
+         "optionen": [
+          "lohnt sich der Besuch.",
+          "der Besuch lohnt sich."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich bin glücklich, wenn ich alte Orte …",
+         "optionen": [
+          "besichtige.",
+          "besichtige ich."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Nach dem wenn-Satz kommt zuerst das Verb. Im wenn-Satz steht das Verb am Ende."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Futur mit werden",
+       "anweisung": "Ergänze die Form von werden.",
+       "items": [
+        {
+         "text": "Nächstes Jahr ___ ich nach Rom fahren.",
+         "loesung": [
+          "werde"
+         ]
+        },
+        {
+         "text": "Viele Touristen ___ den Ludus Magnus besuchen.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "___ du dir die Gladiatorenschule ansehen?",
+         "loesung": [
+          "Wirst"
+         ]
+        }
+       ],
+       "regel": "Futur I: werden (konjugiert) + Infinitiv am Ende: ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "sich vorstellen (Wiederholung)",
+       "anweisung": "Ergänze das Pronomen.",
+       "items": [
+        {
+         "text": "Ich kann ___ gut vorstellen, wie laut die Arena war.",
+         "loesung": [
+          "mir"
+         ]
+        },
+        {
+         "text": "Kannst du ___ das Leben eines Gladiators vorstellen?",
+         "loesung": [
+          "dir"
+         ]
+        },
+        {
+         "text": "Darf ich ___ vorstellen? Ich heiße Eugenie.",
+         "loesung": [
+          "mich"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (04.12.): sich etwas vorstellen = s'imaginer (mir/dir); sich vorstellen = se présenter (mich/dich)."
+      }
+     ]
+    },
+    {
+     "kategorie": "Kunst",
+     "titel": "Das „Kanal“ in Brüssel ist eröffnet",
+     "text": "In Brüssel ist ein außergewöhnliches Kulturzentrum eröffnet worden: das „Kanal“. Es befindet sich in einer ehemaligen Citroën-Garage direkt am Kanal von Brüssel, die 1934 von den Architekten Dumont, van Goethem und Ravazé gebaut wurde. Früher wurden hier Autos ausgestellt, verkauft und repariert.\n\nDie Dimensionen sind beeindruckend: Der Komplex ist rund zwei Hektar groß, bis zu 25 Meter hoch, und 80 Meter lange Rampen verbinden die Ebenen. Nach der aufwendigen Sanierung beherbergt das Gebäude unter anderem einen Ableger des Pariser Centre Pompidou. Damit bekommt Brüssel einen neuen großen Ort für moderne und zeitgenössische Kunst – in einem Gebäude, das selbst ein Stück Industriegeschichte ist.",
+     "vokabeln": [
+      {
+       "de": "außergewöhnlich",
+       "im_text": "außergewöhnliches",
+       "erkl": "besonders, nicht normal"
+      },
+      {
+       "de": "ehemalig",
+       "im_text": "ehemaligen",
+       "erkl": "früher, aber nicht mehr jetzt"
+      },
+      {
+       "de": "beeindruckend",
+       "im_text": "beeindruckend",
+       "erkl": "so, dass man staunt"
+      },
+      {
+       "de": "die Ebene",
+       "im_text": "Ebenen",
+       "erkl": "ein Stockwerk"
+      },
+      {
+       "de": "die Sanierung",
+       "im_text": "Sanierung",
+       "erkl": "die Renovierung eines alten Gebäudes"
+      },
+      {
+       "de": "beherbergen",
+       "im_text": "beherbergt",
+       "erkl": "Platz für etwas haben; etwas in sich haben"
+      },
+      {
+       "de": "der Ableger",
+       "im_text": "Ableger",
+       "erkl": "ein Teil einer größeren Institution an einem anderen Ort"
+      },
+      {
+       "de": "zeitgenössisch",
+       "im_text": "zeitgenössische",
+       "erkl": "aus unserer Zeit, von heute"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was war das Gebäude früher?",
+       "optionen": [
+        "ein Bahnhof",
+        "eine Citroën-Garage",
+        "ein Hafen"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Gebäude ist bis zu 25 Meter hoch.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Centre Pompidou zieht komplett von Paris nach Brüssel.",
+       "richtig": false,
+       "erkl": "In Brüssel gibt es einen Ableger; das Pariser Museum bleibt."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wann wurde die Garage gebaut?",
+       "loesung": "1934."
+      }
+     ],
+     "diskussion": [
+      "Welches Museum in Paris oder Brüssel würdest du einem Gast empfehlen?",
+      "Sollte man alte Industriegebäude für Kultur nutzen? Warum (nicht)?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Ähnliche Bedeutung",
+       "anweisung": "Was bedeutet ungefähr dasselbe?",
+       "paare": [
+        [
+         "ehemalig",
+         "früher"
+        ],
+        [
+         "beeindruckend",
+         "erstaunlich"
+        ],
+        [
+         "die Sanierung",
+         "die Renovierung"
+        ],
+        [
+         "zeitgenössisch",
+         "modern, von heute"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Partizip II",
+       "anweisung": "Bilde das Partizip II.",
+       "items": [
+        {
+         "text": "Das Gebäude wurde 1934 ___. (bauen)",
+         "loesung": [
+          "gebaut"
+         ]
+        },
+        {
+         "text": "Das Kanal ist jetzt ___ worden. (eröffnen)",
+         "loesung": [
+          "eröffnet"
+         ]
+        },
+        {
+         "text": "Die Garage wurde aufwendig ___. (sanieren)",
+         "loesung": [
+          "saniert"
+         ]
+        },
+        {
+         "text": "Viele Besucher sind schon ___. (kommen)",
+         "loesung": [
+          "gekommen"
+         ]
+        }
+       ],
+       "regel": "Verben mit er-, be-, ver- und auf -ieren: kein ge- (eröffnet, saniert)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung",
+       "anweisung": "Ergänze das richtige Wort.",
+       "items": [
+        {
+         "text": "Die Eröffnung war lange vorher ___. (ankündigen, Partizip II)",
+         "loesung": [
+          "angekündigt"
+         ]
+        },
+        {
+         "text": "Die Museumsleitung hat die Pläne ___. (bestätigen, Partizip II)",
+         "loesung": [
+          "bestätigt"
+         ]
+        },
+        {
+         "text": "Das Projekt ist ___ ein großer Erfolg. (= apparemment)",
+         "loesung": [
+          "offenbar"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (04.12.): ankündigen → angekündigt, bestätigen → bestätigt, offenbar = apparemment."
+      }
+     ]
+    },
+    {
+     "kategorie": "Frankreich",
+     "titel": "Lyon leuchtet: die Fête des Lumières",
+     "text": "In diesen Tagen feiert Lyon wieder die Fête des Lumières, das berühmte Lichterfest. Die ganze Stadt leuchtet in bunten Farben: Auf die Fassaden von Kirchen, Museen und alten Häusern werden Lichtkunstwerke projiziert, dazu gibt es Tanzaufführungen und Konzerte auf der Straße.\n\nDie Tradition geht auf das Jahr 1643 zurück. Damals dankten die Einwohner der Jungfrau Maria nach einer Pestepidemie mit einem Gelübde. Noch heute stellen viele Menschen in Lyon am 8. Dezember Kerzen in ihre Fenster. Das Fest zieht jedes Jahr sehr viele Besucherinnen und Besucher aus dem In- und Ausland an und gehört zu den bekanntesten Veranstaltungen Frankreichs im Winter.",
+     "vokabeln": [
+      {
+       "de": "berühmt",
+       "im_text": "berühmte",
+       "erkl": "sehr bekannt"
+      },
+      {
+       "de": "die Fassade",
+       "im_text": "Fassaden",
+       "erkl": "die Vorderseite eines Gebäudes"
+      },
+      {
+       "de": "projizieren",
+       "im_text": "projiziert",
+       "erkl": "ein Bild mit Licht auf eine Fläche werfen"
+      },
+      {
+       "de": "zurückgehen auf",
+       "im_text": "zurück",
+       "erkl": "seinen Ursprung in etwas haben"
+      },
+      {
+       "de": "die Pest",
+       "im_text": "Pestepidemie",
+       "erkl": "eine sehr gefährliche Krankheit, besonders im Mittelalter und danach"
+      },
+      {
+       "de": "das Gelübde",
+       "im_text": "Gelübde",
+       "erkl": "ein feierliches Versprechen, oft an Gott"
+      },
+      {
+       "de": "die Veranstaltung",
+       "im_text": "Veranstaltungen",
+       "erkl": "ein organisiertes Ereignis, z. B. ein Fest oder Konzert"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Seit wann gibt es die Tradition?",
+       "optionen": [
+        "seit 1643",
+        "seit 1943",
+        "seit 2000"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Lichtkunstwerke werden auf Fassaden projiziert.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Kerzen stellt man am 24. Dezember ins Fenster.",
+       "richtig": false,
+       "erkl": "Man stellt sie am 8. Dezember ins Fenster."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was gibt es neben dem Licht noch?",
+       "loesung": "Tanzaufführungen und Konzerte auf der Straße."
+      }
+     ],
+     "diskussion": [
+      "Warst du schon einmal in Lyon? Was hat dir dort gefallen?",
+      "Welche Traditionen im Advent findest du schön?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Nomen und Verb",
+       "anweisung": "Welches Verb gehört zum Nomen?",
+       "paare": [
+        [
+         "das Licht",
+         "leuchten"
+        ],
+        [
+         "der Tanz",
+         "tanzen"
+        ],
+        [
+         "die Feier",
+         "feiern"
+        ],
+        [
+         "der Besuch",
+         "besuchen"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Reflexive Verben",
+       "anweisung": "Ergänze das Reflexivpronomen.",
+       "items": [
+        {
+         "text": "Viele Besucher freuen ___ auf das Fest.",
+         "loesung": [
+          "sich"
+         ]
+        },
+        {
+         "text": "Ich interessiere ___ für Lichtkunst.",
+         "loesung": [
+          "mich"
+         ]
+        },
+        {
+         "text": "Wir treffen ___ am Abend auf dem Platz.",
+         "loesung": [
+          "uns"
+         ]
+        },
+        {
+         "text": "Kannst du ___ Lyon ohne Lichter vorstellen?",
+         "loesung": [
+          "dir"
+         ]
+        }
+       ],
+       "regel": "Reflexivpronomen: mich, dich, sich, uns, euch, sich – mit Akkusativobjekt: mir, dir."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Futur mit werden",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Nächstes Jahr … ich nach Lyon fahren.",
+         "optionen": [
+          "werde",
+          "wird"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Das Fest … wieder viele Menschen anziehen.",
+         "optionen": [
+          "werden",
+          "wird"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "… ihr am 8. Dezember Kerzen ins Fenster stellen?",
+         "optionen": [
+          "Werdet",
+          "Wirst"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Futur I: werden (konjugiert) + Infinitiv am Ende: ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-07",
    "nachrichten": [
     {
@@ -4624,959 +5441,6 @@ window.NACHRICHTEN = {
      "diskussion": [
       "Sollten Staaten und Firmen mehr gegen Weltraumschrott tun?",
       "Wie reagieren Sie auf Warnungen von Behörden – eher ruhig oder eher nervös?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-30",
-   "nachrichten": [
-    {
-     "kategorie": "Politik",
-     "titel": "Spanien: Klarer Sieg für das rechte Lager",
-     "text": "Spanien hat am Sonntag ein neues Parlament gewählt – und das Ergebnis ist ein klarer Wechsel. Die konservative Volkspartei PP ist mit rund 32 Prozent die stärkste Partei geworden. Zusammen mit der rechtspopulistischen Partei Vox hat sie nach der Auszählung mehr als 180 der 350 Sitze. Für eine absolute Mehrheit braucht man 176.\n\nDie Sozialisten von Ministerpräsident Pedro Sánchez haben nur knapp 29 Prozent bekommen. Sánchez hat seine Niederlage noch am Abend anerkannt. Neuer Regierungschef wird wahrscheinlich PP-Chef Alberto Núñez Feijóo. Noch ist aber offen, ob Vox direkt in der Regierung sitzt oder eine PP-Regierung nur im Parlament unterstützt. Die Wahl war vorgezogen, eigentlich hätte sie erst 2027 stattfinden sollen.",
-     "vokabeln": [
-      {
-       "de": "der Wechsel",
-       "im_text": "Wechsel",
-       "erkl": "eine große Veränderung: etwas Neues kommt statt dem Alten"
-      },
-      {
-       "de": "die Auszählung",
-       "im_text": "Auszählung",
-       "erkl": "das Zählen aller Stimmen nach einer Wahl"
-      },
-      {
-       "de": "die absolute Mehrheit",
-       "im_text": "absolute Mehrheit",
-       "erkl": "mehr als die Hälfte aller Sitze"
-      },
-      {
-       "de": "die Niederlage",
-       "im_text": "Niederlage",
-       "erkl": "das Verlieren, kein Erfolg"
-      },
-      {
-       "de": "anerkennen",
-       "im_text": "anerkannt",
-       "erkl": "offiziell sagen: Ja, das ist so, ich akzeptiere es"
-      },
-      {
-       "de": "offen",
-       "im_text": "offen",
-       "erkl": "hier: noch nicht entschieden"
-      },
-      {
-       "de": "vorgezogen",
-       "im_text": "vorgezogen",
-       "erkl": "früher als geplant"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Sitze braucht man für eine absolute Mehrheit?",
-       "optionen": [
-        "150",
-        "176",
-        "350"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Sozialisten sind die stärkste Partei geworden.",
-       "richtig": false,
-       "erkl": "Die PP ist die stärkste Partei geworden."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Sánchez hat seine Niederlage anerkannt.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie viel Prozent hat die PP bekommen?",
-         "rund 32 Prozent"
-        ],
-        [
-         "Wer wird wahrscheinlich Regierungschef?",
-         "Alberto Núñez Feijóo"
-        ],
-        [
-         "Wann hätte die Wahl eigentlich stattfinden sollen?",
-         "2027"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Was ist nach der Wahl noch offen?",
-       "loesung": "Ob Vox direkt in der Regierung sitzt oder eine PP-Regierung nur im Parlament unterstützt."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Futur mit werden",
-       "anweisung": "Setze die richtige Form von „werden“ ein.",
-       "items": [
-        {
-         "text": "Feijóo ___ wahrscheinlich Regierungschef.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Die PP und Vox ___ bald verhandeln.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "___ du die Nachrichten aus Spanien verfolgen?",
-         "loesung": [
-          "Wirst"
-         ]
-        },
-        {
-         "text": "Ich ___ mir die Ergebnisse morgen genau anschauen.",
-         "loesung": [
-          "werde"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (20.11.): ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden + Infinitiv am Satzende."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "wenn-Sätze",
-       "anweisung": "Wähle die richtige Satzergänzung.",
-       "items": [
-        {
-         "text": "Wenn Vox in die Regierung kommt, …",
-         "optionen": [
-          "viel ändert sich.",
-          "ändert sich viel."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Wenn eine Partei 176 Sitze hat, …",
-         "optionen": [
-          "hat sie die absolute Mehrheit.",
-          "sie hat die absolute Mehrheit."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Spanier wählen früher neu, wenn …",
-         "optionen": [
-          "die Regierung keine Mehrheit hat.",
-          "hat die Regierung keine Mehrheit."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "wenn-Satz: Das Verb steht am Ende. Steht der wenn-Satz vorne, beginnt der Hauptsatz mit dem Verb: Wenn …, ändert sich viel."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wörter aus der Politik",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "die Wählerschaft",
-         "alle Menschen, die eine Partei wählen"
-        ],
-        [
-         "enttäuscht",
-         "traurig, weil etwas nicht so gut ist wie erhofft"
-        ],
-        [
-         "die Regierung",
-         "die Politiker, die das Land führen"
-        ],
-        [
-         "die Niederlage",
-         "Man hat verloren."
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Warum wählen Menschen nach einigen Jahren oft eine andere Partei?",
-      "Was bedeutet das Ergebnis in Spanien für Europa?"
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Davis Cup: Italien holt den vierten Titel in Folge",
-     "text": "Italien hat den Davis Cup zum vierten Mal in Folge gewonnen. Im Finale in Bologna hat das Team am Sonntag Spanien mit 2:1 besiegt. Vier Titel in Folge hat seit über 50 Jahren kein Land mehr geschafft.\n\nSpannend war es trotzdem: Nach dem ersten Einzel hat Italien geführt, dann hat der Spanier Carlos Alcaraz gegen Flavio Cobolli mit 6:2 und 7:6 gewonnen. Die Entscheidung ist deshalb im Doppel gefallen. Dort haben Lorenzo Musetti und Andrea Vavassori gegen Alcaraz und Marcel Granollers mit 6:2 und 7:5 gewonnen. Italien hat auch dieses Mal ohne seinen Star Jannik Sinner gespielt, der eine Verletzung am Knie hat. Für Alcaraz bleibt der Sieg im Davis Cup damit weiter ein Traum.",
-     "vokabeln": [
-      {
-       "de": "in Folge",
-       "im_text": "in Folge",
-       "erkl": "eins nach dem anderen, ohne Unterbrechung"
-      },
-      {
-       "de": "schaffen",
-       "im_text": "geschafft",
-       "erkl": "etwas Schwieriges erfolgreich machen"
-      },
-      {
-       "de": "spannend",
-       "im_text": "Spannend",
-       "erkl": "so, dass man unbedingt wissen will, wie es weitergeht"
-      },
-      {
-       "de": "führen",
-       "im_text": "geführt",
-       "erkl": "im Spiel vorne liegen"
-      },
-      {
-       "de": "das Doppel",
-       "im_text": "Doppel",
-       "erkl": "ein Tennisspiel mit zwei Spielern in jedem Team"
-      },
-      {
-       "de": "die Verletzung",
-       "im_text": "Verletzung",
-       "erkl": "ein Teil des Körpers ist kaputt oder tut weh, z. B. nach einem Unfall"
-      },
-      {
-       "de": "der Traum",
-       "im_text": "Traum",
-       "erkl": "etwas, das man sich sehr wünscht"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo hat das Finale stattgefunden?",
-       "optionen": [
-        "in Madrid",
-        "in Bologna",
-        "in Rom"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Alcaraz hat sein Einzel verloren.",
-       "richtig": false,
-       "erkl": "Er hat gegen Cobolli mit 6:2 und 7:6 gewonnen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Sinner hat im Finale nicht gespielt.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie oft in Folge hat Italien gewonnen?",
-         "viermal"
-        ],
-        [
-         "Wer hat das Doppel für Italien gespielt?",
-         "Musetti und Vavassori"
-        ],
-        [
-         "Warum hat Sinner gefehlt?",
-         "wegen einer Verletzung am Knie"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist der Sieg historisch?",
-       "loesung": "Seit über 50 Jahren hat kein Land vier Titel in Folge gewonnen."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Setze das Partizip ein.",
-       "items": [
-        {
-         "text": "Italien hat den Titel wieder ___. (gewinnen)",
-         "loesung": [
-          "gewonnen"
-         ]
-        },
-        {
-         "text": "Alcaraz hat sehr gut ___. (spielen)",
-         "loesung": [
-          "gespielt"
-         ]
-        },
-        {
-         "text": "Die Tickets für das Finale waren schnell ___. (verkaufen)",
-         "loesung": [
-          "verkauft"
-         ]
-        },
-        {
-         "text": "Sinner hat nicht ___. (mitspielen)",
-         "loesung": [
-          "mitgespielt"
-         ]
-        }
-       ],
-       "regel": "Partizip II: ge-…-t (gespielt), ge-…-en (gewonnen), trennbar: mit-ge-spielt, Verben mit ver- ohne ge-: verkauft. Wiederholung (20.11.): verkaufen → verkauft."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Reflexive Verben",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Alcaraz ___ sehr auf das Finale gefreut.",
-         "optionen": [
-          "hat",
-          "hat sich",
-          "ist sich"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Kannst du ___ einen Davis Cup ohne Sinner vorstellen?",
-         "optionen": [
-          "dich",
-          "dir",
-          "sich"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Italiener ___ nach dem Sieg umarmt.",
-         "optionen": [
-          "haben sich",
-          "haben",
-          "sind sich"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich interessiere ___ nicht so sehr für Tennis.",
-         "optionen": [
-          "mir",
-          "sich",
-          "mich"
-         ],
-         "richtig": 2
-        }
-       ],
-       "regel": "Wiederholung (20.11.): sich etwas vorstellen → Dativ (ich stelle mir vor, du stellst dir vor). sich freuen, sich interessieren → Akkusativ (mich, dich)."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "führen",
-         "zurückliegen"
-        ],
-        [
-         "spannend",
-         "langweilig"
-        ],
-        [
-         "verletzt",
-         "gesund"
-        ],
-        [
-         "der Sieg",
-         "die Niederlage"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Ist ein Teamwettbewerb im Tennis spannender als ein normales Turnier?",
-      "Interessierst du dich für Tennis? Warum (nicht)?"
-     ]
-    },
-    {
-     "kategorie": "Politik",
-     "titel": "Frankreich: Der Senat sagt Ja zum ersten Teil des Haushalts",
-     "text": "In Frankreich gibt es noch immer keinen Haushalt für das Jahr 2027. Am Sonntag hat die Regierung aber einen wichtigen ersten Schritt geschafft: Der Senat hat den Teil des Haushalts angenommen, in dem es um die Einnahmen des Staates geht. 194 Senatoren haben dafür gestimmt, 119 dagegen. Vorher hatte der Senat den Text an vielen Stellen verändert.\n\nDie Abstimmung war sehr wichtig. Anfang November hatte die Nationalversammlung denselben Teil einstimmig abgelehnt. Wenn auch der Senat Nein gesagt hätte, wäre der Text endgültig gescheitert. Das Ziel ist, das Defizit 2027 auf fünf Prozent der Wirtschaftsleistung zu senken. Premierminister Sébastien Lecornu will sich in dieser Woche mit den Chefs der Fraktionen treffen. Er sucht einen Kompromiss.",
-     "vokabeln": [
-      {
-       "de": "der Haushalt",
-       "im_text": "Haushalt",
-       "erkl": "der Plan, wie viel Geld der Staat einnimmt und ausgibt"
-      },
-      {
-       "de": "die Einnahmen",
-       "im_text": "Einnahmen",
-       "erkl": "das Geld, das hereinkommt, z. B. durch Steuern"
-      },
-      {
-       "de": "annehmen",
-       "im_text": "angenommen",
-       "erkl": "Ja sagen zu einem Vorschlag"
-      },
-      {
-       "de": "einstimmig",
-       "im_text": "einstimmig",
-       "erkl": "alle haben gleich abgestimmt"
-      },
-      {
-       "de": "ablehnen",
-       "im_text": "abgelehnt",
-       "erkl": "Nein sagen"
-      },
-      {
-       "de": "endgültig",
-       "im_text": "endgültig",
-       "erkl": "für immer, man kann es nicht mehr ändern"
-      },
-      {
-       "de": "der Kompromiss",
-       "im_text": "Kompromiss",
-       "erkl": "eine Lösung, bei der jede Seite ein bisschen nachgibt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Senatoren haben dafür gestimmt?",
-       "optionen": [
-        "119",
-        "194",
-        "313"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Nationalversammlung hat diesen Teil angenommen.",
-       "richtig": false,
-       "erkl": "Sie hat ihn Anfang November einstimmig abgelehnt."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Senat hat den Text vorher verändert.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer ist Premierminister?",
-         "Sébastien Lecornu"
-        ],
-        [
-         "Wie hoch soll das Defizit 2027 sein?",
-         "fünf Prozent der Wirtschaftsleistung"
-        ],
-        [
-         "Mit wem will sich Lecornu treffen?",
-         "mit den Chefs der Fraktionen"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Was wäre passiert, wenn der Senat Nein gesagt hätte?",
-       "loesung": "Dann wäre der Text endgültig gescheitert."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "wenn-Sätze",
-       "anweisung": "Wähle die richtige Satzergänzung.",
-       "items": [
-        {
-         "text": "Wenn es einen Kompromiss gibt, …",
-         "optionen": [
-          "Frankreich bekommt einen Haushalt.",
-          "bekommt Frankreich einen Haushalt."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Lecornu hat ein Problem, wenn …",
-         "optionen": [
-          "die Parteien nicht mitmachen.",
-          "machen die Parteien nicht mit."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wenn die Abgeordneten wieder Nein sagen, …",
-         "optionen": [
-          "wird es schwierig.",
-          "es wird schwierig."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Banken werden nervös, wenn …",
-         "optionen": [
-          "ist das Defizit zu hoch.",
-          "das Defizit zu hoch ist."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "wenn-Satz: Das Verb steht am Ende. Steht der wenn-Satz vorne, beginnt der Hauptsatz mit dem Verb: Wenn …, ändert sich viel."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Futur mit werden",
-       "anweisung": "Setze die richtige Form von „werden“ ein.",
-       "items": [
-        {
-         "text": "Lecornu ___ diese Woche mit allen Fraktionen sprechen.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Die Abgeordneten ___ bald wieder abstimmen.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "Ich glaube, die Verhandlungen ___ schwierig sein.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "___ ihr die Debatte im Fernsehen anschauen?",
-         "loesung": [
-          "Werdet"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (20.11.): ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden + Infinitiv am Satzende."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "annehmen",
-         "ablehnen"
-        ],
-        [
-         "die Einnahmen",
-         "die Ausgaben"
-        ],
-        [
-         "dafür",
-         "dagegen"
-        ],
-        [
-         "senken",
-         "erhöhen"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Warum ist es in Frankreich so schwer, einen Haushalt zu beschließen?",
-      "Wo sollte der Staat deiner Meinung nach sparen?"
-     ]
-    },
-    {
-     "kategorie": "Städte",
-     "titel": "Paris: Lichterglanz vor Notre-Dame",
-     "text": "Seit dem ersten Advent leuchtet es vor Notre-Dame in Paris weihnachtlich. Auf dem Vorplatz der Kathedrale steht jetzt ein großer, beleuchteter Weihnachtsbaum. Außerdem wird die Fassade besonders angestrahlt, damit man die beiden Türme und die berühmte Rosette gut sehen kann.\n\nDie Beleuchtung ist bis zum 6. Januar 2027 zu sehen, und man kann sie kostenlos besuchen. Für viele Pariser und Touristen gehört ein Abendspaziergang über die Île de la Cité in der Adventszeit einfach dazu. Notre-Dame war nach dem großen Brand von 2019 lange geschlossen und ist erst seit Dezember 2024 wieder offen. Auch in anderen Teilen der Stadt gehen in diesen Wochen die Lichter an, zum Beispiel in den großen Kaufhäusern und auf den Champs-Élysées.",
-     "vokabeln": [
-      {
-       "de": "leuchten",
-       "im_text": "leuchtet",
-       "erkl": "hell sein, Licht geben"
-      },
-      {
-       "de": "der Vorplatz",
-       "im_text": "Vorplatz",
-       "erkl": "der Platz vor einem großen Gebäude"
-      },
-      {
-       "de": "anstrahlen",
-       "im_text": "angestrahlt",
-       "erkl": "mit Lampen hell machen"
-      },
-      {
-       "de": "berühmt",
-       "im_text": "berühmte",
-       "erkl": "sehr bekannt"
-      },
-      {
-       "de": "kostenlos",
-       "im_text": "kostenlos",
-       "erkl": "man muss nichts bezahlen"
-      },
-      {
-       "de": "der Brand",
-       "im_text": "Brand",
-       "erkl": "ein großes Feuer"
-      },
-      {
-       "de": "das Kaufhaus",
-       "im_text": "Kaufhäusern",
-       "erkl": "ein großes Geschäft mit vielen Etagen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Bis wann ist die Beleuchtung zu sehen?",
-       "optionen": [
-        "bis zum 24. Dezember",
-        "bis zum 31. Dezember",
-        "bis zum 6. Januar"
-       ],
-       "richtig": 2
-      },
-      {
-       "typ": "rf",
-       "aussage": "Man muss für die Beleuchtung Eintritt bezahlen.",
-       "richtig": false,
-       "erkl": "Sie ist kostenlos."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Notre-Dame ist seit Dezember 2024 wieder offen.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Was steht auf dem Vorplatz?",
-         "ein großer, beleuchteter Weihnachtsbaum"
-        ],
-        [
-         "Was soll man an der Fassade gut sehen?",
-         "die Türme und die Rosette"
-        ],
-        [
-         "Wann war der große Brand?",
-         "2019"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Wo gehen in Paris auch Lichter an?",
-       "loesung": "In den großen Kaufhäusern und auf den Champs-Élysées."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Reflexive Verben",
-       "anweisung": "Wähle das richtige Pronomen.",
-       "items": [
-        {
-         "text": "Ich freue ___ schon auf den Spaziergang.",
-         "optionen": [
-          "mir",
-          "mich",
-          "sich"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Stell ___ vor: ein riesiger Weihnachtsbaum vor Notre-Dame!",
-         "optionen": [
-          "dir",
-          "dich",
-          "sich"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Touristen beeilen ___, weil es kalt ist.",
-         "optionen": [
-          "ihnen",
-          "uns",
-          "sich"
-         ],
-         "richtig": 2
-        },
-        {
-         "text": "Wir treffen ___ um 18 Uhr vor der Kathedrale.",
-         "optionen": [
-          "uns",
-          "sich",
-          "euch"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (20.11.): sich etwas vorstellen → Dativ: Stell dir vor! Sonst meistens Akkusativ: ich freue mich, wir treffen uns, sie beeilen sich."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Setze das Partizip ein.",
-       "items": [
-        {
-         "text": "Die Kathedrale war lange ___. (schließen)",
-         "loesung": [
-          "geschlossen"
-         ]
-        },
-        {
-         "text": "Die Fassade wird besonders ___. (anstrahlen)",
-         "loesung": [
-          "angestrahlt"
-         ]
-        },
-        {
-         "text": "Viele Menschen haben schon Fotos ___. (machen)",
-         "loesung": [
-          "gemacht"
-         ]
-        },
-        {
-         "text": "Notre-Dame ist 2024 wieder ___ worden. (eröffnen)",
-         "loesung": [
-          "eröffnet"
-         ]
-        }
-       ],
-       "regel": "Partizip II: ge-…-t / ge-…-en. Trennbar: an-ge-strahlt. Verben mit er-, ver-, be- ohne ge-: eröffnet."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Gegenteile",
-       "anweisung": "Schreib das Gegenteil.",
-       "items": [
-        {
-         "text": "schmutzig ↔ ___",
-         "loesung": [
-          "sauber"
-         ]
-        },
-        {
-         "text": "hell ↔ ___",
-         "loesung": [
-          "dunkel"
-         ]
-        },
-        {
-         "text": "kostenlos ↔ ___",
-         "loesung": [
-          "teuer",
-          "kostenpflichtig"
-         ]
-        },
-        {
-         "text": "geschlossen ↔ ___",
-         "loesung": [
-          "offen",
-          "geöffnet"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (20.11.): dreckig / schmutzig ↔ sauber → die Sauberkeit."
-      }
-     ],
-     "diskussion": [
-      "Gehst du in der Adventszeit gern durch eine beleuchtete Stadt?",
-      "Ist so viel Weihnachtsbeleuchtung schön oder eine Verschwendung von Energie?"
-     ]
-    },
-    {
-     "kategorie": "Städte",
-     "titel": "Erdbeben in Los Angeles: Scherben am Flughafen",
-     "text": "Ein Erdbeben der Stärke 5,0 hat am Wochenende den Großraum Los Angeles erschüttert. Laut der US-Erdbebenbehörde lag das Zentrum etwa sechs Kilometer vor der Küste, bei Manhattan Beach. Viele Menschen haben das Beben deutlich gespürt.\n\nAm internationalen Flughafen sind in einem Terminal Fensterscheiben zerbrochen. Auf Videos sieht man Glasscherben auf den Gängen. Ein Flugzeug musste kurz vor der Landung wieder durchstarten und ist danach sicher gelandet. Insgesamt hat der Flugverkehr aber weiter funktioniert, es gab nur kurze Verspätungen. Verletzte oder größere Schäden sind zunächst nicht gemeldet worden. Danach hat die Erde noch mehrmals leicht gebebt: Innerhalb von 45 Minuten gab es mindestens 19 Nachbeben.",
-     "vokabeln": [
-      {
-       "de": "erschüttern",
-       "im_text": "erschüttert",
-       "erkl": "stark bewegen, wackeln lassen"
-      },
-      {
-       "de": "die Küste",
-       "im_text": "Küste",
-       "erkl": "dort, wo das Land aufhört und das Meer beginnt"
-      },
-      {
-       "de": "spüren",
-       "im_text": "gespürt",
-       "erkl": "mit dem Körper merken"
-      },
-      {
-       "de": "zerbrechen",
-       "im_text": "zerbrochen",
-       "erkl": "in viele Stücke kaputtgehen"
-      },
-      {
-       "de": "durchstarten",
-       "im_text": "durchstarten",
-       "erkl": "nicht landen, sondern wieder hochfliegen"
-      },
-      {
-       "de": "die Verspätung",
-       "im_text": "Verspätungen",
-       "erkl": "man kommt später als geplant"
-      },
-      {
-       "de": "das Nachbeben",
-       "im_text": "Nachbeben",
-       "erkl": "kleinere Erdbeben nach dem großen Beben"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo lag das Zentrum des Bebens?",
-       "optionen": [
-        "mitten in der Stadt",
-        "vor der Küste",
-        "in den Bergen"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Am Flughafen sind Fensterscheiben zerbrochen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Flughafen musste den ganzen Tag schließen.",
-       "richtig": false,
-       "erkl": "Der Flugverkehr hat weiter funktioniert, es gab nur kurze Verspätungen."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie stark war das Beben?",
-         "Stärke 5,0"
-        ],
-        [
-         "Wie viele Nachbeben gab es in 45 Minuten?",
-         "mindestens 19"
-        ],
-        [
-         "Was musste ein Flugzeug machen?",
-         "durchstarten"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Gab es Verletzte?",
-       "loesung": "Nein, zunächst sind keine Verletzten gemeldet worden."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "wenn-Sätze",
-       "anweisung": "Wähle die richtige Satzergänzung.",
-       "items": [
-        {
-         "text": "Wenn die Erde bebt, …",
-         "optionen": [
-          "man soll unter einen Tisch gehen.",
-          "soll man unter einen Tisch gehen."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ein Flugzeug startet durch, wenn …",
-         "optionen": [
-          "die Landung zu gefährlich ist.",
-          "ist die Landung zu gefährlich."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wenn ein Flug Verspätung hat, …",
-         "optionen": [
-          "warten die Passagiere.",
-          "die Passagiere warten."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "wenn-Satz: Das Verb steht am Ende. Steht der wenn-Satz vorne, beginnt der Hauptsatz mit dem Verb: Wenn …, ändert sich viel."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Setze das Partizip ein.",
-       "items": [
-        {
-         "text": "Die Scheiben sind ___. (zerbrechen)",
-         "loesung": [
-          "zerbrochen"
-         ]
-        },
-        {
-         "text": "Viele haben das Beben ___. (spüren)",
-         "loesung": [
-          "gespürt"
-         ]
-        },
-        {
-         "text": "Das Flugzeug ist sicher ___. (landen)",
-         "loesung": [
-          "gelandet"
-         ]
-        },
-        {
-         "text": "Techniker haben die Fenster mit Holz ___. (abdecken)",
-         "loesung": [
-          "abgedeckt"
-         ]
-        }
-       ],
-       "regel": "Partizip II: ge-…-t (gespürt), ge-…-en, trennbar: ab-ge-deckt, Verben mit zer- ohne ge-: zerbrochen."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Am Flughafen",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Passagier",
-         "eine Person, die mit dem Flugzeug reist"
-        ],
-        [
-         "die Verspätung",
-         "Man kommt später als geplant."
-        ],
-        [
-         "die Landung",
-         "Das Flugzeug kommt auf den Boden."
-        ],
-        [
-         "der Start",
-         "Das Flugzeug fliegt los."
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Könntest du dir vorstellen, in einer Stadt mit Erdbeben zu wohnen?",
-      "Wie sollte sich eine große Stadt auf Naturkatastrophen vorbereiten?"
      ]
     }
    ]

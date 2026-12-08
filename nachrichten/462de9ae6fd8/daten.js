@@ -4,6 +4,802 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-08",
+   "nachrichten": [
+    {
+     "kategorie": "Welt",
+     "titel": "Die UN-Wasserkonferenz beginnt",
+     "text": "Heute beginnt in Abu Dhabi die UN-Wasserkonferenz. Bis Donnerstag treffen sich dort Politikerinnen, Politiker und Fachleute aus vielen Ländern. Die Vereinigten Arabischen Emirate und der Senegal organisieren die Konferenz zusammen.\n\nDas Problem ist groß: 2,1 Milliarden Menschen haben kein sicheres Trinkwasser. Die UNO will das bis 2030 ändern, aber es geht zu langsam. Ein festes Abkommen gibt es wahrscheinlich nicht. Die Länder sollen aber freiwillig versprechen, was sie tun. Die nächste Konferenz findet 2028 in Tadschikistan statt.",
+     "vokabeln": [
+      {
+       "de": "die Konferenz",
+       "im_text": "Konferenz",
+       "erkl": "ein großes Treffen, bei dem man über ein Thema spricht"
+      },
+      {
+       "de": "sich treffen",
+       "im_text": "treffen",
+       "erkl": "zusammenkommen"
+      },
+      {
+       "de": "die Fachleute",
+       "im_text": "Fachleute",
+       "erkl": "Menschen, die viel über ein Thema wissen"
+      },
+      {
+       "de": "das Trinkwasser",
+       "im_text": "Trinkwasser",
+       "erkl": "Wasser, das man trinken kann"
+      },
+      {
+       "de": "das Abkommen",
+       "im_text": "Abkommen",
+       "erkl": "ein Vertrag zwischen Ländern"
+      },
+      {
+       "de": "freiwillig",
+       "im_text": "freiwillig",
+       "erkl": "man muss nicht, man will"
+      },
+      {
+       "de": "versprechen",
+       "im_text": "versprechen",
+       "erkl": "sagen: Ich mache das sicher"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer organisiert die Konferenz?",
+       "optionen": [
+        "Österreich und Deutschland",
+        "die Emirate und der Senegal",
+        "die USA"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "2,1 Milliarden Menschen haben kein sicheres Trinkwasser.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Länder unterschreiben sicher ein festes Abkommen.",
+       "richtig": false,
+       "erkl": "Ein festes Abkommen gibt es wahrscheinlich nicht."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wo ist die nächste Konferenz?",
+       "loesung": "2028 in Tadschikistan."
+      }
+     ],
+     "diskussion": [
+      "Sparst du zu Hause Wasser? Wie?",
+      "Was ist für dich wichtiger: Wasser oder Internet? Warum?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wörter mit Wasser",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "Wasser zum Trinken = das ___",
+         "loesung": [
+          "Trinkwasser"
+         ]
+        },
+        {
+         "text": "Wasser aus dem Meer = das ___",
+         "loesung": [
+          "Meerwasser"
+         ]
+        },
+        {
+         "text": "Wasser aus dem Regen = das ___",
+         "loesung": [
+          "Regenwasser"
+         ]
+        }
+       ],
+       "regel": "Bei zusammengesetzten Nomen kommt der Artikel vom letzten Wort: das Wasser → das Trinkwasser."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Komparativ",
+       "anweisung": "Schreib den Komparativ.",
+       "items": [
+        {
+         "text": "Trinkwasser ist ___ als Meerwasser. (gut)",
+         "loesung": [
+          "besser"
+         ]
+        },
+        {
+         "text": "Das Problem ist ___ als gedacht. (groß)",
+         "loesung": [
+          "größer"
+         ]
+        },
+        {
+         "text": "Es geht ___ als geplant. (langsam)",
+         "loesung": [
+          "langsamer"
+         ]
+        }
+       ],
+       "regel": "Komparativ: Adjektiv + -er (+ als). Oft mit Umlaut: groß → größer. Unregelmäßig: gut → besser."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Genitiv",
+       "anweisung": "Wähle den richtigen Artikel.",
+       "items": [
+        {
+         "text": "Das ist die Konferenz … Vereinten Nationen.",
+         "optionen": [
+          "die",
+          "der"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Das ist das Ziel … Konferenz.",
+         "optionen": [
+          "der",
+          "die"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Das ist ein großes Problem … Welt.",
+         "optionen": [
+          "die",
+          "der"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Genitiv: der/das → des (+ -s/-es), die → der. Beispiel: die Garage der Firma, die Rampen des Gebäudes."
+      }
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Die ersten Bilder vom Teleskop „Roman“",
+     "text": "Die US-Weltraumbehörde NASA hat am Montag die ersten Bilder von ihrem neuen Weltraumteleskop gezeigt. Es heißt „Nancy Grace Roman“ und ist Ende August in Florida gestartet. Das Teleskop hat über vier Milliarden Dollar gekostet.\n\nAuf den ersten Bildern sieht man den Carinanebel, eine riesige Wolke aus Gas, und eine Galaxie mit dem Namen Fornax A. Auch die Milchstraße ist zu sehen. Mit dem Teleskop wollen Forscherinnen und Forscher in den nächsten Jahren viele neue Planeten finden.",
+     "vokabeln": [
+      {
+       "de": "die Behörde",
+       "im_text": "Weltraumbehörde",
+       "erkl": "ein Amt vom Staat"
+      },
+      {
+       "de": "starten",
+       "im_text": "gestartet",
+       "erkl": "losfliegen"
+      },
+      {
+       "de": "kosten",
+       "im_text": "gekostet",
+       "erkl": "einen Preis haben"
+      },
+      {
+       "de": "riesig",
+       "im_text": "riesige",
+       "erkl": "sehr, sehr groß"
+      },
+      {
+       "de": "die Galaxie",
+       "im_text": "Galaxie",
+       "erkl": "sehr viele Sterne zusammen, wie die Milchstraße"
+      },
+      {
+       "de": "der Planet",
+       "im_text": "Planeten",
+       "erkl": "ein großer Himmelskörper, der um einen Stern fliegt, wie die Erde"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wann ist das Teleskop gestartet?",
+       "optionen": [
+        "Ende August",
+        "im Januar",
+        "am Montag"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Carinanebel ist eine Wolke aus Gas.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Teleskop hat vier Millionen Dollar gekostet.",
+       "richtig": false,
+       "erkl": "Es hat über vier Milliarden Dollar gekostet."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was wollen die Forscher mit dem Teleskop finden?",
+       "loesung": "Viele neue Planeten."
+      }
+     ],
+     "diskussion": [
+      "Interessierst du dich für das Weltall? Warum (nicht)?",
+      "Soll ein Land so viel Geld für die Raumfahrt ausgeben?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Im Weltall",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Stern",
+         "Die Sonne ist einer."
+        ],
+        [
+         "der Planet",
+         "Die Erde ist einer."
+        ],
+        [
+         "die Galaxie",
+         "Die Milchstraße ist eine."
+        ],
+        [
+         "der Mond",
+         "Er fliegt um die Erde."
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Komparativ",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Roman sieht … als ein normales Teleskop.",
+         "optionen": [
+          "weit",
+          "weiter"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die neuen Bilder sind … als die alten.",
+         "optionen": [
+          "schöner",
+          "schön"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ein Teleskop ist … als ein Auto.",
+         "optionen": [
+          "teuer",
+          "teurer"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Komparativ: Adjektiv + -er + als. teuer → teurer (ohne zweites e)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "mit + Dativ",
+       "anweisung": "Ergänze den Artikel im Dativ.",
+       "items": [
+        {
+         "text": "Mit ___ Teleskop sieht man sehr weit. (das)",
+         "loesung": [
+          "dem"
+         ]
+        },
+        {
+         "text": "Die Forscher arbeiten mit ___ Bildern. (die, Plural)",
+         "loesung": [
+          "den"
+         ]
+        },
+        {
+         "text": "Ich spreche mit ___ Kollegin über das All. (meine)",
+         "loesung": [
+          "meiner"
+         ]
+        }
+       ],
+       "regel": "mit + Dativ: der/das → dem, die → der, Plural → den (+ -n)."
+      }
+     ]
+    },
+    {
+     "kategorie": "Kultur",
+     "titel": "Ein neues Kulturzentrum in Brüssel",
+     "text": "In Brüssel hat ein neues Kulturzentrum eröffnet: das „Kanal“. Das Gebäude ist aber alt. Man hat es 1934 gebaut, und früher war es eine große Garage von Citroën. Es liegt direkt am Kanal von Brüssel – daher kommt der Name.\n\nDas Gebäude ist riesig: Es ist etwa zwei Hektar groß und bis zu 25 Meter hoch. Lange Rampen verbinden die Etagen. Nach der Renovierung ist dort jetzt unter anderem ein Centre Pompidou mit moderner Kunst.",
+     "vokabeln": [
+      {
+       "de": "das Gebäude",
+       "im_text": "Gebäude",
+       "erkl": "ein Haus, oft groß"
+      },
+      {
+       "de": "die Garage",
+       "im_text": "Garage",
+       "erkl": "ein Raum oder Haus für Autos"
+      },
+      {
+       "de": "der Kanal",
+       "im_text": "Kanal",
+       "erkl": "ein Fluss, den Menschen gebaut haben"
+      },
+      {
+       "de": "riesig",
+       "im_text": "riesig",
+       "erkl": "sehr, sehr groß"
+      },
+      {
+       "de": "verbinden",
+       "im_text": "verbinden",
+       "erkl": "zusammenbringen"
+      },
+      {
+       "de": "die Etage",
+       "im_text": "Etagen",
+       "erkl": "ein Stockwerk"
+      },
+      {
+       "de": "die Renovierung",
+       "im_text": "Renovierung",
+       "erkl": "man macht ein altes Haus wieder schön und neu"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was war das Gebäude früher?",
+       "optionen": [
+        "ein Bahnhof",
+        "eine Garage von Citroën",
+        "eine Schule"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Gebäude ist ganz neu.",
+       "richtig": false,
+       "erkl": "Man hat es 1934 gebaut."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Gebäude liegt am Kanal.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was ist jetzt unter anderem im Gebäude?",
+       "loesung": "Ein Centre Pompidou mit moderner Kunst."
+      }
+     ],
+     "diskussion": [
+      "Gehst du gern ins Museum? In welches?",
+      "Soll man alte Gebäude renovieren oder lieber neue bauen?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter zum Haus",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Gebäude",
+         "ein großes Haus"
+        ],
+        [
+         "die Etage",
+         "das Stockwerk"
+        ],
+        [
+         "die Rampe",
+         "ein schräger Weg nach oben"
+        ],
+        [
+         "die Renovierung",
+         "alt wird wieder schön"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Genitiv",
+       "anweisung": "Ergänze den Artikel im Genitiv.",
+       "items": [
+        {
+         "text": "Das war früher die Garage ___ Firma Citroën.",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "Das Gebäude liegt am Kanal ___ Stadt Brüssel.",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "Die Rampen ___ Gebäudes sind sehr lang.",
+         "loesung": [
+          "des"
+         ]
+        }
+       ],
+       "regel": "Genitiv: der/das → des (+ -s/-es), die → der. Beispiel: die Garage der Firma, die Rampen des Gebäudes."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Komparativ und gefallen",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Das Kanal ist … als ein normales Museum.",
+         "optionen": [
+          "großer",
+          "größer"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Das alte Gebäude … mir.",
+         "optionen": [
+          "gefällt",
+          "gefallen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Moderne Kunst gefällt mir … als alte Kunst.",
+         "optionen": [
+          "gut",
+          "besser"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Komparativ: groß → größer, gut → besser. gefallen: Die Sache ist das Subjekt, die Person steht im Dativ (mir, dir)."
+      }
+     ]
+    },
+    {
+     "kategorie": "Film",
+     "titel": "Sandra Hüller zweimal nominiert",
+     "text": "Die deutsche Schauspielerin Sandra Hüller ist für zwei Golden Globes nominiert. Das ist ein sehr wichtiger Filmpreis aus den USA. Hüller steht zweimal auf der Liste: als beste Hauptdarstellerin im Film „Rose“ und als beste Nebendarstellerin in „Vaterland“. Viele kennen sie aus dem Film „Anatomie eines Falls“. Hüller ist eine der bekanntesten Schauspielerinnen Deutschlands.\n\nAuch Hollywood-Stars wie Zendaya, Tom Cruise und Robert Pattinson haben eine Nominierung bekommen. Wer gewinnt, erfährt man erst bei der Preisverleihung.",
+     "vokabeln": [
+      {
+       "de": "die Schauspielerin",
+       "im_text": "Schauspielerin",
+       "erkl": "eine Frau, die in Filmen oder im Theater spielt"
+      },
+      {
+       "de": "nominiert",
+       "im_text": "nominiert",
+       "erkl": "auf der Liste für einen Preis"
+      },
+      {
+       "de": "der Filmpreis",
+       "im_text": "Filmpreis",
+       "erkl": "ein Preis für gute Filme"
+      },
+      {
+       "de": "die Hauptdarstellerin",
+       "im_text": "Hauptdarstellerin",
+       "erkl": "sie spielt die wichtigste Rolle"
+      },
+      {
+       "de": "die Nebendarstellerin",
+       "im_text": "Nebendarstellerin",
+       "erkl": "sie spielt eine kleinere Rolle"
+      },
+      {
+       "de": "die Preisverleihung",
+       "im_text": "Preisverleihung",
+       "erkl": "eine Feier, bei der man Preise bekommt"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie oft ist Hüller nominiert?",
+       "optionen": [
+        "einmal",
+        "zweimal",
+        "dreimal"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Hüller spielt in „Rose“ die Hauptrolle.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Golden Globes sind ein Preis für Musik.",
+       "richtig": false,
+       "erkl": "Es ist ein Filmpreis."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "In welchem Film ist sie Hauptdarstellerin?",
+         "in „Rose“"
+        ],
+        [
+         "In welchem Film ist sie Nebendarstellerin?",
+         "in „Vaterland“"
+        ],
+        [
+         "Woher kennen viele Menschen Hüller?",
+         "aus „Anatomie eines Falls“"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welchen Film hast du zuletzt gesehen? Wie war er?",
+      "Sind Filmpreise wichtig? Warum (nicht)?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter zum Film",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Schauspielerin",
+         "sie spielt in Filmen"
+        ],
+        [
+         "der Preis",
+         "das bekommt der Gewinner"
+        ],
+        [
+         "nominiert",
+         "auf der Liste für einen Preis"
+        ],
+        [
+         "die Rolle",
+         "die Person, die man im Film spielt"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "gefallen + Dativ",
+       "anweisung": "Ergänze das Pronomen im Dativ.",
+       "items": [
+        {
+         "text": "Der Film „Rose“ gefällt ___. (ich)",
+         "loesung": [
+          "mir"
+         ]
+        },
+        {
+         "text": "Gefällt ___ „Der Pate“? (du)",
+         "loesung": [
+          "dir"
+         ]
+        },
+        {
+         "text": "Die Filme von Sandra Hüller gefallen ___ sehr. (wir)",
+         "loesung": [
+          "uns"
+         ]
+        }
+       ],
+       "regel": "gefallen: Der Film ist das Subjekt, die Person steht im Dativ: mir, dir, ihm, ihr, uns, euch, ihnen."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Zeit vor Ort (Wiederholung)",
+       "anweisung": "Wähle die richtige Wortstellung.",
+       "items": [
+        {
+         "text": "Ich gehe …",
+         "optionen": [
+          "nächste Woche mit meinem Freund ins Kino.",
+          "ins Kino nächste Woche mit meinem Freund."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich habe den Film …",
+         "optionen": [
+          "im Kino gestern gesehen.",
+          "gestern im Kino gesehen."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Wir schauen …",
+         "optionen": [
+          "am Samstag zu Hause einen Film.",
+          "zu Hause am Samstag einen Film."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (06.12.): temporal (wann?) vor Objekt vor lokal (wo/wohin?)."
+      }
+     ]
+    },
+    {
+     "kategorie": "Essen",
+     "titel": "Europas beliebteste Markthallen",
+     "text": "Ein Reiseunternehmen hat ein Ranking gemacht: Welche Markthallen in Europa sind am beliebtesten? Unter den besten fünf ist der Borough Market in London. Sehr bekannt sind auch die Boqueria in Barcelona und die Markthal in Rotterdam.\n\nIn einer Markthalle gibt es viele kleine Stände. Man kann dort frisches Obst und Gemüse, Fisch, Käse und Gewürze kaufen. Oft kann man auch direkt vor Ort essen. Für viele Touristen ist ein Besuch in der Markthalle ein Höhepunkt der Reise.",
+     "vokabeln": [
+      {
+       "de": "das Ranking",
+       "im_text": "Ranking",
+       "erkl": "eine Liste: Platz 1, Platz 2 …"
+      },
+      {
+       "de": "beliebt",
+       "im_text": "beliebtesten",
+       "erkl": "viele Menschen mögen es"
+      },
+      {
+       "de": "der Stand",
+       "im_text": "Stände",
+       "erkl": "ein kleiner Verkaufsplatz auf dem Markt"
+      },
+      {
+       "de": "frisch",
+       "im_text": "frisches",
+       "erkl": "ganz neu, nicht alt (beim Essen)"
+      },
+      {
+       "de": "das Gewürz",
+       "im_text": "Gewürze",
+       "erkl": "zum Beispiel Pfeffer, Zimt oder Paprika"
+      },
+      {
+       "de": "vor Ort",
+       "im_text": "vor Ort",
+       "erkl": "direkt dort"
+      },
+      {
+       "de": "der Höhepunkt",
+       "im_text": "Höhepunkt",
+       "erkl": "der beste, schönste Moment"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo ist die Markthal?",
+       "optionen": [
+        "in London",
+        "in Rotterdam",
+        "in Barcelona"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Borough Market ist unter den besten fünf.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "In Markthallen kann man nie essen.",
+       "richtig": false,
+       "erkl": "Oft kann man direkt vor Ort essen."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was kann man in einer Markthalle kaufen?",
+       "loesung": "Obst, Gemüse, Fisch, Käse und Gewürze."
+      }
+     ],
+     "diskussion": [
+      "Welche Gewürze benutzt du gern beim Kochen?",
+      "Gehst du lieber auf den Markt oder in den Supermarkt? Warum?"
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Was ist das Gegenteil?",
+       "paare": [
+        [
+         "frisch",
+         "alt"
+        ],
+        [
+         "beliebt",
+         "unbeliebt"
+        ],
+        [
+         "billig",
+         "teuer"
+        ],
+        [
+         "voll",
+         "leer"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "mit + Dativ",
+       "anweisung": "Ergänze die richtige Form.",
+       "items": [
+        {
+         "text": "Ich koche gern mit ___ Gewürzen. (viele)",
+         "loesung": [
+          "vielen"
+         ]
+        },
+        {
+         "text": "Ich fahre mit ___ Zug nach Rotterdam. (der)",
+         "loesung": [
+          "dem"
+         ]
+        },
+        {
+         "text": "Ich gehe mit ___ Tochter auf den Markt. (meine)",
+         "loesung": [
+          "meiner"
+         ]
+        }
+       ],
+       "regel": "mit + Dativ: dem, der, den (Plural, Nomen + -n)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Komparativ und Superlativ",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Der Markt in London ist … als mein Markt zu Hause.",
+         "optionen": [
+          "größer",
+          "am größten"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Diese Markthallen sind in Europa am …",
+         "optionen": [
+          "beliebter",
+          "beliebtesten"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Frischer Fisch schmeckt … als alter Fisch.",
+         "optionen": [
+          "besser",
+          "gut"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Komparativ: -er + als. Superlativ: am …-sten (am beliebtesten)."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-07",
    "nachrichten": [
     {
@@ -5555,965 +6351,6 @@ window.NACHRICHTEN = {
      "diskussion": [
       "Hattest du als Kind ein Haustier?",
       "Glaubst du, dass Tiere gegen Stress helfen?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-30",
-   "nachrichten": [
-    {
-     "kategorie": "Politik",
-     "titel": "Spanien hat gewählt",
-     "text": "In Spanien hat es am Sonntag eine Parlamentswahl gegeben. Die konservative Partei PP hat gewonnen. Sie hat rund 32 Prozent der Stimmen bekommen. Zusammen mit der rechten Partei Vox hat sie jetzt eine Mehrheit im Parlament.\n\nDie Partei von Ministerpräsident Pedro Sánchez hat verloren. Sánchez hat seine Niederlage noch am Abend akzeptiert. Der neue Regierungschef wird wahrscheinlich Alberto Núñez Feijóo von der PP. Noch ist nicht klar, ob Vox auch Minister in der Regierung bekommt.",
-     "vokabeln": [
-      {
-       "de": "die Parlamentswahl",
-       "im_text": "Parlamentswahl",
-       "erkl": "Die Menschen wählen die Politiker für das Parlament."
-      },
-      {
-       "de": "die Stimme",
-       "im_text": "Stimmen",
-       "erkl": "hier: das Kreuz für eine Partei bei der Wahl"
-      },
-      {
-       "de": "die Mehrheit",
-       "im_text": "Mehrheit",
-       "erkl": "mehr als die Hälfte"
-      },
-      {
-       "de": "verlieren",
-       "im_text": "verloren",
-       "erkl": "nicht gewinnen"
-      },
-      {
-       "de": "die Niederlage",
-       "im_text": "Niederlage",
-       "erkl": "Man hat verloren."
-      },
-      {
-       "de": "akzeptieren",
-       "im_text": "akzeptiert",
-       "erkl": "sagen: Ja, das ist so."
-      },
-      {
-       "de": "wahrscheinlich",
-       "im_text": "wahrscheinlich",
-       "erkl": "fast sicher"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Welche Partei hat gewonnen?",
-       "optionen": [
-        "die PP",
-        "die Partei von Sánchez",
-        "Vox"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Sánchez hat die Wahl gewonnen.",
-       "richtig": false,
-       "erkl": "Seine Partei hat verloren."
-      },
-      {
-       "typ": "rf",
-       "aussage": "PP und Vox haben zusammen eine Mehrheit.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann war die Wahl?",
-         "am Sonntag"
-        ],
-        [
-         "Wie viel Prozent hat die PP bekommen?",
-         "rund 32 Prozent"
-        ],
-        [
-         "Wer wird wahrscheinlich Regierungschef?",
-         "Alberto Núñez Feijóo"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Komparativ",
-       "anweisung": "Setze das Adjektiv im Komparativ ein.",
-       "items": [
-        {
-         "text": "Die PP ist ___ als die Partei von Sánchez. (stark)",
-         "loesung": [
-          "stärker"
-         ]
-        },
-        {
-         "text": "Das Ergebnis ist ___ als erwartet. (klar)",
-         "loesung": [
-          "klarer"
-         ]
-        },
-        {
-         "text": "Spanien ist ___ als Belgien. (groß)",
-         "loesung": [
-          "größer"
-         ]
-        },
-        {
-         "text": "Ein Wahlabend ist oft ___ als ein normaler Abend. (lang)",
-         "loesung": [
-          "länger"
-         ]
-        }
-       ],
-       "regel": "Komparativ: Adjektiv + -er, oft mit Umlaut: stark → stärker, groß → größer. Unregelmäßig: gut → besser, viel → mehr. Danach: als."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Genitiv",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Der Sieg ___ PP war klar.",
-         "optionen": [
-          "die",
-          "der",
-          "dem"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Das ist die Niederlage ___ Ministerpräsidenten.",
-         "optionen": [
-          "des",
-          "dem",
-          "den"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Feijóo ist der Chef ___ Partei.",
-         "optionen": [
-          "die",
-          "das",
-          "der"
-         ],
-         "richtig": 2
-        },
-        {
-         "text": "Das Ergebnis ___ Wahl ist jetzt da.",
-         "optionen": [
-          "der",
-          "die",
-          "dem"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Genitiv: der → des (+ -s / -es), das → des (+ -s / -es), die → der."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "werden",
-       "anweisung": "Setze die richtige Form von „werden“ ein.",
-       "items": [
-        {
-         "text": "Feijóo ___ wahrscheinlich Regierungschef.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Ich ___ morgen die Nachrichten aus Spanien lesen.",
-         "loesung": [
-          "werde"
-         ]
-        },
-        {
-         "text": "Du ___ das Ergebnis in der Zeitung sehen.",
-         "loesung": [
-          "wirst"
-         ]
-        },
-        {
-         "text": "Wir ___ sehen, was passiert.",
-         "loesung": [
-          "werden"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (29.11.): ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden."
-      }
-     ],
-     "diskussion": [
-      "In Belgien muss man wählen gehen. Wie findest du das?",
-      "Ist es gut, wenn die Regierung nach einigen Jahren wechselt?"
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Tennis: Italien gewinnt wieder den Davis Cup",
-     "text": "Italien hat wieder den Davis Cup im Tennis gewonnen, schon zum vierten Mal hintereinander! Das Finale war am Sonntag in Bologna. Italien hat gegen Spanien mit 2:1 gewonnen.\n\nDer spanische Star Carlos Alcaraz hat sein Einzel gewonnen. Aber im Doppel haben die Italiener Lorenzo Musetti und Andrea Vavassori gegen Alcaraz und Marcel Granollers gewonnen. Das war die Entscheidung. Italiens bester Spieler, Jannik Sinner, hat nicht mitgespielt. Er hat ein Problem mit dem Knie.",
-     "vokabeln": [
-      {
-       "de": "hintereinander",
-       "im_text": "hintereinander",
-       "erkl": "ohne Pause, eins nach dem anderen"
-      },
-      {
-       "de": "das Finale",
-       "im_text": "Finale",
-       "erkl": "das letzte und wichtigste Spiel"
-      },
-      {
-       "de": "der Star",
-       "im_text": "Star",
-       "erkl": "eine sehr bekannte Person"
-      },
-      {
-       "de": "das Einzel",
-       "im_text": "Einzel",
-       "erkl": "ein Spiel: ein Spieler gegen einen Spieler"
-      },
-      {
-       "de": "das Doppel",
-       "im_text": "Doppel",
-       "erkl": "zwei Spieler gegen zwei Spieler"
-      },
-      {
-       "de": "die Entscheidung",
-       "im_text": "Entscheidung",
-       "erkl": "der Moment, in dem klar ist, wer gewinnt"
-      },
-      {
-       "de": "das Knie",
-       "im_text": "Knie",
-       "erkl": "ein Teil vom Bein, in der Mitte"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo war das Finale?",
-       "optionen": [
-        "in Madrid",
-        "in Bologna",
-        "in Lüttich"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Alcaraz hat sein Einzel verloren.",
-       "richtig": false,
-       "erkl": "Er hat sein Einzel gewonnen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Sinner hat nicht mitgespielt.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie oft hintereinander hat Italien gewonnen?",
-         "viermal"
-        ],
-        [
-         "Wie war das Ergebnis?",
-         "2:1"
-        ],
-        [
-         "Warum hat Sinner nicht mitgespielt?",
-         "Er hat ein Problem mit dem Knie."
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "mit + Dativ",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Musetti spielt mit ___ Partner Vavassori.",
-         "optionen": [
-          "seinen",
-          "seinem",
-          "sein"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Sinner hat ein Problem mit ___ Knie.",
-         "optionen": [
-          "dem",
-          "das",
-          "den"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Fans feiern mit ___ Mannschaft.",
-         "optionen": [
-          "die",
-          "den",
-          "der"
-         ],
-         "richtig": 2
-        },
-        {
-         "text": "Alcaraz spricht mit ___ Journalisten.",
-         "optionen": [
-          "den",
-          "die",
-          "dem"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "mit + Dativ: dem (der/das), der (die), den + -n (Plural)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "gefallen",
-       "anweisung": "Setze die richtige Form von „gefallen“ ein.",
-       "items": [
-        {
-         "text": "Das Spiel ___ mir sehr.",
-         "loesung": [
-          "gefällt"
-         ]
-        },
-        {
-         "text": "Die Tennisspiele ___ den Fans sehr.",
-         "loesung": [
-          "gefallen"
-         ]
-        },
-        {
-         "text": "___ dir Tennis?",
-         "loesung": [
-          "Gefällt"
-         ]
-        },
-        {
-         "text": "Das Finale hat mir sehr ___.",
-         "loesung": [
-          "gefallen"
-         ]
-        }
-       ],
-       "regel": "gefallen + Dativ: Das Spiel gefällt mir. Plural: Die Spiele gefallen mir. Perfekt: Es hat mir gefallen."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Was passt zusammen?",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "das Einzel",
-         "ein Spieler gegen einen Spieler"
-        ],
-        [
-         "das Doppel",
-         "zwei gegen zwei"
-        ],
-        [
-         "das Finale",
-         "das letzte Spiel"
-        ],
-        [
-         "der Sieger",
-         "Er hat gewonnen."
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Spielst oder schaust du gern Tennis?",
-      "Welche Sportart gefällt dir am besten? Warum?"
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Lüttich jubelt: Standard schlägt Brügge",
-     "text": "Gute Nachrichten für Lüttich: Standard hat am Sonntag den Club Brügge mit 3:1 geschlagen. Das Spiel war im Stadion in Sclessin.\n\nSalieu Drammeh hat zwei Tore geschossen, kurz vor und kurz nach der Pause. Danach hat ein Spieler von Brügge ein Eigentor gemacht. Brügge hat am Ende nur noch ein Tor geschossen. Für Brügge ist das schlecht: Der Club ist Zweiter, aber jetzt vier Punkte hinter Union. Standard steht jetzt auf Platz sechs und ist näher an den besten Teams.",
-     "vokabeln": [
-      {
-       "de": "schlagen",
-       "im_text": "geschlagen",
-       "erkl": "hier: gegen jemanden gewinnen"
-      },
-      {
-       "de": "das Stadion",
-       "im_text": "Stadion",
-       "erkl": "ein großer Platz für Sport mit vielen Sitzen"
-      },
-      {
-       "de": "das Tor",
-       "im_text": "Tore",
-       "erkl": "hier: ein Punkt im Fußball, der Ball ist im Netz"
-      },
-      {
-       "de": "die Pause",
-       "im_text": "Pause",
-       "erkl": "die Zeit zwischen der ersten und der zweiten Halbzeit"
-      },
-      {
-       "de": "das Eigentor",
-       "im_text": "Eigentor",
-       "erkl": "Ein Spieler schießt den Ball ins eigene Tor."
-      },
-      {
-       "de": "der Punkt",
-       "im_text": "Punkte",
-       "erkl": "Für einen Sieg bekommt man drei Punkte."
-      },
-      {
-       "de": "der Platz",
-       "im_text": "Platz",
-       "erkl": "hier: die Position in der Tabelle"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Tore hat Drammeh geschossen?",
-       "optionen": [
-        "eins",
-        "zwei",
-        "drei"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Brügge hat gewonnen.",
-       "richtig": false,
-       "erkl": "Standard hat 3:1 gewonnen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Brügge ist jetzt vier Punkte hinter Union.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo war das Spiel?",
-         "in Sclessin"
-        ],
-        [
-         "Auf welchem Platz steht Standard?",
-         "auf Platz sechs"
-        ],
-        [
-         "Wer ist auf Platz eins?",
-         "Union"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Komparativ",
-       "anweisung": "Setze das Adjektiv im Komparativ ein.",
-       "items": [
-        {
-         "text": "Standard war heute ___ als Brügge. (gut)",
-         "loesung": [
-          "besser"
-         ]
-        },
-        {
-         "text": "Das zweite Tor war ___ als das erste. (schön)",
-         "loesung": [
-          "schöner"
-         ]
-        },
-        {
-         "text": "Im Stadion ist es ___ als zu Hause vor dem Fernseher. (laut)",
-         "loesung": [
-          "lauter"
-         ]
-        },
-        {
-         "text": "Union hat ___ Punkte als Brügge. (viel)",
-         "loesung": [
-          "mehr"
-         ]
-        }
-       ],
-       "regel": "Komparativ: Adjektiv + -er, oft mit Umlaut: stark → stärker, groß → größer. Unregelmäßig: gut → besser, viel → mehr. Danach: als."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Genitiv",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Das Stadion ___ Vereins liegt in Sclessin.",
-         "optionen": [
-          "dem",
-          "des",
-          "der"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Fans ___ Mannschaft haben laut gefeiert.",
-         "optionen": [
-          "der",
-          "die",
-          "den"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Am Ende ___ Spiels waren alle glücklich.",
-         "optionen": [
-          "dem",
-          "das",
-          "des"
-         ],
-         "richtig": 2
-        },
-        {
-         "text": "Kurz vor dem Ende ___ ersten Halbzeit fiel das erste Tor.",
-         "optionen": [
-          "der",
-          "die",
-          "des"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Genitiv: der → des (+ -s / -es), das → des (+ -s / -es), die → der."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wortfamilien",
-       "anweisung": "Bilde das passende Wort.",
-       "items": [
-        {
-         "text": "veranstalten → die ___",
-         "loesung": [
-          "Veranstaltung"
-         ]
-        },
-        {
-         "text": "der Zufall → ___ (Adjektiv)",
-         "loesung": [
-          "zufällig"
-         ]
-        },
-        {
-         "text": "sich bewegen → die ___",
-         "loesung": [
-          "Bewegung"
-         ]
-        },
-        {
-         "text": "laufen → der ___",
-         "loesung": [
-          "Lauf"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (29.11.): veranstalten → die Veranstaltung, der Zufall → zufällig, sich bewegen → die Bewegung, laufen → der Lauf."
-      }
-     ],
-     "diskussion": [
-      "Warst du schon einmal in Sclessin im Stadion?",
-      "Was gefällt dir besser: Fußball im Stadion oder im Fernsehen?"
-     ]
-    },
-    {
-     "kategorie": "Belgien",
-     "titel": "Namur: Feuer im Rathaus",
-     "text": "In Namur in Belgien hat es in der Nacht auf Sonntag einen großen Brand gegeben. Kurz vor Mitternacht ist im Rathaus ein Feuer ausgebrochen. Dort hat man gerade einen Teil renoviert. Ein Wächter hat die Feuerwehr gerufen.\n\nEin großer Teil des Gebäudes ist jetzt zerstört. Im Rathaus war zum Glück niemand. Aber ein Feuerwehrmann hat sich beim Löschen verletzt. Warum es gebrannt hat, ist noch nicht klar. Die Stadtverwaltung bleibt am Montag geschlossen.",
-     "vokabeln": [
-      {
-       "de": "der Brand",
-       "im_text": "Brand",
-       "erkl": "ein großes Feuer"
-      },
-      {
-       "de": "ausbrechen",
-       "im_text": "ausgebrochen",
-       "erkl": "plötzlich beginnen, zum Beispiel ein Feuer"
-      },
-      {
-       "de": "das Rathaus",
-       "im_text": "Rathaus",
-       "erkl": "das Haus, in dem die Stadt arbeitet und der Bürgermeister sitzt"
-      },
-      {
-       "de": "renovieren",
-       "im_text": "renoviert",
-       "erkl": "ein altes Haus wieder schön und neu machen"
-      },
-      {
-       "de": "die Feuerwehr",
-       "im_text": "Feuerwehr",
-       "erkl": "Sie kommt schnell und löscht Feuer."
-      },
-      {
-       "de": "zerstört",
-       "im_text": "zerstört",
-       "erkl": "ganz kaputt"
-      },
-      {
-       "de": "geschlossen",
-       "im_text": "geschlossen",
-       "erkl": "nicht offen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann ist das Feuer ausgebrochen?",
-       "optionen": [
-        "am Morgen",
-        "kurz vor Mitternacht",
-        "am Nachmittag"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im Rathaus waren viele Menschen.",
-       "richtig": false,
-       "erkl": "Im Rathaus war niemand."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Man weiß noch nicht, warum es gebrannt hat.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer hat die Feuerwehr gerufen?",
-         "ein Wächter"
-        ],
-        [
-         "Wer hat sich verletzt?",
-         "ein Feuerwehrmann"
-        ],
-        [
-         "Wann bleibt die Stadtverwaltung geschlossen?",
-         "am Montag"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "mit + Dativ",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Die Feuerwehr kommt mit ___ Autos.",
-         "optionen": [
-          "viele",
-          "vielen",
-          "vieler"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Der Wächter telefoniert mit ___ Feuerwehr.",
-         "optionen": [
-          "der",
-          "die",
-          "dem"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ein Feuerwehrmann löscht mit ___ langen Schlauch.",
-         "optionen": [
-          "einen",
-          "ein",
-          "einem"
-         ],
-         "richtig": 2
-        },
-        {
-         "text": "Die Bürgermeisterin spricht mit ___ Journalisten.",
-         "optionen": [
-          "den",
-          "die",
-          "der"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "mit + Dativ: dem (der/das), der (die), den + -n (Plural)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Genitiv",
-       "anweisung": "Setze den Artikel im Genitiv ein.",
-       "items": [
-        {
-         "text": "Ein großer Teil ___ Gebäudes ist zerstört. (das)",
-         "loesung": [
-          "des"
-         ]
-        },
-        {
-         "text": "Die Bürgermeisterin ___ Stadt ist traurig. (die)",
-         "loesung": [
-          "der"
-         ]
-        },
-        {
-         "text": "Die Ursache ___ Brandes ist noch unklar. (der)",
-         "loesung": [
-          "des"
-         ]
-        },
-        {
-         "text": "Die Arbeit ___ Feuerwehr war sehr schwer. (die)",
-         "loesung": [
-          "der"
-         ]
-        }
-       ],
-       "regel": "Genitiv: der → des (+ -s / -es), das → des (+ -s / -es), die → der."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "offen",
-         "geschlossen"
-        ],
-        [
-         "alt",
-         "neu"
-        ],
-        [
-         "drinnen",
-         "draußen"
-        ],
-        [
-         "anzünden",
-         "löschen"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Gibt es in Lüttich ein altes Gebäude, das dir besonders gefällt?",
-      "Was ist besser: ein altes Rathaus renovieren oder ein neues bauen?"
-     ]
-    },
-    {
-     "kategorie": "Reisen",
-     "titel": "Erdbeben in Los Angeles",
-     "text": "Am Wochenende hat es in Los Angeles in den USA ein Erdbeben gegeben. Das Beben hatte die Stärke 5,0. Das Zentrum war im Meer, etwa sechs Kilometer vor der Küste.\n\nAm Flughafen sind in einem Terminal Fenster kaputtgegangen. Auf dem Boden hat viel Glas gelegen. Ein Flugzeug ist kurz vor der Landung wieder hochgeflogen und dann sicher gelandet. Es gab nur kurze Verspätungen. Zum Glück hat man keine Verletzten gemeldet. Danach hat die Erde noch oft leicht gewackelt.",
-     "vokabeln": [
-      {
-       "de": "das Erdbeben",
-       "im_text": "Erdbeben",
-       "erkl": "Die Erde bewegt sich plötzlich stark."
-      },
-      {
-       "de": "die Küste",
-       "im_text": "Küste",
-       "erkl": "dort, wo das Land aufhört und das Meer beginnt"
-      },
-      {
-       "de": "kaputtgehen",
-       "im_text": "kaputtgegangen",
-       "erkl": "nicht mehr ganz sein"
-      },
-      {
-       "de": "die Landung",
-       "im_text": "Landung",
-       "erkl": "Das Flugzeug kommt auf den Boden."
-      },
-      {
-       "de": "sicher",
-       "im_text": "sicher",
-       "erkl": "ohne Gefahr"
-      },
-      {
-       "de": "die Verspätung",
-       "im_text": "Verspätungen",
-       "erkl": "Man kommt später als geplant."
-      },
-      {
-       "de": "wackeln",
-       "im_text": "gewackelt",
-       "erkl": "sich schnell hin und her bewegen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo war das Zentrum des Bebens?",
-       "optionen": [
-        "im Meer",
-        "in der Stadt",
-        "in den Bergen"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Am Flughafen sind Fenster kaputtgegangen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Viele Menschen sind verletzt.",
-       "richtig": false,
-       "erkl": "Man hat keine Verletzten gemeldet."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie stark war das Beben?",
-         "5,0"
-        ],
-        [
-         "Wie weit vor der Küste war das Zentrum?",
-         "etwa sechs Kilometer"
-        ],
-        [
-         "Was hat ein Flugzeug gemacht?",
-         "Es ist wieder hochgeflogen."
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Komparativ",
-       "anweisung": "Setze das Adjektiv im Komparativ ein.",
-       "items": [
-        {
-         "text": "Ein Beben der Stärke 5 ist ___ als ein Beben der Stärke 3. (stark)",
-         "loesung": [
-          "stärker"
-         ]
-        },
-        {
-         "text": "Ein Flugzeug ist ___ als ein Auto. (schnell)",
-         "loesung": [
-          "schneller"
-         ]
-        },
-        {
-         "text": "Das Meer ist ___ als ein See. (groß)",
-         "loesung": [
-          "größer"
-         ]
-        },
-        {
-         "text": "Nach dem Beben sind viele Menschen ___ als vorher. (vorsichtig)",
-         "loesung": [
-          "vorsichtiger"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (29.11.): das Meer, der See. Komparativ: Adjektiv + -er, oft mit Umlaut: stark → stärker, groß → größer. Unregelmäßig: gut → besser, viel → mehr. Danach: als."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "gefallen",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Los Angeles ___ mir sehr.",
-         "optionen": [
-          "gefällt",
-          "gefallen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Strände in Kalifornien ___ den Touristen.",
-         "optionen": [
-          "gefällt",
-          "gefallen"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Hat dir die Reise in die USA ___?",
-         "optionen": [
-          "gefällt",
-          "gefallen"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Erdbeben ___ niemandem.",
-         "optionen": [
-          "gefallen",
-          "gefällt"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "gefallen + Dativ: Die Stadt gefällt mir. Plural: Die Strände gefallen mir. Perfekt: Es hat mir gefallen."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "die Landung",
-         "der Start"
-        ],
-        [
-         "sicher",
-         "gefährlich"
-        ],
-        [
-         "kurz",
-         "lang"
-        ],
-        [
-         "oft",
-         "selten"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Möchtest du einmal nach Kalifornien reisen? Warum (nicht)?",
-      "Hast du schon einmal ein Erdbeben gespürt?"
      ]
     }
    ]
