@@ -4,6 +4,833 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-09",
+   "nachrichten": [
+    {
+     "kategorie": "Deutschland",
+     "titel": "Neue Regeln für die Organspende?",
+     "text": "Heute stimmt der Bundestag in Deutschland über die Organspende ab. Bis jetzt gilt: Man spendet nach dem Tod nur dann Organe, wenn man vorher klar Ja gesagt hat. Zum Beispiel hat man einen Organspendeausweis.\n\nViele Abgeordnete wollen das ändern. Dann ist jeder ein möglicher Spender, wenn er nicht Nein sagt. Die Familie fragt man aber trotzdem. Andere Politiker wollen die alte Regel behalten. Schon 2020 hat der Bundestag eine ähnliche Änderung abgelehnt. Das Ergebnis kommt wahrscheinlich heute Abend.",
+     "vokabeln": [
+      {
+       "de": "die Organspende",
+       "im_text": "Organspende",
+       "erkl": "man gibt nach dem Tod ein Organ (z. B. das Herz) für einen kranken Menschen"
+      },
+      {
+       "de": "spenden",
+       "im_text": "spendet",
+       "erkl": "etwas schenken, damit es anderen hilft"
+      },
+      {
+       "de": "der Organspendeausweis",
+       "im_text": "Organspendeausweis",
+       "erkl": "eine kleine Karte: Darauf steht, ob man Organe spenden möchte"
+      },
+      {
+       "de": "der/die Abgeordnete",
+       "im_text": "Abgeordnete",
+       "erkl": "eine Person, die im Parlament sitzt; das Volk hat sie gewählt"
+      },
+      {
+       "de": "trotzdem",
+       "im_text": "trotzdem",
+       "erkl": "auch wenn es so ist"
+      },
+      {
+       "de": "ablehnen",
+       "im_text": "abgelehnt",
+       "erkl": "Nein zu etwas sagen"
+      },
+      {
+       "de": "das Ergebnis",
+       "im_text": "Ergebnis",
+       "erkl": "das kommt am Ende heraus"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Worüber stimmt der Bundestag heute ab?",
+       "optionen": [
+        "über die Schule",
+        "über die Organspende",
+        "über das Wetter"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Mit der neuen Regel fragt man die Familie nicht mehr.",
+       "richtig": false,
+       "erkl": "Man fragt die Familie trotzdem."
+      },
+      {
+       "typ": "rf",
+       "aussage": "2020 hat der Bundestag eine ähnliche Änderung abgelehnt.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wann kommt das Ergebnis?",
+         "wahrscheinlich heute Abend"
+        ],
+        [
+         "Was hat man zum Beispiel?",
+         "einen Organspendeausweis"
+        ],
+        [
+         "Wer stimmt heute ab?",
+         "der Bundestag"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Verb auf Position 2",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Heute …",
+         "optionen": [
+          "stimmt der Bundestag ab.",
+          "der Bundestag stimmt ab."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Hoffentlich …",
+         "optionen": [
+          "viele Menschen helfen.",
+          "helfen viele Menschen."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Dann …",
+         "optionen": [
+          "ist jeder ein Spender.",
+          "jeder ist ein Spender."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ab sofort …",
+         "optionen": [
+          "ich trage meinen Ausweis immer.",
+          "trage ich meinen Ausweis immer."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Steht eine Zeitangabe oder ein Wort wie heute, dann, jetzt, hoffentlich am Anfang, kommt das Verb auf Position 2 – dann das Subjekt."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "dass-Sätze",
+       "anweisung": "Ergänze das Verb am Ende.",
+       "items": [
+        {
+         "text": "Viele finden: Die Regel ist gut. → Viele finden, dass die Regel gut ___.",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Ich hoffe: Das Ergebnis kommt heute. → Ich hoffe, dass das Ergebnis heute ___.",
+         "loesung": [
+          "kommt"
+         ]
+        },
+        {
+         "text": "Er sagt: Er hat einen Ausweis. → Er sagt, dass er einen Ausweis ___.",
+         "loesung": [
+          "hat"
+         ]
+        }
+       ],
+       "regel": "Im dass-Satz steht das konjugierte Verb am Ende."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Was ist das Gegenteil?",
+       "paare": [
+        [
+         "Ja",
+         "Nein"
+        ],
+        [
+         "alt",
+         "neu"
+        ],
+        [
+         "vorher",
+         "nachher"
+        ],
+        [
+         "ändern",
+         "behalten"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Möchtest du nach dem Tod Organe spenden? Warum (nicht)?",
+      "Gibt es so eine Regel auch in deinem Land?"
+     ]
+    },
+    {
+     "kategorie": "Österreich",
+     "titel": "Österreich: Eine große Einigung",
+     "text": "In Österreich gibt es eine große Einigung. Die Regierung, die Bundesländer und die Gemeinden haben lange verhandelt – rund eineinhalb Jahre. In der Nacht auf Dienstag haben sie sich geeinigt.\n\nWas ist neu? Es soll 75 neue Zentren mit Fachärzten geben. Dafür zahlt der Staat ab 2028 jedes Jahr 50 Millionen Euro. Außerdem sollen Kinder zwei Jahre lang in den Kindergarten gehen müssen, nicht nur ein Jahr. Nicht alle sind zufrieden: Die Opposition kritisiert die Pläne. Jetzt muss man die Gesetze dafür beschließen.",
+     "vokabeln": [
+      {
+       "de": "die Einigung",
+       "im_text": "Einigung",
+       "erkl": "man findet zusammen eine Lösung"
+      },
+      {
+       "de": "verhandeln",
+       "im_text": "verhandelt",
+       "erkl": "lange miteinander sprechen, um eine Lösung zu finden"
+      },
+      {
+       "de": "der Facharzt",
+       "im_text": "Fachärzten",
+       "erkl": "ein Arzt für einen bestimmten Bereich, z. B. für die Augen"
+      },
+      {
+       "de": "zahlen",
+       "im_text": "zahlt",
+       "erkl": "Geld geben"
+      },
+      {
+       "de": "zufrieden",
+       "im_text": "zufrieden",
+       "erkl": "man findet etwas gut und ist glücklich damit"
+      },
+      {
+       "de": "kritisieren",
+       "im_text": "kritisiert",
+       "erkl": "sagen, was schlecht ist"
+      },
+      {
+       "de": "das Gesetz",
+       "im_text": "Gesetze",
+       "erkl": "eine Regel vom Staat"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele neue Zentren soll es geben?",
+       "optionen": [
+        "50",
+        "75",
+        "2028"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Kinder sollen zwei Jahre lang in den Kindergarten gehen müssen.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Alle finden die Pläne gut.",
+       "richtig": false,
+       "erkl": "Die Opposition kritisiert die Pläne."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie viel Geld zahlt der Staat ab 2028 für die Zentren?",
+       "loesung": "50 Millionen Euro pro Jahr."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "um … zu",
+       "anweisung": "Ergänze zu + Verb.",
+       "items": [
+        {
+         "text": "Sie haben lange verhandelt, um eine Lösung ___. (finden)",
+         "loesung": [
+          "zu finden"
+         ]
+        },
+        {
+         "text": "Der Staat zahlt Geld, um neue Zentren ___. (bauen)",
+         "loesung": [
+          "zu bauen"
+         ]
+        },
+        {
+         "text": "Kinder gehen in den Kindergarten, um mit anderen Kindern ___. (spielen)",
+         "loesung": [
+          "zu spielen"
+         ]
+        }
+       ],
+       "regel": "um … zu + Infinitiv am Ende: So sagt man das Ziel (Wozu?)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Verb auf Position 2",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Ab 2028 …",
+         "optionen": [
+          "zahlt der Staat mehr Geld.",
+          "der Staat zahlt mehr Geld."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Jetzt …",
+         "optionen": [
+          "das Parlament muss entscheiden.",
+          "muss das Parlament entscheiden."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Hoffentlich …",
+         "optionen": [
+          "es gibt bald mehr Ärzte.",
+          "gibt es bald mehr Ärzte."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Steht eine Zeitangabe oder ein Wort wie heute, dann, jetzt, hoffentlich am Anfang, kommt das Verb auf Position 2 – dann das Subjekt."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Welcher Arzt?",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Kinderarzt",
+         "Arzt für Kinder"
+        ],
+        [
+         "der Augenarzt",
+         "Arzt für die Augen"
+        ],
+        [
+         "der Zahnarzt",
+         "Arzt für die Zähne"
+        ],
+        [
+         "der Hautarzt",
+         "Arzt für die Haut"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Wie lange warst du im Kindergarten?",
+      "Wie lange musst du auf einen Termin beim Arzt warten?"
+     ]
+    },
+    {
+     "kategorie": "Spiele",
+     "titel": "Neues Update für GTA 6",
+     "text": "Für das Spiel GTA 6 gibt es ein neues Update. Rockstar hat es am Dienstag für die PlayStation 5 und die Xbox Series X|S veröffentlicht. Auf der PS5 ist es nur etwa 600 Megabyte groß.\n\nDas Update repariert vor allem Fehler in drei Missionen der Geschichte. Auch das Handy im Spiel funktioniert jetzt besser, und die Sterne für die Polizeisuche sind wieder richtig. Außerdem hat Rockstar das automatische Speichern verbessert. Manche Fans wünschen sich aber noch mehr: Sie möchten fertige Missionen noch einmal spielen können.",
+     "vokabeln": [
+      {
+       "de": "veröffentlichen",
+       "im_text": "veröffentlicht",
+       "erkl": "für alle öffentlich machen"
+      },
+      {
+       "de": "reparieren",
+       "im_text": "repariert",
+       "erkl": "etwas Kaputtes wieder gut machen"
+      },
+      {
+       "de": "der Fehler",
+       "im_text": "Fehler",
+       "erkl": "etwas ist falsch oder funktioniert nicht"
+      },
+      {
+       "de": "funktionieren",
+       "im_text": "funktioniert",
+       "erkl": "gut laufen, richtig arbeiten"
+      },
+      {
+       "de": "speichern",
+       "im_text": "Speichern",
+       "erkl": "Daten sichern, damit sie nicht verloren gehen"
+      },
+      {
+       "de": "verbessern",
+       "im_text": "verbessert",
+       "erkl": "besser machen"
+      },
+      {
+       "de": "sich wünschen",
+       "im_text": "wünschen",
+       "erkl": "etwas gern haben wollen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Für welche Konsolen ist das Update?",
+       "optionen": [
+        "nur für den PC",
+        "für die PS5 und die Xbox Series X|S",
+        "für die Nintendo Switch"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Update repariert Fehler in drei Missionen.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Update ist auf der PS5 sehr groß, über 50 Gigabyte.",
+       "richtig": false,
+       "erkl": "Es ist nur etwa 600 Megabyte groß."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was wünschen sich manche Fans?",
+       "loesung": "Sie möchten fertige Missionen noch einmal spielen können."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "dass-Sätze",
+       "anweisung": "Wähle die richtige Wortstellung.",
+       "items": [
+        {
+         "text": "Rockstar sagt, dass …",
+         "optionen": [
+          "das Update Fehler repariert.",
+          "das Update repariert Fehler."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich hoffe, dass …",
+         "optionen": [
+          "ich kann die Mission noch einmal spielen.",
+          "ich die Mission noch einmal spielen kann."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Es ist gut, dass …",
+         "optionen": [
+          "speichert das Spiel automatisch.",
+          "das Spiel automatisch speichert."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Im dass-Satz steht das konjugierte Verb am Ende."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "um … zu",
+       "anweisung": "Ergänze zu + Verb.",
+       "items": [
+        {
+         "text": "Ich spiele am Abend, um mich ___. (entspannen)",
+         "loesung": [
+          "zu entspannen"
+         ]
+        },
+        {
+         "text": "Rockstar macht ein Update, um Fehler ___. (reparieren)",
+         "loesung": [
+          "zu reparieren"
+         ]
+        },
+        {
+         "text": "Ich speichere oft, um nichts ___. (verlieren)",
+         "loesung": [
+          "zu verlieren"
+         ]
+        }
+       ],
+       "regel": "um … zu + Infinitiv am Ende: So sagt man das Ziel (Wozu?)."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Verb und Nomen",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "speichern",
+         "das Speichern"
+        ],
+        [
+         "verbessern",
+         "die Verbesserung"
+        ],
+        [
+         "reparieren",
+         "die Reparatur"
+        ],
+        [
+         "veröffentlichen",
+         "die Veröffentlichung"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welche Mission in einem Spiel hat dir am besten gefallen?",
+      "Was ist wichtiger in einem Spiel: die Geschichte oder die Grafik?"
+     ]
+    },
+    {
+     "kategorie": "Sport",
+     "titel": "Große Überraschung: Bayern verliert gegen Prag",
+     "text": "In der Champions League gibt es eine große Überraschung: Der FC Bayern München hat am Dienstag zu Hause gegen Slavia Prag mit 3:5 verloren. Dabei hat das Spiel gut begonnen. Schon in der fünften Minute hat Bayern das erste Tor geschossen.\n\nDann hat aber vor allem Prag gespielt. Zwei Spieler aus Prag haben je zwei Tore geschossen. Vorher hat Bayern in dieser Phase 40 Heimspiele lang nicht verloren. Trainer Vincent Kompany war sehr unzufrieden. Jetzt muss Bayern um einen direkten Platz im Achtelfinale kämpfen.",
+     "vokabeln": [
+      {
+       "de": "die Überraschung",
+       "im_text": "Überraschung",
+       "erkl": "etwas, das man nicht erwartet"
+      },
+      {
+       "de": "verlieren",
+       "im_text": "verloren",
+       "erkl": "nicht gewinnen"
+      },
+      {
+       "de": "beginnen",
+       "im_text": "begonnen",
+       "erkl": "anfangen"
+      },
+      {
+       "de": "das Heimspiel",
+       "im_text": "Heimspiele",
+       "erkl": "ein Spiel im eigenen Stadion"
+      },
+      {
+       "de": "unzufrieden",
+       "im_text": "unzufrieden",
+       "erkl": "nicht zufrieden, nicht glücklich mit etwas"
+      },
+      {
+       "de": "kämpfen",
+       "im_text": "kämpfen",
+       "erkl": "sich sehr anstrengen, um etwas zu bekommen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie ist das Spiel ausgegangen?",
+       "optionen": [
+        "5:3 für Bayern",
+        "3:5 – Prag hat gewonnen",
+        "1:1"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Spiel war in Prag.",
+       "richtig": false,
+       "erkl": "Es war in München, zu Hause bei Bayern."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Bayern hat das erste Tor geschossen.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wann war das erste Tor?",
+         "in der fünften Minute"
+        ],
+        [
+         "Wer ist der Trainer von Bayern?",
+         "Vincent Kompany"
+        ],
+        [
+         "Wie viele Tore hat Prag geschossen?",
+         "fünf"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Verb auf Position 2",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Schon in der fünften Minute …",
+         "optionen": [
+          "hat Bayern ein Tor geschossen.",
+          "Bayern hat ein Tor geschossen."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Dann …",
+         "optionen": [
+          "Prag hat besser gespielt.",
+          "hat Prag besser gespielt."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Jetzt …",
+         "optionen": [
+          "Bayern muss kämpfen.",
+          "muss Bayern kämpfen."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Hoffentlich …",
+         "optionen": [
+          "gewinnt mein Team am Samstag.",
+          "mein Team gewinnt am Samstag."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Steht eine Zeitangabe oder ein Wort wie heute, dann, jetzt, hoffentlich am Anfang, kommt das Verb auf Position 2 – dann das Subjekt."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "dass-Sätze",
+       "anweisung": "Ergänze das Verb am Ende.",
+       "items": [
+        {
+         "text": "Kompany sagt: Die Mannschaft war nicht gut. → Kompany sagt, dass die Mannschaft nicht gut ___.",
+         "loesung": [
+          "war"
+         ]
+        },
+        {
+         "text": "Die Fans glauben: Bayern schafft das noch. → Die Fans glauben, dass Bayern das noch ___.",
+         "loesung": [
+          "schafft"
+         ]
+        },
+        {
+         "text": "Ich finde: Fußball ist spannend. → Ich finde, dass Fußball spannend ___.",
+         "loesung": [
+          "ist"
+         ]
+        }
+       ],
+       "regel": "Im dass-Satz steht das konjugierte Verb am Ende."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Was ist das Gegenteil?",
+       "paare": [
+        [
+         "gewinnen",
+         "verlieren"
+        ],
+        [
+         "zufrieden",
+         "unzufrieden"
+        ],
+        [
+         "beginnen",
+         "enden"
+        ],
+        [
+         "vorne",
+         "hinten"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Für welche Mannschaft bist du?",
+      "Hast du schon einmal ein Fußballspiel im Stadion gesehen?"
+     ]
+    },
+    {
+     "kategorie": "USA",
+     "titel": "USA: Steigen heute die Zinsen?",
+     "text": "Heute ist ein wichtiger Tag für die Wirtschaft in den USA. Die US-Notenbank, die Federal Reserve, entscheidet über den Leitzins. Der Leitzins ist wichtig: Er bestimmt, wie teuer Kredite für Banken sind – und damit auch für Firmen und Kunden.\n\nIm Moment liegt der Zins bei 3,75 bis 4 Prozent. Die Preise in den USA steigen aber immer noch stark. Darum erwarten viele Experten, dass die Fed den Zins heute erhöht. In Europa erfährt man das Ergebnis erst am Abend, um 20 Uhr.",
+     "vokabeln": [
+      {
+       "de": "die Notenbank",
+       "im_text": "Notenbank",
+       "erkl": "die Bank des Staates; sie kümmert sich um das Geld eines Landes"
+      },
+      {
+       "de": "der Zins",
+       "im_text": "Zins",
+       "erkl": "das Geld, das man extra zahlt, wenn man Geld leiht"
+      },
+      {
+       "de": "der Kredit",
+       "im_text": "Kredite",
+       "erkl": "Geld, das man von einer Bank leiht"
+      },
+      {
+       "de": "steigen",
+       "im_text": "steigen",
+       "erkl": "nach oben gehen, mehr werden"
+      },
+      {
+       "de": "erwarten",
+       "im_text": "erwarten",
+       "erkl": "glauben, dass etwas passiert"
+      },
+      {
+       "de": "erhöhen",
+       "im_text": "erhöht",
+       "erkl": "höher machen"
+      },
+      {
+       "de": "erfahren",
+       "im_text": "erfährt",
+       "erkl": "eine Information bekommen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo liegt der Zins im Moment?",
+       "optionen": [
+        "bei 10 Prozent",
+        "bei 0 Prozent",
+        "bei 3,75 bis 4 Prozent"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Preise in den USA sinken stark.",
+       "richtig": false,
+       "erkl": "Sie steigen immer noch stark."
+      },
+      {
+       "typ": "rf",
+       "aussage": "In Europa erfährt man das Ergebnis erst am Abend.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was erwarten viele Experten?",
+       "loesung": "Dass die Fed den Zins heute erhöht."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Verb auf Position 2",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Heute …",
+         "optionen": [
+          "entscheidet die Fed über den Zins.",
+          "die Fed entscheidet über den Zins."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Darum …",
+         "optionen": [
+          "viele Experten erwarten eine Erhöhung.",
+          "erwarten viele Experten eine Erhöhung."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Am Abend …",
+         "optionen": [
+          "erfahren wir das Ergebnis.",
+          "wir erfahren das Ergebnis."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Steht eine Zeitangabe oder ein Wort wie heute, dann, jetzt, hoffentlich am Anfang, kommt das Verb auf Position 2 – dann das Subjekt."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "dass-Sätze",
+       "anweisung": "Ergänze das Verb im Präsens.",
+       "items": [
+        {
+         "text": "Viele erwarten, dass die Fed den Zins ___. (erhöhen)",
+         "loesung": [
+          "erhöht"
+         ]
+        },
+        {
+         "text": "Ich glaube, dass Kredite teurer ___. (werden)",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "Es ist klar, dass die Preise ___. (steigen)",
+         "loesung": [
+          "steigen"
+         ]
+        }
+       ],
+       "regel": "Im dass-Satz steht das konjugierte Verb am Ende."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Einkaufen und Geld",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "teuer",
+         "kostet viel"
+        ],
+        [
+         "billig",
+         "kostet wenig"
+        ],
+        [
+         "der Kunde",
+         "kauft etwas"
+        ],
+        [
+         "der Preis",
+         "so viel kostet etwas"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was ist in den letzten Monaten für dich teurer geworden?",
+      "Würdest du einen Kredit für ein Auto nehmen? Warum (nicht)?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-08",
    "nachrichten": [
     {

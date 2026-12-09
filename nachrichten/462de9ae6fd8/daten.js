@@ -4,6 +4,874 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-09",
+   "nachrichten": [
+    {
+     "kategorie": "Deutschland",
+     "titel": "Neue Regeln für die Organspende?",
+     "text": "Heute stimmt der Bundestag in Deutschland über die Organspende ab. Bis jetzt gilt: Man spendet nach dem Tod nur dann Organe, wenn man vorher klar Ja gesagt hat. Zum Beispiel hat man einen Organspendeausweis.\n\nViele Abgeordnete wollen das ändern. Dann ist jeder ein möglicher Spender, wenn er nicht Nein sagt. Die Familie fragt man aber trotzdem. Andere Politiker wollen die alte Regel behalten. Schon 2020 hat der Bundestag eine ähnliche Änderung abgelehnt. Das Ergebnis kommt wahrscheinlich heute Abend.",
+     "vokabeln": [
+      {
+       "de": "die Organspende",
+       "im_text": "Organspende",
+       "erkl": "man gibt nach dem Tod ein Organ (z. B. das Herz) für einen kranken Menschen"
+      },
+      {
+       "de": "spenden",
+       "im_text": "spendet",
+       "erkl": "etwas schenken, damit es anderen hilft"
+      },
+      {
+       "de": "der Organspendeausweis",
+       "im_text": "Organspendeausweis",
+       "erkl": "eine kleine Karte: Darauf steht, ob man Organe spenden möchte"
+      },
+      {
+       "de": "der/die Abgeordnete",
+       "im_text": "Abgeordnete",
+       "erkl": "eine Person, die im Parlament sitzt; das Volk hat sie gewählt"
+      },
+      {
+       "de": "trotzdem",
+       "im_text": "trotzdem",
+       "erkl": "auch wenn es so ist"
+      },
+      {
+       "de": "ablehnen",
+       "im_text": "abgelehnt",
+       "erkl": "Nein zu etwas sagen"
+      },
+      {
+       "de": "das Ergebnis",
+       "im_text": "Ergebnis",
+       "erkl": "das kommt am Ende heraus"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Worüber stimmt der Bundestag heute ab?",
+       "optionen": [
+        "über die Schule",
+        "über die Organspende",
+        "über das Wetter"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Mit der neuen Regel fragt man die Familie nicht mehr.",
+       "richtig": false,
+       "erkl": "Man fragt die Familie trotzdem."
+      },
+      {
+       "typ": "rf",
+       "aussage": "2020 hat der Bundestag eine ähnliche Änderung abgelehnt.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wann kommt das Ergebnis?",
+         "wahrscheinlich heute Abend"
+        ],
+        [
+         "Was hat man zum Beispiel?",
+         "einen Organspendeausweis"
+        ],
+        [
+         "Wer stimmt heute ab?",
+         "der Bundestag"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "mit + Dativ",
+       "anweisung": "Ergänze den Artikel.",
+       "items": [
+        {
+         "text": "Die Ärzte sprechen mit ___ Familie. (die)",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "Ich spreche mit ___ Arzt über die Organspende. (der)",
+         "loesung": [
+          "dem"
+         ]
+        },
+        {
+         "text": "Viele Kranke leben jetzt mit ___ neuen Herz. (ein)",
+         "loesung": [
+          "einem"
+         ]
+        },
+        {
+         "text": "Die Politiker diskutieren mit ___ Bürgern. (die, Plural)",
+         "loesung": [
+          "den"
+         ]
+        }
+       ],
+       "regel": "mit + Dativ: der → dem, das → dem, die → der, Plural die → den (+ -n am Nomen)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Genitiv",
+       "anweisung": "Wähle den richtigen Artikel.",
+       "items": [
+        {
+         "text": "das Ergebnis … Abstimmung",
+         "optionen": [
+          "die",
+          "der"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "die Meinung … Familie",
+         "optionen": [
+          "der",
+          "die"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "die Regeln … Landes",
+         "optionen": [
+          "dem",
+          "des"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Genitiv: der/das → des (+ -s/-es am Nomen), die und Plural → der. Beispiel: das Eis des Südpols, die Kritik der Opposition."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Wiederholung (06.12.): Wortstellung",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Ich",
+          "gehe",
+          "zum",
+          "Arzt",
+          "morgen."
+         ],
+         "fehler": 4,
+         "korrektur": "Ich gehe morgen zum Arzt.",
+         "erkl": "temporal vor lokal: erst wann (morgen), dann wohin (zum Arzt)."
+        },
+        {
+         "woerter": [
+          "Der",
+          "Bundestag",
+          "stimmt",
+          "in",
+          "Berlin",
+          "heute",
+          "ab."
+         ],
+         "fehler": 5,
+         "korrektur": "Der Bundestag stimmt heute in Berlin ab.",
+         "erkl": "temporal vor lokal: erst heute, dann in Berlin."
+        },
+        {
+         "woerter": [
+          "Ich",
+          "bereue",
+          "nicht,",
+          "dass",
+          "ich",
+          "habe",
+          "einen",
+          "Ausweis."
+         ],
+         "fehler": 5,
+         "korrektur": "Ich bereue nicht, dass ich einen Ausweis habe.",
+         "erkl": "dass-Satz: Verb am Ende (wie am 06.12.: Ich bereue nicht, dass …)."
+        }
+       ]
+      }
+     ],
+     "diskussion": [
+      "Möchtest du nach dem Tod Organe spenden? Warum (nicht)?",
+      "Weißt du, welche Regel in Belgien gilt?"
+     ]
+    },
+    {
+     "kategorie": "Österreich",
+     "titel": "Österreich: Eine große Einigung",
+     "text": "In Österreich gibt es eine große Einigung. Die Regierung, die Bundesländer und die Gemeinden haben lange verhandelt – rund eineinhalb Jahre. In der Nacht auf Dienstag haben sie sich geeinigt.\n\nWas ist neu? Es soll 75 neue Zentren mit Fachärzten geben. Dafür zahlt der Staat ab 2028 jedes Jahr 50 Millionen Euro. Außerdem sollen Kinder zwei Jahre lang in den Kindergarten gehen müssen, nicht nur ein Jahr. Nicht alle sind zufrieden: Die Opposition kritisiert die Pläne. Jetzt muss man die Gesetze dafür beschließen.",
+     "vokabeln": [
+      {
+       "de": "die Einigung",
+       "im_text": "Einigung",
+       "erkl": "man findet zusammen eine Lösung"
+      },
+      {
+       "de": "verhandeln",
+       "im_text": "verhandelt",
+       "erkl": "lange miteinander sprechen, um eine Lösung zu finden"
+      },
+      {
+       "de": "der Facharzt",
+       "im_text": "Fachärzten",
+       "erkl": "ein Arzt für einen bestimmten Bereich, z. B. für die Augen"
+      },
+      {
+       "de": "zahlen",
+       "im_text": "zahlt",
+       "erkl": "Geld geben"
+      },
+      {
+       "de": "zufrieden",
+       "im_text": "zufrieden",
+       "erkl": "man findet etwas gut und ist glücklich damit"
+      },
+      {
+       "de": "kritisieren",
+       "im_text": "kritisiert",
+       "erkl": "sagen, was schlecht ist"
+      },
+      {
+       "de": "das Gesetz",
+       "im_text": "Gesetze",
+       "erkl": "eine Regel vom Staat"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele neue Zentren soll es geben?",
+       "optionen": [
+        "50",
+        "75",
+        "2028"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Kinder sollen zwei Jahre lang in den Kindergarten gehen müssen.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Alle finden die Pläne gut.",
+       "richtig": false,
+       "erkl": "Die Opposition kritisiert die Pläne."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie viel Geld zahlt der Staat ab 2028 für die Zentren?",
+       "loesung": "50 Millionen Euro pro Jahr."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Komparativ",
+       "anweisung": "Ergänze den Komparativ.",
+       "items": [
+        {
+         "text": "75 Zentren sind ___ als 50. (viel)",
+         "loesung": [
+          "mehr"
+         ]
+        },
+        {
+         "text": "Zwei Jahre Kindergarten sind ___ als ein Jahr. (lang)",
+         "loesung": [
+          "länger"
+         ]
+        },
+        {
+         "text": "Mit den Zentren geht es hoffentlich ___. (schnell)",
+         "loesung": [
+          "schneller"
+         ]
+        },
+        {
+         "text": "Ist die neue Regel ___ als die alte? (gut)",
+         "loesung": [
+          "besser"
+         ]
+        }
+       ],
+       "regel": "Komparativ: Adjektiv + -er (klein → kleiner), oft mit Umlaut (lang → länger, kalt → kälter). Unregelmäßig: gut → besser, viel → mehr."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "gefallen",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Die Pläne … der Opposition nicht.",
+         "optionen": [
+          "gefällt",
+          "gefallen"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Der Kindergarten … meinem Sohn sehr.",
+         "optionen": [
+          "gefällt",
+          "gefallen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "… dir die Idee?",
+         "optionen": [
+          "Gefallen",
+          "Gefällt"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "gefallen: Die Sache ist das Subjekt, die Person steht im Dativ. Die Idee gefällt mir. Die Pläne gefallen ihm."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Genitiv",
+       "anweisung": "Ergänze den Artikel im Genitiv.",
+       "items": [
+        {
+         "text": "die Regierung ___ Landes (das)",
+         "loesung": [
+          "des"
+         ]
+        },
+        {
+         "text": "die Kritik ___ Opposition (die)",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "die Arbeit ___ Fachärzte (die, Plural)",
+         "loesung": [
+          "der"
+         ]
+        }
+       ],
+       "regel": "Genitiv: der/das → des (+ -s/-es am Nomen), die und Plural → der. Beispiel: das Eis des Südpols, die Kritik der Opposition."
+      }
+     ],
+     "diskussion": [
+      "Wie lange warst du im Kindergarten?",
+      "Wie lange muss man in Belgien auf einen Termin beim Facharzt warten?"
+     ]
+    },
+    {
+     "kategorie": "Reisen",
+     "titel": "Nachtzug Brüssel–Mailand: Neue Strecke",
+     "text": "Mit dem Nachtzug von Brüssel nach Mailand: Das geht seit September dreimal pro Woche. Der Zug von European Sleeper fährt bis jetzt über Verviers, Aachen und Köln.\n\nMit dem neuen Fahrplan Mitte Dezember ändert sich die Strecke. Der Zug hält dann nicht mehr in Verviers und Aachen. Stattdessen hält er in Antwerpen und in den Niederlanden, in Breda und Eindhoven. Für Reisende aus Ostbelgien ist das schade: Für sie ist der Weg zum Nachtzug jetzt länger.",
+     "vokabeln": [
+      {
+       "de": "der Nachtzug",
+       "im_text": "Nachtzug",
+       "erkl": "ein Zug, der in der Nacht fährt; man kann darin schlafen"
+      },
+      {
+       "de": "der Fahrplan",
+       "im_text": "Fahrplan",
+       "erkl": "eine Liste: Wann fährt welcher Zug?"
+      },
+      {
+       "de": "die Strecke",
+       "im_text": "Strecke",
+       "erkl": "der Weg von einem Ort zum anderen"
+      },
+      {
+       "de": "halten",
+       "im_text": "hält",
+       "erkl": "stehen bleiben"
+      },
+      {
+       "de": "stattdessen",
+       "im_text": "Stattdessen",
+       "erkl": "an Stelle von etwas anderem"
+      },
+      {
+       "de": "der/die Reisende",
+       "im_text": "Reisende",
+       "erkl": "eine Person, die eine Reise macht"
+      },
+      {
+       "de": "schade",
+       "im_text": "schade",
+       "erkl": "nicht schön, ein bisschen traurig"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie oft fährt der Nachtzug?",
+       "optionen": [
+        "jeden Tag",
+        "dreimal pro Woche",
+        "einmal im Monat"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Ab Mitte Dezember hält der Zug in Aachen.",
+       "richtig": false,
+       "erkl": "Er hält nicht mehr in Verviers und Aachen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Zug hält dann in Breda und Eindhoven.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Von wo fährt der Zug?",
+         "von Brüssel"
+        ],
+        [
+         "Wohin fährt der Zug?",
+         "nach Mailand"
+        ],
+        [
+         "Wann ändert sich die Strecke?",
+         "Mitte Dezember"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "mit + Dativ",
+       "anweisung": "Ergänze den Artikel.",
+       "items": [
+        {
+         "text": "Ich fahre mit ___ Nachtzug nach Mailand. (der)",
+         "loesung": [
+          "dem"
+         ]
+        },
+        {
+         "text": "Ich reise mit ___ Freundin. (meine)",
+         "loesung": [
+          "meiner"
+         ]
+        },
+        {
+         "text": "Wir fahren mit ___ Kindern ans Meer. (die, Plural)",
+         "loesung": [
+          "den"
+         ]
+        }
+       ],
+       "regel": "mit + Dativ: der → dem, das → dem, die → der, Plural die → den (+ -n am Nomen)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Komparativ",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Der Weg ist jetzt …",
+         "optionen": [
+          "langer.",
+          "länger."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Der Nachtzug ist … als das Flugzeug.",
+         "optionen": [
+          "langsamer",
+          "mehr langsam"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich finde den Zug … als das Auto.",
+         "optionen": [
+          "bequemer",
+          "mehr bequem"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Komparativ: Adjektiv + -er (klein → kleiner), oft mit Umlaut (lang → länger, kalt → kälter). Unregelmäßig: gut → besser, viel → mehr."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wiederholung (06.12.): temporal vor lokal",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Ich fahre …",
+         "optionen": [
+          "nach Mailand nächste Woche.",
+          "nächste Woche nach Mailand."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Der Zug hält …",
+         "optionen": [
+          "ab Mitte Dezember in Breda.",
+          "in Breda ab Mitte Dezember."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Wir schlafen …",
+         "optionen": [
+          "im Zug in der Nacht.",
+          "in der Nacht im Zug."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Wiederholung (06.12.): temporal vor lokal – zuerst wann, dann wo oder wohin."
+      }
+     ],
+     "diskussion": [
+      "Bist du schon einmal mit dem Nachtzug gefahren?",
+      "Wohin möchtest du gern mit dem Zug reisen?"
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Ein Nobelpreis für einen Belgier",
+     "text": "Morgen, am 10. Dezember, bekommen die Nobelpreisträger in Stockholm ihre Preise. Den Preis für Physik bekommt in diesem Jahr Francis Halzen. Er ist in Belgien geboren und arbeitet an einer Universität in den USA.\n\nHalzen erforscht Neutrinos. Das sind winzige Teilchen aus dem Weltall. Man kann sie nur sehr schwer messen. Darum hat Halzen an einem besonderen Teleskop gearbeitet: IceCube. Es ist nicht im Himmel, sondern im Eis am Südpol – ein ganzer Kubikkilometer Eis! Damit hat man Neutrinos von weit her gefunden.",
+     "vokabeln": [
+      {
+       "de": "der Preisträger",
+       "im_text": "Nobelpreisträger",
+       "erkl": "eine Person, die einen Preis bekommt"
+      },
+      {
+       "de": "geboren",
+       "im_text": "geboren",
+       "erkl": "auf die Welt gekommen"
+      },
+      {
+       "de": "erforschen",
+       "im_text": "erforscht",
+       "erkl": "genau untersuchen, um Neues zu lernen"
+      },
+      {
+       "de": "winzig",
+       "im_text": "winzige",
+       "erkl": "sehr, sehr klein"
+      },
+      {
+       "de": "das Teilchen",
+       "im_text": "Teilchen",
+       "erkl": "ein sehr kleines Stück"
+      },
+      {
+       "de": "messen",
+       "im_text": "messen",
+       "erkl": "mit einem Gerät feststellen, wie groß oder schwer etwas ist"
+      },
+      {
+       "de": "das Weltall",
+       "im_text": "Weltall",
+       "erkl": "der Raum mit allen Sternen und Planeten"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo ist Francis Halzen geboren?",
+       "optionen": [
+        "in den USA",
+        "in Belgien",
+        "in Schweden"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Teleskop IceCube ist im Eis am Südpol.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Neutrinos kann man sehr leicht messen.",
+       "richtig": false,
+       "erkl": "Man kann sie nur sehr schwer messen."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wann und wo bekommen die Preisträger ihre Preise?",
+       "loesung": "Am 10. Dezember in Stockholm."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Genitiv",
+       "anweisung": "Ergänze den Artikel im Genitiv.",
+       "items": [
+        {
+         "text": "die Verleihung ___ Nobelpreise (die, Plural)",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "das Eis ___ Südpols (der)",
+         "loesung": [
+          "des"
+         ]
+        },
+        {
+         "text": "ein Forscher ___ Universität (die)",
+         "loesung": [
+          "der"
+         ]
+        }
+       ],
+       "regel": "Genitiv: der/das → des (+ -s/-es am Nomen), die und Plural → der. Beispiel: das Eis des Südpols, die Kritik der Opposition."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Komparativ",
+       "anweisung": "Ergänze den Komparativ.",
+       "items": [
+        {
+         "text": "Ein Neutrino ist viel ___ als ein Sandkorn. (klein)",
+         "loesung": [
+          "kleiner"
+         ]
+        },
+        {
+         "text": "Am Südpol ist es ___ als in Lüttich. (kalt)",
+         "loesung": [
+          "kälter"
+         ]
+        },
+        {
+         "text": "IceCube ist ___ als ein normales Teleskop. (groß)",
+         "loesung": [
+          "größer"
+         ]
+        }
+       ],
+       "regel": "Komparativ: Adjektiv + -er (klein → kleiner), oft mit Umlaut (lang → länger, kalt → kälter). Unregelmäßig: gut → besser, viel → mehr."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "gefallen und mit + Dativ",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Mir … die Idee mit dem Eis.",
+         "optionen": [
+          "gefällt",
+          "gefallen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Den Forschern … ihre Arbeit.",
+         "optionen": [
+          "gefallen",
+          "gefällt"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Forscher arbeiten mit … Teleskop.",
+         "optionen": [
+          "das",
+          "dem"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "gefallen: Die Sache ist das Subjekt, die Person steht im Dativ. Die Idee gefällt mir. Die Pläne gefallen ihm. mit + Dativ: der → dem, das → dem, die → der, Plural die → den (+ -n am Nomen)."
+      }
+     ],
+     "diskussion": [
+      "Kennst du noch andere berühmte Menschen aus Belgien?",
+      "Würdest du gern einmal am Südpol arbeiten? Warum (nicht)?"
+     ]
+    },
+    {
+     "kategorie": "Meer",
+     "titel": "Kleine Lebewesen im Meer machen Zucker",
+     "text": "Im Meer leben winzige Lebewesen, die ein Gas „essen“. Forscher aus Bremen haben Proben vom Meeresboden vor der Küste von Oregon in den USA untersucht. Dort kommt das Gas Methan aus dem Boden. Methan ist schlecht für das Klima.\n\nDie Mikroben bauen das Methan ab. Dabei machen sie Zucker – sogar ziemlich viel. Den Zucker brauchen sie vielleicht als Reserve, wenn weniger Methan da ist. So sind die Mikroben ein natürlicher Filter: Dank ihnen kommt weniger Methan aus dem Meer in die Luft.",
+     "vokabeln": [
+      {
+       "de": "das Lebewesen",
+       "im_text": "Lebewesen",
+       "erkl": "alles, was lebt: Menschen, Tiere, Pflanzen …"
+      },
+      {
+       "de": "die Probe",
+       "im_text": "Proben",
+       "erkl": "ein kleines Stück, das man genau untersucht"
+      },
+      {
+       "de": "der Meeresboden",
+       "im_text": "Meeresboden",
+       "erkl": "der Grund ganz unten im Meer"
+      },
+      {
+       "de": "die Küste",
+       "im_text": "Küste",
+       "erkl": "dort, wo das Land das Meer trifft"
+      },
+      {
+       "de": "die Reserve",
+       "im_text": "Reserve",
+       "erkl": "etwas, das man für später aufhebt"
+      },
+      {
+       "de": "natürlich",
+       "im_text": "natürlicher",
+       "erkl": "von der Natur gemacht, nicht vom Menschen"
+      },
+      {
+       "de": "der Filter",
+       "im_text": "Filter",
+       "erkl": "hält etwas zurück, zum Beispiel Schmutz"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Woher kommen die Forscher?",
+       "optionen": [
+        "aus Oregon",
+        "aus Bremen",
+        "aus Lüttich"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Methan ist gut für das Klima.",
+       "richtig": false,
+       "erkl": "Methan ist schlecht für das Klima."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Mikroben machen aus Methan Zucker.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wofür brauchen die Mikroben den Zucker vielleicht?",
+       "loesung": "Als Reserve, wenn weniger Methan da ist."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Komparativ",
+       "anweisung": "Ergänze den Komparativ.",
+       "items": [
+        {
+         "text": "Die Mikroben sind ___ als ein Sandkorn. (klein)",
+         "loesung": [
+          "kleiner"
+         ]
+        },
+        {
+         "text": "Unten im Meer ist es ___ als oben. (dunkel)",
+         "loesung": [
+          "dunkler"
+         ]
+        },
+        {
+         "text": "Das Meer ist dort ___ als ein Schwimmbad. (tief)",
+         "loesung": [
+          "tiefer"
+         ]
+        }
+       ],
+       "regel": "Komparativ: Adjektiv + -er (klein → kleiner), oft mit Umlaut (lang → länger, kalt → kälter). Unregelmäßig: gut → besser, viel → mehr. Bei -el fällt das e weg: dunkel → dunkler."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Genitiv",
+       "anweisung": "Wähle den richtigen Artikel.",
+       "items": [
+        {
+         "text": "der Boden … Meeres",
+         "optionen": [
+          "dem",
+          "des"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "die Küste … USA",
+         "optionen": [
+          "der",
+          "die"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "die Proben … Forscher",
+         "optionen": [
+          "den",
+          "der"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Genitiv: der/das → des (+ -s/-es am Nomen), die und Plural → der. Beispiel: das Eis des Südpols, die Kritik der Opposition."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter zum Tauchen",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "tauchen",
+         "unter Wasser schwimmen"
+        ],
+        [
+         "die Tiefe",
+         "wie weit es nach unten geht"
+        ],
+        [
+         "die Küste",
+         "Land am Meer"
+        ],
+        [
+         "der Meeresboden",
+         "ganz unten im Meer"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Wie tief bist du schon einmal getaucht?",
+      "Was hast du beim Tauchen schon Spannendes gesehen?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-08",
    "nachrichten": [
     {
@@ -5354,1003 +6222,6 @@ window.NACHRICHTEN = {
       "Welcher Film hat dir zuletzt gut gefallen?",
       "Gehst du lieber ins Kino oder schaust du Filme zu Hause?",
       "Sind alte Filme wie „Der Pate“ besser als neue Filme? Warum (nicht)?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-01",
-   "nachrichten": [
-    {
-     "kategorie": "Politik",
-     "titel": "Kim Jong-un besucht China",
-     "text": "Der nordkoreanische Machthaber Kim Jong-un ist am Dienstag in Peking angekommen. Er ist mit einem Sonderzug aus Nordkorea gefahren. Es ist schon sein siebter Besuch in China, aber zum ersten Mal ist es ein offizieller Staatsbesuch.\n\nChinas Präsident Xi Jinping empfängt Kim mit einer großen Zeremonie. Danach wollen die beiden Politiker miteinander sprechen, und am Abend gibt es ein Festessen. Xi hat Nordkorea schon im Juni besucht. Experten glauben, dass es bei den Gesprächen auch um die USA und um Wirtschaft geht.",
-     "vokabeln": [
-      {
-       "de": "der Machthaber",
-       "im_text": "Machthaber",
-       "erkl": "eine Person, die in einem Land die ganze Macht hat"
-      },
-      {
-       "de": "der Sonderzug",
-       "im_text": "Sonderzug",
-       "erkl": "ein Zug nur für eine wichtige Person oder eine Gruppe"
-      },
-      {
-       "de": "der Staatsbesuch",
-       "im_text": "Staatsbesuch",
-       "erkl": "ein offizieller Besuch von einem Präsidenten oder Regierungschef in einem anderen Land"
-      },
-      {
-       "de": "empfangen",
-       "im_text": "empfängt",
-       "erkl": "einen Gast begrüßen, wenn er ankommt"
-      },
-      {
-       "de": "die Zeremonie",
-       "im_text": "Zeremonie",
-       "erkl": "ein feierlicher, offizieller Moment mit festen Regeln"
-      },
-      {
-       "de": "das Festessen",
-       "im_text": "Festessen",
-       "erkl": "ein großes, feines Essen zu einem besonderen Anlass"
-      },
-      {
-       "de": "die Wirtschaft",
-       "im_text": "Wirtschaft",
-       "erkl": "alles, was mit Geld, Arbeit und Handel zu tun hat"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie ist Kim nach Peking gekommen?",
-       "optionen": [
-        "mit dem Flugzeug",
-        "mit einem Sonderzug",
-        "mit dem Auto"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Kim ist zum ersten Mal in China.",
-       "richtig": false,
-       "erkl": "Es ist schon sein siebter Besuch, aber sein erster Staatsbesuch."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Xi Jinping war im Juni in Nordkorea.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann ist Kim in Peking angekommen?",
-         "am Dienstag"
-        ],
-        [
-         "Was gibt es am Abend?",
-         "ein Festessen"
-        ],
-        [
-         "Worum geht es vielleicht bei den Gesprächen?",
-         "um die USA und um Wirtschaft"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Warum fahren manche Politiker lieber mit dem Zug als mit dem Flugzeug?",
-      "Welches Land möchtest du gern einmal besuchen? Warum?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Genitiv",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Kim ist der Machthaber ___ Landes.",
-         "optionen": [
-          "das",
-          "des",
-          "dem"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Xi ist der Präsident ___ Volksrepublik China.",
-         "optionen": [
-          "der",
-          "die",
-          "des"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Das ist der erste Staatsbesuch ___ Machthabers in China.",
-         "optionen": [
-          "der",
-          "dem",
-          "des"
-         ],
-         "richtig": 2
-        },
-        {
-         "text": "Die Zeremonie ist am Anfang ___ Besuchs.",
-         "optionen": [
-          "des",
-          "der",
-          "den"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Genitiv: der/das → des (+ -s / -es), die → der, Plural → der."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "mit + Dativ",
-       "anweisung": "Setze den richtigen Artikel ein.",
-       "items": [
-        {
-         "text": "Kim fährt mit ___ Zug. (der Zug)",
-         "loesung": [
-          "dem"
-         ]
-        },
-        {
-         "text": "Er reist mit ___ Außenministerin. (die Außenministerin)",
-         "loesung": [
-          "der"
-         ]
-        },
-        {
-         "text": "Xi spricht mit ___ Gast aus Nordkorea. (der Gast)",
-         "loesung": [
-          "dem"
-         ]
-        },
-        {
-         "text": "Die Politiker essen mit ___ Gästen. (die Gäste)",
-         "loesung": [
-          "den"
-         ]
-        }
-       ],
-       "regel": "mit + Dativ: dem (der/das), der (die), den + -n (Plural)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Komparativ",
-       "anweisung": "Setze das Adjektiv im Komparativ ein.",
-       "items": [
-        {
-         "text": "Ein Zug ist ___ als ein Flugzeug. (langsam)",
-         "loesung": [
-          "langsamer"
-         ]
-        },
-        {
-         "text": "China ist ___ als Nordkorea. (groß)",
-         "loesung": [
-          "größer"
-         ]
-        },
-        {
-         "text": "Ein Staatsbesuch ist ___ als ein normaler Besuch. (wichtig)",
-         "loesung": [
-          "wichtiger"
-         ]
-        },
-        {
-         "text": "Ein Festessen ist ___ als ein normales Abendessen. (lang)",
-         "loesung": [
-          "länger"
-         ]
-        }
-       ],
-       "regel": "Komparativ: Adjektiv + -er, oft mit Umlaut: groß → größer. Unregelmäßig: gut → besser, viel → mehr. teuer → teurer. Danach: als."
-      }
-     ]
-    },
-    {
-     "kategorie": "Politik",
-     "titel": "Estland macht die Grenze zu Russland zu",
-     "text": "Seit Dienstag, dem 1. Dezember, sind die Grenzübergänge zwischen Estland und Russland geschlossen. Autos und Fußgänger können nicht mehr über die Grenze fahren oder gehen. Die Regierung von Estland glaubt, dass Russland hinter einem Sabotageangriff steckt. Deshalb bleibt die Grenze jetzt bis auf Weiteres zu.\n\nDas ist besonders schwer für Familien in der Grenzstadt Narva. Viele haben Verwandte auf beiden Seiten der Grenze. Vorher waren die Übergänge nur am Tag offen. Auch Finnland hat seine Grenze zu Russland schon Ende 2023 geschlossen.",
-     "vokabeln": [
-      {
-       "de": "der Grenzübergang",
-       "im_text": "Grenzübergänge",
-       "erkl": "ein Ort, an dem man von einem Land in ein anderes Land kommt"
-      },
-      {
-       "de": "geschlossen",
-       "im_text": "geschlossen",
-       "erkl": "zu, nicht offen"
-      },
-      {
-       "de": "der Fußgänger",
-       "im_text": "Fußgänger",
-       "erkl": "eine Person, die zu Fuß geht"
-      },
-      {
-       "de": "der Sabotageangriff",
-       "im_text": "Sabotageangriff",
-       "erkl": "eine Tat, bei der jemand heimlich etwas kaputt macht"
-      },
-      {
-       "de": "bis auf Weiteres",
-       "im_text": "bis auf Weiteres",
-       "erkl": "so lange, bis es eine neue Entscheidung gibt"
-      },
-      {
-       "de": "der/die Verwandte",
-       "im_text": "Verwandte",
-       "erkl": "eine Person aus der eigenen Familie, zum Beispiel Onkel oder Cousine"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer kann nicht mehr über die Grenze?",
-       "optionen": [
-        "nur Lastwagen",
-        "Autos und Fußgänger",
-        "nur Touristen"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Grenze ist nur eine Woche zu.",
-       "richtig": false,
-       "erkl": "Sie bleibt bis auf Weiteres zu."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Finnland hat seine Grenze zu Russland schon früher geschlossen.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Seit wann ist die Grenze zu?",
-         "seit dem 1. Dezember"
-        ],
-        [
-         "Für wen ist das besonders schwer?",
-         "für Familien in Narva"
-        ],
-        [
-         "Wann waren die Übergänge vorher offen?",
-         "nur am Tag"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Wie wichtig sind offene Grenzen für dich?",
-      "Was ist schwer, wenn eine Familie in zwei Ländern lebt?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Genitiv",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Narva liegt an der Grenze ___ Landes.",
-         "optionen": [
-          "des",
-          "der",
-          "dem"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Entscheidung ___ Regierung gilt ab Dezember.",
-         "optionen": [
-          "die",
-          "der",
-          "des"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Das ist ein Problem ___ Familien in Narva.",
-         "optionen": [
-          "den",
-          "die",
-          "der"
-         ],
-         "richtig": 2
-        },
-        {
-         "text": "Viele wohnen in der Nähe ___ Grenze.",
-         "optionen": [
-          "der",
-          "die",
-          "des"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Genitiv: der/das → des (+ -s / -es), die → der, Plural → der."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Was passt zusammen?",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "der Grenzübergang",
-         "Hier kommt man in ein anderes Land."
-        ],
-        [
-         "der Fußgänger",
-         "Er geht zu Fuß."
-        ],
-        [
-         "die Verwandten",
-         "Personen aus der Familie"
-        ],
-        [
-         "geschlossen",
-         "nicht offen"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "gefallen",
-       "anweisung": "Setze die richtige Form von „gefallen“ ein.",
-       "items": [
-        {
-         "text": "Die geschlossene Grenze ___ den Familien nicht.",
-         "loesung": [
-          "gefällt"
-         ]
-        },
-        {
-         "text": "Offene Grenzen ___ mir besser.",
-         "loesung": [
-          "gefallen"
-         ]
-        },
-        {
-         "text": "___ dir die Stadt Narva?",
-         "loesung": [
-          "Gefällt",
-          "gefällt"
-         ]
-        },
-        {
-         "text": "Die Nachricht ___ uns nicht.",
-         "loesung": [
-          "gefällt"
-         ]
-        }
-       ],
-       "regel": "gefallen + Dativ: Die Stadt gefällt mir. Mehrere Sachen: Die Städte gefallen mir."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Fallen Raketenteile auf Belgien?",
-     "text": "Am Montag hat die belgische Behörde Belspo eine Warnung geschickt: Teile von einer chinesischen Rakete fallen vielleicht am Dienstagmorgen auf Belgien. Die Teile sind zusammen etwa fünf Tonnen schwer. Die Gefahr war aber sehr klein.\n\nBelspo hat gesagt: Wer ein Teil findet, soll es nicht anfassen, Abstand halten und die Nummer 112 anrufen. Am Ende ist nichts passiert. Die Raketenteile sind wahrscheinlich schon am Montagabend über Russland verglüht. Die Rakete ist schon vor dem Sommer gestartet.",
-     "vokabeln": [
-      {
-       "de": "die Behörde",
-       "im_text": "Behörde",
-       "erkl": "ein Amt vom Staat"
-      },
-      {
-       "de": "die Warnung",
-       "im_text": "Warnung",
-       "erkl": "eine Information: Vorsicht, es gibt eine Gefahr!"
-      },
-      {
-       "de": "die Rakete",
-       "im_text": "Rakete",
-       "erkl": "ein Fahrzeug, das in den Weltraum fliegt"
-      },
-      {
-       "de": "die Gefahr",
-       "im_text": "Gefahr",
-       "erkl": "Etwas Schlimmes kann passieren."
-      },
-      {
-       "de": "anfassen",
-       "im_text": "anfassen",
-       "erkl": "mit der Hand berühren"
-      },
-      {
-       "de": "der Abstand",
-       "im_text": "Abstand",
-       "erkl": "die Distanz zwischen zwei Dingen oder Personen"
-      },
-      {
-       "de": "verglühen",
-       "im_text": "verglüht",
-       "erkl": "in der Luft so heiß werden, dass fast nichts übrig bleibt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Woher kommt die Rakete?",
-       "optionen": [
-        "aus Belgien",
-        "aus China",
-        "aus Russland"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Gefahr war sehr groß.",
-       "richtig": false,
-       "erkl": "Die Gefahr war sehr klein."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Am Ende ist nichts passiert.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie schwer sind die Teile zusammen?",
-         "etwa fünf Tonnen"
-        ],
-        [
-         "Welche Nummer soll man anrufen?",
-         "112"
-        ],
-        [
-         "Wo sind die Teile wahrscheinlich verglüht?",
-         "über Russland"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Was passt zusammen?",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "die Behörde",
-         "ein Amt vom Staat"
-        ],
-        [
-         "die Warnung",
-         "Vorsicht, Gefahr!"
-        ],
-        [
-         "anfassen",
-         "mit der Hand berühren"
-        ],
-        [
-         "der Abstand",
-         "die Distanz"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Genitiv",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Das sind Teile ___ Rakete.",
-         "optionen": [
-          "der",
-          "des",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Warnung ___ Behörde kam am Montag.",
-         "optionen": [
-          "des",
-          "der",
-          "die"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Das Gewicht ___ Teile ist etwa fünf Tonnen.",
-         "optionen": [
-          "den",
-          "des",
-          "der"
-         ],
-         "richtig": 2
-        },
-        {
-         "text": "Am Ende ___ Tages war alles gut.",
-         "optionen": [
-          "des",
-          "der",
-          "dem"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Genitiv: der/das → des (+ -s / -es), die → der, Plural → der."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wiederholung: schauen auf, zufällig, erwarten, werden",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Ich habe am Morgen ___ den Himmel geschaut.",
-         "optionen": [
-          "an",
-          "auf",
-          "in"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Wer ___ ein Teil findet, soll 112 anrufen.",
-         "optionen": [
-          "zufällig",
-          "der Zufall",
-          "zufallen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Belspo hat nicht ___, dass etwas passiert.",
-         "optionen": [
-          "erwarten",
-          "erwartet hat",
-          "erwartet"
-         ],
-         "richtig": 2
-        },
-        {
-         "text": "Morgen ___ es vielleicht wieder Nachrichten über Raketen geben.",
-         "optionen": [
-          "wird",
-          "werden",
-          "wirst"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (29.11.): schauen auf + Akkusativ, zufällig (= ohne Plan), erwarten (= glauben, dass etwas kommt), es wird … geben."
-      }
-     ],
-     "diskussion": [
-      "Hast du Angst, wenn du so eine Warnung hörst?",
-      "Was ist für dich spannender: der Weltraum oder das Meer?"
-     ]
-    },
-    {
-     "kategorie": "Kultur",
-     "titel": "Lüttich: Die Oper verkauft 1.500 Kostüme",
-     "text": "Die Königliche Oper der Wallonie in Lüttich verkauft am Wochenende etwa 1.500 alte Kostüme. Der Verkauf ist am Samstag, dem 5. Dezember, und am Sonntag, dem 6. Dezember, jeweils von 10 bis 18 Uhr. Der Eintritt ist kostenlos.\n\nDie Kostüme kommen aus früheren Aufführungen, zum Beispiel aus „Madama Butterfly“ und „Die Hochzeit des Figaro“. Die meisten kosten zwischen 5 und 350 Euro. Ein paar besondere Stücke sind teurer, bis zu 800 Euro. Schon 2024 gab es so einen Verkauf, damals sogar mit 4.500 Kostümen.",
-     "vokabeln": [
-      {
-       "de": "die Oper",
-       "im_text": "Oper",
-       "erkl": "hier: das Haus, in dem Opern gespielt werden"
-      },
-      {
-       "de": "das Kostüm",
-       "im_text": "Kostüme",
-       "erkl": "besondere Kleidung für das Theater oder für ein Fest"
-      },
-      {
-       "de": "der Verkauf",
-       "im_text": "Verkauf",
-       "erkl": "Man gibt etwas her und bekommt Geld dafür."
-      },
-      {
-       "de": "der Eintritt",
-       "im_text": "Eintritt",
-       "erkl": "das Geld, das man bezahlt, um hineinzugehen"
-      },
-      {
-       "de": "kostenlos",
-       "im_text": "kostenlos",
-       "erkl": "Man muss nichts bezahlen."
-      },
-      {
-       "de": "die Aufführung",
-       "im_text": "Aufführungen",
-       "erkl": "Ein Theaterstück oder eine Oper wird vor Publikum gespielt."
-      },
-      {
-       "de": "das Stück",
-       "im_text": "Stücke",
-       "erkl": "hier: ein einzelnes Teil, zum Beispiel ein Kostüm"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Kostüme verkauft die Oper?",
-       "optionen": [
-        "etwa 150",
-        "etwa 1.500",
-        "etwa 15.000"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Man muss Eintritt bezahlen.",
-       "richtig": false,
-       "erkl": "Der Eintritt ist kostenlos."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die meisten Kostüme kosten zwischen 5 und 350 Euro.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann ist der Verkauf?",
-         "am 5. und 6. Dezember"
-        ],
-        [
-         "Wie teuer sind die besonderen Stücke?",
-         "bis zu 800 Euro"
-        ],
-        [
-         "Wie viele Kostüme gab es 2024?",
-         "4.500"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Genitiv",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Das sind Kostüme ___ Oper.",
-         "optionen": [
-          "die",
-          "der",
-          "des"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "„Die Hochzeit ___ Figaro“ ist eine bekannte Oper.",
-         "optionen": [
-          "des",
-          "der",
-          "dem"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der Verkauf ist am Ende ___ Woche.",
-         "optionen": [
-          "des",
-          "die",
-          "der"
-         ],
-         "richtig": 2
-        },
-        {
-         "text": "Das Lager ___ Theaters ist voll.",
-         "optionen": [
-          "dem",
-          "des",
-          "der"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Genitiv: der/das → des (+ -s / -es), die → der, Plural → der."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Komparativ",
-       "anweisung": "Setze das Adjektiv im Komparativ ein.",
-       "items": [
-        {
-         "text": "Ein Kostüm für 800 Euro ist ___ als ein Kostüm für 5 Euro. (teuer)",
-         "loesung": [
-          "teurer"
-         ]
-        },
-        {
-         "text": "2024 war der Verkauf ___ als dieses Jahr. (groß)",
-         "loesung": [
-          "größer"
-         ]
-        },
-        {
-         "text": "Ein Opernkostüm ist oft ___ als normale Kleidung. (schön)",
-         "loesung": [
-          "schöner"
-         ]
-        },
-        {
-         "text": "Am Samstag kommen vielleicht ___ Leute als am Sonntag. (viel)",
-         "loesung": [
-          "mehr"
-         ]
-        }
-       ],
-       "regel": "Komparativ: Adjektiv + -er, oft mit Umlaut: groß → größer. Unregelmäßig: gut → besser, viel → mehr. teuer → teurer. Danach: als."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wiederholung: veranstalten und erwarten",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Die Oper ___ einen großen Verkauf.",
-         "optionen": [
-          "Veranstaltung",
-          "veranstaltet",
-          "Veranstalter"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die ___ ist am Wochenende.",
-         "optionen": [
-          "Veranstaltung",
-          "veranstaltet",
-          "Veranstalter"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der ___ ist die Oper von Lüttich.",
-         "optionen": [
-          "veranstalten",
-          "Veranstaltung",
-          "Veranstalter"
-         ],
-         "richtig": 2
-        },
-        {
-         "text": "Ich ___, dass viele Leute kommen.",
-         "optionen": [
-          "erwarte",
-          "erwartet",
-          "Erwartung"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (29.11.): veranstalten (Verb), die Veranstaltung (das Event), der Veranstalter (wer es organisiert). erwarten: Ich erwarte, dass …"
-      }
-     ],
-     "diskussion": [
-      "Möchtest du ein Opernkostüm kaufen? Welches?",
-      "Gehst du gern ins Theater oder in die Oper?"
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Machen Hunde und Katzen glücklich?",
-     "text": "Forscher aus den Niederlanden haben Menschen mit Hunden und Katzen untersucht. Die Menschen haben mehrere Tage lang eine App auf dem Handy benutzt. Bis zu zehnmal am Tag haben sie geschrieben: Wie geht es mir? Habe ich Stress? Hatte ich Kontakt mit meinem Tier?\n\nDas Ergebnis: Nach dem Kontakt mit dem Tier war die Stimmung besser, bei Hunden und bei Katzen. Aber die Tiere haben den Stress nicht kleiner gemacht. Die Forscher sagen auch: Hunde sind nicht bessere Haustiere als Katzen. Wichtig ist die Beziehung zum Tier.",
-     "vokabeln": [
-      {
-       "de": "der Forscher",
-       "im_text": "Forscher",
-       "erkl": "eine Person, die etwas wissenschaftlich untersucht"
-      },
-      {
-       "de": "untersuchen",
-       "im_text": "untersucht",
-       "erkl": "genau prüfen und analysieren"
-      },
-      {
-       "de": "der Kontakt",
-       "im_text": "Kontakt",
-       "erkl": "Man ist zusammen, man berührt sich oder spricht miteinander."
-      },
-      {
-       "de": "das Ergebnis",
-       "im_text": "Ergebnis",
-       "erkl": "das, was am Ende herauskommt"
-      },
-      {
-       "de": "die Stimmung",
-       "im_text": "Stimmung",
-       "erkl": "wie man sich gerade fühlt: gut oder schlecht"
-      },
-      {
-       "de": "das Haustier",
-       "im_text": "Haustiere",
-       "erkl": "ein Tier, das mit Menschen in der Wohnung oder im Haus lebt"
-      },
-      {
-       "de": "die Beziehung",
-       "im_text": "Beziehung",
-       "erkl": "die Verbindung zwischen zwei Personen oder zwischen Mensch und Tier"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Woher kommen die Forscher?",
-       "optionen": [
-        "aus Belgien",
-        "aus den Niederlanden",
-        "aus Deutschland"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Menschen haben einmal pro Woche geschrieben.",
-       "richtig": false,
-       "erkl": "Sie haben bis zu zehnmal am Tag geschrieben."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Nach dem Kontakt mit dem Tier war die Stimmung besser.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was ist laut den Forschern wichtig?",
-       "loesung": "die Beziehung zum Tier"
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "gefallen",
-       "anweisung": "Setze die richtige Form von „gefallen“ ein.",
-       "items": [
-        {
-         "text": "Die Katze ___ mir.",
-         "loesung": [
-          "gefällt"
-         ]
-        },
-        {
-         "text": "Hunde ___ vielen Menschen.",
-         "loesung": [
-          "gefallen"
-         ]
-        },
-        {
-         "text": "Die Studie ___ mir.",
-         "loesung": [
-          "gefällt"
-         ]
-        },
-        {
-         "text": "___ dir Katzen oder Hunde besser?",
-         "loesung": [
-          "Gefallen",
-          "gefallen"
-         ]
-        }
-       ],
-       "regel": "gefallen + Dativ: Die Katze gefällt mir. Plural: Hunde gefallen mir."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "mit + Dativ",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Die Menschen hatten Kontakt mit ___ Tier.",
-         "optionen": [
-          "das",
-          "dem",
-          "den"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ich spiele gern mit ___ Katze.",
-         "optionen": [
-          "die",
-          "den",
-          "der"
-         ],
-         "richtig": 2
-        },
-        {
-         "text": "Er geht mit ___ Hund spazieren.",
-         "optionen": [
-          "seinem",
-          "seinen",
-          "sein"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Forscher haben mit ___ App gearbeitet.",
-         "optionen": [
-          "eine",
-          "einer",
-          "einen"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "mit + Dativ: dem (der/das), der (die), den + -n (Plural)."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden: Komparativ und Genitiv",
-       "anweisung": "In jedem Satz ist ein Wort falsch.",
-       "items": [
-        {
-         "woerter": [
-          "Nach",
-          "dem",
-          "Kontakt",
-          "war",
-          "die",
-          "Stimmung",
-          "gut",
-          "als",
-          "vorher."
-         ],
-         "fehler": 6,
-         "korrektur": "Nach dem Kontakt war die Stimmung besser als vorher.",
-         "erkl": "gut → besser (Komparativ)."
-        },
-        {
-         "woerter": [
-          "Hunde",
-          "sind",
-          "nicht",
-          "besser",
-          "wie",
-          "Katzen."
-         ],
-         "fehler": 4,
-         "korrektur": "Hunde sind nicht besser als Katzen.",
-         "erkl": "Nach dem Komparativ kommt „als“."
-        },
-        {
-         "woerter": [
-          "Das",
-          "ist",
-          "das",
-          "Ergebnis",
-          "des",
-          "Studie."
-         ],
-         "fehler": 4,
-         "korrektur": "Das ist das Ergebnis der Studie.",
-         "erkl": "die Studie → Genitiv: der Studie."
-        }
-       ]
-      }
-     ],
-     "diskussion": [
-      "Hattest du als Kind ein Haustier?",
-      "Glaubst du, dass Tiere gegen Stress helfen?"
      ]
     }
    ]

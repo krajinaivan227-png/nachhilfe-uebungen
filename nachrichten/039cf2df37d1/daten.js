@@ -4,6 +4,962 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-09",
+   "nachrichten": [
+    {
+     "kategorie": "Deutschland",
+     "titel": "Bundestag entscheidet über die Organspende",
+     "text": "Der Deutsche Bundestag stimmt heute über eine wichtige Frage ab: Wie soll die Organspende in Zukunft geregelt sein? Bisher gilt in Deutschland die Zustimmungslösung. Nur wer zu Lebzeiten ausdrücklich Ja gesagt hat, zum Beispiel mit einem Organspendeausweis, kann nach dem Tod Organe wie eine Niere oder das Herz spenden.\n\nEine Gruppe von 254 Abgeordneten aus verschiedenen Parteien möchte das ändern. Mit der Widerspruchslösung wäre jeder Mensch ein möglicher Spender, wenn er nicht ausdrücklich widersprochen hat. Die Angehörigen sollen aber weiterhin gefragt werden, was die verstorbene Person wollte. Andere Abgeordnete möchten bei der alten Regel bleiben. Schon 2020 ist ein ähnlicher Vorschlag gescheitert. Die Abstimmung ist für heute Abend geplant.",
+     "vokabeln": [
+      {
+       "de": "ausdrücklich",
+       "im_text": "ausdrücklich",
+       "erkl": "klar und deutlich gesagt"
+      },
+      {
+       "de": "die Zustimmung",
+       "im_text": "Zustimmung",
+       "erkl": "wenn man Ja zu etwas sagt"
+      },
+      {
+       "de": "zu Lebzeiten",
+       "im_text": "zu Lebzeiten",
+       "erkl": "solange man lebt"
+      },
+      {
+       "de": "der/die Abgeordnete",
+       "im_text": "Abgeordneten",
+       "erkl": "eine Person, die im Parlament sitzt; das Volk hat sie gewählt"
+      },
+      {
+       "de": "widersprechen",
+       "im_text": "widersprochen",
+       "erkl": "sagen, dass man nicht einverstanden ist; Nein sagen"
+      },
+      {
+       "de": "die Angehörigen",
+       "im_text": "Angehörigen",
+       "erkl": "die Familie einer Person"
+      },
+      {
+       "de": "scheitern",
+       "im_text": "gescheitert",
+       "erkl": "keinen Erfolg haben"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Welche Regel gilt bisher in Deutschland?",
+       "optionen": [
+        "die Widerspruchslösung",
+        "die Zustimmungslösung",
+        "gar keine Regel"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Mit der Widerspruchslösung werden die Angehörigen nicht mehr gefragt.",
+       "richtig": false,
+       "erkl": "Sie sollen weiterhin gefragt werden."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Ein ähnlicher Vorschlag ist schon 2020 gescheitert.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wer kann bisher nach dem Tod Organe spenden?",
+       "loesung": "Nur wer zu Lebzeiten ausdrücklich Ja gesagt hat, zum Beispiel mit einem Organspendeausweis."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle das richtige Hilfsverb.",
+       "items": [
+        {
+         "text": "Ein ähnlicher Vorschlag … 2020 gescheitert.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Abgeordneten … lange diskutiert.",
+         "optionen": [
+          "sind",
+          "haben"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Mein Onkel … eine neue Niere bekommen.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Viele Abgeordnete … extra nach Berlin gereist.",
+         "optionen": [
+          "sind",
+          "haben"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Perfekt mit sein: Bewegung oder Veränderung (fahren, gehen, reisen, scheitern). Fast alle anderen Verben: haben."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: Nomen auf -ung",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "zustimmen → die ___",
+         "loesung": [
+          "Zustimmung"
+         ]
+        },
+        {
+         "text": "abstimmen → die ___",
+         "loesung": [
+          "Abstimmung"
+         ]
+        },
+        {
+         "text": "regeln → die ___",
+         "loesung": [
+          "Regelung"
+         ]
+        },
+        {
+         "text": "ändern → die ___",
+         "loesung": [
+          "Änderung"
+         ]
+        },
+        {
+         "text": "lösen → die ___",
+         "loesung": [
+          "Lösung"
+         ]
+        }
+       ],
+       "regel": "Viele Verben werden mit -ung zum Nomen. Nomen auf -ung sind immer feminin: die Lösung."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden: Wortstellung",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Viele",
+          "Menschen",
+          "wissen",
+          "nicht,",
+          "ob",
+          "sie",
+          "sollen",
+          "Organe",
+          "spenden."
+         ],
+         "fehler": 6,
+         "korrektur": "Viele Menschen wissen nicht, ob sie Organe spenden sollen.",
+         "erkl": "Nebensatz mit ob: Das konjugierte Verb steht am Ende."
+        },
+        {
+         "woerter": [
+          "Ich",
+          "finde",
+          "es",
+          "gut,",
+          "dass",
+          "man",
+          "fragt",
+          "die",
+          "Angehörigen."
+         ],
+         "fehler": 6,
+         "korrektur": "Ich finde es gut, dass man die Angehörigen fragt.",
+         "erkl": "dass-Satz: Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Wenn",
+          "jemand",
+          "widerspricht",
+          "nicht,",
+          "ist",
+          "er",
+          "ein",
+          "möglicher",
+          "Spender."
+         ],
+         "fehler": 2,
+         "korrektur": "Wenn jemand nicht widerspricht, ist er ein möglicher Spender.",
+         "erkl": "wenn-Satz: Das Verb steht am Ende, nach nicht."
+        }
+       ]
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wiederholung (07.12.): Körper und mehr",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Niere",
+         "ein Organ, das das Blut reinigt"
+        ],
+        [
+         "der Knochen",
+         "ein harter Teil des Skeletts"
+        ],
+        [
+         "der Knochenbruch",
+         "ein Knochen ist gebrochen"
+        ],
+        [
+         "behalten",
+         "nicht zurückgeben"
+        ]
+       ],
+       "regel": "Wiederholung (07.12.): die Niere, der Knochen, der Knochenbruch, behalten (Partizip: behalten)."
+      }
+     ],
+     "diskussion": [
+      "Hast du einen Organspendeausweis? Warum (nicht)?",
+      "Welche Regel findest du besser: Zustimmung oder Widerspruch?",
+      "Wie ist die Organspende in Frankreich geregelt?"
+     ]
+    },
+    {
+     "kategorie": "Österreich",
+     "titel": "Österreich: Bund und Länder einigen sich auf Reformen",
+     "text": "In Österreich haben sich Bund, Länder und Gemeinden auf eine große Reform geeinigt. Die Gespräche haben rund eineinhalb Jahre gedauert, die letzte Runde ging bis in die Nacht. Am Dienstag hat die Regierung von Bundeskanzler Christian Stocker die Ergebnisse in Wien präsentiert.\n\nEin wichtiger Teil betrifft die Gesundheit: Es sollen 75 sogenannte ambulante Gesundheitskliniken entstehen, also Zentren mit Fachärztinnen und Fachärzten. Ab 2028 gibt der Bund dafür jedes Jahr 50 Millionen Euro. Auch für Kinder ändert sich etwas: Ein zweites Kindergartenjahr soll Pflicht werden, und der Jugendschutz soll in ganz Österreich gleich sein. Außerdem kann man Volksbegehren künftig zwei Jahre lang unterstützen. Die Opposition und die Industrie kritisieren die Pläne. Jetzt müssen Gesetze folgen.",
+     "vokabeln": [
+      {
+       "de": "sich einigen",
+       "im_text": "geeinigt",
+       "erkl": "eine gemeinsame Lösung finden"
+      },
+      {
+       "de": "die Gemeinde",
+       "im_text": "Gemeinden",
+       "erkl": "ein Dorf oder eine kleine Stadt mit eigener Verwaltung"
+      },
+      {
+       "de": "betreffen",
+       "im_text": "betrifft",
+       "erkl": "mit etwas zu tun haben"
+      },
+      {
+       "de": "entstehen",
+       "im_text": "entstehen",
+       "erkl": "neu da sein, gebaut werden"
+      },
+      {
+       "de": "die Pflicht",
+       "im_text": "Pflicht",
+       "erkl": "etwas, das man machen muss"
+      },
+      {
+       "de": "das Volksbegehren",
+       "im_text": "Volksbegehren",
+       "erkl": "Bürger sammeln Unterschriften, damit das Parlament über ein Thema spricht"
+      },
+      {
+       "de": "kritisieren",
+       "im_text": "kritisieren",
+       "erkl": "sagen, was schlecht ist"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie lange haben die Gespräche gedauert?",
+       "optionen": [
+        "eine Nacht",
+        "rund eineinhalb Jahre",
+        "zehn Jahre"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Ab 2028 gibt der Bund jedes Jahr 50 Millionen Euro für die Gesundheitskliniken.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Alle sind mit der Reform zufrieden.",
+       "richtig": false,
+       "erkl": "Die Opposition und die Industrie kritisieren die Pläne."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wer hat die Ergebnisse präsentiert?",
+         "die Regierung"
+        ],
+        [
+         "Wie viele Kliniken sollen entstehen?",
+         "75"
+        ],
+        [
+         "Was soll Pflicht werden?",
+         "ein zweites Kindergartenjahr"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Präpositionen und Fälle",
+       "anweisung": "Ergänze den Artikel.",
+       "items": [
+        {
+         "text": "Die Gespräche dauerten bis in ___ Nacht. (die)",
+         "loesung": [
+          "die"
+         ]
+        },
+        {
+         "text": "Die Regierung hat die Ergebnisse in ___ Kanzleramt präsentiert. (das)",
+         "loesung": [
+          "dem"
+         ]
+        },
+        {
+         "text": "Für ___ Kinder ändert sich etwas. (die, Plural)",
+         "loesung": [
+          "die"
+         ]
+        },
+        {
+         "text": "Die Reform gilt nicht nur in ___ Hauptstadt. (die)",
+         "loesung": [
+          "der"
+         ]
+        }
+       ],
+       "regel": "bis in, für → Akkusativ. in: wo? → Dativ (in dem = im), wohin? → Akkusativ."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -heit, -keit, -ung",
+       "anweisung": "Bilde das Nomen mit Artikel.",
+       "items": [
+        {
+         "text": "gesund → ___",
+         "loesung": [
+          "die Gesundheit",
+          "Gesundheit"
+         ]
+        },
+        {
+         "text": "möglich → ___",
+         "loesung": [
+          "die Möglichkeit",
+          "Möglichkeit"
+         ]
+        },
+        {
+         "text": "einigen → ___",
+         "loesung": [
+          "die Einigung",
+          "Einigung"
+         ]
+        },
+        {
+         "text": "frei → ___",
+         "loesung": [
+          "die Freiheit",
+          "Freiheit"
+         ]
+        }
+       ],
+       "regel": "Adjektive → -heit oder -keit (oft nach -lich, -ig, -bar: -keit), Verben → -ung. Alle sind feminin."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle das richtige Hilfsverb.",
+       "items": [
+        {
+         "text": "Die Gespräche … eineinhalb Jahre gedauert.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Politiker … erst am Morgen nach Hause gegangen.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Bund und Länder … sich geeinigt.",
+         "optionen": [
+          "sind",
+          "haben"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Perfekt mit sein: Bewegung oder Veränderung (fahren, gehen, reisen, scheitern). Fast alle anderen Verben: haben. Reflexive Verben (sich einigen) immer mit haben."
+      }
+     ],
+     "diskussion": [
+      "Sollte der Kindergarten Pflicht sein? Ab welchem Alter?",
+      "Würdest du ein Volksbegehren unterschreiben? Zu welchem Thema?"
+     ]
+    },
+    {
+     "kategorie": "Sport",
+     "titel": "Champions League: Bayern verliert 3:5 gegen Slavia Prag",
+     "text": "In der Champions League hat der FC Bayern München am Dienstagabend eine überraschende Niederlage erlebt. Zu Hause in der Allianz Arena verlor die Mannschaft von Trainer Vincent Kompany gegen Slavia Prag mit 3:5. Dabei hatte der Abend gut begonnen: Hiroki Itō brachte die Bayern schon in der fünften Minute in Führung.\n\nDanach spielten aber vor allem die Gäste aus Tschechien. David Jurásek und Oskar Kubiak trafen jeweils zweimal, am Ende erzielte Mubarak Suleiman noch ein weiteres Tor. Für die Bayern war es die erste Heimniederlage nach 40 Spielen in der Gruppen- oder Ligaphase. Kompany sagte nach dem Spiel, es habe in allen Bereichen nicht gereicht. Jetzt müssen die Münchner um einen direkten Platz im Achtelfinale zittern.",
+     "vokabeln": [
+      {
+       "de": "überraschend",
+       "im_text": "überraschende",
+       "erkl": "so, dass niemand es erwartet hat"
+      },
+      {
+       "de": "die Niederlage",
+       "im_text": "Niederlage",
+       "erkl": "man verliert ein Spiel"
+      },
+      {
+       "de": "die Führung",
+       "im_text": "Führung",
+       "erkl": "man hat mehr Tore als der Gegner"
+      },
+      {
+       "de": "der Gast",
+       "im_text": "Gäste",
+       "erkl": "hier: die Mannschaft, die nicht zu Hause spielt"
+      },
+      {
+       "de": "treffen",
+       "im_text": "trafen",
+       "erkl": "hier: ein Tor schießen"
+      },
+      {
+       "de": "erzielen",
+       "im_text": "erzielte",
+       "erkl": "ein Tor oder ein Ergebnis schaffen"
+      },
+      {
+       "de": "zittern",
+       "im_text": "zittern",
+       "erkl": "hier: große Angst haben, dass etwas schlecht ausgeht"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer hat das erste Tor geschossen?",
+       "optionen": [
+        "David Jurásek",
+        "Hiroki Itō",
+        "Mubarak Suleiman"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Slavia Prag hat zu Hause gespielt.",
+       "richtig": false,
+       "erkl": "Das Spiel war in München, in der Allianz Arena."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Jurásek und Kubiak haben je zwei Tore geschossen.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum ist diese Niederlage besonders?",
+       "loesung": "Es war die erste Heimniederlage nach 40 Spielen in der Gruppen- oder Ligaphase."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter rund um den Fußball",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Schiedsrichter",
+         "leitet das Spiel und pfeift"
+        ],
+        [
+         "das Heimspiel",
+         "man spielt im eigenen Stadion"
+        ],
+        [
+         "der Treffer",
+         "ein Tor"
+        ],
+        [
+         "die Führung",
+         "man liegt vorne"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Nebensatz: Verb am Ende",
+       "anweisung": "Wähle die richtige Wortstellung.",
+       "items": [
+        {
+         "text": "Kompany sagte, dass die Mannschaft …",
+         "optionen": [
+          "nicht gut genug war.",
+          "war nicht gut genug."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Fans waren traurig, weil Bayern …",
+         "optionen": [
+          "hat verloren.",
+          "verloren hat."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Niemand hat gedacht, dass Prag fünf Tore …",
+         "optionen": [
+          "würde schießen.",
+          "schießen würde."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Im Nebensatz (dass, weil, ob …) steht das konjugierte Verb ganz am Ende: …, weil Bayern verloren hat."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Ergänze hat/haben oder ist/sind.",
+       "items": [
+        {
+         "text": "Das Spiel ___ gut begonnen.",
+         "loesung": [
+          "hat"
+         ]
+        },
+        {
+         "text": "Viele Fans aus Prag ___ nach München gereist.",
+         "loesung": [
+          "sind"
+         ]
+        },
+        {
+         "text": "Bayern ___ zu Hause verloren.",
+         "loesung": [
+          "hat"
+         ]
+        },
+        {
+         "text": "Nach dem Spiel ___ die Spieler schnell in die Kabine gegangen.",
+         "loesung": [
+          "sind"
+         ]
+        }
+       ],
+       "regel": "Perfekt mit sein: Bewegung oder Veränderung (fahren, gehen, reisen, scheitern). Fast alle anderen Verben: haben."
+      }
+     ],
+     "diskussion": [
+      "Hast du als Schiedsrichter schon einmal eine große Überraschung erlebt?",
+      "Warum verlieren große Mannschaften manchmal gegen kleinere?"
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Nobelpreis für Medizin: Mit Licht Nervenzellen steuern",
+     "text": "Morgen, am 10. Dezember, werden in Stockholm die Nobelpreise verliehen. Der Tag ist kein Zufall: Alfred Nobel, der die Preise gestiftet hat, ist an einem 10. Dezember gestorben. Nur der Friedensnobelpreis wird in Oslo übergeben.\n\nDen Preis für Medizin bekommen in diesem Jahr drei Forscher: Peter Hegemann und Georg Nagel aus Deutschland und Karl Deisseroth aus den USA. Sie haben die Grundlagen der Optogenetik geschaffen. Hegemann und Nagel haben in einer einzelligen Alge ein Eiweiß entdeckt, das auf Licht reagiert. Deisseroth hat daraus einen Schalter gemacht: Mit Licht kann man nun bestimmte Nervenzellen gezielt ein- und ausschalten. So verstehen Forschende besser, wie das Gehirn funktioniert. Die Methode könnte in Zukunft auch bei Krankheiten des Gehirns helfen.",
+     "vokabeln": [
+      {
+       "de": "verleihen",
+       "im_text": "verliehen",
+       "erkl": "jemandem offiziell einen Preis geben"
+      },
+      {
+       "de": "der Zufall",
+       "im_text": "Zufall",
+       "erkl": "etwas passiert ohne Plan"
+      },
+      {
+       "de": "stiften",
+       "im_text": "gestiftet",
+       "erkl": "Geld geben, damit etwas entstehen kann"
+      },
+      {
+       "de": "das Eiweiß",
+       "im_text": "Eiweiß",
+       "erkl": "ein Protein; ein wichtiger Baustein des Körpers"
+      },
+      {
+       "de": "reagieren",
+       "im_text": "reagiert",
+       "erkl": "sich durch etwas verändern; auf etwas antworten"
+      },
+      {
+       "de": "die Nervenzelle",
+       "im_text": "Nervenzellen",
+       "erkl": "eine Zelle, die Signale im Körper weiterleitet"
+      },
+      {
+       "de": "gezielt",
+       "im_text": "gezielt",
+       "erkl": "genau dort, wo man es will"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Warum werden die Preise am 10. Dezember verliehen?",
+       "optionen": [
+        "An diesem Tag ist Alfred Nobel gestorben.",
+        "An diesem Tag hat der König Geburtstag.",
+        "An diesem Tag beginnt der Winter."
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Alle Nobelpreise werden in Stockholm übergeben.",
+       "richtig": false,
+       "erkl": "Der Friedensnobelpreis wird in Oslo übergeben."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Eiweiß, das auf Licht reagiert, stammt aus einer Alge.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was kann man mit der Optogenetik machen?",
+       "loesung": "Man kann mit Licht bestimmte Nervenzellen gezielt ein- und ausschalten."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "fehler",
+       "titel": "Trennbare Verben",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Der",
+          "Forscher",
+          "einschaltet",
+          "die",
+          "Zelle",
+          "mit",
+          "Licht."
+         ],
+         "fehler": 2,
+         "korrektur": "Der Forscher schaltet die Zelle mit Licht ein.",
+         "erkl": "einschalten ist trennbar: schaltet … ein."
+        },
+        {
+         "woerter": [
+          "Die",
+          "Gäste",
+          "ankommen",
+          "heute",
+          "in",
+          "Stockholm."
+         ],
+         "fehler": 2,
+         "korrektur": "Die Gäste kommen heute in Stockholm an.",
+         "erkl": "ankommen ist trennbar: kommen … an."
+        },
+        {
+         "woerter": [
+          "Danach",
+          "ausschalten",
+          "die",
+          "Forscher",
+          "die",
+          "Zellen",
+          "wieder."
+         ],
+         "fehler": 1,
+         "korrektur": "Danach schalten die Forscher die Zellen wieder aus.",
+         "erkl": "ausschalten ist trennbar: schalten … aus."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -ung, -heit, -keit",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "forschen → die ___",
+         "loesung": [
+          "Forschung"
+         ]
+        },
+        {
+         "text": "entdecken → die ___",
+         "loesung": [
+          "Entdeckung"
+         ]
+        },
+        {
+         "text": "krank → die ___",
+         "loesung": [
+          "Krankheit"
+         ]
+        },
+        {
+         "text": "verleihen → die ___",
+         "loesung": [
+          "Verleihung"
+         ]
+        },
+        {
+         "text": "möglich → die ___",
+         "loesung": [
+          "Möglichkeit"
+         ]
+        }
+       ],
+       "regel": "Verb → -ung (die Forschung), Adjektiv → -heit/-keit (die Krankheit, die Möglichkeit). Alle feminin."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Präpositionen und Fälle",
+       "anweisung": "Wähle den richtigen Artikel.",
+       "items": [
+        {
+         "text": "Die Forscher arbeiten mit … Licht.",
+         "optionen": [
+          "das",
+          "dem"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Methode hilft vielleicht bei … Krankheiten des Gehirns.",
+         "optionen": [
+          "den",
+          "die"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Das Eiweiß stammt aus … Alge.",
+         "optionen": [
+          "eine",
+          "einer"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Der Preis ist für … Entdeckung.",
+         "optionen": [
+          "die",
+          "der"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "mit, bei, aus → immer Dativ. für → immer Akkusativ."
+      }
+     ],
+     "diskussion": [
+      "Welche Entdeckung in der Medizin findest du am wichtigsten?",
+      "Sollte man Preise eher an einzelne Personen oder an ganze Teams vergeben?"
+     ]
+    },
+    {
+     "kategorie": "Natur",
+     "titel": "Tiefsee: Mikroben machen aus Methan Zucker",
+     "text": "Forschende der Universität Bremen und des Max-Planck-Instituts für Marine Mikrobiologie haben eine überraschende Entdeckung gemacht. Sie haben Proben vom Meeresboden vor der Küste von Oregon in den USA untersucht. Dort kommt Methan aus dem Boden, ein Gas, das stark zum Klimawandel beiträgt.\n\nWinzige Lebewesen im Boden bauen dieses Methan ab. Dabei stellen sie offenbar große Mengen Zucker her. Das konnte das Team mit Experimenten im Labor zeigen. Ein Zucker könnte den Mikroorganismen als Energiereserve dienen, wenn weniger Methan da ist. Welche Lebewesen genau welchen Zucker herstellen, weiß man aber noch nicht. Klar ist: Diese Mikroben wirken wie ein natürlicher Filter. Sie verhindern, dass noch mehr Methan aus dem Meer in die Luft gelangt.",
+     "vokabeln": [
+      {
+       "de": "die Probe",
+       "im_text": "Proben",
+       "erkl": "ein kleines Stück von etwas, das man genau untersucht"
+      },
+      {
+       "de": "der Meeresboden",
+       "im_text": "Meeresboden",
+       "erkl": "der Grund ganz unten im Meer"
+      },
+      {
+       "de": "beitragen",
+       "im_text": "beiträgt",
+       "erkl": "einen Teil zu etwas geben"
+      },
+      {
+       "de": "winzig",
+       "im_text": "Winzige",
+       "erkl": "sehr, sehr klein"
+      },
+      {
+       "de": "die Menge",
+       "im_text": "Mengen",
+       "erkl": "wie viel von etwas da ist"
+      },
+      {
+       "de": "verhindern",
+       "im_text": "verhindern",
+       "erkl": "machen, dass etwas nicht passiert"
+      },
+      {
+       "de": "gelangen",
+       "im_text": "gelangt",
+       "erkl": "an einen Ort kommen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo hat man die Proben genommen?",
+       "optionen": [
+        "in der Nordsee",
+        "vor der Küste von Oregon",
+        "in einem See bei Bremen"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Lebewesen stellen beim Abbau von Methan Zucker her.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Man weiß schon genau, welche Lebewesen welchen Zucker herstellen.",
+       "richtig": false,
+       "erkl": "Das weiß man noch nicht."
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum sind die Mikroben wichtig für das Klima?",
+       "loesung": "Sie bauen Methan ab und verhindern, dass noch mehr Methan in die Luft gelangt."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Trennbare Verben",
+       "anweisung": "Ergänze die richtige Verbform (Präsens).",
+       "items": [
+        {
+         "text": "abbauen: Die Mikroben ___ das Methan ab.",
+         "loesung": [
+          "bauen"
+         ]
+        },
+        {
+         "text": "herstellen: Ein Mikroorganismus ___ Zucker her.",
+         "loesung": [
+          "stellt"
+         ]
+        },
+        {
+         "text": "beitragen: Methan ___ zum Klimawandel bei.",
+         "loesung": [
+          "trägt"
+         ]
+        },
+        {
+         "text": "aufnehmen: Das Team ___ Proben vom Meeresboden auf.",
+         "loesung": [
+          "nimmt"
+         ]
+        }
+       ],
+       "regel": "Trennbare Verben: Das konjugierte Verb steht auf Position 2, die Vorsilbe (ab-, her-, bei-, auf-) am Satzende."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wortstellung im Nebensatz",
+       "anweisung": "Wähle die richtige Wortstellung.",
+       "items": [
+        {
+         "text": "Man weiß nicht, welche Lebewesen den Zucker …",
+         "optionen": [
+          "stellen her.",
+          "herstellen."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Forscher sagen, dass ein Zucker eine Energiereserve …",
+         "optionen": [
+          "sein könnte.",
+          "könnte sein."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Wenn weniger Methan da ist, …",
+         "optionen": [
+          "die Mikroben benutzen den Zucker.",
+          "benutzen die Mikroben den Zucker."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Im Nebensatz steht das Verb am Ende; trennbare Verben stehen dort zusammen (herstellen). Nach einem wenn-Satz kommt zuerst das Verb."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter aus dem Meer",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Meeresboden",
+         "der Grund des Meeres"
+        ],
+        [
+         "die Küste",
+         "dort trifft das Land auf das Meer"
+        ],
+        [
+         "das Gas",
+         "ist weder fest noch flüssig"
+        ],
+        [
+         "die Mikrobe",
+         "ein winziges Lebewesen"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was weißt du über das Leben in der Tiefsee?",
+      "Was kann jeder Einzelne gegen den Klimawandel tun?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-08",
    "nachrichten": [
     {
