@@ -289,6 +289,146 @@ window.HEFT = {
           muster: "Letzten Sommer habe ich mit Freunden am See gezeltet. Wir waren gut vorbereitet und hatten eine gute Ausrüstung: ein großes Zelt, warme Schlafsäcke und viel Essen. In der Nacht haben wir viele Geräusche gehört, das war ein bisschen grauenvoll. Als wir am Morgen aufgewacht sind, gab es eine Überraschung: Die Sonne schien und der See war ganz ruhig. Wenn ich wieder zelte, nehme ich eine noch wärmere Jacke mit."
         }
       ]
+    },
+    {
+      id: "2026-11-26",
+      titel: "Geld sparen und ausgeben · sich verhalten · ähnlich",
+      vokabeln: [
+        { de: "der Kragen", en: "the collar", fr: "le col", beispiel: "Der Hemdkragen ist zu eng." },
+        { de: "ähnlich", en: "similar", fr: "semblable, similaire", beispiel: "Performance ist ähnlich wie Theater." },
+        { de: "sich verhalten", en: "to behave", fr: "se comporter", beispiel: "Im Theater muss man sich ruhig verhalten." },
+        { de: "das Verhalten", en: "the behaviour", fr: "le comportement", beispiel: "Sein Verhalten war sehr höflich." },
+        { de: "das Angebot", en: "the offer", fr: "l'offre", beispiel: "Der Supermarkt hat heute ein gutes Angebot." },
+        { de: "kaum", en: "hardly, barely", fr: "à peine, presque pas", beispiel: "Ich trinke kaum Alkohol." },
+        { de: "sparen", en: "to save (money)", fr: "économiser", beispiel: "Ich spare jeden Monat 50 Euro." },
+        { de: "ausgeben", en: "to spend (money)", fr: "dépenser", beispiel: "Er gibt zu viel Geld für Kleidung aus." },
+        { de: "unabhängig", en: "independent", fr: "indépendant", beispiel: "Ich möchte finanziell unabhängig sein." },
+        { de: "abhängig (von)", en: "dependent (on)", fr: "dépendant (de)", beispiel: "Viele Leute sind abhängig von ihrem Handy." }
+      ],
+      aufgaben: [
+        {
+          typ: "mc", stufe: 1,
+          frage: "Der Teil vom Hemd, der um den Hals geht, heißt ___.",
+          optionen: ["der Ärmel", "der Kragen", "die Tasche"], richtig: 1,
+          regel: "der Kragen = the collar. Hemd + Kragen = der Hemdkragen (das letzte Wort bestimmt den Artikel)."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ich habe diesen Monat ___ Geld. Ich kann nicht ins Kino gehen.",
+          optionen: ["ähnlich", "unabhängig", "kaum"], richtig: 2,
+          regel: "kaum = fast gar nicht (hardly)."
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Mein Freund gibt jeden Monat zu viel Geld ___.",
+          antworten: ["aus"],
+          regel: "ausgeben ist trennbar: Das Verb steht auf Position 2, „aus“ geht ans Ende."
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Ich", "möchte", "mehr", "Geld", "sparen"],
+          loesung: "Ich möchte mehr Geld sparen",
+          regel: "Mit Modalverb (möchte) steht das zweite Verb im Infinitiv am Ende: … sparen."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Der Supermarkt hat heute ein gutes ___: zwei Pizzen für 10 Euro.",
+          optionen: ["Verhalten", "Angebot", "Kragen"], richtig: 1,
+          regel: "anbieten → das Angebot (the offer)."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Im Theater muss man sich ruhig ___.",
+          optionen: ["verhält", "verhielt", "verhalten"], richtig: 2,
+          regel: "Nach einem Modalverb (muss) kommt der Infinitiv am Ende: sich verhalten."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Gestern ___ er sich im Stadion sehr laut. (verhalten, Präteritum)",
+          antworten: ["verhielt"],
+          regel: "sich verhalten ist unregelmäßig: er verhält sich – er verhielt sich – er hat sich verhalten."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Wie hast du dich beim Vorstellungsgespräch ___?",
+          optionen: ["verhalten", "geverhalten", "verhaltet"], richtig: 0,
+          regel: "Partizip II von verhalten: verhalten (kein ge-, weil das Verb mit ver- beginnt)."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Viele junge Leute wollen von ihren Eltern ___ sein.",
+          optionen: ["ähnlich", "unabhängig", "kaum"], richtig: 1,
+          regel: "unabhängig = independent, abhängig = dependent. Beide mit „von“."
+        },
+        {
+          typ: "luecke", stufe: 3,
+          text: "Fast alle Leute sind abhängig ___ Geld.",
+          antworten: ["von"],
+          regel: "abhängig von + Dativ / unabhängig von + Dativ (abhängig vom Wetter)."
+        },
+        {
+          typ: "zuordnen", stufe: 2,
+          paare: [["anbieten", "das Angebot"], ["sich verhalten", "das Verhalten"], ["ausgeben", "die Ausgabe"], ["abhängig", "die Abhängigkeit"]],
+          regel: "Wortfamilien: Ein Infinitiv als Nomen ist neutral (das Verhalten). Nomen auf -keit sind feminin."
+        },
+        {
+          typ: "mc", stufe: 3,
+          frage: "Mein Bruder ist ___ Vater sehr ähnlich.",
+          optionen: ["mein", "meinen", "meinem"], richtig: 2,
+          regel: "jemandem ähnlich sein: ähnlich + Dativ (meinem Vater). Man kann auch sagen: ähnlich wie mein Vater."
+        },
+        {
+          typ: "mc", stufe: 3,
+          frage: "„Er trinkt kaum Alkohol.“ Was bedeutet das?",
+          optionen: ["Er trinkt fast nie Alkohol.", "Er trinkt oft Alkohol.", "Er trinkt viel Alkohol, aber langsam."], richtig: 0,
+          regel: "kaum = fast gar nicht, fast nie."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ich ___ dir einen Kaffee an.",
+          optionen: ["anbiete", "biete", "biete an"], richtig: 1,
+          regel: "Wiederholung (18.11.): anbieten ist trennbar: Ich biete dir einen Kaffee an."
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Am Wochenende haben wir am See ___. (zelten)",
+          antworten: ["gezeltet"],
+          regel: "Wiederholung (18.11.): zelten ist regelmäßig: haben + gezeltet."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Wenn ich mehr Geld spare, ___ im Sommer nach Spanien.",
+          optionen: ["ich fahre", "fahre ich"], richtig: 1,
+          regel: "Wiederholung (18.11.): Der wenn-Satz steht auf Position 1, danach kommt sofort das Verb: …, fahre ich …"
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "___ ich ein Kind war, habe ich kaum Geld ausgegeben.",
+          optionen: ["Wenn", "Als", "Wie"], richtig: 1,
+          regel: "Wiederholung (30.09.): als = ein Zeitpunkt oder eine Zeit in der Vergangenheit."
+        },
+        {
+          typ: "zuordnen", stufe: 2,
+          paare: [["der Schlafsack", "darin schläft man im Zelt"], ["die Ausrüstung", "alles, was man für eine Aktivität braucht"], ["schummeln", "beim Spielen nicht ehrlich sein"], ["grauenvoll", "sehr schlimm"]],
+          regel: "Wiederholung (18.11.): Wörter auf Deutsch erklären."
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Wie verhält man sich richtig im Theater und wie im Fußballstadion? Was ist ähnlich, was ist anders? Sprich 5–6 Sätze. Nimm dich auf und höre dich an.",
+          hinweis: "Zum Beispiel: Im Theater muss man sich ruhig verhalten. Im Stadion darf man laut sein ... Ähnlich ist, dass ..."
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Schreibe 5–6 Sätze über dich und Geld: Wofür gibst du Geld aus? Wofür sparst du? Möchtest du finanziell unabhängig sein?",
+          checkliste: [
+            "Ich habe „sparen“ und „ausgeben“ benutzt (und „aus“ ans Ende gestellt).",
+            "Ich habe „kaum“ oder „abhängig/unabhängig von“ benutzt.",
+            "Ich habe einen wenn-Satz geschrieben und danach das Verb an Position 1 gestellt.",
+            "Nomen schreibe ich groß, jeder Satz endet mit einem Punkt."
+          ],
+          muster: "Ich gebe viel Geld für Essen und Fußballtickets aus. Für Kleidung gebe ich kaum Geld aus. Jeden Monat spare ich ein bisschen, weil ich im Sommer reisen möchte. Wenn ich genug Geld habe, kaufe ich mir einen neuen Laptop. Ich möchte finanziell unabhängig sein und nicht von anderen Leuten abhängig sein."
+        }
+      ]
     }
   ]
 };
