@@ -4,6 +4,1014 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-10",
+   "nachrichten": [
+    {
+     "kategorie": "Europa",
+     "titel": "Einigung auf den digitalen Euro",
+     "text": "In der Nacht auf Donnerstag haben sich das Europäische Parlament und die EU-Staaten auf Regeln für einen digitalen Euro geeinigt. Der digitale Euro soll eine Art elektronisches Bargeld werden, das direkt von der Europäischen Zentralbank kommt. Man könnte damit zum Beispiel ganz einfach mit dem Handy bezahlen.\n\nWichtig ist: Das normale Bargeld soll bleiben. Geschäfte müssen Münzen und Scheine mit wenigen Ausnahmen weiterhin annehmen. Gleichzeitig sollen Händler auch den digitalen Euro akzeptieren müssen. Wie viel digitales Geld eine Person höchstens besitzen darf, ist noch nicht endgültig festgelegt. Die Präsidentin der Zentralbank, Christine Lagarde, spricht von rund 3000 Euro. Eine Testphase ist für 2027 geplant. Ausgegeben werden könnte der digitale Euro frühestens 2029. Vorher müssen das Parlament und die Staaten noch offiziell zustimmen.",
+     "vokabeln": [
+      {
+       "de": "sich einigen",
+       "im_text": "geeinigt",
+       "erkl": "nach einer Diskussion eine gemeinsame Lösung finden"
+      },
+      {
+       "de": "das Bargeld",
+       "im_text": "Bargeld",
+       "erkl": "Geld, das man in der Hand hält: Münzen und Scheine"
+      },
+      {
+       "de": "annehmen",
+       "im_text": "annehmen",
+       "erkl": "etwas bekommen und akzeptieren"
+      },
+      {
+       "de": "der Händler",
+       "im_text": "Händler",
+       "erkl": "eine Person oder Firma, die Waren verkauft"
+      },
+      {
+       "de": "endgültig",
+       "im_text": "endgültig",
+       "erkl": "so, dass es sich nicht mehr ändert"
+      },
+      {
+       "de": "festlegen",
+       "im_text": "festgelegt",
+       "erkl": "genau bestimmen, wie etwas sein soll"
+      },
+      {
+       "de": "zustimmen",
+       "im_text": "zustimmen",
+       "erkl": "Ja zu einem Vorschlag sagen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer hat sich auf die Regeln geeinigt?",
+       "optionen": [
+        "die Banken und die Händler",
+        "die Europäische Zentralbank allein",
+        "das Europäische Parlament und die EU-Staaten"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Mit dem digitalen Euro wird das Bargeld abgeschafft.",
+       "richtig": false,
+       "erkl": "Das Bargeld soll bleiben, Geschäfte müssen es weiterhin annehmen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Für 2027 ist eine Testphase geplant.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie viel digitales Geld soll eine Person laut Christine Lagarde ungefähr besitzen dürfen?",
+       "loesung": "Rund 3000 Euro – das ist aber noch nicht endgültig festgelegt."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wann könnte der digitale Euro frühestens kommen?",
+         "2029"
+        ],
+        [
+         "Wer muss noch offiziell zustimmen?",
+         "das Parlament und die Staaten"
+        ],
+        [
+         "Womit könnte man bezahlen?",
+         "mit dem Handy"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -ung, -heit, -keit",
+       "anweisung": "Bilde das Nomen mit Artikel.",
+       "items": [
+        {
+         "text": "sich einigen → die ___",
+         "loesung": [
+          "Einigung"
+         ]
+        },
+        {
+         "text": "zahlen → die ___",
+         "loesung": [
+          "Zahlung"
+         ]
+        },
+        {
+         "text": "entscheiden → die ___",
+         "loesung": [
+          "Entscheidung"
+         ]
+        },
+        {
+         "text": "sicher → die ___",
+         "loesung": [
+          "Sicherheit"
+         ]
+        },
+        {
+         "text": "möglich → die ___",
+         "loesung": [
+          "Möglichkeit"
+         ]
+        }
+       ],
+       "regel": "Aus Verben werden oft Nomen auf -ung. Aus Adjektiven werden Nomen auf -heit oder -keit (-keit oft nach -lich, -ig, -bar). Alle drei Endungen sind feminin: die."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Präpositionen und Fälle",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Man könnte mit … Handy bezahlen.",
+         "optionen": [
+          "das",
+          "dem",
+          "den"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Das Geld kommt von … Zentralbank.",
+         "optionen": [
+          "der",
+          "die",
+          "den"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Staaten haben sich auf … Regeln geeinigt.",
+         "optionen": [
+          "den",
+          "der",
+          "die"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "Geschäfte nehmen Bargeld mit wenigen … an.",
+         "optionen": [
+          "Ausnahmen",
+          "Ausnahme",
+          "Ausnahmes"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "mit und von + Dativ (mit dem Handy, von der Bank). sich einigen auf + Akkusativ (auf die Regeln)."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden: Nebensatz",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Es",
+          "ist",
+          "noch",
+          "unklar,",
+          "wie",
+          "viel",
+          "Geld",
+          "man",
+          "darf",
+          "besitzen."
+         ],
+         "fehler": 8,
+         "korrektur": "Es ist noch unklar, wie viel Geld man besitzen darf.",
+         "erkl": "Im Nebensatz steht das konjugierte Verb (darf) ganz am Ende."
+        },
+        {
+         "woerter": [
+          "Lagarde",
+          "sagt,",
+          "dass",
+          "das",
+          "Limit",
+          "liegt",
+          "bei",
+          "rund",
+          "3000",
+          "Euro."
+         ],
+         "fehler": 5,
+         "korrektur": "Lagarde sagt, dass das Limit bei rund 3000 Euro liegt.",
+         "erkl": "dass-Satz: Das Verb (liegt) steht am Ende."
+        },
+        {
+         "woerter": [
+          "Ich",
+          "zahle",
+          "bar,",
+          "weil",
+          "ich",
+          "habe",
+          "gern",
+          "Münzen",
+          "in",
+          "der",
+          "Tasche."
+         ],
+         "fehler": 5,
+         "korrektur": "Ich zahle bar, weil ich gern Münzen in der Tasche habe.",
+         "erkl": "weil-Satz: Das Verb (habe) steht am Ende."
+        }
+       ]
+      }
+     ],
+     "diskussion": [
+      "Zahlst du lieber bar, mit Karte oder mit dem Handy? Warum?",
+      "Würdest du den digitalen Euro benutzen? Was spricht dafür, was dagegen?",
+      "Wie wichtig ist Bargeld in Frankreich oder in Belgien?"
+     ]
+    },
+    {
+     "kategorie": "Welt",
+     "titel": "Australien: Ein Jahr Social-Media-Verbot für Jugendliche",
+     "text": "Vor genau einem Jahr hat Australien ein strenges Gesetz eingeführt: Jugendliche unter 16 Jahren dürfen bei vielen sozialen Netzwerken kein eigenes Konto mehr haben. Die Plattformen müssen das kontrollieren, sonst drohen ihnen hohe Geldstrafen.\n\nJetzt ziehen Fachleute eine erste Bilanz, und sie fällt gemischt aus. Laut der Regierung wurden Millionen Konten gesperrt, gelöscht oder eingeschränkt. Eine kleine Studie mit rund 280 Jugendlichen zeigt aber, dass die meisten von ihnen soziale Medien fast genauso oft nutzen wie vorher. Nach Angaben der australischen Aufsichtsbehörde ist der Anteil der 10- bis 15-Jährigen mit eigenem Konto trotzdem gesunken, von etwa 52 auf 42 Prozent. Ob das Verbot der psychischen Gesundheit der Jugendlichen wirklich hilft, können die Forscherinnen und Forscher noch nicht sagen. Auch andere Länder in Europa diskutieren über ähnliche Regeln.",
+     "vokabeln": [
+      {
+       "de": "einführen",
+       "im_text": "eingeführt",
+       "erkl": "etwas Neues zum ersten Mal gelten lassen oder benutzen"
+      },
+      {
+       "de": "drohen",
+       "im_text": "drohen",
+       "erkl": "etwas Schlechtes kann bald passieren"
+      },
+      {
+       "de": "die Bilanz",
+       "im_text": "Bilanz",
+       "erkl": "ein Rückblick: Was war gut, was war schlecht?"
+      },
+      {
+       "de": "sperren",
+       "im_text": "gesperrt",
+       "erkl": "so machen, dass man etwas nicht mehr benutzen kann"
+      },
+      {
+       "de": "der Anteil",
+       "im_text": "Anteil",
+       "erkl": "ein Teil von einer Gruppe, oft in Prozent"
+      },
+      {
+       "de": "die Aufsichtsbehörde",
+       "im_text": "Aufsichtsbehörde",
+       "erkl": "ein Amt, das kontrolliert, ob Regeln eingehalten werden"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was dürfen Jugendliche unter 16 in Australien seit einem Jahr nicht mehr?",
+       "optionen": [
+        "ein Handy kaufen",
+        "ein eigenes Konto bei vielen sozialen Netzwerken haben",
+        "im Internet surfen"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Laut einer kleinen Studie nutzen die meisten Jugendlichen soziale Medien jetzt viel seltener.",
+       "richtig": false,
+       "erkl": "Die meisten nutzen sie fast genauso oft wie vorher."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Anteil der 10- bis 15-Jährigen mit Konto ist auf etwa 42 Prozent gesunken.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was wissen die Forscher noch nicht?",
+       "loesung": "Ob das Verbot der psychischen Gesundheit der Jugendlichen wirklich hilft."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Trennbare Verben",
+       "anweisung": "Ergänze die fehlende Vorsilbe.",
+       "items": [
+        {
+         "text": "einführen: Australien führte das Gesetz vor einem Jahr ___.",
+         "loesung": [
+          "ein"
+         ]
+        },
+        {
+         "text": "ausfallen: Die Bilanz fällt gemischt ___.",
+         "loesung": [
+          "aus"
+         ]
+        },
+        {
+         "text": "zurückgehen: Der Anteil der Konten geht ___.",
+         "loesung": [
+          "zurück"
+         ]
+        },
+        {
+         "text": "aufhören: Viele Jugendliche hören nicht mit Instagram ___.",
+         "loesung": [
+          "auf"
+         ]
+        },
+        {
+         "text": "anmelden: Man meldet sich bei der Plattform mit Name und Alter ___.",
+         "loesung": [
+          "an"
+         ]
+        }
+       ],
+       "regel": "Bei trennbaren Verben steht die Vorsilbe im Hauptsatz (Präsens, Präteritum) ganz am Ende: Australien führte das Gesetz ein."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle das richtige Hilfsverb.",
+       "items": [
+        {
+         "text": "Der Anteil … auf 42 Prozent gesunken.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Plattformen … Millionen Konten gesperrt.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Regierung … das Gesetz vor einem Jahr eingeführt.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Viele Jugendliche … trotzdem online geblieben.",
+         "optionen": [
+          "sind",
+          "haben"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Perfekt mit sein: Bewegung oder Veränderung (sinken, steigen, fahren) und bleiben, sein, werden. Sonst: haben."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz: Internet",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Konto",
+         "der persönliche Zugang zu einer Plattform"
+        ],
+        [
+         "löschen",
+         "etwas für immer entfernen"
+        ],
+        [
+         "die Plattform",
+         "eine Seite oder App wie Instagram oder TikTok"
+        ],
+        [
+         "online sein",
+         "mit dem Internet verbunden sein"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Findest du ein Social-Media-Verbot für Jugendliche unter 16 sinnvoll?",
+      "Ab welchem Alter sollten Kinder ein eigenes Handy haben?",
+      "Wie viel Zeit verbringst du pro Tag in sozialen Netzwerken?"
+     ]
+    },
+    {
+     "kategorie": "Sport",
+     "titel": "Champions League: Dortmund schlägt Inter in letzter Minute",
+     "text": "Borussia Dortmund hat am Mittwochabend in der Champions League einen wichtigen Sieg gefeiert. Gegen Inter Mailand gewann die Mannschaft mit 2:1 – und das erst in der Nachspielzeit.\n\nKurz vor der Pause brachte Federico Dimarco die Gäste aus Italien in Führung. In der zweiten Halbzeit wurde der eingewechselte Maximilian Beier im Strafraum vom Torwart der Mailänder zu Fall gebracht. Der Schiedsrichter gab Elfmeter, und Serhou Guirassy verwandelte zum 1:1. In der Nachspielzeit lief Beier nach einem langen Ball allein auf das Tor zu und schoss den Ball ins leere Netz. Nach dem Spiel sprach er von einem sehr emotionalen Moment. Dortmund hat jetzt 13 Punkte und steht in der Tabelle auf Platz sechs. Damit hat der Verein den direkten Weg ins Achtelfinale selbst in der Hand.",
+     "vokabeln": [
+      {
+       "de": "die Nachspielzeit",
+       "im_text": "Nachspielzeit",
+       "erkl": "die Minuten, die der Schiedsrichter nach der normalen Spielzeit noch spielen lässt"
+      },
+      {
+       "de": "in Führung bringen",
+       "im_text": "in Führung",
+       "erkl": "das erste Tor schießen, sodass die eigene Mannschaft vorne liegt"
+      },
+      {
+       "de": "einwechseln",
+       "im_text": "eingewechselte",
+       "erkl": "einen Spieler während des Spiels neu auf das Feld schicken"
+      },
+      {
+       "de": "der Strafraum",
+       "im_text": "Strafraum",
+       "erkl": "der große Bereich vor dem Tor; ein Foul dort gibt Elfmeter"
+      },
+      {
+       "de": "verwandeln",
+       "im_text": "verwandelte",
+       "erkl": "hier: einen Elfmeter schießen und ein Tor machen"
+      },
+      {
+       "de": "das Achtelfinale",
+       "im_text": "Achtelfinale",
+       "erkl": "die Runde mit den letzten 16 Mannschaften"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer hat das Siegtor für Dortmund geschossen?",
+       "optionen": [
+        "Serhou Guirassy",
+        "Federico Dimarco",
+        "Maximilian Beier"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Inter Mailand hat das erste Tor geschossen.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Guirassy hat den Ausgleich mit einem Kopfball erzielt.",
+       "richtig": false,
+       "erkl": "Er hat einen Elfmeter verwandelt."
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum gab der Schiedsrichter Elfmeter?",
+       "loesung": "Weil Beier im Strafraum vom Torwart zu Fall gebracht wurde."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie viele Punkte hat Dortmund jetzt?",
+         "13"
+        ],
+        [
+         "Auf welchem Platz steht Dortmund?",
+         "auf Platz sechs"
+        ],
+        [
+         "Wann fiel das Siegtor?",
+         "in der Nachspielzeit"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle das richtige Hilfsverb.",
+       "items": [
+        {
+         "text": "Beier … allein auf das Tor gelaufen.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Der Schiedsrichter … Elfmeter gegeben.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Beier … im Strafraum gefallen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Dortmund … das Spiel 2:1 gewonnen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "laufen und fallen: Bewegung → Perfekt mit sein. geben und gewinnen: Perfekt mit haben."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Schiedsrichter-Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Elfmeter",
+         "ein Strafstoß vom Punkt vor dem Tor"
+        ],
+        [
+         "das Foul",
+         "ein Spieler wird regelwidrig gestoppt"
+        ],
+        [
+         "die Halbzeit",
+         "eine der beiden Hälften eines Spiels"
+        ],
+        [
+         "der Ausgleich",
+         "das Tor zum Unentschieden"
+        ]
+       ]
+      },
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden: Nebensatz",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Der",
+          "Schiedsrichter",
+          "pfiff,",
+          "weil",
+          "der",
+          "Torwart",
+          "hatte",
+          "Beier",
+          "gefoult."
+         ],
+         "fehler": 6,
+         "korrektur": "Der Schiedsrichter pfiff, weil der Torwart Beier gefoult hatte.",
+         "erkl": "weil-Satz: Das konjugierte Verb (hatte) steht am Ende."
+        },
+        {
+         "woerter": [
+          "Die",
+          "Fans",
+          "hofften,",
+          "dass",
+          "Dortmund",
+          "noch",
+          "gewinnt",
+          "das",
+          "Spiel."
+         ],
+         "fehler": 6,
+         "korrektur": "Die Fans hofften, dass Dortmund das Spiel noch gewinnt.",
+         "erkl": "dass-Satz: Das Verb steht am Ende."
+        },
+        {
+         "woerter": [
+          "Als",
+          "Beier",
+          "schoss",
+          "das",
+          "2:1,",
+          "jubelte",
+          "das",
+          "Stadion."
+         ],
+         "fehler": 2,
+         "korrektur": "Als Beier das 2:1 schoss, jubelte das Stadion.",
+         "erkl": "als-Satz: Das Verb (schoss) steht am Ende des Nebensatzes."
+        }
+       ]
+      }
+     ],
+     "diskussion": [
+      "Hättest du als Schiedsrichter in dieser Situation auch Elfmeter gegeben?",
+      "Ist ein Sieg in letzter Minute schöner als ein klarer Sieg? Warum?",
+      "Welche Mannschaft gewinnt deiner Meinung nach in diesem Jahr die Champions League?"
+     ]
+    },
+    {
+     "kategorie": "Geschichte",
+     "titel": "Vor 2,6 Millionen Jahren: Frühmenschen zerlegten einen Elefanten",
+     "text": "Frühe Menschen haben vielleicht schon vor rund 2,6 Millionen Jahren Elefanten zerlegt. Das berichtet ein internationales Forschungsteam im Fachmagazin „Nature“. An einer Fundstelle in der Region Afar in Äthiopien entdeckten die Forscher die Knochen eines ausgewachsenen Elefanten, der etwa zehn Tonnen wog. Rund um das Skelett lagen Hunderte Steinwerkzeuge.\n\nDie Forscher glauben, dass unsere Vorfahren Steine zum toten Tier getragen und dort scharfe Werkzeuge hergestellt haben. Damit haben sie wahrscheinlich das Fleisch von den Knochen geschnitten. Der Elefant ist vermutlich eines natürlichen Todes gestorben und wurde nicht gejagt. Das Team sagt aber selbst, dass noch weitere Untersuchungen nötig sind: Die direkte Verbindung zwischen Werkzeugen und Tier sind bisher nur vier mögliche Schnittspuren an einer Rippe. Trotzdem wäre es der älteste bekannte Fund dieser Art.",
+     "vokabeln": [
+      {
+       "de": "zerlegen",
+       "im_text": "zerlegt",
+       "erkl": "ein Ganzes in viele Teile schneiden"
+      },
+      {
+       "de": "die Fundstelle",
+       "im_text": "Fundstelle",
+       "erkl": "der Ort, an dem man etwas Altes gefunden hat"
+      },
+      {
+       "de": "ausgewachsen",
+       "im_text": "ausgewachsenen",
+       "erkl": "ganz groß, nicht mehr jung"
+      },
+      {
+       "de": "der Vorfahre",
+       "im_text": "Vorfahren",
+       "erkl": "ein Mensch aus der Familie, der sehr lange vor uns gelebt hat"
+      },
+      {
+       "de": "herstellen",
+       "im_text": "hergestellt",
+       "erkl": "etwas machen oder produzieren"
+      },
+      {
+       "de": "die Schnittspur",
+       "im_text": "Schnittspuren",
+       "erkl": "eine kleine Linie, die ein Messer oder Werkzeug hinterlässt"
+      },
+      {
+       "de": "die Rippe",
+       "im_text": "Rippe",
+       "erkl": "ein gebogener Knochen im Brustkorb"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo wurde der Elefant gefunden?",
+       "optionen": [
+        "in Kenia",
+        "in Äthiopien",
+        "in Tansania"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Frühmenschen haben den Elefanten wahrscheinlich gejagt.",
+       "richtig": false,
+       "erkl": "Er ist vermutlich eines natürlichen Todes gestorben."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Neben dem Skelett lagen Hunderte Steinwerkzeuge.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum sind noch weitere Untersuchungen nötig?",
+       "loesung": "Weil die direkte Verbindung zwischen Werkzeugen und Elefant bisher nur vier mögliche Schnittspuren an einer Rippe sind."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wiederholung (07.12.): Geschäfte",
+       "anweisung": "Was kauft man wo?",
+       "paare": [
+        [
+         "die Metzgerei",
+         "Fleisch und Wurst"
+        ],
+        [
+         "die Bäckerei",
+         "Brot und Brötchen"
+        ],
+        [
+         "der Buchladen",
+         "Romane und Wörterbücher"
+        ],
+        [
+         "der Fischladen",
+         "Lachs und Forelle"
+        ]
+       ],
+       "regel": "Wiederholung (07.12.): die Metzgerei, die Bäckerei, der Buchladen. Vor 2,6 Millionen Jahren gab es noch keine Metzgerei – die Frühmenschen haben das Fleisch selbst geschnitten."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Präpositionen und Fälle",
+       "anweisung": "Ergänze den Artikel.",
+       "items": [
+        {
+         "text": "Die Steine lagen rund um ___ Skelett. (das)",
+         "loesung": [
+          "das"
+         ]
+        },
+        {
+         "text": "Die Forscher arbeiteten an ___ Fundstelle in Äthiopien. (eine)",
+         "loesung": [
+          "einer"
+         ]
+        },
+        {
+         "text": "Sie schnitten das Fleisch von ___ Knochen. (die, Plural)",
+         "loesung": [
+          "den"
+         ]
+        },
+        {
+         "text": "Es gibt Schnittspuren an ___ Rippe. (eine)",
+         "loesung": [
+          "einer"
+         ]
+        },
+        {
+         "text": "Die Menschen trugen Steine zu ___ toten Tier. (das)",
+         "loesung": [
+          "dem"
+         ]
+        }
+       ],
+       "regel": "um + Akkusativ (um das Skelett). von, zu + Dativ (von den Knochen, zu dem/zum Tier). an + Dativ, wenn man fragt: Wo? (an einer Rippe)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle das richtige Hilfsverb.",
+       "items": [
+        {
+         "text": "Der Elefant … eines natürlichen Todes gestorben.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Frühmenschen … Werkzeuge hergestellt.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Das Team … nach Äthiopien gereist.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Forscher … die Knochen genau untersucht.",
+         "optionen": [
+          "sind",
+          "haben"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "sterben und reisen: Veränderung/Bewegung → sein. herstellen, untersuchen: haben."
+      }
+     ],
+     "diskussion": [
+      "Was glaubst du: Warum war Fleisch für die frühen Menschen so wichtig?",
+      "Welche Epoche der Geschichte findest du am spannendsten?",
+      "Würdest du gern einmal bei einer Ausgrabung mitarbeiten?"
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Peru: Mumie „Panchita“ ist fast 7000 Jahre alt",
+     "text": "In Lima, der Hauptstadt von Peru, haben Forscher das Alter einer besonderen Mumie bestimmt. Die Mumie wird „Panchita“ genannt. Sie wurde 2018 in einer alten Tempelanlage im Stadtteil Rímac gefunden. Es handelt sich um eine junge Frau, die beim Tod etwa 15 bis 18 Jahre alt war.\n\nZuerst schätzten die Archäologen, dass sie rund 3500 Jahre alt ist. Doch eine Radiokarbon-Untersuchung in einem Labor in den USA ergab ein ganz anderes Ergebnis: Panchita lebte um 4800 vor Christus, also vor fast 7000 Jahren. Für die Untersuchung nahmen die Wissenschaftler eine kleine Probe von ihrer Kopfhaut. Damit ist sie die älteste sicher datierte Mumie aus der Region Lima. Andere datierte Mumien aus der Gegend sind etwa 2000 Jahre jünger. Die Studie ist Ende November in einer Fachzeitschrift für Archäologie erschienen.",
+     "vokabeln": [
+      {
+       "de": "bestimmen",
+       "im_text": "bestimmt",
+       "erkl": "genau herausfinden"
+      },
+      {
+       "de": "die Tempelanlage",
+       "im_text": "Tempelanlage",
+       "erkl": "ein großer Ort mit Gebäuden für religiöse Feste"
+      },
+      {
+       "de": "schätzen",
+       "im_text": "schätzten",
+       "erkl": "ungefähr sagen, ohne genau zu messen"
+      },
+      {
+       "de": "die Probe",
+       "im_text": "Probe",
+       "erkl": "ein kleines Stück, das man im Labor untersucht"
+      },
+      {
+       "de": "die Kopfhaut",
+       "im_text": "Kopfhaut",
+       "erkl": "die Haut auf dem Kopf, unter den Haaren"
+      },
+      {
+       "de": "datieren",
+       "im_text": "datierte",
+       "erkl": "das Alter oder das Datum von etwas bestimmen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie alt ist Panchita nach der neuen Untersuchung ungefähr?",
+       "optionen": [
+        "3500 Jahre",
+        "fast 7000 Jahre",
+        "2000 Jahre"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Panchita war beim Tod eine alte Frau.",
+       "richtig": false,
+       "erkl": "Sie war etwa 15 bis 18 Jahre alt."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Für den Test hat man eine Probe von der Kopfhaut genommen.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum ist Panchita für die Region Lima besonders?",
+       "loesung": "Sie ist die älteste sicher datierte Mumie aus der Region Lima."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -ung, -heit, -keit",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "untersuchen → die ___",
+         "loesung": [
+          "Untersuchung"
+         ]
+        },
+        {
+         "text": "schätzen → die ___",
+         "loesung": [
+          "Schätzung"
+         ]
+        },
+        {
+         "text": "entdecken → die ___",
+         "loesung": [
+          "Entdeckung"
+         ]
+        },
+        {
+         "text": "wahr → die ___",
+         "loesung": [
+          "Wahrheit"
+         ]
+        },
+        {
+         "text": "genau → die ___",
+         "loesung": [
+          "Genauigkeit"
+         ]
+        }
+       ],
+       "regel": "Verb → -ung (untersuchen → die Untersuchung). Adjektiv → -heit (wahr → die Wahrheit) oder -keit (genau → die Genauigkeit)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Präpositionen und Fälle",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Die Mumie kommt aus … Region Lima.",
+         "optionen": [
+          "die",
+          "der",
+          "den"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Probe wurde in … Labor in den USA untersucht.",
+         "optionen": [
+          "einem",
+          "ein",
+          "einen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Panchita lebte vor fast 7000 … .",
+         "optionen": [
+          "Jahre",
+          "Jahr",
+          "Jahren"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "Die Studie erschien in … Fachzeitschrift.",
+         "optionen": [
+          "eine",
+          "einer",
+          "einen"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "aus, vor (zeitlich) + Dativ. in + Dativ bei der Frage Wo? (in einem Labor, in einer Zeitschrift). Dativ Plural: -n (vor 7000 Jahren)."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden: Nebensatz",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Die",
+          "Forscher",
+          "dachten,",
+          "dass",
+          "die",
+          "Mumie",
+          "ist",
+          "3500",
+          "Jahre",
+          "alt."
+         ],
+         "fehler": 6,
+         "korrektur": "Die Forscher dachten, dass die Mumie 3500 Jahre alt ist.",
+         "erkl": "dass-Satz: Das Verb (ist) steht am Ende."
+        },
+        {
+         "woerter": [
+          "Man",
+          "weiß",
+          "jetzt,",
+          "wann",
+          "Panchita",
+          "hat",
+          "gelebt."
+         ],
+         "fehler": 5,
+         "korrektur": "Man weiß jetzt, wann Panchita gelebt hat.",
+         "erkl": "Indirekte Frage: Das konjugierte Verb (hat) steht ganz am Ende."
+        },
+        {
+         "woerter": [
+          "Sie",
+          "starb,",
+          "als",
+          "sie",
+          "war",
+          "etwa",
+          "16",
+          "Jahre",
+          "alt."
+         ],
+         "fehler": 4,
+         "korrektur": "Sie starb, als sie etwa 16 Jahre alt war.",
+         "erkl": "als-Satz: Das Verb (war) steht am Ende."
+        }
+       ]
+      }
+     ],
+     "diskussion": [
+      "Warum, glaubst du, haben Menschen früher ihre Toten mumifiziert?",
+      "Sollte man Mumien in Museen ausstellen? Was spricht dafür, was dagegen?",
+      "Welche Methode zur Altersbestimmung kennst du aus der Medizin oder der Naturwissenschaft?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-09",
    "nachrichten": [
     {
@@ -5704,1016 +6712,6 @@ window.NACHRICHTEN = {
        ],
        "regel": "Verb → -ung. Adjektiv → -heit oder -keit (möglich → Möglichkeit)."
       }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-02",
-   "nachrichten": [
-    {
-     "kategorie": "Politik",
-     "titel": "Deutschland: Ein Deckel für die Spritpreise",
-     "text": "Autofahrer in Deutschland sollen ab Januar beim Tanken entlastet werden. Die Bundesregierung hat sich auf einen sogenannten Spritpreisdeckel geeinigt. Das bedeutet: Für Benzin und Diesel soll es einen Höchstpreis geben, den die Tankstellen nicht überschreiten dürfen. Das Kabinett soll den Plan heute beschließen.\n\nDer Deckel soll den Tankrabatt ersetzen, der Ende des Jahres ausläuft. In der Regierung war lange umstritten, wie stark er wirken soll. Finanzminister Lars Klingbeil (SPD) wollte die Fahrer stärker entlasten, Wirtschaftsministerin Katherina Reiche (CDU) war vorsichtiger, weil sie sich Sorgen um die Versorgung macht. Herausgekommen ist ein Kompromiss. An Autobahnen dürfen die Preise etwas höher sein. Fertig ist der Plan aber noch nicht: Auch Bundestag und Bundesrat müssen zustimmen.",
-     "vokabeln": [
-      {
-       "de": "entlasten",
-       "im_text": "entlastet",
-       "erkl": "jemandem eine Last abnehmen, hier: dafür sorgen, dass jemand weniger zahlen muss"
-      },
-      {
-       "de": "der Höchstpreis",
-       "im_text": "Höchstpreis",
-       "erkl": "der höchste Preis, der erlaubt ist"
-      },
-      {
-       "de": "überschreiten",
-       "im_text": "überschreiten",
-       "erkl": "über eine Grenze gehen"
-      },
-      {
-       "de": "ersetzen",
-       "im_text": "ersetzen",
-       "erkl": "an die Stelle von etwas anderem setzen"
-      },
-      {
-       "de": "auslaufen",
-       "im_text": "ausläuft",
-       "erkl": "zu Ende gehen, nicht mehr gelten (z. B. eine Regel)"
-      },
-      {
-       "de": "umstritten",
-       "im_text": "umstritten",
-       "erkl": "viele Leute haben dazu verschiedene Meinungen"
-      },
-      {
-       "de": "der Kompromiss",
-       "im_text": "Kompromiss",
-       "erkl": "eine Lösung, bei der beide Seiten etwas nachgeben"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was ist ein Spritpreisdeckel?",
-       "optionen": [
-        "ein neuer Deckel für den Tank",
-        "ein Höchstpreis für Benzin und Diesel",
-        "eine neue Steuer auf Benzin"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Tankrabatt läuft Ende des Jahres aus.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Spritpreisdeckel gilt schon heute.",
-       "richtig": false,
-       "erkl": "Das Kabinett soll ihn heute beschließen, gelten soll er ab Januar. Bundestag und Bundesrat müssen noch zustimmen."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Ab wann soll der Deckel gelten?",
-         "ab Januar"
-        ],
-        [
-         "Wo dürfen die Preise höher sein?",
-         "an Autobahnen"
-        ],
-        [
-         "Wer muss noch zustimmen?",
-         "Bundestag und Bundesrat"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum war die Wirtschaftsministerin vorsichtiger?",
-       "loesung": "Weil sie sich Sorgen um die Versorgung macht."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen und Fälle",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Seit ___ Sommer sind die Preise hoch.",
-         "optionen": [
-          "den",
-          "dem",
-          "der"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Viele fahren mit ___ Auto zur Arbeit.",
-         "optionen": [
-          "dem",
-          "das",
-          "den"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Für ___ Autofahrerin ist der Deckel eine Entlastung.",
-         "optionen": [
-          "den",
-          "der",
-          "die"
-         ],
-         "richtig": 2
-        },
-        {
-         "text": "An ___ Autobahn ist Benzin teurer.",
-         "optionen": [
-          "der",
-          "die",
-          "den"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "seit, mit, an (wo?) + Dativ. für + Akkusativ (die Autofahrerin)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: -ung",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "entlasten → die ___",
-         "loesung": [
-          "Entlastung"
-         ]
-        },
-        {
-         "text": "versorgen → die ___",
-         "loesung": [
-          "Versorgung"
-         ]
-        },
-        {
-         "text": "regieren → die ___",
-         "loesung": [
-          "Regierung"
-         ]
-        },
-        {
-         "text": "sich einigen → die ___",
-         "loesung": [
-          "Einigung"
-         ]
-        }
-       ],
-       "regel": "Verb ohne -en + -ung = Nomen. Alle Nomen auf -ung sind feminin: die Entlastung."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Die Ministerin war vorsichtig, weil sie …",
-         "optionen": [
-          "macht sich Sorgen.",
-          "sich Sorgen macht."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Es ist noch unklar, ob …",
-         "optionen": [
-          "der Bundestag zustimmt.",
-          "stimmt der Bundestag zu."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der Deckel kommt nur, wenn …",
-         "optionen": [
-          "zustimmen alle.",
-          "alle zustimmen."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Im Nebensatz (dass, weil, wenn, ob, bis) steht das konjugierte Verb am Ende. Trennbare Verben stehen dort zusammen: zustimmt."
-      }
-     ],
-     "diskussion": [
-      "Ist ein Höchstpreis für Benzin eine gute Idee? Warum (nicht)?",
-      "Wie wichtig ist das Auto in deinem Alltag?",
-      "Was sollte der Staat tun, wenn Energie sehr teuer ist?"
-     ]
-    },
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Lagarde soll an die Spitze des Weltwirtschaftsforums",
-     "text": "Christine Lagarde, die Präsidentin der Europäischen Zentralbank (EZB), hat offenbar schon einen neuen Job gefunden. Laut Berichten der Nachrichtenagenturen Bloomberg und Reuters soll sie Vorsitzende des Weltwirtschaftsforums (WEF) werden. Der Stiftungsrat des Forums könnte sie schon am Freitag wählen – also noch vor dem großen Treffen in Davos im Januar. Offiziell bestätigt ist das aber noch nicht.\n\nLagarde hatte im Oktober angekündigt, dass sie die EZB früher verlassen wird, nämlich am 7. Februar 2027. Ihr Nachfolger soll der Spanier Pablo Hernández de Cos werden. Lagarde ist eine erfahrene Managerin: Vor der EZB hat sie acht Jahre lang den Internationalen Währungsfonds geleitet. Im Stiftungsrat des WEF sitzt sie schon seit 2008. Sie soll die einzige Kandidatin sein.",
-     "vokabeln": [
-      {
-       "de": "offenbar",
-       "im_text": "offenbar",
-       "erkl": "es sieht so aus, aber man weiß es nicht ganz sicher"
-      },
-      {
-       "de": "die Vorsitzende",
-       "im_text": "Vorsitzende",
-       "erkl": "die Frau, die eine Gruppe oder Organisation leitet"
-      },
-      {
-       "de": "bestätigen",
-       "im_text": "bestätigt",
-       "erkl": "sagen, dass etwas wirklich stimmt"
-      },
-      {
-       "de": "ankündigen",
-       "im_text": "angekündigt",
-       "erkl": "vorher sagen, dass etwas passieren wird"
-      },
-      {
-       "de": "der Nachfolger",
-       "im_text": "Nachfolger",
-       "erkl": "die Person, die nach jemandem eine Aufgabe übernimmt"
-      },
-      {
-       "de": "erfahren",
-       "im_text": "erfahrene",
-       "erkl": "hat etwas schon oft gemacht und kann es deshalb gut"
-      },
-      {
-       "de": "leiten",
-       "im_text": "geleitet",
-       "erkl": "der Chef oder die Chefin von etwas sein"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann könnte Lagarde gewählt werden?",
-       "optionen": [
-        "am Freitag",
-        "im Januar in Davos",
-        "am 7. Februar 2027"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Lagarde bleibt bis zum normalen Ende ihrer Amtszeit bei der EZB.",
-       "richtig": false,
-       "erkl": "Sie verlässt die EZB früher, am 7. Februar 2027."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Laut den Berichten gibt es keine andere Kandidatin und keinen anderen Kandidaten.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer soll neuer Chef der EZB werden?",
-         "Pablo Hernández de Cos"
-        ],
-        [
-         "Seit wann sitzt Lagarde im Stiftungsrat?",
-         "seit 2008"
-        ],
-        [
-         "Wo findet das große Treffen im Januar statt?",
-         "in Davos"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Was hat Lagarde vor der EZB gemacht?",
-       "loesung": "Sie hat acht Jahre lang den Internationalen Währungsfonds geleitet."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben im Perfekt",
-       "anweisung": "Setze das Partizip ein.",
-       "items": [
-        {
-         "text": "Lagarde hat ihren Abschied im Oktober ___. (ankündigen)",
-         "loesung": [
-          "angekündigt"
-         ]
-        },
-        {
-         "text": "Hast du dein Handy schon ___? (aufladen)",
-         "loesung": [
-          "aufgeladen"
-         ]
-        },
-        {
-         "text": "Die Bank hat alle Mitarbeiter zu einer Feier ___. (einladen)",
-         "loesung": [
-          "eingeladen"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (30.11.): auf-ge-laden, ein-ge-laden, an-ge-kündigt – das ge- steht in der Mitte."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle das richtige Hilfsverb.",
-       "items": [
-        {
-         "text": "Lagarde ___ 2008 in den Stiftungsrat gekommen.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Sie ___ den Währungsfonds acht Jahre lang geleitet.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Nachricht ___ schnell um die Welt gegangen.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Reuters ___ über die Wahl berichtet.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "sein: Bewegung oder Veränderung (kommen, gehen). haben: die meisten Verben (leiten, berichten)."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wörter rund um Ämter",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Vorsitzende",
-         "leitet eine Organisation"
-        ],
-        [
-         "der Nachfolger",
-         "übernimmt danach die Aufgabe"
-        ],
-        [
-         "die Kandidatin",
-         "möchte gewählt werden"
-        ],
-        [
-         "der Stiftungsrat",
-         "entscheidet über eine Stiftung"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Ist es in Ordnung, wenn Bankchefs oder Politiker direkt in einen neuen Spitzenjob wechseln?",
-      "Würdest du lieber in einer großen Organisation arbeiten oder in einer kleinen Firma?"
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "DFB-Pokal: Kiel überrascht, Bayern feiert",
-     "text": "Im Achtelfinale des DFB-Pokals hat es am Dienstag eine große Überraschung gegeben. Der Zweitligist Holstein Kiel hat den Bundesligisten 1. FC Köln mit 5:2 besiegt. Dabei sah es zwischendurch schon nach einer Wende aus: Köln hat einen Rückstand von zwei Toren aufgeholt und zum 2:2 ausgeglichen. Danach haben die Kieler aber noch dreimal getroffen, zweimal davon der Spieler De Regt.\n\nKeine Probleme hatte der FC Bayern München. Gegen Hertha BSC, den Tabellenführer der zweiten Liga, hat er 6:1 gewonnen. Schon nach zwölf Minuten stand es durch Tore von Michael Olise und Joshua Kimmich 2:0. Aleksandar Pavlović hat sogar drei Tore geschossen. Auch Stuttgart ist weiter, Mönchengladbach dagegen ist gegen Darmstadt ausgeschieden. Heute folgen die restlichen Spiele, unter anderem Frankfurt gegen Dortmund.",
-     "vokabeln": [
-      {
-       "de": "das Achtelfinale",
-       "im_text": "Achtelfinale",
-       "erkl": "die Runde mit den letzten 16 Mannschaften"
-      },
-      {
-       "de": "der Zweitligist",
-       "im_text": "Zweitligist",
-       "erkl": "eine Mannschaft aus der zweiten Liga"
-      },
-      {
-       "de": "besiegen",
-       "im_text": "besiegt",
-       "erkl": "gegen jemanden gewinnen"
-      },
-      {
-       "de": "die Wende",
-       "im_text": "Wende",
-       "erkl": "hier: Das Spiel dreht sich, die andere Mannschaft kommt zurück."
-      },
-      {
-       "de": "der Rückstand",
-       "im_text": "Rückstand",
-       "erkl": "man hat weniger Tore als der Gegner"
-      },
-      {
-       "de": "aufholen",
-       "im_text": "aufgeholt",
-       "erkl": "einen Rückstand kleiner machen oder ganz wegmachen"
-      },
-      {
-       "de": "ausscheiden",
-       "im_text": "ausgeschieden",
-       "erkl": "nicht mehr im Wettbewerb dabei sein"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie ist das Spiel Kiel gegen Köln ausgegangen?",
-       "optionen": [
-        "2:2",
-        "5:2 für Kiel",
-        "5:2 für Köln"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Bayern hatte gegen Hertha große Probleme.",
-       "richtig": false,
-       "erkl": "Bayern hat 6:1 gewonnen und schon nach zwölf Minuten 2:0 geführt."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Pavlović hat drei Tore geschossen.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer hat für Kiel zweimal getroffen?",
-         "De Regt"
-        ],
-        [
-         "Gegen wen ist Gladbach ausgeschieden?",
-         "gegen Darmstadt"
-        ],
-        [
-         "Wer spielt heute gegen Dortmund?",
-         "Frankfurt"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum war Kiels Sieg eine Überraschung?",
-       "loesung": "Weil Kiel in der zweiten Liga spielt und Köln in der Bundesliga."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle das richtige Hilfsverb.",
-       "items": [
-        {
-         "text": "Köln ___ in der zweiten Halbzeit ausgeglichen.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Gladbach ___ gegen Darmstadt ausgeschieden.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Fans ___ mit dem Zug nach München gefahren.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Kiel ___ noch dreimal getroffen.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "sein: Bewegung oder Veränderung (fahren, ausscheiden). haben: die meisten Verben (ausgleichen, treffen)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben im Perfekt",
-       "anweisung": "Setze das Partizip ein.",
-       "items": [
-        {
-         "text": "Köln hat den Rückstand ___. (aufholen)",
-         "loesung": [
-          "aufgeholt"
-         ]
-        },
-        {
-         "text": "Ich habe meinen Akku vor dem Spiel ___. (aufladen)",
-         "loesung": [
-          "aufgeladen"
-         ]
-        },
-        {
-         "text": "Mein Freund hat mich zum Pokalspiel ___. (einladen)",
-         "loesung": [
-          "eingeladen"
-         ]
-        },
-        {
-         "text": "Gladbach ist im Achtelfinale ___. (ausscheiden)",
-         "loesung": [
-          "ausgeschieden"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (30.11.): aufladen → aufgeladen, einladen → eingeladen. Ebenso: aufgeholt, ausgeschieden."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "bezüglich + Genitiv",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Bezüglich ___ Spiels gegen Köln gab es viele Fragen.",
-         "optionen": [
-          "des",
-          "dem",
-          "den"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wir haben bezüglich ___ Schiedsrichters dieselbe Meinung.",
-         "optionen": [
-          "dem",
-          "des",
-          "der"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Bezüglich ___ Ergebnisses waren die Kölner sehr enttäuscht.",
-         "optionen": [
-          "das",
-          "dem",
-          "des"
-         ],
-         "richtig": 2
-        }
-       ],
-       "regel": "Wiederholung (30.11.): bezüglich + Genitiv: des Spiels, des Schiedsrichters, des Ergebnisses (der → der, das/der → des + -s)."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Fußballwörter",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "das Achtelfinale",
-         "die Runde der letzten 16"
-        ],
-        [
-         "der Zweitligist",
-         "spielt in der zweiten Liga"
-        ],
-        [
-         "der Ausgleich",
-         "Es steht wieder unentschieden."
-        ],
-        [
-         "ausscheiden",
-         "nicht mehr im Wettbewerb sein"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Warum gibt es im Pokal so oft Überraschungen?",
-      "Was ist für einen Schiedsrichter in einem Pokalspiel mit viel Druck besonders schwierig?",
-      "Welches Pokalspiel würdest du gern selbst leiten?"
-     ]
-    },
-    {
-     "kategorie": "Gesundheit",
-     "titel": "Sollen Patienten für unnötige Arztbesuche zahlen?",
-     "text": "Der Präsident der Bundesärztekammer, Klaus Reinhardt, hat einen umstrittenen Vorschlag gemacht. Patienten sollen in Zukunft selbst etwas bezahlen, wenn sie unnötig zum Arzt gehen. Das hat er der „Neuen Osnabrücker Zeitung“ gesagt.\n\nHintergrund ist ein Plan der Regierung: Die Hausarztpraxis soll für Patienten die erste Anlaufstelle werden. Der Hausarzt entscheidet dann, ob man zu einem Facharzt muss. Wer diesen Weg verlässt und selbst noch zu einem weiteren Arzt geht, könnte laut Reinhardt eine Gebühr zahlen. Er will das aber nicht sofort, sondern erst, wenn das neue System gut funktioniert.\n\nReinhardt sagt, dass die Deutschen sehr oft zum Arzt gehen – fast zehnmal pro Jahr. Er warnt aber auch: Eine Gebühr könnte Menschen treffen, die wegen langer Wartezeiten mehrere Praxen ausprobieren.",
-     "vokabeln": [
-      {
-       "de": "der Vorschlag",
-       "im_text": "Vorschlag",
-       "erkl": "eine Idee, die man anderen zur Diskussion gibt"
-      },
-      {
-       "de": "unnötig",
-       "im_text": "unnötig",
-       "erkl": "nicht nötig, man braucht es nicht"
-      },
-      {
-       "de": "die Anlaufstelle",
-       "im_text": "Anlaufstelle",
-       "erkl": "der Ort, zu dem man zuerst geht"
-      },
-      {
-       "de": "der Facharzt",
-       "im_text": "Facharzt",
-       "erkl": "ein Arzt für ein bestimmtes Gebiet, zum Beispiel für die Haut oder das Herz"
-      },
-      {
-       "de": "die Gebühr",
-       "im_text": "Gebühr",
-       "erkl": "Geld, das man für eine Leistung bezahlen muss"
-      },
-      {
-       "de": "die Wartezeit",
-       "im_text": "Wartezeiten",
-       "erkl": "die Zeit, in der man warten muss, bis man drankommt"
-      },
-      {
-       "de": "ausprobieren",
-       "im_text": "ausprobieren",
-       "erkl": "etwas testen, um zu sehen, ob es gut ist"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer soll laut Plan die erste Anlaufstelle sein?",
-       "optionen": [
-        "das Krankenhaus",
-        "die Hausarztpraxis",
-        "die Apotheke"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Reinhardt will die Gebühr sofort einführen.",
-       "richtig": false,
-       "erkl": "Er will warten, bis das neue System gut funktioniert."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Laut Reinhardt gehen die Deutschen fast zehnmal pro Jahr zum Arzt.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wen könnte eine Gebühr ungerecht treffen?",
-       "loesung": "Menschen, die wegen langer Wartezeiten mehrere Praxen ausprobieren."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: -ung, -heit, -keit",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "überweisen → die ___",
-         "loesung": [
-          "Überweisung"
-         ]
-        },
-        {
-         "text": "behandeln → die ___",
-         "loesung": [
-          "Behandlung"
-         ]
-        },
-        {
-         "text": "krank → die ___",
-         "loesung": [
-          "Krankheit"
-         ]
-        },
-        {
-         "text": "möglich → die ___",
-         "loesung": [
-          "Möglichkeit"
-         ]
-        }
-       ],
-       "regel": "Verb + -ung (die Überweisung), Adjektiv + -heit oder -keit (die Krankheit, die Möglichkeit). Alle sind feminin."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Reinhardt sagt, dass die Deutschen …",
-         "optionen": [
-          "sehr oft zum Arzt gehen.",
-          "gehen sehr oft zum Arzt."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Man zahlt vielleicht, wenn man …",
-         "optionen": [
-          "geht ohne Grund zum Facharzt.",
-          "ohne Grund zum Facharzt geht."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Er wartet, bis das neue System …",
-         "optionen": [
-          "gut funktioniert.",
-          "funktioniert gut."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Viele probieren mehrere Praxen aus, weil sie …",
-         "optionen": [
-          "müssen lange warten.",
-          "lange warten müssen."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Im Nebensatz (dass, weil, wenn, ob, bis) steht das konjugierte Verb am Ende."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "vertrauen + Dativ",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Ich vertraue ___ Hausarzt.",
-         "optionen": [
-          "meinen",
-          "meinem",
-          "mein"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Viele Patienten vertrauen ___ Ärztin sehr.",
-         "optionen": [
-          "die",
-          "der",
-          "den"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Vertraust du ___?",
-         "optionen": [
-          "mich",
-          "mir"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Wiederholung (30.11.): vertrauen + Dativ: Ich vertraue dir / meinem Arzt / der Ärztin."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Medizinwörter",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Hausarzt",
-         "der erste Arzt, zu dem man geht"
-        ],
-        [
-         "der Facharzt",
-         "ein Arzt für ein bestimmtes Gebiet"
-        ],
-        [
-         "die Überweisung",
-         "ein Schreiben für den Weg zum Facharzt"
-        ],
-        [
-         "die Praxis",
-         "der Ort, wo ein Arzt arbeitet"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Gehen die Menschen in deinem Land oft zum Arzt? Warum?",
-      "Findest du eine Gebühr für unnötige Arztbesuche fair?",
-      "Wie könnte man die Wartezeiten bei Fachärzten kürzer machen?"
-     ]
-    },
-    {
-     "kategorie": "Natur",
-     "titel": "Ein Tiefseewurm mit dem Namen Dolly Parton",
-     "text": "Forscher aus London und Göteborg haben eine neue Tierart aus der Tiefsee beschrieben – und ihr einen ungewöhnlichen Namen gegeben. Der Wurm heißt Bathyadmetella dollypartonae, nach der amerikanischen Country-Sängerin Dolly Parton. Der Grund: Seine langen Anhänge erinnern die Forscher an ihre blonden Locken. Mit dem Namen wollen sie außerdem ihre Musik und ihr soziales Engagement ehren.\n\nDas Tier ist nur 14 Millimeter lang. Gefunden wurde es schon 2008 bei einer britischen Expedition im Amundsenmeer in der Antarktis. Erst jetzt haben die Forscher es genau untersucht und als neue Art beschrieben. Es ist erst die zweite bekannte Art dieser Gattung. Die Westantarktis gilt als besonders gefährdet, weil das Meer dort wärmer wird. Deshalb ist es wichtig, die Tiere dort gut zu kennen.",
-     "vokabeln": [
-      {
-       "de": "die Tiefsee",
-       "im_text": "Tiefsee",
-       "erkl": "der sehr tiefe Teil des Meeres"
-      },
-      {
-       "de": "ungewöhnlich",
-       "im_text": "ungewöhnlichen",
-       "erkl": "nicht normal, selten"
-      },
-      {
-       "de": "der Anhang",
-       "im_text": "Anhänge",
-       "erkl": "hier: ein langes Teil, das am Körper des Tieres hängt"
-      },
-      {
-       "de": "die Locke",
-       "im_text": "Locken",
-       "erkl": "Haare, die eine runde Form haben"
-      },
-      {
-       "de": "ehren",
-       "im_text": "ehren",
-       "erkl": "zeigen, dass man jemanden sehr schätzt"
-      },
-      {
-       "de": "untersuchen",
-       "im_text": "untersucht",
-       "erkl": "genau anschauen und prüfen"
-      },
-      {
-       "de": "gefährdet",
-       "im_text": "gefährdet",
-       "erkl": "in Gefahr"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Warum heißt der Wurm nach Dolly Parton?",
-       "optionen": [
-        "Weil sie ihn gefunden hat.",
-        "Weil seine Anhänge an ihre Locken erinnern.",
-        "Weil er in den USA lebt."
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Wurm wurde erst 2026 gefunden.",
-       "richtig": false,
-       "erkl": "Er wurde schon 2008 gefunden, aber erst jetzt beschrieben."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Wurm ist nur 14 Millimeter lang.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo wurde der Wurm gefunden?",
-         "im Amundsenmeer in der Antarktis"
-        ],
-        [
-         "Woher kommen die Forscher?",
-         "aus London und Göteborg"
-        ],
-        [
-         "Warum ist die Westantarktis gefährdet?",
-         "weil das Meer dort wärmer wird"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen und Fälle",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Der Wurm lebt in ___ Tiefsee.",
-         "optionen": [
-          "die",
-          "der",
-          "den"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Expedition ist mit ___ Schiff in die Antarktis gefahren.",
-         "optionen": [
-          "einem",
-          "ein",
-          "einen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der Name ist ein Geschenk für ___ Sängerin.",
-         "optionen": [
-          "der",
-          "die",
-          "dem"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Nach ___ Expedition hat man das Tier lange nicht untersucht.",
-         "optionen": [
-          "die",
-          "der",
-          "den"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "in (wo?) + Dativ: in der Tiefsee. in (wohin?) + Akkusativ: in die Antarktis. mit, nach + Dativ. für + Akkusativ."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Setze das Partizip ein.",
-       "items": [
-        {
-         "text": "Die Forscher haben das Tier genau ___. (untersuchen)",
-         "loesung": [
-          "untersucht"
-         ]
-        },
-        {
-         "text": "Das Schiff ist 2008 in die Antarktis ___. (fahren)",
-         "loesung": [
-          "gefahren"
-         ]
-        },
-        {
-         "text": "Die Forscher haben dem Wurm einen Namen ___. (geben)",
-         "loesung": [
-          "gegeben"
-         ]
-        },
-        {
-         "text": "Vor drei Jahren bin ich auf einen Gletscher ___. (steigen)",
-         "loesung": [
-          "gestiegen"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (30.11.): vor drei Jahren + Perfekt. Bewegung → sein (gefahren, gestiegen), sonst meist haben (untersucht, gegeben)."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "ungewöhnlich",
-         "normal"
-        ],
-        [
-         "wärmer",
-         "kälter"
-        ],
-        [
-         "lang",
-         "kurz"
-        ],
-        [
-         "bekannt",
-         "unbekannt"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Ist es eine gute Idee, Tiere nach berühmten Menschen zu benennen?",
-      "Warum sollte man die Natur in der Antarktis schützen, obwohl dort kaum Menschen leben?"
      ]
     }
    ]

@@ -4,6 +4,856 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-10",
+   "nachrichten": [
+    {
+     "kategorie": "Europa",
+     "titel": "Der digitale Euro kommt",
+     "text": "Die EU hat einen großen Plan: den digitalen Euro. In der Nacht auf Donnerstag haben sich das EU-Parlament und die EU-Länder auf Regeln geeinigt. Mit dem digitalen Euro kann man später zum Beispiel mit dem Handy bezahlen.\n\nDas Bargeld bleibt aber. Geschäfte müssen Münzen und Scheine weiter annehmen. Wie viel digitales Geld eine Person haben darf, ist noch nicht ganz klar. Die Chefin der Europäischen Zentralbank spricht von etwa 3000 Euro. Frühestens 2029 kann es den digitalen Euro geben.",
+     "vokabeln": [
+      {
+       "de": "der Plan",
+       "im_text": "Plan",
+       "erkl": "eine Idee für die Zukunft: Das wollen wir machen."
+      },
+      {
+       "de": "sich einigen",
+       "im_text": "geeinigt",
+       "erkl": "nach einer Diskussion dieselbe Meinung haben"
+      },
+      {
+       "de": "das Bargeld",
+       "im_text": "Bargeld",
+       "erkl": "Münzen und Scheine, also Geld in der Hand"
+      },
+      {
+       "de": "die Münze",
+       "im_text": "Münzen",
+       "erkl": "ein kleines, rundes Geldstück aus Metall"
+      },
+      {
+       "de": "annehmen",
+       "im_text": "annehmen",
+       "erkl": "etwas bekommen und akzeptieren"
+      },
+      {
+       "de": "frühestens",
+       "im_text": "Frühestens",
+       "erkl": "nicht früher als, vielleicht auch später"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Womit kann man mit dem digitalen Euro zum Beispiel bezahlen?",
+       "optionen": [
+        "mit dem Handy",
+        "mit Gold",
+        "mit einem Scheck"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Bargeld gibt es bald nicht mehr.",
+       "richtig": false,
+       "erkl": "Das Bargeld bleibt. Geschäfte müssen es weiter annehmen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Den digitalen Euro gibt es frühestens 2029.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie viel digitales Geld soll eine Person ungefähr haben dürfen?",
+       "loesung": "Etwa 3000 Euro – das ist aber noch nicht ganz klar."
+      }
+     ],
+     "diskussion": [
+      "Bezahlst du lieber bar oder mit dem Handy? Warum?",
+      "Möchtest du den digitalen Euro benutzen?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "um … zu",
+       "anweisung": "Ergänze das Verb mit zu.",
+       "items": [
+        {
+         "text": "Ich nehme mein Handy mit, um im Geschäft ___. (bezahlen)",
+         "loesung": [
+          "zu bezahlen"
+         ]
+        },
+        {
+         "text": "Ich gehe zum Bankomaten, um Bargeld ___. (holen)",
+         "loesung": [
+          "zu holen"
+         ]
+        },
+        {
+         "text": "Die EU macht Regeln, um das Bargeld ___. (schützen)",
+         "loesung": [
+          "zu schützen"
+         ]
+        },
+        {
+         "text": "Ich spare, um neue Sneakers ___. (kaufen)",
+         "loesung": [
+          "zu kaufen"
+         ]
+        }
+       ],
+       "regel": "um … zu + Infinitiv am Ende: Ich spare, um Schuhe zu kaufen. (= Mein Ziel ist: Schuhe kaufen.)"
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Inversion nach Adverbien",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Später …",
+         "optionen": [
+          "man kann mit dem Handy bezahlen.",
+          "kann man mit dem Handy bezahlen."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Hoffentlich …",
+         "optionen": [
+          "bleibt das Bargeld.",
+          "das Bargeld bleibt."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ab 2029 …",
+         "optionen": [
+          "es gibt vielleicht den digitalen Euro.",
+          "gibt es vielleicht den digitalen Euro."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Steht ein Adverb oder eine Zeitangabe am Anfang (später, hoffentlich, ab 2029), kommt danach sofort das Verb: Position 2!"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz: Geld",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Münze",
+         "rundes Geld aus Metall"
+        ],
+        [
+         "der Schein",
+         "Geld aus Papier"
+        ],
+        [
+         "die Kasse",
+         "dort bezahlt man im Geschäft"
+        ],
+        [
+         "der Preis",
+         "so viel kostet etwas"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Welt",
+     "titel": "Australien: Ein Jahr ohne Social Media für Jugendliche",
+     "text": "In Australien gibt es seit genau einem Jahr eine strenge Regel: Jugendliche unter 16 Jahren dürfen auf vielen sozialen Netzwerken kein eigenes Konto haben. Die Firmen müssen das kontrollieren. Sonst müssen sie eine hohe Strafe bezahlen.\n\nJetzt gibt es eine erste Bilanz. Die Regierung sagt: Millionen Konten sind gesperrt oder gelöscht. Aber eine kleine Studie zeigt: Die meisten Jugendlichen nutzen soziale Medien fast so oft wie früher. Ob die Regel den Jugendlichen wirklich hilft, wissen die Forscher noch nicht.",
+     "vokabeln": [
+      {
+       "de": "streng",
+       "im_text": "strenge",
+       "erkl": "mit klaren, harten Regeln; man darf nicht viel"
+      },
+      {
+       "de": "das Konto",
+       "im_text": "Konto",
+       "erkl": "hier: der persönliche Zugang zu einer App oder Webseite"
+      },
+      {
+       "de": "die Strafe",
+       "im_text": "Strafe",
+       "erkl": "Man muss zahlen oder etwas Unangenehmes tun, weil man eine Regel gebrochen hat."
+      },
+      {
+       "de": "die Bilanz",
+       "im_text": "Bilanz",
+       "erkl": "ein Rückblick: Was war gut, was war schlecht?"
+      },
+      {
+       "de": "sperren",
+       "im_text": "gesperrt",
+       "erkl": "so machen, dass man etwas nicht mehr benutzen kann"
+      },
+      {
+       "de": "nutzen",
+       "im_text": "nutzen",
+       "erkl": "benutzen, verwenden"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer darf in Australien kein Konto auf vielen sozialen Netzwerken haben?",
+       "optionen": [
+        "alle Erwachsenen",
+        "Jugendliche unter 16 Jahren",
+        "Lehrer"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Firmen müssen eine Strafe bezahlen, wenn sie nicht kontrollieren.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Laut einer Studie nutzen die Jugendlichen soziale Medien jetzt viel weniger.",
+       "richtig": false,
+       "erkl": "Die meisten nutzen sie fast so oft wie früher."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was wissen die Forscher noch nicht?",
+       "loesung": "Ob die Regel den Jugendlichen wirklich hilft."
+      }
+     ],
+     "diskussion": [
+      "Findest du die Regel aus Australien gut? Warum (nicht)?",
+      "Wie viele Stunden pro Tag bist du in sozialen Netzwerken?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "dass-Sätze",
+       "anweisung": "Ergänze das Verb am Ende.",
+       "items": [
+        {
+         "text": "Die Regierung sagt, dass Millionen Konten gesperrt ___. (sein)",
+         "loesung": [
+          "sind"
+         ]
+        },
+        {
+         "text": "Eine Studie zeigt, dass die Jugendlichen weiter online ___. (sein)",
+         "loesung": [
+          "sind"
+         ]
+        },
+        {
+         "text": "Ich glaube, dass die Regel nicht ___. (funktionieren)",
+         "loesung": [
+          "funktioniert"
+         ]
+        },
+        {
+         "text": "Meine Schwester findet, dass TikTok Spaß ___. (machen)",
+         "loesung": [
+          "macht"
+         ]
+        }
+       ],
+       "regel": "Im dass-Satz steht das Verb ganz am Ende: Ich glaube, dass die Regel gut ist."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Inversion nach Adverbien",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Seit",
+          "einem",
+          "Jahr",
+          "es",
+          "gibt",
+          "eine",
+          "strenge",
+          "Regel."
+         ],
+         "fehler": 3,
+         "korrektur": "Seit einem Jahr gibt es eine strenge Regel.",
+         "erkl": "Nach der Zeitangabe kommt zuerst das Verb (gibt), dann das Subjekt (es)."
+        },
+        {
+         "woerter": [
+          "Leider",
+          "die",
+          "Regel",
+          "hilft",
+          "vielleicht",
+          "nicht."
+         ],
+         "fehler": 1,
+         "korrektur": "Leider hilft die Regel vielleicht nicht.",
+         "erkl": "Nach leider steht das Verb auf Position 2."
+        },
+        {
+         "woerter": [
+          "Dann",
+          "die",
+          "Firmen",
+          "müssen",
+          "eine",
+          "Strafe",
+          "bezahlen."
+         ],
+         "fehler": 1,
+         "korrektur": "Dann müssen die Firmen eine Strafe bezahlen.",
+         "erkl": "Nach dann kommt das Verb (müssen) direkt auf Position 2."
+        }
+       ],
+       "regel": "Wort 1 = Adverb oder Zeit, Wort 2 = Verb, dann Subjekt: Leider hilft die Regel nicht."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Was ist das Gegenteil?",
+       "paare": [
+        [
+         "streng",
+         "locker"
+        ],
+        [
+         "oft",
+         "selten"
+        ],
+        [
+         "gesperrt",
+         "offen"
+        ],
+        [
+         "hoch",
+         "niedrig"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Fußball",
+     "titel": "Mbappé trifft doppelt: Real gewinnt bei Arsenal",
+     "text": "Am Mittwoch hat Real Madrid in der Champions League bei Arsenal in London gespielt. Das Spiel war sehr spannend, und Real hat am Ende 4:2 gewonnen.\n\nDer Star war wieder Kylian Mbappé. Er hat schon in der zweiten Minute ein Tor geschossen und später noch ein zweites. Auch Jude Bellingham hat getroffen. Für Real ist es der sechste Sieg im sechsten Spiel. Deshalb steht die Mannschaft schon sicher im Achtelfinale. Es ist außerdem der erste Sieg von Real gegen Arsenal überhaupt.",
+     "vokabeln": [
+      {
+       "de": "spannend",
+       "im_text": "spannend",
+       "erkl": "so interessant, dass man gespannt zusieht und wissen will, wie es weitergeht"
+      },
+      {
+       "de": "der Star",
+       "im_text": "Star",
+       "erkl": "eine sehr bekannte und erfolgreiche Person"
+      },
+      {
+       "de": "treffen",
+       "im_text": "getroffen",
+       "erkl": "hier: ein Tor schießen"
+      },
+      {
+       "de": "der Sieg",
+       "im_text": "Sieg",
+       "erkl": "wenn man ein Spiel gewinnt"
+      },
+      {
+       "de": "das Achtelfinale",
+       "im_text": "Achtelfinale",
+       "erkl": "die Runde mit den letzten 16 Mannschaften"
+      },
+      {
+       "de": "überhaupt",
+       "im_text": "überhaupt",
+       "erkl": "hier: in der ganzen Geschichte, noch nie vorher"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie ist das Spiel ausgegangen?",
+       "optionen": [
+        "Arsenal – Real 4:2",
+        "Arsenal – Real 2:4",
+        "Arsenal – Real 2:2"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Mbappé hat zwei Tore geschossen.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Real hat schon oft gegen Arsenal gewonnen.",
+       "richtig": false,
+       "erkl": "Es ist der erste Sieg von Real gegen Arsenal überhaupt."
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum ist Real schon sicher im Achtelfinale?",
+       "loesung": "Weil Real sechs Spiele von sechs gewonnen hat."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "fehler",
+       "titel": "Inversion nach Adverbien",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Deshalb",
+          "die",
+          "Mannschaft",
+          "steht",
+          "im",
+          "Achtelfinale."
+         ],
+         "fehler": 1,
+         "korrektur": "Deshalb steht die Mannschaft im Achtelfinale.",
+         "erkl": "Nach deshalb kommt sofort das Verb (steht)."
+        },
+        {
+         "woerter": [
+          "In",
+          "der",
+          "zweiten",
+          "Minute",
+          "Mbappé",
+          "hat",
+          "getroffen."
+         ],
+         "fehler": 4,
+         "korrektur": "In der zweiten Minute hat Mbappé getroffen.",
+         "erkl": "Nach der Zeitangabe: zuerst das Verb (hat), dann das Subjekt (Mbappé)."
+        },
+        {
+         "woerter": [
+          "Am",
+          "Ende",
+          "Real",
+          "hat",
+          "4:2",
+          "gewonnen."
+         ],
+         "fehler": 2,
+         "korrektur": "Am Ende hat Real 4:2 gewonnen.",
+         "erkl": "Am Ende = Position 1, dann das Verb (hat)."
+        }
+       ],
+       "regel": "Position 1: Adverb/Zeit (deshalb, am Ende). Position 2: Verb. Dann das Subjekt."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "dass-Sätze",
+       "anweisung": "Mach aus zwei Sätzen einen Satz mit dass. Schreib nur den dass-Satz.",
+       "items": [
+        {
+         "text": "Ich finde: Mbappé ist der beste Spieler. → Ich finde, dass ___.",
+         "loesung": [
+          "Mbappé der beste Spieler ist"
+         ]
+        },
+        {
+         "text": "Ich weiß: Real hat 4:2 gewonnen. → Ich weiß, dass ___.",
+         "loesung": [
+          "Real 4:2 gewonnen hat"
+         ]
+        },
+        {
+         "text": "Die Fans hoffen: Arsenal spielt besser. → Die Fans hoffen, dass ___.",
+         "loesung": [
+          "Arsenal besser spielt"
+         ]
+        }
+       ],
+       "regel": "dass-Satz: Das konjugierte Verb geht ans Ende (ist, hat, spielt)."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Fußball-Wörter",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Tor",
+         "ein Punkt im Fußball"
+        ],
+        [
+         "der Trainer",
+         "er plant das Training und die Taktik"
+        ],
+        [
+         "das Stadion",
+         "dort spielt die Mannschaft"
+        ],
+        [
+         "der Fan",
+         "eine Person, die ein Team sehr mag"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Wer ist für dich der beste Fußballspieler der Welt? Warum?",
+      "Siehst du Champions-League-Spiele lieber zu Hause oder in einer Bar mit Freunden?"
+     ]
+    },
+    {
+     "kategorie": "Fußball",
+     "titel": "Dortmund gewinnt in der letzten Minute",
+     "text": "Auch Borussia Dortmund hat am Mittwoch in der Champions League gespielt, und zwar gegen Inter Mailand. Lange hat es nicht gut ausgesehen: Inter hat kurz vor der Pause das 1:0 geschossen.\n\nIn der zweiten Halbzeit hat Dortmund einen Elfmeter bekommen. Serhou Guirassy hat ihn sicher verwandelt: 1:1. Ganz am Ende, in der Nachspielzeit, ist Maximilian Beier allein auf das Tor gelaufen und hat den Ball ins leere Tor geschossen. 2:1 für Dortmund! Jetzt hat der Verein 13 Punkte und gute Chancen auf das Achtelfinale.",
+     "vokabeln": [
+      {
+       "de": "die Pause",
+       "im_text": "Pause",
+       "erkl": "hier: die Zeit zwischen den zwei Halbzeiten"
+      },
+      {
+       "de": "die Halbzeit",
+       "im_text": "Halbzeit",
+       "erkl": "eine der zwei Hälften von einem Fußballspiel"
+      },
+      {
+       "de": "der Elfmeter",
+       "im_text": "Elfmeter",
+       "erkl": "ein Schuss vom Punkt vor dem Tor, nach einem Foul"
+      },
+      {
+       "de": "die Nachspielzeit",
+       "im_text": "Nachspielzeit",
+       "erkl": "Extra-Minuten am Ende von einem Spiel"
+      },
+      {
+       "de": "leer",
+       "im_text": "leere",
+       "erkl": "ohne etwas drin; hier: ohne Torwart"
+      },
+      {
+       "de": "die Chance",
+       "im_text": "Chancen",
+       "erkl": "die Möglichkeit, dass etwas Gutes passiert"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer hat das 2:1 für Dortmund geschossen?",
+       "optionen": [
+        "Serhou Guirassy",
+        "Maximilian Beier",
+        "ein Spieler von Inter"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Dortmund hat das erste Tor geschossen.",
+       "richtig": false,
+       "erkl": "Inter hat kurz vor der Pause das 1:0 geschossen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Guirassy hat einen Elfmeter verwandelt.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Gegen wen hat Dortmund gespielt?",
+         "gegen Inter Mailand"
+        ],
+        [
+         "Wie viele Punkte hat Dortmund jetzt?",
+         "13"
+        ],
+        [
+         "Wann ist das Siegtor gefallen?",
+         "in der Nachspielzeit"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "um … zu",
+       "anweisung": "Ergänze mit um … zu.",
+       "items": [
+        {
+         "text": "Beier ist schnell gelaufen, um ein Tor ___. (schießen)",
+         "loesung": [
+          "zu schießen"
+         ]
+        },
+        {
+         "text": "Die Fans sind ins Stadion gegangen, um das Spiel live ___. (sehen)",
+         "loesung": [
+          "zu sehen"
+         ]
+        },
+        {
+         "text": "Dortmund muss gewinnen, um ins Achtelfinale ___. (kommen)",
+         "loesung": [
+          "zu kommen"
+         ]
+        }
+       ],
+       "regel": "um … zu + Infinitiv = das Ziel: Er läuft, um ein Tor zu schießen."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Inversion nach Adverbien",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Dann …",
+         "optionen": [
+          "Beier hat das 2:1 geschossen.",
+          "hat Beier das 2:1 geschossen."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ab sofort …",
+         "optionen": [
+          "hat Dortmund 13 Punkte.",
+          "Dortmund hat 13 Punkte."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Hoffentlich …",
+         "optionen": [
+          "Dortmund kommt ins Achtelfinale.",
+          "kommt Dortmund ins Achtelfinale."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Nach dann, ab sofort, hoffentlich: Verb auf Position 2, Subjekt danach."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Was ist das Gegenteil?",
+       "paare": [
+        [
+         "gewinnen",
+         "verlieren"
+        ],
+        [
+         "leer",
+         "voll"
+        ],
+        [
+         "allein",
+         "zusammen"
+        ],
+        [
+         "am Ende",
+         "am Anfang"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Hast du schon einmal ein Spiel im Stadion gesehen? Wie war es?",
+      "Welches Team gewinnt deiner Meinung nach die Champions League?"
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Elefant als Essen für die ersten Menschen?",
+     "text": "Was haben die ersten Menschen gegessen? Ein neuer Fund aus Äthiopien zeigt: vielleicht auch Elefanten! Forscher haben dort die Knochen eines großen Elefanten gefunden. Er war etwa zehn Tonnen schwer und ist vor 2,6 Millionen Jahren gestorben.\n\nNeben dem Skelett lagen Hunderte Steinwerkzeuge. Frühe Menschen haben mit diesen Werkzeugen wahrscheinlich das Fleisch geschnitten. Gejagt haben sie den Elefanten aber vermutlich nicht. Die Forscher sagen: Das ist der älteste bekannte Fund dieser Art.",
+     "vokabeln": [
+      {
+       "de": "der Fund",
+       "im_text": "Fund",
+       "erkl": "etwas, das man gefunden hat"
+      },
+      {
+       "de": "der Knochen",
+       "im_text": "Knochen",
+       "erkl": "ein harter, weißer Teil im Körper von Menschen und Tieren"
+      },
+      {
+       "de": "das Werkzeug",
+       "im_text": "Werkzeugen",
+       "erkl": "ein Ding, mit dem man arbeitet, zum Beispiel ein Messer oder ein Hammer"
+      },
+      {
+       "de": "schneiden",
+       "im_text": "geschnitten",
+       "erkl": "mit einem Messer in Stücke teilen"
+      },
+      {
+       "de": "jagen",
+       "im_text": "Gejagt",
+       "erkl": "Tiere suchen und töten, um sie zu essen"
+      },
+      {
+       "de": "vermutlich",
+       "im_text": "vermutlich",
+       "erkl": "man glaubt es, aber man weiß es nicht sicher"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie schwer war der Elefant?",
+       "optionen": [
+        "etwa eine Tonne",
+        "etwa zehn Tonnen",
+        "etwa hundert Tonnen"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Neben dem Skelett lagen viele Steinwerkzeuge.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Menschen haben den Elefanten sicher gejagt.",
+       "richtig": false,
+       "erkl": "Sie haben ihn vermutlich nicht gejagt."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wo war der Fund?",
+         "in Äthiopien"
+        ],
+        [
+         "Wann ist der Elefant gestorben?",
+         "vor 2,6 Millionen Jahren"
+        ],
+        [
+         "Was haben die Menschen geschnitten?",
+         "das Fleisch"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was glaubst du: Wie haben die ersten Menschen gelebt?",
+      "Isst du gern Fleisch, oder isst du lieber vegetarisch?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "um … zu",
+       "anweisung": "Ergänze das Verb mit zu.",
+       "items": [
+        {
+         "text": "Die Menschen haben Steine gesucht, um Werkzeuge ___. (machen)",
+         "loesung": [
+          "zu machen"
+         ]
+        },
+        {
+         "text": "Sie haben die Werkzeuge benutzt, um Fleisch ___. (schneiden)",
+         "loesung": [
+          "zu schneiden"
+         ]
+        },
+        {
+         "text": "Ich gehe heute zum Döner-Laden, um einen Döner ___. (essen)",
+         "loesung": [
+          "zu essen"
+         ]
+        },
+        {
+         "text": "Die Forscher arbeiten in Äthiopien, um alte Knochen ___. (finden)",
+         "loesung": [
+          "zu finden"
+         ]
+        }
+       ],
+       "regel": "um … zu + Infinitiv steht am Ende: um einen Döner zu essen."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Inversion nach Adverbien",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Vielleicht",
+          "die",
+          "Menschen",
+          "haben",
+          "Elefanten",
+          "gegessen."
+         ],
+         "fehler": 1,
+         "korrektur": "Vielleicht haben die Menschen Elefanten gegessen.",
+         "erkl": "Nach vielleicht kommt das Verb (haben) auf Position 2."
+        },
+        {
+         "woerter": [
+          "Vor",
+          "2,6",
+          "Millionen",
+          "Jahren",
+          "der",
+          "Elefant",
+          "ist",
+          "gestorben."
+         ],
+         "fehler": 4,
+         "korrektur": "Vor 2,6 Millionen Jahren ist der Elefant gestorben.",
+         "erkl": "Nach der Zeitangabe zuerst das Verb (ist), dann das Subjekt."
+        }
+       ],
+       "regel": "Position 1: Adverb oder Zeit. Position 2: Verb."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "dass-Sätze",
+       "anweisung": "Ergänze das Verb am Ende.",
+       "items": [
+        {
+         "text": "Die Forscher glauben, dass die Menschen Fleisch geschnitten ___. (haben)",
+         "loesung": [
+          "haben"
+         ]
+        },
+        {
+         "text": "Ich denke, dass Döner besser als Elefant ___. (schmecken)",
+         "loesung": [
+          "schmeckt"
+         ]
+        },
+        {
+         "text": "Es ist klar, dass der Elefant sehr groß ___. (sein, Präteritum)",
+         "loesung": [
+          "war"
+         ]
+        }
+       ],
+       "regel": "dass-Satz: Verb am Ende. Im Perfekt steht das Hilfsverb ganz am Ende: …, dass sie Fleisch geschnitten haben."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-09",
    "nachrichten": [
     {
@@ -3491,905 +4341,6 @@ window.NACHRICHTEN = {
        ],
        "regel": "um … zu + Infinitiv am Ende. Trennbare Verben: zu in der Mitte (anzuschauen, mitzureden)."
       }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-02",
-   "nachrichten": [
-    {
-     "kategorie": "Politik",
-     "titel": "Deutschland: Benzin soll nicht zu teuer werden",
-     "text": "In Deutschland soll es ab Januar einen Höchstpreis für Benzin und Diesel geben. Die Tankstellen dürfen dann nicht mehr Geld verlangen. Die Regierung hat sich jetzt auf diesen Plan geeinigt. Heute will das Kabinett ihn beschließen.\n\nBis jetzt gibt es einen Rabatt beim Tanken, aber er endet im Dezember. Der Höchstpreis soll ihn ersetzen. An der Autobahn darf Benzin aber etwas teurer sein. Fertig ist der Plan noch nicht: Der Bundestag und der Bundesrat müssen auch noch Ja sagen.",
-     "vokabeln": [
-      {
-       "de": "der Höchstpreis",
-       "im_text": "Höchstpreis",
-       "erkl": "der höchste Preis, den man verlangen darf"
-      },
-      {
-       "de": "die Tankstelle",
-       "im_text": "Tankstellen",
-       "erkl": "dort kauft man Benzin für das Auto"
-      },
-      {
-       "de": "verlangen",
-       "im_text": "verlangen",
-       "erkl": "hier: einen Preis haben wollen"
-      },
-      {
-       "de": "sich einigen",
-       "im_text": "geeinigt",
-       "erkl": "am Ende die gleiche Meinung haben"
-      },
-      {
-       "de": "der Rabatt",
-       "im_text": "Rabatt",
-       "erkl": "man muss weniger bezahlen als normal"
-      },
-      {
-       "de": "ersetzen",
-       "im_text": "ersetzen",
-       "erkl": "an die Stelle von etwas anderem kommen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Ab wann soll es den Höchstpreis geben?",
-       "optionen": [
-        "ab heute",
-        "ab Januar",
-        "ab Sommer"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "An der Autobahn darf Benzin etwas teurer sein.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Plan ist schon fertig.",
-       "richtig": false,
-       "erkl": "Der Bundestag und der Bundesrat müssen noch Ja sagen."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Was endet im Dezember?",
-         "der Rabatt beim Tanken"
-        ],
-        [
-         "Wer will den Plan heute beschließen?",
-         "das Kabinett"
-        ],
-        [
-         "Wofür gibt es den Höchstpreis?",
-         "für Benzin und Diesel"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Verb auf Platz 2",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Ab Januar …",
-         "optionen": [
-          "gibt es einen Höchstpreis.",
-          "es gibt einen Höchstpreis."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Heute …",
-         "optionen": [
-          "das Kabinett will den Plan beschließen.",
-          "will das Kabinett den Plan beschließen."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Hoffentlich …",
-         "optionen": [
-          "wird Benzin billiger.",
-          "Benzin wird billiger."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Dann …",
-         "optionen": [
-          "ich tanke mehr.",
-          "tanke ich mehr."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Wiederholung (Inversion): Adverb oder Zeit auf Platz 1 (heute, dann, hoffentlich, ab sofort) → das Verb kommt auf Platz 2."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "dass-Sätze",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Die Regierung sagt, dass …",
-         "optionen": [
-          "Benzin nicht zu teuer sein soll.",
-          "Benzin soll nicht zu teuer sein."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich hoffe, dass …",
-         "optionen": [
-          "sinkt der Preis.",
-          "der Preis sinkt."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Viele finden, dass …",
-         "optionen": [
-          "Tanken zu teuer ist.",
-          "Tanken ist zu teuer."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "dass-Satz: Das Verb steht am Ende."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "teuer",
-         "billig"
-        ],
-        [
-         "höher",
-         "niedriger"
-        ],
-        [
-         "beginnen",
-         "enden"
-        ],
-        [
-         "Ja sagen",
-         "Nein sagen"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Hast du ein Auto? Wie oft tankst du?",
-      "Was ist in deinem Land in letzter Zeit teurer geworden?"
-     ]
-    },
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Christine Lagarde: Bald ein neuer Job?",
-     "text": "Christine Lagarde ist die Chefin der Europäischen Zentralbank (EZB). Im Februar hört sie dort auf. Jetzt berichten Nachrichtenagenturen: Sie soll die neue Chefin des Weltwirtschaftsforums (WEF) werden. Das Forum ist bekannt für sein großes Treffen in Davos in der Schweiz. Schon am Freitag könnte Lagarde gewählt werden. Sie ist offenbar die einzige Kandidatin. Offiziell ist das aber noch nicht.\n\nLagarde hat viel Erfahrung. Vor der EZB war sie acht Jahre lang Chefin des Internationalen Währungsfonds.",
-     "vokabeln": [
-      {
-       "de": "die Chefin",
-       "im_text": "Chefin",
-       "erkl": "die Frau, die eine Firma oder Organisation leitet"
-      },
-      {
-       "de": "berichten",
-       "im_text": "berichten",
-       "erkl": "erzählen, was passiert ist"
-      },
-      {
-       "de": "das Treffen",
-       "im_text": "Treffen",
-       "erkl": "Menschen kommen zusammen"
-      },
-      {
-       "de": "wählen",
-       "im_text": "gewählt",
-       "erkl": "mit einer Abstimmung bestimmen, wer etwas wird"
-      },
-      {
-       "de": "die Kandidatin",
-       "im_text": "Kandidatin",
-       "erkl": "eine Frau, die gewählt werden möchte"
-      },
-      {
-       "de": "offiziell",
-       "im_text": "Offiziell",
-       "erkl": "von der Organisation selbst bestätigt"
-      },
-      {
-       "de": "die Erfahrung",
-       "im_text": "Erfahrung",
-       "erkl": "das, was man in vielen Jahren gelernt hat"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo findet das große Treffen des WEF statt?",
-       "optionen": [
-        "in Paris",
-        "in Davos",
-        "in Frankfurt"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Lagarde ist schon offiziell die Chefin des WEF.",
-       "richtig": false,
-       "erkl": "Das ist noch nicht offiziell. Sie könnte am Freitag gewählt werden."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Lagarde hört im Februar bei der EZB auf.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann könnte Lagarde gewählt werden?",
-         "am Freitag"
-        ],
-        [
-         "Wie lange war sie Chefin des Währungsfonds?",
-         "acht Jahre"
-        ],
-        [
-         "Wie viele Kandidatinnen gibt es?",
-         "offenbar nur eine"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "um … zu",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Viele Chefs fahren nach Davos, …",
-         "optionen": [
-          "um Politiker zu treffen.",
-          "um zu treffen Politiker."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Man braucht viel Erfahrung, …",
-         "optionen": [
-          "um eine große Bank leiten.",
-          "um eine große Bank zu leiten."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ich lerne Deutsch, …",
-         "optionen": [
-          "um in Österreich zu arbeiten.",
-          "um in Österreich arbeiten zu."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "um … zu + Infinitiv am Ende: um Politiker zu treffen."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Verb auf Platz 2",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Schon am Freitag …",
-         "optionen": [
-          "Lagarde könnte gewählt werden.",
-          "könnte Lagarde gewählt werden."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Im Februar …",
-         "optionen": [
-          "hört sie bei der EZB auf.",
-          "sie hört bei der EZB auf."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Vielleicht …",
-         "optionen": [
-          "wird sie die neue Chefin.",
-          "sie wird die neue Chefin."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (Inversion): Adverb oder Zeit auf Platz 1 (heute, dann, hoffentlich, ab sofort) → das Verb kommt auf Platz 2."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Setze hat, ist oder haben ein.",
-       "items": [
-        {
-         "text": "Lagarde ___ acht Jahre lang den Währungsfonds geleitet.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Sie ___ 2019 zur EZB gegangen.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Die Agenturen ___ über den neuen Job berichtet.",
-         "loesung": [
-          "haben"
-         ]
-        }
-       ],
-       "regel": "haben + Partizip (geleitet, berichtet). sein bei Bewegung (gegangen)."
-      }
-     ],
-     "diskussion": [
-      "Möchtest du einmal Chef oder Chefin einer großen Organisation sein? Warum (nicht)?",
-      "Was ist für einen Job wichtiger: Erfahrung oder neue Ideen?"
-     ]
-    },
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "USA: Rekord beim Online-Einkaufen",
-     "text": "Am Cyber Monday haben die Amerikaner so viel online eingekauft wie noch nie. Die Firma Adobe sagt: Es waren etwa 15,6 Milliarden Dollar an nur einem Tag. Das sind 9,5 Prozent mehr als im letzten Jahr. Am Black Friday haben die Menschen rund 13,1 Milliarden Dollar ausgegeben.\n\nFast 60 Prozent der Einkäufe haben die Kunden mit dem Handy gemacht. Viele Menschen haben auch die Funktion „Jetzt kaufen, später bezahlen“ benutzt. Der Cyber Monday ist immer der Montag nach Thanksgiving.",
-     "vokabeln": [
-      {
-       "de": "einkaufen",
-       "im_text": "eingekauft",
-       "erkl": "Dinge im Geschäft oder im Internet kaufen"
-      },
-      {
-       "de": "wie noch nie",
-       "im_text": "wie noch nie",
-       "erkl": "mehr als jemals vorher"
-      },
-      {
-       "de": "ausgeben",
-       "im_text": "ausgegeben",
-       "erkl": "Geld für etwas bezahlen"
-      },
-      {
-       "de": "der Kunde",
-       "im_text": "Kunden",
-       "erkl": "eine Person, die etwas kauft"
-      },
-      {
-       "de": "die Funktion",
-       "im_text": "Funktion",
-       "erkl": "etwas, das ein Programm oder eine App kann"
-      },
-      {
-       "de": "benutzen",
-       "im_text": "benutzt",
-       "erkl": "verwenden"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viel Geld haben die Amerikaner am Cyber Monday online ausgegeben?",
-       "optionen": [
-        "13,1 Milliarden Dollar",
-        "15,6 Milliarden Dollar",
-        "9,5 Milliarden Dollar"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die meisten Einkäufe waren mit dem Handy.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Cyber Monday ist der Freitag nach Thanksgiving.",
-       "richtig": false,
-       "erkl": "Er ist der Montag nach Thanksgiving. Der Freitag heißt Black Friday."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie viel mehr als im letzten Jahr war es?",
-         "9,5 Prozent"
-        ],
-        [
-         "Wer hat die Zahlen genannt?",
-         "die Firma Adobe"
-        ],
-        [
-         "Womit haben viele Kunden eingekauft?",
-         "mit dem Handy"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "dass-Sätze",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Adobe sagt, dass …",
-         "optionen": [
-          "die Amerikaner viel gekauft haben.",
-          "die Amerikaner haben viel gekauft."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich glaube, dass …",
-         "optionen": [
-          "online einkaufen ist bequem.",
-          "online einkaufen bequem ist."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Es ist klar, dass …",
-         "optionen": [
-          "viele mit dem Handy bezahlen.",
-          "viele bezahlen mit dem Handy."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "dass-Satz: Das Verb steht am Ende. Im Perfekt: … gekauft haben."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Setze das Partizip ein.",
-       "items": [
-        {
-         "text": "Zu Thanksgiving habe ich einen Truthahn ___. (essen)",
-         "loesung": [
-          "gegessen"
-         ]
-        },
-        {
-         "text": "Die Kunden haben viel Geld ___. (ausgeben)",
-         "loesung": [
-          "ausgegeben"
-         ]
-        },
-        {
-         "text": "Ich habe eine neue Jacke ___. (kaufen)",
-         "loesung": [
-          "gekauft"
-         ]
-        },
-        {
-         "text": "Wir haben online ___. (einkaufen)",
-         "loesung": [
-          "eingekauft"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (27.11.): Ich habe einen Truthahn gegessen. Trennbare Verben: aus-ge-geben, ein-ge-kauft."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Einkaufen",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Kunde",
-         "kauft etwas"
-        ],
-        [
-         "der Rabatt",
-         "man zahlt weniger"
-        ],
-        [
-         "online",
-         "im Internet"
-        ],
-        [
-         "der Rekord",
-         "mehr als je zuvor"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Kaufst du lieber online oder im Geschäft? Warum?",
-      "Was hast du zuletzt online gekauft?",
-      "Ist „Jetzt kaufen, später bezahlen“ eine gute Idee?"
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Fußball: Bayern gewinnt 6:1 im Pokal",
-     "text": "Im DFB-Pokal hat der FC Bayern München am Dienstag Hertha BSC mit 6:1 besiegt. Hertha spielt in der zweiten Liga und ist dort auf Platz eins. Gegen die Bayern hatte die Mannschaft aber keine Chance. Schon nach zwölf Minuten stand es 2:0. Aleksandar Pavlović hat sogar drei Tore geschossen.\n\nEs gab auch eine Überraschung: Holstein Kiel aus der zweiten Liga hat den 1. FC Köln mit 5:2 geschlagen. Heute spielt zum Beispiel Frankfurt gegen Dortmund.",
-     "vokabeln": [
-      {
-       "de": "besiegen",
-       "im_text": "besiegt",
-       "erkl": "gegen jemanden gewinnen"
-      },
-      {
-       "de": "die Liga",
-       "im_text": "Liga",
-       "erkl": "eine Gruppe von Mannschaften, die gegeneinander spielen"
-      },
-      {
-       "de": "die Mannschaft",
-       "im_text": "Mannschaft",
-       "erkl": "das Team"
-      },
-      {
-       "de": "die Chance",
-       "im_text": "Chance",
-       "erkl": "die Möglichkeit, etwas zu schaffen"
-      },
-      {
-       "de": "das Tor",
-       "im_text": "Tore",
-       "erkl": "ein Punkt im Fußball: Der Ball ist im Netz."
-      },
-      {
-       "de": "die Überraschung",
-       "im_text": "Überraschung",
-       "erkl": "etwas, das man nicht erwartet hat"
-      },
-      {
-       "de": "schlagen",
-       "im_text": "geschlagen",
-       "erkl": "hier: gegen jemanden gewinnen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Tore hat Pavlović geschossen?",
-       "optionen": [
-        "eins",
-        "zwei",
-        "drei"
-       ],
-       "richtig": 2
-      },
-      {
-       "typ": "rf",
-       "aussage": "Hertha ist in der zweiten Liga auf Platz eins.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Köln hat gegen Kiel gewonnen.",
-       "richtig": false,
-       "erkl": "Kiel hat Köln mit 5:2 geschlagen."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie stand es nach zwölf Minuten?",
-         "2:0"
-        ],
-        [
-         "Wer spielt heute gegen Dortmund?",
-         "Frankfurt"
-        ],
-        [
-         "Wann hat Bayern gespielt?",
-         "am Dienstag"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Verb auf Platz 2",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Am Dienstag …",
-         "optionen": [
-          "hat Bayern 6:1 gewonnen.",
-          "Bayern hat 6:1 gewonnen."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ab sofort …",
-         "optionen": [
-          "ich trainiere jeden Tag.",
-          "trainiere ich jeden Tag."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Dann …",
-         "optionen": [
-          "hat Pavlović noch ein Tor geschossen.",
-          "Pavlović hat noch ein Tor geschossen."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Heute …",
-         "optionen": [
-          "Frankfurt spielt gegen Dortmund.",
-          "spielt Frankfurt gegen Dortmund."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Wiederholung (Inversion): Adverb oder Zeit auf Platz 1 (heute, dann, hoffentlich, ab sofort) → das Verb kommt auf Platz 2."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "um … zu",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Die Fans fahren nach München, …",
-         "optionen": [
-          "um sehen das Spiel.",
-          "um das Spiel zu sehen."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Spieler trainieren viel, …",
-         "optionen": [
-          "um zu gewinnen.",
-          "um gewinnen zu."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich kaufe ein Trikot, …",
-         "optionen": [
-          "um es im Stadion zu tragen.",
-          "um es tragen im Stadion."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "um … zu + Infinitiv am Ende."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "gewinnen",
-         "verlieren"
-        ],
-        [
-         "schnell",
-         "langsam"
-        ],
-        [
-         "viel",
-         "wenig"
-        ],
-        [
-         "oben",
-         "unten"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welche Mannschaft soll den Pokal gewinnen? Warum?",
-      "Schaust du Fußball lieber im Stadion oder zu Hause?"
-     ]
-    },
-    {
-     "kategorie": "Verkehr",
-     "titel": "USA: Ein kleines Gerät, ein großes Chaos",
-     "text": "Mitte November konnten in den USA stundenlang keine Flugzeuge starten. Mehr als 18.000 Flüge waren betroffen. Jetzt weiß man mehr über den Grund. Eine Firma, die für die Flugbehörde FAA arbeitet, sagt: Zwei Arten von Routern haben nicht zusammengepasst. Sie haben zu viele Nachrichten geschickt, und das Netz war überlastet.\n\nDer Chef der FAA hat am Dienstag gesagt: Ein Techniker hat in Arkansas einen Router schlecht eingebaut. Die Untersuchung ist aber noch nicht fertig.",
-     "vokabeln": [
-      {
-       "de": "starten",
-       "im_text": "starten",
-       "erkl": "losfliegen"
-      },
-      {
-       "de": "betroffen",
-       "im_text": "betroffen",
-       "erkl": "Etwas ist ihnen passiert, sie haben ein Problem."
-      },
-      {
-       "de": "die Flugbehörde",
-       "im_text": "Flugbehörde",
-       "erkl": "ein Amt, das den Flugverkehr kontrolliert"
-      },
-      {
-       "de": "zusammenpassen",
-       "im_text": "zusammengepasst",
-       "erkl": "gut miteinander funktionieren"
-      },
-      {
-       "de": "überlastet",
-       "im_text": "überlastet",
-       "erkl": "zu viel Arbeit, es geht nicht mehr"
-      },
-      {
-       "de": "einbauen",
-       "im_text": "eingebaut",
-       "erkl": "ein Teil in ein Gerät oder System setzen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Flüge waren betroffen?",
-       "optionen": [
-        "mehr als 1.800",
-        "mehr als 18.000",
-        "mehr als 180.000"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Laut dem Chef der FAA hat ein Techniker einen Router schlecht eingebaut.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Untersuchung ist schon fertig.",
-       "richtig": false,
-       "erkl": "Die Untersuchung ist noch nicht fertig."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann hat der FAA-Chef gesprochen?",
-         "am Dienstag"
-        ],
-        [
-         "Wann konnten keine Flugzeuge starten?",
-         "Mitte November"
-        ],
-        [
-         "Warum war das Netz überlastet?",
-         "Die Router haben zu viele Nachrichten geschickt."
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "dass-Sätze",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Die Firma sagt, dass …",
-         "optionen": [
-          "zwei Router haben nicht zusammengepasst.",
-          "zwei Router nicht zusammengepasst haben."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Der Chef sagt, dass …",
-         "optionen": [
-          "ein Techniker einen Fehler gemacht hat.",
-          "ein Techniker hat einen Fehler gemacht."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich hoffe, dass …",
-         "optionen": [
-          "mein Flug pünktlich ist.",
-          "mein Flug ist pünktlich."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "dass-Satz: Das Verb steht am Ende."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Setze das Partizip ein.",
-       "items": [
-        {
-         "text": "Die Router haben zu viele Nachrichten ___. (schicken)",
-         "loesung": [
-          "geschickt"
-         ]
-        },
-        {
-         "text": "Der Techniker hat den Router ___. (einbauen)",
-         "loesung": [
-          "eingebaut"
-         ]
-        },
-        {
-         "text": "Viele Reisende sind am Flughafen ___. (bleiben)",
-         "loesung": [
-          "geblieben"
-         ]
-        },
-        {
-         "text": "Die Flugzeuge sind nicht ___. (starten)",
-         "loesung": [
-          "gestartet"
-         ]
-        }
-       ],
-       "regel": "geschickt (regelmäßig), ein-ge-baut (trennbar), geblieben (unregelmäßig, mit sein)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Verb auf Platz 2",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Jetzt …",
-         "optionen": [
-          "man weiß mehr.",
-          "weiß man mehr."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Hoffentlich …",
-         "optionen": [
-          "passiert das nicht wieder.",
-          "das passiert nicht wieder."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Am Dienstag …",
-         "optionen": [
-          "hat der Chef gesprochen.",
-          "der Chef hat gesprochen."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (Inversion): Adverb oder Zeit auf Platz 1 (heute, dann, hoffentlich, ab sofort) → das Verb kommt auf Platz 2."
-      }
-     ],
-     "diskussion": [
-      "Was machst du, wenn dein Flug ausfällt?",
-      "Fliegst du gern? Wohin möchtest du in den USA reisen?"
      ]
     }
    ]

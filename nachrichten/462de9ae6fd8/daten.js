@@ -4,6 +4,866 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-10",
+   "nachrichten": [
+    {
+     "kategorie": "Europa",
+     "titel": "Der digitale Euro kommt",
+     "text": "Die EU hat einen großen Plan: den digitalen Euro. In der Nacht auf Donnerstag haben sich das EU-Parlament und die EU-Länder auf Regeln geeinigt. Mit dem digitalen Euro kann man später zum Beispiel mit dem Handy bezahlen.\n\nDas Bargeld bleibt aber. Geschäfte müssen Münzen und Scheine weiter annehmen. Wie viel digitales Geld eine Person haben darf, ist noch nicht ganz klar. Die Chefin der Europäischen Zentralbank spricht von etwa 3000 Euro. Frühestens 2029 kann es den digitalen Euro geben.",
+     "vokabeln": [
+      {
+       "de": "der Plan",
+       "im_text": "Plan",
+       "erkl": "eine Idee für die Zukunft: Das wollen wir machen."
+      },
+      {
+       "de": "sich einigen",
+       "im_text": "geeinigt",
+       "erkl": "nach einer Diskussion dieselbe Meinung haben"
+      },
+      {
+       "de": "das Bargeld",
+       "im_text": "Bargeld",
+       "erkl": "Münzen und Scheine, also Geld in der Hand"
+      },
+      {
+       "de": "die Münze",
+       "im_text": "Münzen",
+       "erkl": "ein kleines, rundes Geldstück aus Metall"
+      },
+      {
+       "de": "annehmen",
+       "im_text": "annehmen",
+       "erkl": "etwas bekommen und akzeptieren"
+      },
+      {
+       "de": "frühestens",
+       "im_text": "Frühestens",
+       "erkl": "nicht früher als, vielleicht auch später"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Womit kann man mit dem digitalen Euro zum Beispiel bezahlen?",
+       "optionen": [
+        "mit dem Handy",
+        "mit Gold",
+        "mit einem Scheck"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Bargeld gibt es bald nicht mehr.",
+       "richtig": false,
+       "erkl": "Das Bargeld bleibt. Geschäfte müssen es weiter annehmen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Den digitalen Euro gibt es frühestens 2029.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie viel digitales Geld soll eine Person ungefähr haben dürfen?",
+       "loesung": "Etwa 3000 Euro – das ist aber noch nicht ganz klar."
+      }
+     ],
+     "diskussion": [
+      "Bezahlst du lieber bar oder mit dem Handy? Warum?",
+      "Möchtest du den digitalen Euro benutzen?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "mit + Dativ",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Man kann mit … Handy bezahlen.",
+         "optionen": [
+          "das",
+          "dem",
+          "den"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ich bezahle oft mit … Karte.",
+         "optionen": [
+          "der",
+          "die",
+          "den"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Im Urlaub bezahle ich mit … Bargeld.",
+         "optionen": [
+          "meinem",
+          "mein",
+          "meinen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Er spricht mit … Verkäuferin.",
+         "optionen": [
+          "die",
+          "den",
+          "der"
+         ],
+         "richtig": 2
+        }
+       ],
+       "regel": "mit + Dativ: mit dem Handy (das), mit der Karte (die), mit dem Geld, mit den Münzen (Plural)."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wiederholung (06.12.): Wörter aus der Stunde",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "ersetzen",
+         "etwas Neues an die Stelle von etwas Altem setzen"
+        ],
+        [
+         "der Unterschied",
+         "das, was bei zwei Dingen nicht gleich ist"
+        ],
+        [
+         "wechseln",
+         "etwas tauschen, zum Beispiel Geld oder die Arbeit"
+        ],
+        [
+         "aufhören",
+         "etwas nicht mehr machen"
+        ]
+       ],
+       "regel": "Wiederholung (06.12.): Der digitale Euro soll das Bargeld nicht ersetzen. Was ist der Unterschied zwischen Bargeld und digitalem Geld?"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Komparativ",
+       "anweisung": "Ergänze den Komparativ.",
+       "items": [
+        {
+         "text": "Mit dem Handy bezahlt man ___ als mit Bargeld. (schnell)",
+         "loesung": [
+          "schneller"
+         ]
+        },
+        {
+         "text": "Bargeld ist für viele Menschen ___. (sicher)",
+         "loesung": [
+          "sicherer"
+         ]
+        },
+        {
+         "text": "2029 ist ___ als 2027. (spät)",
+         "loesung": [
+          "später"
+         ]
+        },
+        {
+         "text": "Ich habe ___ Münzen als Scheine. (viel)",
+         "loesung": [
+          "mehr"
+         ]
+        }
+       ],
+       "regel": "Komparativ: Adjektiv + -er (schnell → schneller). Besonders: viel → mehr, gut → besser."
+      }
+     ]
+    },
+    {
+     "kategorie": "Welt",
+     "titel": "Australien: Ein Jahr ohne Social Media für Jugendliche",
+     "text": "In Australien gibt es seit genau einem Jahr eine strenge Regel: Jugendliche unter 16 Jahren dürfen auf vielen sozialen Netzwerken kein eigenes Konto haben. Die Firmen müssen das kontrollieren. Sonst müssen sie eine hohe Strafe bezahlen.\n\nJetzt gibt es eine erste Bilanz. Die Regierung sagt: Millionen Konten sind gesperrt oder gelöscht. Aber eine kleine Studie zeigt: Die meisten Jugendlichen nutzen soziale Medien fast so oft wie früher. Ob die Regel den Jugendlichen wirklich hilft, wissen die Forscher noch nicht.",
+     "vokabeln": [
+      {
+       "de": "streng",
+       "im_text": "strenge",
+       "erkl": "mit klaren, harten Regeln; man darf nicht viel"
+      },
+      {
+       "de": "das Konto",
+       "im_text": "Konto",
+       "erkl": "hier: der persönliche Zugang zu einer App oder Webseite"
+      },
+      {
+       "de": "die Strafe",
+       "im_text": "Strafe",
+       "erkl": "Man muss zahlen oder etwas Unangenehmes tun, weil man eine Regel gebrochen hat."
+      },
+      {
+       "de": "die Bilanz",
+       "im_text": "Bilanz",
+       "erkl": "ein Rückblick: Was war gut, was war schlecht?"
+      },
+      {
+       "de": "sperren",
+       "im_text": "gesperrt",
+       "erkl": "so machen, dass man etwas nicht mehr benutzen kann"
+      },
+      {
+       "de": "nutzen",
+       "im_text": "nutzen",
+       "erkl": "benutzen, verwenden"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer darf in Australien kein Konto auf vielen sozialen Netzwerken haben?",
+       "optionen": [
+        "alle Erwachsenen",
+        "Jugendliche unter 16 Jahren",
+        "Lehrer"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Firmen müssen eine Strafe bezahlen, wenn sie nicht kontrollieren.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Laut einer Studie nutzen die Jugendlichen soziale Medien jetzt viel weniger.",
+       "richtig": false,
+       "erkl": "Die meisten nutzen sie fast so oft wie früher."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was wissen die Forscher noch nicht?",
+       "loesung": "Ob die Regel den Jugendlichen wirklich hilft."
+      }
+     ],
+     "diskussion": [
+      "Findest du die Regel aus Australien gut? Warum (nicht)?",
+      "Wie viele Stunden pro Tag bist du in sozialen Netzwerken?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "gefallen",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Die Regel … vielen Eltern.",
+         "optionen": [
+          "gefällt",
+          "gefallen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Soziale Netzwerke … den Jugendlichen sehr.",
+         "optionen": [
+          "gefällt",
+          "gefallen"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Das Verbot gefällt … nicht.",
+         "optionen": [
+          "mich",
+          "mir"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Gefällt … TikTok?",
+         "optionen": [
+          "dir",
+          "du"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "gefallen: Die Person steht im Dativ (mir, dir, den Eltern). Das Verb passt zur Sache: Die Regel gefällt mir. Die Videos gefallen mir."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Genitiv",
+       "anweisung": "Ergänze den Artikel im Genitiv.",
+       "items": [
+        {
+         "text": "die Regel ___ Regierung (die)",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "die Konten ___ Jugendlichen (die, Plural)",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "das Handy ___ Sohnes (der)",
+         "loesung": [
+          "des"
+         ]
+        },
+        {
+         "text": "die Meinung ___ Forschers (der)",
+         "loesung": [
+          "des"
+         ]
+        }
+       ],
+       "regel": "Genitiv: der → des (+ -s/-es am Nomen: des Sohnes), die → der, das → des, Plural → der."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Was ist das Gegenteil?",
+       "paare": [
+        [
+         "streng",
+         "locker"
+        ],
+        [
+         "oft",
+         "selten"
+        ],
+        [
+         "erlauben",
+         "verbieten"
+        ],
+        [
+         "früher",
+         "heute"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Wirtschaft",
+     "titel": "USA: Die Zinsen steigen",
+     "text": "Die Zentralbank der USA heißt Fed. Am Mittwoch hat sie den Leitzins erhöht. Er liegt jetzt zwischen 4,00 und 4,25 Prozent. Dadurch werden Kredite für Firmen und Menschen meistens teurer.\n\nDer Chef der Fed, Kevin Warsh, möchte so die Inflation bekämpfen. Inflation bedeutet: Die Preise steigen. Präsident Donald Trump wollte aber niedrigere Zinsen. Warsh sagt, die Fed bleibt trotzdem unabhängig. Die meisten Experten haben die Erhöhung erwartet. Die nächste Entscheidung der Fed kommt Ende Januar.",
+     "vokabeln": [
+      {
+       "de": "die Zentralbank",
+       "im_text": "Zentralbank",
+       "erkl": "die wichtigste Bank eines Landes; sie kümmert sich um das Geld"
+      },
+      {
+       "de": "der Zins",
+       "im_text": "Zinsen",
+       "erkl": "das Geld, das man extra bezahlt, wenn man sich Geld leiht"
+      },
+      {
+       "de": "erhöhen",
+       "im_text": "erhöht",
+       "erkl": "höher machen"
+      },
+      {
+       "de": "der Kredit",
+       "im_text": "Kredite",
+       "erkl": "Geld, das man von einer Bank leiht und später zurückzahlt"
+      },
+      {
+       "de": "bekämpfen",
+       "im_text": "bekämpfen",
+       "erkl": "gegen ein Problem kämpfen"
+      },
+      {
+       "de": "unabhängig",
+       "im_text": "unabhängig",
+       "erkl": "frei; niemand sagt einem, was man tun muss"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was hat die Fed am Mittwoch gemacht?",
+       "optionen": [
+        "Sie hat den Leitzins gesenkt.",
+        "Sie hat den Leitzins erhöht.",
+        "Sie hat nichts geändert."
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Donald Trump wollte höhere Zinsen.",
+       "richtig": false,
+       "erkl": "Er wollte niedrigere Zinsen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die meisten Experten haben die Erhöhung erwartet.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was bedeutet Inflation?",
+       "loesung": "Die Preise steigen."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Komparativ",
+       "anweisung": "Ergänze den Komparativ.",
+       "items": [
+        {
+         "text": "Kredite werden ___. (teuer)",
+         "loesung": [
+          "teurer"
+         ]
+        },
+        {
+         "text": "Trump wollte ___ Zinsen. (niedrig)",
+         "loesung": [
+          "niedrigere"
+         ]
+        },
+        {
+         "text": "Der Leitzins ist jetzt ___ als vorher. (hoch)",
+         "loesung": [
+          "höher"
+         ]
+        },
+        {
+         "text": "Ein Urlaub in den USA ist oft ___ als in Belgien. (teuer)",
+         "loesung": [
+          "teurer"
+         ]
+        }
+       ],
+       "regel": "teuer → teurer (das e fällt weg), hoch → höher (ohne c, mit Umlaut). Vor einem Nomen kommt noch eine Endung: niedrigere Zinsen."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Genitiv",
+       "anweisung": "Ergänze den Artikel im Genitiv.",
+       "items": [
+        {
+         "text": "der Chef ___ Fed (die)",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "der Präsident ___ USA (die, Plural)",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "die Entscheidung ___ Zentralbank (die)",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "der Wert ___ Dollars (der)",
+         "loesung": [
+          "des"
+         ]
+        }
+       ],
+       "regel": "Genitiv: die → der, der → des (+ -s am Nomen: des Dollars)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wiederholung (06.12.): Dativ vor Akkusativ",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Die Bank …",
+         "optionen": [
+          "gibt den Kredit meinem Bruder.",
+          "gibt meinem Bruder den Kredit."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Bank gibt …",
+         "optionen": [
+          "ihn ihm.",
+          "ihm ihn."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich erkläre …",
+         "optionen": [
+          "meinem Sohn die Regel.",
+          "die Regel meinem Sohn."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (06.12.): zwei Nomen → Dativ vor Akkusativ (meinem Bruder den Kredit). Zwei Pronomen → Akkusativ vor Dativ (ihn ihm)."
+      }
+     ],
+     "diskussion": [
+      "Würdest du jetzt einen Kredit für ein Haus oder ein Auto aufnehmen? Warum (nicht)?",
+      "Merkst du die Inflation beim Einkaufen in Belgien?"
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Elefant als Essen für die ersten Menschen?",
+     "text": "Was haben die ersten Menschen gegessen? Ein neuer Fund aus Äthiopien zeigt: vielleicht auch Elefanten! Forscher haben dort die Knochen eines großen Elefanten gefunden. Er war etwa zehn Tonnen schwer und ist vor 2,6 Millionen Jahren gestorben.\n\nNeben dem Skelett lagen Hunderte Steinwerkzeuge. Frühe Menschen haben mit diesen Werkzeugen wahrscheinlich das Fleisch geschnitten. Gejagt haben sie den Elefanten aber vermutlich nicht. Die Forscher sagen: Das ist der älteste bekannte Fund dieser Art.",
+     "vokabeln": [
+      {
+       "de": "der Fund",
+       "im_text": "Fund",
+       "erkl": "etwas, das man gefunden hat"
+      },
+      {
+       "de": "der Knochen",
+       "im_text": "Knochen",
+       "erkl": "ein harter, weißer Teil im Körper von Menschen und Tieren"
+      },
+      {
+       "de": "das Werkzeug",
+       "im_text": "Werkzeugen",
+       "erkl": "ein Ding, mit dem man arbeitet, zum Beispiel ein Messer oder ein Hammer"
+      },
+      {
+       "de": "schneiden",
+       "im_text": "geschnitten",
+       "erkl": "mit einem Messer in Stücke teilen"
+      },
+      {
+       "de": "jagen",
+       "im_text": "Gejagt",
+       "erkl": "Tiere suchen und töten, um sie zu essen"
+      },
+      {
+       "de": "vermutlich",
+       "im_text": "vermutlich",
+       "erkl": "man glaubt es, aber man weiß es nicht sicher"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie schwer war der Elefant?",
+       "optionen": [
+        "etwa eine Tonne",
+        "etwa zehn Tonnen",
+        "etwa hundert Tonnen"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Neben dem Skelett lagen viele Steinwerkzeuge.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Menschen haben den Elefanten sicher gejagt.",
+       "richtig": false,
+       "erkl": "Sie haben ihn vermutlich nicht gejagt."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wo war der Fund?",
+         "in Äthiopien"
+        ],
+        [
+         "Wann ist der Elefant gestorben?",
+         "vor 2,6 Millionen Jahren"
+        ],
+        [
+         "Was haben die Menschen geschnitten?",
+         "das Fleisch"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was glaubst du: Wie haben die ersten Menschen gelebt?",
+      "Isst du gern Fleisch, oder isst du lieber vegetarisch?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "mit + Dativ",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Die Menschen haben mit … Werkzeugen gearbeitet.",
+         "optionen": [
+          "die",
+          "den",
+          "der"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ich schneide das Fleisch mit … Messer.",
+         "optionen": [
+          "einem",
+          "ein",
+          "einen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich koche das Fleisch mit … Gewürzen.",
+         "optionen": [
+          "viele",
+          "vielen",
+          "vieler"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Forscher arbeiten mit … Kollegin aus Äthiopien.",
+         "optionen": [
+          "einer",
+          "eine",
+          "einen"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "mit + Dativ: mit einem Messer, mit einer Kollegin, Plural mit -n: mit den Werkzeugen, mit vielen Gewürzen."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Komparativ",
+       "anweisung": "Ergänze den Komparativ.",
+       "items": [
+        {
+         "text": "Ein Elefant ist ___ als ein Pferd. (schwer)",
+         "loesung": [
+          "schwerer"
+         ]
+        },
+        {
+         "text": "Steinwerkzeuge sind ___ als Werkzeuge aus Metall. (alt)",
+         "loesung": [
+          "älter"
+         ]
+        },
+        {
+         "text": "Ein Messer schneidet ___ als ein Stein. (gut)",
+         "loesung": [
+          "besser"
+         ]
+        }
+       ],
+       "regel": "alt → älter (Umlaut), gut → besser (unregelmäßig)."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Kochen und Essen",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "schneiden",
+         "mit dem Messer in Stücke teilen"
+        ],
+        [
+         "braten",
+         "in der Pfanne mit Öl heiß machen"
+        ],
+        [
+         "würzen",
+         "Salz, Pfeffer oder Paprika dazugeben"
+        ],
+        [
+         "probieren",
+         "ein bisschen essen und schmecken"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "kategorie": "Reisen",
+     "titel": "Peru: Eine Mumie ist viel älter als gedacht",
+     "text": "In Lima, der Hauptstadt von Peru, haben Forscher eine Überraschung erlebt. Es geht um die Mumie „Panchita“. Man hat sie 2018 in einer alten Tempelanlage gefunden. Sie war eine junge Frau, etwa 15 bis 18 Jahre alt.\n\nZuerst haben die Forscher gedacht: Sie ist ungefähr 3500 Jahre alt. Ein neuer Test in einem Labor in den USA zeigt aber: Panchita hat vor fast 7000 Jahren gelebt! Damit ist sie viel älter als alle anderen datierten Mumien aus der Region Lima.",
+     "vokabeln": [
+      {
+       "de": "die Hauptstadt",
+       "im_text": "Hauptstadt",
+       "erkl": "die wichtigste Stadt eines Landes; dort ist die Regierung"
+      },
+      {
+       "de": "die Überraschung",
+       "im_text": "Überraschung",
+       "erkl": "etwas, das man nicht erwartet hat"
+      },
+      {
+       "de": "die Mumie",
+       "im_text": "Mumie",
+       "erkl": "ein toter Körper, der sehr lange gut erhalten ist"
+      },
+      {
+       "de": "die Tempelanlage",
+       "im_text": "Tempelanlage",
+       "erkl": "ein großer Ort mit Gebäuden für Religion und Feste"
+      },
+      {
+       "de": "ungefähr",
+       "im_text": "ungefähr",
+       "erkl": "nicht genau, etwa"
+      },
+      {
+       "de": "das Labor",
+       "im_text": "Labor",
+       "erkl": "ein Raum, in dem Wissenschaftler Tests machen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wann hat man Panchita gefunden?",
+       "optionen": [
+        "2018",
+        "2008",
+        "1918"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Panchita war eine alte Frau.",
+       "richtig": false,
+       "erkl": "Sie war etwa 15 bis 18 Jahre alt."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Panchita hat vor fast 7000 Jahren gelebt.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wo hat man die Mumie gefunden?",
+         "in Lima"
+        ],
+        [
+         "Wie alt war Panchita, als sie gestorben ist?",
+         "etwa 15 bis 18 Jahre"
+        ],
+        [
+         "Wo war das Labor?",
+         "in den USA"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Genitiv",
+       "anweisung": "Ergänze den Artikel im Genitiv.",
+       "items": [
+        {
+         "text": "Lima ist die Hauptstadt ___ Landes Peru. (das)",
+         "loesung": [
+          "des"
+         ]
+        },
+        {
+         "text": "das Alter ___ Mumie (die)",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "das Ergebnis ___ Tests (der)",
+         "loesung": [
+          "des"
+         ]
+        },
+        {
+         "text": "die Arbeit ___ Forscher (die, Plural)",
+         "loesung": [
+          "der"
+         ]
+        }
+       ],
+       "regel": "Genitiv: das/der → des (+ -s/-es am Nomen), die → der, Plural → der."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Komparativ",
+       "anweisung": "Ergänze den Komparativ.",
+       "items": [
+        {
+         "text": "Panchita ist viel ___ als gedacht. (alt)",
+         "loesung": [
+          "älter"
+         ]
+        },
+        {
+         "text": "Andere Mumien aus Lima sind ___. (jung)",
+         "loesung": [
+          "jünger"
+         ]
+        },
+        {
+         "text": "Ein Flug nach Peru ist ___ als ein Flug nach Italien. (lang)",
+         "loesung": [
+          "länger"
+         ]
+        }
+       ],
+       "regel": "Kurze Adjektive mit a, o, u bekommen oft einen Umlaut: alt → älter, jung → jünger, lang → länger."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "gefallen",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Museen mit Mumien … meinen Kindern.",
+         "optionen": [
+          "gefällt",
+          "gefallen"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Geschichte von Panchita gefällt … .",
+         "optionen": [
+          "mir",
+          "mich"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Wie … dir Peru?",
+         "optionen": [
+          "gefallen",
+          "gefällt"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "gefallen + Dativ: Es gefällt mir / dir / meinen Kindern. Plural-Subjekt → gefallen."
+      }
+     ],
+     "diskussion": [
+      "Möchtest du einmal nach Peru reisen? Was möchtest du dort sehen?",
+      "Gehst du im Urlaub gern in Museen?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-09",
    "nachrichten": [
     {
@@ -5313,915 +6173,6 @@ window.NACHRICHTEN = {
        ],
        "regel": "gefallen + Dativ: mir, dir, ihm, ihr, uns, euch, ihnen."
       }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-02",
-   "nachrichten": [
-    {
-     "kategorie": "Politik",
-     "titel": "Deutschland: Benzin soll nicht zu teuer werden",
-     "text": "In Deutschland soll es ab Januar einen Höchstpreis für Benzin und Diesel geben. Die Tankstellen dürfen dann nicht mehr Geld verlangen. Die Regierung hat sich jetzt auf diesen Plan geeinigt. Heute will das Kabinett ihn beschließen.\n\nBis jetzt gibt es einen Rabatt beim Tanken, aber er endet im Dezember. Der Höchstpreis soll ihn ersetzen. An der Autobahn darf Benzin aber etwas teurer sein. Fertig ist der Plan noch nicht: Der Bundestag und der Bundesrat müssen auch noch Ja sagen.",
-     "vokabeln": [
-      {
-       "de": "der Höchstpreis",
-       "im_text": "Höchstpreis",
-       "erkl": "der höchste Preis, den man verlangen darf"
-      },
-      {
-       "de": "die Tankstelle",
-       "im_text": "Tankstellen",
-       "erkl": "dort kauft man Benzin für das Auto"
-      },
-      {
-       "de": "verlangen",
-       "im_text": "verlangen",
-       "erkl": "hier: einen Preis haben wollen"
-      },
-      {
-       "de": "sich einigen",
-       "im_text": "geeinigt",
-       "erkl": "am Ende die gleiche Meinung haben"
-      },
-      {
-       "de": "der Rabatt",
-       "im_text": "Rabatt",
-       "erkl": "man muss weniger bezahlen als normal"
-      },
-      {
-       "de": "ersetzen",
-       "im_text": "ersetzen",
-       "erkl": "an die Stelle von etwas anderem kommen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Ab wann soll es den Höchstpreis geben?",
-       "optionen": [
-        "ab heute",
-        "ab Januar",
-        "ab Sommer"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "An der Autobahn darf Benzin etwas teurer sein.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Plan ist schon fertig.",
-       "richtig": false,
-       "erkl": "Der Bundestag und der Bundesrat müssen noch Ja sagen."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Was endet im Dezember?",
-         "der Rabatt beim Tanken"
-        ],
-        [
-         "Wer will den Plan heute beschließen?",
-         "das Kabinett"
-        ],
-        [
-         "Wofür gibt es den Höchstpreis?",
-         "für Benzin und Diesel"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Komparativ",
-       "anweisung": "Setze den Komparativ ein.",
-       "items": [
-        {
-         "text": "teuer → An der Autobahn ist Benzin ___.",
-         "loesung": [
-          "teurer"
-         ]
-        },
-        {
-         "text": "billig → Im Supermarkt ist Kaffee oft ___.",
-         "loesung": [
-          "billiger"
-         ]
-        },
-        {
-         "text": "schnell → Mit dem Auto bin ich ___ als mit dem Bus.",
-         "loesung": [
-          "schneller"
-         ]
-        },
-        {
-         "text": "gut → Ein Höchstpreis ist ___ als nichts, sagen viele.",
-         "loesung": [
-          "besser"
-         ]
-        }
-       ],
-       "regel": "Komparativ: Adjektiv + -er (billiger, schneller). Achtung: teuer → teurer, gut → besser."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "mit + Dativ",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Ich fahre mit ___ Auto.",
-         "optionen": [
-          "das",
-          "dem",
-          "den"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Viele fahren mit ___ Bahn.",
-         "optionen": [
-          "die",
-          "der",
-          "den"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ich bezahle mit ___ Karte.",
-         "optionen": [
-          "meiner",
-          "meine"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Er fährt mit ___ Freunden nach Lüttich.",
-         "optionen": [
-          "seine",
-          "seinen"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "mit + Dativ: mit dem Auto, mit der Bahn, mit meiner Karte, mit seinen Freunden."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wörter rund ums Tanken",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Tankstelle",
-         "dort kauft man Benzin"
-        ],
-        [
-         "der Rabatt",
-         "man zahlt weniger"
-        ],
-        [
-         "der Höchstpreis",
-         "teurer darf es nicht sein"
-        ],
-        [
-         "die Autobahn",
-         "eine große, schnelle Straße"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Hast du ein Auto? Wie oft tankst du?",
-      "Was ist in deinem Land in letzter Zeit teurer geworden?"
-     ]
-    },
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Christine Lagarde: Bald ein neuer Job?",
-     "text": "Christine Lagarde ist die Chefin der Europäischen Zentralbank (EZB). Im Februar hört sie dort auf. Jetzt berichten Nachrichtenagenturen: Sie soll die neue Chefin des Weltwirtschaftsforums (WEF) werden. Das Forum ist bekannt für sein großes Treffen in Davos in der Schweiz. Schon am Freitag könnte Lagarde gewählt werden. Sie ist offenbar die einzige Kandidatin. Offiziell ist das aber noch nicht.\n\nLagarde hat viel Erfahrung. Vor der EZB war sie acht Jahre lang Chefin des Internationalen Währungsfonds.",
-     "vokabeln": [
-      {
-       "de": "die Chefin",
-       "im_text": "Chefin",
-       "erkl": "die Frau, die eine Firma oder Organisation leitet"
-      },
-      {
-       "de": "berichten",
-       "im_text": "berichten",
-       "erkl": "erzählen, was passiert ist"
-      },
-      {
-       "de": "das Treffen",
-       "im_text": "Treffen",
-       "erkl": "Menschen kommen zusammen"
-      },
-      {
-       "de": "wählen",
-       "im_text": "gewählt",
-       "erkl": "mit einer Abstimmung bestimmen, wer etwas wird"
-      },
-      {
-       "de": "die Kandidatin",
-       "im_text": "Kandidatin",
-       "erkl": "eine Frau, die gewählt werden möchte"
-      },
-      {
-       "de": "offiziell",
-       "im_text": "Offiziell",
-       "erkl": "von der Organisation selbst bestätigt"
-      },
-      {
-       "de": "die Erfahrung",
-       "im_text": "Erfahrung",
-       "erkl": "das, was man in vielen Jahren gelernt hat"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo findet das große Treffen des WEF statt?",
-       "optionen": [
-        "in Paris",
-        "in Davos",
-        "in Frankfurt"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Lagarde ist schon offiziell die Chefin des WEF.",
-       "richtig": false,
-       "erkl": "Das ist noch nicht offiziell. Sie könnte am Freitag gewählt werden."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Lagarde hört im Februar bei der EZB auf.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann könnte Lagarde gewählt werden?",
-         "am Freitag"
-        ],
-        [
-         "Wie lange war sie Chefin des Währungsfonds?",
-         "acht Jahre"
-        ],
-        [
-         "Wie viele Kandidatinnen gibt es?",
-         "offenbar nur eine"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Genitiv",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Lagarde ist die Chefin ___ Zentralbank.",
-         "optionen": [
-          "der",
-          "die",
-          "dem"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Das Treffen ___ Forums ist in Davos.",
-         "optionen": [
-          "dem",
-          "des",
-          "das"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Sie war Chefin ___ Internationalen Währungsfonds.",
-         "optionen": [
-          "des",
-          "dem"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Davos liegt im Osten ___ Schweiz.",
-         "optionen": [
-          "die",
-          "der"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Genitiv: die → der (die Chefin der Bank). der/das → des + -s (des Forums, des Währungsfonds)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "werden",
-       "anweisung": "Setze die richtige Form von werden ein.",
-       "items": [
-        {
-         "text": "Lagarde ___ vielleicht die neue Chefin.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Ich ___ nächstes Jahr nach Davos fahren.",
-         "loesung": [
-          "werde"
-         ]
-        },
-        {
-         "text": "___ du am Freitag die Nachrichten schauen?",
-         "loesung": [
-          "Wirst"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (29.11.): werden für die Zukunft: ich werde, du wirst, er/sie/es wird."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wörter",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Chefin",
-         "leitet eine Organisation"
-        ],
-        [
-         "die Kandidatin",
-         "möchte gewählt werden"
-        ],
-        [
-         "das Treffen",
-         "Menschen kommen zusammen"
-        ],
-        [
-         "die Erfahrung",
-         "was man in vielen Jahren lernt"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Möchtest du einmal Chef oder Chefin einer großen Organisation sein? Warum (nicht)?",
-      "Was ist für einen Job wichtiger: Erfahrung oder neue Ideen?"
-     ]
-    },
-    {
-     "kategorie": "Wetter",
-     "titel": "Belgien: So kalt war kein November in diesem Jahrhundert",
-     "text": "In Belgien war der November 2026 so kalt wie kein anderer November in diesem Jahrhundert. Das hat das Königliche Meteorologische Institut (KMI) am Dienstag gesagt. Die Temperatur lag im Durchschnitt bei 4,8 Grad. Normal sind 7,2 Grad.\n\nAm kältesten war es am 24. November in Elsenborn: minus 11,9 Grad. In Uccle bei Brüssel gab es acht Tage mit Frost. Normal sind dort nur drei oder vier. Seit 1991 waren nur die Novembermonate 1993 und 1998 noch kälter.",
-     "vokabeln": [
-      {
-       "de": "das Jahrhundert",
-       "im_text": "Jahrhundert",
-       "erkl": "100 Jahre"
-      },
-      {
-       "de": "die Temperatur",
-       "im_text": "Temperatur",
-       "erkl": "wie warm oder kalt es ist"
-      },
-      {
-       "de": "der Durchschnitt",
-       "im_text": "Durchschnitt",
-       "erkl": "der mittlere Wert von vielen Zahlen"
-      },
-      {
-       "de": "normal",
-       "im_text": "Normal",
-       "erkl": "so wie meistens"
-      },
-      {
-       "de": "der Frost",
-       "im_text": "Frost",
-       "erkl": "Temperatur unter null Grad, Wasser wird zu Eis"
-      },
-      {
-       "de": "kälter",
-       "im_text": "kälter",
-       "erkl": "noch mehr kalt (Komparativ von kalt)"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie warm war es im November im Durchschnitt?",
-       "optionen": [
-        "4,8 Grad",
-        "7,2 Grad",
-        "11,9 Grad"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Am kältesten war es in Elsenborn.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der November 1998 war wärmer als der November 2026.",
-       "richtig": false,
-       "erkl": "Der November 1998 war noch kälter."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie viele Frosttage gab es in Uccle?",
-         "acht"
-        ],
-        [
-         "Wann war der kälteste Tag?",
-         "am 24. November"
-        ],
-        [
-         "Wer hat die Zahlen genannt?",
-         "das KMI"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Komparativ und Superlativ",
-       "anweisung": "Setze die richtige Form ein.",
-       "items": [
-        {
-         "text": "kalt → 1998 war es noch ___.",
-         "loesung": [
-          "kälter"
-         ]
-        },
-        {
-         "text": "warm → Normal ist der November ___.",
-         "loesung": [
-          "wärmer"
-         ]
-        },
-        {
-         "text": "lang → Im Winter sind die Nächte ___ als im Sommer.",
-         "loesung": [
-          "länger"
-         ]
-        },
-        {
-         "text": "kalt → Am ___ war es in Elsenborn.",
-         "loesung": [
-          "kältesten"
-         ]
-        }
-       ],
-       "regel": "kalt → kälter → am kältesten. warm → wärmer, lang → länger (a → ä)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Genitiv",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Der 24. November war der kälteste Tag ___ Monats.",
-         "optionen": [
-          "dem",
-          "des"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Uccle liegt im Süden ___ Stadt Brüssel.",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Zahlen ___ Instituts sind neu.",
-         "optionen": [
-          "des",
-          "dem"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Genitiv: die → der (der Stadt). der/das → des + -s (des Monats, des Instituts)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wörter vom 29.11.",
-       "anweisung": "Setze das passende Wort ein.",
-       "items": [
-        {
-         "text": "Nach meinem Lauf dehne ich ___.",
-         "loesung": [
-          "mich"
-         ]
-        },
-        {
-         "text": "Ich ___ jeden Morgen auf das Thermometer. (schauen)",
-         "loesung": [
-          "schaue"
-         ]
-        },
-        {
-         "text": "Ich ___, dass es bald Schnee geben wird. (erwarten)",
-         "loesung": [
-          "erwarte"
-         ]
-        },
-        {
-         "text": "Für einen langen Lauf brauche ich eine gute ___. (die Kraft, lange zu laufen)",
-         "loesung": [
-          "Ausdauer"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (29.11.): sich dehnen, schauen auf, erwarten, die Ausdauer."
-      }
-     ],
-     "diskussion": [
-      "Magst du kaltes Wetter? Was machst du im Winter gern?",
-      "Gehst du auch im Winter laufen? Wie bewegst du dich, wenn es kalt ist?"
-     ]
-    },
-    {
-     "kategorie": "Natur",
-     "titel": "Ein Wurm aus der Tiefsee heißt wie Dolly Parton",
-     "text": "Forscher aus London und Göteborg haben eine neue Tierart aus der Tiefsee beschrieben. Es ist ein kleiner Wurm, nur 14 Millimeter lang. Er hat einen besonderen Namen: Bathyadmetella dollypartonae. Seine langen Anhänge erinnern die Forscher an die blonden Haare der Country-Sängerin Dolly Parton.\n\nEin Schiff hat den Wurm schon 2008 im Meer bei der Antarktis gefunden. Erst jetzt haben die Forscher ihn genau untersucht. Das Meer dort wird wärmer, deshalb wollen sie die Tiere gut kennen.",
-     "vokabeln": [
-      {
-       "de": "die Tiefsee",
-       "im_text": "Tiefsee",
-       "erkl": "der sehr tiefe Teil vom Meer"
-      },
-      {
-       "de": "die Tierart",
-       "im_text": "Tierart",
-       "erkl": "eine Gruppe von Tieren, die gleich sind"
-      },
-      {
-       "de": "besonders",
-       "im_text": "besonderen",
-       "erkl": "nicht normal, speziell"
-      },
-      {
-       "de": "der Anhang",
-       "im_text": "Anhänge",
-       "erkl": "hier: ein langes Teil am Körper"
-      },
-      {
-       "de": "erinnern an",
-       "im_text": "erinnern",
-       "erkl": "an etwas denken lassen"
-      },
-      {
-       "de": "untersuchen",
-       "im_text": "untersucht",
-       "erkl": "genau anschauen und prüfen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie lang ist der Wurm?",
-       "optionen": [
-        "14 Zentimeter",
-        "14 Millimeter",
-        "14 Meter"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Man hat den Wurm erst 2026 gefunden.",
-       "richtig": false,
-       "erkl": "Man hat ihn schon 2008 gefunden."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Wurm lebt im Meer bei der Antarktis.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Woher kommen die Forscher?",
-         "aus London und Göteborg"
-        ],
-        [
-         "Woran erinnern die Anhänge?",
-         "an die blonden Haare von Dolly Parton"
-        ],
-        [
-         "Warum wollen die Forscher die Tiere kennen?",
-         "weil das Meer dort wärmer wird"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "mit + Dativ",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Die Expedition ist 2008 mit ___ Schiff gefahren.",
-         "optionen": [
-          "einem",
-          "ein"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Beim Tauchen schwimme ich mit ___ Fischen.",
-         "optionen": [
-          "die",
-          "den"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ich tauche immer mit ___ Freundin.",
-         "optionen": [
-          "meiner",
-          "meine"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Man untersucht den Wurm mit ___ Mikroskop.",
-         "optionen": [
-          "das",
-          "dem"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "mit + Dativ: mit einem Schiff, mit den Fischen (Plural + -n), mit meiner Freundin, mit dem Mikroskop."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "gefallen",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Der Name ___ mir.",
-         "optionen": [
-          "gefällt",
-          "gefallen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Bilder vom Meer ___ uns sehr.",
-         "optionen": [
-          "gefällt",
-          "gefallen"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ dir Tiere aus der Tiefsee?",
-         "optionen": [
-          "Gefällt",
-          "Gefallen"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Das Tauchen ___ ihm sehr.",
-         "optionen": [
-          "gefällt",
-          "gefallen"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "gefallen + Dativ: Das gefällt mir (Singular). Die Bilder gefallen mir (Plural)."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wasser-Wörter",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "das Meer",
-         "großes Salzwasser"
-        ],
-        [
-         "der See",
-         "Wasser mitten im Land"
-        ],
-        [
-         "die Tiefsee",
-         "sehr tief unten im Meer"
-        ],
-        [
-         "tauchen",
-         "unter Wasser schwimmen"
-        ]
-       ],
-       "regel": "Wiederholung (29.11.): das Meer ≠ der See."
-      }
-     ],
-     "diskussion": [
-      "Möchtest du einmal in der Tiefsee tauchen? Was möchtest du sehen?",
-      "Welches Tier hast du beim Tauchen schon gesehen?"
-     ]
-    },
-    {
-     "kategorie": "Kino",
-     "titel": "Kino: Der neue Panem-Film bleibt auf Platz eins",
-     "text": "In den USA war Thanksgiving ein wichtiges Wochenende für das Kino. Der neue Film aus der Reihe „Die Tribute von Panem“ war wieder auf Platz eins. In fünf Tagen hat er etwa 83,5 Millionen Dollar eingespielt. Auf Platz zwei war die Komödie „Focker In-Law“, auf Platz drei der Disney-Film „Hexed“.\n\nInsgesamt war das Wochenende aber schwach. Alle Filme zusammen haben rund 218 Millionen Dollar eingespielt. Das sind etwa 24 Prozent weniger als im letzten Jahr.",
-     "vokabeln": [
-      {
-       "de": "die Reihe",
-       "im_text": "Reihe",
-       "erkl": "mehrere Filme, die zusammengehören"
-      },
-      {
-       "de": "einspielen",
-       "im_text": "eingespielt",
-       "erkl": "mit einem Film Geld verdienen"
-      },
-      {
-       "de": "die Komödie",
-       "im_text": "Komödie",
-       "erkl": "ein lustiger Film"
-      },
-      {
-       "de": "insgesamt",
-       "im_text": "Insgesamt",
-       "erkl": "alles zusammen"
-      },
-      {
-       "de": "schwach",
-       "im_text": "schwach",
-       "erkl": "nicht stark, nicht gut"
-      },
-      {
-       "de": "weniger",
-       "im_text": "weniger",
-       "erkl": "nicht so viel"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Welcher Film war auf Platz eins?",
-       "optionen": [
-        "„Hexed“",
-        "„Focker In-Law“",
-        "der neue Panem-Film"
-       ],
-       "richtig": 2
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Wochenende war für die Kinos sehr stark.",
-       "richtig": false,
-       "erkl": "Es war schwach: etwa 24 Prozent weniger als im letzten Jahr."
-      },
-      {
-       "typ": "rf",
-       "aussage": "„Hexed“ ist ein Film von Disney.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie viel hat der Panem-Film in fünf Tagen eingespielt?",
-         "etwa 83,5 Millionen Dollar"
-        ],
-        [
-         "Welcher Film war auf Platz zwei?",
-         "„Focker In-Law“"
-        ],
-        [
-         "Wie viel haben alle Filme zusammen eingespielt?",
-         "rund 218 Millionen Dollar"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "gefallen",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Der Film ___ mir gut.",
-         "optionen": [
-          "gefallen",
-          "gefällt"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Komödien ___ meinen Kindern.",
-         "optionen": [
-          "gefällt",
-          "gefallen"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Hat dir „Der Pate“ ___?",
-         "optionen": [
-          "gefallen",
-          "gefällt"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "gefallen + Dativ. Perfekt: Der Film hat mir gefallen."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Komparativ",
-       "anweisung": "Setze den Komparativ ein.",
-       "items": [
-        {
-         "text": "gut → Der Panem-Film war ___ als „Hexed“.",
-         "loesung": [
-          "besser"
-         ]
-        },
-        {
-         "text": "schwach → Dieses Jahr war das Wochenende ___ als letztes Jahr.",
-         "loesung": [
-          "schwächer"
-         ]
-        },
-        {
-         "text": "viel → Der Panem-Film hat ___ Geld eingespielt als die anderen.",
-         "loesung": [
-          "mehr"
-         ]
-        },
-        {
-         "text": "lustig → Eine Komödie ist ___ als ein Drama.",
-         "loesung": [
-          "lustiger"
-         ]
-        }
-       ],
-       "regel": "gut → besser, viel → mehr, schwach → schwächer, lustig → lustiger."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wortfamilie: veranstalten",
-       "anweisung": "Setze das passende Wort ein.",
-       "items": [
-        {
-         "text": "veranstalten → die ___",
-         "loesung": [
-          "Veranstaltung"
-         ]
-        },
-        {
-         "text": "veranstalten → der ___ (eine Person)",
-         "loesung": [
-          "Veranstalter"
-         ]
-        },
-        {
-         "text": "Das Kino ___ im Dezember ein Filmfestival. (veranstalten)",
-         "loesung": [
-          "veranstaltet"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (29.11.): veranstalten, die Veranstaltung, der Veranstalter."
-      }
-     ],
-     "diskussion": [
-      "Welcher Film hat dir zuletzt gut gefallen?",
-      "Gehst du lieber ins Kino oder schaust du Filme zu Hause?",
-      "Sind alte Filme wie „Der Pate“ besser als neue Filme? Warum (nicht)?"
      ]
     }
    ]

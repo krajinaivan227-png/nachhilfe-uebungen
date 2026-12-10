@@ -4,6 +4,794 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-10",
+   "nachrichten": [
+    {
+     "kategorie": "Europa",
+     "titel": "Geld im Handy",
+     "text": "Die EU plant einen digitalen Euro. Das ist Geld im Handy. In der Nacht auf Donnerstag haben das EU-Parlament und die EU-Länder Regeln für das neue Geld gemacht.\n\nDas normale Geld bleibt. Man kann in Geschäften weiter mit Münzen und Scheinen bezahlen. Den digitalen Euro gibt es frühestens 2029.",
+     "vokabeln": [
+      {
+       "de": "planen",
+       "im_text": "plant",
+       "erkl": "überlegen: Das wollen wir später machen."
+      },
+      {
+       "de": "die Regel",
+       "im_text": "Regeln",
+       "erkl": "Das muss man machen, oder das darf man nicht machen."
+      },
+      {
+       "de": "die Münze",
+       "im_text": "Münzen",
+       "erkl": "kleines, rundes Geld aus Metall"
+      },
+      {
+       "de": "der Schein",
+       "im_text": "Scheinen",
+       "erkl": "Geld aus Papier, zum Beispiel 10 Euro"
+      },
+      {
+       "de": "bezahlen",
+       "im_text": "bezahlen",
+       "erkl": "Geld geben, wenn man etwas kauft"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was ist der digitale Euro?",
+       "optionen": [
+        "Geld im Handy",
+        "eine neue Münze",
+        "ein Spiel"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das normale Geld bleibt.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Den digitalen Euro gibt es schon 2027.",
+       "richtig": false,
+       "erkl": "Es gibt ihn frühestens 2029."
+      },
+      {
+       "typ": "offen",
+       "frage": "Womit kann man in Geschäften weiter bezahlen?",
+       "loesung": "Mit Münzen und Scheinen."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Inversion: Zeit am Anfang",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Heute …",
+         "optionen": [
+          "ich bezahle mit Karte.",
+          "bezahle ich mit Karte."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Am Samstag …",
+         "optionen": [
+          "kaufe ich einen Manga.",
+          "ich kaufe einen Manga."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Im Jahr 2029 …",
+         "optionen": [
+          "es gibt vielleicht den digitalen Euro.",
+          "gibt es vielleicht den digitalen Euro."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Zeit am Anfang (Heute, Am Samstag) → dann das Verb → dann ich/es: Heute bezahle ich mit Karte."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Ergänze haben oder sein.",
+       "items": [
+        {
+         "text": "Die EU-Länder ___ Regeln gemacht. (haben)",
+         "loesung": [
+          "haben"
+         ]
+        },
+        {
+         "text": "Ich ___ mit Münzen bezahlt. (haben)",
+         "loesung": [
+          "habe"
+         ]
+        },
+        {
+         "text": "Mein Bruder ___ in den Supermarkt gegangen. (sein)",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Wir ___ mit dem Scooter zum Geschäft gefahren. (sein)",
+         "loesung": [
+          "sind"
+         ]
+        }
+       ],
+       "regel": "Perfekt: haben/sein + Partizip. Bewegung (gehen, fahren) → sein. Sonst meistens haben."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wiederholung (04.12.): wie?",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "gelb wie",
+         "die Sonne"
+        ],
+        [
+         "orange wie",
+         "Orangensaft"
+        ],
+        [
+         "schwarz wie",
+         "der Himmel in der Nacht"
+        ],
+        [
+         "weiß wie",
+         "Schnee"
+        ]
+       ],
+       "regel": "Wiederholung (04.12.): die Farbe; wie = comme. Ein Euro-Schein ist zum Beispiel blau wie das Meer (20 Euro)."
+      }
+     ],
+     "diskussion": [
+      "Bezahlst du lieber mit Münzen oder mit Karte?",
+      "Was kaufst du mit deinem Taschengeld?"
+     ]
+    },
+    {
+     "kategorie": "Welt",
+     "titel": "Australien: Keine sozialen Netzwerke unter 16",
+     "text": "In Australien gibt es seit einem Jahr eine Regel: Kinder und Jugendliche unter 16 Jahren dürfen kein Konto bei Instagram, TikTok und Co. haben.\n\nHilft die Regel? Viele Konten sind jetzt weg. Aber viele Jugendliche sind trotzdem noch online. Die Forscher wissen noch nicht: Ist die Regel gut?",
+     "vokabeln": [
+      {
+       "de": "der/die Jugendliche",
+       "im_text": "Jugendliche",
+       "erkl": "ein junger Mensch, etwa 13 bis 18 Jahre alt"
+      },
+      {
+       "de": "dürfen",
+       "im_text": "dürfen",
+       "erkl": "Es ist erlaubt."
+      },
+      {
+       "de": "das Konto",
+       "im_text": "Konto",
+       "erkl": "hier: dein Name und dein Passwort in einer App"
+      },
+      {
+       "de": "trotzdem",
+       "im_text": "trotzdem",
+       "erkl": "auch wenn es eine Regel gibt"
+      },
+      {
+       "de": "der Forscher",
+       "im_text": "Forscher",
+       "erkl": "eine Person, die etwas wissenschaftlich untersucht"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie alt muss man in Australien für ein Konto sein?",
+       "optionen": [
+        "12 Jahre",
+        "14 Jahre",
+        "16 Jahre"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Regel gibt es seit einem Jahr.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Jetzt ist kein Jugendlicher mehr online.",
+       "richtig": false,
+       "erkl": "Viele Jugendliche sind trotzdem noch online."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was wissen die Forscher noch nicht?",
+       "loesung": "Ob die Regel gut ist."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "fehler",
+       "titel": "Inversion: Zeit am Anfang",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Seit",
+          "einem",
+          "Jahr",
+          "es",
+          "gibt",
+          "eine",
+          "Regel."
+         ],
+         "fehler": 3,
+         "korrektur": "Seit einem Jahr gibt es eine Regel.",
+         "erkl": "Nach der Zeit kommt zuerst das Verb (gibt), dann es."
+        },
+        {
+         "woerter": [
+          "Am",
+          "Abend",
+          "ich",
+          "spiele",
+          "mit",
+          "meinem",
+          "Bruder."
+         ],
+         "fehler": 2,
+         "korrektur": "Am Abend spiele ich mit meinem Bruder.",
+         "erkl": "Nach am Abend: zuerst das Verb (spiele), dann ich."
+        },
+        {
+         "woerter": [
+          "Gestern",
+          "ich",
+          "habe",
+          "einen",
+          "Manga",
+          "gelesen."
+         ],
+         "fehler": 1,
+         "korrektur": "Gestern habe ich einen Manga gelesen.",
+         "erkl": "Nach gestern: zuerst das Verb (habe), dann ich."
+        }
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "wo oder wohin?",
+       "anweisung": "Wähle wo oder wohin.",
+       "items": [
+        {
+         "text": "… liegt Australien?",
+         "optionen": [
+          "Wo",
+          "Wohin"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "… fährst du in den Ferien?",
+         "optionen": [
+          "Wo",
+          "Wohin"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "… ist dein Handy?",
+         "optionen": [
+          "Wohin",
+          "Wo"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "wo? = Ort (Australien liegt in Ozeanien.). wohin? = Richtung (Ich fahre nach Wien.)."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Was ist das Gegenteil?",
+       "paare": [
+        [
+         "online",
+         "offline"
+        ],
+        [
+         "viel",
+         "wenig"
+        ],
+        [
+         "gut",
+         "schlecht"
+        ],
+        [
+         "jung",
+         "alt"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Hast du ein Handy? Welche Apps benutzt du?",
+      "Findest du die Regel aus Australien gut?"
+     ]
+    },
+    {
+     "kategorie": "Sport",
+     "titel": "Fußball: Zwei Tore von Mbappé",
+     "text": "Am Mittwoch hat Real Madrid in London gegen Arsenal gespielt. Real hat 4:2 gewonnen! Der Star war Kylian Mbappé. Er hat zwei Tore geschossen, eins schon in der zweiten Minute.\n\nReal hat jetzt sechs Spiele in der Champions League gewonnen. Das Team ist schon im Achtelfinale.",
+     "vokabeln": [
+      {
+       "de": "spielen",
+       "im_text": "gespielt",
+       "erkl": "hier: ein Fußballspiel machen"
+      },
+      {
+       "de": "gewinnen",
+       "im_text": "gewonnen",
+       "erkl": "mehr Tore als der Gegner haben"
+      },
+      {
+       "de": "der Star",
+       "im_text": "Star",
+       "erkl": "ein sehr bekannter, sehr guter Spieler"
+      },
+      {
+       "de": "das Tor",
+       "im_text": "Tore",
+       "erkl": "ein Punkt im Fußball"
+      },
+      {
+       "de": "das Achtelfinale",
+       "im_text": "Achtelfinale",
+       "erkl": "die Runde mit den letzten 16 Teams"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele Tore hat Mbappé geschossen?",
+       "optionen": [
+        "eins",
+        "zwei",
+        "vier"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Spiel war in Madrid.",
+       "richtig": false,
+       "erkl": "Es war in London."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Real hat sechs Spiele gewonnen.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wann hat Mbappé das erste Tor geschossen?",
+       "loesung": "In der zweiten Minute."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Schreib das Partizip.",
+       "items": [
+        {
+         "text": "spielen → Real hat ___.",
+         "loesung": [
+          "gespielt"
+         ]
+        },
+        {
+         "text": "gewinnen → Real hat ___.",
+         "loesung": [
+          "gewonnen"
+         ]
+        },
+        {
+         "text": "schießen → Mbappé hat ein Tor ___.",
+         "loesung": [
+          "geschossen"
+         ]
+        },
+        {
+         "text": "fahren → Die Fans sind nach London ___.",
+         "loesung": [
+          "gefahren"
+         ]
+        }
+       ],
+       "regel": "Perfekt: haben/sein + Partizip (ge-…-t oder ge-…-en): gespielt, gewonnen, geschossen, gefahren."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Inversion: Zeit am Anfang",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Am Mittwoch …",
+         "optionen": [
+          "hat Real gespielt.",
+          "Real hat gespielt."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "In der zweiten Minute …",
+         "optionen": [
+          "Mbappé hat getroffen.",
+          "hat Mbappé getroffen."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Am Wochenende …",
+         "optionen": [
+          "spiele ich Fußball.",
+          "ich spiele Fußball."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Zeit am Anfang → Verb auf Position 2 → dann das Subjekt."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (04.12.): wegen",
+       "anweisung": "Ergänze den Artikel.",
+       "items": [
+        {
+         "text": "Ich mache keinen Sport wegen ___ Verletzung. (meine)",
+         "loesung": [
+          "meiner"
+         ]
+        },
+        {
+         "text": "Wegen ___ Regens spielen wir nicht draußen. (der)",
+         "loesung": [
+          "des"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (04.12.): wegen = à cause de. Nach wegen kommt der Genitiv: wegen meiner Verletzung, wegen des Regens."
+      }
+     ],
+     "diskussion": [
+      "Wer ist dein Lieblingsspieler?",
+      "Spielst du lieber Fußball oder Tischtennis?"
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Ein Elefant und alte Werkzeuge",
+     "text": "Forscher haben in Äthiopien, in Afrika, sehr alte Knochen gefunden. Sie sind von einem Elefanten. Der Elefant war sehr groß: zehn Tonnen!\n\nNeben den Knochen waren viele Steine. Frühe Menschen haben aus den Steinen Werkzeuge gemacht. Mit den Werkzeugen haben sie vielleicht Fleisch geschnitten. Das war vor 2,6 Millionen Jahren!",
+     "vokabeln": [
+      {
+       "de": "der Knochen",
+       "im_text": "Knochen",
+       "erkl": "ein harter, weißer Teil im Körper"
+      },
+      {
+       "de": "die Tonne",
+       "im_text": "Tonnen",
+       "erkl": "1000 Kilo"
+      },
+      {
+       "de": "der Stein",
+       "im_text": "Steine",
+       "erkl": "ein hartes Stück aus der Natur"
+      },
+      {
+       "de": "das Werkzeug",
+       "im_text": "Werkzeuge",
+       "erkl": "damit arbeitet man, zum Beispiel ein Messer"
+      },
+      {
+       "de": "schneiden",
+       "im_text": "geschnitten",
+       "erkl": "mit dem Messer in Stücke teilen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo haben die Forscher die Knochen gefunden?",
+       "optionen": [
+        "in Australien",
+        "in Äthiopien",
+        "in Spanien"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Elefant war zehn Tonnen schwer.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Menschen haben Werkzeuge aus Metall gemacht.",
+       "richtig": false,
+       "erkl": "Sie haben Werkzeuge aus Steinen gemacht."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wann war das?",
+       "loesung": "Vor 2,6 Millionen Jahren."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Ergänze haben oder sein.",
+       "items": [
+        {
+         "text": "Die Forscher ___ Knochen gefunden.",
+         "loesung": [
+          "haben"
+         ]
+        },
+        {
+         "text": "Die Forscher ___ nach Afrika geflogen.",
+         "loesung": [
+          "sind"
+         ]
+        },
+        {
+         "text": "Ich ___ im Museum einen Elefanten gesehen.",
+         "loesung": [
+          "habe"
+         ]
+        },
+        {
+         "text": "Der Elefant ___ gestorben.",
+         "loesung": [
+          "ist"
+         ]
+        }
+       ],
+       "regel": "Mit sein: Bewegung (fliegen, gehen) und sterben. Sonst meistens haben."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "wo oder wohin?",
+       "anweisung": "Wähle wo oder wohin.",
+       "items": [
+        {
+         "text": "… liegt Äthiopien? – In Afrika.",
+         "optionen": [
+          "Wo",
+          "Wohin"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "… fliegen die Forscher? – Nach Äthiopien.",
+         "optionen": [
+          "Wo",
+          "Wohin"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "… waren die Steine? – Neben den Knochen.",
+         "optionen": [
+          "Wohin",
+          "Wo"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "wo? = Ort (in Afrika, neben den Knochen). wohin? = Richtung (nach Äthiopien)."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Groß und klein",
+       "anweisung": "Was ist das Gegenteil?",
+       "paare": [
+        [
+         "groß",
+         "klein"
+        ],
+        [
+         "schwer",
+         "leicht"
+        ],
+        [
+         "alt",
+         "neu"
+        ],
+        [
+         "hart",
+         "weich"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welche Tiere findest du spannend?",
+      "Hast du schon einmal Knochen von Dinosauriern im Museum gesehen?"
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Eine Mumie aus Peru",
+     "text": "In Lima, in Peru, gibt es eine sehr alte Mumie. Sie heißt Panchita. Sie war eine junge Frau, 15 bis 18 Jahre alt.\n\nDie Forscher haben gedacht: Die Mumie ist 3500 Jahre alt. Jetzt haben sie einen Test gemacht. Der Test ist Chemie: die Radiokarbon-Methode. Das Ergebnis: Panchita hat vor fast 7000 Jahren gelebt!",
+     "vokabeln": [
+      {
+       "de": "die Mumie",
+       "im_text": "Mumie",
+       "erkl": "ein toter Mensch; der Körper ist sehr lange gut geblieben"
+      },
+      {
+       "de": "denken",
+       "im_text": "gedacht",
+       "erkl": "glauben, meinen"
+      },
+      {
+       "de": "der Test",
+       "im_text": "Test",
+       "erkl": "eine Prüfung im Labor"
+      },
+      {
+       "de": "das Ergebnis",
+       "im_text": "Ergebnis",
+       "erkl": "das kommt am Ende heraus"
+      },
+      {
+       "de": "leben",
+       "im_text": "gelebt",
+       "erkl": "nicht tot sein; da sein"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie heißt die Mumie?",
+       "optionen": [
+        "Pepita",
+        "Panchita",
+        "Lima"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Panchita war ein alter Mann.",
+       "richtig": false,
+       "erkl": "Sie war eine junge Frau."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Test ist Chemie.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wann hat Panchita gelebt?",
+       "loesung": "Vor fast 7000 Jahren."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "fehler",
+       "titel": "Inversion: Zeit am Anfang",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Jetzt",
+          "die",
+          "Forscher",
+          "haben",
+          "einen",
+          "Test",
+          "gemacht."
+         ],
+         "fehler": 1,
+         "korrektur": "Jetzt haben die Forscher einen Test gemacht.",
+         "erkl": "Nach jetzt: zuerst das Verb (haben), dann die Forscher."
+        },
+        {
+         "woerter": [
+          "Im",
+          "Chemie-Unterricht",
+          "wir",
+          "machen",
+          "auch",
+          "Tests."
+         ],
+         "fehler": 2,
+         "korrektur": "Im Chemie-Unterricht machen wir auch Tests.",
+         "erkl": "Nach dem Ort/der Zeit am Anfang: zuerst das Verb (machen), dann wir."
+        }
+       ],
+       "regel": "Zeit oder Ort am Anfang → Verb auf Position 2."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Schreib das Partizip.",
+       "items": [
+        {
+         "text": "denken → Die Forscher haben ___.",
+         "loesung": [
+          "gedacht"
+         ]
+        },
+        {
+         "text": "machen → Sie haben einen Test ___.",
+         "loesung": [
+          "gemacht"
+         ]
+        },
+        {
+         "text": "leben → Panchita hat in Peru ___.",
+         "loesung": [
+          "gelebt"
+         ]
+        },
+        {
+         "text": "finden → Man hat die Mumie 2018 ___.",
+         "loesung": [
+          "gefunden"
+         ]
+        }
+       ],
+       "regel": "Partizip: ge-…-t (gemacht, gelebt) oder ge-…-en (gefunden). Besonders: denken → gedacht."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wiederholung (04.12.): Schule",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Chemie",
+         "ein Schulfach mit Tests im Labor"
+        ],
+        [
+         "die Kunst",
+         "ein Schulfach mit Malen"
+        ],
+        [
+         "nett",
+         "freundlich"
+        ],
+        [
+         "böse",
+         "nicht nett"
+        ]
+       ],
+       "regel": "Wiederholung (04.12.): die Kunst, nett, böse. Panchitas Test ist Chemie!"
+      }
+     ],
+     "diskussion": [
+      "Magst du Chemie oder Physik lieber? Warum?",
+      "Möchtest du eine Mumie im Museum sehen?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-09",
    "nachrichten": [
     {
@@ -2519,861 +3307,6 @@ window.NACHRICHTEN = {
        ],
        "regel": "Trennbare Verben: an + ge + zündet = angezündet. Verben mit be- ohne ge-: bekommen."
       }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-02",
-   "nachrichten": [
-    {
-     "kategorie": "Politik",
-     "titel": "Deutschland: Ein Höchstpreis für Benzin",
-     "text": "In Deutschland ist Benzin teuer. Die Regierung hat jetzt einen Plan. Ab Januar soll es einen Höchstpreis geben. Das heißt: Die Tankstellen dürfen nicht mehr Geld verlangen. Heute will die Regierung Ja zu dem Plan sagen. Aber der Bundestag muss auch noch Ja sagen. An der Autobahn darf Benzin etwas mehr kosten.",
-     "vokabeln": [
-      {
-       "de": "teuer",
-       "im_text": "teuer",
-       "erkl": "kostet viel Geld"
-      },
-      {
-       "de": "der Plan",
-       "im_text": "Plan",
-       "erkl": "eine Idee für die Zukunft"
-      },
-      {
-       "de": "der Höchstpreis",
-       "im_text": "Höchstpreis",
-       "erkl": "der höchste Preis; mehr ist verboten"
-      },
-      {
-       "de": "die Tankstelle",
-       "im_text": "Tankstellen",
-       "erkl": "dort kauft man Benzin"
-      },
-      {
-       "de": "verlangen",
-       "im_text": "verlangen",
-       "erkl": "hier: Geld haben wollen"
-      },
-      {
-       "de": "kosten",
-       "im_text": "kosten",
-       "erkl": "einen Preis haben"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was ist in Deutschland teuer?",
-       "optionen": [
-        "Brot",
-        "Benzin",
-        "Wasser"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Ab Januar soll es einen Höchstpreis geben.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "An der Autobahn ist Benzin billiger.",
-       "richtig": false,
-       "erkl": "An der Autobahn darf Benzin etwas mehr kosten."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer muss auch noch Ja sagen?",
-         "der Bundestag"
-        ],
-        [
-         "Ab wann soll es den Höchstpreis geben?",
-         "ab Januar"
-        ],
-        [
-         "Wo darf Benzin mehr kosten?",
-         "an der Autobahn"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Verb auf Platz 2",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Ab Januar …",
-         "optionen": [
-          "es gibt einen Höchstpreis.",
-          "gibt es einen Höchstpreis."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Heute …",
-         "optionen": [
-          "will die Regierung Ja sagen.",
-          "die Regierung will Ja sagen."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Morgen …",
-         "optionen": [
-          "ich fahre mit dem Scooter.",
-          "fahre ich mit dem Scooter."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Wiederholung (20.11.): Zeit auf Platz 1 → das Verb steht auf Platz 2. Heute habe ich … / Vorher hatte ich Angst."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "teuer",
-         "billig"
-        ],
-        [
-         "mehr",
-         "weniger"
-        ],
-        [
-         "Ja",
-         "Nein"
-        ],
-        [
-         "schnell",
-         "langsam"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "wo oder wohin?",
-       "anweisung": "Wähle das richtige Fragewort.",
-       "items": [
-        {
-         "text": "___ kauft man Benzin? – An der Tankstelle.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ fährst du? – Zur Tankstelle.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ ist Benzin teurer? – An der Autobahn.",
-         "optionen": [
-          "Wohin",
-          "Wo"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "wo? = Ort (in Elsenborn, im Meer). wohin? = Richtung (in die Berge, zur Tankstelle, nach Davos)."
-      }
-     ],
-     "diskussion": [
-      "Wie kommst du zur Schule: mit dem Auto, mit dem Bus oder mit dem Scooter?",
-      "Was ist für dich teuer?"
-     ]
-    },
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Eine Chefin bekommt vielleicht einen neuen Job",
-     "text": "Christine Lagarde ist die Chefin der Europäischen Zentralbank. Im Februar hört sie dort auf. Vielleicht hat sie schon einen neuen Job: Sie soll die Chefin vom Weltwirtschaftsforum werden. Das Forum hat jedes Jahr ein großes Treffen in Davos, in der Schweiz. Am Freitag gibt es vielleicht eine Wahl. Es gibt nur eine Kandidatin: Lagarde.",
-     "vokabeln": [
-      {
-       "de": "die Chefin",
-       "im_text": "Chefin",
-       "erkl": "die Frau, die die Arbeit leitet"
-      },
-      {
-       "de": "der Job",
-       "im_text": "Job",
-       "erkl": "die Arbeit"
-      },
-      {
-       "de": "vielleicht",
-       "im_text": "Vielleicht",
-       "erkl": "es ist möglich, aber nicht sicher"
-      },
-      {
-       "de": "das Treffen",
-       "im_text": "Treffen",
-       "erkl": "Menschen kommen zusammen"
-      },
-      {
-       "de": "die Wahl",
-       "im_text": "Wahl",
-       "erkl": "Menschen sagen, wen sie wollen"
-      },
-      {
-       "de": "die Kandidatin",
-       "im_text": "Kandidatin",
-       "erkl": "eine Frau, die gewählt werden möchte"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo ist das große Treffen?",
-       "optionen": [
-        "in Davos",
-        "in Wien",
-        "in Paris"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Lagarde hört im Februar bei der Zentralbank auf.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Es gibt viele Kandidaten.",
-       "richtig": false,
-       "erkl": "Es gibt nur eine Kandidatin: Lagarde."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann gibt es vielleicht eine Wahl?",
-         "am Freitag"
-        ],
-        [
-         "In welchem Land liegt Davos?",
-         "in der Schweiz"
-        ],
-        [
-         "Wer ist die Kandidatin?",
-         "Christine Lagarde"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Verb auf Platz 2",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Im Februar …",
-         "optionen": [
-          "hört sie auf.",
-          "sie hört auf."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Am Freitag …",
-         "optionen": [
-          "es gibt vielleicht eine Wahl.",
-          "gibt es vielleicht eine Wahl."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Jedes Jahr …",
-         "optionen": [
-          "das Forum hat ein Treffen.",
-          "hat das Forum ein Treffen."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Wiederholung (20.11.): Zeit auf Platz 1 → das Verb steht auf Platz 2. Heute habe ich … / Vorher hatte ich Angst."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Setze hat, ist, habe oder sind ein.",
-       "items": [
-        {
-         "text": "Lagarde ___ viel gearbeitet.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Sie ___ nach Davos gefahren.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Ich ___ die Nachricht gelesen.",
-         "loesung": [
-          "habe"
-         ]
-        },
-        {
-         "text": "Wir ___ in die Schweiz gereist.",
-         "loesung": [
-          "sind"
-         ]
-        }
-       ],
-       "regel": "haben + Partizip (gearbeitet, gelesen). sein bei Bewegung (gefahren, gereist)."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wörter",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Chefin",
-         "leitet die Arbeit"
-        ],
-        [
-         "die Wahl",
-         "man sagt, wen man will"
-        ],
-        [
-         "das Treffen",
-         "Menschen kommen zusammen"
-        ],
-        [
-         "der Job",
-         "die Arbeit"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Was möchtest du später arbeiten?",
-      "Möchtest du einmal Chef sein? Warum (nicht)?"
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Ein Wurm mit blonden „Haaren“",
-     "text": "Forscher aus London und Schweden haben eine neue Tierart beschrieben. Es ist ein kleiner Wurm aus dem Meer bei der Antarktis. Er ist nur 14 Millimeter lang. Er hat lange Teile am Körper. Sie sehen aus wie blonde Haare. Darum heißt der Wurm wie die Sängerin Dolly Parton. Ein Schiff hat den Wurm schon 2008 gefunden.",
-     "vokabeln": [
-      {
-       "de": "der Forscher",
-       "im_text": "Forscher",
-       "erkl": "eine Person, die Neues herausfindet"
-      },
-      {
-       "de": "die Tierart",
-       "im_text": "Tierart",
-       "erkl": "eine Gruppe von gleichen Tieren"
-      },
-      {
-       "de": "der Wurm",
-       "im_text": "Wurm",
-       "erkl": "ein kleines, langes Tier ohne Beine"
-      },
-      {
-       "de": "das Meer",
-       "im_text": "Meer",
-       "erkl": "sehr viel Salzwasser"
-      },
-      {
-       "de": "der Körper",
-       "im_text": "Körper",
-       "erkl": "alles von einem Menschen oder Tier"
-      },
-      {
-       "de": "die Sängerin",
-       "im_text": "Sängerin",
-       "erkl": "eine Frau, die singt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie lang ist der Wurm?",
-       "optionen": [
-        "14 Millimeter",
-        "14 Zentimeter",
-        "14 Meter"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Wurm lebt im Meer bei der Antarktis.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Wurm heißt wie ein Fußballspieler.",
-       "richtig": false,
-       "erkl": "Er heißt wie die Sängerin Dolly Parton."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann hat ein Schiff den Wurm gefunden?",
-         "2008"
-        ],
-        [
-         "Wie sehen die Teile am Körper aus?",
-         "wie blonde Haare"
-        ],
-        [
-         "Woher kommen die Forscher?",
-         "aus London und Schweden"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Setze hat, habe oder ist ein.",
-       "items": [
-        {
-         "text": "Ein Schiff ___ den Wurm gefunden.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Das Schiff ___ in die Antarktis gefahren.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Ich ___ einen Film über das Meer gesehen.",
-         "loesung": [
-          "habe"
-         ]
-        }
-       ],
-       "regel": "haben + Partizip (gefunden, gesehen). sein bei Bewegung (gefahren)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "wo oder wohin?",
-       "anweisung": "Wähle das richtige Fragewort.",
-       "items": [
-        {
-         "text": "___ lebt der Wurm? – Im Meer.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ fährt das Schiff? – In die Antarktis.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ arbeiten die Forscher? – In London.",
-         "optionen": [
-          "Wohin",
-          "Wo"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "wo? = Ort (in Elsenborn, im Meer). wohin? = Richtung (in die Berge, zur Tankstelle, nach Davos)."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "klein",
-         "groß"
-        ],
-        [
-         "lang",
-         "kurz"
-        ],
-        [
-         "neu",
-         "alt"
-        ],
-        [
-         "blond",
-         "dunkel"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welches Tier findest du interessant? Warum?",
-      "Magst du Biologie in der Schule? Oder lieber Physik und Chemie?"
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Fußball: Bayern gewinnt 6:1",
-     "text": "Am Dienstag war Fußball im DFB-Pokal. Der FC Bayern München hat gegen Hertha BSC gespielt. Bayern hat 6:1 gewonnen! Ein Spieler, Aleksandar Pavlović, hat drei Tore geschossen. Es gab auch eine Überraschung: Holstein Kiel hat gegen den 1. FC Köln 5:2 gewonnen. Kiel spielt nur in der zweiten Liga.",
-     "vokabeln": [
-      {
-       "de": "der Pokal",
-       "im_text": "Pokal",
-       "erkl": "ein Turnier; der Sieger bekommt einen großen Becher"
-      },
-      {
-       "de": "gewinnen",
-       "im_text": "gewonnen",
-       "erkl": "Erster sein, mehr Tore haben"
-      },
-      {
-       "de": "der Spieler",
-       "im_text": "Spieler",
-       "erkl": "eine Person in der Mannschaft"
-      },
-      {
-       "de": "das Tor",
-       "im_text": "Tore",
-       "erkl": "Der Ball ist im Netz."
-      },
-      {
-       "de": "die Überraschung",
-       "im_text": "Überraschung",
-       "erkl": "etwas, das man nicht erwartet"
-      },
-      {
-       "de": "die Liga",
-       "im_text": "Liga",
-       "erkl": "eine Gruppe von Mannschaften"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie hat Bayern gespielt?",
-       "optionen": [
-        "1:6",
-        "6:1",
-        "5:2"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Pavlović hat drei Tore geschossen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Köln hat gewonnen.",
-       "richtig": false,
-       "erkl": "Kiel hat 5:2 gewonnen."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann war das Spiel?",
-         "am Dienstag"
-        ],
-        [
-         "In welcher Liga spielt Kiel?",
-         "in der zweiten Liga"
-        ],
-        [
-         "Gegen wen hat Bayern gespielt?",
-         "gegen Hertha BSC"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Setze das Partizip ein.",
-       "items": [
-        {
-         "text": "Bayern hat 6:1 ___. (gewinnen)",
-         "loesung": [
-          "gewonnen"
-         ]
-        },
-        {
-         "text": "Pavlović hat drei Tore ___. (schießen)",
-         "loesung": [
-          "geschossen"
-         ]
-        },
-        {
-         "text": "Ich habe das Spiel im Fernsehen ___. (sehen)",
-         "loesung": [
-          "gesehen"
-         ]
-        },
-        {
-         "text": "Wir sind zum Stadion ___. (fahren)",
-         "loesung": [
-          "gefahren"
-         ]
-        }
-       ],
-       "regel": "gewinnen → gewonnen, schießen → geschossen, sehen → gesehen, fahren → gefahren (mit sein)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Verb auf Platz 2",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Am Dienstag …",
-         "optionen": [
-          "Bayern hat gespielt.",
-          "hat Bayern gespielt."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Heute …",
-         "optionen": [
-          "spiele ich Fußball.",
-          "ich spiele Fußball."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Nach der Schule …",
-         "optionen": [
-          "ich fahre Scooter.",
-          "fahre ich Scooter."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Wiederholung (20.11.): Zeit auf Platz 1 → das Verb steht auf Platz 2. Heute habe ich … / Vorher hatte ich Angst."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "besser oder schlechter?",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Bayern hat 6:1 gewonnen. Bayern war ___ als Hertha.",
-         "optionen": [
-          "besser",
-          "schlechter"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Köln hat verloren. Köln war ___ als Kiel.",
-         "optionen": [
-          "besser",
-          "schlechter"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Mein Arm tut nicht mehr weh. Es geht mir ___.",
-         "optionen": [
-          "schlechter",
-          "besser"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Wiederholung (20.11.): gut → besser, schlecht → schlechter. Es geht mir besser."
-      }
-     ],
-     "diskussion": [
-      "Welchen Sport machst du gern?",
-      "Schaust du Fußball? Welche Mannschaft magst du?"
-     ]
-    },
-    {
-     "kategorie": "Wetter",
-     "titel": "Belgien: Ein sehr kalter November",
-     "text": "In Belgien war der November sehr kalt. In diesem Jahrhundert war kein November so kalt. Im Durchschnitt waren es nur 4,8 Grad. Normal sind 7,2 Grad. Am 24. November war es in Elsenborn sehr kalt: minus 11,9 Grad! Bei Brüssel gab es acht Tage mit Frost. Normal sind es nur drei oder vier.",
-     "vokabeln": [
-      {
-       "de": "kalt",
-       "im_text": "kalt",
-       "erkl": "nicht warm; im Winter ist es oft kalt"
-      },
-      {
-       "de": "das Jahrhundert",
-       "im_text": "Jahrhundert",
-       "erkl": "100 Jahre"
-      },
-      {
-       "de": "der Durchschnitt",
-       "im_text": "Durchschnitt",
-       "erkl": "die Mitte von vielen Zahlen"
-      },
-      {
-       "de": "normal",
-       "im_text": "Normal",
-       "erkl": "so wie meistens"
-      },
-      {
-       "de": "minus",
-       "im_text": "minus",
-       "erkl": "unter null"
-      },
-      {
-       "de": "der Frost",
-       "im_text": "Frost",
-       "erkl": "unter null Grad; Wasser wird zu Eis"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie kalt war es in Elsenborn?",
-       "optionen": [
-        "minus 4,8 Grad",
-        "minus 7,2 Grad",
-        "minus 11,9 Grad"
-       ],
-       "richtig": 2
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der November war in Belgien sehr kalt.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Bei Brüssel gab es zwei Tage mit Frost.",
-       "richtig": false,
-       "erkl": "Es gab acht Tage mit Frost."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie warm war es im Durchschnitt?",
-         "4,8 Grad"
-        ],
-        [
-         "Wann war es in Elsenborn sehr kalt?",
-         "am 24. November"
-        ],
-        [
-         "Wie warm ist es normal?",
-         "7,2 Grad"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde die Paare.",
-       "paare": [
-        [
-         "kalt",
-         "warm"
-        ],
-        [
-         "der Winter",
-         "der Sommer"
-        ],
-        [
-         "minus",
-         "plus"
-        ],
-        [
-         "oft",
-         "selten"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "wo oder wohin?",
-       "anweisung": "Wähle das richtige Fragewort.",
-       "items": [
-        {
-         "text": "___ war es sehr kalt? – In Elsenborn.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ fährst du im Winter? – In die Berge.",
-         "optionen": [
-          "Wohin",
-          "Wo"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ wohnst du? – In Brüssel.",
-         "optionen": [
-          "Wohin",
-          "Wo"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "wo? = Ort (in Elsenborn, im Meer). wohin? = Richtung (in die Berge, zur Tankstelle, nach Davos)."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wörter vom 20.11.",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "rutschig",
-         "man fällt leicht hin"
-        ],
-        [
-         "die Feuerwehr",
-         "hilft bei Feuer und Unfällen"
-        ],
-        [
-         "das Krankenhaus",
-         "dort helfen Ärzte kranken Menschen"
-        ],
-        [
-         "die Schmerzen",
-         "es tut weh"
-        ]
-       ],
-       "regel": "Wiederholung (20.11.): Im Winter ist es oft rutschig. Vorsicht!"
-      }
-     ],
-     "diskussion": [
-      "Wie ist das Wetter heute bei dir?",
-      "Fährst du auch im Winter mit dem Scooter? Warum (nicht)?"
      ]
     }
    ]
