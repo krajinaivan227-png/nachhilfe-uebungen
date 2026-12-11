@@ -1177,6 +1177,154 @@ window.HEFT = {
           uebers: { fr: "Ta chambre : où ranges-tu tes affaires ? Écris 4–5 phrases." }
         }
       ]
+    },
+    {
+      id: "2026-12-08",
+      titel: "weil-Sätze, von … bis, dauern, es gibt / es gab, dabei sein, zuerst",
+      vokabeln: [
+        { de: "offensichtlich", fr: "évident, évidemment", en: "obvious, obviously", beispiel: "Das ist offensichtlich falsch." },
+        { de: "vorbereiten / die Vorbereitung", fr: "préparer / la préparation", en: "to prepare / the preparation", beispiel: "Ich hatte eine Vorbereitung für die Mathe-Olympiade." },
+        { de: "Wie sagt man …?", fr: "Comment dit-on … ?", en: "How do you say …?", beispiel: "Wie sagt man „from“ auf Deutsch?" },
+        { de: "von … bis", fr: "de … à", en: "from … to", beispiel: "Die Schule dauert von 8 Uhr bis 13 Uhr." },
+        { de: "dauern / die Dauer", fr: "durer / la durée", en: "to last / the duration", beispiel: "Der Film dauert zwei Stunden." },
+        { de: "schrecklich", fr: "horrible", en: "horrible", beispiel: "Pizza Hawaii ist schrecklich!" },
+        { de: "ausscheiden (ist ausgeschieden)", fr: "être éliminé", en: "to be eliminated", beispiel: "Im Turnier sind viele Teams ausgeschieden." },
+        { de: "es gibt / es gab", fr: "il y a / il y avait", en: "there is / there was", beispiel: "Gestern gab es Pizza." },
+        { de: "dabei sein", fr: "être présent, participer", en: "to be there, to take part", beispiel: "Morgen will ich in der Schule dabei sein." },
+        { de: "zuerst … danach", fr: "d'abord … ensuite", en: "first … then", beispiel: "Zuerst esse ich, danach spiele ich." },
+        { de: "bekommen", fr: "recevoir", en: "to get, to receive", beispiel: "Zu Weihnachten will ich Geld bekommen." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["schrecklich", "horrible"], ["bekommen", "recevoir"], ["dauern", "durer"], ["vorbereiten", "préparer"]],
+          regel: "Vier Wörter aus der Stunde.",
+          uebers: { fr: "Associe les mots allemands aux mots français." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich habe eine gute Note in Mathe, weil ich viel ___.",
+          optionen: ["gelernt habe", "habe gelernt", "lerne habe"], richtig: 0,
+          regel: "Im weil-Satz steht das konjugierte Verb ganz am Ende: …, weil ich viel gelernt habe.",
+          uebers: { fr: "Choisis le bon ordre (« parce que j'ai beaucoup appris »)." }
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Ich", "bin", "müde,", "weil", "ich", "lange", "gespielt", "habe"],
+          loesung: "Ich bin müde, weil ich lange gespielt habe",
+          regel: "weil-Satz: Verb (habe) am Ende.",
+          uebers: { fr: "Mets les mots dans le bon ordre." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich bleibe heute zu Hause, weil ich krank ___.",
+          optionen: ["bin", "habe", "ist"], richtig: 0,
+          regel: "weil-Satz: Verb am Ende. ich → bin.",
+          uebers: { fr: "Choisis le bon verbe (« je suis »)." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Die Vorbereitung dauert ___ 10 Uhr bis 16:45 Uhr.",
+          antworten: ["von"],
+          regel: "von … bis = de … à.",
+          uebers: { fr: "Complète : « de 10 h à 16 h 45 »." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wie lange ___ der Film? – Zwei Stunden.",
+          optionen: ["dauert", "dauern", "Dauer"], richtig: 0,
+          regel: "dauern = durer: der Film dauert. Das Nomen: die Dauer.",
+          uebers: { fr: "Choisis la bonne forme (« combien de temps dure le film ? »)." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Im Turnier ___ viele Teams ausgeschieden.",
+          optionen: ["sind", "haben", "ist"], richtig: 0,
+          regel: "ausscheiden bildet das Perfekt mit sein: Die Teams sind ausgeschieden.",
+          uebers: { fr: "Choisis le bon auxiliaire (« beaucoup d'équipes ont été éliminées »)." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Gestern ___ in der Schule Pizza.",
+          optionen: ["gab es", "es gab", "gibt es"], richtig: 0,
+          regel: "es gibt (il y a) → Präteritum: es gab (il y avait). Gestern steht vorne, dann kommt das Verb: Gestern gab es …",
+          uebers: { fr: "Choisis la bonne forme (« hier, il y avait »)." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Bist du morgen beim Turnier ___?",
+          optionen: ["dabei", "davon", "danach"], richtig: 0,
+          regel: "dabei sein = être présent.",
+          uebers: { fr: "Choisis le bon mot (« être présent »)." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Zuerst mache ich die Hausübung, ___ spiele ich Counter-Strike.",
+          antworten: ["danach", "dann"],
+          regel: "zuerst … danach/dann = d'abord … ensuite. Nach danach kommt das Verb: danach spiele ich.",
+          uebers: { fr: "Complète : « ensuite »." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Pizza Hawaii? Das ist ___!",
+          optionen: ["schrecklich", "dabei", "offensichtlich"], richtig: 0,
+          regel: "schrecklich = horrible.",
+          uebers: { fr: "Choisis le bon mot (« horrible »)." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Zu Weihnachten will ich ein neues Spiel ___.",
+          optionen: ["bekommen", "bekomme", "bekommt"], richtig: 0,
+          regel: "Mit wollen steht das zweite Verb im Infinitiv am Ende: ich will … bekommen.",
+          uebers: { fr: "Choisis la bonne forme (« recevoir »)." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich habe Angst ___ dem Test.",
+          optionen: ["vor", "von", "mit"], richtig: 0,
+          regel: "Wiederholung (01.12.): Angst haben vor + Dativ.",
+          uebers: { fr: "Choisis la bonne préposition (« avoir peur de »)." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich stelle die Flasche auf ___ Tisch.",
+          optionen: ["den", "dem", "der"], richtig: 0,
+          regel: "Wiederholung (01.12.): stellen (wohin?) + Akkusativ: auf den Tisch.",
+          uebers: { fr: "Choisis le bon article (« sur la table »)." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Ich bin krank. Ich habe ___schmerzen. (mal à la gorge)",
+          antworten: ["Hals"],
+          regel: "Wiederholung (26.11. und 01.12.): die Halsschmerzen, die Kopfschmerzen, die Bauchschmerzen.",
+          uebers: { fr: "Complète : « mal à la gorge »." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "___ es morgen regnet, bleibe ich zu Hause.",
+          optionen: ["Falls", "Also", "Weil"], richtig: 0,
+          regel: "Wiederholung (26.11.): falls = au cas où, si.",
+          uebers: { fr: "Choisis le bon mot (« au cas où »)." }
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Erzähle von deinem Samstag: Was hast du zuerst gemacht, was danach? Wie lange hat es gedauert? Sprich 4–5 Sätze. Nimm dich auf und höre dich an.",
+          hinweis: "Zuerst habe ich … / Danach … / Es hat von … bis … gedauert / Ich war müde, weil …",
+          uebers: { fr: "Raconte ton samedi : qu'as-tu fait d'abord, et ensuite ? Combien de temps cela a duré ? Dis 4–5 phrases." }
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Was wünschst du dir zu Weihnachten und warum? Schreibe 4 Sätze.",
+          checkliste: [
+            "Ich habe „Ich will … bekommen“ geschrieben.",
+            "Ich habe zwei weil-Sätze geschrieben (Verb am Ende).",
+            "Ich habe zuerst oder danach benutzt.",
+            "Jeder Satz beginnt groß und endet mit einem Punkt."
+          ],
+          muster: "Zu Weihnachten will ich ein neues Spiel bekommen, weil mein altes Spiel langweilig ist. Ich will auch Bücher bekommen, weil ich gern lese. Zuerst essen wir mit der Familie. Danach öffnen wir die Geschenke.",
+          uebers: { fr: "Qu'est-ce que tu veux pour Noël et pourquoi ? Écris 4 phrases." }
+        }
+      ]
     }
   ]
 };

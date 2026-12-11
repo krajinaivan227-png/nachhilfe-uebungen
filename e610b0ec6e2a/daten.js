@@ -895,6 +895,152 @@ window.HEFT = {
           uebers: { en: "Write 4 sentences about your last festive meal." }
         }
       ]
+    },
+    {
+      id: "2026-12-10",
+      titel: "deshalb und außerdem, Fußball, sicher, Perfekt mit sein",
+      vokabeln: [
+        { de: "um ehrlich zu sein", en: "to be honest", fr: "pour être honnête", beispiel: "Um ehrlich zu sein, mag ich Europa sehr." },
+        { de: "spannend", en: "exciting", fr: "passionnant", beispiel: "Das Spiel ist sehr spannend." },
+        { de: "das Ende / beenden", en: "the end / to finish", fr: "la fin / terminer", beispiel: "Ich muss meine Hausübung beenden." },
+        { de: "das Tor", en: "the goal", fr: "le but", beispiel: "Er hat zwei Tore geschossen." },
+        { de: "das Tor treffen", en: "to score (to hit the goal)", fr: "marquer (toucher le but)", beispiel: "Er trifft das Tor nicht." },
+        { de: "deshalb", en: "therefore, that's why", fr: "c'est pourquoi", beispiel: "Es regnet. Deshalb bleibe ich zu Hause." },
+        { de: "die Mannschaft", en: "the team", fr: "l'équipe", beispiel: "Unsere Mannschaft hat gewonnen." },
+        { de: "sicher", en: "safe / sure", fr: "sûr", beispiel: "Österreich ist ein sicheres Land." },
+        { de: "außerdem", en: "besides, in addition", fr: "en plus", beispiel: "Außerdem esse ich gern Döner." },
+        { de: "der Strand", en: "the beach", fr: "la plage", beispiel: "Im Sommer liege ich gern am Strand." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["das Tor", "the goal"], ["die Mannschaft", "the team"], ["der Strand", "the beach"], ["spannend", "exciting"]],
+          regel: "Vier Wörter aus der Stunde.",
+          uebers: { en: "Match the German words with the English words." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Gestern bin ich mit dem Auto nach Hause ___.",
+          optionen: ["gefahren", "gefahrt", "fahren"], richtig: 0,
+          regel: "fahren → ich bin gefahren (Perfekt mit sein, weil man sich bewegt).",
+          uebers: { en: "Choose the correct past participle (\"driven\")." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Gestern ___ ich nach Hause gefahren.",
+          optionen: ["habe", "bin", "war"], richtig: 1,
+          regel: "Verben der Bewegung (fahren, gehen, fliegen) bilden das Perfekt mit sein: ich bin gefahren.",
+          uebers: { en: "Choose the correct helping verb." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Du bist Österreicher. Deshalb ___ Schnitzel.",
+          optionen: ["du magst", "magst du", "du mögen"], richtig: 1,
+          regel: "Nach deshalb kommt sofort das Verb: Deshalb magst du …",
+          uebers: { en: "Choose the correct word order after \"deshalb\" (therefore)." }
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Außerdem", "esse", "ich", "jeden", "Tag", "Obst"],
+          loesung: "Außerdem esse ich jeden Tag Obst",
+          regel: "Nach außerdem kommt das Verb auf Position 2: Außerdem esse ich …",
+          uebers: { en: "Put the words in the correct order." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ich muss ___ Hausübung beenden. (mein)",
+          antworten: ["meine"],
+          regel: "die Hausübung ist feminin → meine Hausübung.",
+          uebers: { en: "Fill in the correct form of \"my\"." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Mbappé hat zwei ___ geschossen.",
+          optionen: ["Tore", "Tor", "Toren"], richtig: 0,
+          regel: "das Tor → die Tore (Plural).",
+          uebers: { en: "Choose the correct plural (\"goals\")." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Österreich ist ein ___ Land.",
+          optionen: ["sicher", "sicheres", "sichere"], richtig: 1,
+          regel: "ein + neutrales Nomen (das Land): ein sicheres Land.",
+          uebers: { en: "Choose the correct adjective ending (\"a safe country\")." }
+        },
+        {
+          typ: "zuordnen", stufe: 2,
+          paare: [["das Achtelfinale", "round of 16"], ["das Viertelfinale", "quarter-final"], ["das Halbfinale", "semi-final"], ["das Finale", "final"]],
+          regel: "Achtel = 1/8, Viertel = 1/4, halb = 1/2.",
+          uebers: { en: "Match the tournament rounds." }
+        },
+        {
+          typ: "luecke", stufe: 3,
+          text: "Ich hoffe, dass meine Mannschaft das Finale ___. (gewinnen)",
+          antworten: ["gewinnt"],
+          regel: "Im dass-Satz steht das Verb am Ende: …, dass meine Mannschaft das Finale gewinnt.",
+          uebers: { en: "Fill in the verb (\"wins\") – remember: verb at the end." }
+        },
+        {
+          typ: "mc", stufe: 3,
+          frage: "Ich mag Europa, weil das Leben hier sicher ___.",
+          optionen: ["ist", "sind", "bin"], richtig: 0,
+          regel: "weil-Satz: Verb am Ende. das Leben → ist (Singular).",
+          uebers: { en: "Choose the correct verb form." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Das Spiel war super ___. Ich habe bis zum Ende zugeschaut!",
+          optionen: ["spannend", "sicher", "teuer"], richtig: 0,
+          regel: "spannend = exciting.",
+          uebers: { en: "Choose the correct word (\"exciting\")." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Zu Thanksgiving habe ich Truthahn ___.",
+          optionen: ["gegessen", "geessen", "gegesst"], richtig: 0,
+          regel: "Wiederholung (27.11.): essen → ich habe gegessen.",
+          uebers: { en: "Choose the correct past participle (\"eaten\")." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ab sofort ___ jeden Tag Deutsch.",
+          optionen: ["ich lerne", "lerne ich", "lernen ich"], richtig: 1,
+          regel: "Wiederholung (20.11.): Nach ab sofort kommt das Verb zuerst: Ab sofort lerne ich …",
+          uebers: { en: "Choose the correct word order (\"from now on I learn\")." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Im Restaurant gebe ich immer ein gutes ___. (tip)",
+          antworten: ["Trinkgeld"],
+          regel: "Wiederholung (20.11.): das Trinkgeld = the tip.",
+          uebers: { en: "Fill in the German word for \"tip\"." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich freue mich ___ das Wochenende.",
+          optionen: ["auf", "mit", "von"], richtig: 0,
+          regel: "Wiederholung (20.11.): sich freuen auf + Akkusativ = to look forward to.",
+          uebers: { en: "Choose the correct preposition (\"to look forward to\")." }
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Welche Fußballmannschaft magst du? Erzähle 4 Sätze: Wer spielt gut? Wer schießt viele Tore? Was hoffst du für das Finale?",
+          hinweis: "Ich mag … / Um ehrlich zu sein, … / Deshalb … / Ich hoffe, dass …",
+          uebers: { en: "Which football team do you like? Say 4 sentences. Record yourself and listen." }
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Schreibe 4 Sätze über deinen Tag gestern. Was hast du gemacht?",
+          checkliste: [
+            "Ich habe einen Satz mit „ich bin … gefahren/gegangen“ geschrieben.",
+            "Ich habe deshalb oder außerdem benutzt (danach kommt das Verb).",
+            "Ich habe einen Satz mit weil geschrieben (Verb am Ende).",
+            "Jeder Satz beginnt groß und endet mit einem Punkt."
+          ],
+          muster: "Gestern bin ich mit dem Auto zur Arbeit gefahren. Ich hatte viele Kunden, deshalb war ich müde. Außerdem habe ich einen Döner gegessen. Am Abend habe ich Fußball geschaut, weil das Spiel spannend war.",
+          uebers: { en: "Write 4 sentences about your day yesterday." }
+        }
+      ]
     }
   ]
 };

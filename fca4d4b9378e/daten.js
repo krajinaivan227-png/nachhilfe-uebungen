@@ -2456,6 +2456,362 @@ window.HEFT = {
           muster: "Im Mai findet in meiner Stadt ein Fußballturnier statt. Ich freue mich sehr darauf, weil ich als Schiedsrichter pfeifen darf. Letztes Jahr bin ich mit meinen Freunden zum Turnier gefahren. Die Mannschaften kamen aus ganz Frankreich. Warum ich das mag? Weil Fußball für mich ein Teil der Kultur ist."
         }
       ]
+    },
+    {
+      id: "2026-12-07",
+      titel: "behalten, n-Deklination (Kommilitone), Knochen und Fahrräder, Geschäfte",
+      vokabeln: [
+        { de: "behalten (hat behalten)", fr: "garder", en: "to keep", beispiel: "Der Techniker hat meinen Computer einen Tag behalten." },
+        { de: "sich räuspern", fr: "se racler la gorge", en: "to clear one's throat", beispiel: "Du hast dich geräuspert." },
+        { de: "der Kommilitone / die Kommilitonin", fr: "le / la camarade de faculté", en: "the fellow student", beispiel: "Gestern bin ich mit einem Kommilitonen gelaufen." },
+        { de: "die Waffel, die Waffeln", fr: "la gaufre, les gaufres", en: "the waffle", beispiel: "In Brüssel habe ich Waffeln gegessen." },
+        { de: "der Knochen / der Knochenbruch", fr: "l'os / la fracture", en: "the bone / the fracture", beispiel: "Das Schlüsselbein ist ein Knochen." },
+        { de: "die Niere", fr: "le rein", en: "the kidney", beispiel: "Der Mensch hat zwei Nieren." },
+        { de: "das Fahrrad, die Fahrräder", fr: "le vélo, les vélos", en: "the bicycle", beispiel: "Ich fahre mit dem Fahrrad zur Uni." },
+        { de: "die Socke, die Socken", fr: "la chaussette", en: "the sock", beispiel: "Im Winter trage ich warme Socken." },
+        { de: "der Gehstock", fr: "la canne", en: "the walking stick", beispiel: "Mein Großvater geht mit einem Gehstock." },
+        { de: "schneien (es schneit)", fr: "neiger", en: "to snow", beispiel: "Es schneit nicht mehr." },
+        { de: "der Buchladen / die Bäckerei / die Metzgerei", fr: "la librairie / la boulangerie / la boucherie", en: "the bookshop / the bakery / the butcher's", beispiel: "Brot kaufe ich in der Bäckerei." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["der Buchladen", "la librairie"], ["die Bäckerei", "la boulangerie"], ["die Metzgerei", "la boucherie"], ["die Niere", "le rein"]],
+          regel: "Geschäfte auf -erei: die Bäckerei, die Metzgerei (immer feminin)."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Der Techniker hat meinen Computer einen Tag ___.",
+          optionen: ["behaltet", "behalten", "gebehalten"], richtig: 1,
+          regel: "behalten hat die Vorsilbe be- → kein ge-: hat behalten."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Gestern Abend bin ich mit einem ___ gelaufen.",
+          optionen: ["Kommilitone", "Kommilitonen", "Kommilitonem"], richtig: 1,
+          regel: "n-Deklination: der Kommilitone → mit einem Kommilitonen (auch im Akkusativ und Genitiv -n)."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Gestern Abend ___ ich mit einem Kommilitonen gelaufen. (sein)",
+          antworten: ["bin"],
+          regel: "laufen = Bewegung → Perfekt mit sein: ich bin gelaufen."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Du hast ___ geräuspert. (Reflexivpronomen)",
+          antworten: ["dich"],
+          regel: "sich räuspern ist reflexiv: ich räuspere mich, du räusperst dich."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "In unserer Garage stehen drei ___.",
+          optionen: ["Fahrrads", "Fahrräder", "Fahrrade"], richtig: 1,
+          regel: "das Fahrrad → die Fahrräder (Umlaut + -er)."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Er ist vom Fahrrad gefallen und hat sich das Schlüsselbein ___.",
+          optionen: ["gebrochen", "gebrecht", "gebracht"], richtig: 0,
+          regel: "brechen – brach – hat gebrochen. Achtung: gebracht kommt von bringen."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ein Bruch des Knochens heißt der ___.",
+          antworten: ["Knochenbruch"],
+          regel: "Zusammengesetztes Nomen: der Knochen + der Bruch = der Knochenbruch (Artikel vom letzten Wort)."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Draußen ist alles weiß. Es ___.",
+          optionen: ["schneit", "schneien", "geschneit"], richtig: 0,
+          regel: "schneien: es schneit (3. Person Singular)."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Fleisch und Wurst kauft man in der ___.",
+          optionen: ["Metzgerei", "Bäckerei", "Buchladen"], richtig: 0,
+          regel: "die Metzgerei = la boucherie. In Österreich sagt man auch Fleischhauerei."
+        },
+        {
+          typ: "satz", stufe: 3,
+          woerter: ["Du", "kennst", "einen", "Kommilitonen,", "mit", "dem", "du", "läufst"],
+          loesung: "Du kennst einen Kommilitonen, mit dem du läufst",
+          regel: "Relativsatz: Präposition + Relativpronomen (mit dem), das Verb steht am Ende."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Die Präsidentschaftswahl findet im April ___.",
+          optionen: ["statt", "an", "ab"], richtig: 0,
+          regel: "Wiederholung (06.12.): stattfinden ist trennbar: Die Wahl findet im April statt."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Morgen fahre ich ___ Bäckerei.",
+          optionen: ["nach", "zur", "nach der"], richtig: 1,
+          regel: "Wiederholung (04.12.): zu für Geschäfte und Personen (zur Bäckerei), nach für Städte, Länder und nach Hause."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Mein Deutsch hat ___ verbessert. (Reflexivpronomen)",
+          antworten: ["sich"],
+          regel: "Wiederholung (04.12.): sich verbessern: Mein Deutsch hat sich verbessert."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich habe großes Interesse ___ Medizin.",
+          optionen: ["an", "für", "über"], richtig: 0,
+          regel: "Wiederholung (03.12.): Interesse haben an + Dativ, aber sich interessieren für + Akkusativ."
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Erzähle von deiner Woche: Was hast du mit Kommilitonen gemacht, wohin bist du gefahren, wie war das Wetter? Sprich etwa eine Minute.",
+          hinweis: "Am Montag bin ich mit einem Kommilitonen … / Danach bin ich zur … gefahren / Es hat geschneit …"
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Beschreibe einen Unfall oder eine Verletzung (echt oder erfunden) in 5 Sätzen.",
+          checkliste: [
+            "Ich habe das Perfekt mit sein (gefallen, gefahren) und mit haben (gebrochen) benutzt.",
+            "Ich habe ein Wort aus der Anatomie benutzt (der Knochen, das Schlüsselbein …).",
+            "Ich habe einen Relativsatz geschrieben (…, mit dem …).",
+            "Die Verben in Nebensätzen stehen am Ende."
+          ],
+          muster: "Letzten Winter bin ich mit dem Fahrrad gefahren, obwohl es geschneit hat. Die Straße war glatt und ich bin gefallen. Ich habe mir das Schlüsselbein gebrochen. Ein Kommilitone, mit dem ich unterwegs war, hat den Notarzt gerufen. Zum Glück war es nur ein kleiner Knochenbruch."
+        }
+      ]
+    },
+    {
+      id: "2026-12-10",
+      titel: "erleiden, n-Deklination (Kieferorthopäde), beraten, entweder … oder",
+      vokabeln: [
+        { de: "erleiden (hat erlitten)", fr: "subir", en: "to suffer", beispiel: "Du hast keinen Knochenbruch erlitten." },
+        { de: "die Meinung ändern", fr: "changer d'avis", en: "to change one's mind", beispiel: "Du hast deine Meinung geändert." },
+        { de: "der Kieferorthopäde / die Kieferorthopädin", fr: "l'orthodontiste", en: "the orthodontist", beispiel: "Ich gehe heute zum Kieferorthopäden." },
+        { de: "der Kiefer", fr: "la mâchoire (maxillaire, mandibule)", en: "the jaw", beispiel: "Der Unterkiefer ist beweglich." },
+        { de: "beraten (berät, hat beraten)", fr: "conseiller", en: "to advise", beispiel: "Viele Fußballspieler haben einen Berater, der sie berät." },
+        { de: "der Berater / die Beraterin", fr: "le conseiller / la conseillère", en: "the adviser", beispiel: "Viele Fußballspieler haben einen Berater." },
+        { de: "entweder … oder", fr: "ou … ou, soit … soit", en: "either … or", beispiel: "Die Wahl findet entweder am 11. oder am 18. April statt." }
+      ],
+      aufgaben: [
+        {
+          typ: "mc", stufe: 2,
+          frage: "Zum Glück hast du keinen Knochenbruch ___.",
+          optionen: ["erleidet", "erlitten", "geerlitten"], richtig: 1,
+          regel: "erleiden – erlitt – hat erlitten (unregelmäßig, kein ge- wegen er-)."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Du hast deine Meinung ___. (ändern, Perfekt)",
+          antworten: ["geändert"],
+          regel: "ändern ist regelmäßig: hat geändert."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Heute gehe ich zum ___.",
+          optionen: ["Kieferorthopäde", "Kieferorthopäden", "Kieferorthopädem"], richtig: 1,
+          regel: "n-Deklination: der Kieferorthopäde → zum (zu dem) Kieferorthopäden."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "___ Kiefer besteht aus Oberkiefer und Unterkiefer.",
+          optionen: ["Der", "Das", "Die"], richtig: 0,
+          regel: "der Kiefer (Knochen) – Achtung: die Kiefer ist ein Baum (le pin)."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Nach dem Training gehe ich ___.",
+          optionen: ["nach Hause", "zu Hause", "zum Hause"], richtig: 0,
+          regel: "nach Hause = Richtung (wohin?), zu Hause = Ort (wo?)."
+        },
+        {
+          typ: "luecke", stufe: 3,
+          text: "Mein Berater ___ mich sehr gut. (beraten, Präsens)",
+          antworten: ["berät"],
+          regel: "beraten wie raten: ich berate, du berätst, er berät (a → ä)."
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Ich", "fahre", "entweder", "mit", "dem", "Bus", "oder", "mit", "dem", "Fahrrad"],
+          loesung: "Ich fahre entweder mit dem Bus oder mit dem Fahrrad",
+          regel: "entweder … oder verbindet zwei Möglichkeiten; das Verb steht normal auf Position 2."
+        },
+        {
+          typ: "mc", stufe: 3,
+          frage: "Die Wahl findet entweder am 11. ___ am 18. April statt.",
+          optionen: ["oder", "noch", "als"], richtig: 0,
+          regel: "entweder … oder (soit … soit). weder … noch = ni … ni."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Der Techniker hat meinen Computer einen Tag ___.",
+          optionen: ["behalten", "behaltet", "gehalten"], richtig: 0,
+          regel: "Wiederholung (07.12.): behalten → hat behalten."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich treffe mich mit einem ___.",
+          optionen: ["Kommilitone", "Kommilitonen", "Kommilitons"], richtig: 1,
+          regel: "Wiederholung (07.12.): n-Deklination wie beim Kieferorthopäden."
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Im Winter trage ich warme ___. (les chaussettes)",
+          antworten: ["Socken"],
+          regel: "Wiederholung (07.12.): die Socke → die Socken."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Gestern ___ es den ganzen Tag geschneit.",
+          optionen: ["hat", "ist", "wird"], richtig: 0,
+          regel: "Wiederholung (07.12.): Wetterverben bilden das Perfekt mit haben: es hat geschneit."
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Hast du schon einmal deine Meinung über etwas Wichtiges geändert? Erzähle, warum. Sprich etwa eine Minute.",
+          hinweis: "Früher habe ich gedacht, dass … / Dann habe ich meine Meinung geändert, weil … / Jetzt …"
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Was machst du am Wochenende? Schreibe 4 Sätze mit Möglichkeiten.",
+          checkliste: [
+            "Ich habe entweder … oder benutzt.",
+            "Ich habe nach Hause oder zu Hause richtig benutzt.",
+            "Ich habe ein Wort mit n-Deklination benutzt (zum Kieferorthopäden, mit einem Kommilitonen).",
+            "Ich habe einen Satz mit weil oder dass geschrieben (Verb am Ende)."
+          ],
+          muster: "Am Samstag fahre ich entweder in die Berge oder ich bleibe zu Hause. Wenn das Wetter gut ist, gehe ich mit einem Kommilitonen wandern. Am Abend fahre ich nach Hause, weil ich müde bin. Am Sonntag lerne ich entweder Anatomie oder Deutsch."
+        }
+      ]
+    },
+    {
+      id: "2026-12-11",
+      titel: "morgig/heutig/gestrig, geschehen, bestrafen + Akk., widersprechen + Dat., wider/wieder",
+      vokabeln: [
+        { de: "heilig", fr: "saint", en: "holy", beispiel: "Heiligabend ist am 24. Dezember." },
+        { de: "schmieden / der Schmied", fr: "forger / le forgeron", en: "to forge / the blacksmith", beispiel: "Ich habe einen Plan geschmiedet." },
+        { de: "morgig / heutig / gestrig", fr: "de demain / d'aujourd'hui / d'hier", en: "tomorrow's / today's / yesterday's", beispiel: "Am morgigen Samstag fahre ich zum Markt." },
+        { de: "geschehen (geschieht, ist geschehen)", fr: "se passer, arriver", en: "to happen", beispiel: "Was ist gestern geschehen?" },
+        { de: "tippen", fr: "taper (sur le clavier)", en: "to type", beispiel: "Du tippst sehr schnell." },
+        { de: "bestrafen (+ Akk.) / die Strafe", fr: "punir / la punition, l'amende", en: "to punish / the punishment, the fine", beispiel: "Wer falsch parkt, bekommt eine Strafe." },
+        { de: "widersprechen (+ Dat.) / der Widerspruch", fr: "contredire / la contradiction", en: "to contradict / the contradiction", beispiel: "Du widersprichst mir nicht." },
+        { de: "der Widerstand", fr: "la résistance", en: "the resistance", beispiel: "Es gibt viel Widerstand gegen das neue Gesetz." },
+        { de: "wiederkommen", fr: "revenir", en: "to come back", beispiel: "Ich komme nächste Woche wieder." }
+      ],
+      aufgaben: [
+        {
+          typ: "mc", stufe: 2,
+          frage: "Am ___ Samstag fahre ich zum Markt.",
+          optionen: ["morgigen", "morgige", "morgigem"], richtig: 0,
+          regel: "am (an dem) + Adjektiv → Endung -en: am morgigen Samstag, am heutigen Freitag, am gestrigen Donnerstag."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Am ___ Donnerstag bin ich ins Restaurant gegangen. (gestern → Adjektiv)",
+          antworten: ["gestrigen"],
+          regel: "gestern → gestrig, mit Endung: am gestrigen Donnerstag."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Morgen fahre ich ___ Markt.",
+          optionen: ["nach dem", "zum", "zu"], richtig: 1,
+          regel: "zu + dem = zum (Orte in der Stadt). nach nur für Städte, Länder und nach Hause."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich habe einen Plan ___.",
+          optionen: ["geschmiedet", "geschmiedt", "schmiedet"], richtig: 0,
+          regel: "schmieden ist regelmäßig; Stamm endet auf -d → geschmied-e-t."
+        },
+        {
+          typ: "luecke", stufe: 3,
+          text: "Du ___ mich gut. Du bist ein guter Berater. (beraten, Präsens)",
+          antworten: ["berätst"],
+          regel: "beraten: du berätst, er berät (nicht „du beratest“)."
+        },
+        {
+          typ: "mc", stufe: 3,
+          frage: "Die Präsidentschaftswahl ___ im April.",
+          optionen: ["geschieht", "geschehet", "geschaht"], richtig: 0,
+          regel: "geschehen: es geschieht (e → ie), Perfekt: es ist geschehen. Für Termine sagt man meist „findet statt“."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Was ___ gestern geschehen?",
+          optionen: ["ist", "hat", "wird"], richtig: 0,
+          regel: "geschehen bildet das Perfekt mit sein: Was ist geschehen?"
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Keine Polizei hat ___ bestraft.",
+          optionen: ["dich", "dir", "du"], richtig: 0,
+          regel: "bestrafen + Akkusativ: jemanden bestrafen → dich."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Du widersprichst ___ nicht.",
+          optionen: ["mich", "mir", "ich"], richtig: 1,
+          regel: "widersprechen + Dativ: jemandem widersprechen → mir."
+        },
+        {
+          typ: "mc", stufe: 3,
+          frage: "„Wider“ bedeutet „gegen“. Welches Wort passt? Der ___ gegen die Regierung war groß.",
+          optionen: ["Widerstand", "Wiederstand", "Wiedersehen"], richtig: 0,
+          regel: "wider = contre (Widerstand, Widerspruch), wieder = re- (wiederkommen, Wiedersehen)."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Auf Wieder___! (au revoir)",
+          antworten: ["sehen"],
+          regel: "wieder = noch einmal: Auf Wiedersehen!"
+        },
+        {
+          typ: "satz", stufe: 3,
+          woerter: ["Wenn", "du", "falsch", "parkst,", "bekommst", "du", "eine", "Strafe"],
+          loesung: "Wenn du falsch parkst, bekommst du eine Strafe",
+          regel: "Nach dem wenn-Satz kommt sofort das Verb: …, bekommst du …"
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Die Präsidentschaftswahl findet entweder im April ___ im Mai statt.",
+          antworten: ["oder"],
+          regel: "Wiederholung (10.12.): entweder … oder."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Du hast keinen Knochenbruch ___.",
+          optionen: ["erlitten", "erleidet", "gelitten"], richtig: 0,
+          regel: "Wiederholung (10.12.): erleiden → hat erlitten."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Er hat seine Meinung ___ des Schifahrens geändert.",
+          optionen: ["bezüglich", "wegen dem", "über"], richtig: 0,
+          regel: "Wiederholung (10.12.) + neu: bezüglich + Genitiv = concernant."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Am gestrigen Donnerstag warst du beim ___. (der Kieferorthopäde)",
+          antworten: ["Kieferorthopäden"],
+          regel: "Wiederholung (10.12.): n-Deklination: beim (bei dem) Kieferorthopäden."
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Erzähle, was am gestrigen Tag geschehen ist und was du am morgigen Tag planst. Sprich etwa eine Minute.",
+          hinweis: "Am gestrigen Donnerstag bin ich … / Am heutigen Freitag … / Am morgigen Samstag werde ich …"
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Schreibe 5 Sätze über Regeln und Strafen (z. B. im Verkehr oder im Fußball).",
+          checkliste: [
+            "Ich habe bestrafen + Akkusativ oder die Strafe benutzt.",
+            "Ich habe widersprechen + Dativ benutzt.",
+            "Ich habe einen wenn-Satz geschrieben (danach Verb zuerst).",
+            "Ich habe ein Wort mit wider- oder wieder- richtig geschrieben."
+          ],
+          muster: "Im Fußball bestraft der Schiedsrichter die Spieler, wenn sie foulen. Ein Spieler bekommt eine gelbe Karte als Strafe. Manchmal widerspricht der Spieler dem Schiedsrichter. Das ist keine gute Idee, denn dann bekommt er vielleicht noch eine Strafe. Nach dem Spiel kommen alle wieder zusammen."
+        }
+      ]
     }
   ]
 };

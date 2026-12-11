@@ -772,6 +772,145 @@ window.HEFT = {
           uebers: { fr: "Quel temps fait-il aujourd'hui ? Écris 4 phrases." }
         }
       ]
+    },
+    {
+      id: "2026-12-11",
+      titel: "dass-Satz, also, legen, Überraschung – Weihnachten naht",
+      vokabeln: [
+        { de: "erkennen", fr: "reconnaître, se rendre compte", en: "to recognise, to realise", beispiel: "Ich erkenne meinen Bruder sofort." },
+        { de: "nah / in der Nähe", fr: "proche / à proximité", en: "near / nearby", beispiel: "Die Schule ist in der Nähe." },
+        { de: "dass", fr: "que", en: "that", beispiel: "Ich bin glücklich, dass Weihnachten bald kommt." },
+        { de: "auch", fr: "aussi", en: "also, too", beispiel: "Mein Bruder ist auch glücklich." },
+        { de: "also", fr: "donc", en: "so, therefore", beispiel: "Es ist kalt, also trage ich eine Jacke." },
+        { de: "legen", fr: "mettre, poser (à plat)", en: "to put, to lay", beispiel: "Ich lege meinen Stift auf den Tisch." },
+        { de: "der Unterricht", fr: "le cours, la leçon", en: "the lesson, class", beispiel: "Heute habe ich Französischunterricht." },
+        { de: "die Überraschung", fr: "la surprise", en: "the surprise", beispiel: "Das Geschenk ist eine Überraschung." },
+        { de: "überraschen", fr: "surprendre", en: "to surprise", beispiel: "Ich überrasche meine Eltern mit einem Geschenk." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["auch", "aussi"], ["also", "donc"], ["dass", "que"], ["die Überraschung", "la surprise"]],
+          regel: "Achtung: also = donc (nicht « aussi »!). auch = aussi.",
+          uebers: { fr: "Associe les mots allemands aux mots français." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Mein Bruder ist ___ glücklich.",
+          optionen: ["auch", "also", "dass"], richtig: 0,
+          regel: "auch = aussi.",
+          uebers: { fr: "Choisis le bon mot (« aussi »)." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Weihnachten kommt bald, ___ sind die Kinder glücklich.",
+          optionen: ["also", "auch", "dass"], richtig: 0,
+          regel: "also = donc. Nach also kommt das Verb: also sind die Kinder …",
+          uebers: { fr: "Choisis le bon mot (« donc »)." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich bin glücklich, dass Weihnachten bald ___.",
+          optionen: ["kommt", "kommen", "komme"], richtig: 0,
+          regel: "Im dass-Satz steht das Verb am Ende: …, dass Weihnachten bald kommt.",
+          uebers: { fr: "Choisis le bon verbe (« que Noël arrive bientôt »)." }
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Ich", "weiß,", "dass", "mein", "Bruder", "glücklich", "ist"],
+          loesung: "Ich weiß, dass mein Bruder glücklich ist",
+          regel: "dass-Satz: Das Verb (ist) steht am Ende.",
+          uebers: { fr: "Mets les mots dans le bon ordre." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich lege meinen Stift auf ___ Tisch.",
+          optionen: ["den", "der", "dem"], richtig: 0,
+          regel: "legen (wohin?) + Akkusativ: auf den Tisch.",
+          uebers: { fr: "Choisis le bon article (« sur la table »)." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Ich ___ das Buch auf den Tisch. (legen, ich)",
+          antworten: ["lege"],
+          regel: "legen: ich lege, du legst, er legt.",
+          uebers: { fr: "Complète : « je pose »." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Heute habe ich Französisch___.",
+          optionen: ["unterricht", "unterrichte", "unterrichten"], richtig: 0,
+          regel: "der Unterricht = le cours: Französischunterricht, Matheunterricht.",
+          uebers: { fr: "Choisis la bonne fin (« le cours de français »)." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Das Geschenk ist eine große ___! (la surprise)",
+          antworten: ["Überraschung"],
+          regel: "überraschen → die Überraschung (-ung, immer feminin).",
+          uebers: { fr: "Complète : « une grosse surprise »." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich ___ meine Eltern mit einem Geschenk.",
+          optionen: ["überrasche", "Überraschung", "überraschend"], richtig: 0,
+          regel: "überraschen = surprendre: ich überrasche.",
+          uebers: { fr: "Choisis la bonne forme (« je surprends »)." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Die Schule ist nicht weit, sie ist in der ___.",
+          optionen: ["Nähe", "nah", "Nacht"], richtig: 0,
+          regel: "nah = proche, in der Nähe = à proximité.",
+          uebers: { fr: "Choisis le bon mot (« à proximité »)." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich mache keinen Sport ___ meiner Verletzung.",
+          optionen: ["wegen", "also", "dass"], richtig: 0,
+          regel: "Wiederholung (04.12.): wegen = à cause de.",
+          uebers: { fr: "Choisis le bon mot (« à cause de »)." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Wenn es schneit, ___ Ski.",
+          optionen: ["fahre ich", "ich fahre", "fahren ich"], richtig: 0,
+          regel: "Wiederholung (04.12.): Nach dem wenn-Satz kommt zuerst das Verb: …, fahre ich Ski.",
+          uebers: { fr: "Choisis le bon ordre (« je fais du ski »)." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ein Jahr hat zwölf ___.",
+          optionen: ["Monate", "Monat", "Monaten"], richtig: 0,
+          regel: "Wiederholung (04.12.): der Monat → die Monate.",
+          uebers: { fr: "Choisis le bon pluriel (« les mois »)." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Heute ___ Physik.",
+          optionen: ["habe ich", "ich habe", "haben ich"], richtig: 0,
+          regel: "Wiederholung (20.11.): Nach einer Zeitangabe (heute) kommt das Verb zuerst: Heute habe ich …",
+          uebers: { fr: "Choisis le bon ordre (« aujourd'hui j'ai »)." }
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Weihnachten kommt bald! Was machst du an Weihnachten? Wen möchtest du überraschen? Sprich 4 Sätze. Nimm dich auf und höre dich an.",
+          hinweis: "Ich bin glücklich, dass … / An Weihnachten … ich … / Ich überrasche … mit …",
+          uebers: { fr: "Noël arrive bientôt ! Que fais-tu à Noël ? Qui veux-tu surprendre ? Dis 4 phrases. Enregistre-toi et écoute-toi." }
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Schreibe 4 Sätze über Weihnachten.",
+          checkliste: [
+            "Ich habe einen dass-Satz geschrieben (Verb am Ende).",
+            "Ich habe also oder auch benutzt.",
+            "Ich habe die Überraschung oder überraschen benutzt.",
+            "Jeder Satz beginnt groß und endet mit einem Punkt."
+          ],
+          muster: "Ich bin glücklich, dass Weihnachten bald kommt. Mein Bruder ist auch glücklich. Ich überrasche meine Eltern mit einem Geschenk. Es ist kalt, also bleiben wir zu Hause und essen viel.",
+          uebers: { fr: "Écris 4 phrases sur Noël." }
+        }
+      ]
     }
   ]
 };

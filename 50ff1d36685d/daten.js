@@ -524,6 +524,136 @@ window.HEFT = {
           muster: "Der Präsident hat gestern eine neue Reform angekündigt. Offenbar will die Regierung die Wirtschaft stärken, denn sie ist schwächer als letztes Jahr. Die Vorsitzende der Partei hat die Pläne bestätigt. Ich kann mir aber nicht vorstellen, dass die Reform schnell Fortschritte bringt. Viele Menschen sind enttäuscht."
         }
       ]
+    },
+    {
+      id: "2026-12-08",
+      titel: "sich etwas vorstellen, sich lohnen, sich zurechtfinden, um … zu, selten und Geduld",
+      vokabeln: [
+        { de: "offenbar", fr: "apparemment", en: "apparently", beispiel: "Er hat offenbar nicht genug geschlafen." },
+        { de: "bestätigen", fr: "confirmer", en: "to confirm", beispiel: "Meine Buchung ist bestätigt." },
+        { de: "ankündigen", fr: "annoncer", en: "to announce", beispiel: "Die Ausstellung ist schon angekündigt." },
+        { de: "sich (Dat.) etwas vorstellen", fr: "s'imaginer qc", en: "to imagine sth", beispiel: "Ich kann mir das gut vorstellen." },
+        { de: "die Strahlung", fr: "le rayonnement, la radiation", en: "the radiation", beispiel: "Die Sonne sendet Strahlung aus." },
+        { de: "selten / die Seltenheit", fr: "rare / la rareté", en: "rare / rarity", beispiel: "Dieser Vogel ist sehr selten." },
+        { de: "sich zurechtfinden", fr: "s'orienter, se débrouiller", en: "to find one's way", beispiel: "Das Kind findet sich immer gut zurecht." },
+        { de: "sich lohnen", fr: "valoir la peine", en: "to be worth it", beispiel: "Die Arbeit lohnt sich." },
+        { de: "ansiedeln / wiederansiedeln", fr: "introduire / réintroduire (des animaux)", en: "to introduce / reintroduce (animals)", beispiel: "Man will den Vogel auf der Insel wiederansiedeln." },
+        { de: "die Geduld / geduldig / ungeduldig", fr: "la patience / patient / impatient", en: "patience / patient / impatient", beispiel: "Mit Kindern muss man geduldig sein." }
+      ],
+      aufgaben: [
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich kann ___ gut vorstellen, in Paris zu leben.",
+          optionen: ["mich", "mir", "mein"], richtig: 1,
+          regel: "sich (Dativ) etwas vorstellen = s'imaginer: ich kann mir etwas vorstellen. Akkusativ (mich) nur bei „sich vorstellen“ = se présenter."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Darf ich ___ vorstellen? Ich heiße Eugenie.",
+          optionen: ["mich", "mir", "sich"], richtig: 0,
+          regel: "sich (Akkusativ) vorstellen = se présenter: Darf ich mich vorstellen?"
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Seine Nominierung ist schon ___. (ankündigen, Partizip II)",
+          antworten: ["angekündigt"],
+          regel: "ankündigen ist trennbar: an + ge + kündigt → angekündigt."
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Meine Buchung ist ___. (bestätigen, Partizip II)",
+          antworten: ["bestätigt"],
+          regel: "bestätigen hat die Vorsilbe be- → kein ge-: bestätigt."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Der Museumsbesuch war teuer, aber er hat ___ gelohnt.",
+          optionen: ["sich", "ihn", "es"], richtig: 0,
+          regel: "sich lohnen ist reflexiv: Es lohnt sich. Es hat sich gelohnt."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "In einer neuen Stadt findet sie sich schnell ___.",
+          optionen: ["zurecht", "zurück", "zusammen"], richtig: 0,
+          regel: "sich zurechtfinden ist trennbar: Sie findet sich zurecht."
+        },
+        {
+          typ: "satz", stufe: 3,
+          woerter: ["Sie", "suchen", "neue", "Orte,", "um", "den", "Vogel", "anzusiedeln"],
+          loesung: "Sie suchen neue Orte, um den Vogel anzusiedeln",
+          regel: "um … zu + Infinitiv am Ende. Bei trennbaren Verben steht zu in der Mitte: anzusiedeln."
+        },
+        {
+          typ: "luecke", stufe: 3,
+          text: "Ich lerne Deutsch, um in Österreich besser ___. (zurechtkommen)",
+          antworten: ["zurechtzukommen"],
+          regel: "um … zu mit trennbarem Verb: zurecht + zu + kommen = zurechtzukommen."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Dieser Vogel ist sehr ___. Es gibt nur noch wenige.",
+          optionen: ["selten", "oft", "geduldig"], richtig: 0,
+          regel: "selten = rare. Das Nomen: die Seltenheit (-heit macht aus Adjektiven Nomen)."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Er wartet nicht gern. Er ist sehr ___.",
+          optionen: ["ungeduldig", "geduldig", "selten"], richtig: 0,
+          regel: "die Geduld → geduldig (patient), mit un- das Gegenteil: ungeduldig."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Der Kurs dauert zwei ___ (= Zeitdauer).",
+          optionen: ["Stunden", "Uhren", "Uhr"], richtig: 0,
+          regel: "die Stunde = Dauer (une heure de cours), die Uhr = Uhrzeit (à 10 heures = um 10 Uhr)."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Er hat ___ nicht genug geschlafen. Er gähnt die ganze Zeit.",
+          optionen: ["offenbar", "selten", "ungeduldig"], richtig: 0,
+          regel: "offenbar = apparemment."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich ___ nächstes Jahr nach Wien fahren.",
+          optionen: ["werde", "wird", "würde"], richtig: 0,
+          regel: "Wiederholung (20.11.): Futur = werden + Infinitiv am Ende: ich werde fahren."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich war von der Ausstellung ___.",
+          optionen: ["enttäuscht", "enttäuschen", "Enttäuschung"], richtig: 0,
+          regel: "Wiederholung (20.11.): enttäuscht von + Dativ = déçu par."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Kann die KI den Menschen ___? (remplacer)",
+          antworten: ["ersetzen"],
+          regel: "Wiederholung (04.12.): ersetzen = remplacer."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Mein Computer ist alt. Er ist ___ als dein Computer.",
+          optionen: ["schwächer", "schwacher", "schwach"], richtig: 0,
+          regel: "Wiederholung (04.12.): schwach – schwächer – am schwächsten (Umlaut)."
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Was lohnt sich für dich? Ein Museum, eine Reise, eine Sprache lernen? Erkläre, warum. Sprich etwa eine Minute.",
+          hinweis: "Für mich lohnt es sich, … zu … / Ich kann mir gut vorstellen, … / Man braucht Geduld, um …"
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Stell dir vor, du ziehst in eine neue Stadt. Schreibe 5 Sätze.",
+          checkliste: [
+            "Ich habe „Ich kann mir vorstellen, …“ benutzt (Dativ mir).",
+            "Ich habe sich zurechtfinden oder sich lohnen benutzt.",
+            "Ich habe einen um … zu-Satz geschrieben.",
+            "Ich habe ein Futur mit werden geschrieben."
+          ],
+          muster: "Ich kann mir gut vorstellen, in Wien zu leben. Am Anfang werde ich mich vielleicht nicht gut zurechtfinden. Ich werde viel zu Fuß gehen, um die Stadt kennenzulernen. Man braucht Geduld, aber es lohnt sich. Die Museen sind offenbar wunderbar."
+        }
+      ]
     }
   ]
 };

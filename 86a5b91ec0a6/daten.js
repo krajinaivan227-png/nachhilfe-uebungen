@@ -1710,6 +1710,294 @@ window.HEFT = {
           uebers: { fr: "Ta semaine prochaine : écris 4–5 phrases." }
         }
       ]
+    },
+    {
+      id: "2026-12-08",
+      titel: "Genitiv, sich etwas leisten können, gefallen + Dativ, Wichteln und Neujahrsvorsätze",
+      vokabeln: [
+        { de: "das Wichteln", fr: "le Secret Santa", en: "Secret Santa", beispiel: "In Österreich machen wir auch Wichteln." },
+        { de: "ziehen (hat gezogen)", fr: "tirer, piocher", en: "to draw (a name)", beispiel: "Ich habe die Großmutter meiner Freundin gezogen." },
+        { de: "der Neujahrsvorsatz, die Neujahrsvorsätze", fr: "la résolution du nouvel an", en: "the New Year's resolution", beispiel: "Mein Neujahrsvorsatz ist: mehr Sport." },
+        { de: "sich (Dat.) etwas leisten können", fr: "pouvoir se permettre qc", en: "to be able to afford sth", beispiel: "Ich kann mir kein Haus leisten." },
+        { de: "gefallen (+ Dat.)", fr: "plaire", en: "to please, to like", beispiel: "Das Auto gefällt mir." },
+        { de: "prägen", fr: "marquer, caractériser", en: "to shape, to characterise", beispiel: "Der Eiffelturm prägt Paris." },
+        { de: "die Wirtschaft", fr: "l'économie", en: "the economy", beispiel: "Ich habe Wirtschaft studiert." },
+        { de: "wachsen (wächst, ist gewachsen)", fr: "grandir, pousser", en: "to grow", beispiel: "Mein Sohn wächst sehr schnell." },
+        { de: "der Unterschied / unterschiedlich", fr: "la différence / différent", en: "the difference / different", beispiel: "Die Länder sind sehr unterschiedlich." },
+        { de: "sich verbessern / die Verbesserung", fr: "s'améliorer / l'amélioration", en: "to improve / the improvement", beispiel: "Die Verkehrsmittel haben sich sehr verbessert." },
+        { de: "die Zukunft", fr: "l'avenir, le futur", en: "the future", beispiel: "In der Zukunft fahren die Autos vielleicht allein." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["die Kutsche", "le carrosse"], ["die Eisenbahn", "le chemin de fer"], ["das Dampfschiff", "le bateau à vapeur"], ["die Zukunft", "l'avenir"]],
+          regel: "Verkehrsmittel von früher und die Zukunft.",
+          uebers: { fr: "Associe les mots allemands aux mots français." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich habe die Großmutter ___ Freundin gezogen.",
+          optionen: ["meiner", "meine", "meinem"], richtig: 0,
+          regel: "Genitiv feminin: die Freundin → der/meiner Freundin.",
+          uebers: { fr: "Choisis le bon génitif (« la grand-mère de mon amie »)." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Das ist das Auto ___ Vaters.",
+          optionen: ["des", "der", "dem"], richtig: 0,
+          regel: "Genitiv maskulin: der Vater → des Vaters (+ -s am Nomen).",
+          uebers: { fr: "Choisis le bon génitif (« la voiture du père »)." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Die Farbe ___ Hauses ist weiß.",
+          optionen: ["des", "der", "das"], richtig: 0,
+          regel: "Genitiv neutral: das Haus → des Hauses.",
+          uebers: { fr: "Choisis le bon génitif (« la couleur de la maison »)." }
+        },
+        {
+          typ: "luecke", stufe: 3,
+          text: "Die Spielsachen ___ Kinder liegen überall. (die Kinder, Genitiv)",
+          antworten: ["der"],
+          regel: "Genitiv Plural: die Kinder → der Kinder.",
+          uebers: { fr: "Complète au génitif pluriel (« les jouets des enfants »)." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich kann ___ kein Haus leisten.",
+          optionen: ["mir", "mich", "ich"], richtig: 0,
+          regel: "sich (Dativ) etwas leisten: Ich kann mir etwas leisten.",
+          uebers: { fr: "Choisis le bon pronom (« je ne peux pas me permettre »)." }
+        },
+        {
+          typ: "satz", stufe: 3,
+          woerter: ["Ich", "kann", "es", "mir", "leisten,", "ein", "Handy", "zu", "kaufen"],
+          loesung: "Ich kann es mir leisten, ein Handy zu kaufen",
+          regel: "sich etwas leisten können + zu-Infinitiv: Ich kann es mir leisten, … zu kaufen.",
+          uebers: { fr: "Mets les mots dans le bon ordre." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Das neue Auto gefällt ___.",
+          optionen: ["mir", "mich", "ich"], richtig: 0,
+          regel: "gefallen + Dativ: Das Auto gefällt mir (= il me plaît).",
+          uebers: { fr: "Choisis le bon pronom (« la voiture me plaît »)." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Gefällt ___ der Film „Der Pate“? (toi → Dativ)",
+          antworten: ["dir"],
+          regel: "gefallen + Dativ: du → dir.",
+          uebers: { fr: "Complète : « est-ce que le film te plaît ? »" }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Mein Sohn ___ sehr schnell.",
+          optionen: ["wächst", "wachst", "wachsen"], richtig: 0,
+          regel: "wachsen: du wächst, er wächst (a → ä).",
+          uebers: { fr: "Choisis la bonne forme (« il grandit »)." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Die Züge haben ___ sehr verbessert.",
+          optionen: ["sich", "ihnen", "uns"], richtig: 0,
+          regel: "sich verbessern: Die Züge haben sich verbessert.",
+          uebers: { fr: "Choisis le bon pronom (« se sont améliorés »)." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Mein ___ für 2027: mehr Sport machen. (Neujahr + Vorsatz)",
+          antworten: ["Neujahrsvorsatz"],
+          regel: "das Neujahr + s + der Vorsatz = der Neujahrsvorsatz (Plural: die Neujahrsvorsätze).",
+          uebers: { fr: "Complète : « ma résolution du nouvel an »." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich gehe ___ ins Fitnessstudio.",
+          optionen: ["am Montag", "ins Montag", "Montag am"], richtig: 0,
+          regel: "Wiederholung (06.12.): Zeit (wann?) vor Ort (wohin?): Ich gehe am Montag ins Fitnessstudio.",
+          uebers: { fr: "Choisis la bonne expression (« lundi »)." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich habe ___ Rauchen aufgehört.",
+          optionen: ["mit dem", "mit das", "von dem"], richtig: 0,
+          regel: "Wiederholung (01.12.): aufhören mit + Dativ: mit dem Rauchen.",
+          uebers: { fr: "Choisis la bonne forme (« arrêter de fumer »)." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Was ist der ___ zwischen Belgien und Österreich? (la différence)",
+          antworten: ["Unterschied"],
+          regel: "Wiederholung (06.12.): der Unterschied, Adjektiv: unterschiedlich.",
+          uebers: { fr: "Complète : « la différence »." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ich ___ nichts. Ich bin glücklich mit meinem Leben.",
+          optionen: ["bereue", "bereust", "bereuen"], richtig: 0,
+          regel: "Wiederholung (01.12.): bereuen = regretter: ich bereue.",
+          uebers: { fr: "Choisis la bonne forme (« je ne regrette rien »)." }
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Was sind deine Neujahrsvorsätze? Was kannst du dir leisten, was nicht? Sprich 4–5 Sätze. Nimm dich auf und höre dich an.",
+          hinweis: "Mein Neujahrsvorsatz ist … / Ich kann es mir (nicht) leisten, … zu … / … gefällt mir.",
+          uebers: { fr: "Quelles sont tes résolutions du nouvel an ? Que peux-tu te permettre ou pas ? Dis 4–5 phrases." }
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Was prägt eine Stadt, die du magst? Schreibe 4–5 Sätze.",
+          checkliste: [
+            "Ich habe prägen benutzt.",
+            "Ich habe mindestens einen Genitiv geschrieben (des …, der …).",
+            "Ich habe gefallen + Dativ benutzt (… gefällt mir).",
+            "Jeder Satz beginnt groß und endet mit einem Punkt."
+          ],
+          muster: "Der Eiffelturm prägt Paris. Das Zentrum der Stadt ist sehr schön. Die Brücken des Flusses sind berühmt. Das Essen gefällt mir sehr, besonders die Croissants. In der Zukunft möchte ich wieder nach Paris fahren.",
+          uebers: { fr: "Qu'est-ce qui caractérise une ville que tu aimes ? Écris 4–5 phrases." }
+        }
+      ]
+    },
+    {
+      id: "2026-12-10",
+      titel: "noch nicht, noch nie, nie – ablenken, beschließen, widersprechen",
+      vokabeln: [
+        { de: "eine Klasse wiederholen", fr: "redoubler une classe", en: "to repeat a year (school)", beispiel: "Viele Schüler haben eine Klasse wiederholt." },
+        { de: "schwierig / kompliziert", fr: "difficile / compliqué", en: "difficult / complicated", beispiel: "Die Prüfung war schwierig." },
+        { de: "anstrengend", fr: "fatigant, épuisant", en: "exhausting", beispiel: "Der Tag mit den Kindern war anstrengend." },
+        { de: "ablenken / abgelenkt", fr: "distraire / distrait", en: "to distract / distracted", beispiel: "In der Bibliothek bin ich oft abgelenkt." },
+        { de: "die Ablenkung", fr: "la distraction", en: "the distraction", beispiel: "Das Handy ist eine große Ablenkung." },
+        { de: "beschließen (hat beschlossen)", fr: "décider", en: "to decide", beispiel: "Ich habe noch nicht beschlossen, wohin ich fahre." },
+        { de: "noch nicht / noch nie / nie", fr: "pas encore / jamais (jusqu'ici) / jamais", en: "not yet / never (so far) / never", beispiel: "Ich bin noch nie nach Japan geflogen." },
+        { de: "widersprechen (+ Dat.)", fr: "contredire", en: "to contradict", beispiel: "Die Politiker widersprechen sich." },
+        { de: "vergraben", fr: "enterrer", en: "to bury", beispiel: "Der Hund vergräbt einen Knochen." }
+      ],
+      aufgaben: [
+        {
+          typ: "mc", stufe: 2,
+          frage: "Was bedeutet: „Ich bin noch nie nach Japan geflogen.“?",
+          optionen: ["Je n'ai jamais pris l'avion pour le Japon.", "Je ne prends pas encore l'avion pour le Japon.", "Je prends souvent l'avion pour le Japon."], richtig: 0,
+          regel: "noch nie = jamais jusqu'ici (bis heute kein einziges Mal). noch nicht = pas encore.",
+          uebers: { fr: "Que veut dire cette phrase ?" }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich habe den Film ___ gesehen. Heute Abend schaue ich ihn zum ersten Mal.",
+          optionen: ["noch nicht", "schon", "gestern"], richtig: 0,
+          regel: "noch nicht = pas encore (es kommt bald).",
+          uebers: { fr: "Choisis la bonne expression (« pas encore »)." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich bin noch nie nach Japan ___.",
+          optionen: ["geflogen", "gefliegt", "geflogt"], richtig: 0,
+          regel: "fliegen – ist geflogen (Bewegung → sein).",
+          uebers: { fr: "Choisis le bon participe (« je n'ai jamais pris l'avion pour le Japon »)." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "In der Bibliothek bin ich oft ___. (ablenken, Partizip II)",
+          antworten: ["abgelenkt"],
+          regel: "ablenken ist trennbar: ab + ge + lenkt → abgelenkt.",
+          uebers: { fr: "Complète : « distrait »." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Das Handy ___ mich beim Lernen ab.",
+          optionen: ["lenkt", "ablenkt", "gelenkt"], richtig: 0,
+          regel: "Trennbares Verb im Hauptsatz: Das Handy lenkt mich ab.",
+          uebers: { fr: "Choisis la bonne forme (« le portable me distrait »)." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Das Handy ist eine große ___. (la distraction)",
+          antworten: ["Ablenkung"],
+          regel: "ablenken → die Ablenkung (-ung macht aus Verben Nomen, immer feminin).",
+          uebers: { fr: "Complète : « une grande distraction »." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich habe noch nicht ___, wohin ich in den Urlaub fahre.",
+          optionen: ["beschlossen", "beschließt", "gebeschlossen"], richtig: 0,
+          regel: "beschließen – hat beschlossen (be- → kein ge-).",
+          uebers: { fr: "Choisis le bon participe (« je n'ai pas encore décidé »)." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Nach dem Umzug war ich sehr müde. Der Tag war ___.",
+          optionen: ["anstrengend", "abgelenkt", "selten"], richtig: 0,
+          regel: "anstrengend = fatigant (man braucht viel Kraft).",
+          uebers: { fr: "Choisis le bon mot (« fatigant »)." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich widerspreche ___ nicht.",
+          optionen: ["dir", "dich", "du"], richtig: 0,
+          regel: "widersprechen + Dativ: jemandem widersprechen → dir.",
+          uebers: { fr: "Choisis le bon pronom (« je ne te contredis pas »)." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Der Hund ___ einen Knochen im Garten. (vergraben, er)",
+          antworten: ["vergräbt"],
+          regel: "vergraben wie graben: er vergräbt (a → ä).",
+          uebers: { fr: "Complète : « le chien enterre »." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Mein Bruder war schlecht in der Schule. Er hat eine Klasse ___. (wiederholen)",
+          antworten: ["wiederholt"],
+          regel: "wiederholen ist nicht trennbar: hat wiederholt (kein ge-).",
+          uebers: { fr: "Complète : « il a redoublé »." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich habe die Mutter ___ Freundin gezogen.",
+          optionen: ["meiner", "meinen", "meine"], richtig: 0,
+          regel: "Wiederholung (08.12.): Genitiv feminin: meiner Freundin.",
+          uebers: { fr: "Choisis le bon génitif (« la mère de mon amie »)." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Die Pizza gefällt ___ nicht.",
+          optionen: ["ihm", "ihn", "er"], richtig: 0,
+          regel: "Wiederholung (08.12.): gefallen + Dativ: er → ihm.",
+          uebers: { fr: "Choisis le bon pronom (« la pizza ne lui plaît pas »)." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Kannst du ___ ein neues Auto leisten?",
+          optionen: ["dir", "dich", "du"], richtig: 0,
+          regel: "Wiederholung (08.12.): sich (Dativ) etwas leisten: du → dir.",
+          uebers: { fr: "Choisis le bon pronom (« peux-tu te permettre »)." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Kann die KI den Menschen ___? (remplacer)",
+          antworten: ["ersetzen"],
+          regel: "Wiederholung (06.12.): ersetzen = remplacer.",
+          uebers: { fr: "Complète : « remplacer »." }
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Was hast du noch nie gemacht, aber möchtest du machen? Was hast du noch nicht beschlossen? Sprich 4–5 Sätze. Nimm dich auf und höre dich an.",
+          hinweis: "Ich bin noch nie … / Ich habe noch nie … / Ich habe noch nicht beschlossen, ob …",
+          uebers: { fr: "Qu'est-ce que tu n'as jamais fait mais aimerais faire ? Qu'est-ce que tu n'as pas encore décidé ? Dis 4–5 phrases." }
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Wie lernst du am besten? Was lenkt dich ab? Schreibe 4–5 Sätze.",
+          checkliste: [
+            "Ich habe ablenken, abgelenkt oder die Ablenkung benutzt.",
+            "Ich habe noch nie, noch nicht oder nie benutzt.",
+            "Ich habe schwierig, kompliziert oder anstrengend benutzt.",
+            "Jeder Satz beginnt groß und endet mit einem Punkt."
+          ],
+          muster: "Ich lerne am besten am Morgen zu Hause. In der Bibliothek bin ich oft abgelenkt. Das Handy ist die größte Ablenkung. Ich habe noch nie ohne Handy gelernt, aber ich möchte es probieren. Deutsch ist manchmal schwierig, aber es macht Spaß.",
+          uebers: { fr: "Comment apprends-tu le mieux ? Qu'est-ce qui te distrait ? Écris 4–5 phrases." }
+        }
+      ]
     }
   ]
 };
