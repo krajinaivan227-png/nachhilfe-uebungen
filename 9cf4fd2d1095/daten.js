@@ -194,6 +194,154 @@ window.HEFT = {
           uebers: { fr: "Écris 5–6 phrases sur ta journée d'école." }
         }
       ]
+        },
+    {
+      id: "2026-12-05",
+      titel: "Wetter, Unterricht und FIFA",
+      vokabeln: [
+        { de: "die Sonne", en: "the sun", fr: "le soleil", beispiel: "Es gibt heute keine Sonne." },
+        { de: "scheinen", en: "to shine", fr: "briller", beispiel: "Die Sonne scheint heute nicht." },
+        { de: "kalt", en: "cold", fr: "froid", beispiel: "Es ist heute kalt." },
+        { de: "warm", en: "warm", fr: "chaud", beispiel: "Im Sommer ist es warm." },
+        { de: "nach dem Aufstehen", en: "after getting up", fr: "après le lever", beispiel: "Nach dem Aufstehen gehe ich in meinen Unterricht." },
+        { de: "dauern", en: "to last, to take", fr: "durer", beispiel: "Der Unterricht dauert zwei Stunden." },
+        { de: "die Stunde, die Stunden", en: "the hour (duration)", fr: "l'heure (durée)", beispiel: "Ich lerne zwei Stunden." },
+        { de: "das Zertifikat", en: "the certificate", fr: "le certificat", beispiel: "Ich möchte das Zertifikat haben." },
+        { de: "letzte", en: "last", fr: "dernier", beispiel: "Ich habe die Vokabeln vom letzten Unterricht gelernt." },
+        { de: "Was noch?", en: "What else?", fr: "Quoi d'autre ?", beispiel: "Was machst du heute noch?" },
+        { de: "jetzt", en: "now", fr: "maintenant", beispiel: "Wer ist jetzt dein bester Spieler?" },
+        { de: "kaufen", en: "to buy", fr: "acheter", beispiel: "Ich habe FIFA 27 gekauft." }
+      ],
+      aufgaben: [
+        {
+          typ: "mc", stufe: 1,
+          frage: "Der Unterricht dauert zwei ___.",
+          optionen: ["Uhr", "Stunden", "Uhren"], richtig: 1,
+          regel: "die Stunde = une durée (2 Stunden). die Uhr = l'heure précise (um 12 Uhr).",
+          uebers: { fr: "Choisis : une durée de deux heures." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ich stehe heute um 8 ___ auf.",
+          optionen: ["Stunden", "Uhr", "Stunde"], richtig: 1,
+          regel: "Genaue Zeit: um 8 Uhr. Dauer: 2 Stunden.",
+          uebers: { fr: "Choisis : à 8 heures (heure précise)." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Nach dem Aufstehen …",
+          optionen: ["ich gehe in meinen Unterricht.", "gehe ich in meinen Unterricht.", "in meinen Unterricht ich gehe."], richtig: 1,
+          regel: "Nach dem Aufstehen steht am Anfang → das Verb kommt auf Platz 2: Nach dem Aufstehen gehe ich …",
+          uebers: { fr: "Choisis la bonne phrase (le verbe en position 2)." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Was ist richtig?",
+          optionen: ["Ich habe FIFA 27 gezahlt.", "Ich habe FIFA 27 gekauft.", "Ich bin FIFA 27 gekauft."], richtig: 1,
+          regel: "Ein Spiel kauft man: Ich habe FIFA 27 gekauft. zahlen = payer (Ich habe 70 Euro gezahlt).",
+          uebers: { fr: "Quelle phrase est correcte ? (acheter un jeu)" }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Die Sonne ___ heute nicht. (briller)",
+          antworten: ["scheint"],
+          regel: "scheinen: die Sonne scheint.",
+          uebers: { fr: "Complète : briller." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Es ist heute nicht warm, es ist ___. (froid)",
+          antworten: ["kalt"],
+          regel: "kalt ↔ warm.",
+          uebers: { fr: "Complète : froid." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ich habe die Vokabeln vom ___ Unterricht gelernt. (dernier)",
+          antworten: ["letzten"],
+          regel: "der letzte Unterricht → vom letzten Unterricht.",
+          uebers: { fr: "Complète : dernier." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ich muss zwei Jahre lernen, ___ das Zertifikat zu haben. (pour)",
+          antworten: ["um"],
+          regel: "um … zu = pour : Ich lerne, um Pilot zu werden.",
+          uebers: { fr: "Complète : pour (um … zu)." }
+        },
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["jetzt", "maintenant"], ["letzte", "dernier"], ["Was noch?", "Quoi d'autre ?"], ["die Sonne", "le soleil"]],
+          regel: "Neue Wörter vom 5.12.",
+          uebers: { fr: "Associe les mots." }
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Wie", "lange", "dauert", "der", "Unterricht", "?"],
+          loesung: "Wie lange dauert der Unterricht ?",
+          regel: "Wie lange …? = Combien de temps …?",
+          uebers: { fr: "Forme la question : Combien de temps dure le cours ?" }
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Heute", "spiele", "ich", "FIFA", "."],
+          loesung: "Heute spiele ich FIFA .",
+          regel: "Nicht: Ich mache heute spielen FIFA. Richtig: Ich spiele heute FIFA. / Heute spiele ich FIFA.",
+          uebers: { fr: "Forme la phrase : Aujourd'hui je joue à FIFA." }
+        },
+        {
+          typ: "satz", stufe: 3,
+          woerter: ["Ich", "lerne", ",", "um", "Pilot", "zu", "werden", "."],
+          loesung: "Ich lerne , um Pilot zu werden .",
+          regel: "um … zu + Infinitiv am Ende: um Pilot zu werden.",
+          uebers: { fr: "Forme la phrase : J'apprends pour devenir pilote." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wiederholung (28.11.): Ich gehe ___ Fuß in die Schule.",
+          optionen: ["mit", "zu", "auf"], richtig: 1,
+          regel: "Wiederholung (28.11.): zu Fuß = à pied.",
+          uebers: { fr: "Complète : à pied." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Wiederholung (28.11.): Als Erstes …",
+          optionen: ["stehe ich auf.", "ich stehe auf.", "ich aufstehe."], richtig: 0,
+          regel: "Wiederholung (28.11.): Als Erstes stehe ich auf. Verb auf Platz 2, auf am Ende.",
+          uebers: { fr: "Choisis la bonne phrase." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Wiederholung (28.11.): Gestern ___ ich mit meiner Familie Sushi bestellt.",
+          antworten: ["habe"],
+          regel: "Wiederholung (28.11.): Perfekt mit haben: Ich habe … bestellt.",
+          uebers: { fr: "Complète avec haben." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Wiederholung (28.11.): Der Unterricht beginnt ___ 8:15 Uhr.",
+          antworten: ["um"],
+          regel: "Wiederholung (28.11.): um + Uhrzeit.",
+          uebers: { fr: "Complète : à 8 h 15." }
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Erzähle über deinen Tag heute: Wie ist das Wetter? Wann bist du aufgestanden? Was machst du nach dem Aufstehen? Was machst du heute noch? Nimm dich auf und höre dich an.",
+          hinweis: "Achtung: Nach dem Aufstehen gehe ich … / Heute spiele ich … – das Verb steht auf Platz 2!",
+          uebers: { fr: "Raconte ta journée et enregistre-toi." }
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Schreibe 5–6 Sätze über FIFA oder dein Lieblingsspiel: Welches Spiel hast du? Wann hast du es gekauft? Wie gut ist es? Wer ist dein bester Spieler? Wie lange spielst du am Tag?",
+          checkliste: [
+            "Ich habe das Perfekt richtig benutzt (Ich habe … gekauft).",
+            "Ich habe Stunden (Dauer) und Uhr (genaue Zeit) richtig benutzt.",
+            "Nach Heute / Dann / Am Abend steht das Verb auf Platz 2.",
+            "Ich habe jeden Satz mit Großbuchstabe und Punkt geschrieben."
+          ],
+          uebers: { fr: "Écris 5–6 phrases sur ton jeu préféré." }
+        }
+      ]
     }
   ]
 };
