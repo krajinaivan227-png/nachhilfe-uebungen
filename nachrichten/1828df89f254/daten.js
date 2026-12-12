@@ -4,6 +4,740 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-12",
+   "nachrichten": [
+    {
+     "kategorie": "Sport",
+     "titel": "Gold für Deutschland beim Eiskunstlauf",
+     "text": "In Chongqing in China ist das Grand-Prix-Finale im Eiskunstlauf. Die sechs besten Paare der Welt sind dabei.\n\nMinerva Hase und Nikita Volodin kommen aus Deutschland. Sie tanzen zusammen auf dem Eis. Heute haben sie die Goldmedaille bekommen. Das ist ein großer Erfolg! Sie haben das Finale schon 2023 und 2024 gewonnen.",
+     "vokabeln": [
+      {
+       "de": "das Finale",
+       "im_text": "Finale",
+       "erkl": "das letzte und wichtigste Spiel oder Rennen"
+      },
+      {
+       "de": "das Paar",
+       "im_text": "Paare",
+       "erkl": "zwei Personen zusammen"
+      },
+      {
+       "de": "das Eis",
+       "im_text": "Eis",
+       "erkl": "kaltes, hartes Wasser"
+      },
+      {
+       "de": "die Goldmedaille",
+       "im_text": "Goldmedaille",
+       "erkl": "das bekommt die Nummer 1"
+      },
+      {
+       "de": "der Erfolg",
+       "im_text": "Erfolg",
+       "erkl": "etwas klappt sehr gut"
+      },
+      {
+       "de": "gewinnen",
+       "im_text": "gewonnen",
+       "erkl": "die Nummer 1 sein"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo ist das Finale?",
+       "optionen": [
+        "in Deutschland",
+        "in Japan",
+        "in China"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Zehn Paare sind im Finale.",
+       "richtig": false,
+       "erkl": "Sechs Paare sind im Finale."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Hase und Volodin kommen aus Deutschland.",
+       "richtig": true,
+       "erkl": "Ja, sie kommen aus Deutschland."
+      },
+      {
+       "typ": "offen",
+       "frage": "Welche Medaille haben Hase und Volodin bekommen?",
+       "loesung": "Sie haben die Goldmedaille bekommen."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Ergänze haben oder sein.",
+       "items": [
+        {
+         "text": "Sie ___ die Goldmedaille bekommen.",
+         "loesung": [
+          "haben"
+         ]
+        },
+        {
+         "text": "Sie ___ nach China geflogen.",
+         "loesung": [
+          "sind"
+         ]
+        },
+        {
+         "text": "Ich ___ gestern Eiskunstlauf im Fernsehen gesehen.",
+         "loesung": [
+          "habe"
+         ]
+        }
+       ],
+       "regel": "Perfekt mit sein: Bewegung von A nach B (fliegen, fahren, gehen, kommen). Sonst meistens haben."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Was ist das Gegenteil?",
+       "paare": [
+        [
+         "gewinnen",
+         "verlieren"
+        ],
+        [
+         "groß",
+         "klein"
+        ],
+        [
+         "kalt",
+         "warm"
+        ],
+        [
+         "zusammen",
+         "allein"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Verb auf Position 2",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "Heute …",
+         "optionen": [
+          "sie haben Gold bekommen.",
+          "haben sie Gold bekommen."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "In China …",
+         "optionen": [
+          "ist das Finale.",
+          "das Finale ist."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (28.11.): Steht eine Zeit oder ein Ort am Anfang, kommt das Verb auf Position 2."
+      }
+     ],
+     "diskussion": [
+      "Welchen Sport machst du gern?",
+      "Siehst du gern Sport im Fernsehen? Welchen?"
+     ]
+    },
+    {
+     "kategorie": "Schule",
+     "titel": "Bald sind Weihnachtsferien",
+     "text": "In Österreich beginnen am 24. Dezember die Weihnachtsferien. Die Schülerinnen und Schüler haben bis zum 6. Jänner frei. Das sind zwei Wochen ohne Schule!\n\nViele Familien feiern zusammen Weihnachten. Manche Kinder fahren zu den Großeltern. Andere fahren in die Berge und gehen Ski fahren. Am 7. Jänner beginnt der Unterricht wieder.",
+     "vokabeln": [
+      {
+       "de": "die Ferien",
+       "im_text": "Weihnachtsferien",
+       "erkl": "Zeit ohne Schule"
+      },
+      {
+       "de": "frei haben",
+       "im_text": "frei",
+       "erkl": "nicht arbeiten, keine Schule haben"
+      },
+      {
+       "de": "feiern",
+       "im_text": "feiern",
+       "erkl": "ein Fest machen"
+      },
+      {
+       "de": "die Großeltern",
+       "im_text": "Großeltern",
+       "erkl": "Oma und Opa"
+      },
+      {
+       "de": "der Berg",
+       "im_text": "Berge",
+       "erkl": "sehr hoch, zum Beispiel die Alpen"
+      },
+      {
+       "de": "der Unterricht",
+       "im_text": "Unterricht",
+       "erkl": "Lernen in der Schule"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wann beginnen die Weihnachtsferien?",
+       "optionen": [
+        "am 24. Dezember",
+        "am 6. Jänner",
+        "am 1. Dezember"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Ferien dauern zwei Wochen.",
+       "richtig": true,
+       "erkl": "Ja, vom 24. Dezember bis zum 6. Jänner."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wann beginnt der Unterricht wieder?",
+         "am 7. Jänner"
+        ],
+        [
+         "Wohin fahren manche Kinder?",
+         "zu den Großeltern"
+        ],
+        [
+         "Was machen manche in den Bergen?",
+         "Ski fahren"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Was machen viele Familien?",
+       "loesung": "Sie feiern zusammen Weihnachten."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "von … bis / um",
+       "anweisung": "Ergänze von, bis oder um.",
+       "items": [
+        {
+         "text": "Die Ferien dauern ___ 24. Dezember bis 6. Jänner.",
+         "loesung": [
+          "vom",
+          "von dem"
+         ]
+        },
+        {
+         "text": "Normalerweise habe ich von 8 Uhr ___ 17 Uhr Schule.",
+         "loesung": [
+          "bis"
+         ]
+        },
+        {
+         "text": "Der Unterricht beginnt ___ 8:15 Uhr.",
+         "loesung": [
+          "um"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (28.11.): von … bis = Anfang und Ende. um 8:15 Uhr = genaue Uhrzeit. von + dem = vom."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Verb auf Position 2",
+       "anweisung": "Wähle den richtigen Satz.",
+       "items": [
+        {
+         "text": "In den Ferien …",
+         "optionen": [
+          "ich schlafe lange.",
+          "schlafe ich lange."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Als Erstes …",
+         "optionen": [
+          "stehe ich auf.",
+          "ich stehe auf."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Am 7. Jänner …",
+         "optionen": [
+          "beginnt die Schule wieder.",
+          "die Schule beginnt wieder."
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (28.11.): Als Erstes stehe ich auf. Nach einer Zeitangabe am Anfang kommt das Verb auf Position 2."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Familie",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "Oma und Opa",
+         "die Großeltern"
+        ],
+        [
+         "Mama und Papa",
+         "die Eltern"
+        ],
+        [
+         "Bruder und Schwester",
+         "die Geschwister"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was machst du in den Ferien?",
+      "Feierst du Weihnachten? Wie?"
+     ]
+    },
+    {
+     "kategorie": "Essen",
+     "titel": "Weihnachtsmarkt in Essen",
+     "text": "Die Stadt Essen in Deutschland hat einen großen Weihnachtsmarkt. Er ist international. Es gibt Essen aus vielen Ländern.\n\nDie Leute trinken Punsch und essen Waffeln oder Bratwurst. Viele Stände verkaufen auch Geschenke. Der Markt ist noch bis zum 23. Dezember offen. Am Abend gibt es viele Lichter. Das ist sehr schön!",
+     "vokabeln": [
+      {
+       "de": "der Weihnachtsmarkt",
+       "im_text": "Weihnachtsmarkt",
+       "erkl": "ein Markt im Dezember vor Weihnachten"
+      },
+      {
+       "de": "international",
+       "im_text": "international",
+       "erkl": "aus vielen Ländern"
+      },
+      {
+       "de": "der Stand, die Stände",
+       "im_text": "Stände",
+       "erkl": "kleines Haus auf dem Markt; dort kauft man etwas"
+      },
+      {
+       "de": "verkaufen",
+       "im_text": "verkaufen",
+       "erkl": "etwas für Geld geben"
+      },
+      {
+       "de": "das Geschenk",
+       "im_text": "Geschenke",
+       "erkl": "das gibt man zum Geburtstag oder zu Weihnachten"
+      },
+      {
+       "de": "das Licht",
+       "im_text": "Lichter",
+       "erkl": "macht es hell"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie heißt die Stadt?",
+       "optionen": [
+        "Berlin",
+        "Essen",
+        "Wien"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Markt ist bis zum 31. Dezember offen.",
+       "richtig": false,
+       "erkl": "Er ist bis zum 23. Dezember offen."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was essen die Leute auf dem Markt?",
+       "loesung": "Sie essen Waffeln oder Bratwurst."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Am Abend gibt es viele Lichter.",
+       "richtig": true,
+       "erkl": "Ja, am Abend ist es sehr hell und schön."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Ergänze das Perfekt.",
+       "items": [
+        {
+         "text": "Gestern habe ich Sushi ___. (bestellen)",
+         "loesung": [
+          "bestellt"
+         ]
+        },
+        {
+         "text": "Gestern ___ wir auf den Markt gegangen. (haben/sein)",
+         "loesung": [
+          "sind"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (28.11.): Gestern habe ich mit meiner Familie Sushi bestellt. gehen → sein + gegangen."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Essen und Trinken",
+       "anweisung": "Essen oder trinken?",
+       "paare": [
+        [
+         "der Punsch",
+         "trinken"
+        ],
+        [
+         "die Waffel",
+         "essen"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "es gibt",
+       "anweisung": "Wähle richtig.",
+       "items": [
+        {
+         "text": "Auf dem Markt …",
+         "optionen": [
+          "es gibt Waffeln.",
+          "gibt es Waffeln."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Am Abend …",
+         "optionen": [
+          "es gibt viele Lichter.",
+          "gibt es viele Lichter."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "es gibt + Akkusativ. Steht etwas anderes am Anfang: Auf dem Markt gibt es …"
+      }
+     ],
+     "diskussion": [
+      "Was isst du gern im Winter?",
+      "Gibt es in deiner Stadt einen Weihnachtsmarkt?"
+     ]
+    },
+    {
+     "kategorie": "Gesellschaft",
+     "titel": "Die Tafeln brauchen Hilfe",
+     "text": "In Deutschland gibt es die Tafeln. Dort bekommen Menschen mit wenig Geld Essen. Das Essen ist gespendet.\n\nDie Tafeln sagen: Immer mehr Menschen kommen. Viele sind Kinder oder alte Menschen. Aber es gibt weniger Spenden. Vor Weihnachten helfen viele Leute. Sie bringen Essen oder arbeiten bei der Tafel mit.",
+     "vokabeln": [
+      {
+       "de": "die Tafel",
+       "im_text": "Tafeln",
+       "erkl": "hier: ein Ort, dort bekommen arme Menschen Essen"
+      },
+      {
+       "de": "das Geld",
+       "im_text": "Geld",
+       "erkl": "damit kauft man etwas"
+      },
+      {
+       "de": "spenden",
+       "im_text": "gespendet",
+       "erkl": "etwas schenken, damit es anderen hilft"
+      },
+      {
+       "de": "die Spende",
+       "im_text": "Spenden",
+       "erkl": "das schenkt man, um zu helfen"
+      },
+      {
+       "de": "alt",
+       "im_text": "alte",
+       "erkl": "nicht jung"
+      },
+      {
+       "de": "helfen",
+       "im_text": "helfen",
+       "erkl": "etwas für andere machen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was bekommen die Menschen bei der Tafel?",
+       "optionen": [
+        "Geld",
+        "Essen",
+        "Kleidung"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Es gibt mehr Spenden als früher.",
+       "richtig": false,
+       "erkl": "Es gibt weniger Spenden."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wer kommt oft zu den Tafeln?",
+       "loesung": "Kinder und alte Menschen."
+      },
+      {
+       "typ": "mc",
+       "frage": "Was machen viele Leute vor Weihnachten?",
+       "optionen": [
+        "Sie helfen.",
+        "Sie schlafen.",
+        "Sie fahren weg."
+       ],
+       "richtig": 0
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Was ist das Gegenteil?",
+       "paare": [
+        [
+         "mehr",
+         "weniger"
+        ],
+        [
+         "alt",
+         "jung"
+        ],
+        [
+         "wenig",
+         "viel"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt mit haben oder sein",
+       "anweisung": "Wähle richtig.",
+       "items": [
+        {
+         "text": "Gestern …",
+         "optionen": [
+          "habe ich Essen gebracht.",
+          "bin ich Essen gebracht."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Meine Mutter …",
+         "optionen": [
+          "hat zur Tafel gegangen.",
+          "ist zur Tafel gegangen."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "gehen → ist gegangen (Bewegung). bringen → hat gebracht."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung: mehr / weniger",
+       "anweisung": "Ergänze mehr oder weniger.",
+       "items": [
+        {
+         "text": "Immer ___ Menschen kommen zur Tafel. (plus)",
+         "loesung": [
+          "mehr"
+         ]
+        },
+        {
+         "text": "Es gibt ___ Spenden. (moins)",
+         "loesung": [
+          "weniger"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (24.08.): mehr = plus, weniger = moins."
+      }
+     ],
+     "diskussion": [
+      "Hilfst du gern anderen Menschen? Wie?",
+      "Was kann man spenden?"
+     ]
+    },
+    {
+     "kategorie": "Welt",
+     "titel": "Puigdemont ist zurück in Spanien",
+     "text": "Carles Puigdemont ist ein bekannter Politiker aus Katalonien. Katalonien ist eine Region in Spanien. Die Hauptstadt ist Barcelona.\n\nPuigdemont hat viele Jahre in Belgien gelebt. Heute ist er von Brüssel nach Barcelona geflogen. Am Flughafen haben viele Leute Fotos gemacht. Für Spanien ist das eine wichtige Nachricht.",
+     "vokabeln": [
+      {
+       "de": "der Politiker",
+       "im_text": "Politiker",
+       "erkl": "er arbeitet in der Politik, zum Beispiel im Parlament"
+      },
+      {
+       "de": "die Region",
+       "im_text": "Region",
+       "erkl": "ein Teil von einem Land"
+      },
+      {
+       "de": "die Hauptstadt",
+       "im_text": "Hauptstadt",
+       "erkl": "die wichtigste Stadt, zum Beispiel Wien in Österreich"
+      },
+      {
+       "de": "der Flughafen",
+       "im_text": "Flughafen",
+       "erkl": "dort starten und landen Flugzeuge"
+      },
+      {
+       "de": "das Foto",
+       "im_text": "Fotos",
+       "erkl": "ein Bild von einer Kamera oder einem Handy"
+      },
+      {
+       "de": "wichtig",
+       "im_text": "wichtige",
+       "erkl": "man muss es wissen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo hat Puigdemont viele Jahre gelebt?",
+       "optionen": [
+        "in Spanien",
+        "in Belgien",
+        "in Frankreich"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Barcelona ist die Hauptstadt von Katalonien.",
+       "richtig": true,
+       "erkl": "Ja, Barcelona ist die Hauptstadt von Katalonien."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Woher ist er geflogen?",
+         "von Brüssel"
+        ],
+        [
+         "Wohin ist er geflogen?",
+         "nach Barcelona"
+        ],
+        [
+         "Was haben die Leute am Flughafen gemacht?",
+         "Fotos"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Ergänze haben oder sein.",
+       "items": [
+        {
+         "text": "Er ___ in Belgien gelebt.",
+         "loesung": [
+          "hat"
+         ]
+        },
+        {
+         "text": "Er ___ nach Barcelona geflogen.",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Die Leute ___ Fotos gemacht.",
+         "loesung": [
+          "haben"
+         ]
+        }
+       ],
+       "regel": "fliegen → ist geflogen (Bewegung). leben, machen → hat gelebt, haben gemacht."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Länder und Hauptstädte",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "Österreich",
+         "Wien"
+        ],
+        [
+         "Belgien",
+         "Brüssel"
+        ],
+        [
+         "Spanien",
+         "Madrid"
+        ],
+        [
+         "Frankreich",
+         "Paris"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "von / nach",
+       "anweisung": "Wähle richtig.",
+       "items": [
+        {
+         "text": "Er fliegt ___ Brüssel weg.",
+         "optionen": [
+          "von",
+          "nach"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Er fliegt ___ Barcelona.",
+         "optionen": [
+          "von",
+          "nach"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "von = Start (de). nach + Stadt/Land = Ziel (à, vers)."
+      }
+     ],
+     "diskussion": [
+      "Bist du schon einmal geflogen? Wohin?",
+      "Welche Stadt möchtest du besuchen?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-08",
    "nachrichten": [
     {
