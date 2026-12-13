@@ -4,6 +4,854 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-13",
+   "nachrichten": [
+    {
+     "kategorie": "Welt",
+     "titel": "USA: Kein Shutdown",
+     "text": "In den USA haben die Politiker lange über Geld gestritten. Ohne ein neues Gesetz müssen viele Ämter schließen. Das nennt man „Shutdown“. Am Freitag hat der Senat dann doch Ja gesagt – nur drei Stunden vor dem Ende der Frist. Am Samstag hat Präsident Trump das Gesetz unterschrieben.\n\nJetzt haben die meisten Ämter Geld bis zum 19. März 2027. Die Mitarbeiter bekommen ihren Lohn also auch über Weihnachten. Aber der Streit ist noch nicht vorbei: Im März beginnt die Diskussion wieder.",
+     "vokabeln": [
+      {
+       "de": "streiten",
+       "im_text": "gestritten",
+       "erkl": "nicht einer Meinung sein und laut diskutieren"
+      },
+      {
+       "de": "das Amt",
+       "im_text": "Ämter",
+       "erkl": "ein Büro vom Staat, z. B. für Pässe oder Steuern"
+      },
+      {
+       "de": "die Frist",
+       "im_text": "Frist",
+       "erkl": "die Zeit, bis wann man etwas machen muss"
+      },
+      {
+       "de": "unterschreiben",
+       "im_text": "unterschrieben",
+       "erkl": "seinen Namen auf ein Dokument schreiben"
+      },
+      {
+       "de": "der Lohn",
+       "im_text": "Lohn",
+       "erkl": "das Geld, das man für die Arbeit bekommt"
+      },
+      {
+       "de": "vorbei",
+       "im_text": "vorbei",
+       "erkl": "zu Ende, fertig"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wann hat Trump das Gesetz unterschrieben?",
+       "optionen": [
+        "am Mittwoch",
+        "am Samstag",
+        "am Montag"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Senat hat drei Tage vor dem Ende der Frist Ja gesagt.",
+       "richtig": false,
+       "erkl": "Nur drei Stunden vor dem Ende der Frist."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Im März beginnt die Diskussion wieder.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Bis wann haben die meisten Ämter jetzt Geld?",
+       "loesung": "Bis zum 19. März 2027."
+      }
+     ],
+     "diskussion": [
+      "Was passiert in deinem Land, wenn die Politiker kein Budget beschließen?",
+      "Worüber streiten die Menschen in Belgien gerade oft?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Genitiv",
+       "anweisung": "Ergänze den Artikel im Genitiv.",
+       "items": [
+        {
+         "text": "das Ende ___ Frist (die)",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "die Unterschrift ___ Präsidenten (der)",
+         "loesung": [
+          "des"
+         ]
+        },
+        {
+         "text": "das Geld ___ Staates (der)",
+         "loesung": [
+          "des"
+         ]
+        },
+        {
+         "text": "der Lohn ___ Mitarbeiter (die, Plural)",
+         "loesung": [
+          "der"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (08.12.): der → des, die → der, das → des, Plural die → der."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (10.12.): Wörter aus der Stunde",
+       "anweisung": "Ergänze das passende Wort.",
+       "items": [
+        {
+         "text": "Der Senat hat das Gesetz am Freitag ___. (beschließen, Partizip)",
+         "loesung": [
+          "beschlossen"
+         ]
+        },
+        {
+         "text": "Die Politiker ___ sich oft. (widersprechen, Präsens)",
+         "loesung": [
+          "widersprechen"
+         ]
+        },
+        {
+         "text": "Der Streit ist ___ vorbei. (bis jetzt nicht, aber vielleicht bald)",
+         "loesung": [
+          "noch nicht"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (10.12.): beschließen → hat beschlossen; widersprechen → der Widerspruch; noch nicht = bis jetzt nicht, aber vielleicht bald."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Komparativ",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Drei Stunden sind … als drei Tage.",
+         "optionen": [
+          "kurz",
+          "kürzer",
+          "am kürzesten"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Der Streit im März wird vielleicht noch …",
+         "optionen": [
+          "härter",
+          "hart",
+          "harter"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ein Haushalt für ein ganzes Jahr ist … als für drei Monate.",
+         "optionen": [
+          "guter",
+          "gut",
+          "besser"
+         ],
+         "richtig": 2
+        }
+       ],
+       "regel": "Komparativ: Adjektiv + -er (hart → härter, kurz → kürzer). Besonders: gut → besser."
+      }
+     ]
+    },
+    {
+     "kategorie": "Reisen",
+     "titel": "Malaysia: Ein neuer Zug an der Ostküste",
+     "text": "In Malaysia gibt es seit Samstag eine neue Bahnstrecke. Der Zug fährt von Kota Bharu im Nordosten bis nach Gombak bei der Hauptstadt Kuala Lumpur. Mit dem Auto dauert die Reise etwa sieben Stunden, mit dem Zug nur noch etwa vier Stunden.\n\nDie Strecke ist sehr teuer: Sie kostet rund 18 Milliarden US-Dollar. Ein großer Teil des Geldes kommt aus China. Unter der Woche fahren jeden Tag zwölf Züge, von Freitag bis Sonntag sechzehn. Später soll der Zug auch bis zur Westküste fahren.",
+     "vokabeln": [
+      {
+       "de": "die Bahnstrecke",
+       "im_text": "Bahnstrecke",
+       "erkl": "der Weg, auf dem ein Zug fährt"
+      },
+      {
+       "de": "der Nordosten",
+       "im_text": "Nordosten",
+       "erkl": "die Richtung zwischen Norden und Osten"
+      },
+      {
+       "de": "die Hauptstadt",
+       "im_text": "Hauptstadt",
+       "erkl": "die wichtigste Stadt in einem Land; dort ist oft die Regierung"
+      },
+      {
+       "de": "dauern",
+       "im_text": "dauert",
+       "erkl": "so viel Zeit braucht etwas"
+      },
+      {
+       "de": "teuer",
+       "im_text": "teuer",
+       "erkl": "es kostet viel Geld"
+      },
+      {
+       "de": "unter der Woche",
+       "im_text": "Unter der Woche",
+       "erkl": "von Montag bis Freitag, nicht am Wochenende"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie lange dauert die Reise mit dem Zug?",
+       "optionen": [
+        "etwa sieben Stunden",
+        "etwa zwölf Stunden",
+        "etwa vier Stunden"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Am Wochenende fahren weniger Züge.",
+       "richtig": false,
+       "erkl": "Von Freitag bis Sonntag fahren sechzehn Züge, unter der Woche zwölf."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Viel Geld für die Strecke kommt aus China.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wohin soll der Zug später fahren?",
+       "loesung": "Bis zur Westküste."
+      }
+     ],
+     "diskussion": [
+      "Reist du lieber mit dem Zug oder mit dem Auto? Warum?",
+      "Möchtest du einmal nach Malaysia reisen? Was möchtest du dort sehen?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Komparativ",
+       "anweisung": "Ergänze den Komparativ.",
+       "items": [
+        {
+         "text": "Der Zug ist ___ als das Auto. (schnell)",
+         "loesung": [
+          "schneller"
+         ]
+        },
+        {
+         "text": "Mit dem Auto ist die Reise ___. (lang)",
+         "loesung": [
+          "länger"
+         ]
+        },
+        {
+         "text": "Am Wochenende fahren ___ Züge. (viel)",
+         "loesung": [
+          "mehr"
+         ]
+        },
+        {
+         "text": "Für viele Menschen ist der Zug ___ als das Auto. (bequem)",
+         "loesung": [
+          "bequemer"
+         ]
+        }
+       ],
+       "regel": "Komparativ: Adjektiv + -er (schnell → schneller). Oft mit Umlaut: lang → länger. Besonders: viel → mehr."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "mit + Dativ",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Ich reise gern mit … Zug.",
+         "optionen": [
+          "den",
+          "dem",
+          "der"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Sie fährt mit … Auto nach Kuala Lumpur.",
+         "optionen": [
+          "ihrem",
+          "ihr",
+          "ihren"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Wir fahren mit … Bahn ans Meer.",
+         "optionen": [
+          "die",
+          "dem",
+          "der"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "Er reist mit … Freunden.",
+         "optionen": [
+          "seine",
+          "seinen",
+          "seiner"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "mit + Dativ: mit dem Zug (der), mit dem Auto (das), mit der Bahn (die), mit den Freunden (Plural, + n)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "gefallen",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Die neue Strecke … den Reisenden.",
+         "optionen": [
+          "gefällt",
+          "gefallen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die schnellen Züge … mir sehr.",
+         "optionen": [
+          "gefällt",
+          "gefallen"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Gefällt … Zugfahren?",
+         "optionen": [
+          "du",
+          "dir"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Das Meer an der Ostküste gefällt … (wir)",
+         "optionen": [
+          "uns",
+          "wir"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "gefallen + Dativ: Die Person steht im Dativ (mir, dir, uns). Das Verb passt zur Sache: Die Strecke gefällt mir. Die Züge gefallen mir."
+      }
+     ]
+    },
+    {
+     "kategorie": "Belgien",
+     "titel": "Belgien: Die Regierung ist gescheitert",
+     "text": "In Belgien gibt es eine politische Krise. Die Regierung von Premierminister Bart De Wever ist am Samstag gescheitert. Der Grund: Die fünf Regierungsparteien haben sich beim Haushalt nicht geeinigt. Es geht um ein Sparpaket von rund zehn Milliarden Euro. Viele Menschen haben in Brüssel gegen das Sparen demonstriert.\n\nDe Wever hat dem König seinen Rücktritt angeboten. Wie es jetzt weitergeht, ist noch nicht klar. Möglich sind eine neue Koalition oder Neuwahlen. Bis dahin arbeitet die Regierung weiter.",
+     "vokabeln": [
+      {
+       "de": "die Krise",
+       "im_text": "Krise",
+       "erkl": "eine sehr schwierige, gefährliche Situation"
+      },
+      {
+       "de": "scheitern",
+       "im_text": "gescheitert",
+       "erkl": "keinen Erfolg haben, nicht funktionieren"
+      },
+      {
+       "de": "sich einigen",
+       "im_text": "geeinigt",
+       "erkl": "nach einer Diskussion dieselbe Lösung finden"
+      },
+      {
+       "de": "das Sparpaket",
+       "im_text": "Sparpaket",
+       "erkl": "viele Pläne zusammen: Der Staat will weniger Geld ausgeben."
+      },
+      {
+       "de": "der Rücktritt",
+       "im_text": "Rücktritt",
+       "erkl": "Man gibt sein Amt oder seine Arbeit freiwillig auf."
+      },
+      {
+       "de": "die Neuwahl",
+       "im_text": "Neuwahlen",
+       "erkl": "Die Menschen wählen früher als geplant noch einmal."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Worum geht es im Streit?",
+       "optionen": [
+        "um ein Fußballspiel",
+        "um ein Sparpaket",
+        "um eine neue Bahnstrecke"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "De Wever hat dem König seinen Rücktritt angeboten.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Es ist schon klar, wer die neue Regierung bildet.",
+       "richtig": false,
+       "erkl": "Wie es weitergeht, ist noch nicht klar."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was ist jetzt möglich?",
+       "loesung": "Eine neue Koalition oder Neuwahlen."
+      }
+     ],
+     "diskussion": [
+      "Was denkst du über die Krise in Belgien?",
+      "Wo sollte ein Staat zuerst sparen – und wo nie?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Genitiv",
+       "anweisung": "Ergänze den Artikel im Genitiv.",
+       "items": [
+        {
+         "text": "die Regierung ___ Premierministers (der)",
+         "loesung": [
+          "des"
+         ]
+        },
+        {
+         "text": "der Rücktritt ___ Regierung (die)",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "die Hauptstadt ___ Landes (das)",
+         "loesung": [
+          "des"
+         ]
+        },
+        {
+         "text": "der Streit ___ Parteien (die, Plural)",
+         "loesung": [
+          "der"
+         ]
+        }
+       ],
+       "regel": "Genitiv: der → des (+ s/es), die → der, das → des (+ s/es), Plural die → der."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wiederholung: Wörter aus der Stunde",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "beschließen",
+         "etwas offiziell entscheiden"
+        ],
+        [
+         "widersprechen",
+         "sagen: Das stimmt nicht, ich sehe das anders."
+        ],
+        [
+         "der Widerspruch",
+         "zwei Aussagen passen nicht zusammen"
+        ],
+        [
+         "sich etwas leisten können",
+         "genug Geld für etwas haben"
+        ]
+       ],
+       "regel": "Wiederholung (10.12. und 08.12.): Die Parteien widersprechen sich. Der Staat kann sich nicht alles leisten."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "mit + Dativ",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "De Wever hat mit … König gesprochen.",
+         "optionen": [
+          "den",
+          "der",
+          "dem"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "Die Partei ist nicht zufrieden mit … Plan.",
+         "optionen": [
+          "dem",
+          "den",
+          "das"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Menschen demonstrieren mit … Freunden.",
+         "optionen": [
+          "ihre",
+          "ihren",
+          "ihr"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "mit + Dativ: mit dem König, mit dem Plan, mit ihren Freunden (Plural)."
+      }
+     ]
+    },
+    {
+     "kategorie": "Filme",
+     "titel": "Tokio: Die Comic Con feiert Geburtstag",
+     "text": "In Japan gibt es dieses Wochenende ein großes Fest für Fans von Filmen, Serien und Comics: die Tokyo Comic Con. Sie findet zum zehnten Mal statt, von Freitag bis Sonntag in einer großen Messehalle bei Tokio.\n\nEin Star ist der Schauspieler Nicolas Cage. Er kommt zum ersten Mal zur Comic Con nach Tokio. Viele Fans kommen im Kostüm – das nennt man Cosplay. Letztes Jahr hat die Messe einen Rekord gehabt: Mehr als 90.000 Menschen haben sie besucht. Fans können dort auch Fotos mit den Stars machen.",
+     "vokabeln": [
+      {
+       "de": "der Fan",
+       "im_text": "Fans",
+       "erkl": "eine Person, die jemanden oder etwas sehr mag"
+      },
+      {
+       "de": "stattfinden",
+       "im_text": "findet",
+       "erkl": "passieren, zu einer bestimmten Zeit an einem Ort sein (ein Fest, ein Treffen)"
+      },
+      {
+       "de": "die Messehalle",
+       "im_text": "Messehalle",
+       "erkl": "ein sehr großes Gebäude für Ausstellungen und Veranstaltungen"
+      },
+      {
+       "de": "der Schauspieler",
+       "im_text": "Schauspieler",
+       "erkl": "eine Person, die in Filmen oder im Theater spielt"
+      },
+      {
+       "de": "das Kostüm",
+       "im_text": "Kostüm",
+       "erkl": "besondere Kleidung: Man sieht aus wie eine andere Person oder Figur."
+      },
+      {
+       "de": "der Rekord",
+       "im_text": "Rekord",
+       "erkl": "so viel oder so gut wie nie vorher"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Zum wievielten Mal findet die Tokyo Comic Con statt?",
+       "optionen": [
+        "zum ersten Mal",
+        "zum zehnten Mal",
+        "zum hundertsten Mal"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Nicolas Cage war schon oft bei der Comic Con in Tokio.",
+       "richtig": false,
+       "erkl": "Er kommt zum ersten Mal."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Viele Fans kommen im Kostüm.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie viele Menschen haben die Messe letztes Jahr besucht?",
+       "loesung": "Mehr als 90.000."
+      }
+     ],
+     "diskussion": [
+      "Welcher Schauspieler oder welche Schauspielerin gefällt dir? Warum?",
+      "Würdest du im Kostüm zu einer Comic Con gehen? Als welche Figur?"
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "gefallen",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Die Kostüme … den Besuchern.",
+         "optionen": [
+          "gefällt",
+          "gefallen"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Welcher Film … dir am besten?",
+         "optionen": [
+          "gefällt",
+          "gefallen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Nicolas Cage gefällt … (meine Mutter)",
+         "optionen": [
+          "meine Mutter",
+          "meiner Mutter"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "„Der Pate“ gefällt … sehr. (ich)",
+         "optionen": [
+          "mir",
+          "mich"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (08.12.): gefallen + Dativ. Das Auto gefällt mir. Die Filme gefallen meiner Mutter."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Komparativ",
+       "anweisung": "Ergänze den Komparativ.",
+       "items": [
+        {
+         "text": "Japan ist ___ von Belgien entfernt als Deutschland. (weit)",
+         "loesung": [
+          "weiter"
+         ]
+        },
+        {
+         "text": "„Der Pate“ ist ___ als die meisten Filme von heute. (alt)",
+         "loesung": [
+          "älter"
+         ]
+        },
+        {
+         "text": "Filme im Kino finde ich ___ als Filme auf dem Handy. (gut)",
+         "loesung": [
+          "besser"
+         ]
+        },
+        {
+         "text": "Die Messe ist dieses Jahr vielleicht noch ___. (groß)",
+         "loesung": [
+          "größer"
+         ]
+        }
+       ],
+       "regel": "Komparativ: + -er, oft mit Umlaut (alt → älter, groß → größer). Besonders: gut → besser."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung: noch nicht / noch nie / nie",
+       "anweisung": "Ergänze „noch nicht“ oder „noch nie“.",
+       "items": [
+        {
+         "text": "Ich war ___ in Japan. (bis heute kein einziges Mal)",
+         "loesung": [
+          "noch nie"
+         ]
+        },
+        {
+         "text": "Ich habe mein Ticket ___ gekauft. (aber ich mache es bald)",
+         "loesung": [
+          "noch nicht"
+         ]
+        },
+        {
+         "text": "Vor diesem Jahr war Nicolas Cage ___ bei der Comic Con in Tokio. (kein einziges Mal)",
+         "loesung": [
+          "noch nie"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (10.12.): noch nicht = bis jetzt nicht, aber vielleicht bald. noch nie = bis jetzt kein einziges Mal. nie = zu keiner Zeit. Besser: Ich bin noch nie nach Japan geflogen."
+      }
+     ]
+    },
+    {
+     "kategorie": "Reisen",
+     "titel": "Ab heute: Ein neuer Fahrplan",
+     "text": "Heute ist ein wichtiger Tag für Bahnfahrer: In vielen Ländern Europas gilt ab heute ein neuer Fahrplan. In Österreich gibt es zum Beispiel einen neuen Zug in der Nacht von Wien nach Stuttgart. Auch zwischen Wien und Salzburg gibt es mehr Verbindungen.\n\nNach einer langen Baustelle fahren die ICE-Züge über Passau nach Deutschland wieder. Aber es gibt auch eine schlechte Nachricht: Die Tickets der ÖBB, der Bahn in Österreich, sind ab heute im Durchschnitt 3,5 Prozent teurer.",
+     "vokabeln": [
+      {
+       "de": "der Fahrplan",
+       "im_text": "Fahrplan",
+       "erkl": "eine Liste: Wann fährt welcher Zug wohin?"
+      },
+      {
+       "de": "gelten",
+       "im_text": "gilt",
+       "erkl": "richtig und gültig sein, man muss es benutzen"
+      },
+      {
+       "de": "die Verbindung",
+       "im_text": "Verbindungen",
+       "erkl": "hier: ein Zug oder Bus von einem Ort zu einem anderen"
+      },
+      {
+       "de": "die Baustelle",
+       "im_text": "Baustelle",
+       "erkl": "ein Ort, an dem man etwas baut oder repariert"
+      },
+      {
+       "de": "die Nachricht",
+       "im_text": "Nachricht",
+       "erkl": "eine neue Information"
+      },
+      {
+       "de": "im Durchschnitt",
+       "im_text": "Durchschnitt",
+       "erkl": "wenn man alles zusammen sieht; normalerweise"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wohin fährt der neue Zug in der Nacht?",
+       "optionen": [
+        "von Wien nach Paris",
+        "von Wien nach Stuttgart",
+        "von Graz nach Rom"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die ÖBB-Tickets sind ab heute billiger.",
+       "richtig": false,
+       "erkl": "Sie sind im Durchschnitt 3,5 Prozent teurer."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die ICE-Züge über Passau fahren wieder.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum sind die ICE-Züge über Passau lange nicht gefahren?",
+       "loesung": "Wegen einer langen Baustelle."
+      }
+     ],
+     "diskussion": [
+      "Fährst du in Belgien oft mit dem Zug? Wohin?",
+      "Fährst du lieber mit dem Nachtzug oder fliegst du lieber in den Urlaub? Warum?"
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Genitiv",
+       "anweisung": "Ergänze den Artikel im Genitiv.",
+       "items": [
+        {
+         "text": "die Tickets ___ Bahn (die)",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "der Fahrplan ___ Jahres (das)",
+         "loesung": [
+          "des"
+         ]
+        },
+        {
+         "text": "das Ende ___ Baustelle (die)",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "der Preis ___ Tickets (das)",
+         "loesung": [
+          "des"
+         ]
+        }
+       ],
+       "regel": "Genitiv: der → des, die → der, das → des, Plural die → der. Bei der/das bekommt das Nomen oft -s oder -es: des Jahres, des Tickets."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "mit + Dativ",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Ich fahre mit … Nachtzug nach Stuttgart.",
+         "optionen": [
+          "den",
+          "dem",
+          "der"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Wir reisen mit … Familie.",
+         "optionen": [
+          "unserer",
+          "unsere",
+          "unser"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Fährst du mit … Kindern?",
+         "optionen": [
+          "deine",
+          "dein",
+          "deinen"
+         ],
+         "richtig": 2
+        }
+       ],
+       "regel": "mit + Dativ: mit dem Nachtzug, mit unserer Familie, mit deinen Kindern (Plural, + n)."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz: Bahn",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Bahnsteig",
+         "Dort wartet man auf den Zug."
+        ],
+        [
+         "die Verspätung",
+         "Der Zug kommt zu spät."
+        ],
+        [
+         "umsteigen",
+         "von einem Zug in einen anderen Zug gehen"
+        ],
+        [
+         "die Fahrkarte",
+         "das Ticket für die Reise"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-10",
    "nachrichten": [
     {
@@ -4244,1934 +5092,6 @@ window.NACHRICHTEN = {
         }
        ],
        "regel": "Komparativ: kalt → kälter, viel → mehr, hoch → höher (+ als)."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-05",
-   "nachrichten": [
-    {
-     "kategorie": "Energie",
-     "titel": "Eine neue Stromleitung für den Süden",
-     "text": "In Deutschland gibt es seit Freitag eine neue, große Stromleitung. Sie heißt „Ultranet“ und ist rund 340 Kilometer lang. Sie geht von Nordrhein-Westfalen bis nach Baden-Württemberg.\n\nIm Norden gibt es viel Wind. Dort produzieren Windräder viel Strom. Im Süden brauchen aber besonders viele Firmen und Menschen Strom. Die neue Leitung bringt den Windstrom jetzt dorthin. Für die Leitung hat man schon vorhandene Strommasten benutzt. Das Projekt hat rund 2,4 Milliarden Euro gekostet. Es ist das erste von vier großen Projekten dieser Art in Deutschland.",
-     "vokabeln": [
-      {
-       "de": "die Stromleitung",
-       "im_text": "Stromleitung",
-       "erkl": "ein langes Kabel, das Strom von einem Ort zum anderen bringt"
-      },
-      {
-       "de": "produzieren",
-       "im_text": "produzieren",
-       "erkl": "herstellen, machen"
-      },
-      {
-       "de": "das Windrad",
-       "im_text": "Windräder",
-       "erkl": "eine hohe Maschine, die mit Wind Strom macht"
-      },
-      {
-       "de": "vorhanden",
-       "im_text": "vorhandene",
-       "erkl": "schon da"
-      },
-      {
-       "de": "der Strommast",
-       "im_text": "Strommasten",
-       "erkl": "ein hoher Turm aus Metall, an dem Stromleitungen hängen"
-      },
-      {
-       "de": "kosten",
-       "im_text": "gekostet",
-       "erkl": "einen Preis haben"
-      },
-      {
-       "de": "das Projekt",
-       "im_text": "Projekt",
-       "erkl": "eine große geplante Arbeit"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie lang ist die Leitung?",
-       "optionen": [
-        "rund 34 Kilometer",
-        "rund 340 Kilometer",
-        "rund 3.400 Kilometer"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im Norden gibt es viel Wind.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Für die Leitung hat man nur neue Masten gebaut.",
-       "richtig": false,
-       "erkl": "Man hat schon vorhandene Strommasten benutzt."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie heißt die Leitung?",
-         "Ultranet"
-        ],
-        [
-         "Wohin bringt sie den Strom?",
-         "in den Süden"
-        ],
-        [
-         "Was hat das Projekt gekostet?",
-         "rund 2,4 Milliarden Euro"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum braucht man die Leitung?",
-       "loesung": "Im Norden gibt es viel Windstrom, aber im Süden brauchen viele Firmen und Menschen Strom."
-      }
-     ],
-     "diskussion": [
-      "Woher kommt der Strom in deinem Land?",
-      "Findest du Windräder schön oder hässlich? Warum?",
-      "Wie kann man im Alltag Strom sparen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "mit + Dativ",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Windräder machen Strom mit ___ Wind.",
-         "optionen": [
-          "den",
-          "dem"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ich fahre mit ___ Zug nach Lüttich.",
-         "optionen": [
-          "der",
-          "dem"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Sie spricht mit ___ Ingenieurin.",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Man arbeitet mit ___ alten Masten.",
-         "optionen": [
-          "die",
-          "den"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "mit + Dativ: dem (maskulin/neutral), der (feminin), den + -n (Plural)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Komparativ",
-       "anweisung": "Bilde den Komparativ.",
-       "items": [
-        {
-         "text": "Im Norden gibt es mehr Wind. Im Norden ist es ___. (windig)",
-         "loesung": [
-          "windiger"
-         ]
-        },
-        {
-         "text": "Ultranet ist lang. Eine Leitung mit 500 Kilometern ist ___. (lang)",
-         "loesung": [
-          "länger"
-         ]
-        },
-        {
-         "text": "Windstrom ist sauber. Er ist ___ als Strom aus Kohle. (sauber)",
-         "loesung": [
-          "sauberer"
-         ]
-        }
-       ],
-       "regel": "Komparativ: Adjektiv + -er (windig → windiger). Kurze Adjektive oft mit Umlaut: lang → länger."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wörter aus dem Text",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Stromleitung",
-         "bringt Strom von A nach B"
-        ],
-        [
-         "das Windrad",
-         "macht Strom mit Wind"
-        ],
-        [
-         "der Strommast",
-         "ein hoher Turm für Kabel"
-        ],
-        [
-         "vorhanden",
-         "schon da"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Politik",
-     "titel": "Venezuela: Ein Politiker kommt nach Hause",
-     "text": "Edmundo González ist ein bekannter Politiker aus Venezuela. Er hat mehr als zwei Jahre im Exil in Spanien gelebt. Am Donnerstagabend ist er nach Venezuela zurückgekommen. Sein Flugzeug ist in der Nähe der Hauptstadt Caracas gelandet. Viele Menschen haben ihn begrüßt.\n\nIm Jahr 2024 hat González bei der Präsidentenwahl gegen Nicolás Maduro kandidiert. Die Opposition sagt: González hat die Wahl gewonnen. Danach hat er das Land verlassen, denn die Polizei hat ihn gesucht. Heute ist Maduro nicht mehr an der Macht. Die Zukunft ist aber noch unklar.",
-     "vokabeln": [
-      {
-       "de": "das Exil",
-       "im_text": "Exil",
-       "erkl": "das Leben in einem fremden Land, weil man im eigenen Land nicht sicher ist"
-      },
-      {
-       "de": "landen",
-       "im_text": "gelandet",
-       "erkl": "mit dem Flugzeug auf den Boden kommen"
-      },
-      {
-       "de": "begrüßen",
-       "im_text": "begrüßt",
-       "erkl": "Hallo sagen, wenn jemand ankommt"
-      },
-      {
-       "de": "die Opposition",
-       "im_text": "Opposition",
-       "erkl": "die Parteien und Politiker, die nicht in der Regierung sind"
-      },
-      {
-       "de": "kandidieren",
-       "im_text": "kandidiert",
-       "erkl": "bei einer Wahl mitmachen, weil man gewählt werden will"
-      },
-      {
-       "de": "an der Macht sein",
-       "im_text": "an der Macht",
-       "erkl": "regieren, das Land führen"
-      },
-      {
-       "de": "unklar",
-       "im_text": "unklar",
-       "erkl": "man weiß es noch nicht genau"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo hat González im Exil gelebt?",
-       "optionen": [
-        "in den USA",
-        "in Spanien",
-        "in Argentinien"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "González ist am Donnerstagabend zurückgekommen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Niemand hat ihn begrüßt.",
-       "richtig": false,
-       "erkl": "Viele Menschen haben ihn begrüßt."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann war die Präsidentenwahl?",
-         "2024"
-        ],
-        [
-         "Gegen wen hat González kandidiert?",
-         "gegen Nicolás Maduro"
-        ],
-        [
-         "Wo ist das Flugzeug gelandet?",
-         "in der Nähe von Caracas"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum hat González das Land verlassen?",
-       "loesung": "Weil die Polizei ihn gesucht hat."
-      }
-     ],
-     "diskussion": [
-      "Wie fühlt man sich, wenn man nach langer Zeit nach Hause kommt?",
-      "Möchtest du einmal in einem anderen Land leben? Wo und warum?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Genitiv",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Caracas ist die Hauptstadt ___ Landes.",
-         "optionen": [
-          "des",
-          "dem"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Rückkehr ___ Politikers war ein großes Ereignis.",
-         "optionen": [
-          "des",
-          "der"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Freude ___ Menschen war groß.",
-         "optionen": [
-          "der",
-          "den"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Genitiv: des + -s/-es (maskulin/neutral), der (feminin und Plural)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wer oder Wen?",
-       "anweisung": "Wähle das richtige Fragewort.",
-       "items": [
-        {
-         "text": "___ ist zurückgekommen? – González.",
-         "optionen": [
-          "Wer",
-          "Wen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ haben die Menschen begrüßt? – González.",
-         "optionen": [
-          "Wer",
-          "Wen"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ hat ihn begrüßt? – Machado.",
-         "optionen": [
-          "Wer",
-          "Wen"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (01.12.): Wer = Subjekt (Nominativ), Wen = Objekt (Akkusativ)."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wörter aus dem Text",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "das Exil",
-         "Leben in einem fremden Land"
-        ],
-        [
-         "landen",
-         "mit dem Flugzeug ankommen"
-        ],
-        [
-         "begrüßen",
-         "Hallo sagen"
-        ],
-        [
-         "unklar",
-         "man weiß es noch nicht"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Reisen",
-     "titel": "KLM streicht fast 100 Flüge",
-     "text": "Die niederländische Fluggesellschaft KLM streicht in der zweiten Dezemberhälfte 92 Langstreckenflüge. Das hat die Firma am Freitag gesagt. Es sind 46 Flüge ab Amsterdam und 46 Flüge nach Amsterdam.\n\nDer Grund: KLM hat nicht genug Flugzeuge. Einige Flugzeuge sind beschädigt, und es fehlen Ersatzteile. Deshalb dauern die Reparaturen lange. Die Sicherheit ist aber nicht in Gefahr, sagen KLM und die zuständige Behörde. Die Firma hat die Passagiere schon informiert und ihnen andere Flüge angeboten. Sie hat vor allem Strecken gestrichen, auf denen es mehrere Flüge pro Tag gibt.",
-     "vokabeln": [
-      {
-       "de": "die Fluggesellschaft",
-       "im_text": "Fluggesellschaft",
-       "erkl": "eine Firma mit Flugzeugen, die Passagiere transportiert"
-      },
-      {
-       "de": "streichen",
-       "im_text": "streicht",
-       "erkl": "hier: absagen, nicht stattfinden lassen"
-      },
-      {
-       "de": "der Langstreckenflug",
-       "im_text": "Langstreckenflüge",
-       "erkl": "ein sehr langer Flug, zum Beispiel nach Asien oder Amerika"
-      },
-      {
-       "de": "beschädigt",
-       "im_text": "beschädigt",
-       "erkl": "kaputt, nicht ganz in Ordnung"
-      },
-      {
-       "de": "das Ersatzteil",
-       "im_text": "Ersatzteile",
-       "erkl": "ein neues Teil für eine Maschine, wenn ein altes kaputt ist"
-      },
-      {
-       "de": "die Reparatur",
-       "im_text": "Reparaturen",
-       "erkl": "die Arbeit, wenn man etwas Kaputtes wieder gut macht"
-      },
-      {
-       "de": "anbieten",
-       "im_text": "angeboten",
-       "erkl": "sagen: Das kannst du haben"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Flüge streicht KLM?",
-       "optionen": [
-        "29",
-        "92",
-        "192"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Flüge sind im Januar.",
-       "richtig": false,
-       "erkl": "Sie sind in der zweiten Dezemberhälfte."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Laut KLM ist die Sicherheit nicht in Gefahr.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Woher kommt KLM?",
-         "aus den Niederlanden"
-        ],
-        [
-         "Was fehlt für die Reparaturen?",
-         "Ersatzteile"
-        ],
-        [
-         "Welche Strecken hat KLM vor allem gestrichen?",
-         "Strecken mit mehreren Flügen pro Tag"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum hat KLM nicht genug Flugzeuge?",
-       "loesung": "Einige Flugzeuge sind beschädigt und es fehlen Ersatzteile, deshalb dauern die Reparaturen lange."
-      }
-     ],
-     "diskussion": [
-      "Was machst du, wenn dein Flug gestrichen wird?",
-      "Fliegst du gern? Wohin war dein längster Flug?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung: Strecke und erwarten",
-       "anweisung": "Ergänze das Wort.",
-       "items": [
-        {
-         "text": "Amsterdam – New York ist eine lange ___.",
-         "loesung": [
-          "Strecke"
-         ]
-        },
-        {
-         "text": "KLM hat vor allem ___ mit mehreren Flügen pro Tag gestrichen.",
-         "loesung": [
-          "Strecken"
-         ]
-        },
-        {
-         "text": "Ich ___, dass mein Flug pünktlich ist. (erwarten)",
-         "loesung": [
-          "erwarte"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (01.12.): die Strecke – die Strecken; ich erwarte, dass …"
-      },
-      {
-       "typ": "auswahl",
-       "titel": "gefallen + Dativ",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Fliegen ___ mir nicht.",
-         "optionen": [
-          "gefällt",
-          "gefallen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Lange Flüge ___ meinen Kindern nicht.",
-         "optionen": [
-          "gefällt",
-          "gefallen"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ dir Amsterdam?",
-         "optionen": [
-          "Gefällt",
-          "Gefallen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Nachricht gefällt ___ Passagieren nicht.",
-         "optionen": [
-          "den",
-          "die"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "gefallen + Dativ: Etwas gefällt mir. Plural: Die Flüge gefallen mir."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Komparativ",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Ein Flug nach Asien ist ___ als ein Flug nach Paris.",
-         "optionen": [
-          "länger",
-          "langer"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Im Dezember sind Flüge oft ___ als im November.",
-         "optionen": [
-          "teurer",
-          "teuerer"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Mit dem Zug ist die Reise oft ___ als mit dem Flugzeug.",
-         "optionen": [
-          "ruhiger",
-          "ruhig"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "lang → länger, teuer → teurer, ruhig → ruhiger. Nach dem Komparativ: als."
-      }
-     ]
-    },
-    {
-     "kategorie": "Gesundheit",
-     "titel": "Vitamin D: Der Test im Sommer ist besser",
-     "text": "Im Winter gibt es wenig Sonne. Deshalb bildet unser Körper dann weniger Vitamin D. Forscher aus Uppsala in Schweden haben jetzt eine Studie gemacht. Sie haben die Daten von rund 12.000 älteren Menschen untersucht.\n\nDas Ergebnis: Der Zeitpunkt vom Bluttest ist wichtig. Menschen mit wenig Vitamin D im Sommer sind öfter früher gestorben. Im Winter war dieser Zusammenhang viel schwächer. Die Forscher glauben: Ein Test im Sommer zeigt besser, ob jemand lange zu wenig Vitamin D hat. Aber die Studie zeigt nur einen Zusammenhang, keinen sicheren Grund.",
-     "vokabeln": [
-      {
-       "de": "bilden",
-       "im_text": "bildet",
-       "erkl": "hier: herstellen, machen"
-      },
-      {
-       "de": "der Forscher",
-       "im_text": "Forscher",
-       "erkl": "eine Person, die wissenschaftlich etwas untersucht"
-      },
-      {
-       "de": "die Studie",
-       "im_text": "Studie",
-       "erkl": "eine wissenschaftliche Untersuchung"
-      },
-      {
-       "de": "untersuchen",
-       "im_text": "untersucht",
-       "erkl": "genau prüfen und anschauen"
-      },
-      {
-       "de": "der Zeitpunkt",
-       "im_text": "Zeitpunkt",
-       "erkl": "der Moment, wann etwas passiert"
-      },
-      {
-       "de": "der Bluttest",
-       "im_text": "Bluttest",
-       "erkl": "man nimmt Blut und prüft es im Labor"
-      },
-      {
-       "de": "der Zusammenhang",
-       "im_text": "Zusammenhang",
-       "erkl": "eine Verbindung zwischen zwei Dingen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Woher kommen die Forscher?",
-       "optionen": [
-        "aus Norwegen",
-        "aus Schweden",
-        "aus Finnland"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im Winter bildet der Körper mehr Vitamin D.",
-       "richtig": false,
-       "erkl": "Im Winter gibt es wenig Sonne, deshalb bildet der Körper weniger Vitamin D."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Forscher haben die Daten von älteren Menschen untersucht.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie viele Menschen?",
-         "rund 12.000"
-        ],
-        [
-         "Wann ist ein Test besser?",
-         "im Sommer"
-        ],
-        [
-         "Was zeigt die Studie?",
-         "nur einen Zusammenhang"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Was zeigt ein Test im Sommer besser?",
-       "loesung": "Ob jemand lange zu wenig Vitamin D hat."
-      }
-     ],
-     "diskussion": [
-      "Bist du im Winter oft draußen in der Sonne?",
-      "Was machst du, damit du im Winter gesund bleibst?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Jahreszeiten",
-       "anweisung": "Ergänze die Jahreszeit.",
-       "items": [
-        {
-         "text": "Ein Test im ___ zeigt besser, ob jemand zu wenig Vitamin D hat.",
-         "loesung": [
-          "Sommer"
-         ]
-        },
-        {
-         "text": "Von Januar bis März ist ___.",
-         "loesung": [
-          "Winter"
-         ]
-        },
-        {
-         "text": "Nach dem Winter kommt der ___.",
-         "loesung": [
-          "Frühling"
-         ]
-        },
-        {
-         "text": "Vor dem Winter kommt der ___.",
-         "loesung": [
-          "Herbst"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (01.12.): der Frühling, der Sommer, der Herbst, der Winter – im Sommer, im Winter."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Komparativ",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Im Sommer scheint die Sonne ___ als im Winter.",
-         "optionen": [
-          "mehr",
-          "viel"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Im Winter ist der Zusammenhang ___ als im Sommer.",
-         "optionen": [
-          "schwächer",
-          "schwach"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Tage im Winter sind ___ als im Sommer.",
-         "optionen": [
-          "kürzer",
-          "kurz"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Komparativ + als: schwach → schwächer, kurz → kürzer, viel → mehr."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "mit + Dativ",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Ich gehe mit ___ Hund in der Sonne spazieren.",
-         "optionen": [
-          "meinem",
-          "meinen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Forscher arbeiten mit ___ Daten von 12.000 Menschen.",
-         "optionen": [
-          "den",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich spreche mit ___ Ärztin über Vitamin D.",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "mit + Dativ: meinem Hund, den Daten (Plural), der Ärztin."
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "10:0! Deutschlands Fußballerinnen in Rio",
-     "text": "Die deutsche Fußball-Nationalmannschaft der Frauen hat am Freitag in Rio de Janeiro gegen Peru gespielt. Es war das erste Spiel zwischen den beiden Teams. Deutschland hat 10:0 gewonnen! Schon nach der ersten Halbzeit hat es 6:0 gestanden.\n\nDie Spielerin Alara hat zum ersten Mal von Anfang an gespielt und gleich drei Tore geschossen. Kurz vorher hat das Team in Südamerika gegen Argentinien verloren. Jetzt ist die Freude groß. Für Deutschland war es das letzte Länderspiel in diesem Jahr. Der Trainer heißt Christian Wück.",
-     "vokabeln": [
-      {
-       "de": "die Nationalmannschaft",
-       "im_text": "Nationalmannschaft",
-       "erkl": "das Team mit den besten Spielerinnen oder Spielern eines Landes"
-      },
-      {
-       "de": "die Halbzeit",
-       "im_text": "Halbzeit",
-       "erkl": "eine Hälfte vom Spiel, 45 Minuten"
-      },
-      {
-       "de": "von Anfang an",
-       "im_text": "von Anfang an",
-       "erkl": "vom Start an"
-      },
-      {
-       "de": "verlieren",
-       "im_text": "verloren",
-       "erkl": "nicht gewinnen"
-      },
-      {
-       "de": "die Freude",
-       "im_text": "Freude",
-       "erkl": "das Gefühl, wenn man glücklich ist"
-      },
-      {
-       "de": "das Länderspiel",
-       "im_text": "Länderspiel",
-       "erkl": "ein Spiel zwischen zwei Ländern"
-      },
-      {
-       "de": "der Trainer",
-       "im_text": "Trainer",
-       "erkl": "die Person, die das Team trainiert und führt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo war das Spiel?",
-       "optionen": [
-        "in Lima",
-        "in Rio de Janeiro",
-        "in Buenos Aires"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Deutschland hat schon oft gegen Peru gespielt.",
-       "richtig": false,
-       "erkl": "Es war das erste Spiel zwischen den beiden Teams."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Alara hat drei Tore geschossen.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie war das Ergebnis?",
-         "10:0"
-        ],
-        [
-         "Wie hat es zur Halbzeit gestanden?",
-         "6:0"
-        ],
-        [
-         "Gegen wen hat das Team vorher verloren?",
-         "gegen Argentinien"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Was war für Alara besonders?",
-       "loesung": "Sie hat zum ersten Mal von Anfang an gespielt und drei Tore geschossen."
-      }
-     ],
-     "diskussion": [
-      "Schaust du Frauenfußball? Warum (nicht)?",
-      "Ist ein 10:0 noch spannend? Was denkst du?",
-      "In welches Land in Südamerika möchtest du reisen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "gefallen + Dativ",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Das Spiel hat den Fans sehr gut ___.",
-         "optionen": [
-          "gefallen",
-          "gefällt"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Rio ___ mir sehr.",
-         "optionen": [
-          "gefällt",
-          "gefallen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Hat ___ das Spiel gefallen?",
-         "optionen": [
-          "dich",
-          "dir"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "gefallen + Dativ (mir, dir, den Fans). Perfekt: hat gefallen."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "beeindruckt von + Dativ",
-       "anweisung": "Ergänze das Wort.",
-       "items": [
-        {
-         "text": "Ich bin beeindruckt ___ Alara.",
-         "loesung": [
-          "von"
-         ]
-        },
-        {
-         "text": "Die Fans waren beeindruckt von ___ Team. (das)",
-         "loesung": [
-          "dem"
-         ]
-        },
-        {
-         "text": "Der Trainer ist beeindruckt von ___ Spielerin. (die)",
-         "loesung": [
-          "der"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (01.12.): beeindruckt sein von + Dativ."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wörter aus dem Text",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Halbzeit",
-         "45 Minuten"
-        ],
-        [
-         "das Länderspiel",
-         "Spiel zwischen zwei Ländern"
-        ],
-        [
-         "verlieren",
-         "nicht gewinnen"
-        ],
-        [
-         "von Anfang an",
-         "vom Start an"
-        ]
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-04",
-   "nachrichten": [
-    {
-     "kategorie": "Gesellschaft",
-     "titel": "Bonn: 500 junge Menschen reden mit",
-     "text": "In Bonn findet zurzeit der erste Nationale Kinder- und Jugendgipfel statt. Rund 500 junge Menschen aus ganz Deutschland sind gekommen. Die jüngsten sind 6, die ältesten 27 Jahre alt. Bundesjugendministerin Karin Prien hat das Treffen am Donnerstag eröffnet. Das Motto heißt „Stark durch junge Stimmen“.\n\nDie Teilnehmer sprechen über faire Chancen in der Schule, über Schutz im Internet und über psychische Gesundheit. Heute können sie Prien und dem Ministerpräsidenten von Nordrhein-Westfalen, Hendrik Wüst, Fragen stellen. Die Regierung will ihre Ideen für ihre Arbeit nutzen.",
-     "vokabeln": [
-      {
-       "de": "eröffnen",
-       "im_text": "eröffnet",
-       "erkl": "etwas offiziell beginnen lassen"
-      },
-      {
-       "de": "das Motto",
-       "im_text": "Motto",
-       "erkl": "ein kurzer Satz, der sagt, worum es geht"
-      },
-      {
-       "de": "die Stimme",
-       "im_text": "Stimmen",
-       "erkl": "hier: die Meinung, die man sagt"
-      },
-      {
-       "de": "der Teilnehmer",
-       "im_text": "Teilnehmer",
-       "erkl": "eine Person, die bei etwas mitmacht"
-      },
-      {
-       "de": "die Chance",
-       "im_text": "Chancen",
-       "erkl": "die Möglichkeit, etwas zu erreichen"
-      },
-      {
-       "de": "der Schutz",
-       "im_text": "Schutz",
-       "erkl": "etwas, das vor Gefahr hilft"
-      },
-      {
-       "de": "psychisch",
-       "im_text": "psychische",
-       "erkl": "es geht um die Seele und die Gefühle, nicht um den Körper"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele junge Menschen sind in Bonn?",
-       "optionen": [
-        "rund 50",
-        "rund 500",
-        "rund 5.000"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Gipfel findet zum ersten Mal statt.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Nur Jugendliche über 18 dürfen mitmachen.",
-       "richtig": false,
-       "erkl": "Die jüngsten sind 6 Jahre alt."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer hat das Treffen eröffnet?",
-         "Karin Prien"
-        ],
-        [
-         "Wie heißt das Motto?",
-         "„Stark durch junge Stimmen“"
-        ],
-        [
-         "Wem können sie heute Fragen stellen?",
-         "Prien und Hendrik Wüst"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Über welche Themen sprechen die Teilnehmer?",
-       "loesung": "Über faire Chancen in der Schule, Schutz im Internet und psychische Gesundheit."
-      }
-     ],
-     "diskussion": [
-      "Welche Frage möchtest du einer Ministerin stellen?",
-      "Sollen junge Menschen in der Politik mehr mitreden? Warum (nicht)?",
-      "Was ist für junge Leute in deinem Land das größte Problem?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Genitiv",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "das Motto ___ Gipfels",
-         "optionen": [
-          "des",
-          "dem"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "die Arbeit ___ Regierung",
-         "optionen": [
-          "die",
-          "der"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "die Ideen ___ Jugendlichen",
-         "optionen": [
-          "der",
-          "den"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "der Ministerpräsident ___ Landes",
-         "optionen": [
-          "das",
-          "des"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Genitiv: des + Nomen mit -s/-es (der Gipfel → des Gipfels, das Land → des Landes). Feminin und Plural: der."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "mit + Dativ",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Prien spricht mit ___ Jugendlichen.",
-         "optionen": [
-          "den",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich fahre mit ___ Zug nach Bonn.",
-         "optionen": [
-          "den",
-          "dem"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Sie diskutieren mit ___ Ministerin.",
-         "optionen": [
-          "die",
-          "der"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Er kommt mit ___ Freund.",
-         "optionen": [
-          "seinem",
-          "seinen"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "mit + Dativ: dem (der/das), der (die), den + -n (Plural)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "gefallen und Komparativ",
-       "anweisung": "Schreib die richtige Form.",
-       "items": [
-        {
-         "text": "Das Motto ___ mir. (gefallen)",
-         "loesung": [
-          "gefällt"
-         ]
-        },
-        {
-         "text": "Die Ideen ___ den Politikern. (gefallen)",
-         "loesung": [
-          "gefallen"
-         ]
-        },
-        {
-         "text": "27 Jahre ist viel ___ als 6 Jahre. (alt)",
-         "loesung": [
-          "älter"
-         ]
-        },
-        {
-         "text": "Bonn ist ___ als Berlin. (klein)",
-         "loesung": [
-          "kleiner"
-         ]
-        }
-       ],
-       "regel": "gefallen + Dativ: Das Motto gefällt mir. Komparativ: Adjektiv + -er, oft mit Umlaut (alt → älter)."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Der Nvidia-Chef vor dem US-Senat",
-     "text": "Jensen Huang, der Chef der US-Firma Nvidia, musste am Donnerstag vor einem Ausschuss des US-Senats aussagen. Nvidia stellt Computerchips her, die man zum Beispiel für künstliche Intelligenz braucht.\n\nDie USA verbieten, die besten Chips nach China zu verkaufen. Eine Firma aus Singapur soll trotzdem Nvidia-Chips nach China gebracht haben. Huang hat zum ersten Mal öffentlich gesagt: Er glaubt, dass jemand Computer mit Nvidia-Chips nach China geschmuggelt hat. Der Senat will den Fall weiter untersuchen.",
-     "vokabeln": [
-      {
-       "de": "der Ausschuss",
-       "im_text": "Ausschuss",
-       "erkl": "eine kleine Gruppe von Politikern, die ein Thema genau prüft"
-      },
-      {
-       "de": "aussagen",
-       "im_text": "aussagen",
-       "erkl": "offiziell erzählen, was man weiß"
-      },
-      {
-       "de": "verbieten",
-       "im_text": "verbieten",
-       "erkl": "sagen: Das darf man nicht machen"
-      },
-      {
-       "de": "trotzdem",
-       "im_text": "trotzdem",
-       "erkl": "obwohl es verboten oder schwierig ist"
-      },
-      {
-       "de": "öffentlich",
-       "im_text": "öffentlich",
-       "erkl": "so, dass alle es hören oder sehen können"
-      },
-      {
-       "de": "schmuggeln",
-       "im_text": "geschmuggelt",
-       "erkl": "Waren heimlich und verboten über eine Grenze bringen"
-      },
-      {
-       "de": "untersuchen",
-       "im_text": "untersuchen",
-       "erkl": "genau prüfen, was passiert ist"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo musste Huang aussagen?",
-       "optionen": [
-        "vor einem Ausschuss des US-Senats",
-        "vor einem Gericht in China",
-        "in Singapur"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die USA erlauben den Verkauf der besten Chips nach China.",
-       "richtig": false,
-       "erkl": "Die USA verbieten das."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Huang glaubt, dass Computer mit Nvidia-Chips nach China geschmuggelt wurden.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Was stellt Nvidia her?",
-         "Computerchips"
-        ],
-        [
-         "Woher kommt die verdächtige Firma?",
-         "aus Singapur"
-        ],
-        [
-         "Was will der Senat?",
-         "den Fall weiter untersuchen"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Was hat Huang zum ersten Mal öffentlich gesagt?",
-       "loesung": "Er glaubt, dass jemand Computer mit Nvidia-Chips nach China geschmuggelt hat."
-      }
-     ],
-     "diskussion": [
-      "Sollen Länder den Verkauf von Technik verbieten dürfen? Warum (nicht)?",
-      "Wofür nutzt du künstliche Intelligenz?",
-      "Welche Technikfirma findest du interessant?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Genitiv",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "der Chef ___ Firma",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "ein Ausschuss ___ Senats",
-         "optionen": [
-          "dem",
-          "des"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "die Chips ___ Herstellers",
-         "optionen": [
-          "des",
-          "der"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "die Sicherheit ___ Landes",
-         "optionen": [
-          "das",
-          "des"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Genitiv: des + Nomen mit -s/-es (der Gipfel → des Gipfels, das Land → des Landes). Feminin und Plural: der."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Komparativ",
-       "anweisung": "Schreib den Komparativ.",
-       "items": [
-        {
-         "text": "Nvidia-Chips sind schnell. Neue Chips sind noch ___.",
-         "loesung": [
-          "schneller"
-         ]
-        },
-        {
-         "text": "Ein Computer ist teuer. Ein KI-Rechner ist viel ___.",
-         "loesung": [
-          "teurer"
-         ]
-        },
-        {
-         "text": "Der Fall wird immer ___. (groß)",
-         "loesung": [
-          "größer"
-         ]
-        },
-        {
-         "text": "China will ___ Chips. (viel)",
-         "loesung": [
-          "mehr"
-         ]
-        }
-       ],
-       "regel": "Komparativ: + -er (schneller). Achtung: teuer → teurer, groß → größer, viel → mehr."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wer oder wen?",
-       "anweisung": "Wähle das richtige Fragewort.",
-       "items": [
-        {
-         "text": "___ hat Huang befragt? – Der Senat.",
-         "optionen": [
-          "Wer",
-          "Wen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ hat der Senat befragt? – Huang.",
-         "optionen": [
-          "Wer",
-          "Wen"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ hörst du gern? – Französischen Rap.",
-         "optionen": [
-          "Wer",
-          "Wen"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ stellt die Chips her? – Nvidia.",
-         "optionen": [
-          "Wen",
-          "Wer"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Wiederholung (01.12.): Wer? fragt nach dem Subjekt (Nominativ). Wen? fragt nach dem Akkusativ."
-      }
-     ]
-    },
-    {
-     "kategorie": "Belgien",
-     "titel": "Tihange: Streit um zwei Kühltürme",
-     "text": "Im Atomkraftwerk Tihange bei Huy, zwischen Lüttich und Namur, gibt es Streit um zwei Kühltürme. Die Reaktoren Tihange 1 und 2 produzieren keinen Strom mehr. Der Betreiber Engie möchte ihre Kühltürme abreißen. Doch die Stadt Huy war dagegen, und im Mai hat der wallonische Minister François Desquesnes den Abriss verboten.\n\nJetzt wehrt sich Engie: Die Firma hat beim Staatsrat, dem höchsten Verwaltungsgericht Belgiens, Beschwerde eingelegt. Engie sagt aber, dass sie den Abriss nicht schneller machen will. Wann das Gericht entscheidet, ist noch unklar.",
-     "vokabeln": [
-      {
-       "de": "das Atomkraftwerk",
-       "im_text": "Atomkraftwerk",
-       "erkl": "eine große Anlage, die mit Atomenergie Strom macht"
-      },
-      {
-       "de": "der Kühlturm",
-       "im_text": "Kühltürme",
-       "erkl": "ein sehr hoher Turm, der Wasser im Kraftwerk kühlt"
-      },
-      {
-       "de": "der Betreiber",
-       "im_text": "Betreiber",
-       "erkl": "die Firma, die eine Anlage führt"
-      },
-      {
-       "de": "abreißen",
-       "im_text": "abreißen",
-       "erkl": "ein Gebäude kaputt machen und wegnehmen"
-      },
-      {
-       "de": "sich wehren",
-       "im_text": "wehrt sich",
-       "erkl": "etwas nicht einfach akzeptieren, dagegen kämpfen"
-      },
-      {
-       "de": "Beschwerde einlegen",
-       "im_text": "Beschwerde eingelegt",
-       "erkl": "offiziell sagen: Ich bin nicht einverstanden, bitte prüft das noch einmal"
-      },
-      {
-       "de": "unklar",
-       "im_text": "unklar",
-       "erkl": "man weiß es noch nicht"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was will Engie abreißen?",
-       "optionen": [
-        "das ganze Kraftwerk",
-        "zwei Kühltürme",
-        "eine Brücke"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Minister hat den Abriss erlaubt.",
-       "richtig": false,
-       "erkl": "Er hat ihn im Mai verboten."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Tihange liegt zwischen Lüttich und Namur.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer war gegen den Abriss?",
-         "die Stadt Huy"
-        ],
-        [
-         "Wann hat der Minister entschieden?",
-         "im Mai"
-        ],
-        [
-         "Wo hat Engie Beschwerde eingelegt?",
-         "beim Staatsrat"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Was ist noch unklar?",
-       "loesung": "Wann das Gericht entscheidet."
-      }
-     ],
-     "diskussion": [
-      "Soll man alte Kühltürme stehen lassen oder abreißen? Warum?",
-      "Was denkst du über Atomkraft?",
-      "Gibt es in deiner Region ein Gebäude, über das man streitet?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Genitiv",
-       "anweisung": "Schreib die richtige Form.",
-       "items": [
-        {
-         "text": "das höchste Gericht ___ (Belgien)",
-         "loesung": [
-          "Belgiens"
-         ]
-        },
-        {
-         "text": "die Kühltürme ___ Kraftwerks",
-         "loesung": [
-          "des"
-         ]
-        },
-        {
-         "text": "die Entscheidung ___ Ministers",
-         "loesung": [
-          "des"
-         ]
-        },
-        {
-         "text": "der Protest ___ Stadt Huy",
-         "loesung": [
-          "der"
-         ]
-        }
-       ],
-       "regel": "Ländernamen im Genitiv: + -s (Belgiens). Maskulin/neutral: des + -s. Feminin: der."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Komparativ",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Lüttich ist ___ als Huy.",
-         "optionen": [
-          "größer",
-          "großer"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ein Kühlturm ist ___ als ein Haus.",
-         "optionen": [
-          "hocher",
-          "höher"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ein Gericht ist ___ als ein Minister.",
-         "optionen": [
-          "mehr mächtig",
-          "mächtiger"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Komparativ: + -er. Achtung: hoch → höher, groß → größer. Nie „mehr“ + Adjektiv."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wörter: Was passt?",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "bereuen",
-         "traurig sein, weil man etwas gemacht hat"
-        ],
-        [
-         "aufhören",
-         "etwas nicht mehr machen"
-        ],
-        [
-         "erwarten",
-         "glauben, dass etwas kommt"
-        ],
-        [
-         "sich wehren",
-         "etwas nicht einfach akzeptieren"
-        ]
-       ],
-       "regel": "Wiederholung (01.12.): bereuen, aufhören, erwarten."
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Formel 1: Finale in Abu Dhabi",
-     "text": "Am Sonntag fährt die Formel 1 ihr letztes Rennen in diesem Jahr. Es findet in Abu Dhabi statt, beginnt um 14 Uhr und hat 58 Runden. Spannend ist es aber nur teilweise, denn der Weltmeister steht schon seit Anfang November fest: Kimi Antonelli von Mercedes. Der Italiener ist mit 20 Jahren der jüngste Weltmeister aller Zeiten.\n\nOffen ist aber noch, wer Dritter in der Fahrerwertung wird: George Russell, Lewis Hamilton oder Lando Norris. Bei den Teams kämpfen Red Bull und McLaren um Platz drei. Beide haben gleich viele Punkte.",
-     "vokabeln": [
-      {
-       "de": "das Rennen",
-       "im_text": "Rennen",
-       "erkl": "ein Wettkampf: Wer ist am schnellsten?"
-      },
-      {
-       "de": "die Runde",
-       "im_text": "Runden",
-       "erkl": "einmal ganz um die Strecke fahren"
-      },
-      {
-       "de": "spannend",
-       "im_text": "Spannend",
-       "erkl": "so interessant, dass man wissen will, wie es weitergeht"
-      },
-      {
-       "de": "der Weltmeister",
-       "im_text": "Weltmeister",
-       "erkl": "der Beste der Welt in einem Sport"
-      },
-      {
-       "de": "offen",
-       "im_text": "Offen",
-       "erkl": "hier: noch nicht entschieden"
-      },
-      {
-       "de": "kämpfen um",
-       "im_text": "kämpfen",
-       "erkl": "sehr viel tun, um etwas zu bekommen"
-      },
-      {
-       "de": "gleich viele",
-       "im_text": "gleich viele",
-       "erkl": "die Zahl ist genau gleich"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer ist schon Weltmeister?",
-       "optionen": [
-        "Lewis Hamilton",
-        "Kimi Antonelli",
-        "Lando Norris"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Antonelli ist der jüngste Weltmeister aller Zeiten.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Red Bull hat mehr Punkte als McLaren.",
-       "richtig": false,
-       "erkl": "Beide haben gleich viele Punkte."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo ist das letzte Rennen?",
-         "in Abu Dhabi"
-        ],
-        [
-         "Wann beginnt es?",
-         "um 14 Uhr"
-        ],
-        [
-         "Für welches Team fährt Antonelli?",
-         "für Mercedes"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Was ist bei den Fahrern noch offen?",
-       "loesung": "Wer Dritter wird: Russell, Hamilton oder Norris."
-      }
-     ],
-     "diskussion": [
-      "Schaust du dir Autorennen an? Warum (nicht)?",
-      "Ist man mit 20 Jahren zu jung für so viel Erfolg? Was denkst du?",
-      "Welche Sportart findest du am spannendsten?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wörter rund ums Rennen",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Strecke",
-         "dort fahren die Autos"
-        ],
-        [
-         "veranstalten",
-         "ein Event organisieren"
-        ],
-        [
-         "beeindruckend",
-         "so toll, dass man staunt"
-        ],
-        [
-         "die Runde",
-         "einmal ganz um die Strecke"
-        ]
-       ],
-       "regel": "Wiederholung (01.12.): die Strecke, veranstalten – die Veranstaltung, beeindruckend."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Komparativ und Superlativ",
-       "anweisung": "Schreib die richtige Form.",
-       "items": [
-        {
-         "text": "Antonelli ist ___ als Hamilton. (jung)",
-         "loesung": [
-          "jünger"
-         ]
-        },
-        {
-         "text": "Er ist der ___ Weltmeister aller Zeiten. (jung)",
-         "loesung": [
-          "jüngste"
-         ]
-        },
-        {
-         "text": "Hamilton ist ___ als Antonelli. (alt)",
-         "loesung": [
-          "älter"
-         ]
-        },
-        {
-         "text": "Russell hat ___ Punkte als Norris. (viel)",
-         "loesung": [
-          "mehr"
-         ]
-        }
-       ],
-       "regel": "jung – jünger – der jüngste. alt – älter. viel – mehr."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "gefallen, mit und von",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Das Rennen ___ mir sehr.",
-         "optionen": [
-          "gefällt",
-          "gefallen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Autos ___ den Fans.",
-         "optionen": [
-          "gefällt",
-          "gefallen"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Antonelli fährt mit ___ Mercedes.",
-         "optionen": [
-          "den",
-          "dem"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ich war beeindruckt von ___ Strecke.",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "gefallen + Dativ. mit und von + Dativ. Wiederholung (01.12.): beeindruckt sein von + Dativ."
-      }
-     ]
-    },
-    {
-     "kategorie": "Kultur",
-     "titel": "Heute beginnt das Lichterfest Chanukka",
-     "text": "Heute Abend beginnt Chanukka, das jüdische Lichterfest. Es dauert acht Tage, dieses Jahr bis zum 12. Dezember. Weil Chanukka an einem Freitag beginnt, zünden die Familien die erste Kerze noch vor dem Beginn des Schabbats an.\n\nChanukka erinnert an ein altes Wunder im Tempel von Jerusalem: Das Öl hat nur für einen Tag gereicht, aber die Lampe hat acht Tage lang gebrannt. Deshalb zündet man jeden Abend ein Licht mehr an und isst Speisen mit Öl, zum Beispiel Kartoffelpuffer und Krapfen. In Deutschland ist Chanukka kein gesetzlicher Feiertag.",
-     "vokabeln": [
-      {
-       "de": "das Lichterfest",
-       "im_text": "Lichterfest",
-       "erkl": "ein Fest, bei dem Kerzen und Lichter wichtig sind"
-      },
-      {
-       "de": "anzünden",
-       "im_text": "zünden",
-       "erkl": "Feuer an eine Kerze bringen"
-      },
-      {
-       "de": "erinnern an",
-       "im_text": "erinnert",
-       "erkl": "an etwas aus der Vergangenheit denken lassen"
-      },
-      {
-       "de": "das Wunder",
-       "im_text": "Wunder",
-       "erkl": "etwas, das man eigentlich nicht erklären kann"
-      },
-      {
-       "de": "reichen",
-       "im_text": "gereicht",
-       "erkl": "genug sein"
-      },
-      {
-       "de": "die Speise",
-       "im_text": "Speisen",
-       "erkl": "das Essen, ein Gericht"
-      },
-      {
-       "de": "der gesetzliche Feiertag",
-       "im_text": "gesetzlicher Feiertag",
-       "erkl": "ein freier Tag für alle, der im Gesetz steht"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie lange dauert Chanukka?",
-       "optionen": [
-        "drei Tage",
-        "acht Tage",
-        "zwölf Tage"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Dieses Jahr beginnt Chanukka an einem Freitag.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Chanukka ist in Deutschland ein gesetzlicher Feiertag.",
-       "richtig": false,
-       "erkl": "Es ist kein gesetzlicher Feiertag."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Woran erinnert Chanukka?",
-         "an ein Wunder im Tempel"
-        ],
-        [
-         "Was isst man?",
-         "Kartoffelpuffer und Krapfen"
-        ],
-        [
-         "Bis wann dauert das Fest?",
-         "bis zum 12. Dezember"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum zünden die Familien die erste Kerze schon vor dem Schabbat an?",
-       "loesung": "Weil Chanukka dieses Jahr an einem Freitag beginnt."
-      }
-     ],
-     "diskussion": [
-      "Welche Feste feierst du im Winter?",
-      "Welches Essen gehört bei dir zu einem Fest?",
-      "Kennst du Feste aus anderen Religionen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Genitiv",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "vor dem Beginn ___ Schabbats",
-         "optionen": [
-          "des",
-          "dem"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "das Wunder ___ Öls",
-         "optionen": [
-          "dem",
-          "des"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "die Lichter ___ Leuchters",
-         "optionen": [
-          "des",
-          "der"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "die Speisen ___ Festes",
-         "optionen": [
-          "der",
-          "des"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Genitiv: des + Nomen mit -s/-es (der Gipfel → des Gipfels, das Land → des Landes). Feminin und Plural: der."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "mit + Dativ",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Man brät die Puffer mit ___ Öl.",
-         "optionen": [
-          "das",
-          "dem"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Kinder spielen mit ___ Kreisel.",
-         "optionen": [
-          "einem",
-          "einen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich esse Krapfen mit ___ Marmelade.",
-         "optionen": [
-          "die",
-          "der"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Wir feiern mit ___ Familie.",
-         "optionen": [
-          "unserer",
-          "unsere"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "mit + Dativ: dem (der/das), der (die), den + -n (Plural)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "gefallen",
-       "anweisung": "Schreib die richtige Form.",
-       "items": [
-        {
-         "text": "Das Fest ___ mir. (gefallen)",
-         "loesung": [
-          "gefällt"
-         ]
-        },
-        {
-         "text": "Die Lichter ___ den Kindern. (gefallen)",
-         "loesung": [
-          "gefallen"
-         ]
-        },
-        {
-         "text": "Gefällt ___ das Lichterfest? (du)",
-         "loesung": [
-          "dir"
-         ]
-        },
-        {
-         "text": "Krapfen gefallen ___ sehr. (ich)",
-         "loesung": [
-          "mir"
-         ]
-        }
-       ],
-       "regel": "gefallen + Dativ: mir, dir, ihm, ihr, uns, euch, ihnen."
       }
      ]
     }
