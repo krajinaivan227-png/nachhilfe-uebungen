@@ -4,6 +4,874 @@ window.NACHRICHTEN = {
  "spiel": true,
  "tage": [
   {
+   "datum": "2026-12-14",
+   "nachrichten": [
+    {
+     "kategorie": "Europa",
+     "titel": "Neues Geld für Europa",
+     "text": "Heute ist Montag. Am Abend zeigt die Europäische Zentralbank neue Euro-Scheine. Die Bank ist in Frankfurt. Es gibt zwei Themen: „Kultur“ oder „Flüsse und Vögel“. Fast zehn Millionen Menschen haben im Internet abgestimmt.\n\nDie neuen Scheine sind sicherer und halten länger. Sie kommen aber erst in ein paar Jahren. Das alte Geld bleibt gültig.",
+     "vokabeln": [
+      {
+       "de": "der Schein",
+       "im_text": "Scheine",
+       "erkl": "Geld aus Papier, zum Beispiel 10 Euro"
+      },
+      {
+       "de": "abstimmen",
+       "im_text": "abgestimmt",
+       "erkl": "sagen, was man will; die meisten Stimmen gewinnen"
+      },
+      {
+       "de": "das Thema",
+       "im_text": "Themen",
+       "erkl": "das, worum es geht"
+      },
+      {
+       "de": "der Vogel",
+       "im_text": "Vögel",
+       "erkl": "ein Tier mit Federn und Flügeln"
+      },
+      {
+       "de": "sicher",
+       "im_text": "sicherer",
+       "erkl": "ohne Gefahr; hier: schwer zu kopieren"
+      },
+      {
+       "de": "halten",
+       "im_text": "halten",
+       "erkl": "hier: lange gut bleiben, nicht kaputtgehen"
+      },
+      {
+       "de": "gültig",
+       "im_text": "gültig",
+       "erkl": "man darf es benutzen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo ist die Zentralbank?",
+       "optionen": [
+        "in Wien",
+        "in Frankfurt",
+        "in Paris"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das alte Geld ist bald nicht mehr gültig.",
+       "richtig": false,
+       "erkl": "Das alte Geld bleibt gültig."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Fast zehn Millionen Menschen haben abgestimmt.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wann zeigt die Bank die Scheine?",
+         "am Montagabend"
+        ],
+        [
+         "Wie viele Themen gibt es?",
+         "zwei"
+        ],
+        [
+         "Wann kommen die Scheine?",
+         "in ein paar Jahren"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "alt",
+         "neu"
+        ],
+        [
+         "lang",
+         "kurz"
+        ],
+        [
+         "viel",
+         "wenig"
+        ],
+        [
+         "früh",
+         "spät"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wochentage",
+       "anweisung": "Schreib den Tag.",
+       "items": [
+        {
+         "text": "Heute ist Montag. Nach Montag kommt ___.",
+         "loesung": [
+          "Dienstag"
+         ]
+        },
+        {
+         "text": "Vor Montag kommt ___.",
+         "loesung": [
+          "Sonntag"
+         ]
+        },
+        {
+         "text": "Nach Donnerstag kommt ___.",
+         "loesung": [
+          "Freitag"
+         ]
+        },
+        {
+         "text": "Das Wochenende: Samstag und ___.",
+         "loesung": [
+          "Sonntag"
+         ]
+        }
+       ],
+       "regel": "Die Woche: Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag. Immer: der Montag, am Montag."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Viele Menschen … abgestimmt.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich … nach Frankfurt gefahren.",
+         "optionen": [
+          "habe",
+          "bin"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Wir … Geld bekommen.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Bank … neue Scheine gezeigt.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Perfekt = haben/sein + Partizip. Mit „sein“: Verben der Bewegung oder Veränderung (fahren, gehen, fallen, ausscheiden). Die meisten anderen Verben haben „haben“."
+      }
+     ],
+     "diskussion": [
+      "Was möchtest du auf einem Geldschein sehen?",
+      "Bezahlst du lieber mit Geld oder mit Karte?"
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Sternschnuppen am Himmel",
+     "text": "Im Dezember fliegen viele Sternschnuppen am Himmel. Sie heißen Geminiden. Der Höhepunkt ist jetzt: in der Nacht auf Montag und auch heute Nacht. Bei gutem Wetter sieht man bis zu 150 in einer Stunde. Man braucht kein Fernrohr, aber warme Kleidung!\n\nEine Sternschnuppe ist kein Stern. Sie ist ein Stück Staub aus dem Weltall. Es verbrennt in der Luft und leuchtet.",
+     "vokabeln": [
+      {
+       "de": "die Sternschnuppe",
+       "im_text": "Sternschnuppen",
+       "erkl": "ein helles Licht, das schnell über den Himmel fliegt"
+      },
+      {
+       "de": "der Höhepunkt",
+       "im_text": "Höhepunkt",
+       "erkl": "die beste, stärkste Zeit"
+      },
+      {
+       "de": "das Fernrohr",
+       "im_text": "Fernrohr",
+       "erkl": "damit sieht man Dinge, die sehr weit weg sind"
+      },
+      {
+       "de": "der Staub",
+       "im_text": "Staub",
+       "erkl": "ganz kleine Stücke, wie Sand oder Schmutz"
+      },
+      {
+       "de": "das Weltall",
+       "im_text": "Weltall",
+       "erkl": "der Raum mit Sternen und Planeten"
+      },
+      {
+       "de": "verbrennen",
+       "im_text": "verbrennt",
+       "erkl": "im Feuer kaputtgehen"
+      },
+      {
+       "de": "leuchten",
+       "im_text": "leuchtet",
+       "erkl": "hell sein, Licht machen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wann kommen die Geminiden?",
+       "optionen": [
+        "jedes Jahr im Dezember",
+        "jedes Jahr im Juli",
+        "alle zehn Jahre"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Man braucht ein Fernrohr.",
+       "richtig": false,
+       "erkl": "Man braucht kein Fernrohr, aber warme Kleidung."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Eine Sternschnuppe ist ein Stern.",
+       "richtig": false,
+       "erkl": "Sie ist ein Stück Staub aus dem Weltall."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie viele Sternschnuppen sieht man bei gutem Wetter in einer Stunde?",
+       "loesung": "Bis zu 150."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "hell",
+         "dunkel"
+        ],
+        [
+         "warm",
+         "kalt"
+        ],
+        [
+         "der Tag",
+         "die Nacht"
+        ],
+        [
+         "oben",
+         "unten"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Nah oder weit?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Mein Bett ist … – nur zwei Schritte!",
+         "optionen": [
+          "nah",
+          "weit weg"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Sterne sind sehr …",
+         "optionen": [
+          "nah",
+          "weit weg"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Der Park ist …, wir gehen zu Fuß.",
+         "optionen": [
+          "nah",
+          "weit weg"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Amerika ist … von Wien.",
+         "optionen": [
+          "nah",
+          "weit weg"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "nah = nicht weit, man ist schnell dort. weit (weg) = man braucht lange."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (30.11.)",
+       "anweisung": "Schreib das Wort.",
+       "items": [
+        {
+         "text": "Der Nebel → Das Wetter ist ___.",
+         "loesung": [
+          "nebelig",
+          "neblig"
+         ]
+        },
+        {
+         "text": "Vorsicht, das Eis ist ___!",
+         "loesung": [
+          "glatt"
+         ]
+        },
+        {
+         "text": "Ein großes Rad auf dem Weihnachtsmarkt: das ___",
+         "loesung": [
+          "Riesenrad"
+         ]
+        }
+       ]
+      }
+     ],
+     "diskussion": [
+      "Hast du schon einmal eine Sternschnuppe gesehen?",
+      "Was wünschst du dir bei einer Sternschnuppe?"
+     ]
+    },
+    {
+     "kategorie": "Sport",
+     "titel": "Ski: Ein Sieg in Frankreich",
+     "text": "Am Sonntag sind die Männer in Val d'Isère Slalom gefahren. Der Ort liegt in Frankreich, in den Alpen. Lucas Pinheiro Braathen hat gewonnen. Er fährt für Brasilien.\n\nPlatz zwei und Platz drei sind an zwei Franzosen gegangen. Das ist ein toller Tag für Frankreich. Der Schweizer Loïc Meillard ist lange vorne gewesen. Aber im zweiten Lauf ist er ausgeschieden.",
+     "vokabeln": [
+      {
+       "de": "der Ort",
+       "im_text": "Ort",
+       "erkl": "ein Dorf oder eine Stadt"
+      },
+      {
+       "de": "die Alpen",
+       "im_text": "Alpen",
+       "erkl": "hohe Berge in Europa"
+      },
+      {
+       "de": "gewinnen",
+       "im_text": "gewonnen",
+       "erkl": "als Bester fertig sein, Platz eins"
+      },
+      {
+       "de": "der Platz",
+       "im_text": "Platz",
+       "erkl": "hier: die Nummer am Ende: 1., 2., 3."
+      },
+      {
+       "de": "vorne",
+       "im_text": "vorne",
+       "erkl": "vor den anderen"
+      },
+      {
+       "de": "der Lauf",
+       "im_text": "Lauf",
+       "erkl": "hier: eine Fahrt im Rennen; beim Slalom gibt es zwei"
+      },
+      {
+       "de": "ausscheiden",
+       "im_text": "ausgeschieden",
+       "erkl": "nicht mehr mitmachen dürfen, zum Beispiel nach einem Fehler"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Für welches Land fährt der Sieger?",
+       "optionen": [
+        "Frankreich",
+        "Schweiz",
+        "Brasilien"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Rennen war in Österreich.",
+       "richtig": false,
+       "erkl": "Es war in Frankreich."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Zwei Franzosen sind auf Platz zwei und drei.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was ist mit Loïc Meillard passiert?",
+       "loesung": "Er ist im zweiten Lauf ausgeschieden."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Länder und Menschen",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "Frankreich",
+         "der Franzose"
+        ],
+        [
+         "die Schweiz",
+         "der Schweizer"
+        ],
+        [
+         "Brasilien",
+         "der Brasilianer"
+        ],
+        [
+         "Österreich",
+         "der Österreicher"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "verbieten, empfehlen, sich entspannen",
+       "anweisung": "Schreib die richtige Form.",
+       "items": [
+        {
+         "text": "Im Wald ist Feuer ___. (verbieten)",
+         "loesung": [
+          "verboten"
+         ]
+        },
+        {
+         "text": "Ich ___ dir einen Helm. (empfehlen)",
+         "loesung": [
+          "empfehle"
+         ]
+        },
+        {
+         "text": "Nach dem Skifahren ___ ich mich. (sich entspannen)",
+         "loesung": [
+          "entspanne"
+         ]
+        },
+        {
+         "text": "Der Skilehrer ___ uns eine leichte Piste. (empfehlen)",
+         "loesung": [
+          "empfiehlt"
+         ]
+        }
+       ],
+       "regel": "verbieten → verboten (= nicht erlaubt). empfehlen: ich empfehle, du empfiehlst, er/sie empfiehlt. sich entspannen: ich entspanne mich."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Die Männer … Slalom gefahren.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Braathen … gewonnen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Meillard … ausgeschieden.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ich … noch nie Ski gefahren.",
+         "optionen": [
+          "habe",
+          "bin"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Perfekt = haben/sein + Partizip. Mit „sein“: Verben der Bewegung oder Veränderung (fahren, gehen, fallen, ausscheiden). Die meisten anderen Verben haben „haben“."
+      }
+     ],
+     "diskussion": [
+      "Fährst du gern Ski oder lieber Schlitten?",
+      "Welchen Wintersport magst du?"
+     ]
+    },
+    {
+     "kategorie": "Fußball",
+     "titel": "Fußball: Dortmund gewinnt 4:2",
+     "text": "Am Samstag hat Borussia Dortmund gegen den FC Augsburg gespielt. Dortmund hat 4:2 gewonnen. Viele Tore sind nach Ecken und Freistößen gefallen. Ein Augsburger hat sogar ein Eigentor geschossen.\n\nJetzt ist Dortmund auf Platz eins in der Bundesliga. Bayern München ist auf Platz zwei. Die Fans in Dortmund sind sehr glücklich.",
+     "vokabeln": [
+      {
+       "de": "das Tor",
+       "im_text": "Tore",
+       "erkl": "der Ball geht ins Netz: ein Punkt im Fußball"
+      },
+      {
+       "de": "die Ecke",
+       "im_text": "Ecken",
+       "erkl": "hier: ein Schuss von der Ecke des Spielfelds"
+      },
+      {
+       "de": "der Freistoß",
+       "im_text": "Freistößen",
+       "erkl": "ein freier Schuss nach einem Foul"
+      },
+      {
+       "de": "das Eigentor",
+       "im_text": "Eigentor",
+       "erkl": "ein Tor ins eigene Netz – ein Punkt für die anderen"
+      },
+      {
+       "de": "schießen",
+       "im_text": "geschossen",
+       "erkl": "den Ball fest mit dem Fuß spielen"
+      },
+      {
+       "de": "glücklich",
+       "im_text": "glücklich",
+       "erkl": "sehr froh"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie ist das Spiel ausgegangen?",
+       "optionen": [
+        "2:4",
+        "4:2",
+        "2:2"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Spiel war am Sonntag.",
+       "richtig": false,
+       "erkl": "Es war am Samstag."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Dortmund ist jetzt auf Platz eins.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wer hat gewonnen?",
+         "Dortmund"
+        ],
+        [
+         "Wer ist auf Platz zwei?",
+         "Bayern München"
+        ],
+        [
+         "Wann war das Spiel?",
+         "am Samstag"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Fußball-Wörter",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Torwart",
+         "steht im Tor"
+        ],
+        [
+         "der Fan",
+         "schaut zu und jubelt"
+        ],
+        [
+         "der Schiedsrichter",
+         "pfeift"
+        ],
+        [
+         "die Mannschaft",
+         "elf Spieler zusammen"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Norden, Süden, Osten, Westen",
+       "anweisung": "Schreib die Richtung.",
+       "items": [
+        {
+         "text": "Dortmund liegt im ___ von Deutschland.",
+         "loesung": [
+          "Westen"
+         ]
+        },
+        {
+         "text": "Hamburg liegt im ___ von Deutschland.",
+         "loesung": [
+          "Norden"
+         ]
+        },
+        {
+         "text": "München liegt im ___ von Deutschland.",
+         "loesung": [
+          "Süden"
+         ]
+        },
+        {
+         "text": "Am Morgen kommt die Sonne im ___.",
+         "loesung": [
+          "Osten"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (30.11.): der Norden, der Süden, der Osten, der Westen – immer: im Norden."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wochentage",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Das Spiel war am Tag vor Sonntag, am …",
+         "optionen": [
+          "Freitag",
+          "Samstag"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Der Tag nach Samstag ist der …",
+         "optionen": [
+          "Sonntag",
+          "Montag"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Nach dem Wochenende kommt der …",
+         "optionen": [
+          "Donnerstag",
+          "Montag"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "am Samstag, am Sonntag – vor Wochentagen steht „am“."
+      }
+     ],
+     "diskussion": [
+      "Spielst du gern Fußball – auf dem Platz oder am Computer?",
+      "Welche Mannschaft magst du?"
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Altes Brot aus dem Regenwald",
+     "text": "Forscher haben im Amazonas-Regenwald in Brasilien alte Brote in der Erde gefunden. Die Brote sind dunkel und hart. Lange haben die Menschen gedacht: Das sind Pilze. Aber das stimmt nicht. Es ist Brot!\n\nDas älteste Brot ist ungefähr 750 Jahre alt. Die Menschen im Wald haben es aus Maniok, Mais und Früchten gemacht.",
+     "vokabeln": [
+      {
+       "de": "der Forscher",
+       "im_text": "Forscher",
+       "erkl": "eine Person, die etwas genau untersucht und Neues herausfindet"
+      },
+      {
+       "de": "der Regenwald",
+       "im_text": "Regenwald",
+       "erkl": "ein großer, warmer Wald mit viel Regen"
+      },
+      {
+       "de": "hart",
+       "im_text": "hart",
+       "erkl": "nicht weich"
+      },
+      {
+       "de": "der Pilz",
+       "im_text": "Pilze",
+       "erkl": "wächst im Wald, hat oft einen Hut, ist keine Pflanze"
+      },
+      {
+       "de": "stimmen",
+       "im_text": "stimmt",
+       "erkl": "richtig sein"
+      },
+      {
+       "de": "ungefähr",
+       "im_text": "ungefähr",
+       "erkl": "nicht ganz genau, etwa"
+      },
+      {
+       "de": "der Maniok",
+       "im_text": "Maniok",
+       "erkl": "eine Pflanze; man isst ihre dicke Wurzel"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie alt ist das älteste Brot?",
+       "optionen": [
+        "75 Jahre",
+        "750 Jahre",
+        "7500 Jahre"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Brote sind Pilze.",
+       "richtig": false,
+       "erkl": "Die Menschen haben das lange gedacht, aber es ist Brot."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Forscher haben die Brote in der Erde gefunden.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Woraus haben die Menschen das Brot gemacht?",
+       "loesung": "Aus Maniok, Mais und Früchten."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Gegenteile",
+       "anweisung": "Schreib das Gegenteil.",
+       "items": [
+        {
+         "text": "hart ↔ ___",
+         "loesung": [
+          "weich"
+         ]
+        },
+        {
+         "text": "dunkel ↔ ___",
+         "loesung": [
+          "hell"
+         ]
+        },
+        {
+         "text": "alt ↔ ___",
+         "loesung": [
+          "neu",
+          "jung"
+         ]
+        },
+        {
+         "text": "lang ↔ ___",
+         "loesung": [
+          "kurz"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "verbieten, empfehlen",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Im Museum ist Essen …",
+         "optionen": [
+          "verboten",
+          "verbieten"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Eltern … Süßigkeiten vor dem Essen.",
+         "optionen": [
+          "verboten",
+          "verbieten"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ich … dir dieses Brot!",
+         "optionen": [
+          "empfehle",
+          "empfiehlt"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Der Bäcker … uns ein Brot mit Körnern.",
+         "optionen": [
+          "empfehle",
+          "empfiehlt"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "verbieten → verboten (= nicht erlaubt). empfehlen: ich empfehle, er/sie empfiehlt."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Essen",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Mais",
+         "gelbe Körner"
+        ],
+        [
+         "der Maniok",
+         "eine dicke Wurzel"
+        ],
+        [
+         "das Sushi",
+         "Reis mit Fisch"
+        ],
+        [
+         "das Brot",
+         "kommt vom Bäcker"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welches Brot isst du gern?",
+      "Was isst du zum Frühstück?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-13",
    "nachrichten": [
     {
@@ -2341,824 +3209,6 @@ window.NACHRICHTEN = {
         }
        ],
        "regel": "Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-06",
-   "nachrichten": [
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Die Autofabriken bleiben offen",
-     "text": "Mercedes-Benz baut Autos. Die Firma hat viele Fabriken in Deutschland. Die Firma will Geld sparen. Viele Arbeiter haben Angst: Macht eine Fabrik zu?\n\nJetzt gibt es eine Einigung. Alle Fabriken bleiben offen. Aber die Arbeiter arbeiten jede Woche zweieinhalb Stunden mehr. Dafür bekommen sie kein Geld. Mercedes will über sieben Milliarden Euro in die Fabriken stecken.",
-     "vokabeln": [
-      {
-       "de": "die Fabrik",
-       "im_text": "Fabriken",
-       "erkl": "ein großes Haus, dort macht man Dinge, zum Beispiel Autos"
-      },
-      {
-       "de": "sparen",
-       "im_text": "sparen",
-       "erkl": "weniger Geld ausgeben"
-      },
-      {
-       "de": "die Angst",
-       "im_text": "Angst",
-       "erkl": "das Gefühl: Etwas Schlimmes kann passieren"
-      },
-      {
-       "de": "die Einigung",
-       "im_text": "Einigung",
-       "erkl": "Alle sagen am Ende: Ja, so machen wir es."
-      },
-      {
-       "de": "offen",
-       "im_text": "offen",
-       "erkl": "nicht zu"
-      },
-      {
-       "de": "bekommen",
-       "im_text": "bekommen",
-       "erkl": "etwas kriegen, jemand gibt es dir"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was baut Mercedes-Benz?",
-       "optionen": [
-        "Fahrräder",
-        "Autos",
-        "Häuser"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Eine Fabrik macht zu.",
-       "richtig": false,
-       "erkl": "Alle Fabriken bleiben offen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Arbeiter arbeiten jetzt mehr.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo hat Mercedes viele Fabriken?",
-         "in Deutschland"
-        ],
-        [
-         "Wie viele Stunden mehr arbeiten sie?",
-         "zweieinhalb Stunden pro Woche"
-        ],
-        [
-         "Wie viel Geld will Mercedes in die Fabriken stecken?",
-         "über sieben Milliarden Euro"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welches Auto findest du toll?",
-      "Möchtest du später in einer Fabrik arbeiten? Warum (nicht)?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Was ist das Gegenteil?",
-       "paare": [
-        [
-         "offen",
-         "zu"
-        ],
-        [
-         "viel",
-         "wenig"
-        ],
-        [
-         "mehr",
-         "weniger"
-        ],
-        [
-         "groß",
-         "klein"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "nah oder weit?",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Ich gehe zu Fuß zur Schule. Sie ist ganz ___.",
-         "optionen": [
-          "nah",
-          "weit"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Von Wien nach Stuttgart sind es 600 Kilometer. Das ist ___.",
-         "optionen": [
-          "nah",
-          "weit"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Der Park ist nur fünf Minuten von unserem Haus. Er ist ___.",
-         "optionen": [
-          "weit",
-          "nah"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "nah = nicht viele Kilometer; weit = viele Kilometer."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "sich entspannen",
-       "anweisung": "Schreib das richtige Wort: mich, dich oder sich.",
-       "items": [
-        {
-         "text": "Nach der Arbeit entspannt Papa ___.",
-         "loesung": [
-          "sich"
-         ]
-        },
-        {
-         "text": "Am Sonntag entspanne ich ___.",
-         "loesung": [
-          "mich"
-         ]
-        },
-        {
-         "text": "Entspannst du ___ gern im Park?",
-         "loesung": [
-          "dich"
-         ]
-        }
-       ],
-       "regel": "sich entspannen: ich entspanne mich, du entspannst dich, er/sie entspannt sich."
-      }
-     ]
-    },
-    {
-     "kategorie": "Musik",
-     "titel": "Ein berühmter Musiker ist gestorben",
-     "text": "Ralph Siegel hat viele Lieder geschrieben. Am Freitag ist er in München gestorben. Er war 81 Jahre alt. Seine Familie sagt: Er ist ruhig eingeschlafen.\n\nEin Lied ist sehr berühmt: „Ein bisschen Frieden“. Die Sängerin Nicole hat es 1982 gesungen. Mit dem Lied hat Deutschland den Eurovision Song Contest gewonnen. Das war der erste Sieg für Deutschland.",
-     "vokabeln": [
-      {
-       "de": "das Lied",
-       "im_text": "Lieder",
-       "erkl": "Musik mit Text, man kann es singen"
-      },
-      {
-       "de": "sterben",
-       "im_text": "gestorben",
-       "erkl": "nicht mehr leben"
-      },
-      {
-       "de": "die Familie",
-       "im_text": "Familie",
-       "erkl": "Mama, Papa, Kinder, Oma, Opa …"
-      },
-      {
-       "de": "berühmt",
-       "im_text": "berühmt",
-       "erkl": "sehr viele Menschen kennen es"
-      },
-      {
-       "de": "die Sängerin",
-       "im_text": "Sängerin",
-       "erkl": "eine Frau, sie singt"
-      },
-      {
-       "de": "gewinnen",
-       "im_text": "gewonnen",
-       "erkl": "Nummer 1 sein"
-      },
-      {
-       "de": "der Sieg",
-       "im_text": "Sieg",
-       "erkl": "man gewinnt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was hat Ralph Siegel gemacht?",
-       "optionen": [
-        "Er hat Lieder geschrieben.",
-        "Er hat Autos gebaut.",
-        "Er hat Fußball gespielt."
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Ralph Siegel war 81 Jahre alt.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Nicole hat das Lied 2026 gesungen.",
-       "richtig": false,
-       "erkl": "Sie hat es 1982 gesungen."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie alt war Ralph Siegel?",
-         "81 Jahre"
-        ],
-        [
-         "Wer hat das Lied gesungen?",
-         "Nicole"
-        ],
-        [
-         "Wann hat sie es gesungen?",
-         "1982"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welches Lied hörst du gern?",
-      "Singst du gern? Wo?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wie alt …? (Wiederholung)",
-       "anweisung": "Ergänze.",
-       "items": [
-        {
-         "text": "Ralph Siegel war 81 Jahre ___.",
-         "loesung": [
-          "alt"
-         ]
-        },
-        {
-         "text": "___ alt bist du?",
-         "loesung": [
-          "Wie"
-         ]
-        },
-        {
-         "text": "Ich bin elf Jahre ___.",
-         "loesung": [
-          "alt"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (30.11.): Wie alt bist du? – Ich bin … Jahre alt."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "empfehlen",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Ich ___ dir das Lied „Ein bisschen Frieden“.",
-         "optionen": [
-          "empfehle",
-          "empfiehlst",
-          "empfiehlt"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Mama ___ uns ein Lied.",
-         "optionen": [
-          "empfehle",
-          "empfiehlt",
-          "empfehlen"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Was ___ du mir?",
-         "optionen": [
-          "empfehle",
-          "empfehlen",
-          "empfiehlst"
-         ],
-         "richtig": 2
-        }
-       ],
-       "regel": "empfehlen: ich empfehle, du empfiehlst, er/sie empfiehlt, wir empfehlen."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Musik",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "das Lied",
-         "singen"
-        ],
-        [
-         "die Gitarre",
-         "spielen"
-        ],
-        [
-         "die Musik",
-         "hören"
-        ],
-        [
-         "der Sieg",
-         "gewinnen"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Kunst",
-     "titel": "Monet und die Seerosen",
-     "text": "Claude Monet war ein Maler aus Frankreich. Er hat sehr viele Bilder gemalt. Vor 100 Jahren, am 5. Dezember 1926, ist er gestorben. In Paris feiern jetzt drei Museen den Maler.\n\nMonet hat einen großen Garten mit einem Teich gehabt. Dort hat er Seerosen gemalt. Die Seerosen-Bilder sind sehr groß. Man kann sie in Paris im Museum sehen.",
-     "vokabeln": [
-      {
-       "de": "der Maler",
-       "im_text": "Maler",
-       "erkl": "ein Mann, er malt Bilder"
-      },
-      {
-       "de": "malen",
-       "im_text": "gemalt",
-       "erkl": "ein Bild mit Farben machen"
-      },
-      {
-       "de": "das Museum",
-       "im_text": "Museen",
-       "erkl": "ein Haus mit Bildern oder alten Dingen, man kann sie anschauen"
-      },
-      {
-       "de": "feiern",
-       "im_text": "feiern",
-       "erkl": "ein Fest machen"
-      },
-      {
-       "de": "der Teich",
-       "im_text": "Teich",
-       "erkl": "ein kleiner See"
-      },
-      {
-       "de": "die Seerose",
-       "im_text": "Seerosen",
-       "erkl": "eine Blume, sie schwimmt auf dem Wasser"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Woher kommt Monet?",
-       "optionen": [
-        "aus Deutschland",
-        "aus Frankreich",
-        "aus Österreich"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Monet ist vor 100 Jahren gestorben.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Seerosen-Bilder sind sehr klein.",
-       "richtig": false,
-       "erkl": "Sie sind sehr groß."
-      },
-      {
-       "typ": "offen",
-       "frage": "Was hat Monet in seinem Garten gemalt?",
-       "loesung": "Seerosen."
-      }
-     ],
-     "diskussion": [
-      "Malst du gern? Was malst du?",
-      "Warst du schon in einem Museum? Was hast du dort gesehen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Welche Farbe?",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Himmel",
-         "blau"
-        ],
-        [
-         "das Gras",
-         "grün"
-        ],
-        [
-         "die Sonne",
-         "gelb"
-        ],
-        [
-         "der Schnee",
-         "weiß"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "verboten",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Im Museum ist Essen ___.",
-         "optionen": [
-          "verboten",
-          "verbieten"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Viele Museen ___ Fotos mit Blitz.",
-         "optionen": [
-          "verboten",
-          "verbieten"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Bilder anfassen? Das ist ___!",
-         "optionen": [
-          "verbietet",
-          "verboten"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "verbieten = sagen: Das darfst du nicht. Etwas ist verboten = man darf es nicht machen."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Ein Bild – viele Bilder",
-       "anweisung": "Schreib das Wort im Plural.",
-       "items": [
-        {
-         "text": "das Bild → die ___",
-         "loesung": [
-          "Bilder"
-         ]
-        },
-        {
-         "text": "das Museum → die ___",
-         "loesung": [
-          "Museen"
-         ]
-        },
-        {
-         "text": "die Seerose → die ___",
-         "loesung": [
-          "Seerosen"
-         ]
-        },
-        {
-         "text": "der Garten → die ___",
-         "loesung": [
-          "Gärten"
-         ]
-        }
-       ],
-       "regel": "Plural: Viele Wörter ändern sich: Bild → Bilder, Garten → Gärten."
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Ein Spieler, drei Tore!",
-     "text": "Am Samstag hat Leverkusen gegen Mönchengladbach Fußball gespielt. Gladbach hat schon nach vier Minuten ein Tor geschossen. Lange war es 0:1.\n\nDann ist Patrik Schick ins Spiel gekommen. Am Ende hat er drei Tore geschossen! Zwei Tore waren Elfmeter. Leverkusen hat 3:1 gewonnen. Jetzt ist Leverkusen auf Platz zwei.",
-     "vokabeln": [
-      {
-       "de": "das Tor",
-       "im_text": "Tor",
-       "erkl": "der Ball ist im Netz"
-      },
-      {
-       "de": "schießen",
-       "im_text": "geschossen",
-       "erkl": "den Ball mit dem Fuß stark treten"
-      },
-      {
-       "de": "der Elfmeter",
-       "im_text": "Elfmeter",
-       "erkl": "ein Schuss aufs Tor, nur der Torwart steht davor"
-      },
-      {
-       "de": "das Ende",
-       "im_text": "Ende",
-       "erkl": "der letzte Teil"
-      },
-      {
-       "de": "gewinnen",
-       "im_text": "gewonnen",
-       "erkl": "mehr Tore haben als die anderen"
-      },
-      {
-       "de": "der Platz",
-       "im_text": "Platz",
-       "erkl": "hier: die Position in der Tabelle"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie ist das Spiel ausgegangen?",
-       "optionen": [
-        "1:0 für Gladbach",
-        "3:1 für Leverkusen",
-        "2:2"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Gladbach hat das erste Tor geschossen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Patrik Schick hat zwei Tore geschossen.",
-       "richtig": false,
-       "erkl": "Er hat drei Tore geschossen."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann hat Gladbach das erste Tor geschossen?",
-         "nach vier Minuten"
-        ],
-        [
-         "Wie viele Tore waren Elfmeter?",
-         "zwei"
-        ],
-        [
-         "Auf welchem Platz ist Leverkusen jetzt?",
-         "auf Platz zwei"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Spielst du gern Fußball? Mit wem?",
-      "Welche Mannschaft magst du?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: hat oder ist?",
-       "anweisung": "Schreib hat oder ist.",
-       "items": [
-        {
-         "text": "Schick ___ drei Tore geschossen.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Leverkusen ___ gewonnen.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Schick ___ ins Spiel gekommen.",
-         "loesung": [
-          "ist"
-         ]
-        }
-       ],
-       "regel": "Perfekt: hat + geschossen / gewonnen; ist + gekommen (Bewegung)."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Fußball-Wörter",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Torwart",
-         "hält den Ball"
-        ],
-        [
-         "der Schiedsrichter",
-         "pfeift"
-        ],
-        [
-         "der Stürmer",
-         "schießt Tore"
-        ],
-        [
-         "die Fans",
-         "singen und jubeln"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Die Wochentage",
-       "anweisung": "Schreib den richtigen Tag.",
-       "items": [
-        {
-         "text": "Das Spiel war am Samstag. Am Tag danach ist ___.",
-         "loesung": [
-          "Sonntag"
-         ]
-        },
-        {
-         "text": "Montag, Dienstag, ___",
-         "loesung": [
-          "Mittwoch"
-         ]
-        },
-        {
-         "text": "Donnerstag, ___, Samstag",
-         "loesung": [
-          "Freitag"
-         ]
-        }
-       ],
-       "regel": "Die Wochentage: Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wetter",
-     "titel": "Bald kommt viel Schnee in die Berge",
-     "text": "In Österreich kommt bald viel Schnee. Das sagen die Wetter-Experten. Ab Mittwoch soll es in den Bergen viel schneien. Im Norden der Alpen kann es über einen Meter Neuschnee geben. Das ist so hoch wie ein kleines Kind!\n\nKommt der Schnee auch ins Tal? Das weiß man noch nicht. Für Skifahrer ist das eine gute Nachricht.",
-     "vokabeln": [
-      {
-       "de": "schneien",
-       "im_text": "schneien",
-       "erkl": "Schnee fällt vom Himmel"
-      },
-      {
-       "de": "der Berg",
-       "im_text": "Bergen",
-       "erkl": "ein sehr hoher Teil von der Landschaft"
-      },
-      {
-       "de": "der Norden",
-       "im_text": "Norden",
-       "erkl": "eine Himmelsrichtung, oben auf der Karte"
-      },
-      {
-       "de": "der Neuschnee",
-       "im_text": "Neuschnee",
-       "erkl": "frischer Schnee, er ist gerade gefallen"
-      },
-      {
-       "de": "das Tal",
-       "im_text": "Tal",
-       "erkl": "der tiefe Teil zwischen den Bergen"
-      },
-      {
-       "de": "der Skifahrer",
-       "im_text": "Skifahrer",
-       "erkl": "eine Person, sie fährt Ski"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo soll viel Schnee kommen?",
-       "optionen": [
-        "am Meer",
-        "in den Bergen",
-        "in der Wüste"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im Norden der Alpen kann es über einen Meter Neuschnee geben.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Man weiß schon: Der Schnee kommt auch ins Tal.",
-       "richtig": false,
-       "erkl": "Das weiß man noch nicht."
-      },
-      {
-       "typ": "offen",
-       "frage": "Ab wann soll es viel schneien?",
-       "loesung": "Ab Mittwoch."
-      }
-     ],
-     "diskussion": [
-      "Fährst du gern Ski oder Schlitten?",
-      "Was machst du gern im Schnee?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Himmelsrichtungen (Wiederholung)",
-       "anweisung": "Ergänze.",
-       "items": [
-        {
-         "text": "Oben auf der Karte ist der ___.",
-         "loesung": [
-          "Norden"
-         ]
-        },
-        {
-         "text": "Unten auf der Karte ist der ___.",
-         "loesung": [
-          "Süden"
-         ]
-        },
-        {
-         "text": "Die Sonne geht im ___ auf.",
-         "loesung": [
-          "Osten"
-         ]
-        },
-        {
-         "text": "Die Sonne geht im ___ unter.",
-         "loesung": [
-          "Westen"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (30.11.): Norden, Süden, Osten, Westen."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wiederholung: Wetter und Berge",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Berg",
-         "oben, sehr hoch"
-        ],
-        [
-         "das Tal",
-         "unten, zwischen den Bergen"
-        ],
-        [
-         "der Schnee",
-         "weiß und kalt"
-        ],
-        [
-         "der Nebel",
-         "grau, man sieht wenig"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "nah oder weit?",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Von Wien bis zum Arlberg sind es fast 600 Kilometer. Das ist ___.",
-         "optionen": [
-          "weit",
-          "nah"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der Skilift ist direkt neben dem Hotel. Er ist ___.",
-         "optionen": [
-          "weit",
-          "nah"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Das Tal liegt direkt unter dem Berg. Es ist ___.",
-         "optionen": [
-          "nah",
-          "weit"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "nah = kurzer Weg; weit = langer Weg."
       }
      ]
     }

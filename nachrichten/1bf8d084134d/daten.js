@@ -4,6 +4,982 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-14",
+   "nachrichten": [
+    {
+     "kategorie": "Europa",
+     "titel": "Neue Euro-Banknoten: Die EZB zeigt das Design",
+     "text": "Am Montagabend stellt die Europäische Zentralbank (EZB) in Frankfurt vor, wie die neuen Euro-Banknoten aussehen werden. EZB-Präsidentin Christine Lagarde präsentiert das Design persönlich. Man kann die Vorstellung auch live im Internet verfolgen.\n\nZur Auswahl standen jeweils fünf Vorschläge zu zwei Themen: „Europäische Kultur“ sowie „Flüsse und Vögel“. Bei einer Online-Umfrage haben fast zehn Millionen Bürgerinnen und Bürger ihre Meinung abgegeben. Die neuen Scheine sollen zusätzliche Sicherheitsmerkmale bekommen, damit Fälschungen noch schwieriger werden. Außerdem sollen sie länger halten, was die Umwelt schont.\n\nIn Umlauf kommen die Scheine allerdings erst Anfang der 2030er-Jahre, und zwar schrittweise. Wer heute Euro-Scheine besitzt, muss sie nicht umtauschen: Das alte Geld bleibt gültig.",
+     "vokabeln": [
+      {
+       "de": "aussehen",
+       "im_text": "aussehen",
+       "erkl": "eine bestimmte Form und Farbe haben"
+      },
+      {
+       "de": "verfolgen",
+       "im_text": "verfolgen",
+       "erkl": "hier: etwas ansehen, während es passiert"
+      },
+      {
+       "de": "der Vorschlag",
+       "im_text": "Vorschläge",
+       "erkl": "eine Idee, die man anderen anbietet"
+      },
+      {
+       "de": "das Sicherheitsmerkmal",
+       "im_text": "Sicherheitsmerkmale",
+       "erkl": "ein Detail, an dem man echtes Geld erkennt"
+      },
+      {
+       "de": "die Fälschung",
+       "im_text": "Fälschungen",
+       "erkl": "eine Kopie, die echt aussehen soll"
+      },
+      {
+       "de": "schonen",
+       "im_text": "schont",
+       "erkl": "gut behandeln, nicht belasten"
+      },
+      {
+       "de": "in Umlauf kommen",
+       "im_text": "Umlauf",
+       "erkl": "anfangen, im Alltag benutzt zu werden"
+      },
+      {
+       "de": "schrittweise",
+       "im_text": "schrittweise",
+       "erkl": "langsam, Stück für Stück"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele Vorschläge gab es pro Thema?",
+       "optionen": [
+        "drei",
+        "fünf",
+        "zehn"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die neuen Scheine sollen schneller kaputtgehen.",
+       "richtig": false,
+       "erkl": "Sie sollen länger halten."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das alte Geld bleibt gültig.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum bekommen die neuen Scheine zusätzliche Sicherheitsmerkmale?",
+       "loesung": "Damit Fälschungen noch schwieriger werden."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wann kommen die Scheine in Umlauf?",
+         "Anfang der 2030er-Jahre"
+        ],
+        [
+         "Wie viele Menschen haben abgestimmt?",
+         "fast zehn Millionen"
+        ],
+        [
+         "Wo kann man die Vorstellung sehen?",
+         "live im Internet"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -ung, -heit, -keit",
+       "anweisung": "Bilde das Nomen mit Artikel.",
+       "items": [
+        {
+         "text": "fälschen → die ___",
+         "loesung": [
+          "Fälschung"
+         ]
+        },
+        {
+         "text": "sicher → die ___",
+         "loesung": [
+          "Sicherheit"
+         ]
+        },
+        {
+         "text": "gültig → die ___",
+         "loesung": [
+          "Gültigkeit"
+         ]
+        },
+        {
+         "text": "vorstellen → die ___",
+         "loesung": [
+          "Vorstellung"
+         ]
+        },
+        {
+         "text": "schwierig → die ___",
+         "loesung": [
+          "Schwierigkeit"
+         ]
+        }
+       ],
+       "regel": "Verb + -ung = Nomen (untersuchen → die Untersuchung). Adjektiv + -heit/-keit = Nomen (sicher → die Sicherheit, möglich → die Möglichkeit). Alle sind feminin."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Gleiche Bedeutung",
+       "anweisung": "Was bedeutet ungefähr dasselbe?",
+       "paare": [
+        [
+         "schrittweise",
+         "nach und nach"
+        ],
+        [
+         "allerdings",
+         "aber"
+        ],
+        [
+         "persönlich",
+         "selbst"
+        ],
+        [
+         "zusätzlich",
+         "extra"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Trennbare Verben",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Lagarde ___ das Design heute vor. (vorstellen)",
+         "loesung": [
+          "stellt"
+         ]
+        },
+        {
+         "text": "Die EZB gibt die Scheine erst später ___. (ausgeben)",
+         "loesung": [
+          "aus"
+         ]
+        },
+        {
+         "text": "Ich ___ mir die Präsentation live an. (ansehen)",
+         "loesung": [
+          "sehe"
+         ]
+        },
+        {
+         "text": "Man muss das alte Geld nicht ___. (umtauschen)",
+         "loesung": [
+          "umtauschen"
+         ]
+        }
+       ],
+       "regel": "Trennbare Verben: Im Hauptsatz steht die Vorsilbe am Ende (Sie stellt das Design vor). Mit Modalverb bleibt das Verb zusammen (Man muss nicht umtauschen)."
+      }
+     ],
+     "diskussion": [
+      "Welche Person oder welches Motiv würdest du auf einen Euro-Schein drucken? Warum?",
+      "Glaubst du, dass wir in 20 Jahren noch Bargeld benutzen?",
+      "Wie wichtig ist es, dass Bürger bei solchen Entscheidungen mitreden?"
+     ]
+    },
+    {
+     "kategorie": "Welt",
+     "titel": "G20-Gipfel in Miami: Weltpolitik im Golfresort",
+     "text": "Am Montag und Dienstag treffen sich die Staats- und Regierungschefs der G20 in Miami. Zu der Gruppe gehören 19 große Industrie- und Schwellenländer sowie die Europäische Union und die Afrikanische Union. Die USA haben in diesem Jahr den Vorsitz. Deshalb ist Präsident Donald Trump Gastgeber – und das Treffen findet in seinem eigenen Golfresort in Doral statt, westlich von Miami.\n\nEin Land fehlt: Trump hat schon vor gut einem Jahr angekündigt, Südafrika nicht einzuladen. Erwartet wird dagegen Chinas Präsident Xi Jinping; ein Gespräch zwischen ihm und Trump gilt als wahrscheinlich. Für die Menschen in Miami bedeutet der Gipfel vor allem eins: Wegen der Sicherheitsmaßnahmen sind bis Mittwoch zahlreiche Straßen gesperrt.",
+     "vokabeln": [
+      {
+       "de": "der Gipfel",
+       "im_text": "Gipfel",
+       "erkl": "hier: ein Treffen von sehr wichtigen Politikern"
+      },
+      {
+       "de": "das Schwellenland",
+       "im_text": "Schwellenländer",
+       "erkl": "ein Land, dessen Wirtschaft schnell wächst, das aber noch nicht ganz reich ist"
+      },
+      {
+       "de": "der Vorsitz",
+       "im_text": "Vorsitz",
+       "erkl": "die Leitung einer Gruppe"
+      },
+      {
+       "de": "ankündigen",
+       "im_text": "angekündigt",
+       "erkl": "vorher sagen, dass etwas passieren wird"
+      },
+      {
+       "de": "gelten als",
+       "im_text": "gilt als",
+       "erkl": "von vielen so gesehen werden"
+      },
+      {
+       "de": "die Sicherheitsmaßnahme",
+       "im_text": "Sicherheitsmaßnahmen",
+       "erkl": "etwas, das man tut, um Gefahr zu vermeiden"
+      },
+      {
+       "de": "zahlreich",
+       "im_text": "zahlreiche",
+       "erkl": "sehr viele"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Warum ist Trump Gastgeber?",
+       "optionen": [
+        "Weil die USA den Vorsitz haben.",
+        "Weil er die meisten Stimmen bekommen hat.",
+        "Weil Miami die größte Stadt der Welt ist."
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Südafrika wurde nicht eingeladen.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Treffen findet im Zentrum von Miami statt.",
+       "richtig": false,
+       "erkl": "Es findet in Trumps Golfresort in Doral statt, westlich von Miami."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was bedeutet der Gipfel für die Menschen in Miami?",
+       "loesung": "Viele Straßen sind wegen der Sicherheitsmaßnahmen bis Mittwoch gesperrt."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Gleiche Bedeutung",
+       "anweisung": "Was bedeutet ungefähr dasselbe?",
+       "paare": [
+        [
+         "zahlreich",
+         "sehr viele"
+        ],
+        [
+         "vor allem",
+         "besonders"
+        ],
+        [
+         "ankündigen",
+         "vorher sagen"
+        ],
+        [
+         "wahrscheinlich",
+         "vermutlich"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "wenn-Sätze",
+       "anweisung": "Wähle die richtige Reihenfolge.",
+       "items": [
+        {
+         "text": "Wenn die Straßen gesperrt sind, … mit dem Bus.",
+         "optionen": [
+          "fahre ich",
+          "ich fahre"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Wenn Xi kommt, … mit ihm sprechen.",
+         "optionen": [
+          "Trump wird",
+          "wird Trump"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Wenn die Länder sich einigen, … das eine gute Nachricht.",
+         "optionen": [
+          "ist",
+          "es ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Wenn ich Zeit habe, … die Nachrichten.",
+         "optionen": [
+          "ich lese",
+          "lese ich"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Steht der wenn-Satz vorne, beginnt der Hauptsatz mit dem Verb: Wenn der Himmel klar ist, sieht man viele Sternschnuppen."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "als oder wenn?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "… ich das letzte Mal in Miami war, war es sehr heiß.",
+         "optionen": [
+          "Als",
+          "Wenn"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Immer … ein Gipfel stattfindet, gibt es Staus.",
+         "optionen": [
+          "als",
+          "wenn"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "… ich klein war, wollte ich Politiker werden.",
+         "optionen": [
+          "Wenn",
+          "Als"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "… die Chefs morgen fertig sind, gibt es eine Erklärung.",
+         "optionen": [
+          "Wenn",
+          "Als"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "als = ein Mal in der Vergangenheit. wenn = immer wieder (auch Vergangenheit) oder in der Zukunft/Gegenwart."
+      }
+     ],
+     "diskussion": [
+      "Sind große Gipfeltreffen sinnvoll oder vor allem Show?",
+      "Welche Themen sollten die G20 deiner Meinung nach besprechen?"
+     ]
+    },
+    {
+     "kategorie": "Universum",
+     "titel": "Geminiden: Sternschnuppen-Höhepunkt und ein rätselhafter Meteor",
+     "text": "Wer in den vergangenen Nächten bei klarem Himmel nach oben geschaut hat, konnte viele Sternschnuppen entdecken. Der Meteorstrom der Geminiden erreicht jedes Jahr Mitte Dezember seinen Höhepunkt – dieses Jahr in der Nacht von Sonntag auf Montag. Unter idealen Bedingungen sind bis zu 150 Meteore pro Stunde möglich. Für die Beobachtung braucht man kein Teleskop – nur Geduld, warme Kleidung und einen dunklen Ort ohne Straßenlaternen. Die Teilchen stammen vermutlich vom Asteroiden Phaethon und verglühen in der Erdatmosphäre.\n\nPassend dazu gibt es neue Forschungsergebnisse aus Tschechien. Astronomen haben die Flugbahn eines einzelnen Geminiden-Meteors genau ausgewertet. Überraschend war, wie stark er beim Eintritt in die Atmosphäre abgebremst wurde. Die Ergebnisse sind in der Fachzeitschrift „Astronomy & Astrophysics“ erschienen.",
+     "vokabeln": [
+      {
+       "de": "der Meteorstrom",
+       "im_text": "Meteorstrom",
+       "erkl": "viele Sternschnuppen, die jedes Jahr zur gleichen Zeit kommen"
+      },
+      {
+       "de": "die Bedingung",
+       "im_text": "Bedingungen",
+       "erkl": "die Situation, die man für etwas braucht"
+      },
+      {
+       "de": "die Straßenlaterne",
+       "im_text": "Straßenlaternen",
+       "erkl": "eine Lampe an der Straße"
+      },
+      {
+       "de": "vermutlich",
+       "im_text": "vermutlich",
+       "erkl": "wahrscheinlich"
+      },
+      {
+       "de": "verglühen",
+       "im_text": "verglühen",
+       "erkl": "durch Hitze hell leuchten und dann verschwinden"
+      },
+      {
+       "de": "auswerten",
+       "im_text": "ausgewertet",
+       "erkl": "Daten genau analysieren"
+      },
+      {
+       "de": "abbremsen",
+       "im_text": "abgebremst",
+       "erkl": "langsamer machen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wann war der Höhepunkt dieses Jahr?",
+       "optionen": [
+        "in der Nacht auf Samstag",
+        "in der Nacht von Sonntag auf Montag",
+        "am 24. Dezember"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Man braucht ein Teleskop.",
+       "richtig": false,
+       "erkl": "Man braucht nur Geduld, warme Kleidung und einen dunklen Ort."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die tschechischen Astronomen haben einen einzelnen Meteor untersucht.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was hat die Forscher überrascht?",
+       "loesung": "Wie stark der Meteor beim Eintritt in die Atmosphäre abgebremst wurde."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -ung, -heit, -keit",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "beobachten → die ___",
+         "loesung": [
+          "Beobachtung"
+         ]
+        },
+        {
+         "text": "untersuchen → die ___",
+         "loesung": [
+          "Untersuchung"
+         ]
+        },
+        {
+         "text": "dunkel → die ___",
+         "loesung": [
+          "Dunkelheit"
+         ]
+        },
+        {
+         "text": "möglich → die ___",
+         "loesung": [
+          "Möglichkeit"
+         ]
+        },
+        {
+         "text": "entdecken → die ___",
+         "loesung": [
+          "Entdeckung"
+         ]
+        }
+       ],
+       "regel": "Verb + -ung = Nomen (untersuchen → die Untersuchung). Adjektiv + -heit/-keit = Nomen (sicher → die Sicherheit, möglich → die Möglichkeit). Alle sind feminin."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden: nach dem wenn-Satz",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Wenn",
+          "der",
+          "Himmel",
+          "klar",
+          "ist,",
+          "man",
+          "sieht",
+          "viele",
+          "Sternschnuppen."
+         ],
+         "fehler": 6,
+         "korrektur": "Wenn der Himmel klar ist, sieht man viele Sternschnuppen.",
+         "erkl": "Steht der wenn-Satz vorne, beginnt der Hauptsatz mit dem Verb: Wenn der Himmel klar ist, sieht man viele Sternschnuppen."
+        },
+        {
+         "woerter": [
+          "Wenn",
+          "es",
+          "bewölkt",
+          "ist,",
+          "wir",
+          "bleiben",
+          "zu",
+          "Hause."
+         ],
+         "fehler": 5,
+         "korrektur": "Wenn es bewölkt ist, bleiben wir zu Hause.",
+         "erkl": "Steht der wenn-Satz vorne, beginnt der Hauptsatz mit dem Verb: Wenn der Himmel klar ist, sieht man viele Sternschnuppen."
+        },
+        {
+         "woerter": [
+          "Wenn",
+          "ich",
+          "Zeit",
+          "habe,",
+          "ich",
+          "fahre",
+          "in",
+          "die",
+          "Berge."
+         ],
+         "fehler": 5,
+         "korrektur": "Wenn ich Zeit habe, fahre ich in die Berge.",
+         "erkl": "Steht der wenn-Satz vorne, beginnt der Hauptsatz mit dem Verb: Wenn der Himmel klar ist, sieht man viele Sternschnuppen."
+        }
+       ],
+       "regel": "Steht der wenn-Satz vorne, beginnt der Hauptsatz mit dem Verb: Wenn der Himmel klar ist, sieht man viele Sternschnuppen."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Trennbare Verben im Perfekt",
+       "anweisung": "Schreib das Partizip II.",
+       "items": [
+        {
+         "text": "Ich bin um drei Uhr ___. (aufstehen)",
+         "loesung": [
+          "aufgestanden"
+         ]
+        },
+        {
+         "text": "Wir haben lange zum Himmel ___. (hinaufschauen)",
+         "loesung": [
+          "hinaufgeschaut"
+         ]
+        },
+        {
+         "text": "Die Forscher haben die Daten ___. (auswerten)",
+         "loesung": [
+          "ausgewertet"
+         ]
+        },
+        {
+         "text": "Das Licht ist plötzlich ___. (ausgehen)",
+         "loesung": [
+          "ausgegangen"
+         ]
+        }
+       ],
+       "regel": "Trennbare Verben: Vorsilbe + ge + Stamm: auf-ge-standen, aus-ge-wertet."
+      }
+     ],
+     "diskussion": [
+      "Hast du schon einmal beim Zelten Sternschnuppen beobachtet?",
+      "Würdest du gern einmal ins All fliegen? Warum (nicht)?"
+     ]
+    },
+    {
+     "kategorie": "Fußball",
+     "titel": "Bundesliga: Dortmund siegt 4:2 und ist Tabellenführer",
+     "text": "Borussia Dortmund hat am Samstag zu Hause gegen den FC Augsburg mit 4:2 gewonnen. Auffällig war, dass viele Tore nach Standardsituationen fielen, also nach Ecken und Freistößen. Ein Treffer war sogar ein Eigentor des Augsburgers Juma Bah. Die anderen Dortmunder Tore erzielten Fabio Silva, Felix Nmecha und Serhou Guirassy. Für Augsburg waren Anton Kade und Fabian Rieder erfolgreich.\n\nDurch den Heimsieg führt Dortmund die Tabelle an. Vor dem Sonntagsspiel des FC Bayern lag der BVB vier Punkte vor dem Rekordmeister. Für die Dortmunder Fans ist das ein schönes Gefühl kurz vor Weihnachten – die Saison ist allerdings noch lang. Bis zum Saisonende im Mai stehen noch mehr als zwanzig Spieltage auf dem Programm.",
+     "vokabeln": [
+      {
+       "de": "auffällig",
+       "im_text": "Auffällig",
+       "erkl": "so, dass man es sofort bemerkt"
+      },
+      {
+       "de": "die Standardsituation",
+       "im_text": "Standardsituationen",
+       "erkl": "im Fußball: Ecke oder Freistoß"
+      },
+      {
+       "de": "das Eigentor",
+       "im_text": "Eigentor",
+       "erkl": "ein Tor ins eigene Netz – ein Punkt für die anderen"
+      },
+      {
+       "de": "erzielen",
+       "im_text": "erzielten",
+       "erkl": "hier: ein Tor schießen"
+      },
+      {
+       "de": "erfolgreich",
+       "im_text": "erfolgreich",
+       "erkl": "mit Erfolg; hier: Sie haben getroffen."
+      },
+      {
+       "de": "anführen",
+       "im_text": "führt Dortmund die Tabelle an",
+       "erkl": "auf dem ersten Platz stehen"
+      },
+      {
+       "de": "der Rekordmeister",
+       "im_text": "Rekordmeister",
+       "erkl": "die Mannschaft mit den meisten Meistertiteln"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer hat das Eigentor geschossen?",
+       "optionen": [
+        "Anton Kade",
+        "Juma Bah",
+        "Fabio Silva"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Dortmund hat auswärts gewonnen.",
+       "richtig": false,
+       "erkl": "Dortmund hat zu Hause gewonnen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Vor dem Spiel der Bayern hatte Dortmund vier Punkte Vorsprung.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie viele Spieltage gibt es noch bis zum Saisonende?",
+       "loesung": "Mehr als zwanzig."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wer war für Augsburg erfolgreich?",
+         "Kade und Rieder"
+        ],
+        [
+         "Wann endet die Saison?",
+         "im Mai"
+        ],
+        [
+         "Wie viele Tore hat Dortmund geschossen?",
+         "vier"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Fußball-Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Heimsieg",
+         "ein Sieg im eigenen Stadion"
+        ],
+        [
+         "der Vorsprung",
+         "so viele Punkte mehr als die anderen"
+        ],
+        [
+         "der Spieltag",
+         "alle Spiele einer Runde"
+        ],
+        [
+         "der Treffer",
+         "ein Tor"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle das Hilfsverb.",
+       "items": [
+        {
+         "text": "Dortmund … gewonnen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Viele Tore … nach Standards gefallen.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Der Ball … ins eigene Tor gegangen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Der Schiedsrichter … den Spieler mit Gelb bestraft.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (11.12.): bestrafen + Akkusativ, Perfekt mit „haben“. Perfekt mit „sein“: Bewegung oder Veränderung (gehen, fallen, ausscheiden, aufstehen). Mit „haben“: die meisten anderen Verben (gewinnen, leiten, bestrafen)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Trennbare Verben",
+       "anweisung": "Schreib die Vorsilbe.",
+       "items": [
+        {
+         "text": "Dortmund führt die Tabelle ___. (anführen)",
+         "loesung": [
+          "an"
+         ]
+        },
+        {
+         "text": "Die Saison hört im Mai ___. (aufhören)",
+         "loesung": [
+          "auf"
+         ]
+        },
+        {
+         "text": "Nach dem Spiel ruhen sich die Spieler ___. (sich ausruhen)",
+         "loesung": [
+          "aus"
+         ]
+        },
+        {
+         "text": "Bayern holt hoffentlich ___. (aufholen)",
+         "loesung": [
+          "auf"
+         ]
+        }
+       ],
+       "regel": "Trennbare Verben: Im Hauptsatz steht die Vorsilbe am Ende: Dortmund führt die Tabelle an."
+      }
+     ],
+     "diskussion": [
+      "Wird Dortmund deiner Meinung nach Meister? Warum (nicht)?",
+      "Sind Standardsituationen im modernen Fußball wichtiger geworden?"
+     ]
+    },
+    {
+     "kategorie": "Geschichte",
+     "titel": "Archäologie: 750 Jahre altes Brot im Amazonas",
+     "text": "Im Amazonasgebiet stoßen Menschen seit Langem auf seltsame dunkle Klumpen im Boden. Viele hielten sie für Pilze. Eine neue Studie in der Fachzeitschrift „Science“ zeigt nun: Es handelt sich um Brot, das indigene Gemeinschaften hergestellt haben.\n\nEin Team unter der Leitung der Archäologin Laura Furquim von der Universität São Paulo hat 44 dieser Funde untersucht. Mit der Radiokarbonmethode bestimmten die Forschenden ihr Alter: Die ältesten Brote sind rund 750 Jahre alt, stammen also etwa aus der Zeit um 1200. Die jüngsten sind dagegen erst im 20. Jahrhundert entstanden. Eine Analyse der Stärke zeigte, woraus die Brote bestehen: unter anderem aus Maniok, Mais und Palmfrüchten. Die Funde zeigen, wie vielfältig die Ernährung im Amazonas schon vor Jahrhunderten war.",
+     "vokabeln": [
+      {
+       "de": "stoßen auf",
+       "im_text": "stoßen",
+       "erkl": "etwas zufällig finden"
+      },
+      {
+       "de": "halten für",
+       "im_text": "hielten",
+       "erkl": "glauben, dass etwas so ist"
+      },
+      {
+       "de": "sich handeln um",
+       "im_text": "handelt sich um",
+       "erkl": "etwas ist …"
+      },
+      {
+       "de": "herstellen",
+       "im_text": "hergestellt",
+       "erkl": "produzieren, machen"
+      },
+      {
+       "de": "der Fund",
+       "im_text": "Funde",
+       "erkl": "etwas, das man gefunden hat"
+      },
+      {
+       "de": "bestimmen",
+       "im_text": "bestimmten",
+       "erkl": "hier: genau feststellen"
+      },
+      {
+       "de": "die Stärke",
+       "im_text": "Stärke",
+       "erkl": "hier: ein Stoff in Pflanzen, zum Beispiel in Kartoffeln und Mais"
+      },
+      {
+       "de": "vielfältig",
+       "im_text": "vielfältig",
+       "erkl": "mit vielen verschiedenen Arten"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wofür hielten viele die Klumpen?",
+       "optionen": [
+        "für Steine",
+        "für Pilze",
+        "für Knochen"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Alle Brote sind etwa 750 Jahre alt.",
+       "richtig": false,
+       "erkl": "Die jüngsten sind erst im 20. Jahrhundert entstanden."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Team hat 44 Funde untersucht.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie haben die Forschenden das Alter bestimmt?",
+       "loesung": "Mit der Radiokarbonmethode."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wer leitete das Team?",
+         "Laura Furquim"
+        ],
+        [
+         "Wo ist die Studie erschienen?",
+         "in „Science“"
+        ],
+        [
+         "Woraus bestehen die Brote?",
+         "u. a. aus Maniok, Mais und Palmfrüchten"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Verben mit Präposition",
+       "anweisung": "Schreib die Präposition.",
+       "items": [
+        {
+         "text": "Menschen stoßen ___ seltsame Klumpen.",
+         "loesung": [
+          "auf"
+         ]
+        },
+        {
+         "text": "Viele hielten sie ___ Pilze.",
+         "loesung": [
+          "für"
+         ]
+        },
+        {
+         "text": "Es handelt sich ___ Brot.",
+         "loesung": [
+          "um"
+         ]
+        },
+        {
+         "text": "Die Brote bestehen ___ Maniok und Mais.",
+         "loesung": [
+          "aus"
+         ]
+        }
+       ],
+       "regel": "stoßen auf + Akk., halten für + Akk., sich handeln um + Akk., bestehen aus + Dativ."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -ung, -heit, -keit",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "untersuchen → die ___",
+         "loesung": [
+          "Untersuchung"
+         ]
+        },
+        {
+         "text": "leiten → die ___",
+         "loesung": [
+          "Leitung"
+         ]
+        },
+        {
+         "text": "ernähren → die ___",
+         "loesung": [
+          "Ernährung"
+         ]
+        },
+        {
+         "text": "selten → die ___",
+         "loesung": [
+          "Seltenheit"
+         ]
+        },
+        {
+         "text": "möglich → die ___",
+         "loesung": [
+          "Möglichkeit"
+         ]
+        }
+       ],
+       "regel": "Verb + -ung = Nomen (untersuchen → die Untersuchung). Adjektiv + -heit/-keit = Nomen (sicher → die Sicherheit, möglich → die Möglichkeit). Alle sind feminin."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "als oder wenn?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "… die Forscher die Proben untersuchten, waren sie überrascht.",
+         "optionen": [
+          "Als",
+          "Wenn"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "… man im Amazonas gräbt, findet man manchmal solche Klumpen.",
+         "optionen": [
+          "Als",
+          "Wenn"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "… ich ein Kind war, habe ich mit meiner Oma Brot gebacken.",
+         "optionen": [
+          "Wenn",
+          "Als"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Immer … ich Brot backe, riecht die Küche gut.",
+         "optionen": [
+          "als",
+          "wenn"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "als = ein Mal in der Vergangenheit. wenn = immer wieder oder in Gegenwart/Zukunft."
+      }
+     ],
+     "diskussion": [
+      "Welche traditionellen Lebensmittel gibt es in deiner Region?",
+      "Warum hat man die Brote wohl so lange für Pilze gehalten?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-08",
    "nachrichten": [
     {

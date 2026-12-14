@@ -4,6 +4,900 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-14",
+   "nachrichten": [
+    {
+     "kategorie": "Europa",
+     "titel": "Neue Euro-Scheine: Heute kommt das Design",
+     "text": "Am Montagabend zeigt die Europäische Zentralbank (EZB) in Frankfurt die neuen Euro-Scheine. Präsidentin Christine Lagarde stellt das Design selbst vor. Es gibt zwei Themen zur Auswahl: „Europäische Kultur“ und „Flüsse und Vögel“. Fast zehn Millionen Menschen haben in einer Online-Umfrage ihre Meinung gesagt.\n\nDie neuen Scheine sind sicherer. Kriminelle können sie dann schwerer fälschen. Außerdem halten sie länger. Das ist gut für die Umwelt. Die Scheine kommen aber erst Anfang der 2030er-Jahre. Das alte Geld muss man nicht umtauschen.",
+     "vokabeln": [
+      {
+       "de": "vorstellen",
+       "im_text": "stellt das Design selbst vor",
+       "erkl": "etwas Neues zum ersten Mal zeigen"
+      },
+      {
+       "de": "die Auswahl",
+       "im_text": "Auswahl",
+       "erkl": "mehrere Möglichkeiten; man nimmt eine davon"
+      },
+      {
+       "de": "die Umfrage",
+       "im_text": "Umfrage",
+       "erkl": "viele Menschen bekommen Fragen und antworten"
+      },
+      {
+       "de": "der Kriminelle",
+       "im_text": "Kriminelle",
+       "erkl": "eine Person, die gegen das Gesetz handelt"
+      },
+      {
+       "de": "fälschen",
+       "im_text": "fälschen",
+       "erkl": "eine Kopie machen, die echt aussehen soll"
+      },
+      {
+       "de": "die Umwelt",
+       "im_text": "Umwelt",
+       "erkl": "die Natur um uns: Luft, Wasser, Pflanzen und Tiere"
+      },
+      {
+       "de": "umtauschen",
+       "im_text": "umtauschen",
+       "erkl": "etwas zurückgeben und etwas anderes dafür bekommen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer stellt das Design vor?",
+       "optionen": [
+        "eine Künstlerin",
+        "Christine Lagarde",
+        "der deutsche Finanzminister"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die neuen Scheine gibt es ab nächstem Monat.",
+       "richtig": false,
+       "erkl": "Sie kommen erst Anfang der 2030er-Jahre."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Man muss das alte Geld nicht umtauschen.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum sind die neuen Scheine gut für die Umwelt?",
+       "loesung": "Weil sie länger halten."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wo zeigt die EZB die Scheine?",
+         "in Frankfurt"
+        ],
+        [
+         "Wie viele Menschen haben mitgemacht?",
+         "fast zehn Millionen"
+        ],
+        [
+         "Wann kommen die Scheine?",
+         "Anfang der 2030er-Jahre"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Nomen auf -ung",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "meinen → die ___",
+         "loesung": [
+          "Meinung"
+         ]
+        },
+        {
+         "text": "fälschen → die ___",
+         "loesung": [
+          "Fälschung"
+         ]
+        },
+        {
+         "text": "zahlen → die ___",
+         "loesung": [
+          "Zahlung"
+         ]
+        },
+        {
+         "text": "entscheiden → die ___",
+         "loesung": [
+          "Entscheidung"
+         ]
+        }
+       ],
+       "regel": "Aus vielen Verben macht man Nomen mit -ung. Sie sind immer feminin: die."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Rund ums Geld",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Bargeld",
+         "Münzen und Scheine"
+        ],
+        [
+         "die Karte",
+         "damit bezahlt man ohne Bargeld"
+        ],
+        [
+         "die Münze",
+         "Geld aus Metall"
+        ],
+        [
+         "der Schein",
+         "Geld aus Papier"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Nomen auf -heit und -keit",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "sicher → die ___",
+         "loesung": [
+          "Sicherheit"
+         ]
+        },
+        {
+         "text": "möglich → die ___",
+         "loesung": [
+          "Möglichkeit"
+         ]
+        },
+        {
+         "text": "schön → die ___",
+         "loesung": [
+          "Schönheit"
+         ]
+        },
+        {
+         "text": "ehrlich → die ___",
+         "loesung": [
+          "Ehrlichkeit"
+         ]
+        }
+       ],
+       "regel": "Aus Adjektiven werden Nomen mit -heit oder -keit (-keit oft nach -lich, -ig, -bar). Immer feminin: die."
+      }
+     ],
+     "diskussion": [
+      "Was möchtest du auf einem Euro-Schein sehen?",
+      "Bezahlst du lieber bar oder mit Karte? Warum?",
+      "Braucht man in Zukunft noch Bargeld?"
+     ]
+    },
+    {
+     "kategorie": "Welt",
+     "titel": "G20: Ein großes Treffen in Miami",
+     "text": "Heute und morgen treffen sich die Chefs der wichtigsten Wirtschaftsländer in Miami. Die Gruppe heißt G20. Zu ihr gehören 19 Länder, die Europäische Union und die Afrikanische Union. Gastgeber ist US-Präsident Donald Trump. Das Treffen findet in seinem Golfhotel in Doral bei Miami statt.\n\nSüdafrika ist dieses Jahr nicht eingeladen. Trump hat das schon vor einem Jahr entschieden. Auch Chinas Präsident Xi Jinping kommt wahrscheinlich nach Miami. Für die Autofahrer in Miami ist es schwierig: Die Polizei sperrt bis Mittwoch viele Straßen.",
+     "vokabeln": [
+      {
+       "de": "sich treffen",
+       "im_text": "treffen sich",
+       "erkl": "zusammenkommen"
+      },
+      {
+       "de": "gehören zu",
+       "im_text": "gehören",
+       "erkl": "ein Teil von etwas sein"
+      },
+      {
+       "de": "der Gastgeber",
+       "im_text": "Gastgeber",
+       "erkl": "die Person, die Gäste einlädt"
+      },
+      {
+       "de": "einladen",
+       "im_text": "eingeladen",
+       "erkl": "jemanden bitten zu kommen"
+      },
+      {
+       "de": "entscheiden",
+       "im_text": "entschieden",
+       "erkl": "nach dem Überlegen sagen, was man macht"
+      },
+      {
+       "de": "wahrscheinlich",
+       "im_text": "wahrscheinlich",
+       "erkl": "fast sicher, aber nicht ganz"
+      },
+      {
+       "de": "sperren",
+       "im_text": "sperrt",
+       "erkl": "zumachen; man darf nicht durchfahren"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo findet das Treffen statt?",
+       "optionen": [
+        "im Weißen Haus",
+        "in einem Golfhotel",
+        "in einem Stadion"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Südafrika ist dieses Jahr dabei.",
+       "richtig": false,
+       "erkl": "Südafrika ist nicht eingeladen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Europäische Union gehört zur G20.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum ist es für Autofahrer in Miami schwierig?",
+       "loesung": "Die Polizei sperrt bis Mittwoch viele Straßen."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt: das Partizip",
+       "anweisung": "Schreib das Partizip.",
+       "items": [
+        {
+         "text": "entscheiden → Trump hat ___.",
+         "loesung": [
+          "entschieden"
+         ]
+        },
+        {
+         "text": "einladen → Südafrika ist nicht ___.",
+         "loesung": [
+          "eingeladen"
+         ]
+        },
+        {
+         "text": "treffen → Die Chefs haben sich ___.",
+         "loesung": [
+          "getroffen"
+         ]
+        },
+        {
+         "text": "sprechen → Sie haben über Handel ___.",
+         "loesung": [
+          "gesprochen"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wer macht was?",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Gastgeber",
+         "lädt die Gäste ein"
+        ],
+        [
+         "die Polizei",
+         "sperrt die Straßen"
+        ],
+        [
+         "die Chefs",
+         "sprechen über Handel"
+        ],
+        [
+         "die Autofahrer",
+         "stehen im Stau"
+        ]
+       ]
+      },
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden: weil und dass",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Die",
+          "Straßen",
+          "sind",
+          "zu,",
+          "weil",
+          "die",
+          "Polizei",
+          "sperrt",
+          "sie."
+         ],
+         "fehler": 7,
+         "korrektur": "Die Straßen sind zu, weil die Polizei sie sperrt.",
+         "erkl": "Im weil-Satz steht das Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Xi",
+          "kommt,",
+          "weil",
+          "er",
+          "will",
+          "Trump",
+          "treffen."
+         ],
+         "fehler": 4,
+         "korrektur": "Xi kommt, weil er Trump treffen will.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb ganz am Ende."
+        },
+        {
+         "woerter": [
+          "Ich",
+          "finde",
+          "gut,",
+          "dass",
+          "die",
+          "Länder",
+          "sprechen",
+          "miteinander."
+         ],
+         "fehler": 6,
+         "korrektur": "Ich finde gut, dass die Länder miteinander sprechen.",
+         "erkl": "Im dass-Satz steht das Verb am Ende."
+        }
+       ],
+       "regel": "Wiederholung (08.12.): Im dass-Satz und im weil-Satz steht das konjugierte Verb ganz am Ende: Ich glaube, dass er kommt."
+      }
+     ],
+     "diskussion": [
+      "Welches Problem sollen die Länder zusammen lösen?",
+      "Ist es gut, dass sich die Chefs persönlich treffen?"
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Sternschnuppen: Die Geminiden sind da",
+     "text": "Jedes Jahr im Dezember sieht man am Himmel besonders viele Sternschnuppen. Sie heißen Geminiden. Sie kommen scheinbar aus dem Sternbild Zwillinge – auf Latein „Gemini“. Der Höhepunkt ist genau jetzt: in der Nacht auf Montag und heute Nacht. Bei klarem Himmel sieht man bis zu 150 Sternschnuppen pro Stunde.\n\nEine Sternschnuppe ist kein Stern. Es ist ein kleines Stück Staub. Der Staub kommt wahrscheinlich von einem Asteroiden mit dem Namen Phaethon. Er verbrennt in der Luft und leuchtet hell. Ein Fernrohr braucht man nicht – nur warme Kleidung und Geduld.",
+     "vokabeln": [
+      {
+       "de": "die Sternschnuppe",
+       "im_text": "Sternschnuppen",
+       "erkl": "ein helles Licht, das schnell über den Himmel fliegt"
+      },
+      {
+       "de": "das Sternbild",
+       "im_text": "Sternbild",
+       "erkl": "eine Gruppe von Sternen mit einem Namen"
+      },
+      {
+       "de": "der Höhepunkt",
+       "im_text": "Höhepunkt",
+       "erkl": "die beste, stärkste Zeit"
+      },
+      {
+       "de": "klar",
+       "im_text": "klarem",
+       "erkl": "hier: ohne Wolken"
+      },
+      {
+       "de": "der Staub",
+       "im_text": "Staub",
+       "erkl": "ganz kleine Stücke, wie Sand oder Schmutz"
+      },
+      {
+       "de": "verbrennen",
+       "im_text": "verbrennt",
+       "erkl": "im Feuer kaputtgehen"
+      },
+      {
+       "de": "die Geduld",
+       "im_text": "Geduld",
+       "erkl": "ruhig warten können"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Woher kommt der Name „Geminiden“?",
+       "optionen": [
+        "von einem Forscher",
+        "vom Sternbild Zwillinge",
+        "von einer Stadt"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Eine Sternschnuppe ist ein kleiner Stern.",
+       "richtig": false,
+       "erkl": "Es ist ein kleines Stück Staub."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Man braucht kein Fernrohr.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was braucht man, um die Sternschnuppen zu sehen?",
+       "loesung": "Einen klaren Himmel, warme Kleidung und Geduld."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "klar",
+         "bewölkt"
+        ],
+        [
+         "hell",
+         "dunkel"
+        ],
+        [
+         "warm",
+         "kalt"
+        ],
+        [
+         "viele",
+         "wenige"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Nomen auf -heit und -keit",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "dunkel → die ___",
+         "loesung": [
+          "Dunkelheit"
+         ]
+        },
+        {
+         "text": "hell → die ___",
+         "loesung": [
+          "Helligkeit"
+         ]
+        },
+        {
+         "text": "möglich → die ___",
+         "loesung": [
+          "Möglichkeit"
+         ]
+        },
+        {
+         "text": "schön → die ___",
+         "loesung": [
+          "Schönheit"
+         ]
+        }
+       ],
+       "regel": "Aus Adjektiven werden Nomen mit -heit oder -keit (-keit oft nach -ig, -lich, -bar). Ausnahme: hell → die Helligkeit."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (08.12.): es gibt / es gab",
+       "anweisung": "Schreib die richtige Form.",
+       "items": [
+        {
+         "text": "Heute ___ es viele Sternschnuppen. (Präsens)",
+         "loesung": [
+          "gibt"
+         ]
+        },
+        {
+         "text": "Gestern ___ es auch viele. (Vergangenheit)",
+         "loesung": [
+          "gab"
+         ]
+        },
+        {
+         "text": "Ich ___ gestern lange zum Himmel geschaut. (Perfekt)",
+         "loesung": [
+          "habe"
+         ]
+        }
+       ],
+       "regel": "es gibt = Präsens, es gab = Vergangenheit."
+      }
+     ],
+     "diskussion": [
+      "Hast du schon einmal Sternschnuppen gesehen? Wo?",
+      "Interessierst du dich für das Weltall? Warum (nicht)?"
+     ]
+    },
+    {
+     "kategorie": "Geschichte",
+     "titel": "Brot statt Pilz: Ein Rätsel im Amazonas",
+     "text": "Im Amazonasgebiet in Südamerika haben Menschen schon oft dunkle, harte Klumpen in der Erde gefunden. Lange hat man gedacht: Das sind Pilze. Jetzt zeigt eine neue Studie: Es ist Brot! Forscher aus Brasilien und Deutschland haben 44 Klumpen genau untersucht.\n\nDie ältesten Brote sind ungefähr 750 Jahre alt. Indigene Menschen haben sie aus Maniok, Mais und Palmfrüchten gemacht. Die Brote sind sehr lange in der Erde geblieben. Die Studie ist in der Fachzeitschrift „Science“ erschienen.",
+     "vokabeln": [
+      {
+       "de": "der Klumpen",
+       "im_text": "Klumpen",
+       "erkl": "ein Stück ohne klare Form"
+      },
+      {
+       "de": "der Pilz",
+       "im_text": "Pilze",
+       "erkl": "wächst im Wald, hat oft einen Hut, ist keine Pflanze"
+      },
+      {
+       "de": "die Studie",
+       "im_text": "Studie",
+       "erkl": "eine wissenschaftliche Arbeit"
+      },
+      {
+       "de": "untersuchen",
+       "im_text": "untersucht",
+       "erkl": "genau prüfen und ansehen"
+      },
+      {
+       "de": "indigen",
+       "im_text": "Indigene",
+       "erkl": "zu den ersten Menschen eines Gebiets gehörend"
+      },
+      {
+       "de": "die Fachzeitschrift",
+       "im_text": "Fachzeitschrift",
+       "erkl": "eine Zeitschrift für Experten"
+      },
+      {
+       "de": "erscheinen",
+       "im_text": "erschienen",
+       "erkl": "hier: veröffentlicht werden; man kann es lesen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was hat man lange gedacht?",
+       "optionen": [
+        "Die Klumpen sind Steine.",
+        "Die Klumpen sind Pilze.",
+        "Die Klumpen sind Fleisch."
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Forscher haben 44 Klumpen untersucht.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Brote sind ungefähr 75 Jahre alt.",
+       "richtig": false,
+       "erkl": "Die ältesten sind ungefähr 750 Jahre alt."
+      },
+      {
+       "typ": "offen",
+       "frage": "Woraus haben die Menschen das Brot gemacht?",
+       "loesung": "Aus Maniok, Mais und Palmfrüchten."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Nomen auf -ung",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "untersuchen → die ___",
+         "loesung": [
+          "Untersuchung"
+         ]
+        },
+        {
+         "text": "forschen → die ___",
+         "loesung": [
+          "Forschung"
+         ]
+        },
+        {
+         "text": "entdecken → die ___",
+         "loesung": [
+          "Entdeckung"
+         ]
+        },
+        {
+         "text": "erklären → die ___",
+         "loesung": [
+          "Erklärung"
+         ]
+        }
+       ],
+       "regel": "Verb + -ung = Nomen. Immer feminin: die Untersuchung."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Lebensmittel",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Mais",
+         "gelbe Körner"
+        ],
+        [
+         "der Maniok",
+         "eine dicke Wurzel"
+        ],
+        [
+         "die Palmfrucht",
+         "wächst an einer Palme"
+        ],
+        [
+         "das Mehl",
+         "daraus macht man Teig"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Die Brote … lange in der Erde geblieben.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Forscher … 44 Klumpen untersucht.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Studie … in „Science“ erschienen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ich … gestern Pizza gegessen.",
+         "optionen": [
+          "habe",
+          "bin"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Perfekt = haben/sein + Partizip II. Mit „sein“: Bewegung oder Veränderung (fahren, gehen, bleiben, erscheinen, einschlafen). Sonst meistens „haben“."
+      }
+     ],
+     "diskussion": [
+      "Welches Brot isst du am liebsten?",
+      "Was glaubst du: Warum hat man die Brote so lange für Pilze gehalten?"
+     ]
+    },
+    {
+     "kategorie": "Fußball",
+     "titel": "Bundesliga: Dortmund gewinnt 4:2 gegen Augsburg",
+     "text": "Am Samstag hat Borussia Dortmund zu Hause gegen den FC Augsburg 4:2 gewonnen. Das Besondere: Viele Tore sind nach Standards gefallen, also nach Ecken oder Freistößen. Ein Tor ist sogar ein Eigentor von Augsburgs Spieler Juma Bah gewesen. Für Dortmund haben außerdem Fabio Silva, Felix Nmecha und Serhou Guirassy getroffen. Für Augsburg haben Anton Kade und Fabian Rieder getroffen.\n\nMit dem Sieg ist Dortmund Tabellenführer. Vor dem Spiel der Bayern am Sonntag hat Dortmund vier Punkte mehr gehabt. Die Fans hoffen jetzt auf die Meisterschaft.",
+     "vokabeln": [
+      {
+       "de": "zu Hause",
+       "im_text": "zu Hause",
+       "erkl": "hier: im eigenen Stadion"
+      },
+      {
+       "de": "der Standard",
+       "im_text": "Standards",
+       "erkl": "im Fußball: Ecke oder Freistoß"
+      },
+      {
+       "de": "das Eigentor",
+       "im_text": "Eigentor",
+       "erkl": "ein Tor ins eigene Netz – ein Punkt für die anderen"
+      },
+      {
+       "de": "treffen",
+       "im_text": "getroffen",
+       "erkl": "hier: ein Tor schießen"
+      },
+      {
+       "de": "der Sieg",
+       "im_text": "Sieg",
+       "erkl": "das Gewinnen"
+      },
+      {
+       "de": "der Tabellenführer",
+       "im_text": "Tabellenführer",
+       "erkl": "die Mannschaft auf Platz eins"
+      },
+      {
+       "de": "die Meisterschaft",
+       "im_text": "Meisterschaft",
+       "erkl": "der Titel für die beste Mannschaft der Saison"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer hat das Eigentor geschossen?",
+       "optionen": [
+        "Serhou Guirassy",
+        "Juma Bah",
+        "Felix Nmecha"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Dortmund hat auswärts gespielt.",
+       "richtig": false,
+       "erkl": "Dortmund hat zu Hause gespielt."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Dortmund ist jetzt Tabellenführer.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was sind Standards?",
+       "loesung": "Ecken oder Freistöße."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wann war das Spiel?",
+         "am Samstag"
+        ],
+        [
+         "Wie viele Punkte mehr hat Dortmund vor Sonntag gehabt?",
+         "vier"
+        ],
+        [
+         "Wer hat für Augsburg getroffen?",
+         "Kade und Rieder"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wiederholung (10.12.): Runden im Turnier",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Achtelfinale",
+         "die Runde mit 16 Mannschaften"
+        ],
+        [
+         "das Viertelfinale",
+         "die Runde mit 8 Mannschaften"
+        ],
+        [
+         "das Halbfinale",
+         "die Runde mit 4 Mannschaften"
+        ],
+        [
+         "das Finale",
+         "das letzte Spiel"
+        ]
+       ]
+      },
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden: weil-Sätze",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Dortmund",
+          "ist",
+          "froh,",
+          "weil",
+          "die",
+          "Mannschaft",
+          "hat",
+          "gewonnen."
+         ],
+         "fehler": 6,
+         "korrektur": "Dortmund ist froh, weil die Mannschaft gewonnen hat.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Augsburg",
+          "hat",
+          "verloren,",
+          "weil",
+          "viele",
+          "Tore",
+          "sind",
+          "nach",
+          "Standards",
+          "gefallen."
+         ],
+         "fehler": 6,
+         "korrektur": "Augsburg hat verloren, weil viele Tore nach Standards gefallen sind.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Ich",
+          "spiele",
+          "Counter-Strike,",
+          "weil",
+          "es",
+          "macht",
+          "Spaß."
+         ],
+         "fehler": 5,
+         "korrektur": "Ich spiele Counter-Strike, weil es Spaß macht.",
+         "erkl": "Im weil-Satz steht das Verb am Ende."
+        }
+       ],
+       "regel": "Wiederholung (08.12.): Ich habe eine gute Note in Mathe, weil ich intelligent bin. Im weil-Satz steht das Verb am Ende."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (08.12.)",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Im Turnier sind viele Teams ___. (ausscheiden, Partizip)",
+         "loesung": [
+          "ausgeschieden"
+         ]
+        },
+        {
+         "text": "___ hat Augsburg ein Tor geschossen, danach Dortmund. (= am Anfang, als Erstes)",
+         "loesung": [
+          "Zuerst"
+         ]
+        },
+        {
+         "text": "Das Spiel dauert von 15:30 ___ 17:20 Uhr.",
+         "loesung": [
+          "bis"
+         ]
+        }
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welche Mannschaft wird deiner Meinung nach Meister?",
+      "Schaust du Fußball lieber im Stadion oder zu Hause?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-08",
    "nachrichten": [
     {
@@ -1602,1927 +2496,6 @@ window.NACHRICHTEN = {
        ],
        "regel": "Im weil- und dass-Satz steht das konjugierte Verb am Ende."
       }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-06",
-   "nachrichten": [
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Mercedes: Alle Werke bleiben offen",
-     "text": "Monatelang hat es bei Mercedes-Benz Streit gegeben. Die Firma wollte Kosten sparen, und viele Beschäftigte hatten Angst um ihre Arbeit. Man hat sogar über die Schließung von Werken gesprochen.\n\nJetzt haben Mercedes, der Betriebsrat und die Gewerkschaft IG Metall einen Kompromiss gefunden: Alle Werke in Deutschland bleiben. Dafür arbeiten die Beschäftigten pro Woche zweieinhalb Stunden mehr, ohne zusätzliches Geld. Mercedes will im Gegenzug über sieben Milliarden Euro in die deutschen Werke investieren. Beide Seiten müssen noch zustimmen.",
-     "vokabeln": [
-      {
-       "de": "das Werk",
-       "im_text": "Werke",
-       "erkl": "eine große Fabrik"
-      },
-      {
-       "de": "die Beschäftigten",
-       "im_text": "Beschäftigte",
-       "erkl": "Menschen, die in einer Firma arbeiten"
-      },
-      {
-       "de": "die Schließung",
-       "im_text": "Schließung",
-       "erkl": "etwas wird für immer zugemacht, zum Beispiel ein Werk"
-      },
-      {
-       "de": "der Betriebsrat",
-       "im_text": "Betriebsrat",
-       "erkl": "eine Gruppe in einer Firma, sie spricht für die Arbeiter"
-      },
-      {
-       "de": "die Gewerkschaft",
-       "im_text": "Gewerkschaft",
-       "erkl": "eine Organisation, sie kämpft für die Rechte von Arbeitern"
-      },
-      {
-       "de": "der Kompromiss",
-       "im_text": "Kompromiss",
-       "erkl": "jede Seite bekommt einen Teil von dem, was sie will"
-      },
-      {
-       "de": "investieren",
-       "im_text": "investieren",
-       "erkl": "Geld in etwas stecken, damit es besser wird"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Worüber hat es Streit gegeben?",
-       "optionen": [
-        "über Kosten und die Zukunft der Werke",
-        "über neue Automodelle",
-        "über den Urlaub"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Ein Werk in Deutschland macht zu.",
-       "richtig": false,
-       "erkl": "Alle Werke in Deutschland bleiben."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Beschäftigten bekommen für die Mehrarbeit kein zusätzliches Geld.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie viele Stunden mehr arbeiten sie?",
-         "zweieinhalb Stunden pro Woche"
-        ],
-        [
-         "Wie viel Geld will Mercedes investieren?",
-         "über sieben Milliarden Euro"
-        ],
-        [
-         "Wer muss noch zustimmen?",
-         "beide Seiten"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Was bekommen die Beschäftigten, und was bekommt Mercedes?",
-       "loesung": "Die Beschäftigten behalten ihre Werke, Mercedes bekommt mehr Arbeitszeit ohne zusätzliches Geld."
-      }
-     ],
-     "diskussion": [
-      "Würdest du mehr arbeiten, damit dein Job sicher ist?",
-      "Ist ein Kompromiss immer gut? Warum (nicht)?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Gegenteile",
-       "anweisung": "Schreib das Gegenteil.",
-       "items": [
-        {
-         "text": "mehr ↔ ___",
-         "loesung": [
-          "weniger"
-         ]
-        },
-        {
-         "text": "offen ↔ ___",
-         "loesung": [
-          "geschlossen",
-          "zu"
-         ]
-        },
-        {
-         "text": "sparen ↔ Geld ___",
-         "loesung": [
-          "ausgeben"
-         ]
-        },
-        {
-         "text": "alle ↔ ___",
-         "loesung": [
-          "keine",
-          "niemand"
-         ]
-        }
-       ],
-       "regel": "Gegenteile helfen beim Lernen: mehr ↔ weniger, sparen ↔ ausgeben."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "dass und weil: Verb am Ende",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Mercedes sagt, dass …",
-         "optionen": [
-          "alle Werke bleiben.",
-          "bleiben alle Werke."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Arbeiter sind froh, weil …",
-         "optionen": [
-          "sie behalten ihren Job.",
-          "sie ihren Job behalten."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ich finde gut, dass …",
-         "optionen": [
-          "es einen Kompromiss gibt.",
-          "gibt es einen Kompromiss."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Nach dass und weil steht das Verb am Ende."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt mit haben",
-       "anweisung": "Ergänze hat oder haben.",
-       "items": [
-        {
-         "text": "Sie ___ einen Kompromiss gefunden.",
-         "loesung": [
-          "haben"
-         ]
-        },
-        {
-         "text": "Es ___ lange Streit gegeben.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Man ___ über Schließungen gesprochen.",
-         "loesung": [
-          "hat"
-         ]
-        }
-       ],
-       "regel": "Perfekt: haben + Partizip II (gefunden, gegeben, gesprochen)."
-      }
-     ]
-    },
-    {
-     "kategorie": "Musik",
-     "titel": "Ralph Siegel ist gestorben",
-     "text": "Der Komponist Ralph Siegel ist am Freitag in München gestorben. Er war 81 Jahre alt. Seine Familie hat die Nachricht bestätigt. Im Sommer war er schwer krank und lange im Krankenhaus.\n\nSiegel hat sehr viele Schlager geschrieben. Besonders bekannt ist er für den Eurovision Song Contest: 1982 hat die junge Sängerin Nicole mit seinem Lied „Ein bisschen Frieden“ gewonnen. Das war der erste Sieg für Deutschland. Danach hat Siegel noch viele Male Lieder für den Wettbewerb geschrieben.",
-     "vokabeln": [
-      {
-       "de": "der Komponist",
-       "im_text": "Komponist",
-       "erkl": "eine Person, sie schreibt Musik"
-      },
-      {
-       "de": "bestätigen",
-       "im_text": "bestätigt",
-       "erkl": "sagen: Ja, das stimmt."
-      },
-      {
-       "de": "schwer krank",
-       "im_text": "schwer krank",
-       "erkl": "sehr krank"
-      },
-      {
-       "de": "der Schlager",
-       "im_text": "Schlager",
-       "erkl": "ein einfaches, deutsches Pop-Lied"
-      },
-      {
-       "de": "besonders",
-       "im_text": "Besonders",
-       "erkl": "mehr als normal"
-      },
-      {
-       "de": "der Sieg",
-       "im_text": "Sieg",
-       "erkl": "man gewinnt"
-      },
-      {
-       "de": "der Wettbewerb",
-       "im_text": "Wettbewerb",
-       "erkl": "viele machen mit, und einer gewinnt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was war Ralph Siegel von Beruf?",
-       "optionen": [
-        "Sänger",
-        "Komponist",
-        "Schauspieler"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Siegel ist 81 Jahre alt geworden.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Nicole hat 1982 den Eurovision Song Contest verloren.",
-       "richtig": false,
-       "erkl": "Sie hat mit „Ein bisschen Frieden“ gewonnen."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo ist Siegel gestorben?",
-         "in München"
-        ],
-        [
-         "Wer hat die Nachricht bestätigt?",
-         "seine Familie"
-        ],
-        [
-         "Wann hat Nicole gewonnen?",
-         "1982"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Siehst du den Eurovision Song Contest gern? Warum (nicht)?",
-      "Welches Lied aus deinem Land kennt dort jeder?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Musik-Wörter",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Komponist",
-         "schreibt die Musik"
-        ],
-        [
-         "die Sängerin",
-         "singt das Lied"
-        ],
-        [
-         "das Publikum",
-         "hört zu und klatscht"
-        ],
-        [
-         "der Wettbewerb",
-         "am Ende gibt es einen Sieger"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Nomen mit -heit und -keit",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "krank → die ___",
-         "loesung": [
-          "Krankheit"
-         ]
-        },
-        {
-         "text": "frei → die ___",
-         "loesung": [
-          "Freiheit"
-         ]
-        },
-        {
-         "text": "möglich → die ___",
-         "loesung": [
-          "Möglichkeit"
-         ]
-        },
-        {
-         "text": "schön → die ___",
-         "loesung": [
-          "Schönheit"
-         ]
-        }
-       ],
-       "regel": "Adjektiv + -heit/-keit = Nomen, immer feminin. Nach -lich, -ig, -bar meistens -keit."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: sein oder haben?",
-       "anweisung": "Wähle das richtige Hilfsverb.",
-       "items": [
-        {
-         "text": "Siegel ___ in München gestorben.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Nicole ___ 1982 gewonnen.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Er ___ viele Lieder geschrieben.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich ___ nach Wien gefahren.",
-         "optionen": [
-          "habe",
-          "bin"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Perfekt mit sein: Bewegung (fahren) oder Veränderung (sterben). Sonst meistens mit haben."
-      }
-     ]
-    },
-    {
-     "kategorie": "Gaming",
-     "titel": "Counter-Strike: Das große Turnier in Singapur",
-     "text": "In Singapur läuft gerade das PGL Major, eines der wichtigsten Turniere im Spiel Counter-Strike 2. Am Anfang waren 32 Teams aus der ganzen Welt dabei. Seit dem 24. November spielen sie in mehreren Runden, und viele Teams sind schon ausgeschieden.\n\nDie besten Teams spielen vom 10. bis 13. Dezember in den Playoffs. Diese Spiele finden in einer großen Halle statt, dem Singapore Indoor Stadium. Das Finale ist am 13. Dezember. Dort spielt man „Best of Five“: Wer zuerst drei Karten gewinnt, ist Champion.",
-     "vokabeln": [
-      {
-       "de": "das Turnier",
-       "im_text": "Turniere",
-       "erkl": "ein Wettbewerb mit vielen Spielen und einem Sieger"
-      },
-      {
-       "de": "ausscheiden",
-       "im_text": "ausgeschieden",
-       "erkl": "verlieren und danach nicht mehr mitspielen"
-      },
-      {
-       "de": "stattfinden",
-       "im_text": "finden in einer großen Halle statt",
-       "erkl": "passieren, an einem Ort sein"
-      },
-      {
-       "de": "die Halle",
-       "im_text": "Halle",
-       "erkl": "ein sehr großer Raum, zum Beispiel für Sport"
-      },
-      {
-       "de": "das Finale",
-       "im_text": "Finale",
-       "erkl": "das letzte und wichtigste Spiel"
-      },
-      {
-       "de": "die Karte",
-       "im_text": "Karten",
-       "erkl": "hier: eine Map, ein Level im Spiel"
-      },
-      {
-       "de": "zuerst",
-       "im_text": "zuerst",
-       "erkl": "als Erster, vor den anderen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Teams waren am Anfang dabei?",
-       "optionen": [
-        "16",
-        "32",
-        "64"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Finale ist am 13. Dezember.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im Finale gewinnt das Team, das zuerst zwei Karten gewinnt.",
-       "richtig": false,
-       "erkl": "Man braucht drei Karten („Best of Five“)."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo läuft das Turnier?",
-         "in Singapur"
-        ],
-        [
-         "Seit wann spielen die Teams?",
-         "seit dem 24. November"
-        ],
-        [
-         "Wann sind die Playoffs?",
-         "vom 10. bis 13. Dezember"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welches Team soll deiner Meinung nach gewinnen? Warum?",
-      "Ist E-Sport für dich ein richtiger Sport?",
-      "Spielst du lieber allein oder im Team?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wörter zum Turnier",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "das Turnier",
-         "viele Spiele, ein Sieger"
-        ],
-        [
-         "das Finale",
-         "das letzte Spiel"
-        ],
-        [
-         "ausscheiden",
-         "nicht mehr mitspielen"
-        ],
-        [
-         "der Fan",
-         "findet ein Team super"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "weil: Verb am Ende",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Ich schaue das Finale, weil …",
-         "optionen": [
-          "ich mag Counter-Strike.",
-          "ich Counter-Strike mag."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Das Team ist traurig, weil es …",
-         "optionen": [
-          "ist ausgeschieden.",
-          "ausgeschieden ist."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "E-Sport ist nicht langweilig, weil …",
-         "optionen": [
-          "es spannend ist.",
-          "es ist spannend."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Nach weil steht das Verb am Ende. Wiederholung (01.12.): langweilig."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "bekommen (Wiederholung)",
-       "anweisung": "Ergänze die richtige Form.",
-       "items": [
-        {
-         "text": "Das Siegerteam ___ einen Pokal.",
-         "loesung": [
-          "bekommt"
-         ]
-        },
-        {
-         "text": "Ich ___ zu Weihnachten ein neues Spiel.",
-         "loesung": [
-          "bekomme"
-         ]
-        },
-        {
-         "text": "Was ___ du zu Weihnachten?",
-         "loesung": [
-          "bekommst"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (01.12.): bekommen = etwas erhalten (nicht: to become!)."
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Drei Tore als Joker: Schick rettet Leverkusen",
-     "text": "Bayer Leverkusen hat am Samstag 3:1 gegen Borussia Mönchengladbach gewonnen. Lange hat es aber schlecht ausgesehen: Gladbach hat schon nach vier Minuten das 1:0 geschossen. In der 56. Minute ist Patrik Schick ins Spiel gekommen. So einen Spieler nennt man im Fußball „Joker“.\n\nAb der 80. Minute hat er dann drei Tore geschossen, zwei davon per Elfmeter. Nach einem Elfmeter war Gladbach sehr wütend: Trainer Alexander Blessin hat die Entscheidung kritisiert. Leverkusen ist jetzt Zweiter, Gladbach ist weiter Letzter.",
-     "vokabeln": [
-      {
-       "de": "der Joker",
-       "im_text": "Joker",
-       "erkl": "ein Spieler, der erst später ins Spiel kommt und viel hilft"
-      },
-      {
-       "de": "schießen",
-       "im_text": "geschossen",
-       "erkl": "den Ball stark mit dem Fuß treten"
-      },
-      {
-       "de": "der Elfmeter",
-       "im_text": "Elfmeter",
-       "erkl": "ein Schuss aufs Tor, nur der Torwart steht davor"
-      },
-      {
-       "de": "wütend",
-       "im_text": "wütend",
-       "erkl": "sehr böse, sehr ärgerlich"
-      },
-      {
-       "de": "die Entscheidung",
-       "im_text": "Entscheidung",
-       "erkl": "was jemand bestimmt hat, hier: der Schiedsrichter"
-      },
-      {
-       "de": "kritisieren",
-       "im_text": "kritisiert",
-       "erkl": "sagen, dass etwas schlecht oder falsch ist"
-      },
-      {
-       "de": "der Letzte",
-       "im_text": "Letzter",
-       "erkl": "hier: der letzte Platz in der Tabelle"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer hat das erste Tor geschossen?",
-       "optionen": [
-        "Leverkusen",
-        "Gladbach",
-        "niemand"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Schick hat von Anfang an gespielt.",
-       "richtig": false,
-       "erkl": "Er ist erst in der 56. Minute ins Spiel gekommen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Zwei Tore von Schick waren Elfmeter.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann hat Gladbach das 1:0 geschossen?",
-         "nach vier Minuten"
-        ],
-        [
-         "Wer hat die Entscheidung kritisiert?",
-         "Trainer Alexander Blessin"
-        ],
-        [
-         "Auf welchem Platz ist Leverkusen jetzt?",
-         "auf Platz zwei"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Ist es gut, dass es den Videobeweis (VAR) gibt?",
-      "Wer ist dein Lieblingsspieler? Warum?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Fußball-Wörter",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Joker",
-         "kommt spät ins Spiel"
-        ],
-        [
-         "der Elfmeter",
-         "Schuss vom Punkt"
-        ],
-        [
-         "der Schiedsrichter",
-         "entscheidet auf dem Platz"
-        ],
-        [
-         "die Tabelle",
-         "zeigt die Plätze"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "dass: Verb am Ende",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Der Trainer sagt, dass der Elfmeter …",
-         "optionen": [
-          "falsch war.",
-          "war falsch."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich glaube, dass Leverkusen …",
-         "optionen": [
-          "wird Meister.",
-          "Meister wird."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Es ist toll, dass Schick drei Tore …",
-         "optionen": [
-          "geschossen hat.",
-          "hat geschossen."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Im dass-Satz steht das konjugierte Verb am Ende: …, dass er drei Tore geschossen hat."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Angst haben vor + Dativ (Wiederholung)",
-       "anweisung": "Ergänze den Artikel.",
-       "items": [
-        {
-         "text": "Gladbach hat Angst vor ___ Abstieg.",
-         "loesung": [
-          "dem"
-         ]
-        },
-        {
-         "text": "Ich habe Angst vor ___ Höhe.",
-         "loesung": [
-          "der"
-         ]
-        },
-        {
-         "text": "Hast du Angst vor ___ Elfmeterschießen?",
-         "loesung": [
-          "dem"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (01.12.): Angst haben vor + Dativ (dem, der, dem)."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wetter",
-     "titel": "Bald bis zu einem Meter Neuschnee",
-     "text": "In den österreichischen Alpen wird es bald richtig winterlich. Die Wettermodelle erwarten für nächste Woche viel Schnee, vor allem auf der Alpennordseite. Ab Mittwoch soll es intensiv schneien. An manchen Orten, zum Beispiel zwischen dem Tennengau und dem Salzkammergut oder am Arlberg, kann es über einen Meter Neuschnee geben.\n\nOb der Schnee auch bis ins Tal kommt, ist noch unklar. Die Meteorologen sagen außerdem: Die genauen Mengen können sich noch ändern. Für die Skigebiete ist das trotzdem eine gute Nachricht.",
-     "vokabeln": [
-      {
-       "de": "winterlich",
-       "im_text": "winterlich",
-       "erkl": "wie im Winter: kalt, mit Schnee"
-      },
-      {
-       "de": "erwarten",
-       "im_text": "erwarten",
-       "erkl": "glauben, dass etwas kommt"
-      },
-      {
-       "de": "intensiv",
-       "im_text": "intensiv",
-       "erkl": "sehr stark"
-      },
-      {
-       "de": "der Neuschnee",
-       "im_text": "Neuschnee",
-       "erkl": "frischer Schnee, er ist gerade gefallen"
-      },
-      {
-       "de": "das Tal",
-       "im_text": "Tal",
-       "erkl": "der tiefe Teil zwischen den Bergen"
-      },
-      {
-       "de": "unklar",
-       "im_text": "unklar",
-       "erkl": "man weiß es noch nicht genau"
-      },
-      {
-       "de": "das Skigebiet",
-       "im_text": "Skigebiete",
-       "erkl": "ein Ort in den Bergen zum Skifahren"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo soll besonders viel Schnee fallen?",
-       "optionen": [
-        "auf der Alpennordseite",
-        "in Wien",
-        "am Meer"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Man weiß schon sicher, dass der Schnee bis ins Tal kommt.",
-       "richtig": false,
-       "erkl": "Das ist noch unklar."
-      },
-      {
-       "typ": "rf",
-       "aussage": "An manchen Orten kann es über einen Meter Neuschnee geben.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Ab wann soll es intensiv schneien?",
-         "ab Mittwoch"
-        ],
-        [
-         "Für wen ist das eine gute Nachricht?",
-         "für die Skigebiete"
-        ],
-        [
-         "Was kann sich noch ändern?",
-         "die genauen Mengen"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Magst du den Winter? Warum (nicht)?",
-      "Was machst du gern, wenn es viel Schnee gibt?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Gegenteile",
-       "anweisung": "Schreib das Gegenteil.",
-       "items": [
-        {
-         "text": "viel ↔ ___",
-         "loesung": [
-          "wenig"
-         ]
-        },
-        {
-         "text": "unklar ↔ ___",
-         "loesung": [
-          "klar"
-         ]
-        },
-        {
-         "text": "gut ↔ ___",
-         "loesung": [
-          "schlecht"
-         ]
-        },
-        {
-         "text": "warm ↔ ___",
-         "loesung": [
-          "kalt"
-         ]
-        }
-       ],
-       "regel": "viel ↔ wenig, klar ↔ unklar (un- macht das Gegenteil)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "hoch – die Höhe (Wiederholung)",
-       "anweisung": "Ergänze hoch oder Höhe.",
-       "items": [
-        {
-         "text": "Wie ___ liegt der Schnee?",
-         "loesung": [
-          "hoch"
-         ]
-        },
-        {
-         "text": "In großer ___ schneit es mehr.",
-         "loesung": [
-          "Höhe"
-         ]
-        },
-        {
-         "text": "Der Burj Khalifa ist 828 Meter ___.",
-         "loesung": [
-          "hoch"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (01.12.): hoch (Adjektiv), die Höhe (Nomen)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "falls (Wiederholung)",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Falls es viel schneit, …",
-         "optionen": [
-          "fahre ich Ski.",
-          "ich fahre Ski."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich bleibe zu Hause, falls …",
-         "optionen": [
-          "ist es zu kalt.",
-          "es zu kalt ist."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Falls der Schnee ins Tal kommt, …",
-         "optionen": [
-          "bauen wir einen Schneemann.",
-          "wir bauen einen Schneemann."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (01.12.): falls = wenn. Im falls-Satz steht das Verb am Ende. Danach beginnt der Hauptsatz mit dem Verb."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-01",
-   "nachrichten": [
-    {
-     "kategorie": "Politik",
-     "titel": "Kim Jong-un besucht China",
-     "text": "Der nordkoreanische Machthaber Kim Jong-un ist am Dienstag in Peking angekommen. Er ist mit einem Sonderzug aus Nordkorea gefahren. Es ist schon sein siebter Besuch in China, aber zum ersten Mal ist es ein offizieller Staatsbesuch.\n\nChinas Präsident Xi Jinping empfängt Kim mit einer großen Zeremonie. Danach wollen die beiden Politiker miteinander sprechen, und am Abend gibt es ein Festessen. Xi hat Nordkorea schon im Juni besucht. Experten glauben, dass es bei den Gesprächen auch um die USA und um Wirtschaft geht.",
-     "vokabeln": [
-      {
-       "de": "der Machthaber",
-       "im_text": "Machthaber",
-       "erkl": "eine Person, die in einem Land die ganze Macht hat"
-      },
-      {
-       "de": "der Sonderzug",
-       "im_text": "Sonderzug",
-       "erkl": "ein Zug nur für eine wichtige Person oder eine Gruppe"
-      },
-      {
-       "de": "der Staatsbesuch",
-       "im_text": "Staatsbesuch",
-       "erkl": "ein offizieller Besuch von einem Präsidenten oder Regierungschef in einem anderen Land"
-      },
-      {
-       "de": "empfangen",
-       "im_text": "empfängt",
-       "erkl": "einen Gast begrüßen, wenn er ankommt"
-      },
-      {
-       "de": "die Zeremonie",
-       "im_text": "Zeremonie",
-       "erkl": "ein feierlicher, offizieller Moment mit festen Regeln"
-      },
-      {
-       "de": "das Festessen",
-       "im_text": "Festessen",
-       "erkl": "ein großes, feines Essen zu einem besonderen Anlass"
-      },
-      {
-       "de": "die Wirtschaft",
-       "im_text": "Wirtschaft",
-       "erkl": "alles, was mit Geld, Arbeit und Handel zu tun hat"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie ist Kim nach Peking gekommen?",
-       "optionen": [
-        "mit dem Flugzeug",
-        "mit einem Sonderzug",
-        "mit dem Auto"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Kim ist zum ersten Mal in China.",
-       "richtig": false,
-       "erkl": "Es ist schon sein siebter Besuch, aber sein erster Staatsbesuch."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Xi Jinping war im Juni in Nordkorea.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann ist Kim in Peking angekommen?",
-         "am Dienstag"
-        ],
-        [
-         "Was gibt es am Abend?",
-         "ein Festessen"
-        ],
-        [
-         "Worum geht es vielleicht bei den Gesprächen?",
-         "um die USA und um Wirtschaft"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Warum fahren manche Politiker lieber mit dem Zug als mit dem Flugzeug?",
-      "Welches Land möchtest du gern einmal besuchen? Warum?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Wortstellung im dass-Satz",
-       "anweisung": "Welcher Satzteil ist richtig?",
-       "items": [
-        {
-         "text": "Experten glauben, ___",
-         "optionen": [
-          "dass es um die USA geht.",
-          "dass es geht um die USA.",
-          "dass geht es um die USA."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich weiß, ___",
-         "optionen": [
-          "dass Kim ist in Peking.",
-          "dass Kim in Peking ist.",
-          "dass in Peking Kim ist."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Man sagt, ___",
-         "optionen": [
-          "dass Xi hat Nordkorea im Juni besucht.",
-          "dass Xi Nordkorea hat im Juni besucht.",
-          "dass Xi Nordkorea im Juni besucht hat."
-         ],
-         "richtig": 2
-        },
-        {
-         "text": "Ich finde es interessant, ___",
-         "optionen": [
-          "dass Kim mit dem Zug fährt.",
-          "dass fährt Kim mit dem Zug.",
-          "dass Kim fährt mit dem Zug."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "dass-Satz: Das Verb steht am Ende. Im Perfekt: … besucht hat."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Setze das Partizip II ein.",
-       "items": [
-        {
-         "text": "Kim ist mit dem Zug nach Peking ___. (fahren)",
-         "loesung": [
-          "gefahren"
-         ]
-        },
-        {
-         "text": "Kim ist am Dienstag in Peking ___. (ankommen)",
-         "loesung": [
-          "angekommen"
-         ]
-        },
-        {
-         "text": "Xi hat Nordkorea im Juni ___. (besuchen)",
-         "loesung": [
-          "besucht"
-         ]
-        },
-        {
-         "text": "Die beiden Politiker haben lange ___. (sprechen)",
-         "loesung": [
-          "gesprochen"
-         ]
-        },
-        {
-         "text": "Am Abend haben sie zusammen ___. (essen)",
-         "loesung": [
-          "gegessen"
-         ]
-        }
-       ],
-       "regel": "Perfekt: haben/sein + Partizip II. Bewegung (fahren, ankommen) → sein. Verben mit be- bekommen kein ge-: besucht."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wiederholung: also / vielleicht",
-       "anweisung": "Wähle die richtige Wortstellung.",
-       "items": [
-        {
-         "text": "Ich habe die Nachrichten gelesen. Also ___ jetzt viel über Kim.",
-         "optionen": [
-          "ich weiß",
-          "weiß ich",
-          "ich wissen"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Vielleicht ___ morgen mehr Informationen.",
-         "optionen": [
-          "gibt es",
-          "es gibt",
-          "geben es"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der Zug ist langsam. Also ___ lange.",
-         "optionen": [
-          "die Reise dauert",
-          "die Reise dauern",
-          "dauert die Reise"
-         ],
-         "richtig": 2
-        },
-        {
-         "text": "Vielleicht ___ auch einmal nach China.",
-         "optionen": [
-          "ich fahre",
-          "fahre ich",
-          "ich fahren"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Wiederholung (26.11.): Nach „also“ und „vielleicht“ am Satzanfang kommt zuerst das Verb: Also weiß ich … / Vielleicht fahre ich …"
-      }
-     ]
-    },
-    {
-     "kategorie": "Politik",
-     "titel": "Estland macht die Grenze zu Russland zu",
-     "text": "Seit Dienstag, dem 1. Dezember, sind die Grenzübergänge zwischen Estland und Russland geschlossen. Autos und Fußgänger können nicht mehr über die Grenze fahren oder gehen. Die Regierung von Estland glaubt, dass Russland hinter einem Sabotageangriff steckt. Deshalb bleibt die Grenze jetzt bis auf Weiteres zu.\n\nDas ist besonders schwer für Familien in der Grenzstadt Narva. Viele haben Verwandte auf beiden Seiten der Grenze. Vorher waren die Übergänge nur am Tag offen. Auch Finnland hat seine Grenze zu Russland schon Ende 2023 geschlossen.",
-     "vokabeln": [
-      {
-       "de": "der Grenzübergang",
-       "im_text": "Grenzübergänge",
-       "erkl": "ein Ort, an dem man von einem Land in ein anderes Land kommt"
-      },
-      {
-       "de": "geschlossen",
-       "im_text": "geschlossen",
-       "erkl": "zu, nicht offen"
-      },
-      {
-       "de": "der Fußgänger",
-       "im_text": "Fußgänger",
-       "erkl": "eine Person, die zu Fuß geht"
-      },
-      {
-       "de": "der Sabotageangriff",
-       "im_text": "Sabotageangriff",
-       "erkl": "eine Tat, bei der jemand heimlich etwas kaputt macht"
-      },
-      {
-       "de": "bis auf Weiteres",
-       "im_text": "bis auf Weiteres",
-       "erkl": "so lange, bis es eine neue Entscheidung gibt"
-      },
-      {
-       "de": "der/die Verwandte",
-       "im_text": "Verwandte",
-       "erkl": "eine Person aus der eigenen Familie, zum Beispiel Onkel oder Cousine"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer kann nicht mehr über die Grenze?",
-       "optionen": [
-        "nur Lastwagen",
-        "Autos und Fußgänger",
-        "nur Touristen"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Grenze ist nur eine Woche zu.",
-       "richtig": false,
-       "erkl": "Sie bleibt bis auf Weiteres zu."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Finnland hat seine Grenze zu Russland schon früher geschlossen.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Seit wann ist die Grenze zu?",
-         "seit dem 1. Dezember"
-        ],
-        [
-         "Für wen ist das besonders schwer?",
-         "für Familien in Narva"
-        ],
-        [
-         "Wann waren die Übergänge vorher offen?",
-         "nur am Tag"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Wie wichtig sind offene Grenzen für dich?",
-      "Was ist schwer, wenn eine Familie in zwei Ländern lebt?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "weil-Sätze",
-       "anweisung": "Setze das Verb in der richtigen Form ein. Es steht am Ende.",
-       "items": [
-        {
-         "text": "Die Grenze ist zu, weil es einen Sabotageangriff gegeben ___. (haben)",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Es ist schwer für Familien, weil sie Verwandte in Russland ___. (haben)",
-         "loesung": [
-          "haben"
-         ]
-        },
-        {
-         "text": "Man kann nicht nach Russland fahren, weil die Grenze geschlossen ___. (sein)",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Ich lese die Nachrichten, weil ich mehr wissen ___. (wollen)",
-         "loesung": [
-          "will"
-         ]
-        }
-       ],
-       "regel": "weil-Satz: Das Verb steht am Ende."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden: weil und dass",
-       "anweisung": "In jedem Satz ist ein Wort falsch.",
-       "items": [
-        {
-         "woerter": [
-          "Die",
-          "Grenze",
-          "ist",
-          "zu,",
-          "weil",
-          "es",
-          "hat",
-          "Sabotage",
-          "gegeben."
-         ],
-         "fehler": 6,
-         "korrektur": "Die Grenze ist zu, weil es Sabotage gegeben hat.",
-         "erkl": "weil: Das Verb (hat) steht ganz am Ende."
-        },
-        {
-         "woerter": [
-          "Viele",
-          "Familien",
-          "sagen,",
-          "dass",
-          "die",
-          "Situation",
-          "ist",
-          "schwer."
-         ],
-         "fehler": 6,
-         "korrektur": "Viele Familien sagen, dass die Situation schwer ist.",
-         "erkl": "dass: Das Verb steht am Ende."
-        },
-        {
-         "woerter": [
-          "Ich",
-          "habe",
-          "gelesen,",
-          "dass",
-          "Finnland",
-          "hat",
-          "die",
-          "Grenze",
-          "geschlossen."
-         ],
-         "fehler": 5,
-         "korrektur": "Ich habe gelesen, dass Finnland die Grenze geschlossen hat.",
-         "erkl": "dass + Perfekt: … geschlossen hat."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung: Perfekt",
-       "anweisung": "Setze das Partizip II ein.",
-       "items": [
-        {
-         "text": "Viele Familien haben fast den Kontakt ___. (verlieren)",
-         "loesung": [
-          "verloren"
-         ]
-        },
-        {
-         "text": "Ich habe die Information am Morgen ___. (bekommen)",
-         "loesung": [
-          "bekommen"
-         ]
-        },
-        {
-         "text": "Ich habe ___, die Nachricht zu verstehen. (versuchen)",
-         "loesung": [
-          "versucht"
-         ]
-        },
-        {
-         "text": "Wir sind am Abend mit dem Hund ___. (hinausgehen)",
-         "loesung": [
-          "hinausgegangen"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (26.11.): verlieren → verloren, bekommen → bekommen, versuchen → versucht, hinausgehen → ist hinausgegangen."
-      }
-     ]
-    },
-    {
-     "kategorie": "Gesellschaft",
-     "titel": "Frankreich: Großer Streik im öffentlichen Dienst",
-     "text": "Am Dienstag streiken in Frankreich viele Menschen im öffentlichen Dienst, zum Beispiel Lehrer, Krankenpfleger und Mitarbeiter im Rathaus. Acht Gewerkschaften haben zum Streik aufgerufen. In Paris und in anderen Städten gibt es auch Demonstrationen.\n\nDie Beschäftigten wollen mehr Geld. Der Grundwert für ihr Gehalt ist seit Juli 2023 nicht gestiegen, aber die Preise steigen. Die Gewerkschaften finden die Angebote der Regierung zu klein. Deshalb gibt es heute vielleicht Probleme in Schulen, Kantinen, Kitas und Krankenhäusern. Am 11. Dezember gibt es ein Treffen beim Premierminister.",
-     "vokabeln": [
-      {
-       "de": "streiken",
-       "im_text": "streiken",
-       "erkl": "nicht arbeiten, um mehr Geld oder bessere Bedingungen zu bekommen"
-      },
-      {
-       "de": "der öffentliche Dienst",
-       "im_text": "öffentlichen Dienst",
-       "erkl": "alle Menschen, die für den Staat arbeiten, zum Beispiel in Schulen oder Rathäusern"
-      },
-      {
-       "de": "die Gewerkschaft",
-       "im_text": "Gewerkschaften",
-       "erkl": "eine Gruppe, die für die Rechte von Arbeitnehmern kämpft"
-      },
-      {
-       "de": "die Demonstration",
-       "im_text": "Demonstrationen",
-       "erkl": "Viele Menschen gehen zusammen auf die Straße und zeigen ihre Meinung."
-      },
-      {
-       "de": "das Gehalt",
-       "im_text": "Gehalt",
-       "erkl": "das Geld, das man jeden Monat für die Arbeit bekommt"
-      },
-      {
-       "de": "das Angebot",
-       "im_text": "Angebote",
-       "erkl": "hier: ein Vorschlag, was man geben will"
-      },
-      {
-       "de": "die Kantine",
-       "im_text": "Kantinen",
-       "erkl": "ein Restaurant in der Schule oder in der Firma"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Gewerkschaften haben zum Streik aufgerufen?",
-       "optionen": [
-        "drei",
-        "acht",
-        "zwölf"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Grundwert für das Gehalt ist seit 2023 stark gestiegen.",
-       "richtig": false,
-       "erkl": "Er ist seit Juli 2023 nicht gestiegen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Es gibt heute vielleicht Probleme in Schulen und Kantinen.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer streikt?",
-         "viele Menschen im öffentlichen Dienst"
-        ],
-        [
-         "Was wollen die Beschäftigten?",
-         "mehr Geld"
-        ],
-        [
-         "Wann gibt es ein Treffen beim Premierminister?",
-         "am 11. Dezember"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "dass-Sätze",
-       "anweisung": "Setze das Verb in der richtigen Form ein. Es steht am Ende.",
-       "items": [
-        {
-         "text": "Die Gewerkschaften sagen, dass das Gehalt zu niedrig ___. (sein)",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Die Lehrer hoffen, dass sie mehr Geld ___. (bekommen)",
-         "loesung": [
-          "bekommen"
-         ]
-        },
-        {
-         "text": "Viele Eltern wissen nicht, dass die Kantine heute zu ___. (sein)",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Ich glaube, dass der Streik lange ___. (dauern)",
-         "loesung": [
-          "dauert"
-         ]
-        }
-       ],
-       "regel": "dass-Satz: Das Verb steht am Ende. Wiederholung (26.11.): bekommen = to get."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung: Verb → Nomen",
-       "anweisung": "Schreib das Nomen (ohne Artikel).",
-       "items": [
-        {
-         "text": "streiken → der ___",
-         "loesung": [
-          "Streik"
-         ]
-        },
-        {
-         "text": "versuchen → der ___",
-         "loesung": [
-          "Versuch"
-         ]
-        },
-        {
-         "text": "fordern → die ___",
-         "loesung": [
-          "Forderung"
-         ]
-        },
-        {
-         "text": "demonstrieren → die ___",
-         "loesung": [
-          "Demonstration"
-         ]
-        },
-        {
-         "text": "erhöhen → die ___",
-         "loesung": [
-          "Erhöhung"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (26.11.): der Streik, der Versuch. Viele Verben werden mit -ung zu Nomen: fordern → die Forderung. Nomen mit -ung sind immer feminin."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden: Wortstellung und Perfekt",
-       "anweisung": "In jedem Satz ist ein Wort falsch.",
-       "items": [
-        {
-         "woerter": [
-          "Die",
-          "Lehrer",
-          "streiken,",
-          "weil",
-          "sie",
-          "wollen",
-          "mehr",
-          "Geld."
-         ],
-         "fehler": 5,
-         "korrektur": "Die Lehrer streiken, weil sie mehr Geld wollen.",
-         "erkl": "weil: Das Verb steht am Ende."
-        },
-        {
-         "woerter": [
-          "Acht",
-          "Gewerkschaften",
-          "sind",
-          "zum",
-          "Streik",
-          "aufgerufen."
-         ],
-         "fehler": 2,
-         "korrektur": "Acht Gewerkschaften haben zum Streik aufgerufen.",
-         "erkl": "aufrufen → Perfekt mit haben."
-        },
-        {
-         "woerter": [
-          "Die",
-          "Kantine",
-          "war",
-          "zu,",
-          "also",
-          "ich",
-          "habe",
-          "zu",
-          "Hause",
-          "gegessen."
-         ],
-         "fehler": 5,
-         "korrektur": "Die Kantine war zu, also habe ich zu Hause gegessen.",
-         "erkl": "Wiederholung (26.11.): also + Inversion: also habe ich …"
-        }
-       ]
-      }
-     ],
-     "diskussion": [
-      "Gibt es an deiner Schule manchmal Streiks? Was passiert dann?",
-      "Findest du Streiks richtig? Warum (nicht)?"
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Fallen Raketenteile auf Belgien?",
-     "text": "Am Montag hat die belgische Behörde Belspo eine Warnung geschickt: Teile von einer chinesischen Rakete fallen vielleicht am Dienstagmorgen auf Belgien. Die Teile sind zusammen etwa fünf Tonnen schwer. Die Gefahr war aber sehr klein.\n\nBelspo hat gesagt: Wer ein Teil findet, soll es nicht anfassen, Abstand halten und die Nummer 112 anrufen. Am Ende ist nichts passiert. Die Raketenteile sind wahrscheinlich schon am Montagabend über Russland verglüht. Die Rakete ist schon vor dem Sommer gestartet.",
-     "vokabeln": [
-      {
-       "de": "die Behörde",
-       "im_text": "Behörde",
-       "erkl": "ein Amt vom Staat"
-      },
-      {
-       "de": "die Warnung",
-       "im_text": "Warnung",
-       "erkl": "eine Information: Vorsicht, es gibt eine Gefahr!"
-      },
-      {
-       "de": "die Rakete",
-       "im_text": "Rakete",
-       "erkl": "ein Fahrzeug, das in den Weltraum fliegt"
-      },
-      {
-       "de": "die Gefahr",
-       "im_text": "Gefahr",
-       "erkl": "Etwas Schlimmes kann passieren."
-      },
-      {
-       "de": "anfassen",
-       "im_text": "anfassen",
-       "erkl": "mit der Hand berühren"
-      },
-      {
-       "de": "der Abstand",
-       "im_text": "Abstand",
-       "erkl": "die Distanz zwischen zwei Dingen oder Personen"
-      },
-      {
-       "de": "verglühen",
-       "im_text": "verglüht",
-       "erkl": "in der Luft so heiß werden, dass fast nichts übrig bleibt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Woher kommt die Rakete?",
-       "optionen": [
-        "aus Belgien",
-        "aus China",
-        "aus Russland"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Gefahr war sehr groß.",
-       "richtig": false,
-       "erkl": "Die Gefahr war sehr klein."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Am Ende ist nichts passiert.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie schwer sind die Teile zusammen?",
-         "etwa fünf Tonnen"
-        ],
-        [
-         "Welche Nummer soll man anrufen?",
-         "112"
-        ],
-        [
-         "Wo sind die Teile wahrscheinlich verglüht?",
-         "über Russland"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Gegenteile",
-       "anweisung": "Schreib das Gegenteil.",
-       "items": [
-        {
-         "text": "schnell ↔ ___",
-         "loesung": [
-          "langsam"
-         ]
-        },
-        {
-         "text": "klein ↔ ___",
-         "loesung": [
-          "groß"
-         ]
-        },
-        {
-         "text": "früh ↔ ___",
-         "loesung": [
-          "spät"
-         ]
-        },
-        {
-         "text": "leicht ↔ ___",
-         "loesung": [
-          "schwer",
-          "schwierig"
-         ]
-        },
-        {
-         "text": "starten ↔ ___",
-         "loesung": [
-          "landen"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (26.11.): langsam ↔ schnell."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Setze das Partizip II ein.",
-       "items": [
-        {
-         "text": "Belspo hat eine Warnung ___. (schicken)",
-         "loesung": [
-          "geschickt"
-         ]
-        },
-        {
-         "text": "Am Ende ist nichts ___. (passieren)",
-         "loesung": [
-          "passiert"
-         ]
-        },
-        {
-         "text": "Die Rakete ist vor dem Sommer ___. (starten)",
-         "loesung": [
-          "gestartet"
-         ]
-        },
-        {
-         "text": "Die Teile sind über Russland ___. (verglühen)",
-         "loesung": [
-          "verglüht"
-         ]
-        }
-       ],
-       "regel": "Perfekt: haben/sein + Partizip II. Verben auf -ieren und mit ver- bekommen kein ge-: passiert, verglüht."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wiederholung: also / vielleicht",
-       "anweisung": "Welcher Satz ist richtig?",
-       "items": [
-        {
-         "text": "Die Gefahr war klein. ___",
-         "optionen": [
-          "Also ich bin ruhig geblieben.",
-          "Also bin ich ruhig geblieben.",
-          "Also bin ruhig ich geblieben."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ich habe ein Teil gefunden. ___",
-         "optionen": [
-          "Also rufe ich 112 an.",
-          "Also ich rufe 112 an.",
-          "Also ich 112 anrufe."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich bin neugierig. ___",
-         "optionen": [
-          "Vielleicht ich lese mehr über Raketen.",
-          "Vielleicht lese mehr ich über Raketen.",
-          "Vielleicht lese ich mehr über Raketen."
-         ],
-         "richtig": 2
-        }
-       ],
-       "regel": "Wiederholung (26.11.): also / vielleicht am Satzanfang → dann kommt das Verb: Also bin ich …, Vielleicht lese ich …"
-      }
-     ],
-     "diskussion": [
-      "Hast du Angst, wenn du so eine Warnung hörst?",
-      "Möchtest du einmal einen Raketenstart sehen?"
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Machen Hunde und Katzen glücklich?",
-     "text": "Forscher aus den Niederlanden haben Menschen mit Hunden und Katzen untersucht. Die Menschen haben mehrere Tage lang eine App auf dem Handy benutzt. Bis zu zehnmal am Tag haben sie geschrieben: Wie geht es mir? Habe ich Stress? Hatte ich Kontakt mit meinem Tier?\n\nDas Ergebnis: Nach dem Kontakt mit dem Tier war die Stimmung besser, bei Hunden und bei Katzen. Aber die Tiere haben den Stress nicht kleiner gemacht. Die Forscher sagen auch: Hunde sind nicht bessere Haustiere als Katzen. Wichtig ist die Beziehung zum Tier.",
-     "vokabeln": [
-      {
-       "de": "der Forscher",
-       "im_text": "Forscher",
-       "erkl": "eine Person, die etwas wissenschaftlich untersucht"
-      },
-      {
-       "de": "untersuchen",
-       "im_text": "untersucht",
-       "erkl": "genau prüfen und analysieren"
-      },
-      {
-       "de": "der Kontakt",
-       "im_text": "Kontakt",
-       "erkl": "Man ist zusammen, man berührt sich oder spricht miteinander."
-      },
-      {
-       "de": "das Ergebnis",
-       "im_text": "Ergebnis",
-       "erkl": "das, was am Ende herauskommt"
-      },
-      {
-       "de": "die Stimmung",
-       "im_text": "Stimmung",
-       "erkl": "wie man sich gerade fühlt: gut oder schlecht"
-      },
-      {
-       "de": "das Haustier",
-       "im_text": "Haustiere",
-       "erkl": "ein Tier, das mit Menschen in der Wohnung oder im Haus lebt"
-      },
-      {
-       "de": "die Beziehung",
-       "im_text": "Beziehung",
-       "erkl": "die Verbindung zwischen zwei Personen oder zwischen Mensch und Tier"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Woher kommen die Forscher?",
-       "optionen": [
-        "aus Belgien",
-        "aus den Niederlanden",
-        "aus Deutschland"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Menschen haben einmal pro Woche geschrieben.",
-       "richtig": false,
-       "erkl": "Sie haben bis zu zehnmal am Tag geschrieben."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Nach dem Kontakt mit dem Tier war die Stimmung besser.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was ist laut den Forschern wichtig?",
-       "loesung": "die Beziehung zum Tier"
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Wortstellung: dass und weil",
-       "anweisung": "Welcher Satzteil ist richtig?",
-       "items": [
-        {
-         "text": "Die Forscher sagen, ___",
-         "optionen": [
-          "dass Hunde nicht bessere Haustiere sind.",
-          "dass Hunde sind nicht bessere Haustiere.",
-          "dass sind Hunde nicht bessere Haustiere."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich mag meinen Hund, ___",
-         "optionen": [
-          "weil er ist lustig.",
-          "weil er lustig ist.",
-          "weil lustig er ist."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Stimmung war besser, ___",
-         "optionen": [
-          "weil die Menschen hatten Kontakt mit dem Tier.",
-          "weil hatten die Menschen Kontakt mit dem Tier.",
-          "weil die Menschen Kontakt mit dem Tier hatten."
-         ],
-         "richtig": 2
-        },
-        {
-         "text": "Ich glaube, ___",
-         "optionen": [
-          "dass Tiere glücklich machen.",
-          "dass machen Tiere glücklich.",
-          "dass Tiere machen glücklich."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "dass / weil: Das Verb steht am Ende."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle das richtige Hilfsverb.",
-       "items": [
-        {
-         "text": "Die Forscher ___ Menschen mit Tieren untersucht.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich ___ mit meinem Hund hinausgegangen.",
-         "optionen": [
-          "habe",
-          "bin"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Stimmung ___ besser geworden.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Wir ___ lange mit der Katze gespielt.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Perfekt mit sein: Bewegung (gehen, fahren, hinausgehen) und Veränderung (werden). Sonst meistens haben. Wiederholung (26.11.): hinausgehen."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Nomen mit -heit / -keit",
-       "anweisung": "Schreib das Nomen (ohne Artikel).",
-       "items": [
-        {
-         "text": "gesund → die ___",
-         "loesung": [
-          "Gesundheit"
-         ]
-        },
-        {
-         "text": "zufrieden → die ___",
-         "loesung": [
-          "Zufriedenheit"
-         ]
-        },
-        {
-         "text": "traurig → die ___",
-         "loesung": [
-          "Traurigkeit"
-         ]
-        },
-        {
-         "text": "ehrlich → die ___",
-         "loesung": [
-          "Ehrlichkeit"
-         ]
-        },
-        {
-         "text": "möglich → die ___",
-         "loesung": [
-          "Möglichkeit"
-         ]
-        }
-       ],
-       "regel": "Viele Adjektive werden mit -heit oder -keit zu Nomen. Diese Nomen sind immer feminin (die). Nach -ig und -lich kommt -keit."
-      }
-     ],
-     "diskussion": [
-      "Wie geht es dir, wenn du mit deinem Hund hinausgehst?",
-      "Was ist besser für dich: ein Hund oder eine Katze? Warum?"
      ]
     }
    ]

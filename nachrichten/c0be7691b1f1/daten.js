@@ -4,6 +4,897 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-14",
+   "nachrichten": [
+    {
+     "kategorie": "Europa",
+     "titel": "Neues Geld für Europa",
+     "text": "Heute ist Montag. Am Abend zeigt die Europäische Zentralbank neue Euro-Scheine. Die Bank ist in Frankfurt. Es gibt zwei Themen: „Kultur“ oder „Flüsse und Vögel“. Fast zehn Millionen Menschen haben im Internet abgestimmt.\n\nDie neuen Scheine sind sicherer und halten länger. Sie kommen aber erst in ein paar Jahren. Das alte Geld bleibt gültig.",
+     "vokabeln": [
+      {
+       "de": "der Schein",
+       "im_text": "Scheine",
+       "erkl": "Geld aus Papier, zum Beispiel 10 Euro"
+      },
+      {
+       "de": "abstimmen",
+       "im_text": "abgestimmt",
+       "erkl": "sagen, was man will; die meisten Stimmen gewinnen"
+      },
+      {
+       "de": "das Thema",
+       "im_text": "Themen",
+       "erkl": "das, worum es geht"
+      },
+      {
+       "de": "der Vogel",
+       "im_text": "Vögel",
+       "erkl": "ein Tier mit Federn und Flügeln"
+      },
+      {
+       "de": "sicher",
+       "im_text": "sicherer",
+       "erkl": "ohne Gefahr; hier: schwer zu kopieren"
+      },
+      {
+       "de": "halten",
+       "im_text": "halten",
+       "erkl": "hier: lange gut bleiben, nicht kaputtgehen"
+      },
+      {
+       "de": "gültig",
+       "im_text": "gültig",
+       "erkl": "man darf es benutzen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo ist die Zentralbank?",
+       "optionen": [
+        "in Wien",
+        "in Frankfurt",
+        "in Paris"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das alte Geld ist bald nicht mehr gültig.",
+       "richtig": false,
+       "erkl": "Das alte Geld bleibt gültig."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Fast zehn Millionen Menschen haben abgestimmt.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wann zeigt die Bank die Scheine?",
+         "am Montagabend"
+        ],
+        [
+         "Wie viele Themen gibt es?",
+         "zwei"
+        ],
+        [
+         "Wann kommen die Scheine?",
+         "in ein paar Jahren"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "alt",
+         "neu"
+        ],
+        [
+         "lang",
+         "kurz"
+        ],
+        [
+         "viel",
+         "wenig"
+        ],
+        [
+         "früh",
+         "spät"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Zeit am Anfang",
+       "anweisung": "Was ist richtig?",
+       "items": [
+        {
+         "text": "Am Abend … neue Scheine.",
+         "optionen": [
+          "die Bank zeigt",
+          "zeigt die Bank"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Heute … Montag.",
+         "optionen": [
+          "ist",
+          "es ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "In ein paar Jahren … die Scheine.",
+         "optionen": [
+          "kommen",
+          "sie kommen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Morgen … mit Karte.",
+         "optionen": [
+          "ich bezahle",
+          "bezahle ich"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Steht eine Zeitangabe (heute, am Sonntag, morgen …) am Anfang, kommt das Verb auf Platz 2. Dann kommt das Subjekt: Heute spiele ich."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Viele Menschen … abgestimmt.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich … nach Frankfurt gefahren.",
+         "optionen": [
+          "habe",
+          "bin"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Wir … Geld bekommen.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Bank … neue Scheine gezeigt.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Perfekt = haben/sein + Partizip. Mit „sein“: Verben der Bewegung oder Veränderung (fahren, gehen, fallen, ausscheiden). Die meisten anderen Verben haben „haben“."
+      }
+     ],
+     "diskussion": [
+      "Was möchtest du auf einem Geldschein sehen?",
+      "Bezahlst du lieber mit Geld oder mit Karte?"
+     ]
+    },
+    {
+     "kategorie": "Welt",
+     "titel": "Ein großes Treffen in Miami",
+     "text": "Heute und morgen sind viele Politiker in Miami. Miami ist eine Stadt in den USA. Das Treffen heißt G20. Die Chefs von großen Ländern sprechen über Geld, Handel und Kriege.\n\nDer Gastgeber ist Präsident Donald Trump. Das Treffen ist in seinem Golfhotel. Die Polizei sperrt viele Straßen. Der Verkehr ist deshalb langsam.",
+     "vokabeln": [
+      {
+       "de": "das Treffen",
+       "im_text": "Treffen",
+       "erkl": "Menschen kommen zusammen und sprechen"
+      },
+      {
+       "de": "der Handel",
+       "im_text": "Handel",
+       "erkl": "Länder kaufen und verkaufen Dinge"
+      },
+      {
+       "de": "der Gastgeber",
+       "im_text": "Gastgeber",
+       "erkl": "die Person, die Gäste einlädt"
+      },
+      {
+       "de": "sperren",
+       "im_text": "sperrt",
+       "erkl": "zumachen; man darf nicht durchfahren"
+      },
+      {
+       "de": "der Verkehr",
+       "im_text": "Verkehr",
+       "erkl": "Autos, Busse und Menschen auf der Straße"
+      },
+      {
+       "de": "langsam",
+       "im_text": "langsam",
+       "erkl": "nicht schnell"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo ist das Treffen?",
+       "optionen": [
+        "in Berlin",
+        "in New York",
+        "in Miami"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Gastgeber ist Donald Trump.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Treffen ist in einer Schule.",
+       "richtig": false,
+       "erkl": "Es ist in einem Golfhotel von Trump."
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum ist der Verkehr langsam?",
+       "loesung": "Die Polizei sperrt viele Straßen."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Gegenteile",
+       "anweisung": "Schreib das Gegenteil.",
+       "items": [
+        {
+         "text": "langsam ↔ ___",
+         "loesung": [
+          "schnell"
+         ]
+        },
+        {
+         "text": "groß ↔ ___",
+         "loesung": [
+          "klein"
+         ]
+        },
+        {
+         "text": "viele ↔ ___",
+         "loesung": [
+          "wenige"
+         ]
+        },
+        {
+         "text": "morgen ↔ ___",
+         "loesung": [
+          "gestern"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden: Satzstellung",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Morgen",
+          "die",
+          "Chefs",
+          "sprechen",
+          "über",
+          "Geld."
+         ],
+         "fehler": 3,
+         "korrektur": "Morgen sprechen die Chefs über Geld.",
+         "erkl": "Zeit am Anfang: Das Verb steht auf Platz 2."
+        },
+        {
+         "woerter": [
+          "Heute",
+          "viele",
+          "Straßen",
+          "sind",
+          "zu."
+         ],
+         "fehler": 3,
+         "korrektur": "Heute sind viele Straßen zu.",
+         "erkl": "Zeit am Anfang: Das Verb steht auf Platz 2."
+        },
+        {
+         "woerter": [
+          "Die",
+          "Straßen",
+          "sind",
+          "zu,",
+          "also",
+          "die",
+          "Autos",
+          "fahren",
+          "langsam."
+         ],
+         "fehler": 7,
+         "korrektur": "Die Straßen sind zu, also fahren die Autos langsam.",
+         "erkl": "Nach „also“ kommt das Verb direkt danach."
+        }
+       ],
+       "regel": "Wiederholung (11.12.): Nach Zeitangaben und nach „also“ steht das Verb auf Platz 2: Weihnachten naht, also sind die Kinder glücklich."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wer macht was?",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Polizei",
+         "sperrt Straßen"
+        ],
+        [
+         "der Gastgeber",
+         "lädt Gäste ein"
+        ],
+        [
+         "die Politiker",
+         "sprechen über Probleme"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Über welches Problem sollen die Politiker sprechen?",
+      "Möchtest du einmal nach Miami fahren?"
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Sternschnuppen am Himmel",
+     "text": "Im Dezember fliegen viele Sternschnuppen am Himmel. Sie heißen Geminiden. Der Höhepunkt ist jetzt: in der Nacht auf Montag und auch heute Nacht. Bei gutem Wetter sieht man bis zu 150 in einer Stunde. Man braucht kein Fernrohr, aber warme Kleidung!\n\nEine Sternschnuppe ist kein Stern. Sie ist ein Stück Staub aus dem Weltall. Es verbrennt in der Luft und leuchtet.",
+     "vokabeln": [
+      {
+       "de": "die Sternschnuppe",
+       "im_text": "Sternschnuppen",
+       "erkl": "ein helles Licht, das schnell über den Himmel fliegt"
+      },
+      {
+       "de": "der Höhepunkt",
+       "im_text": "Höhepunkt",
+       "erkl": "die beste, stärkste Zeit"
+      },
+      {
+       "de": "das Fernrohr",
+       "im_text": "Fernrohr",
+       "erkl": "damit sieht man Dinge, die sehr weit weg sind"
+      },
+      {
+       "de": "der Staub",
+       "im_text": "Staub",
+       "erkl": "ganz kleine Stücke, wie Sand oder Schmutz"
+      },
+      {
+       "de": "das Weltall",
+       "im_text": "Weltall",
+       "erkl": "der Raum mit Sternen und Planeten"
+      },
+      {
+       "de": "verbrennen",
+       "im_text": "verbrennt",
+       "erkl": "im Feuer kaputtgehen"
+      },
+      {
+       "de": "leuchten",
+       "im_text": "leuchtet",
+       "erkl": "hell sein, Licht machen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wann kommen die Geminiden?",
+       "optionen": [
+        "jedes Jahr im Dezember",
+        "jedes Jahr im Juli",
+        "alle zehn Jahre"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Man braucht ein Fernrohr.",
+       "richtig": false,
+       "erkl": "Man braucht kein Fernrohr, aber warme Kleidung."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Eine Sternschnuppe ist ein Stern.",
+       "richtig": false,
+       "erkl": "Sie ist ein Stück Staub aus dem Weltall."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie viele Sternschnuppen sieht man bei gutem Wetter in einer Stunde?",
+       "loesung": "Bis zu 150."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "hell",
+         "dunkel"
+        ],
+        [
+         "warm",
+         "kalt"
+        ],
+        [
+         "der Tag",
+         "die Nacht"
+        ],
+        [
+         "oben",
+         "unten"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Schreib die richtige Form.",
+       "items": [
+        {
+         "text": "Ich ___ viele Sternschnuppen gesehen.",
+         "loesung": [
+          "habe"
+         ]
+        },
+        {
+         "text": "Wir ___ spät ins Bett gegangen.",
+         "loesung": [
+          "sind"
+         ]
+        },
+        {
+         "text": "Mein Bruder ___ ein Foto gemacht.",
+         "loesung": [
+          "hat"
+         ]
+        },
+        {
+         "text": "Wir ___ auf einen Berg gefahren.",
+         "loesung": [
+          "sind"
+         ]
+        }
+       ],
+       "regel": "Perfekt = haben/sein + Partizip. Mit „sein“: Verben der Bewegung oder Veränderung (fahren, gehen, fallen, ausscheiden). Die meisten anderen Verben haben „haben“."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wo oder wohin?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "… siehst du die Sternschnuppen? – Am Himmel.",
+         "optionen": [
+          "Wo",
+          "Wohin"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "… fährst du heute Nacht? – Aufs Land.",
+         "optionen": [
+          "Wo",
+          "Wohin"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "… bist du? – Im Garten.",
+         "optionen": [
+          "Wo",
+          "Wohin"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "… geht ihr? – In den Park.",
+         "optionen": [
+          "Wo",
+          "Wohin"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "wo? = der Ort (Ich bin im Garten). wohin? = die Richtung (Ich gehe in den Park)."
+      }
+     ],
+     "diskussion": [
+      "Hast du schon einmal eine Sternschnuppe gesehen?",
+      "Was wünschst du dir bei einer Sternschnuppe?"
+     ]
+    },
+    {
+     "kategorie": "Sport",
+     "titel": "Ski: Ein Sieg in Frankreich",
+     "text": "Am Sonntag sind die Männer in Val d'Isère Slalom gefahren. Der Ort liegt in Frankreich, in den Alpen. Lucas Pinheiro Braathen hat gewonnen. Er fährt für Brasilien.\n\nPlatz zwei und Platz drei sind an zwei Franzosen gegangen. Das ist ein toller Tag für Frankreich. Der Schweizer Loïc Meillard ist lange vorne gewesen. Aber im zweiten Lauf ist er ausgeschieden.",
+     "vokabeln": [
+      {
+       "de": "der Ort",
+       "im_text": "Ort",
+       "erkl": "ein Dorf oder eine Stadt"
+      },
+      {
+       "de": "die Alpen",
+       "im_text": "Alpen",
+       "erkl": "hohe Berge in Europa"
+      },
+      {
+       "de": "gewinnen",
+       "im_text": "gewonnen",
+       "erkl": "als Bester fertig sein, Platz eins"
+      },
+      {
+       "de": "der Platz",
+       "im_text": "Platz",
+       "erkl": "hier: die Nummer am Ende: 1., 2., 3."
+      },
+      {
+       "de": "vorne",
+       "im_text": "vorne",
+       "erkl": "vor den anderen"
+      },
+      {
+       "de": "der Lauf",
+       "im_text": "Lauf",
+       "erkl": "hier: eine Fahrt im Rennen; beim Slalom gibt es zwei"
+      },
+      {
+       "de": "ausscheiden",
+       "im_text": "ausgeschieden",
+       "erkl": "nicht mehr mitmachen dürfen, zum Beispiel nach einem Fehler"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Für welches Land fährt der Sieger?",
+       "optionen": [
+        "Frankreich",
+        "Schweiz",
+        "Brasilien"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Rennen war in Österreich.",
+       "richtig": false,
+       "erkl": "Es war in Frankreich."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Zwei Franzosen sind auf Platz zwei und drei.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was ist mit Loïc Meillard passiert?",
+       "loesung": "Er ist im zweiten Lauf ausgeschieden."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Länder und Menschen",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "Frankreich",
+         "der Franzose"
+        ],
+        [
+         "die Schweiz",
+         "der Schweizer"
+        ],
+        [
+         "Brasilien",
+         "der Brasilianer"
+        ],
+        [
+         "Österreich",
+         "der Österreicher"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Die Männer … Slalom gefahren.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Braathen … gewonnen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Meillard … ausgeschieden.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ich … noch nie Ski gefahren.",
+         "optionen": [
+          "habe",
+          "bin"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Perfekt = haben/sein + Partizip. Mit „sein“: Verben der Bewegung oder Veränderung (fahren, gehen, fallen, ausscheiden). Die meisten anderen Verben haben „haben“."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden: Satzstellung",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Am",
+          "Sonntag",
+          "die",
+          "Männer",
+          "sind",
+          "Slalom",
+          "gefahren."
+         ],
+         "fehler": 4,
+         "korrektur": "Am Sonntag sind die Männer Slalom gefahren.",
+         "erkl": "Zeit am Anfang: Das Verb steht auf Platz 2."
+        },
+        {
+         "woerter": [
+          "Im",
+          "zweiten",
+          "Lauf",
+          "Meillard",
+          "ist",
+          "ausgeschieden."
+         ],
+         "fehler": 4,
+         "korrektur": "Im zweiten Lauf ist Meillard ausgeschieden.",
+         "erkl": "Das Verb steht auf Platz 2."
+        },
+        {
+         "woerter": [
+          "Heute",
+          "ich",
+          "fahre",
+          "mit",
+          "dem",
+          "Scooter."
+         ],
+         "fehler": 2,
+         "korrektur": "Heute fahre ich mit dem Scooter.",
+         "erkl": "Zeit am Anfang: Das Verb steht auf Platz 2."
+        }
+       ],
+       "regel": "Steht eine Zeitangabe (heute, am Sonntag, morgen …) am Anfang, kommt das Verb auf Platz 2. Dann kommt das Subjekt: Heute spiele ich."
+      }
+     ],
+     "diskussion": [
+      "Fährst du gern Ski oder lieber Schlitten?",
+      "Welchen Wintersport magst du?"
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Altes Brot aus dem Regenwald",
+     "text": "Forscher haben im Amazonas-Regenwald in Brasilien alte Brote in der Erde gefunden. Die Brote sind dunkel und hart. Lange haben die Menschen gedacht: Das sind Pilze. Aber das stimmt nicht. Es ist Brot!\n\nDas älteste Brot ist ungefähr 750 Jahre alt. Die Menschen im Wald haben es aus Maniok, Mais und Früchten gemacht.",
+     "vokabeln": [
+      {
+       "de": "der Forscher",
+       "im_text": "Forscher",
+       "erkl": "eine Person, die etwas genau untersucht und Neues herausfindet"
+      },
+      {
+       "de": "der Regenwald",
+       "im_text": "Regenwald",
+       "erkl": "ein großer, warmer Wald mit viel Regen"
+      },
+      {
+       "de": "hart",
+       "im_text": "hart",
+       "erkl": "nicht weich"
+      },
+      {
+       "de": "der Pilz",
+       "im_text": "Pilze",
+       "erkl": "wächst im Wald, hat oft einen Hut, ist keine Pflanze"
+      },
+      {
+       "de": "stimmen",
+       "im_text": "stimmt",
+       "erkl": "richtig sein"
+      },
+      {
+       "de": "ungefähr",
+       "im_text": "ungefähr",
+       "erkl": "nicht ganz genau, etwa"
+      },
+      {
+       "de": "der Maniok",
+       "im_text": "Maniok",
+       "erkl": "eine Pflanze; man isst ihre dicke Wurzel"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie alt ist das älteste Brot?",
+       "optionen": [
+        "75 Jahre",
+        "750 Jahre",
+        "7500 Jahre"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Brote sind Pilze.",
+       "richtig": false,
+       "erkl": "Die Menschen haben das lange gedacht, aber es ist Brot."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Forscher haben die Brote in der Erde gefunden.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Woraus haben die Menschen das Brot gemacht?",
+       "loesung": "Aus Maniok, Mais und Früchten."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Gegenteile",
+       "anweisung": "Schreib das Gegenteil.",
+       "items": [
+        {
+         "text": "hart ↔ ___",
+         "loesung": [
+          "weich"
+         ]
+        },
+        {
+         "text": "dunkel ↔ ___",
+         "loesung": [
+          "hell"
+         ]
+        },
+        {
+         "text": "alt ↔ ___",
+         "loesung": [
+          "neu",
+          "jung"
+         ]
+        },
+        {
+         "text": "lang ↔ ___",
+         "loesung": [
+          "kurz"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt: das Partizip",
+       "anweisung": "Schreib das Partizip.",
+       "items": [
+        {
+         "text": "finden → Sie haben Brot ___.",
+         "loesung": [
+          "gefunden"
+         ]
+        },
+        {
+         "text": "denken → Wir haben ___: Das sind Pilze.",
+         "loesung": [
+          "gedacht"
+         ]
+        },
+        {
+         "text": "machen → Sie haben Brot aus Mais ___.",
+         "loesung": [
+          "gemacht"
+         ]
+        },
+        {
+         "text": "essen → Ich habe Sushi ___.",
+         "loesung": [
+          "gegessen"
+         ]
+        }
+       ],
+       "regel": "Perfekt = haben/sein + Partizip. Mit „sein“: Verben der Bewegung oder Veränderung (fahren, gehen, fallen, ausscheiden). Die meisten anderen Verben haben „haben“."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (11.12.): Überraschung",
+       "anweisung": "Schreib das Wort.",
+       "items": [
+        {
+         "text": "überraschen → die ___",
+         "loesung": [
+          "Überraschung"
+         ]
+        },
+        {
+         "text": "Das Brot ist sehr alt. Das ist ___! (Adjektiv)",
+         "loesung": [
+          "überraschend"
+         ]
+        },
+        {
+         "text": "Ich ___ meine Eltern mit einem Brot. (überraschen)",
+         "loesung": [
+          "überrasche"
+         ]
+        }
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welches Brot isst du gern?",
+      "Was isst du zum Frühstück?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-10",
    "nachrichten": [
     {
@@ -2366,946 +3257,6 @@ window.NACHRICHTEN = {
         }
        ],
        "regel": "Wiederholung (16.10.): zusammen, schon, zwischen, meistens."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-04",
-   "nachrichten": [
-    {
-     "kategorie": "Gesellschaft",
-     "titel": "Ein großes Treffen für junge Leute",
-     "text": "In Bonn gibt es ein großes Treffen für junge Menschen: den Kinder- und Jugendgipfel. Rund 500 Kinder und Jugendliche aus ganz Deutschland sind da. Sie sind zwischen 6 und 27 Jahre alt.\n\nAm Donnerstag hat die Ministerin Karin Prien das Treffen eröffnet. Die jungen Leute sprechen über Schule, Internet und Gesundheit. Heute stellen sie Politikern Fragen.",
-     "vokabeln": [
-      {
-       "de": "das Treffen",
-       "im_text": "Treffen",
-       "erkl": "Menschen kommen an einen Ort und sind zusammen"
-      },
-      {
-       "de": "der/die Jugendliche",
-       "im_text": "Jugendliche",
-       "erkl": "ein junger Mensch, ungefähr zwischen 14 und 18 Jahren"
-      },
-      {
-       "de": "die Ministerin",
-       "im_text": "Ministerin",
-       "erkl": "eine Frau in der Regierung, sie leitet ein Ministerium"
-      },
-      {
-       "de": "eröffnen",
-       "im_text": "eröffnet",
-       "erkl": "etwas offiziell beginnen lassen"
-      },
-      {
-       "de": "die Gesundheit",
-       "im_text": "Gesundheit",
-       "erkl": "man ist nicht krank, es geht einem gut"
-      },
-      {
-       "de": "eine Frage stellen",
-       "im_text": "stellen",
-       "erkl": "jemanden etwas fragen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo ist das Treffen?",
-       "optionen": [
-        "in Berlin",
-        "in Bonn",
-        "in Wien"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Rund 500 junge Menschen sind da.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Alle sind älter als 18 Jahre.",
-       "richtig": false,
-       "erkl": "Sie sind zwischen 6 und 27 Jahre alt."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer hat das Treffen eröffnet?",
-         "Karin Prien"
-        ],
-        [
-         "Wann hat sie es eröffnet?",
-         "am Donnerstag"
-        ],
-        [
-         "Worüber sprechen die jungen Leute?",
-         "über Schule, Internet und Gesundheit"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Worüber möchtest du mit Politikern sprechen?",
-      "Was ist für dich in der Schule wichtig?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Zeitangabe am Anfang",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Heute …",
-         "optionen": [
-          "sie stellen Fragen.",
-          "stellen sie Fragen."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Am Samstag …",
-         "optionen": [
-          "fahren alle nach Hause.",
-          "alle fahren nach Hause."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Morgen …",
-         "optionen": [
-          "ich habe Schule.",
-          "habe ich Schule."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Wiederholung (20.11.): Zeitangabe am Anfang → dann das Verb, dann die Person: Heute stellen sie Fragen."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Schreib hat, ist, haben, sind, habe oder bin.",
-       "items": [
-        {
-         "text": "Die Ministerin ___ das Treffen eröffnet.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Die Kinder ___ nach Bonn gefahren.",
-         "loesung": [
-          "sind"
-         ]
-        },
-        {
-         "text": "Wir ___ viele Fragen gestellt.",
-         "loesung": [
-          "haben"
-         ]
-        },
-        {
-         "text": "Ich ___ mit dem Zug gekommen.",
-         "loesung": [
-          "bin"
-         ]
-        }
-       ],
-       "regel": "Perfekt: haben oder sein + Partizip. Bewegung (fahren, kommen) → sein."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wo oder wohin?",
-       "anweisung": "Wähle das richtige Fragewort.",
-       "items": [
-        {
-         "text": "___ wohnst du?",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ fährst du am Samstag?",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ ist das Treffen? – In Bonn.",
-         "optionen": [
-          "Wohin",
-          "Wo"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ gehst du nach der Schule?",
-         "optionen": [
-          "Wohin",
-          "Wo"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "wo? = Ort (in Bonn, zu Hause). wohin? = Richtung (nach Bonn, zu meiner Oma)."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Der Chef von Nvidia muss Fragen beantworten",
-     "text": "Nvidia ist eine große Firma aus den USA. Sie macht Computerchips, zum Beispiel für künstliche Intelligenz. Am Donnerstag hat der Chef Jensen Huang im US-Senat Fragen beantwortet.\n\nDas Problem: Die besten Chips dürfen nicht nach China. Das verbieten die USA. Aber vielleicht sind Chips heimlich nach China gekommen. Huang glaubt das auch. Der Senat will jetzt mehr wissen.",
-     "vokabeln": [
-      {
-       "de": "die Firma",
-       "im_text": "Firma",
-       "erkl": "dort arbeiten Menschen und machen Produkte oder Dienstleistungen"
-      },
-      {
-       "de": "der Chip",
-       "im_text": "Chips",
-       "erkl": "ein sehr kleines Teil im Computer, es rechnet"
-      },
-      {
-       "de": "der Chef",
-       "im_text": "Chef",
-       "erkl": "die wichtigste Person in einer Firma"
-      },
-      {
-       "de": "beantworten",
-       "im_text": "beantwortet",
-       "erkl": "auf eine Frage eine Antwort geben"
-      },
-      {
-       "de": "verbieten",
-       "im_text": "verbieten",
-       "erkl": "sagen: Das darf man nicht machen"
-      },
-      {
-       "de": "heimlich",
-       "im_text": "heimlich",
-       "erkl": "so, dass es niemand sieht oder weiß"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was macht Nvidia?",
-       "optionen": [
-        "Autos",
-        "Computerchips",
-        "Handys"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Huang hat am Donnerstag Fragen beantwortet.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die USA verkaufen die besten Chips gern nach China.",
-       "richtig": false,
-       "erkl": "Die USA verbieten das."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Woher kommt Nvidia?",
-         "aus den USA"
-        ],
-        [
-         "Wer ist der Chef?",
-         "Jensen Huang"
-        ],
-        [
-         "Wohin dürfen die besten Chips nicht?",
-         "nach China"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welche Geräte mit Chips hast du zu Hause?",
-      "Findest du künstliche Intelligenz gut? Warum (nicht)?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: das Partizip",
-       "anweisung": "Schreib das Partizip.",
-       "items": [
-        {
-         "text": "beantworten → er hat ___",
-         "loesung": [
-          "beantwortet"
-         ]
-        },
-        {
-         "text": "kommen → sie sind ___",
-         "loesung": [
-          "gekommen"
-         ]
-        },
-        {
-         "text": "machen → er hat ___",
-         "loesung": [
-          "gemacht"
-         ]
-        },
-        {
-         "text": "fragen → der Senat hat ___",
-         "loesung": [
-          "gefragt"
-         ]
-        }
-       ],
-       "regel": "Regelmäßig: ge- + Verb + -t (gemacht). Verben auf be- ohne ge- (beantwortet). kommen → gekommen."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Vergleichen",
-       "anweisung": "Schreib den Komparativ.",
-       "items": [
-        {
-         "text": "gut → ___",
-         "loesung": [
-          "besser"
-         ]
-        },
-        {
-         "text": "schlecht → ___",
-         "loesung": [
-          "schlechter"
-         ]
-        },
-        {
-         "text": "groß → ___",
-         "loesung": [
-          "größer"
-         ]
-        },
-        {
-         "text": "schnell → ___",
-         "loesung": [
-          "schneller"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (20.11.): gut → besser, schlecht → schlechter. Sonst + -er, manchmal mit Umlaut: groß → größer."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Zeitangabe am Anfang",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Am Donnerstag …",
-         "optionen": [
-          "hat Huang Fragen beantwortet.",
-          "Huang hat Fragen beantwortet."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Jetzt …",
-         "optionen": [
-          "der Senat will mehr wissen.",
-          "will der Senat mehr wissen."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Heute …",
-         "optionen": [
-          "spiele ich am Computer.",
-          "ich spiele am Computer."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (20.11.): Zeitangabe am Anfang → dann das Verb, dann die Person: Heute stellen sie Fragen."
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Formel 1: Das letzte Rennen",
-     "text": "Am Sonntag ist das letzte Formel-1-Rennen des Jahres. Es ist in Abu Dhabi. Das Rennen beginnt um 14 Uhr und hat 58 Runden.\n\nDer Weltmeister steht schon fest: Kimi Antonelli aus Italien. Er fährt für Mercedes und ist erst 20 Jahre alt. Noch nie war ein Weltmeister so jung. Wer wird Dritter? George Russell, Lewis Hamilton oder Lando Norris?",
-     "vokabeln": [
-      {
-       "de": "das Rennen",
-       "im_text": "Rennen",
-       "erkl": "Autos oder Menschen fahren oder laufen, wer ist am schnellsten?"
-      },
-      {
-       "de": "die Runde",
-       "im_text": "Runden",
-       "erkl": "einmal ganz um die Strecke fahren"
-      },
-      {
-       "de": "der Weltmeister",
-       "im_text": "Weltmeister",
-       "erkl": "der Beste der Welt in einem Sport"
-      },
-      {
-       "de": "feststehen",
-       "im_text": "steht schon fest",
-       "erkl": "es ist schon sicher"
-      },
-      {
-       "de": "jung",
-       "im_text": "jung",
-       "erkl": "nicht alt, man hat noch nicht viele Jahre gelebt"
-      },
-      {
-       "de": "der/die Dritte",
-       "im_text": "Dritter",
-       "erkl": "die Person auf Platz drei"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo ist das Rennen?",
-       "optionen": [
-        "in Mexiko",
-        "in Abu Dhabi",
-        "in Italien"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Antonelli ist schon Weltmeister.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Rennen hat 85 Runden.",
-       "richtig": false,
-       "erkl": "Es hat 58 Runden."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann beginnt das Rennen?",
-         "um 14 Uhr"
-        ],
-        [
-         "Woher kommt Antonelli?",
-         "aus Italien"
-        ],
-        [
-         "Für welches Team fährt er?",
-         "für Mercedes"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Schaust du Formel 1? Warum (nicht)?",
-      "Welchen Sport machst du gern?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Wo oder wohin?",
-       "anweisung": "Wähle das richtige Fragewort.",
-       "items": [
-        {
-         "text": "___ ist das Rennen? – In Abu Dhabi.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ fliegen die Fahrer? – Nach Abu Dhabi.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ fährst du am Wochenende?",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ liegt Abu Dhabi? – In Asien.",
-         "optionen": [
-          "Wohin",
-          "Wo"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "wo? = Ort (in Bonn, zu Hause). wohin? = Richtung (nach Bonn, zu meiner Oma)."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden: haben oder sein?",
-       "anweisung": "In jedem Satz ist ein Wort falsch.",
-       "items": [
-        {
-         "woerter": [
-          "Antonelli",
-          "ist",
-          "in",
-          "Mexiko",
-          "den",
-          "Titel",
-          "gewonnen."
-         ],
-         "fehler": 1,
-         "korrektur": "Antonelli hat in Mexiko den Titel gewonnen.",
-         "erkl": "gewinnen → Perfekt mit haben."
-        },
-        {
-         "woerter": [
-          "Er",
-          "hat",
-          "sehr",
-          "schnell",
-          "gefahren."
-         ],
-         "fehler": 1,
-         "korrektur": "Er ist sehr schnell gefahren.",
-         "erkl": "fahren ist Bewegung → sein."
-        },
-        {
-         "woerter": [
-          "Wir",
-          "haben",
-          "nach",
-          "Abu",
-          "Dhabi",
-          "geflogen."
-         ],
-         "fehler": 1,
-         "korrektur": "Wir sind nach Abu Dhabi geflogen.",
-         "erkl": "fliegen ist Bewegung → sein."
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Zeitangabe am Anfang",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Am Sonntag …",
-         "optionen": [
-          "fahren die Autos 58 Runden.",
-          "die Autos fahren 58 Runden."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Um 14 Uhr …",
-         "optionen": [
-          "das Rennen beginnt.",
-          "beginnt das Rennen."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Am Wochenende …",
-         "optionen": [
-          "schaue ich Sport.",
-          "ich schaue Sport."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (20.11.): Zeitangabe am Anfang → dann das Verb, dann die Person: Heute stellen sie Fragen."
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Musiala ist wieder verletzt",
-     "text": "Jamal Musiala ist ein Fußballstar beim FC Bayern München. Jetzt hat er wieder eine Verletzung. Er hat einen Muskelfaserriss im Oberschenkel. Das ist beim Aufwärmen vor einem Spiel passiert.\n\nMusiala war schon im September verletzt. Er ist erst vor Kurzem zurückgekommen. Jetzt muss er wieder Pause machen. In diesem Jahr spielt er nicht mehr für Bayern.",
-     "vokabeln": [
-      {
-       "de": "die Verletzung",
-       "im_text": "Verletzung",
-       "erkl": "ein Teil vom Körper ist kaputt und tut weh"
-      },
-      {
-       "de": "der Oberschenkel",
-       "im_text": "Oberschenkel",
-       "erkl": "der obere Teil vom Bein, über dem Knie"
-      },
-      {
-       "de": "das Aufwärmen",
-       "im_text": "Aufwärmen",
-       "erkl": "leichter Sport vor dem Spiel, damit die Muskeln warm werden"
-      },
-      {
-       "de": "passieren",
-       "im_text": "passiert",
-       "erkl": "etwas ist so gekommen, oft ohne Plan"
-      },
-      {
-       "de": "zurückkommen",
-       "im_text": "zurückgekommen",
-       "erkl": "wieder da sein, hier: wieder spielen"
-      },
-      {
-       "de": "die Pause",
-       "im_text": "Pause",
-       "erkl": "eine Zeit, in der man nicht arbeitet oder spielt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Für welchen Verein spielt Musiala?",
-       "optionen": [
-        "für Paris",
-        "für den FC Bayern München",
-        "für Real Madrid"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Musiala war im September schon verletzt.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Musiala spielt nächste Woche wieder.",
-       "richtig": false,
-       "erkl": "In diesem Jahr spielt er nicht mehr."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo ist die Verletzung?",
-         "im Oberschenkel"
-        ],
-        [
-         "Wann ist es passiert?",
-         "beim Aufwärmen"
-        ],
-        [
-         "Wann war er schon einmal verletzt?",
-         "im September"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Warst du schon einmal verletzt? Was ist passiert?",
-      "Was machst du vor dem Sport?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Schreib hat, ist oder habe.",
-       "items": [
-        {
-         "text": "Das ___ beim Aufwärmen passiert.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Musiala ___ erst vor Kurzem zurückgekommen.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Er ___ viele Tore geschossen.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Ich ___ mir einmal den Arm gebrochen.",
-         "loesung": [
-          "habe"
-         ]
-        }
-       ],
-       "regel": "passieren, kommen, zurückkommen → sein. Die meisten anderen Verben → haben."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wörter zur Gesundheit",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Schmerzen",
-         "es tut weh"
-        ],
-        [
-         "das Krankenhaus",
-         "dort helfen Ärzte"
-        ],
-        [
-         "die Verletzung",
-         "zum Beispiel ein Muskelfaserriss"
-        ],
-        [
-         "die Pause",
-         "man spielt eine Zeit lang nicht"
-        ]
-       ],
-       "regel": "Wiederholung (20.11.): die Schmerzen, das Krankenhaus."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Zeitangabe am Anfang",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Jetzt …",
-         "optionen": [
-          "muss er Pause machen.",
-          "er muss Pause machen."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Im September …",
-         "optionen": [
-          "Musiala war verletzt.",
-          "war Musiala verletzt."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "In diesem Jahr …",
-         "optionen": [
-          "spielt er nicht mehr.",
-          "er spielt nicht mehr."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (20.11.): Zeitangabe am Anfang → dann das Verb, dann die Person: Heute stellen sie Fragen."
-      }
-     ]
-    },
-    {
-     "kategorie": "Kultur",
-     "titel": "Heute beginnt Chanukka",
-     "text": "Heute Abend beginnt Chanukka. Das ist ein jüdisches Fest. Es dauert acht Tage, dieses Jahr bis zum 12. Dezember.\n\nJeden Abend zünden die Familien ein Licht mehr an. Am Ende brennen acht Lichter. Man isst Essen mit viel Öl, zum Beispiel Kartoffelpuffer und süße Krapfen. Die Kinder spielen mit einem Kreisel und bekommen oft kleine Geschenke.",
-     "vokabeln": [
-      {
-       "de": "das Fest",
-       "im_text": "Fest",
-       "erkl": "ein besonderer Tag, man feiert"
-      },
-      {
-       "de": "dauern",
-       "im_text": "dauert",
-       "erkl": "so lange geht etwas"
-      },
-      {
-       "de": "anzünden",
-       "im_text": "zünden",
-       "erkl": "Feuer an eine Kerze bringen"
-      },
-      {
-       "de": "das Licht",
-       "im_text": "Licht",
-       "erkl": "hier: eine Kerze, die brennt"
-      },
-      {
-       "de": "das Öl",
-       "im_text": "Öl",
-       "erkl": "eine Flüssigkeit, mit der man z. B. Kartoffeln brät"
-      },
-      {
-       "de": "der Kreisel",
-       "im_text": "Kreisel",
-       "erkl": "ein Spielzeug, es dreht sich schnell"
-      },
-      {
-       "de": "das Geschenk",
-       "im_text": "Geschenke",
-       "erkl": "etwas, das man jemandem gibt, z. B. zum Geburtstag"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie lange dauert Chanukka?",
-       "optionen": [
-        "einen Tag",
-        "acht Tage",
-        "zwei Wochen"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Jeden Abend brennt ein Licht mehr.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Chanukka beginnt am Morgen.",
-       "richtig": false,
-       "erkl": "Es beginnt heute Abend."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Was isst man?",
-         "Kartoffelpuffer und Krapfen"
-        ],
-        [
-         "Womit spielen die Kinder?",
-         "mit einem Kreisel"
-        ],
-        [
-         "Bis wann dauert Chanukka?",
-         "bis zum 12. Dezember"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welche Feste feierst du mit deiner Familie?",
-      "Was isst man bei euch an einem Fest?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Zeitangabe am Anfang",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Heute Abend …",
-         "optionen": [
-          "beginnt Chanukka.",
-          "Chanukka beginnt."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Jeden Abend …",
-         "optionen": [
-          "die Familien zünden ein Licht an.",
-          "zünden die Familien ein Licht an."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Am Ende …",
-         "optionen": [
-          "brennen acht Lichter.",
-          "acht Lichter brennen."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (20.11.): Zeitangabe am Anfang → dann das Verb, dann die Person: Heute stellen sie Fragen."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wo oder wohin?",
-       "anweisung": "Wähle das richtige Fragewort.",
-       "items": [
-        {
-         "text": "___ feierst du Weihnachten? – Zu Hause.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ fährst du in den Ferien? – Zu meiner Oma.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ stellt man die Lichter? – Ans Fenster.",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ brennen die Lichter? – Am Fenster.",
-         "optionen": [
-          "Wohin",
-          "Wo"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "wo? = Ort (in Bonn, zu Hause). wohin? = Richtung (nach Bonn, zu meiner Oma)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: das Partizip",
-       "anweisung": "Schreib das Partizip.",
-       "items": [
-        {
-         "text": "essen → ich habe ___",
-         "loesung": [
-          "gegessen"
-         ]
-        },
-        {
-         "text": "spielen → ich habe ___",
-         "loesung": [
-          "gespielt"
-         ]
-        },
-        {
-         "text": "bekommen → ich habe ___",
-         "loesung": [
-          "bekommen"
-         ]
-        },
-        {
-         "text": "anzünden → ich habe ___",
-         "loesung": [
-          "angezündet"
-         ]
-        }
-       ],
-       "regel": "Trennbare Verben: an + ge + zündet = angezündet. Verben mit be- ohne ge-: bekommen."
       }
      ]
     }

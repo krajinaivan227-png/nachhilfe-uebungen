@@ -4,6 +4,995 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-14",
+   "nachrichten": [
+    {
+     "kategorie": "Europa",
+     "titel": "Neue Euro-Banknoten: Die EZB zeigt das Design",
+     "text": "Am Montagabend stellt die Europäische Zentralbank (EZB) in Frankfurt vor, wie die neuen Euro-Banknoten aussehen werden. EZB-Präsidentin Christine Lagarde präsentiert das Design persönlich. Man kann die Vorstellung auch live im Internet verfolgen.\n\nZur Auswahl standen jeweils fünf Vorschläge zu zwei Themen: „Europäische Kultur“ sowie „Flüsse und Vögel“. Bei einer Online-Umfrage haben fast zehn Millionen Bürgerinnen und Bürger ihre Meinung abgegeben. Die neuen Scheine sollen zusätzliche Sicherheitsmerkmale bekommen, damit Fälschungen noch schwieriger werden. Außerdem sollen sie länger halten, was die Umwelt schont.\n\nIn Umlauf kommen die Scheine allerdings erst Anfang der 2030er-Jahre, und zwar schrittweise. Wer heute Euro-Scheine besitzt, muss sie nicht umtauschen: Das alte Geld bleibt gültig.",
+     "vokabeln": [
+      {
+       "de": "aussehen",
+       "im_text": "aussehen",
+       "erkl": "eine bestimmte Form und Farbe haben"
+      },
+      {
+       "de": "verfolgen",
+       "im_text": "verfolgen",
+       "erkl": "hier: etwas ansehen, während es passiert"
+      },
+      {
+       "de": "der Vorschlag",
+       "im_text": "Vorschläge",
+       "erkl": "eine Idee, die man anderen anbietet"
+      },
+      {
+       "de": "das Sicherheitsmerkmal",
+       "im_text": "Sicherheitsmerkmale",
+       "erkl": "ein Detail, an dem man echtes Geld erkennt"
+      },
+      {
+       "de": "die Fälschung",
+       "im_text": "Fälschungen",
+       "erkl": "eine Kopie, die echt aussehen soll"
+      },
+      {
+       "de": "schonen",
+       "im_text": "schont",
+       "erkl": "gut behandeln, nicht belasten"
+      },
+      {
+       "de": "in Umlauf kommen",
+       "im_text": "Umlauf",
+       "erkl": "anfangen, im Alltag benutzt zu werden"
+      },
+      {
+       "de": "schrittweise",
+       "im_text": "schrittweise",
+       "erkl": "langsam, Stück für Stück"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele Vorschläge gab es pro Thema?",
+       "optionen": [
+        "drei",
+        "fünf",
+        "zehn"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die neuen Scheine sollen schneller kaputtgehen.",
+       "richtig": false,
+       "erkl": "Sie sollen länger halten."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das alte Geld bleibt gültig.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum bekommen die neuen Scheine zusätzliche Sicherheitsmerkmale?",
+       "loesung": "Damit Fälschungen noch schwieriger werden."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wann kommen die Scheine in Umlauf?",
+         "Anfang der 2030er-Jahre"
+        ],
+        [
+         "Wie viele Menschen haben abgestimmt?",
+         "fast zehn Millionen"
+        ],
+        [
+         "Wo kann man die Vorstellung sehen?",
+         "live im Internet"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -ung, -heit, -keit",
+       "anweisung": "Bilde das Nomen mit Artikel.",
+       "items": [
+        {
+         "text": "fälschen → die ___",
+         "loesung": [
+          "Fälschung"
+         ]
+        },
+        {
+         "text": "sicher → die ___",
+         "loesung": [
+          "Sicherheit"
+         ]
+        },
+        {
+         "text": "gültig → die ___",
+         "loesung": [
+          "Gültigkeit"
+         ]
+        },
+        {
+         "text": "vorstellen → die ___",
+         "loesung": [
+          "Vorstellung"
+         ]
+        },
+        {
+         "text": "schwierig → die ___",
+         "loesung": [
+          "Schwierigkeit"
+         ]
+        }
+       ],
+       "regel": "Verb + -ung = Nomen (untersuchen → die Untersuchung). Adjektiv + -heit/-keit = Nomen (sicher → die Sicherheit, möglich → die Möglichkeit). Alle sind feminin."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Gleiche Bedeutung",
+       "anweisung": "Was bedeutet ungefähr dasselbe?",
+       "paare": [
+        [
+         "schrittweise",
+         "nach und nach"
+        ],
+        [
+         "allerdings",
+         "aber"
+        ],
+        [
+         "persönlich",
+         "selbst"
+        ],
+        [
+         "zusätzlich",
+         "extra"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Präpositionen und Fälle",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Man kann die Vorstellung … Internet verfolgen.",
+         "optionen": [
+          "im",
+          "ins"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Scheine kommen erst … Anfang der 2030er-Jahre.",
+         "optionen": [
+          "seit",
+          "ab"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Fast zehn Millionen haben an … Umfrage teilgenommen.",
+         "optionen": [
+          "die",
+          "der"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die EZB sitzt in … Stadt Frankfurt.",
+         "optionen": [
+          "der",
+          "die"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wo? → Dativ (im Internet, in der Stadt). teilnehmen an + Dativ (an der Umfrage). ab + Zeitpunkt (ab Anfang)."
+      }
+     ],
+     "diskussion": [
+      "Welche Person oder welches Motiv würdest du auf einen Euro-Schein drucken? Warum?",
+      "Glaubst du, dass wir in 20 Jahren noch Bargeld benutzen?",
+      "Wie wichtig ist es, dass Bürger bei solchen Entscheidungen mitreden?"
+     ]
+    },
+    {
+     "kategorie": "Welt",
+     "titel": "G20-Gipfel in Miami: Weltpolitik im Golfresort",
+     "text": "Am Montag und Dienstag treffen sich die Staats- und Regierungschefs der G20 in Miami. Zu der Gruppe gehören 19 große Industrie- und Schwellenländer sowie die Europäische Union und die Afrikanische Union. Die USA haben in diesem Jahr den Vorsitz. Deshalb ist Präsident Donald Trump Gastgeber – und das Treffen findet in seinem eigenen Golfresort in Doral statt, westlich von Miami.\n\nEin Land fehlt: Trump hat schon vor gut einem Jahr angekündigt, Südafrika nicht einzuladen. Erwartet wird dagegen Chinas Präsident Xi Jinping; ein Gespräch zwischen ihm und Trump gilt als wahrscheinlich. Für die Menschen in Miami bedeutet der Gipfel vor allem eins: Wegen der Sicherheitsmaßnahmen sind bis Mittwoch zahlreiche Straßen gesperrt.",
+     "vokabeln": [
+      {
+       "de": "der Gipfel",
+       "im_text": "Gipfel",
+       "erkl": "hier: ein Treffen von sehr wichtigen Politikern"
+      },
+      {
+       "de": "das Schwellenland",
+       "im_text": "Schwellenländer",
+       "erkl": "ein Land, dessen Wirtschaft schnell wächst, das aber noch nicht ganz reich ist"
+      },
+      {
+       "de": "der Vorsitz",
+       "im_text": "Vorsitz",
+       "erkl": "die Leitung einer Gruppe"
+      },
+      {
+       "de": "ankündigen",
+       "im_text": "angekündigt",
+       "erkl": "vorher sagen, dass etwas passieren wird"
+      },
+      {
+       "de": "gelten als",
+       "im_text": "gilt als",
+       "erkl": "von vielen so gesehen werden"
+      },
+      {
+       "de": "die Sicherheitsmaßnahme",
+       "im_text": "Sicherheitsmaßnahmen",
+       "erkl": "etwas, das man tut, um Gefahr zu vermeiden"
+      },
+      {
+       "de": "zahlreich",
+       "im_text": "zahlreiche",
+       "erkl": "sehr viele"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Warum ist Trump Gastgeber?",
+       "optionen": [
+        "Weil die USA den Vorsitz haben.",
+        "Weil er die meisten Stimmen bekommen hat.",
+        "Weil Miami die größte Stadt der Welt ist."
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Südafrika wurde nicht eingeladen.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Treffen findet im Zentrum von Miami statt.",
+       "richtig": false,
+       "erkl": "Es findet in Trumps Golfresort in Doral statt, westlich von Miami."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was bedeutet der Gipfel für die Menschen in Miami?",
+       "loesung": "Viele Straßen sind wegen der Sicherheitsmaßnahmen bis Mittwoch gesperrt."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Gleiche Bedeutung",
+       "anweisung": "Was bedeutet ungefähr dasselbe?",
+       "paare": [
+        [
+         "zahlreich",
+         "sehr viele"
+        ],
+        [
+         "vor allem",
+         "besonders"
+        ],
+        [
+         "ankündigen",
+         "vorher sagen"
+        ],
+        [
+         "wahrscheinlich",
+         "vermutlich"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Präpositionen und Fälle",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Wegen … Sicherheitsmaßnahmen sind Straßen gesperrt.",
+         "optionen": [
+          "der",
+          "den"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Das Treffen findet in … Golfresort statt.",
+         "optionen": [
+          "sein",
+          "seinem"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Trump spricht mit … Präsidenten aus China.",
+         "optionen": [
+          "den",
+          "dem"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Miami liegt an … Küste von Florida.",
+         "optionen": [
+          "der",
+          "die"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "wegen + Genitiv (wegen der Maßnahmen). in, an + Dativ bei „wo?“. mit + Dativ (mit dem Präsidenten)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (11.12.)",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Am ___ Montag beginnt der Gipfel. (heute)",
+         "loesung": [
+          "heutigen"
+         ]
+        },
+        {
+         "text": "Am ___ Dienstag endet er. (morgen)",
+         "loesung": [
+          "morgigen"
+         ]
+        },
+        {
+         "text": "Am ___ Sonntag habe ich Fußball geschaut. (gestern)",
+         "loesung": [
+          "gestrigen"
+         ]
+        },
+        {
+         "text": "Was ___ heute in Miami? (geschehen, Präsens)",
+         "loesung": [
+          "geschieht"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (11.12.): am heutigen Freitag, am morgigen Samstag, am gestrigen Donnerstag. geschehen → es geschieht."
+      }
+     ],
+     "diskussion": [
+      "Sind große Gipfeltreffen sinnvoll oder vor allem Show?",
+      "Welche Themen sollten die G20 deiner Meinung nach besprechen?"
+     ]
+    },
+    {
+     "kategorie": "Fußball",
+     "titel": "Bundesliga: Dortmund siegt 4:2 und ist Tabellenführer",
+     "text": "Borussia Dortmund hat am Samstag zu Hause gegen den FC Augsburg mit 4:2 gewonnen. Auffällig war, dass viele Tore nach Standardsituationen fielen, also nach Ecken und Freistößen. Ein Treffer war sogar ein Eigentor des Augsburgers Juma Bah. Die anderen Dortmunder Tore erzielten Fabio Silva, Felix Nmecha und Serhou Guirassy. Für Augsburg waren Anton Kade und Fabian Rieder erfolgreich.\n\nDurch den Heimsieg führt Dortmund die Tabelle an. Vor dem Sonntagsspiel des FC Bayern lag der BVB vier Punkte vor dem Rekordmeister. Für die Dortmunder Fans ist das ein schönes Gefühl kurz vor Weihnachten – die Saison ist allerdings noch lang. Bis zum Saisonende im Mai stehen noch mehr als zwanzig Spieltage auf dem Programm.",
+     "vokabeln": [
+      {
+       "de": "auffällig",
+       "im_text": "Auffällig",
+       "erkl": "so, dass man es sofort bemerkt"
+      },
+      {
+       "de": "die Standardsituation",
+       "im_text": "Standardsituationen",
+       "erkl": "im Fußball: Ecke oder Freistoß"
+      },
+      {
+       "de": "das Eigentor",
+       "im_text": "Eigentor",
+       "erkl": "ein Tor ins eigene Netz – ein Punkt für die anderen"
+      },
+      {
+       "de": "erzielen",
+       "im_text": "erzielten",
+       "erkl": "hier: ein Tor schießen"
+      },
+      {
+       "de": "erfolgreich",
+       "im_text": "erfolgreich",
+       "erkl": "mit Erfolg; hier: Sie haben getroffen."
+      },
+      {
+       "de": "anführen",
+       "im_text": "führt Dortmund die Tabelle an",
+       "erkl": "auf dem ersten Platz stehen"
+      },
+      {
+       "de": "der Rekordmeister",
+       "im_text": "Rekordmeister",
+       "erkl": "die Mannschaft mit den meisten Meistertiteln"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer hat das Eigentor geschossen?",
+       "optionen": [
+        "Anton Kade",
+        "Juma Bah",
+        "Fabio Silva"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Dortmund hat auswärts gewonnen.",
+       "richtig": false,
+       "erkl": "Dortmund hat zu Hause gewonnen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Vor dem Spiel der Bayern hatte Dortmund vier Punkte Vorsprung.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie viele Spieltage gibt es noch bis zum Saisonende?",
+       "loesung": "Mehr als zwanzig."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wer war für Augsburg erfolgreich?",
+         "Kade und Rieder"
+        ],
+        [
+         "Wann endet die Saison?",
+         "im Mai"
+        ],
+        [
+         "Wie viele Tore hat Dortmund geschossen?",
+         "vier"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Fußball-Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Heimsieg",
+         "ein Sieg im eigenen Stadion"
+        ],
+        [
+         "der Vorsprung",
+         "so viele Punkte mehr als die anderen"
+        ],
+        [
+         "der Spieltag",
+         "alle Spiele einer Runde"
+        ],
+        [
+         "der Treffer",
+         "ein Tor"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle das Hilfsverb.",
+       "items": [
+        {
+         "text": "Dortmund … gewonnen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Viele Tore … nach Standards gefallen.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Der Ball … ins eigene Tor gegangen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Der Schiedsrichter … den Spieler mit Gelb bestraft.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (11.12.): bestrafen + Akkusativ, Perfekt mit „haben“. Perfekt mit „sein“: Bewegung oder Veränderung (gehen, fallen, ausscheiden, aufstehen). Mit „haben“: die meisten anderen Verben (gewinnen, leiten, bestrafen)."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden: Nebensatz",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Auffällig",
+          "war,",
+          "dass",
+          "viele",
+          "Tore",
+          "fielen",
+          "nach",
+          "Standards."
+         ],
+         "fehler": 5,
+         "korrektur": "Auffällig war, dass viele Tore nach Standards fielen.",
+         "erkl": "Im Nebensatz (dass, weil, ob, wie …) steht das konjugierte Verb ganz am Ende."
+        },
+        {
+         "woerter": [
+          "Die",
+          "Fans",
+          "sind",
+          "froh,",
+          "weil",
+          "Dortmund",
+          "ist",
+          "Tabellenführer."
+         ],
+         "fehler": 6,
+         "korrektur": "Die Fans sind froh, weil Dortmund Tabellenführer ist.",
+         "erkl": "Im Nebensatz (dass, weil, ob, wie …) steht das konjugierte Verb ganz am Ende."
+        },
+        {
+         "woerter": [
+          "Ich",
+          "weiß",
+          "nicht,",
+          "ob",
+          "Bayern",
+          "hat",
+          "am",
+          "Sonntag",
+          "gewonnen."
+         ],
+         "fehler": 5,
+         "korrektur": "Ich weiß nicht, ob Bayern am Sonntag gewonnen hat.",
+         "erkl": "Im Nebensatz (dass, weil, ob, wie …) steht das konjugierte Verb ganz am Ende."
+        }
+       ],
+       "regel": "Im Nebensatz (dass, weil, ob, wie …) steht das konjugierte Verb ganz am Ende."
+      }
+     ],
+     "diskussion": [
+      "Wird Dortmund deiner Meinung nach Meister? Warum (nicht)?",
+      "Sind Standardsituationen im modernen Fußball wichtiger geworden?"
+     ]
+    },
+    {
+     "kategorie": "Sport",
+     "titel": "Ski alpin: Brasilianischer Sieg in Val d'Isère",
+     "text": "Beim Slalom der Männer in Val d'Isère hat am Sonntag Lucas Pinheiro Braathen gewonnen. Der Skifahrer, der früher für Norwegen startete, fährt inzwischen für Brasilien, das Heimatland seiner Mutter. Ein Sieg für Brasilien ist im alpinen Skisport immer noch etwas Besonderes.\n\nFür das Publikum in den französischen Alpen gab es trotzdem Grund zum Jubeln: Antoine Azzolin wurde Zweiter, Victor Muffat-Jeandet Dritter – zwei Franzosen auf dem Podest. Der Abstand von Azzolin auf den Sieger betrug 0,8 Sekunden. Bitter verlief der Tag dagegen für den Schweizer Loïc Meillard. Er hatte nach dem ersten Lauf geführt und lag auch im zweiten Durchgang bis zur letzten Zwischenzeit vorne. Kurz vor dem Ziel schied er jedoch aus.",
+     "vokabeln": [
+      {
+       "de": "inzwischen",
+       "im_text": "inzwischen",
+       "erkl": "jetzt, nach einiger Zeit"
+      },
+      {
+       "de": "das Heimatland",
+       "im_text": "Heimatland",
+       "erkl": "das Land, aus dem man kommt"
+      },
+      {
+       "de": "jubeln",
+       "im_text": "Jubeln",
+       "erkl": "laut zeigen, dass man sich freut"
+      },
+      {
+       "de": "das Podest",
+       "im_text": "Podest",
+       "erkl": "die Stufen für die drei Besten"
+      },
+      {
+       "de": "bitter",
+       "im_text": "Bitter",
+       "erkl": "hier: sehr enttäuschend"
+      },
+      {
+       "de": "der Durchgang",
+       "im_text": "Durchgang",
+       "erkl": "hier: ein Lauf im Rennen"
+      },
+      {
+       "de": "die Zwischenzeit",
+       "im_text": "Zwischenzeit",
+       "erkl": "eine Zeitmessung auf dem Weg zum Ziel"
+      },
+      {
+       "de": "ausscheiden",
+       "im_text": "schied er jedoch aus",
+       "erkl": "nicht mehr im Rennen sein, zum Beispiel nach einem Fehler"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Für welches Land fuhr Braathen früher?",
+       "optionen": [
+        "Brasilien",
+        "Norwegen",
+        "Schweden"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Zwei Franzosen standen auf dem Podest.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Meillard hat das Rennen gewonnen.",
+       "richtig": false,
+       "erkl": "Er ist kurz vor dem Ziel ausgeschieden."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie groß war der Abstand von Azzolin auf Braathen?",
+       "loesung": "0,8 Sekunden."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Vom Verb zum Nomen",
+       "anweisung": "Schreib das Nomen mit Artikel.",
+       "items": [
+        {
+         "text": "siegen → der ___",
+         "loesung": [
+          "Sieg"
+         ]
+        },
+        {
+         "text": "jubeln → der ___",
+         "loesung": [
+          "Jubel"
+         ]
+        },
+        {
+         "text": "führen → die ___",
+         "loesung": [
+          "Führung"
+         ]
+        },
+        {
+         "text": "starten → der ___",
+         "loesung": [
+          "Start"
+         ]
+        }
+       ],
+       "regel": "Manche Nomen sind einfach der Verbstamm (der Sieg, der Start). Nomen auf -ung sind feminin (die Führung)."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Im Rennen",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Sieger",
+         "Platz eins"
+        ],
+        [
+         "das Podest",
+         "Platz eins bis drei"
+        ],
+        [
+         "das Ziel",
+         "das Ende der Strecke"
+        ],
+        [
+         "der Start",
+         "der Anfang der Strecke"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Präpositionen und Fälle",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Braathen fährt für … Heimatland seiner Mutter.",
+         "optionen": [
+          "das",
+          "dem"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Meillard lag bis zu … letzten Zwischenzeit vorne.",
+         "optionen": [
+          "der",
+          "die"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Kurz vor … Ziel schied er aus.",
+         "optionen": [
+          "das",
+          "dem"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Zwei Franzosen standen auf … Podest.",
+         "optionen": [
+          "das",
+          "dem"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "für + Akkusativ (für das Land). zu + Dativ (zur = zu der). vor, auf + Dativ bei „wo?“ (vor dem Ziel, auf dem Podest)."
+      }
+     ],
+     "diskussion": [
+      "Warum wechseln manche Sportler das Land, für das sie starten?",
+      "Fährst du gern Ski? Wo warst du schon in den Bergen?"
+     ]
+    },
+    {
+     "kategorie": "Geschichte",
+     "titel": "Archäologie: 750 Jahre altes Brot im Amazonas",
+     "text": "Im Amazonasgebiet stoßen Menschen seit Langem auf seltsame dunkle Klumpen im Boden. Viele hielten sie für Pilze. Eine neue Studie in der Fachzeitschrift „Science“ zeigt nun: Es handelt sich um Brot, das indigene Gemeinschaften hergestellt haben.\n\nEin Team unter der Leitung der Archäologin Laura Furquim von der Universität São Paulo hat 44 dieser Funde untersucht. Mit der Radiokarbonmethode bestimmten die Forschenden ihr Alter: Die ältesten Brote sind rund 750 Jahre alt, stammen also etwa aus der Zeit um 1200. Die jüngsten sind dagegen erst im 20. Jahrhundert entstanden. Eine Analyse der Stärke zeigte, woraus die Brote bestehen: unter anderem aus Maniok, Mais und Palmfrüchten. Die Funde zeigen, wie vielfältig die Ernährung im Amazonas schon vor Jahrhunderten war.",
+     "vokabeln": [
+      {
+       "de": "stoßen auf",
+       "im_text": "stoßen",
+       "erkl": "etwas zufällig finden"
+      },
+      {
+       "de": "halten für",
+       "im_text": "hielten",
+       "erkl": "glauben, dass etwas so ist"
+      },
+      {
+       "de": "sich handeln um",
+       "im_text": "handelt sich um",
+       "erkl": "etwas ist …"
+      },
+      {
+       "de": "herstellen",
+       "im_text": "hergestellt",
+       "erkl": "produzieren, machen"
+      },
+      {
+       "de": "der Fund",
+       "im_text": "Funde",
+       "erkl": "etwas, das man gefunden hat"
+      },
+      {
+       "de": "bestimmen",
+       "im_text": "bestimmten",
+       "erkl": "hier: genau feststellen"
+      },
+      {
+       "de": "die Stärke",
+       "im_text": "Stärke",
+       "erkl": "hier: ein Stoff in Pflanzen, zum Beispiel in Kartoffeln und Mais"
+      },
+      {
+       "de": "vielfältig",
+       "im_text": "vielfältig",
+       "erkl": "mit vielen verschiedenen Arten"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wofür hielten viele die Klumpen?",
+       "optionen": [
+        "für Steine",
+        "für Pilze",
+        "für Knochen"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Alle Brote sind etwa 750 Jahre alt.",
+       "richtig": false,
+       "erkl": "Die jüngsten sind erst im 20. Jahrhundert entstanden."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Team hat 44 Funde untersucht.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie haben die Forschenden das Alter bestimmt?",
+       "loesung": "Mit der Radiokarbonmethode."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wer leitete das Team?",
+         "Laura Furquim"
+        ],
+        [
+         "Wo ist die Studie erschienen?",
+         "in „Science“"
+        ],
+        [
+         "Woraus bestehen die Brote?",
+         "u. a. aus Maniok, Mais und Palmfrüchten"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Verben mit Präposition",
+       "anweisung": "Schreib die Präposition.",
+       "items": [
+        {
+         "text": "Menschen stoßen ___ seltsame Klumpen.",
+         "loesung": [
+          "auf"
+         ]
+        },
+        {
+         "text": "Viele hielten sie ___ Pilze.",
+         "loesung": [
+          "für"
+         ]
+        },
+        {
+         "text": "Es handelt sich ___ Brot.",
+         "loesung": [
+          "um"
+         ]
+        },
+        {
+         "text": "Die Brote bestehen ___ Maniok und Mais.",
+         "loesung": [
+          "aus"
+         ]
+        }
+       ],
+       "regel": "stoßen auf + Akk., halten für + Akk., sich handeln um + Akk., bestehen aus + Dativ."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -ung, -heit, -keit",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "untersuchen → die ___",
+         "loesung": [
+          "Untersuchung"
+         ]
+        },
+        {
+         "text": "leiten → die ___",
+         "loesung": [
+          "Leitung"
+         ]
+        },
+        {
+         "text": "ernähren → die ___",
+         "loesung": [
+          "Ernährung"
+         ]
+        },
+        {
+         "text": "selten → die ___",
+         "loesung": [
+          "Seltenheit"
+         ]
+        },
+        {
+         "text": "möglich → die ___",
+         "loesung": [
+          "Möglichkeit"
+         ]
+        }
+       ],
+       "regel": "Verb + -ung = Nomen (untersuchen → die Untersuchung). Adjektiv + -heit/-keit = Nomen (sicher → die Sicherheit, möglich → die Möglichkeit). Alle sind feminin."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden: Nebensatz",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Es",
+          "ist",
+          "klar,",
+          "dass",
+          "die",
+          "Klumpen",
+          "sind",
+          "Brot."
+         ],
+         "fehler": 6,
+         "korrektur": "Es ist klar, dass die Klumpen Brot sind.",
+         "erkl": "Im Nebensatz (dass, weil, ob, wie …) steht das konjugierte Verb ganz am Ende."
+        },
+        {
+         "woerter": [
+          "Ich",
+          "wusste",
+          "nicht,",
+          "dass",
+          "man",
+          "kann",
+          "Brot",
+          "aus",
+          "Maniok",
+          "machen."
+         ],
+         "fehler": 5,
+         "korrektur": "Ich wusste nicht, dass man Brot aus Maniok machen kann.",
+         "erkl": "Im Nebensatz (dass, weil, ob, wie …) steht das konjugierte Verb ganz am Ende."
+        },
+        {
+         "woerter": [
+          "Die",
+          "Forscher",
+          "wollten",
+          "wissen,",
+          "wie",
+          "alt",
+          "sind",
+          "die",
+          "Brote."
+         ],
+         "fehler": 6,
+         "korrektur": "Die Forscher wollten wissen, wie alt die Brote sind.",
+         "erkl": "Im Nebensatz (dass, weil, ob, wie …) steht das konjugierte Verb ganz am Ende."
+        }
+       ],
+       "regel": "Im Nebensatz (dass, weil, ob, wie …) steht das konjugierte Verb ganz am Ende."
+      }
+     ],
+     "diskussion": [
+      "Welche traditionellen Lebensmittel gibt es in deiner Region?",
+      "Warum hat man die Brote wohl so lange für Pilze gehalten?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-10",
    "nachrichten": [
     {
@@ -3767,2950 +4756,6 @@ window.NACHRICHTEN = {
         }
        ],
        "regel": "Im Nebensatz (weil, dass, wenn …) steht das konjugierte Verb am Ende. Trennbare Verben bleiben dann zusammen (aufwachsen)."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-06",
-   "nachrichten": [
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Mercedes-Benz: Kompromiss sichert die Werke",
-     "text": "Nach monatelangem Streit um die Arbeitskosten haben Mercedes-Benz, der Gesamtbetriebsrat und die IG Metall eine Einigung erzielt. Zuletzt standen sogar Werksschließungen in Deutschland im Raum. Nun heißt es: Alle deutschen Produktionsstandorte bleiben erhalten. Für den Betriebsratsvorsitzenden Ergun Lümali war genau das das wichtigste Ziel.\n\nDer Preis dafür: Die Beschäftigten arbeiten pro Woche zweieinhalb Stunden mehr, ohne dafür bezahlt zu werden. Im Gegenzug hat sich das Unternehmen verbindlich verpflichtet, in die Zukunft der Standorte zu investieren – insgesamt mehr als sieben Milliarden Euro in die deutschen Montage- und Komponentenwerke. Ganz fertig ist der Kompromiss allerdings noch nicht: Die zuständigen Gremien beider Seiten müssen noch zustimmen.",
-     "vokabeln": [
-      {
-       "de": "eine Einigung erzielen",
-       "im_text": "eine Einigung erzielt",
-       "erkl": "zu einem gemeinsamen Ergebnis kommen"
-      },
-      {
-       "de": "im Raum stehen",
-       "im_text": "im Raum",
-       "erkl": "als Möglichkeit diskutiert werden"
-      },
-      {
-       "de": "der Standort",
-       "im_text": "Standorte",
-       "erkl": "der Ort, an dem eine Firma arbeitet oder produziert"
-      },
-      {
-       "de": "der/die Vorsitzende",
-       "im_text": "Betriebsratsvorsitzenden",
-       "erkl": "die Person, die eine Gruppe leitet"
-      },
-      {
-       "de": "im Gegenzug",
-       "im_text": "Im Gegenzug",
-       "erkl": "als Gegenleistung, dafür"
-      },
-      {
-       "de": "sich verpflichten",
-       "im_text": "verpflichtet",
-       "erkl": "fest versprechen, etwas zu tun"
-      },
-      {
-       "de": "das Gremium",
-       "im_text": "Gremien",
-       "erkl": "eine Gruppe von Personen, die Entscheidungen trifft"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was war für den Betriebsrat das wichtigste Ziel?",
-       "optionen": [
-        "mehr Lohn",
-        "keine Werksschließungen in Deutschland",
-        "kürzere Arbeitszeiten"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Beschäftigten bekommen für die zusätzlichen Stunden mehr Geld.",
-       "richtig": false,
-       "erkl": "Sie arbeiten zweieinhalb Stunden mehr, ohne dafür bezahlt zu werden."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Kompromiss gilt schon endgültig.",
-       "richtig": false,
-       "erkl": "Die Gremien beider Seiten müssen noch zustimmen."
-      },
-      {
-       "typ": "offen",
-       "frage": "Was verspricht Mercedes im Gegenzug?",
-       "loesung": "Mercedes verpflichtet sich, mehr als sieben Milliarden Euro in die deutschen Werke zu investieren."
-      }
-     ],
-     "diskussion": [
-      "Ist unbezahlte Mehrarbeit ein fairer Preis für sichere Arbeitsplätze?",
-      "Welche Rolle spielen Gewerkschaften in deinem Land?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: -ung",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "sich einigen → die ___",
-         "loesung": [
-          "Einigung"
-         ]
-        },
-        {
-         "text": "schließen → die ___",
-         "loesung": [
-          "Schließung"
-         ]
-        },
-        {
-         "text": "bezahlen → die ___",
-         "loesung": [
-          "Bezahlung"
-         ]
-        },
-        {
-         "text": "sich verpflichten → die ___",
-         "loesung": [
-          "Verpflichtung"
-         ]
-        },
-        {
-         "text": "zustimmen → die ___",
-         "loesung": [
-          "Zustimmung"
-         ]
-        }
-       ],
-       "regel": "Verb → Nomen mit -ung (immer feminin)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Trennbare Verben",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Die Gremien müssen noch …",
-         "optionen": [
-          "zustimmen.",
-          "stimmen zu."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich hoffe, dass die Gremien bald …",
-         "optionen": [
-          "stimmen zu.",
-          "zustimmen."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Wenn das Unternehmen sein Versprechen nicht …",
-         "optionen": [
-          "einhält, gibt es Ärger.",
-          "hält ein, gibt es Ärger."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Im Hauptsatz wird das trennbare Verb getrennt (sie stimmen zu). Im Nebensatz und nach Modalverben bleibt es zusammen (dass sie zustimmen, sie müssen zustimmen)."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden: Präpositionen",
-       "anweisung": "In jedem Satz ist ein Wort falsch.",
-       "items": [
-        {
-         "woerter": [
-          "Die",
-          "Beschäftigten",
-          "arbeiten",
-          "ohne",
-          "einem",
-          "Lohnausgleich."
-         ],
-         "fehler": 4,
-         "korrektur": "Die Beschäftigten arbeiten ohne einen Lohnausgleich.",
-         "erkl": "ohne + Akkusativ."
-        },
-        {
-         "woerter": [
-          "Nach",
-          "den",
-          "langen",
-          "Streit",
-          "gibt",
-          "es",
-          "eine",
-          "Einigung."
-         ],
-         "fehler": 1,
-         "korrektur": "Nach dem langen Streit gibt es eine Einigung.",
-         "erkl": "nach + Dativ."
-        },
-        {
-         "woerter": [
-          "Das",
-          "ist",
-          "gut",
-          "für",
-          "den",
-          "Beschäftigten."
-         ],
-         "fehler": 4,
-         "korrektur": "Das ist gut für die Beschäftigten.",
-         "erkl": "für + Akkusativ; Plural: die Beschäftigten."
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Musik",
-     "titel": "Ralph Siegel ist tot – der Mann hinter „Ein bisschen Frieden“",
-     "text": "Der Komponist und Musikproduzent Ralph Siegel ist am Freitag im Alter von 81 Jahren in einem Münchner Krankenhaus gestorben. Seine Familie hat die Nachricht bestätigt; er sei friedlich eingeschlafen. Siegel war seit dem Sommer schwer krank: Nach einer Lungenentzündung lag er im Koma, kam danach zwar wieder zu sich, musste aber nach einem Sturz erneut ins Krankenhaus.\n\nSiegel hat Hunderte Schlager komponiert und produziert. Sein größter Erfolg gelang ihm 1982: Mit seinem Lied „Ein bisschen Frieden“ gewann die damals 17-jährige Nicole den Eurovision Song Contest – zum ersten Mal für Deutschland. Danach war er noch sehr oft mit eigenen Liedern beim Wettbewerb dabei.",
-     "vokabeln": [
-      {
-       "de": "der Komponist",
-       "im_text": "Komponist",
-       "erkl": "eine Person, die Musik schreibt"
-      },
-      {
-       "de": "bestätigen",
-       "im_text": "bestätigt",
-       "erkl": "sagen, dass etwas wirklich stimmt"
-      },
-      {
-       "de": "friedlich",
-       "im_text": "friedlich",
-       "erkl": "ruhig, ohne Kampf und ohne Schmerzen"
-      },
-      {
-       "de": "die Lungenentzündung",
-       "im_text": "Lungenentzündung",
-       "erkl": "eine Krankheit, bei der die Lunge entzündet ist"
-      },
-      {
-       "de": "zu sich kommen",
-       "im_text": "wieder zu sich",
-       "erkl": "wieder wach werden, das Bewusstsein zurückbekommen"
-      },
-      {
-       "de": "der Sturz",
-       "im_text": "Sturz",
-       "erkl": "das Hinfallen"
-      },
-      {
-       "de": "gelingen",
-       "im_text": "gelang",
-       "erkl": "etwas mit Erfolg schaffen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Welche Krankheit hatte Siegel im Sommer?",
-       "optionen": [
-        "eine Lungenentzündung",
-        "einen Beinbruch",
-        "eine Grippe"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Nicole war 1982 schon über 30 Jahre alt.",
-       "richtig": false,
-       "erkl": "Sie war damals 17."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Mit „Ein bisschen Frieden“ hat Deutschland zum ersten Mal den ESC gewonnen.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum musste Siegel erneut ins Krankenhaus?",
-       "loesung": "Nach einem Sturz."
-      }
-     ],
-     "diskussion": [
-      "Welche Musik verbindest du mit deiner Kindheit?",
-      "Ist der Eurovision Song Contest heute noch wichtig? Warum (nicht)?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Nomen und Verb",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Sturz",
-         "stürzen"
-        ],
-        [
-         "die Bestätigung",
-         "bestätigen"
-        ],
-        [
-         "der Gewinn",
-         "gewinnen"
-        ],
-        [
-         "die Teilnahme",
-         "teilnehmen"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Ergänze ist oder hat.",
-       "items": [
-        {
-         "text": "Siegel ___ im Alter von 81 Jahren gestorben.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Nach dem Koma ___ er wieder zu sich gekommen.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Nicole ___ 1982 den ESC gewonnen.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Er ___ zu Hause gestürzt.",
-         "loesung": [
-          "ist"
-         ]
-        }
-       ],
-       "regel": "Perfekt mit sein: Bewegung oder Veränderung (sterben, kommen, stürzen). Mit haben: die meisten anderen Verben (gewinnen)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen und Fälle",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Er ist in ___ Münchner Krankenhaus gestorben.",
-         "optionen": [
-          "ein",
-          "einem"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Nach ___ Sturz musste er ins Krankenhaus.",
-         "optionen": [
-          "einem",
-          "einen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Er hat oft an ___ Wettbewerb teilgenommen.",
-         "optionen": [
-          "den",
-          "dem"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "in (wo?) + Dativ, nach + Dativ, teilnehmen an + Dativ."
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Joker Schick dreht das Spiel – Ärger über den Videobeweis",
-     "text": "Bayer Leverkusen hat am Samstag Borussia Mönchengladbach mit 3:1 besiegt – dank eines Jokers. Gladbach war nach nur vier Minuten durch Wael Mohya in Führung gegangen und lag lange vorne. Erst in der 56. Minute wurde Patrik Schick eingewechselt. Ab der 80. Minute erzielte der Tscheche dann einen lupenreinen Hattrick: zwei Tore per Elfmeter, eines per Kopf.\n\nVor allem ein Elfmeter sorgte für Ärger. Schiedsrichter Tobias Stieler hatte ein Handspiel gesehen, der Videoassistent griff nicht ein. Gladbachs Trainer Alexander Blessin fragte nach dem Spiel verärgert, wofür man den VAR denn habe. Leverkusen ist nun Tabellenzweiter, Gladbach bleibt Letzter. Auch Leipzig verlor überraschend: 1:3 gegen Mainz, die erste Heimniederlage der Saison.",
-     "vokabeln": [
-      {
-       "de": "in Führung gehen",
-       "im_text": "in Führung gegangen",
-       "erkl": "das erste Tor schießen und vorne liegen"
-      },
-      {
-       "de": "einwechseln",
-       "im_text": "eingewechselt",
-       "erkl": "einen Spieler während des Spiels auf den Platz bringen"
-      },
-      {
-       "de": "der Hattrick",
-       "im_text": "Hattrick",
-       "erkl": "drei Tore von einem Spieler in einem Spiel"
-      },
-      {
-       "de": "für Ärger sorgen",
-       "im_text": "sorgte für Ärger",
-       "erkl": "dazu führen, dass Leute wütend sind"
-      },
-      {
-       "de": "eingreifen",
-       "im_text": "griff nicht ein",
-       "erkl": "aktiv werden, sich einmischen"
-      },
-      {
-       "de": "verärgert",
-       "im_text": "verärgert",
-       "erkl": "wütend, böse"
-      },
-      {
-       "de": "die Heimniederlage",
-       "im_text": "Heimniederlage",
-       "erkl": "ein verlorenes Spiel im eigenen Stadion"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer hat für Gladbach das 1:0 geschossen?",
-       "optionen": [
-        "Patrik Schick",
-        "Wael Mohya",
-        "Alexander Blessin"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Schick stand von Beginn an auf dem Platz.",
-       "richtig": false,
-       "erkl": "Er wurde erst in der 56. Minute eingewechselt."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Videoassistent hat die Entscheidung des Schiedsrichters nicht geändert.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie viele Tore erzielte Schick per Elfmeter?",
-         "zwei"
-        ],
-        [
-         "Gegen wen verlor Leipzig?",
-         "gegen Mainz"
-        ],
-        [
-         "Auf welchem Platz steht Leverkusen jetzt?",
-         "auf Platz zwei"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum war Blessin nach dem Spiel verärgert?",
-       "loesung": "Weil der Videoassistent beim Elfmeter nicht eingegriffen hat."
-      }
-     ],
-     "diskussion": [
-      "Du pfeifst selbst Spiele: Ist der VAR eher eine Hilfe oder ein Problem?",
-      "Sollten Schiedsrichter ihre Entscheidungen nach dem Spiel öffentlich erklären?",
-      "Was macht einen guten Joker aus?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "ersetzen, einwechseln (Wiederholung)",
-       "anweisung": "Ergänze.",
-       "items": [
-        {
-         "text": "Schick hat in der 56. Minute einen Mitspieler ___. (ersetzen)",
-         "loesung": [
-          "ersetzt"
-         ]
-        },
-        {
-         "text": "Ein Spieler, der von der Bank kommt, ist ein ___.",
-         "loesung": [
-          "Ersatzspieler",
-          "Joker",
-          "Einwechselspieler"
-         ]
-        },
-        {
-         "text": "Der Trainer hat ihn ___. (einwechseln)",
-         "loesung": [
-          "eingewechselt"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (04.12.): ersetzen → der Ersatzspieler. einwechseln ist trennbar → eingewechselt."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Ich glaube, dass der Schiedsrichter richtig …",
-         "optionen": [
-          "entschieden hat.",
-          "hat entschieden."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Gladbach ist wütend, weil der VAR nicht …",
-         "optionen": [
-          "griff ein.",
-          "eingegriffen hat."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Obwohl Gladbach lange …",
-         "optionen": [
-          "führte, es verlor am Ende.",
-          "führte, verlor es am Ende."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Im Nebensatz steht das konjugierte Verb am Ende. Beginnt der Satz mit dem Nebensatz, folgt direkt das Verb des Hauptsatzes."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden: Präpositionen",
-       "anweisung": "In jedem Satz ist ein Wort falsch.",
-       "items": [
-        {
-         "woerter": [
-          "Leverkusen",
-          "gewann",
-          "gegen",
-          "dem",
-          "Tabellenletzten."
-         ],
-         "fehler": 3,
-         "korrektur": "Leverkusen gewann gegen den Tabellenletzten.",
-         "erkl": "gegen + Akkusativ."
-        },
-        {
-         "woerter": [
-          "Der",
-          "Trainer",
-          "ärgerte",
-          "sich",
-          "über",
-          "dem",
-          "Videoassistenten."
-         ],
-         "fehler": 5,
-         "korrektur": "Der Trainer ärgerte sich über den Videoassistenten.",
-         "erkl": "sich ärgern über + Akkusativ."
-        },
-        {
-         "woerter": [
-          "Nach",
-          "das",
-          "Spiel",
-          "war",
-          "Blessin",
-          "verärgert."
-         ],
-         "fehler": 1,
-         "korrektur": "Nach dem Spiel war Blessin verärgert.",
-         "erkl": "nach + Dativ."
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Kunst",
-     "titel": "Monet: Paris feiert den 100. Todestag",
-     "text": "Am 5. Dezember 1926 starb Claude Monet mit 86 Jahren in seinem Haus in Giverny. Genau 100 Jahre später erinnert Paris gleich mit Ausstellungen in drei Museen an einen der wichtigsten Vertreter des Impressionismus. Das Musée de l'Orangerie zeigt bis zum 25. Januar rund 40 Gemälde, die meisten als Leihgaben aus dem Musée d'Orsay und dem Musée Marmottan Monet, das die größte Monet-Sammlung der Stadt besitzt.\n\nDie acht monumentalen Seerosen-Bilder gehören dagegen fest zur Sammlung der Orangerie. Wer die Motive im Original erleben will, kann nach Giverny fahren: Der Garten mit dem berühmten Seerosenteich liegt rund 75 Kilometer von Paris entfernt. In Österreich gibt es kein eigenes Jubiläumsprogramm, doch Albertina und Belvedere zeigen Monet-Werke in ihren Dauerausstellungen.",
-     "vokabeln": [
-      {
-       "de": "erinnern an",
-       "im_text": "erinnert",
-       "erkl": "dafür sorgen, dass man an etwas denkt und es nicht vergisst"
-      },
-      {
-       "de": "der Vertreter",
-       "im_text": "Vertreter",
-       "erkl": "eine typische, wichtige Person einer Gruppe oder Richtung"
-      },
-      {
-       "de": "das Gemälde",
-       "im_text": "Gemälde",
-       "erkl": "ein Bild, das mit Farbe gemalt ist"
-      },
-      {
-       "de": "die Leihgabe",
-       "im_text": "Leihgaben",
-       "erkl": "etwas, das man für eine bestimmte Zeit von jemand anderem bekommt"
-      },
-      {
-       "de": "die Sammlung",
-       "im_text": "Sammlung",
-       "erkl": "viele Dinge der gleichen Art, die jemand besitzt"
-      },
-      {
-       "de": "monumental",
-       "im_text": "monumentalen",
-       "erkl": "sehr groß und beeindruckend"
-      },
-      {
-       "de": "die Dauerausstellung",
-       "im_text": "Dauerausstellungen",
-       "erkl": "eine Ausstellung, die man immer sehen kann"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Woher kommen die meisten Bilder der Ausstellung in der Orangerie?",
-       "optionen": [
-        "aus Giverny",
-        "aus dem Musée d'Orsay und dem Musée Marmottan Monet",
-        "aus der Albertina"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Seerosen-Bilder sind nur für die Ausstellung ausgeliehen.",
-       "richtig": false,
-       "erkl": "Sie gehören fest zur Sammlung der Orangerie."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Monet starb in Giverny.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie alt war Monet, als er starb?",
-         "86 Jahre"
-        ],
-        [
-         "Bis wann läuft die Ausstellung?",
-         "bis zum 25. Januar"
-        ],
-        [
-         "Wie weit ist Giverny von Paris entfernt?",
-         "rund 75 Kilometer"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Wo kann man in Österreich Werke von Monet sehen?",
-       "loesung": "In der Albertina und im Belvedere in Wien, in den Dauerausstellungen."
-      }
-     ],
-     "diskussion": [
-      "Welches Kunstwerk hat dich zuletzt beeindruckt?",
-      "Sollten Museen ihre Werke öfter an andere Museen verleihen?",
-      "Warum faszinieren uns Bilder von Natur und Licht bis heute?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: -ung",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "ausstellen → die ___",
-         "loesung": [
-          "Ausstellung"
-         ]
-        },
-        {
-         "text": "sammeln → die ___",
-         "loesung": [
-          "Sammlung"
-         ]
-        },
-        {
-         "text": "erinnern → die ___",
-         "loesung": [
-          "Erinnerung"
-         ]
-        },
-        {
-         "text": "darstellen → die ___",
-         "loesung": [
-          "Darstellung"
-         ]
-        }
-       ],
-       "regel": "Verb → Nomen mit -ung (immer feminin). Achtung: sammeln → Sammlung (ohne e)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen und Fälle",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Paris erinnert an ___ Maler.",
-         "optionen": [
-          "den",
-          "dem"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Bilder kommen aus ___ Musée d'Orsay.",
-         "optionen": [
-          "das",
-          "dem"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Viele Touristen fahren nach Giverny, zu ___ berühmten Garten.",
-         "optionen": [
-          "den",
-          "dem"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Am Sonntag gehe ich in ___ Museum.",
-         "optionen": [
-          "das",
-          "dem"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "erinnern an + Akkusativ, aus + Dativ, zu + Dativ, in (wohin?) + Akkusativ. Wiederholung (04.12.): nach + Städte/Länder, zu + Personen/Orte."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Interesse an / sich interessieren für (Wiederholung)",
-       "anweisung": "Ergänze.",
-       "items": [
-        {
-         "text": "Ich habe Interesse an ___ Malerei.",
-         "loesung": [
-          "der"
-         ]
-        },
-        {
-         "text": "Viele haben Interesse an ___ Impressionismus.",
-         "loesung": [
-          "dem"
-         ]
-        },
-        {
-         "text": "Hast du Interesse an ___ Ausstellung?",
-         "loesung": [
-          "der"
-         ]
-        },
-        {
-         "text": "Er interessiert sich ___ Monet.",
-         "loesung": [
-          "für"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (04.12.): Interesse haben an + Dativ; sich interessieren für + Akkusativ."
-      }
-     ]
-    },
-    {
-     "kategorie": "Gesundheit",
-     "titel": "Mittelmeer-Küche und Demenz: Was neue Auswertungen zeigen",
-     "text": "Kann die richtige Ernährung das Gehirn schützen? Darauf deuten neue Auswertungen hin, über die derzeit berichtet wird. Untersucht wurde die sogenannte mediterrane, also entzündungshemmende Ernährung: viel Gemüse, Obst, Hülsenfrüchte, Vollkorn, Fisch, Nüsse und Olivenöl, dafür wenig rotes Fleisch und Zucker.\n\nDas Ergebnis: Menschen, die sich so ernährten, hatten ein um etwa 29 Prozent geringeres Risiko, an Demenz zu erkranken. Der Zusammenhang zeigte sich besonders bei Personen mit erhöhten Werten eines Alzheimer-Biomarkers.\n\nAllerdings handelt es sich um Beobachtungsdaten. Sie beweisen nicht, dass das Essen selbst die Ursache ist. Wer sich mediterran ernährt, lebt vielleicht auch sonst gesünder. Fachleute sprechen deshalb von einem Zusammenhang, nicht von einem Beweis.",
-     "vokabeln": [
-      {
-       "de": "das Gehirn",
-       "im_text": "Gehirn",
-       "erkl": "das Organ im Kopf, mit dem wir denken"
-      },
-      {
-       "de": "entzündungshemmend",
-       "im_text": "entzündungshemmende",
-       "erkl": "so, dass Entzündungen im Körper schwächer werden"
-      },
-      {
-       "de": "die Hülsenfrüchte",
-       "im_text": "Hülsenfrüchte",
-       "erkl": "Bohnen, Linsen, Erbsen"
-      },
-      {
-       "de": "erkranken",
-       "im_text": "erkranken",
-       "erkl": "krank werden"
-      },
-      {
-       "de": "der Zusammenhang",
-       "im_text": "Zusammenhang",
-       "erkl": "eine Verbindung zwischen zwei Dingen"
-      },
-      {
-       "de": "die Ursache",
-       "im_text": "Ursache",
-       "erkl": "der Grund, warum etwas passiert"
-      },
-      {
-       "de": "beweisen",
-       "im_text": "beweisen",
-       "erkl": "zeigen, dass etwas sicher wahr ist"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Um wie viel Prozent war das Demenzrisiko geringer?",
-       "optionen": [
-        "um etwa 9 Prozent",
-        "um etwa 29 Prozent",
-        "um etwa 50 Prozent"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Zur mediterranen Ernährung gehört viel rotes Fleisch.",
-       "richtig": false,
-       "erkl": "Dazu gehört wenig rotes Fleisch, aber viel Gemüse, Fisch und Olivenöl."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Daten beweisen, dass das Essen die Ursache ist.",
-       "richtig": false,
-       "erkl": "Es sind Beobachtungsdaten; sie zeigen nur einen Zusammenhang."
-      },
-      {
-       "typ": "offen",
-       "frage": "Bei welchen Personen war der Zusammenhang besonders deutlich?",
-       "loesung": "Bei Personen mit erhöhten Werten eines Alzheimer-Biomarkers."
-      }
-     ],
-     "diskussion": [
-      "Wie gesund isst du im Alltag – und was würdest du gern ändern?",
-      "Warum kann man mit Beobachtungsdaten keine Ursache beweisen?",
-      "Welche Gerichte aus deinem Land passen zur Mittelmeer-Küche?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Nomen mit -heit, -keit, -ung",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "gesund → die ___",
-         "loesung": [
-          "Gesundheit"
-         ]
-        },
-        {
-         "text": "krank → die ___",
-         "loesung": [
-          "Krankheit"
-         ]
-        },
-        {
-         "text": "erkranken → die ___",
-         "loesung": [
-          "Erkrankung"
-         ]
-        },
-        {
-         "text": "möglich → die ___",
-         "loesung": [
-          "Möglichkeit"
-         ]
-        },
-        {
-         "text": "ernähren → die ___",
-         "loesung": [
-          "Ernährung"
-         ]
-        }
-       ],
-       "regel": "Adjektiv + -heit/-keit, Verb + -ung → feminine Nomen."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Ich esse viel Fisch, weil …",
-         "optionen": [
-          "er ist gesund.",
-          "er gesund ist."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Obwohl die Studie interessant ist, …",
-         "optionen": [
-          "beweist sie nichts.",
-          "sie beweist nichts."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wer sich mediterran ernährt, …",
-         "optionen": [
-          "oft gesünder lebt.",
-          "lebt oft gesünder."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Im Nebensatz steht das Verb am Ende. Nach einem Nebensatz am Satzanfang kommt sofort das Verb des Hauptsatzes."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Ergänze haben, ist oder sind.",
-       "items": [
-        {
-         "text": "Die Forscher ___ die Daten ausgewertet.",
-         "loesung": [
-          "haben"
-         ]
-        },
-        {
-         "text": "Das Risiko ___ um etwa 29 Prozent gesunken.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Viele Teilnehmer ___ nicht an Demenz erkrankt.",
-         "loesung": [
-          "sind"
-         ]
-        }
-       ],
-       "regel": "Perfekt mit sein bei Veränderung (sinken, erkranken), sonst mit haben."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-05",
-   "nachrichten": [
-    {
-     "kategorie": "Energie",
-     "titel": "„Ultranet“: Windstrom für den Süden",
-     "text": "Seit Freitag ist in Deutschland eine wichtige neue Stromleitung in Betrieb: „Ultranet“. Die Gleichstromleitung ist rund 340 Kilometer lang und verbindet Meerbusch-Osterath in Nordrhein-Westfalen mit Philippsburg in Baden-Württemberg. Sie kann bis zu 2.000 Megawatt übertragen.\n\nDas Ziel: Windstrom, der vor allem im Norden produziert wird, soll in den Süden und Südwesten kommen. Dort verbrauchen Industrie und Städte besonders viel Energie. Gleichzeitig soll die Leitung das bestehende Netz entlasten. Anders als andere große Projekte wurde Ultranet nicht als Erdkabel gebaut, sondern nutzt vorhandene Masten. Die Kosten liegen bei rund 2,4 Milliarden Euro. Ultranet ist das erste von vier großen Gleichstromprojekten, das fertig ist. Die Leitung A-Nord wird gerade gebaut und schließt direkt an.",
-     "vokabeln": [
-      {
-       "de": "in Betrieb sein",
-       "im_text": "in Betrieb",
-       "erkl": "funktionieren, arbeiten"
-      },
-      {
-       "de": "verbinden",
-       "im_text": "verbindet",
-       "erkl": "zwei Orte zusammenbringen"
-      },
-      {
-       "de": "übertragen",
-       "im_text": "übertragen",
-       "erkl": "von einem Ort zum anderen schicken"
-      },
-      {
-       "de": "verbrauchen",
-       "im_text": "verbrauchen",
-       "erkl": "benutzen, sodass es danach weg ist"
-      },
-      {
-       "de": "entlasten",
-       "im_text": "entlasten",
-       "erkl": "weniger Arbeit oder Druck geben"
-      },
-      {
-       "de": "das Erdkabel",
-       "im_text": "Erdkabel",
-       "erkl": "ein Kabel, das unter der Erde liegt"
-      },
-      {
-       "de": "anschließen an",
-       "im_text": "schließt direkt an",
-       "erkl": "direkt danach weitergehen, verbunden sein"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was ist das Ziel von Ultranet?",
-       "optionen": [
-        "Strom aus dem Süden in den Norden bringen",
-        "Windstrom aus dem Norden in den Süden bringen",
-        "Strom ins Ausland verkaufen"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Ultranet wurde als Erdkabel gebaut.",
-       "richtig": false,
-       "erkl": "Die Leitung nutzt vorhandene Masten."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Ultranet ist das erste von vier großen Gleichstromprojekten, das fertig ist.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie lang ist die Leitung?",
-         "rund 340 Kilometer"
-        ],
-        [
-         "Wie viel Leistung kann sie übertragen?",
-         "bis zu 2.000 Megawatt"
-        ],
-        [
-         "Wie hoch sind die Kosten?",
-         "rund 2,4 Milliarden Euro"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Welche zwei Aufgaben hat die Leitung?",
-       "loesung": "Sie bringt Windstrom in den Süden und entlastet das bestehende Netz."
-      }
-     ],
-     "diskussion": [
-      "Hättest du lieber Strommasten oder ein Erdkabel in deiner Nähe? Warum?",
-      "Wie wichtig ist Windenergie in deinem Land?",
-      "Sollte jeder Haushalt selbst Strom produzieren, zum Beispiel mit Solarzellen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: -ung",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "planen → die ___",
-         "loesung": [
-          "Planung"
-         ]
-        },
-        {
-         "text": "verbinden → die ___",
-         "loesung": [
-          "Verbindung"
-         ]
-        },
-        {
-         "text": "entlasten → die ___",
-         "loesung": [
-          "Entlastung"
-         ]
-        },
-        {
-         "text": "leiten → die ___",
-         "loesung": [
-          "Leitung"
-         ]
-        },
-        {
-         "text": "reparieren → die ___",
-         "loesung": [
-          "Reparatur"
-         ]
-        }
-       ],
-       "regel": "Verb → Nomen mit -ung (immer feminin). Achtung, Wiederholung (04.12.): reparieren → die Reparatur."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Trennbare Verben im Nebensatz",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Man hofft, dass A-Nord bald direkt …",
-         "optionen": [
-          "schließt an.",
-          "anschließt."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ultranet ist wichtig, weil die Leitung viel Strom …",
-         "optionen": [
-          "überträgt.",
-          "trägt über."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich weiß, dass ich mein Handy heute noch …",
-         "optionen": [
-          "auflade.",
-          "lade auf."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Im Nebensatz steht das Verb am Ende; trennbare Verben bleiben dort zusammen (anschließen, aufladen). übertragen ist nicht trennbar. Wiederholung (04.12.): aufladen."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen und Fälle",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Die Leitung bringt Strom in ___ Süden.",
-         "optionen": [
-          "den",
-          "dem"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der Windstrom kommt aus ___ Norden.",
-         "optionen": [
-          "den",
-          "dem"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Kabel hängen an ___ Masten.",
-         "optionen": [
-          "den",
-          "die"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "in (wohin?) + Akkusativ, aus + Dativ, an (wo?) + Dativ: an den Masten (Dativ Plural)."
-      }
-     ]
-    },
-    {
-     "kategorie": "Politik",
-     "titel": "Venezuela: González kehrt aus dem Exil zurück",
-     "text": "Nach mehr als zwei Jahren im Exil ist der venezolanische Oppositionspolitiker Edmundo González in seine Heimat zurückgekehrt. Am Donnerstagabend landete sein Flugzeug aus Madrid in der Nähe der Hauptstadt Caracas. Vor dem Abflug hatte er geschrieben, dass er endlich nach Hause kommt. Viele Anhänger und die bekannte Oppositionsführerin María Corina Machado begrüßten ihn.\n\nGonzález war 2024 bei der Präsidentenwahl gegen Nicolás Maduro angetreten. Die Opposition und mehrere Regierungen, auch die der USA, sehen ihn als Sieger. Nachdem ein Haftbefehl gegen ihn erlassen worden war, floh er im September 2024 nach Spanien. Inzwischen ist Maduro nicht mehr an der Macht, aber der politische Übergang ist noch nicht geklärt. Die Regierung reagierte auf die Rückkehr zurückhaltend.",
-     "vokabeln": [
-      {
-       "de": "das Exil",
-       "im_text": "Exil",
-       "erkl": "das Leben im Ausland, weil man im eigenen Land nicht sicher ist"
-      },
-      {
-       "de": "zurückkehren",
-       "im_text": "zurückgekehrt",
-       "erkl": "wieder an einen Ort kommen"
-      },
-      {
-       "de": "der Anhänger",
-       "im_text": "Anhänger",
-       "erkl": "eine Person, die eine Partei oder einen Politiker unterstützt"
-      },
-      {
-       "de": "antreten",
-       "im_text": "angetreten",
-       "erkl": "hier: bei einer Wahl kandidieren"
-      },
-      {
-       "de": "der Haftbefehl",
-       "im_text": "Haftbefehl",
-       "erkl": "ein Dokument: Die Polizei darf eine Person festnehmen"
-      },
-      {
-       "de": "fliehen",
-       "im_text": "floh",
-       "erkl": "schnell weggehen, weil man in Gefahr ist"
-      },
-      {
-       "de": "zurückhaltend",
-       "im_text": "zurückhaltend",
-       "erkl": "ruhig, ohne starke Reaktion"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Von wo flog González nach Caracas?",
-       "optionen": [
-        "aus Paris",
-        "aus Madrid",
-        "aus Bogotá"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Mehrere Regierungen sehen González als Sieger der Wahl 2024.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Regierung hat die Rückkehr groß gefeiert.",
-       "richtig": false,
-       "erkl": "Sie reagierte zurückhaltend."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann floh er nach Spanien?",
-         "im September 2024"
-        ],
-        [
-         "Wer begrüßte ihn?",
-         "Anhänger und María Corina Machado"
-        ],
-        [
-         "Gegen wen trat er 2024 an?",
-         "gegen Nicolás Maduro"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum floh González 2024 nach Spanien?",
-       "loesung": "Weil ein Haftbefehl gegen ihn erlassen worden war."
-      }
-     ],
-     "diskussion": [
-      "Was bedeutet es für ein Land, wenn Politiker ins Exil gehen müssen?",
-      "Würdest du in deine Heimat zurückkehren, wenn die Lage dort noch unsicher ist?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Setze „hat“ oder „ist“ ein.",
-       "items": [
-        {
-         "text": "González ___ nach Venezuela zurückgekehrt.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Viele Anhänger ___ ihn begrüßt.",
-         "loesung": [
-          "haben"
-         ]
-        },
-        {
-         "text": "Er ___ 2024 nach Spanien geflohen.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Er ___ lange in Madrid gelebt.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Das Flugzeug ___ in der Nähe von Caracas gelandet.",
-         "loesung": [
-          "ist"
-         ]
-        }
-       ],
-       "regel": "sein bei Bewegung und Ortswechsel (zurückkehren, fliehen, landen); haben bei den meisten anderen Verben."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "Wähle die richtige Fortsetzung.",
-       "items": [
-        {
-         "text": "Er schrieb, dass er endlich …",
-         "optionen": [
-          "nach Hause kommt.",
-          "kommt nach Hause."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Viele sind froh, weil González …",
-         "optionen": [
-          "ist zurückgekehrt.",
-          "zurückgekehrt ist."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Es ist unklar, wie es in Venezuela …",
-         "optionen": [
-          "weitergeht.",
-          "geht weiter."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Im Nebensatz (dass, weil, wie, ob) steht das konjugierte Verb am Ende."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wörter aus dem Text",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Anhänger",
-         "unterstützt einen Politiker"
-        ],
-        [
-         "der Haftbefehl",
-         "die Polizei darf festnehmen"
-        ],
-        [
-         "fliehen",
-         "wegen Gefahr weggehen"
-        ],
-        [
-         "zurückhaltend",
-         "ohne starke Reaktion"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Ersatztorwart Ulreich rettet Bayern den Sieg",
-     "text": "Der FC Bayern München hat am Freitagabend den 12. Spieltag der Bundesliga eröffnet und gegen den SC Paderborn 1:0 gewonnen. Das einzige Tor schoss Michael Olise bereits in der 11. Minute. Damit steht Bayern mit 26 Punkten wieder an der Tabellenspitze.\n\nEinfach war der Sieg nicht, denn bei den Münchnern fehlten viele Spieler. Auch Torhüter Jonas Urbig war verletzt. Ersetzt wurde er vom erfahrenen Sven Ulreich, der mit mehreren starken Paraden zum Matchwinner wurde. Viele Zeitungen lobten ihn am nächsten Tag. Für Bayern war es ein wichtiger Sieg. Ob Bayern Tabellenführer bleibt, ist offen: Am Sonntag kann Borussia Dortmund im Revierderby gegen Schalke 04 wieder vorbeiziehen.",
-     "vokabeln": [
-      {
-       "de": "eröffnen",
-       "im_text": "eröffnet",
-       "erkl": "beginnen lassen, als Erster spielen"
-      },
-      {
-       "de": "bereits",
-       "im_text": "bereits",
-       "erkl": "schon"
-      },
-      {
-       "de": "die Tabellenspitze",
-       "im_text": "Tabellenspitze",
-       "erkl": "Platz 1 in der Tabelle"
-      },
-      {
-       "de": "der Torhüter",
-       "im_text": "Torhüter",
-       "erkl": "der Torwart"
-      },
-      {
-       "de": "ersetzen",
-       "im_text": "Ersetzt",
-       "erkl": "an die Stelle von jemandem treten"
-      },
-      {
-       "de": "die Parade",
-       "im_text": "Paraden",
-       "erkl": "wenn der Torwart einen schweren Ball hält"
-      },
-      {
-       "de": "loben",
-       "im_text": "lobten",
-       "erkl": "sagen, dass jemand etwas gut gemacht hat"
-      },
-      {
-       "de": "vorbeiziehen",
-       "im_text": "vorbeiziehen",
-       "erkl": "jemanden überholen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer schoss das Tor?",
-       "optionen": [
-        "Sven Ulreich",
-        "Michael Olise",
-        "Jonas Urbig"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Bayern hatte alle Spieler zur Verfügung.",
-       "richtig": false,
-       "erkl": "Viele Spieler fehlten."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Dortmund kann am Sonntag wieder an Bayern vorbeiziehen.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "In welcher Minute fiel das Tor?",
-         "in der 11. Minute"
-        ],
-        [
-         "Wie viele Punkte hat Bayern?",
-         "26"
-        ],
-        [
-         "Gegen wen spielt Dortmund?",
-         "gegen Schalke 04"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum wurde Sven Ulreich zum Matchwinner?",
-       "loesung": "Weil er den verletzten Urbig ersetzte und mehrere starke Paraden zeigte."
-      }
-     ],
-     "diskussion": [
-      "Wie wichtig ist ein guter Ersatztorwart für ein Team?",
-      "Was ist für einen Schiedsrichter schwieriger: ein enges 1:0 oder ein klares 5:0? Warum?",
-      "Wer wird deiner Meinung nach Meister?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung: ersetzen und Besserung",
-       "anweisung": "Ergänze das Wort.",
-       "items": [
-        {
-         "text": "Ulreich hat den verletzten Urbig ___. (ersetzen)",
-         "loesung": [
-          "ersetzt"
-         ]
-        },
-        {
-         "text": "Ein Spieler, der für einen anderen ins Spiel kommt, ist ein ___.",
-         "loesung": [
-          "Ersatzspieler"
-         ]
-        },
-        {
-         "text": "Wir wünschen Jonas Urbig gute ___!",
-         "loesung": [
-          "Besserung"
-         ]
-        },
-        {
-         "text": "Hoffentlich ___ sich Bayern in den nächsten Spielen. (sich verbessern)",
-         "loesung": [
-          "verbessert"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (04.12.): ersetzen → der Ersatzspieler; Gute Besserung!; sich verbessern → die Verbesserung."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle das Hilfsverb.",
-       "items": [
-        {
-         "text": "Olise ___ in der 11. Minute getroffen.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Bayern ___ an Dortmund vorbeigezogen.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Urbig ___ sich verletzt.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ulreich ___ ins Tor gegangen.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "vorbeiziehen, gehen → sein (Bewegung). Reflexive Verben (sich verletzen) → haben."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: -heit, -keit, -ung",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "schwierig → die ___",
-         "loesung": [
-          "Schwierigkeit"
-         ]
-        },
-        {
-         "text": "sicher → die ___",
-         "loesung": [
-          "Sicherheit"
-         ]
-        },
-        {
-         "text": "führen → die ___",
-         "loesung": [
-          "Führung"
-         ]
-        },
-        {
-         "text": "verletzen → die ___",
-         "loesung": [
-          "Verletzung"
-         ]
-        }
-       ],
-       "regel": "Adjektiv → -heit/-keit, Verb → -ung. Alle sind feminin."
-      }
-     ]
-    },
-    {
-     "kategorie": "Medizin",
-     "titel": "Vitamin D: Wann ist der beste Zeitpunkt für den Test?",
-     "text": "Im Winter bildet der Körper wegen der fehlenden Sonne weniger Vitamin D. Eine neue Studie aus Schweden zeigt nun, dass der Zeitpunkt eines Bluttests sehr wichtig ist. Ein Team der Universität Uppsala hat die Daten von rund 12.000 älteren Erwachsenen ausgewertet.\n\nWer im Sommer, also zwischen Juli und September, einen sehr niedrigen Vitamin-D-Wert hatte, hatte ein etwa dreimal so hohes Sterberisiko wie Menschen mit hohen Werten. Bei Messungen im Winter war dieser Zusammenhang deutlich schwächer. Die Forscher vermuten, dass niedrige Werte im Sommer eher auf einen dauerhaften Mangel hinweisen. Ein Experte der Deutschen Gesellschaft für Ernährung hält es deshalb für sinnvoll, Risikopatienten eher im Sommer zu testen. Wichtig: Es handelt sich um eine Beobachtungsstudie. Sie zeigt Zusammenhänge, aber keine Ursachen.",
-     "vokabeln": [
-      {
-       "de": "fehlend",
-       "im_text": "fehlenden",
-       "erkl": "nicht da"
-      },
-      {
-       "de": "auswerten",
-       "im_text": "ausgewertet",
-       "erkl": "Daten genau prüfen und Ergebnisse finden"
-      },
-      {
-       "de": "das Sterberisiko",
-       "im_text": "Sterberisiko",
-       "erkl": "die Gefahr, früher zu sterben"
-      },
-      {
-       "de": "der Mangel",
-       "im_text": "Mangel",
-       "erkl": "wenn etwas fehlt oder nicht genug da ist"
-      },
-      {
-       "de": "hinweisen auf",
-       "im_text": "hinweisen",
-       "erkl": "ein Zeichen für etwas sein"
-      },
-      {
-       "de": "sinnvoll",
-       "im_text": "sinnvoll",
-       "erkl": "vernünftig, mit gutem Grund"
-      },
-      {
-       "de": "die Ursache",
-       "im_text": "Ursachen",
-       "erkl": "der Grund für etwas"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Menschen wurden untersucht?",
-       "optionen": [
-        "rund 1.200",
-        "rund 12.000",
-        "rund 120.000"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im Winter war der Zusammenhang deutlich stärker.",
-       "richtig": false,
-       "erkl": "Er war im Winter deutlich schwächer."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Studie zeigt keine Ursachen.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann misst man im Sommer?",
-         "zwischen Juli und September"
-        ],
-        [
-         "Wo wurde die Studie gemacht?",
-         "an der Universität Uppsala"
-        ],
-        [
-         "Wer hält einen Test im Sommer für sinnvoll?",
-         "ein Experte der Deutschen Gesellschaft für Ernährung"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Worauf weisen niedrige Werte im Sommer laut den Forschern hin?",
-       "loesung": "Eher auf einen dauerhaften Mangel."
-      }
-     ],
-     "diskussion": [
-      "Hast du schon einmal deinen Vitamin-D-Wert testen lassen?",
-      "Warum ist eine Beobachtungsstudie kein Beweis für eine Ursache?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: -heit, -keit, -ung",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "gesund → die ___",
-         "loesung": [
-          "Gesundheit"
-         ]
-        },
-        {
-         "text": "messen → die ___",
-         "loesung": [
-          "Messung"
-         ]
-        },
-        {
-         "text": "untersuchen → die ___",
-         "loesung": [
-          "Untersuchung"
-         ]
-        },
-        {
-         "text": "krank → die ___",
-         "loesung": [
-          "Krankheit"
-         ]
-        },
-        {
-         "text": "möglich → die ___",
-         "loesung": [
-          "Möglichkeit"
-         ]
-        }
-       ],
-       "regel": "Adjektiv → -heit/-keit (gesund → Gesundheit, möglich → Möglichkeit). Verb → -ung (messen → Messung)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "Wähle die richtige Fortsetzung.",
-       "items": [
-        {
-         "text": "Die Studie zeigt, dass der Zeitpunkt …",
-         "optionen": [
-          "sehr wichtig ist.",
-          "ist sehr wichtig."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Forscher vermuten, dass niedrige Sommerwerte auf einen Mangel …",
-         "optionen": [
-          "hinweisen.",
-          "weisen hin."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Es ist wichtig, dass man im Winter oft nach draußen …",
-         "optionen": [
-          "geht.",
-          "geht man."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Im Nebensatz steht das Verb am Ende, trennbare Verben bleiben zusammen (hinweisen)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen und Fälle",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Das Team arbeitet an ___ Universität Uppsala.",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Das Ergebnis hängt von ___ Jahreszeit ab.",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wegen ___ fehlenden Sonne bildet der Körper weniger Vitamin D.",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "an (wo?) + Dativ, abhängen von + Dativ, wegen + Genitiv (wegen der fehlenden Sonne)."
-      }
-     ]
-    },
-    {
-     "kategorie": "Natur",
-     "titel": "Alpen: Erst Sonne, dann vielleicht viel Schnee",
-     "text": "Wer am Wochenende in die Berge fährt, kann sich auf viel Sonne freuen. Das Hoch „Ottfried“ sorgt in den Alpen für ruhiges Winterwetter. In den Tälern und im Flachland hält sich dagegen oft zäher Hochnebel, und es bleibt frostig. Auf feuchten Straßen kann es deshalb glatt werden.\n\nIn der kommenden Woche könnte sich das Wetter ändern. Für Donnerstag sagt der ORF Regen und Schnee voraus, andere Prognosen erwarten dagegen weiter Hochdruckwetter. Mehrere Wettermodelle zeigen zwischen dem 8. und 13. Dezember neue Schneefälle, zum Beispiel am Arlberg – einzelne Modelle sogar mehr als einen Meter. Die Meteorologen betonen aber, dass diese Prognosen noch sehr unsicher sind. Für Skifahrer bleibt es also spannend.",
-     "vokabeln": [
-      {
-       "de": "sich freuen auf",
-       "im_text": "freuen",
-       "erkl": "positiv an etwas denken, das noch kommt"
-      },
-      {
-       "de": "sorgen für",
-       "im_text": "sorgt",
-       "erkl": "bewirken, dass etwas passiert"
-      },
-      {
-       "de": "der Hochnebel",
-       "im_text": "Hochnebel",
-       "erkl": "eine graue Nebelschicht etwas über dem Boden"
-      },
-      {
-       "de": "zäh",
-       "im_text": "zäher",
-       "erkl": "hier: geht lange nicht weg"
-      },
-      {
-       "de": "glatt",
-       "im_text": "glatt",
-       "erkl": "rutschig, zum Beispiel durch Eis"
-      },
-      {
-       "de": "die Prognose",
-       "im_text": "Prognosen",
-       "erkl": "eine Vorhersage für die Zukunft"
-      },
-      {
-       "de": "betonen",
-       "im_text": "betonen",
-       "erkl": "etwas deutlich sagen, weil es wichtig ist"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie ist das Wetter am Wochenende in den Alpen?",
-       "optionen": [
-        "oft sonnig",
-        "sehr stürmisch",
-        "viel Schnee"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "In den Tälern hält sich oft Hochnebel.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Alle Prognosen sagen für Donnerstag Schnee voraus.",
-       "richtig": false,
-       "erkl": "Andere Prognosen erwarten weiter Hochdruckwetter."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie heißt das Hoch?",
-         "Ottfried"
-        ],
-        [
-         "Wann zeigen Modelle neue Schneefälle?",
-         "zwischen dem 8. und 13. Dezember"
-        ],
-        [
-         "Wo könnte es besonders viel schneien?",
-         "zum Beispiel am Arlberg"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum bleibt es für Skifahrer spannend?",
-       "loesung": "Weil die Prognosen für den Schnee noch sehr unsicher sind."
-      }
-     ],
-     "diskussion": [
-      "Fährst du lieber Ski, oder wanderst du lieber im Gebirge?",
-      "Wie bereitest du dich auf glatte Straßen im Winter vor?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung: glatt, Gebirge, nach/zu",
-       "anweisung": "Ergänze das Wort.",
-       "items": [
-        {
-         "text": "Vorsicht, die Straße ist ___! (rutschig)",
-         "loesung": [
-          "glatt"
-         ]
-        },
-        {
-         "text": "Wenn Eis auf der Straße ist, spricht man von ___.",
-         "loesung": [
-          "Glätte"
-         ]
-        },
-        {
-         "text": "Am Wochenende fahre ich ins ___. (viele Berge zusammen)",
-         "loesung": [
-          "Gebirge"
-         ]
-        },
-        {
-         "text": "Mittags gehen wir ___ Skihütte. (zu + die)",
-         "loesung": [
-          "zur"
-         ]
-        },
-        {
-         "text": "Am Sonntag fahre ich wieder ___ Hause.",
-         "loesung": [
-          "nach"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (04.12.): glatt → die Glätte; das Gebirge; nach Hause, nach + Länder/Städte; sonst zu + Dativ (zum, zur)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben",
-       "anweisung": "Ergänze das Wort.",
-       "items": [
-        {
-         "text": "Morgen stehe ich früh ___. (aufstehen)",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Der ORF sagt Regen und Schnee ___. (voraussagen)",
-         "loesung": [
-          "voraus"
-         ]
-        },
-        {
-         "text": "Wir fahren um 7 Uhr in die Berge ___. (losfahren)",
-         "loesung": [
-          "los"
-         ]
-        },
-        {
-         "text": "Ich hoffe, dass der Nebel bald ___. (aufhören)",
-         "loesung": [
-          "aufhört"
-         ]
-        }
-       ],
-       "regel": "Hauptsatz: Die Vorsilbe geht ans Ende (Ich stehe früh auf). Nebensatz: Das Verb bleibt zusammen (…, dass der Nebel aufhört)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle das Hilfsverb.",
-       "items": [
-        {
-         "text": "Letzten Winter ___ ich viel Ski gefahren.",
-         "optionen": [
-          "habe",
-          "bin"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Der Nebel ___ den ganzen Tag geblieben.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Es ___ die ganze Nacht geschneit.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "fahren, bleiben → sein. Wetterverben (schneien, regnen) → haben."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-04",
-   "nachrichten": [
-    {
-     "kategorie": "Gesellschaft",
-     "titel": "Bonn: Erster Nationaler Kinder- und Jugendgipfel",
-     "text": "In Bonn findet seit Donnerstag der erste Nationale Kinder- und Jugendgipfel statt. Rund 500 junge Menschen aus ganz Deutschland zwischen 6 und 27 Jahren treffen sich bis Samstag im World Conference Center. Eröffnet hat das Treffen Bundesjugendministerin Karin Prien (CDU) zusammen mit Bonns Oberbürgermeister Guido Déus. Laut Bundesregierung ist der Gipfel ihre zentrale jugendpolitische Veranstaltung in dieser Legislaturperiode.\n\nUnter dem Motto „Stark durch junge Stimmen“ diskutieren die Teilnehmenden über gerechte Bildungschancen, über den Schutz von Kindern und Jugendlichen in der digitalen Welt und über psychische Gesundheit. Heute stellen sich Prien und der nordrhein-westfälische Ministerpräsident Hendrik Wüst den Fragen der jungen Leute. Die Ideen sollen später in die Arbeit der Bundesregierung einfließen.",
-     "vokabeln": [
-      {
-       "de": "eröffnen",
-       "im_text": "Eröffnet",
-       "erkl": "etwas offiziell beginnen lassen"
-      },
-      {
-       "de": "die Veranstaltung",
-       "im_text": "Veranstaltung",
-       "erkl": "ein organisiertes Ereignis, z. B. ein Treffen oder ein Konzert"
-      },
-      {
-       "de": "die Legislaturperiode",
-       "im_text": "Legislaturperiode",
-       "erkl": "die Zeit zwischen zwei Wahlen, in der ein Parlament arbeitet"
-      },
-      {
-       "de": "gerecht",
-       "im_text": "gerechte",
-       "erkl": "fair, für alle gleich gut"
-      },
-      {
-       "de": "die Bildungschance",
-       "im_text": "Bildungschancen",
-       "erkl": "die Möglichkeit, eine gute Schule und Ausbildung zu bekommen"
-      },
-      {
-       "de": "sich den Fragen stellen",
-       "im_text": "stellen sich",
-       "erkl": "bereit sein, Fragen zu beantworten"
-      },
-      {
-       "de": "einfließen in",
-       "im_text": "einfließen",
-       "erkl": "ein Teil von etwas werden"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie lange dauert der Gipfel?",
-       "optionen": [
-        "nur einen Tag",
-        "von Donnerstag bis Samstag",
-        "eine ganze Woche"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Gipfel findet zum ersten Mal statt.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Am Gipfel nehmen nur Erwachsene teil.",
-       "richtig": false,
-       "erkl": "Es kommen junge Menschen zwischen 6 und 27 Jahren."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer hat den Gipfel eröffnet?",
-         "Karin Prien und Guido Déus"
-        ],
-        [
-         "Wo findet er statt?",
-         "im World Conference Center in Bonn"
-        ],
-        [
-         "Wer beantwortet heute Fragen?",
-         "Prien und Hendrik Wüst"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Über welche drei Themen wird diskutiert?",
-       "loesung": "Über gerechte Bildungschancen, den Schutz in der digitalen Welt und psychische Gesundheit."
-      }
-     ],
-     "diskussion": [
-      "Sollten Jugendliche mehr politische Mitsprache haben? Wie könnte das aussehen?",
-      "Welches der drei Themen ist für junge Menschen am wichtigsten?",
-      "Kann so ein Gipfel wirklich etwas verändern?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: -ung, -heit, -keit",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "gerecht → die ___",
-         "loesung": [
-          "Gerechtigkeit"
-         ]
-        },
-        {
-         "text": "gesund → die ___",
-         "loesung": [
-          "Gesundheit"
-         ]
-        },
-        {
-         "text": "veranstalten → die ___",
-         "loesung": [
-          "Veranstaltung"
-         ]
-        },
-        {
-         "text": "beteiligen → die ___",
-         "loesung": [
-          "Beteiligung"
-         ]
-        },
-        {
-         "text": "sicher → die ___",
-         "loesung": [
-          "Sicherheit"
-         ]
-        }
-       ],
-       "regel": "Verb → -ung (veranstalten → Veranstaltung). Adjektiv → -heit oder -keit (gesund → Gesundheit, gerecht → Gerechtigkeit). Alle sind feminin."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen und Fälle",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Die Jugendlichen diskutieren über ___ Schutz im Internet.",
-         "optionen": [
-          "den",
-          "dem"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Sie kommen aus ___ ganzen Land.",
-         "optionen": [
-          "das",
-          "dem"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Unter ___ Motto „Stark durch junge Stimmen“ wird diskutiert.",
-         "optionen": [
-          "das",
-          "dem"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ich habe Interesse an ___ Politik.",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "diskutieren über + Akkusativ. aus + Dativ. unter (wo?) + Dativ. Wiederholung (03.12.): Interesse haben an + Dativ."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Die Regierung hofft, dass die Ideen …",
-         "optionen": [
-          "fließen in ihre Arbeit ein.",
-          "in ihre Arbeit einfließen."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Es ist gut, wenn junge Menschen …",
-         "optionen": [
-          "mitreden.",
-          "reden mit."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich weiß nicht, ob …",
-         "optionen": [
-          "Wüst auf alle Fragen antwortet.",
-          "antwortet Wüst auf alle Fragen."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Im Nebensatz (dass, ob, weil, wenn, während) steht das konjugierte Verb am Ende. Trennbare Verben bleiben dort zusammen: einfließen, mitreden."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Nvidia-Chef Huang im US-Senat unter Druck",
-     "text": "Nvidia-Chef Jensen Huang musste sich am Donnerstag mehrere Stunden lang den Fragen des Bankenausschusses im US-Senat stellen. Der Ausschuss ist unter anderem für Exportkontrollen zuständig. Im Mittelpunkt stand die Firma Megaspeed aus Singapur. Sie soll Nvidia-Chips, die für künstliche Intelligenz gebraucht werden, verbotenerweise nach China weitergeleitet haben. Die USA verbieten den Export ihrer modernsten Chips dorthin.\n\nHuang räumte zum ersten Mal öffentlich ein, dass er davon ausgeht, dass Rechner mit Nvidia-Chips nach China geschmuggelt wurden. Nach seinen Angaben hat Nvidia Teams nach Malaysia geschickt, die aber keine Beweise gefunden haben. Der Ausschussvorsitzende Tim Scott sieht die nationale Sicherheit der USA in Gefahr. Der Senat will weiter ermitteln.",
-     "vokabeln": [
-      {
-       "de": "der Ausschuss",
-       "im_text": "Ausschuss",
-       "erkl": "eine kleine Gruppe im Parlament, die ein Thema genau bearbeitet"
-      },
-      {
-       "de": "zuständig für",
-       "im_text": "zuständig",
-       "erkl": "man hat die Aufgabe und die Verantwortung für etwas"
-      },
-      {
-       "de": "im Mittelpunkt stehen",
-       "im_text": "Mittelpunkt",
-       "erkl": "das wichtigste Thema sein"
-      },
-      {
-       "de": "weiterleiten",
-       "im_text": "weitergeleitet",
-       "erkl": "etwas, das man bekommen hat, an jemand anderen geben"
-      },
-      {
-       "de": "einräumen",
-       "im_text": "räumte",
-       "erkl": "zugeben, dass etwas stimmt (hier: räumte … ein)"
-      },
-      {
-       "de": "der Beweis",
-       "im_text": "Beweise",
-       "erkl": "etwas, das zeigt, dass eine Behauptung wahr ist"
-      },
-      {
-       "de": "ermitteln",
-       "im_text": "ermitteln",
-       "erkl": "genau untersuchen, was passiert ist"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was wird Megaspeed vorgeworfen?",
-       "optionen": [
-        "Sie hat Chips gestohlen.",
-        "Sie soll Chips verbotenerweise nach China weitergeleitet haben.",
-        "Sie hat zu hohe Preise verlangt."
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Bankenausschuss ist auch für Exportkontrollen zuständig.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Nvidias Teams haben in Malaysia klare Beweise gefunden.",
-       "richtig": false,
-       "erkl": "Sie haben keine Beweise gefunden."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Woher kommt Megaspeed?",
-         "aus Singapur"
-        ],
-        [
-         "Wer leitet den Ausschuss?",
-         "Tim Scott"
-        ],
-        [
-         "Was will der Senat?",
-         "weiter ermitteln"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Was hat Huang zum ersten Mal öffentlich eingeräumt?",
-       "loesung": "Dass er davon ausgeht, dass Rechner mit Nvidia-Chips nach China geschmuggelt wurden."
-      }
-     ],
-     "diskussion": [
-      "Sind Exportverbote für Technik sinnvoll? Warum (nicht)?",
-      "Wie stark sollte die Politik große Technikfirmen kontrollieren?",
-      "Welche Rolle spielt künstliche Intelligenz in deinem Alltag?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Schreib die richtige Form von haben oder sein.",
-       "items": [
-        {
-         "text": "Die Chips ___ nach China gelangt.",
-         "loesung": [
-          "sind"
-         ]
-        },
-        {
-         "text": "Huang ___ viele Fragen beantwortet.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Die Teams ___ nach Malaysia geflogen.",
-         "loesung": [
-          "sind"
-         ]
-        },
-        {
-         "text": "Die Senatoren ___ lange diskutiert.",
-         "loesung": [
-          "haben"
-         ]
-        }
-       ],
-       "regel": "Bewegung oder Ortswechsel (gelangen, fliegen) → sein. Die meisten anderen Verben → haben."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben",
-       "anweisung": "Schreib die richtige Form.",
-       "items": [
-        {
-         "text": "einräumen: Huang ___ einen Fehler ein. (Präsens)",
-         "loesung": [
-          "räumt"
-         ]
-        },
-        {
-         "text": "weiterleiten: Megaspeed soll Chips ___ haben. (Partizip)",
-         "loesung": [
-          "weitergeleitet"
-         ]
-        },
-        {
-         "text": "aufladen: Mein Handy lädt sich gerade ___.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "aufpassen: Bei Exporten muss man genau ___. (Infinitiv)",
-         "loesung": [
-          "aufpassen"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (03.12.): aufladen – sich aufladen, aufpassen. Präfix im Hauptsatz am Ende, im Partizip ge- in der Mitte: weitergeleitet."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Scott sagt, dass …",
-         "optionen": [
-          "die Sicherheit in Gefahr ist.",
-          "die Sicherheit ist in Gefahr."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Huang geht davon aus, dass …",
-         "optionen": [
-          "Rechner wurden geschmuggelt.",
-          "Rechner geschmuggelt wurden."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Es ist unklar, ob …",
-         "optionen": [
-          "Megaspeed Chips weitergeleitet hat.",
-          "hat Megaspeed Chips weitergeleitet."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Im Nebensatz (dass, ob, weil, wenn, während) steht das konjugierte Verb am Ende. Trennbare Verben bleiben dort zusammen: einfließen, mitreden."
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Bitterer Rückschlag: Musiala fällt erneut aus",
-     "text": "Der FC Bayern muss erneut lange auf Jamal Musiala verzichten. Der 23-jährige Nationalspieler hat sich beim Aufwärmen vor einem Spiel einen Muskelfaserriss im rechten Oberschenkel zugezogen. Der Verein spricht von einem Ausfall „bis auf Weiteres“, und laut Berichten wird er in diesem Kalenderjahr kein Pflichtspiel mehr bestreiten. Die Zeitschrift „kicker“ rechnet mit vier bis acht Wochen Pause.\n\nFür Musiala ist das ein bitterer Rückschlag. Erst im September hatte er sich vor einem Spiel der Nationalmannschaft in der Nations League gegen die Niederlande ebenfalls beim Aufwärmen am Oberschenkel verletzt. Danach hatte er sich mühsam zurückgekämpft. Für die Bayern bedeutet die Verletzung, dass sie in den nächsten Wochen einen ihrer kreativsten Spieler ersetzen müssen.",
-     "vokabeln": [
-      {
-       "de": "verzichten auf",
-       "im_text": "verzichten",
-       "erkl": "ohne etwas oder jemanden auskommen müssen"
-      },
-      {
-       "de": "sich etwas zuziehen",
-       "im_text": "zugezogen",
-       "erkl": "eine Verletzung oder Krankheit bekommen"
-      },
-      {
-       "de": "der Ausfall",
-       "im_text": "Ausfall",
-       "erkl": "die Zeit, in der jemand nicht mitmachen kann"
-      },
-      {
-       "de": "ein Spiel bestreiten",
-       "im_text": "bestreiten",
-       "erkl": "bei einem Spiel mitspielen"
-      },
-      {
-       "de": "der Rückschlag",
-       "im_text": "Rückschlag",
-       "erkl": "ein Problem, das einen Fortschritt stoppt"
-      },
-      {
-       "de": "sich zurückkämpfen",
-       "im_text": "zurückgekämpft",
-       "erkl": "nach einem Problem mit viel Mühe wieder gut werden"
-      },
-      {
-       "de": "ersetzen",
-       "im_text": "ersetzen",
-       "erkl": "jemanden oder etwas an die Stelle von etwas anderem setzen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie lange fällt Musiala laut „kicker“ aus?",
-       "optionen": [
-        "zwei Tage",
-        "vier bis acht Wochen",
-        "ein ganzes Jahr"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Musiala hat sich während eines Spiels verletzt.",
-       "richtig": false,
-       "erkl": "Es ist beim Aufwärmen vor einem Spiel passiert."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Musiala war schon im September am Oberschenkel verletzt.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo genau ist die Verletzung?",
-         "im rechten Oberschenkel"
-        ],
-        [
-         "Gegen wen sollte die Nationalmannschaft im September spielen?",
-         "gegen die Niederlande"
-        ],
-        [
-         "Was müssen die Bayern jetzt tun?",
-         "einen kreativen Spieler ersetzen"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist die Verletzung ein bitterer Rückschlag?",
-       "loesung": "Weil er sich nach der Verletzung im September gerade erst zurückgekämpft hatte."
-      }
-     ],
-     "diskussion": [
-      "Spielen Profis heute zu viele Spiele? Was meinst du?",
-      "Wie kann man Verletzungen beim Aufwärmen vermeiden?",
-      "Wie sollte ein Trainer einen verletzten Star ersetzen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wörter aus der Stunde",
-       "anweisung": "Schreib das passende Wort.",
-       "items": [
-        {
-         "text": "Ein Spieler, der für einen anderen ins Spiel kommt, ist ein ___. (ersetzen)",
-         "loesung": [
-          "Ersatzspieler"
-         ]
-        },
-        {
-         "text": "Bayern muss Musiala jetzt ___. (ersetzen, Infinitiv)",
-         "loesung": [
-          "ersetzen"
-         ]
-        },
-        {
-         "text": "Beim Aufwärmen muss man gut ___. (aufpassen, Infinitiv)",
-         "loesung": [
-          "aufpassen"
-         ]
-        },
-        {
-         "text": "Ich interessiere mich ___ Fußball.",
-         "loesung": [
-          "für"
-         ]
-        },
-        {
-         "text": "Ich habe Interesse ___ der Medizin.",
-         "loesung": [
-          "an"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (03.12.): ersetzen – der Ersatzspieler, aufpassen, sich interessieren für + Akk., Interesse haben an + Dat."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle das richtige Hilfsverb.",
-       "items": [
-        {
-         "text": "Musiala ___ sich verletzt.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Er ___ erst vor Kurzem zurückgekommen.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Mannschaft ___ ohne ihn gespielt.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Muskelfasern ___ gerissen.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Reflexive Verben (sich verletzen) immer mit haben. Bewegung und Zustandswechsel (zurückkommen, reißen) mit sein."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden: Präpositionen",
-       "anweisung": "In jedem Satz ist ein Wort falsch.",
-       "items": [
-        {
-         "woerter": [
-          "Bayern",
-          "muss",
-          "auf",
-          "dem",
-          "Spieler",
-          "verzichten."
-         ],
-         "fehler": 3,
-         "korrektur": "Bayern muss auf den Spieler verzichten.",
-         "erkl": "verzichten auf + Akkusativ."
-        },
-        {
-         "woerter": [
-          "Er",
-          "hat",
-          "sich",
-          "bei",
-          "das",
-          "Aufwärmen",
-          "verletzt."
-         ],
-         "fehler": 4,
-         "korrektur": "Er hat sich beim Aufwärmen verletzt.",
-         "erkl": "bei + Dativ: bei dem = beim."
-        },
-        {
-         "woerter": [
-          "Nach",
-          "die",
-          "Verletzung",
-          "braucht",
-          "er",
-          "Ruhe."
-         ],
-         "fehler": 1,
-         "korrektur": "Nach der Verletzung braucht er Ruhe.",
-         "erkl": "nach + Dativ."
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Gesundheit",
-     "titel": "Sauna: Verändert die Hitze den Stoffwechsel?",
-     "text": "Ein Saunagang tut nicht nur gut, er könnte auch den Stoffwechsel verändern. Das legt eine neue Studie nahe, die in der Fachzeitschrift „Mayo Clinic Proceedings“ erschienen ist. Die Forscher haben zwei Untersuchungen kombiniert. Zuerst haben sie 63 Menschen untersucht, die regelmäßig in die Sauna gehen. Nach einem Saunagang von etwa 30 Minuten sanken die Blutfette, während die Ketonkörper stiegen. Das deutet darauf hin, dass der Körper mehr Fett zur Energiegewinnung nutzt.\n\nIm zweiten Teil wurden 47 Menschen, die sich bisher wenig bewegt hatten, acht Wochen lang in drei Gruppen eingeteilt: nur Training, Training plus Sauna oder keine Veränderung. Mit Sauna sank das „schlechte“ LDL-Cholesterin stärker als nur mit Training. Die Forscher betonen aber: Ob die Sauna wirklich vor Herzkrankheiten schützt, beweist die Studie nicht.",
-     "vokabeln": [
-      {
-       "de": "der Stoffwechsel",
-       "im_text": "Stoffwechsel",
-       "erkl": "alle Vorgänge im Körper, mit denen er Nahrung in Energie umwandelt"
-      },
-      {
-       "de": "die Fachzeitschrift",
-       "im_text": "Fachzeitschrift",
-       "erkl": "eine Zeitschrift für Experten, z. B. für Ärzte"
-      },
-      {
-       "de": "regelmäßig",
-       "im_text": "regelmäßig",
-       "erkl": "immer wieder, in festen Abständen"
-      },
-      {
-       "de": "sinken",
-       "im_text": "sanken",
-       "erkl": "weniger oder niedriger werden"
-      },
-      {
-       "de": "die Energiegewinnung",
-       "im_text": "Energiegewinnung",
-       "erkl": "wie der Körper Energie herstellt"
-      },
-      {
-       "de": "einteilen",
-       "im_text": "eingeteilt",
-       "erkl": "in Gruppen aufteilen"
-      },
-      {
-       "de": "betonen",
-       "im_text": "betonen",
-       "erkl": "deutlich sagen, dass etwas wichtig ist"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie lange dauerte der Saunagang im ersten Teil?",
-       "optionen": [
-        "etwa 10 Minuten",
-        "etwa 30 Minuten",
-        "etwa zwei Stunden"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Nach dem Saunagang stiegen die Blutfette.",
-       "richtig": false,
-       "erkl": "Die Blutfette sanken, die Ketonkörper stiegen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Studie beweist nicht, dass die Sauna vor Herzkrankheiten schützt.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie viele Menschen waren im ersten Teil dabei?",
-         "63"
-        ],
-        [
-         "Wie lange dauerte der zweite Teil?",
-         "acht Wochen"
-        ],
-        [
-         "Welche Gruppe hatte beim LDL das beste Ergebnis?",
-         "Training plus Sauna"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Was zeigt der Anstieg der Ketonkörper?",
-       "loesung": "Dass der Körper mehr Fett zur Energiegewinnung nutzt."
-      }
-     ],
-     "diskussion": [
-      "Gehst du in die Sauna? Warum (nicht)?",
-      "Wie sehr vertraust du Studien, wenn es um Gesundheit geht?",
-      "Was tust du im Winter für deine Gesundheit?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: -ung, -heit, -keit",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "untersuchen → die ___",
-         "loesung": [
-          "Untersuchung"
-         ]
-        },
-        {
-         "text": "verändern → die ___",
-         "loesung": [
-          "Veränderung"
-         ]
-        },
-        {
-         "text": "krank → die ___",
-         "loesung": [
-          "Krankheit"
-         ]
-        },
-        {
-         "text": "regelmäßig → die ___",
-         "loesung": [
-          "Regelmäßigkeit"
-         ]
-        }
-       ],
-       "regel": "Verb → -ung. Adjektiv → -heit oder -keit (Adjektive auf -ig, -lich, -bar → meistens -keit)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Die Studie zeigt, dass …",
-         "optionen": [
-          "der Körper mehr Fett nutzt.",
-          "der Körper nutzt mehr Fett."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Unklar ist, ob …",
-         "optionen": [
-          "schützt die Sauna das Herz.",
-          "die Sauna das Herz schützt."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Blutfette sanken, während …",
-         "optionen": [
-          "die Ketonkörper stiegen.",
-          "stiegen die Ketonkörper."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Im Nebensatz (dass, ob, weil, wenn, während) steht das konjugierte Verb am Ende. Trennbare Verben bleiben dort zusammen: einfließen, mitreden."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden: haben oder sein?",
-       "anweisung": "In jedem Satz ist ein Wort falsch.",
-       "items": [
-        {
-         "woerter": [
-          "Die",
-          "Blutfette",
-          "haben",
-          "gesunken."
-         ],
-         "fehler": 2,
-         "korrektur": "Die Blutfette sind gesunken.",
-         "erkl": "sinken (Veränderung) → sein."
-        },
-        {
-         "woerter": [
-          "Die",
-          "Forscher",
-          "sind",
-          "63",
-          "Menschen",
-          "untersucht."
-         ],
-         "fehler": 2,
-         "korrektur": "Die Forscher haben 63 Menschen untersucht.",
-         "erkl": "untersuchen + Akkusativ → haben."
-        },
-        {
-         "woerter": [
-          "Ich",
-          "bin",
-          "gestern",
-          "Fleisch",
-          "gebraten."
-         ],
-         "fehler": 1,
-         "korrektur": "Ich habe gestern Fleisch gebraten.",
-         "erkl": "braten + Akkusativ → haben. Wiederholung (03.12.): Fleisch braten."
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Wetter",
-     "titel": "Balkan: Sibirische Kälte mit bis zu minus 20 Grad",
-     "text": "Auf dem Balkan ist es schon Anfang Dezember bitterkalt. Eine Kältewelle aus Sibirien hat die Region erreicht. Behörden in mehreren Ländern warnen vor Temperaturen von bis zu minus 20 Grad. Sie raten den Menschen, vor allem am frühen Morgen und am späten Abend möglichst nicht aus dem Haus zu gehen.\n\nIn Serbien rechnet der Meteorologe Ivan Ristić damit, dass die Temperaturen in den Bergen auf bis zu minus 15 Grad fallen. Selbst in der Hauptstadt Belgrad könnten die Höchstwerte tagsüber bei minus zwei bis minus drei Grad liegen. Meteorologen erwarten, dass die Kälte bis Mitte Dezember anhält. In Deutschland sieht der Deutsche Wetterdienst dagegen bis zum 12. Dezember keinen solchen Kälteeinbruch, wohl aber Frost, Nebel und Glätte.",
-     "vokabeln": [
-      {
-       "de": "bitterkalt",
-       "im_text": "bitterkalt",
-       "erkl": "extrem kalt"
-      },
-      {
-       "de": "die Kältewelle",
-       "im_text": "Kältewelle",
-       "erkl": "mehrere Tage oder Wochen mit sehr kaltem Wetter"
-      },
-      {
-       "de": "warnen vor",
-       "im_text": "warnen",
-       "erkl": "auf eine Gefahr hinweisen"
-      },
-      {
-       "de": "raten",
-       "im_text": "raten",
-       "erkl": "einen Tipp geben, was man tun soll"
-      },
-      {
-       "de": "rechnen mit",
-       "im_text": "rechnet",
-       "erkl": "erwarten, dass etwas passiert"
-      },
-      {
-       "de": "anhalten",
-       "im_text": "anhält",
-       "erkl": "weiter dauern, nicht aufhören"
-      },
-      {
-       "de": "die Glätte",
-       "im_text": "Glätte",
-       "erkl": "Straßen und Wege sind rutschig wie Eis"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Woher kommt die Kältewelle?",
-       "optionen": [
-        "aus Sibirien",
-        "aus Skandinavien",
-        "vom Atlantik"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "In Deutschland erwartet der Wetterdienst bis zum 12. Dezember eine ähnlich starke Kälte.",
-       "richtig": false,
-       "erkl": "Er sieht keinen solchen Kälteeinbruch, aber Frost, Nebel und Glätte."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Behörden raten, morgens und abends möglichst drinnen zu bleiben.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie kalt kann es auf dem Balkan werden?",
-         "bis zu minus 20 Grad"
-        ],
-        [
-         "Wie kalt könnte es in Serbiens Bergen werden?",
-         "bis zu minus 15 Grad"
-        ],
-        [
-         "Bis wann soll die Kälte anhalten?",
-         "bis Mitte Dezember"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Womit muss man in Deutschland rechnen?",
-       "loesung": "Mit Frost, Nebel und Glätte."
-      }
-     ],
-     "diskussion": [
-      "Wie gehst du mit extremer Kälte um?",
-      "Welche Probleme bringt eine Kältewelle für Städte und den Verkehr?",
-      "Gehst du auch im Winter in die Berge? Worauf muss man dann achten?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen und Fälle",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Die Behörden warnen vor ___ Kälte.",
-         "optionen": [
-          "die",
-          "der"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Kältewelle kommt aus ___ Osten.",
-         "optionen": [
-          "dem",
-          "den"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Im Winter wandere ich gern in ___ Bergen.",
-         "optionen": [
-          "die",
-          "den"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Bei ___ Kälte gehe ich nicht raus.",
-         "optionen": [
-          "dieser",
-          "diese"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "warnen vor + Dativ. aus + Dativ. in (wo?) + Dativ: in den Bergen. bei + Dativ."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben",
-       "anweisung": "Schreib die richtige Form.",
-       "items": [
-        {
-         "text": "anhalten: Die Kälte hält bis Mitte Dezember ___.",
-         "loesung": [
-          "an"
-         ]
-        },
-        {
-         "text": "anhalten: Meteorologen erwarten, dass die Kälte ___. (Präsens)",
-         "loesung": [
-          "anhält"
-         ]
-        },
-        {
-         "text": "aufpassen: Auf glatten Wegen muss man gut ___. (Infinitiv)",
-         "loesung": [
-          "aufpassen"
-         ]
-        },
-        {
-         "text": "aufpassen: Gestern habe ich auf dem Eis ___. (Partizip)",
-         "loesung": [
-          "aufgepasst"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (03.12.): aufpassen – aufgepasst. Im Nebensatz bleibt das trennbare Verb zusammen: dass die Kälte anhält."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: -ung, -heit, -keit",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "warnen → die ___",
-         "loesung": [
-          "Warnung"
-         ]
-        },
-        {
-         "text": "dunkel → die ___",
-         "loesung": [
-          "Dunkelheit"
-         ]
-        },
-        {
-         "text": "möglich → die ___",
-         "loesung": [
-          "Möglichkeit"
-         ]
-        },
-        {
-         "text": "erwarten → die ___",
-         "loesung": [
-          "Erwartung"
-         ]
-        }
-       ],
-       "regel": "Verb → -ung. Adjektiv → -heit oder -keit (möglich → Möglichkeit)."
       }
      ]
     }

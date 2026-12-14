@@ -4,6 +4,872 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-14",
+   "nachrichten": [
+    {
+     "kategorie": "Europa",
+     "titel": "Neue Euro-Scheine: Heute kommt das Design",
+     "text": "Am Montagabend zeigt die Europäische Zentralbank (EZB) in Frankfurt die neuen Euro-Scheine. Präsidentin Christine Lagarde stellt das Design selbst vor. Es gibt zwei Themen zur Auswahl: „Europäische Kultur“ und „Flüsse und Vögel“. Fast zehn Millionen Menschen haben in einer Online-Umfrage ihre Meinung gesagt.\n\nDie neuen Scheine sind sicherer. Kriminelle können sie dann schwerer fälschen. Außerdem halten sie länger. Das ist gut für die Umwelt. Die Scheine kommen aber erst Anfang der 2030er-Jahre. Das alte Geld muss man nicht umtauschen.",
+     "vokabeln": [
+      {
+       "de": "vorstellen",
+       "im_text": "stellt das Design selbst vor",
+       "erkl": "etwas Neues zum ersten Mal zeigen"
+      },
+      {
+       "de": "die Auswahl",
+       "im_text": "Auswahl",
+       "erkl": "mehrere Möglichkeiten; man nimmt eine davon"
+      },
+      {
+       "de": "die Umfrage",
+       "im_text": "Umfrage",
+       "erkl": "viele Menschen bekommen Fragen und antworten"
+      },
+      {
+       "de": "der Kriminelle",
+       "im_text": "Kriminelle",
+       "erkl": "eine Person, die gegen das Gesetz handelt"
+      },
+      {
+       "de": "fälschen",
+       "im_text": "fälschen",
+       "erkl": "eine Kopie machen, die echt aussehen soll"
+      },
+      {
+       "de": "die Umwelt",
+       "im_text": "Umwelt",
+       "erkl": "die Natur um uns: Luft, Wasser, Pflanzen und Tiere"
+      },
+      {
+       "de": "umtauschen",
+       "im_text": "umtauschen",
+       "erkl": "etwas zurückgeben und etwas anderes dafür bekommen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer stellt das Design vor?",
+       "optionen": [
+        "eine Künstlerin",
+        "Christine Lagarde",
+        "der deutsche Finanzminister"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die neuen Scheine gibt es ab nächstem Monat.",
+       "richtig": false,
+       "erkl": "Sie kommen erst Anfang der 2030er-Jahre."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Man muss das alte Geld nicht umtauschen.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum sind die neuen Scheine gut für die Umwelt?",
+       "loesung": "Weil sie länger halten."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wo zeigt die EZB die Scheine?",
+         "in Frankfurt"
+        ],
+        [
+         "Wie viele Menschen haben mitgemacht?",
+         "fast zehn Millionen"
+        ],
+        [
+         "Wann kommen die Scheine?",
+         "Anfang der 2030er-Jahre"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Nomen auf -ung",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "meinen → die ___",
+         "loesung": [
+          "Meinung"
+         ]
+        },
+        {
+         "text": "fälschen → die ___",
+         "loesung": [
+          "Fälschung"
+         ]
+        },
+        {
+         "text": "zahlen → die ___",
+         "loesung": [
+          "Zahlung"
+         ]
+        },
+        {
+         "text": "entscheiden → die ___",
+         "loesung": [
+          "Entscheidung"
+         ]
+        }
+       ],
+       "regel": "Aus vielen Verben macht man Nomen mit -ung. Sie sind immer feminin: die."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Rund ums Geld",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Bargeld",
+         "Münzen und Scheine"
+        ],
+        [
+         "die Karte",
+         "damit bezahlt man ohne Bargeld"
+        ],
+        [
+         "die Münze",
+         "Geld aus Metall"
+        ],
+        [
+         "der Schein",
+         "Geld aus Papier"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Komparativ",
+       "anweisung": "Schreib den Komparativ.",
+       "items": [
+        {
+         "text": "sicher → Die neuen Scheine sind ___.",
+         "loesung": [
+          "sicherer"
+         ]
+        },
+        {
+         "text": "lang → Sie halten ___.",
+         "loesung": [
+          "länger"
+         ]
+        },
+        {
+         "text": "schwer → Fälschen ist jetzt ___.",
+         "loesung": [
+          "schwerer"
+         ]
+        },
+        {
+         "text": "gut → Das ist ___ für die Umwelt.",
+         "loesung": [
+          "besser"
+         ]
+        }
+       ],
+       "regel": "Komparativ: Adjektiv + -er (sicher → sicherer). Oft mit Umlaut: lang → länger. Unregelmäßig: gut → besser."
+      }
+     ],
+     "diskussion": [
+      "Was möchtest du auf einem Euro-Schein sehen?",
+      "Bezahlst du lieber bar oder mit Karte? Warum?",
+      "Braucht man in Zukunft noch Bargeld?"
+     ]
+    },
+    {
+     "kategorie": "Welt",
+     "titel": "G20: Ein großes Treffen in Miami",
+     "text": "Heute und morgen treffen sich die Chefs der wichtigsten Wirtschaftsländer in Miami. Die Gruppe heißt G20. Zu ihr gehören 19 Länder, die Europäische Union und die Afrikanische Union. Gastgeber ist US-Präsident Donald Trump. Das Treffen findet in seinem Golfhotel in Doral bei Miami statt.\n\nSüdafrika ist dieses Jahr nicht eingeladen. Trump hat das schon vor einem Jahr entschieden. Auch Chinas Präsident Xi Jinping kommt wahrscheinlich nach Miami. Für die Autofahrer in Miami ist es schwierig: Die Polizei sperrt bis Mittwoch viele Straßen.",
+     "vokabeln": [
+      {
+       "de": "sich treffen",
+       "im_text": "treffen sich",
+       "erkl": "zusammenkommen"
+      },
+      {
+       "de": "gehören zu",
+       "im_text": "gehören",
+       "erkl": "ein Teil von etwas sein"
+      },
+      {
+       "de": "der Gastgeber",
+       "im_text": "Gastgeber",
+       "erkl": "die Person, die Gäste einlädt"
+      },
+      {
+       "de": "einladen",
+       "im_text": "eingeladen",
+       "erkl": "jemanden bitten zu kommen"
+      },
+      {
+       "de": "entscheiden",
+       "im_text": "entschieden",
+       "erkl": "nach dem Überlegen sagen, was man macht"
+      },
+      {
+       "de": "wahrscheinlich",
+       "im_text": "wahrscheinlich",
+       "erkl": "fast sicher, aber nicht ganz"
+      },
+      {
+       "de": "sperren",
+       "im_text": "sperrt",
+       "erkl": "zumachen; man darf nicht durchfahren"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo findet das Treffen statt?",
+       "optionen": [
+        "im Weißen Haus",
+        "in einem Golfhotel",
+        "in einem Stadion"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Südafrika ist dieses Jahr dabei.",
+       "richtig": false,
+       "erkl": "Südafrika ist nicht eingeladen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Europäische Union gehört zur G20.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum ist es für Autofahrer in Miami schwierig?",
+       "loesung": "Die Polizei sperrt bis Mittwoch viele Straßen."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt: das Partizip",
+       "anweisung": "Schreib das Partizip.",
+       "items": [
+        {
+         "text": "entscheiden → Trump hat ___.",
+         "loesung": [
+          "entschieden"
+         ]
+        },
+        {
+         "text": "einladen → Südafrika ist nicht ___.",
+         "loesung": [
+          "eingeladen"
+         ]
+        },
+        {
+         "text": "treffen → Die Chefs haben sich ___.",
+         "loesung": [
+          "getroffen"
+         ]
+        },
+        {
+         "text": "sprechen → Sie haben über Handel ___.",
+         "loesung": [
+          "gesprochen"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wer macht was?",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Gastgeber",
+         "lädt die Gäste ein"
+        ],
+        [
+         "die Polizei",
+         "sperrt die Straßen"
+        ],
+        [
+         "die Chefs",
+         "sprechen über Handel"
+        ],
+        [
+         "die Autofahrer",
+         "stehen im Stau"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "mit + Dativ",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Trump spricht mit … Präsidenten von China.",
+         "optionen": [
+          "den",
+          "dem"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Chefs kommen mit … Flugzeug.",
+         "optionen": [
+          "dem",
+          "das"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Viele fahren mit … U-Bahn.",
+         "optionen": [
+          "die",
+          "der"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ich reise gern mit … Freunden.",
+         "optionen": [
+          "meinen",
+          "meine"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "mit + Dativ: mit dem Mann, mit dem Auto, mit der Frau, mit den Freunden (Plural: -n)."
+      }
+     ],
+     "diskussion": [
+      "Welches Problem sollen die Länder zusammen lösen?",
+      "Ist es gut, dass sich die Chefs persönlich treffen?"
+     ]
+    },
+    {
+     "kategorie": "Geschichte",
+     "titel": "Brot statt Pilz: Ein Rätsel im Amazonas",
+     "text": "Im Amazonasgebiet in Südamerika haben Menschen schon oft dunkle, harte Klumpen in der Erde gefunden. Lange hat man gedacht: Das sind Pilze. Jetzt zeigt eine neue Studie: Es ist Brot! Forscher aus Brasilien und Deutschland haben 44 Klumpen genau untersucht.\n\nDie ältesten Brote sind ungefähr 750 Jahre alt. Indigene Menschen haben sie aus Maniok, Mais und Palmfrüchten gemacht. Die Brote sind sehr lange in der Erde geblieben. Die Studie ist in der Fachzeitschrift „Science“ erschienen.",
+     "vokabeln": [
+      {
+       "de": "der Klumpen",
+       "im_text": "Klumpen",
+       "erkl": "ein Stück ohne klare Form"
+      },
+      {
+       "de": "der Pilz",
+       "im_text": "Pilze",
+       "erkl": "wächst im Wald, hat oft einen Hut, ist keine Pflanze"
+      },
+      {
+       "de": "die Studie",
+       "im_text": "Studie",
+       "erkl": "eine wissenschaftliche Arbeit"
+      },
+      {
+       "de": "untersuchen",
+       "im_text": "untersucht",
+       "erkl": "genau prüfen und ansehen"
+      },
+      {
+       "de": "indigen",
+       "im_text": "Indigene",
+       "erkl": "zu den ersten Menschen eines Gebiets gehörend"
+      },
+      {
+       "de": "die Fachzeitschrift",
+       "im_text": "Fachzeitschrift",
+       "erkl": "eine Zeitschrift für Experten"
+      },
+      {
+       "de": "erscheinen",
+       "im_text": "erschienen",
+       "erkl": "hier: veröffentlicht werden; man kann es lesen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was hat man lange gedacht?",
+       "optionen": [
+        "Die Klumpen sind Steine.",
+        "Die Klumpen sind Pilze.",
+        "Die Klumpen sind Fleisch."
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Forscher haben 44 Klumpen untersucht.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Brote sind ungefähr 75 Jahre alt.",
+       "richtig": false,
+       "erkl": "Die ältesten sind ungefähr 750 Jahre alt."
+      },
+      {
+       "typ": "offen",
+       "frage": "Woraus haben die Menschen das Brot gemacht?",
+       "loesung": "Aus Maniok, Mais und Palmfrüchten."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Nomen auf -ung",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "untersuchen → die ___",
+         "loesung": [
+          "Untersuchung"
+         ]
+        },
+        {
+         "text": "forschen → die ___",
+         "loesung": [
+          "Forschung"
+         ]
+        },
+        {
+         "text": "entdecken → die ___",
+         "loesung": [
+          "Entdeckung"
+         ]
+        },
+        {
+         "text": "erklären → die ___",
+         "loesung": [
+          "Erklärung"
+         ]
+        }
+       ],
+       "regel": "Verb + -ung = Nomen. Immer feminin: die Untersuchung."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Genitiv",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Das Alter … Brote ist überraschend.",
+         "optionen": [
+          "der",
+          "die"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Das Ergebnis … Studie ist klar.",
+         "optionen": [
+          "die",
+          "der"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Menschen … Regenwalds haben Brot gemacht.",
+         "optionen": [
+          "des",
+          "dem"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Farbe … Klumpen ist dunkel.",
+         "optionen": [
+          "den",
+          "der"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Genitiv (wessen?): des Regenwalds (maskulin/neutral, + -s), der Studie (feminin), der Brote (Plural)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (10.12.)",
+       "anweisung": "Schreib die richtigen Wörter.",
+       "items": [
+        {
+         "text": "Ich habe ___ Brot aus Maniok gegessen. (= bis heute kein einziges Mal)",
+         "loesung": [
+          "noch nie"
+         ]
+        },
+        {
+         "text": "Die Forscher haben ___ alle Brote untersucht. (= bis jetzt nicht, aber vielleicht später)",
+         "loesung": [
+          "noch nicht"
+         ]
+        },
+        {
+         "text": "Die Brote waren in der Erde. Man hat sie ___. (vergraben, Partizip)",
+         "loesung": [
+          "vergraben"
+         ]
+        }
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welches Brot isst du am liebsten?",
+      "Was glaubst du: Warum hat man die Brote so lange für Pilze gehalten?"
+     ]
+    },
+    {
+     "kategorie": "Reisen & Sport",
+     "titel": "Ski-Weltcup: Braathen gewinnt in Val d'Isère",
+     "text": "Am Sonntag sind die besten Slalom-Fahrer der Welt in Val d'Isère gefahren. Der bekannte Skiort liegt in den französischen Alpen, nahe der Grenze zu Italien. Gewonnen hat Lucas Pinheiro Braathen. Er fährt für Brasilien – das ist im Skisport sehr selten.\n\nAuf Platz zwei und drei sind zwei Franzosen gelandet: Antoine Azzolin und Victor Muffat-Jeandet. Für Frankreich ist das ein schöner Erfolg. Pech hat der Schweizer Loïc Meillard gehabt. Er ist nach dem ersten Lauf vorne gewesen, aber im zweiten Lauf ausgeschieden.",
+     "vokabeln": [
+      {
+       "de": "der Skiort",
+       "im_text": "Skiort",
+       "erkl": "ein Ort in den Bergen, wo man Ski fährt"
+      },
+      {
+       "de": "die Grenze",
+       "im_text": "Grenze",
+       "erkl": "die Linie zwischen zwei Ländern"
+      },
+      {
+       "de": "selten",
+       "im_text": "selten",
+       "erkl": "nicht oft"
+      },
+      {
+       "de": "landen",
+       "im_text": "gelandet",
+       "erkl": "hier: am Ende auf einem Platz sein"
+      },
+      {
+       "de": "der Erfolg",
+       "im_text": "Erfolg",
+       "erkl": "ein gutes Ergebnis"
+      },
+      {
+       "de": "das Pech",
+       "im_text": "Pech",
+       "erkl": "das Gegenteil von Glück"
+      },
+      {
+       "de": "ausscheiden",
+       "im_text": "ausgeschieden",
+       "erkl": "nicht mehr mitmachen dürfen, zum Beispiel nach einem Fehler"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo liegt Val d'Isère?",
+       "optionen": [
+        "in der Schweiz",
+        "in den französischen Alpen",
+        "in Italien"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Braathen fährt für Norwegen.",
+       "richtig": false,
+       "erkl": "Er fährt für Brasilien."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Meillard ist nach dem ersten Lauf vorne gewesen.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum ist der Sieg von Braathen besonders?",
+       "loesung": "Weil er für Brasilien fährt – das ist im Skisport selten."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Glück",
+         "das Pech"
+        ],
+        [
+         "selten",
+         "oft"
+        ],
+        [
+         "gewinnen",
+         "verlieren"
+        ],
+        [
+         "vorne",
+         "hinten"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Genitiv",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "die besten Fahrer … Welt",
+         "optionen": [
+          "der",
+          "die"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "nahe … Grenze zu Italien",
+         "optionen": [
+          "die",
+          "der"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "der Sieger … Slaloms",
+         "optionen": [
+          "dem",
+          "des"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "die Freude … Franzosen",
+         "optionen": [
+          "der",
+          "den"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Genitiv (wessen?): der Welt, der Grenze (feminin), des Slaloms (maskulin, + -s), der Franzosen (Plural)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Komparativ",
+       "anweisung": "Schreib den Komparativ.",
+       "items": [
+        {
+         "text": "schnell → Braathen ist ___ als Azzolin.",
+         "loesung": [
+          "schneller"
+         ]
+        },
+        {
+         "text": "gut → Er ist heute ___ gefahren als die anderen.",
+         "loesung": [
+          "besser"
+         ]
+        },
+        {
+         "text": "hoch → Die Alpen sind ___ als die Ardennen.",
+         "loesung": [
+          "höher"
+         ]
+        },
+        {
+         "text": "kalt → In Val d'Isère ist es ___ als in Lüttich.",
+         "loesung": [
+          "kälter"
+         ]
+        }
+       ],
+       "regel": "Komparativ: + -er + als. Oft mit Umlaut (kalt → kälter). Unregelmäßig: gut → besser, hoch → höher."
+      }
+     ],
+     "diskussion": [
+      "Warst du schon einmal in den Alpen? Wo möchtest du im Winter Urlaub machen?",
+      "Welchen Sport schaust du gern im Fernsehen?"
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Sternschnuppen: Die Geminiden sind da",
+     "text": "Jedes Jahr im Dezember sieht man am Himmel besonders viele Sternschnuppen. Sie heißen Geminiden. Sie kommen scheinbar aus dem Sternbild Zwillinge – auf Latein „Gemini“. Der Höhepunkt ist genau jetzt: in der Nacht auf Montag und heute Nacht. Bei klarem Himmel sieht man bis zu 150 Sternschnuppen pro Stunde.\n\nEine Sternschnuppe ist kein Stern. Es ist ein kleines Stück Staub. Der Staub kommt wahrscheinlich von einem Asteroiden mit dem Namen Phaethon. Er verbrennt in der Luft und leuchtet hell. Ein Fernrohr braucht man nicht – nur warme Kleidung und Geduld.",
+     "vokabeln": [
+      {
+       "de": "die Sternschnuppe",
+       "im_text": "Sternschnuppen",
+       "erkl": "ein helles Licht, das schnell über den Himmel fliegt"
+      },
+      {
+       "de": "das Sternbild",
+       "im_text": "Sternbild",
+       "erkl": "eine Gruppe von Sternen mit einem Namen"
+      },
+      {
+       "de": "der Höhepunkt",
+       "im_text": "Höhepunkt",
+       "erkl": "die beste, stärkste Zeit"
+      },
+      {
+       "de": "klar",
+       "im_text": "klarem",
+       "erkl": "hier: ohne Wolken"
+      },
+      {
+       "de": "der Staub",
+       "im_text": "Staub",
+       "erkl": "ganz kleine Stücke, wie Sand oder Schmutz"
+      },
+      {
+       "de": "verbrennen",
+       "im_text": "verbrennt",
+       "erkl": "im Feuer kaputtgehen"
+      },
+      {
+       "de": "die Geduld",
+       "im_text": "Geduld",
+       "erkl": "ruhig warten können"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Woher kommt der Name „Geminiden“?",
+       "optionen": [
+        "von einem Forscher",
+        "vom Sternbild Zwillinge",
+        "von einer Stadt"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Eine Sternschnuppe ist ein kleiner Stern.",
+       "richtig": false,
+       "erkl": "Es ist ein kleines Stück Staub."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Man braucht kein Fernrohr.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was braucht man, um die Sternschnuppen zu sehen?",
+       "loesung": "Einen klaren Himmel, warme Kleidung und Geduld."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "klar",
+         "bewölkt"
+        ],
+        [
+         "hell",
+         "dunkel"
+        ],
+        [
+         "warm",
+         "kalt"
+        ],
+        [
+         "viele",
+         "wenige"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Komparativ",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Im Dezember gibt es … Sternschnuppen als im Juni.",
+         "optionen": [
+          "viel",
+          "mehr"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Auf dem Land ist der Himmel … als in der Stadt.",
+         "optionen": [
+          "dunkler",
+          "dunkel"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ein Asteroid ist … als ein Staubkorn.",
+         "optionen": [
+          "groß",
+          "größer"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Bei Nebel sieht man … als bei klarem Himmel.",
+         "optionen": [
+          "schlechter",
+          "schlecht"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Komparativ + als: dunkler als, größer als. Unregelmäßig: viel → mehr, gut → besser."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "gefallen",
+       "anweisung": "Schreib „gefällt“ oder „gefallen“.",
+       "items": [
+        {
+         "text": "Der Himmel ___ mir heute.",
+         "loesung": [
+          "gefällt"
+         ]
+        },
+        {
+         "text": "Die Sternschnuppen ___ mir sehr.",
+         "loesung": [
+          "gefallen"
+         ]
+        },
+        {
+         "text": "___ dir das Foto?",
+         "loesung": [
+          "Gefällt"
+         ]
+        }
+       ],
+       "regel": "gefallen + Dativ: Das Bild gefällt mir. Plural: Die Bilder gefallen mir."
+      }
+     ],
+     "diskussion": [
+      "Hast du schon einmal Sternschnuppen gesehen? Wo?",
+      "Interessierst du dich für das Weltall? Warum (nicht)?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-13",
    "nachrichten": [
     {
@@ -4195,903 +5061,6 @@ window.NACHRICHTEN = {
         }
        ],
        "regel": "Genitiv: des …(e)s (maskulin und neutral), der (feminin und Plural)."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-06",
-   "nachrichten": [
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Mercedes: Alle Werke bleiben offen",
-     "text": "Monatelang hat es bei Mercedes-Benz Streit gegeben. Die Firma wollte Kosten sparen, und viele Beschäftigte hatten Angst um ihre Arbeit. Man hat sogar über die Schließung von Werken gesprochen.\n\nJetzt haben Mercedes, der Betriebsrat und die Gewerkschaft IG Metall einen Kompromiss gefunden: Alle Werke in Deutschland bleiben. Dafür arbeiten die Beschäftigten pro Woche zweieinhalb Stunden mehr, ohne zusätzliches Geld. Mercedes will im Gegenzug über sieben Milliarden Euro in die deutschen Werke investieren. Beide Seiten müssen noch zustimmen.",
-     "vokabeln": [
-      {
-       "de": "das Werk",
-       "im_text": "Werke",
-       "erkl": "eine große Fabrik"
-      },
-      {
-       "de": "die Beschäftigten",
-       "im_text": "Beschäftigte",
-       "erkl": "Menschen, die in einer Firma arbeiten"
-      },
-      {
-       "de": "die Schließung",
-       "im_text": "Schließung",
-       "erkl": "etwas wird für immer zugemacht, zum Beispiel ein Werk"
-      },
-      {
-       "de": "der Betriebsrat",
-       "im_text": "Betriebsrat",
-       "erkl": "eine Gruppe in einer Firma, sie spricht für die Arbeiter"
-      },
-      {
-       "de": "die Gewerkschaft",
-       "im_text": "Gewerkschaft",
-       "erkl": "eine Organisation, sie kämpft für die Rechte von Arbeitern"
-      },
-      {
-       "de": "der Kompromiss",
-       "im_text": "Kompromiss",
-       "erkl": "jede Seite bekommt einen Teil von dem, was sie will"
-      },
-      {
-       "de": "investieren",
-       "im_text": "investieren",
-       "erkl": "Geld in etwas stecken, damit es besser wird"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Worüber hat es Streit gegeben?",
-       "optionen": [
-        "über Kosten und die Zukunft der Werke",
-        "über neue Automodelle",
-        "über den Urlaub"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Ein Werk in Deutschland macht zu.",
-       "richtig": false,
-       "erkl": "Alle Werke in Deutschland bleiben."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Beschäftigten bekommen für die Mehrarbeit kein zusätzliches Geld.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie viele Stunden mehr arbeiten sie?",
-         "zweieinhalb Stunden pro Woche"
-        ],
-        [
-         "Wie viel Geld will Mercedes investieren?",
-         "über sieben Milliarden Euro"
-        ],
-        [
-         "Wer muss noch zustimmen?",
-         "beide Seiten"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Was bekommen die Beschäftigten, und was bekommt Mercedes?",
-       "loesung": "Die Beschäftigten behalten ihre Werke, Mercedes bekommt mehr Arbeitszeit ohne zusätzliches Geld."
-      }
-     ],
-     "diskussion": [
-      "Würdest du mehr arbeiten, damit dein Job sicher ist?",
-      "Ist ein Kompromiss immer gut? Warum (nicht)?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Gegenteile",
-       "anweisung": "Schreib das Gegenteil.",
-       "items": [
-        {
-         "text": "mehr ↔ ___",
-         "loesung": [
-          "weniger"
-         ]
-        },
-        {
-         "text": "offen ↔ ___",
-         "loesung": [
-          "geschlossen",
-          "zu"
-         ]
-        },
-        {
-         "text": "sparen ↔ Geld ___",
-         "loesung": [
-          "ausgeben"
-         ]
-        },
-        {
-         "text": "alle ↔ ___",
-         "loesung": [
-          "keine",
-          "niemand"
-         ]
-        }
-       ],
-       "regel": "Gegenteile helfen beim Lernen: mehr ↔ weniger, sparen ↔ ausgeben."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "mit + Dativ",
-       "anweisung": "Ergänze den Artikel.",
-       "items": [
-        {
-         "text": "Mercedes hat mit ___ Gewerkschaft verhandelt.",
-         "loesung": [
-          "der"
-         ]
-        },
-        {
-         "text": "Die Firma hat auch mit ___ Betriebsrat gesprochen.",
-         "loesung": [
-          "dem"
-         ]
-        },
-        {
-         "text": "Die Werke bleiben – mit ___ Beschäftigten.",
-         "loesung": [
-          "den"
-         ]
-        }
-       ],
-       "regel": "mit + Dativ: dem (der/das), der (die), den …n (Plural)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Genitiv",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "die Werke ___ Firma",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "die Angst ___ Beschäftigten",
-         "optionen": [
-          "die",
-          "der"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "die Zukunft ___ Werks",
-         "optionen": [
-          "des",
-          "dem"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Genitiv: die → der (feminin und Plural), der/das → des …(e)s."
-      }
-     ]
-    },
-    {
-     "kategorie": "Musik",
-     "titel": "Ralph Siegel ist gestorben",
-     "text": "Der Komponist Ralph Siegel ist am Freitag in München gestorben. Er war 81 Jahre alt. Seine Familie hat die Nachricht bestätigt. Im Sommer war er schwer krank und lange im Krankenhaus.\n\nSiegel hat sehr viele Schlager geschrieben. Besonders bekannt ist er für den Eurovision Song Contest: 1982 hat die junge Sängerin Nicole mit seinem Lied „Ein bisschen Frieden“ gewonnen. Das war der erste Sieg für Deutschland. Danach hat Siegel noch viele Male Lieder für den Wettbewerb geschrieben.",
-     "vokabeln": [
-      {
-       "de": "der Komponist",
-       "im_text": "Komponist",
-       "erkl": "eine Person, sie schreibt Musik"
-      },
-      {
-       "de": "bestätigen",
-       "im_text": "bestätigt",
-       "erkl": "sagen: Ja, das stimmt."
-      },
-      {
-       "de": "schwer krank",
-       "im_text": "schwer krank",
-       "erkl": "sehr krank"
-      },
-      {
-       "de": "der Schlager",
-       "im_text": "Schlager",
-       "erkl": "ein einfaches, deutsches Pop-Lied"
-      },
-      {
-       "de": "besonders",
-       "im_text": "Besonders",
-       "erkl": "mehr als normal"
-      },
-      {
-       "de": "der Sieg",
-       "im_text": "Sieg",
-       "erkl": "man gewinnt"
-      },
-      {
-       "de": "der Wettbewerb",
-       "im_text": "Wettbewerb",
-       "erkl": "viele machen mit, und einer gewinnt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was war Ralph Siegel von Beruf?",
-       "optionen": [
-        "Sänger",
-        "Komponist",
-        "Schauspieler"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Siegel ist 81 Jahre alt geworden.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Nicole hat 1982 den Eurovision Song Contest verloren.",
-       "richtig": false,
-       "erkl": "Sie hat mit „Ein bisschen Frieden“ gewonnen."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo ist Siegel gestorben?",
-         "in München"
-        ],
-        [
-         "Wer hat die Nachricht bestätigt?",
-         "seine Familie"
-        ],
-        [
-         "Wann hat Nicole gewonnen?",
-         "1982"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Siehst du den Eurovision Song Contest gern? Warum (nicht)?",
-      "Welches Lied aus deinem Land kennt dort jeder?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Musik-Wörter",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Komponist",
-         "schreibt die Musik"
-        ],
-        [
-         "die Sängerin",
-         "singt das Lied"
-        ],
-        [
-         "das Publikum",
-         "hört zu und klatscht"
-        ],
-        [
-         "der Wettbewerb",
-         "am Ende gibt es einen Sieger"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wer oder Wen? (Wiederholung)",
-       "anweisung": "Wähle das richtige Fragewort.",
-       "items": [
-        {
-         "text": "___ hat das Lied geschrieben? – Ralph Siegel.",
-         "optionen": [
-          "Wer",
-          "Wen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "___ kennst du aus dem ESC? – Nicole.",
-         "optionen": [
-          "Wer",
-          "Wen"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ hat 1982 gewonnen? – Nicole.",
-         "optionen": [
-          "Wen",
-          "Wer"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "___ findest du toll? – Ralph Siegel.",
-         "optionen": [
-          "Wen",
-          "Wer"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (01.12.): Wer? fragt nach dem Subjekt (Nominativ), Wen? nach dem Objekt (Akkusativ)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Komparativ",
-       "anweisung": "Ergänze den Komparativ.",
-       "items": [
-        {
-         "text": "Schlager sind ___ (alt) als Hip-Hop.",
-         "loesung": [
-          "älter"
-         ]
-        },
-        {
-         "text": "Dieses Lied ist ___ (bekannt) als viele andere.",
-         "loesung": [
-          "bekannter"
-         ]
-        },
-        {
-         "text": "Ich singe ___ (gern) als mein Bruder.",
-         "loesung": [
-          "lieber"
-         ]
-        }
-       ],
-       "regel": "Komparativ: alt → älter, bekannt → bekannter, gern → lieber (+ als)."
-      }
-     ]
-    },
-    {
-     "kategorie": "Politik",
-     "titel": "Belgien: Streit um das Geld",
-     "text": "In Belgien gibt es eine Regierungskrise. In der Regierung von Premierminister Bart De Wever sind fünf Parteien. Seit Monaten streiten sie über den Haushalt für das nächste Jahr. Der Staat muss rund zehn Milliarden Euro sparen.\n\nDie Partei Vooruit will lieber höhere Steuern für sehr reiche Menschen. So muss man weniger bei der Gesundheit sparen. Am Montag treffen sich die Parteien wieder. De Wever sagt: Ohne Einigung bis Ende des Jahres ist die Regierung am Ende.",
-     "vokabeln": [
-      {
-       "de": "die Regierungskrise",
-       "im_text": "Regierungskrise",
-       "erkl": "die Regierung hat große Probleme und kann vielleicht nicht weiterarbeiten"
-      },
-      {
-       "de": "die Partei",
-       "im_text": "Parteien",
-       "erkl": "eine Gruppe in der Politik mit gleichen Ideen"
-      },
-      {
-       "de": "der Haushalt",
-       "im_text": "Haushalt",
-       "erkl": "hier: der Plan, wie viel Geld der Staat ausgibt"
-      },
-      {
-       "de": "die Steuern",
-       "im_text": "Steuern",
-       "erkl": "Geld, das man an den Staat zahlen muss"
-      },
-      {
-       "de": "reich",
-       "im_text": "reiche",
-       "erkl": "mit sehr viel Geld"
-      },
-      {
-       "de": "sich treffen",
-       "im_text": "treffen sich",
-       "erkl": "zusammenkommen"
-      },
-      {
-       "de": "die Einigung",
-       "im_text": "Einigung",
-       "erkl": "am Ende sagen alle Ja zu einer Lösung"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Worüber streiten die Parteien?",
-       "optionen": [
-        "über den Haushalt",
-        "über Fußball",
-        "über eine neue Hauptstadt"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "In der Regierung sind drei Parteien.",
-       "richtig": false,
-       "erkl": "Es sind fünf Parteien."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Vooruit will höhere Steuern für sehr reiche Menschen.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie viel muss der Staat sparen?",
-         "rund zehn Milliarden Euro"
-        ],
-        [
-         "Wann treffen sich die Parteien wieder?",
-         "am Montag"
-        ],
-        [
-         "Bis wann braucht man eine Einigung?",
-         "bis Ende des Jahres"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Sollen reiche Menschen mehr Steuern zahlen? Warum (nicht)?",
-      "Wo sollte ein Staat zuerst sparen – und wo nie?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: -ung",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "sich einigen → die ___",
-         "loesung": [
-          "Einigung"
-         ]
-        },
-        {
-         "text": "regieren → die ___",
-         "loesung": [
-          "Regierung"
-         ]
-        },
-        {
-         "text": "zahlen → die ___",
-         "loesung": [
-          "Zahlung"
-         ]
-        },
-        {
-         "text": "kürzen → die ___",
-         "loesung": [
-          "Kürzung"
-         ]
-        }
-       ],
-       "regel": "Verb → Nomen mit -ung. Diese Nomen sind immer feminin: die Einigung."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "gefallen",
-       "anweisung": "Ergänze gefällt oder gefallen.",
-       "items": [
-        {
-         "text": "Der Sparplan ___ der Partei Vooruit nicht.",
-         "loesung": [
-          "gefällt"
-         ]
-        },
-        {
-         "text": "Höhere Steuern ___ vielen Reichen nicht.",
-         "loesung": [
-          "gefallen"
-         ]
-        },
-        {
-         "text": "Mir ___ Lüttich sehr.",
-         "loesung": [
-          "gefällt"
-         ]
-        }
-       ],
-       "regel": "gefallen + Dativ: Das gefällt mir. – Die Steuern gefallen ihnen nicht. (Singular: gefällt, Plural: gefallen)"
-      },
-      {
-       "typ": "eingabe",
-       "titel": "mit + Dativ",
-       "anweisung": "Ergänze den Artikel.",
-       "items": [
-        {
-         "text": "De Wever spricht mit ___ Parteien.",
-         "loesung": [
-          "den"
-         ]
-        },
-        {
-         "text": "Er hat mit ___ Sprecher alles geplant.",
-         "loesung": [
-          "dem"
-         ]
-        },
-        {
-         "text": "Belgien diskutiert mit ___ EU-Kommission.",
-         "loesung": [
-          "der"
-         ]
-        }
-       ],
-       "regel": "mit + Dativ: dem (der/das), der (die), den (Plural)."
-      }
-     ]
-    },
-    {
-     "kategorie": "Kunst",
-     "titel": "100 Jahre nach Monets Tod",
-     "text": "Am 5. Dezember 1926 ist der französische Maler Claude Monet in Giverny gestorben, 86 Jahre alt. Jetzt, genau 100 Jahre später, feiert Paris ihn mit Ausstellungen in drei Museen. Im Musée de l'Orangerie kann man bis zum 25. Januar rund 40 Bilder von Monet sehen. Dort hängen auch seine acht riesigen Seerosen-Bilder.\n\nMonet war einer der wichtigsten Maler des Impressionismus. Er hat oft draußen gemalt und das Licht zu verschiedenen Tageszeiten gezeigt. Sein Garten in Giverny liegt etwa 75 Kilometer von Paris entfernt.",
-     "vokabeln": [
-      {
-       "de": "der Maler",
-       "im_text": "Maler",
-       "erkl": "eine Person, sie malt Bilder"
-      },
-      {
-       "de": "die Ausstellung",
-       "im_text": "Ausstellungen",
-       "erkl": "Bilder oder Dinge, die ein Museum für eine Zeit zeigt"
-      },
-      {
-       "de": "riesig",
-       "im_text": "riesigen",
-       "erkl": "sehr, sehr groß"
-      },
-      {
-       "de": "die Seerose",
-       "im_text": "Seerosen",
-       "erkl": "eine Blume, sie schwimmt auf dem Wasser"
-      },
-      {
-       "de": "draußen",
-       "im_text": "draußen",
-       "erkl": "nicht im Haus"
-      },
-      {
-       "de": "das Licht",
-       "im_text": "Licht",
-       "erkl": "das Helle, zum Beispiel von der Sonne"
-      },
-      {
-       "de": "entfernt",
-       "im_text": "entfernt",
-       "erkl": "mit Abstand, weg von einem Ort"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Warum feiert Paris Monet gerade jetzt?",
-       "optionen": [
-        "Er hat Geburtstag.",
-        "Er ist vor 100 Jahren gestorben.",
-        "Man hat ein neues Bild gefunden."
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Monet ist mit 86 Jahren gestorben.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Ausstellung in der Orangerie läuft bis Ende Dezember.",
-       "richtig": false,
-       "erkl": "Sie läuft bis zum 25. Januar."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie viele Bilder zeigt die Orangerie?",
-         "rund 40"
-        ],
-        [
-         "Wie viele Seerosen-Bilder hängen dort?",
-         "acht"
-        ],
-        [
-         "Wie weit ist Giverny von Paris entfernt?",
-         "etwa 75 Kilometer"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welche Bilder oder Maler gefallen dir?",
-      "Gehst du im Urlaub gern ins Museum? Warum (nicht)?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Kunst-Wörter",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Maler",
-         "malt Bilder"
-        ],
-        [
-         "das Museum",
-         "zeigt Kunst"
-        ],
-        [
-         "die Ausstellung",
-         "Bilder für eine bestimmte Zeit"
-        ],
-        [
-         "der Garten",
-         "Blumen und Bäume"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "beeindruckt von (Wiederholung)",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Ich bin beeindruckt von ___ Seerosen-Bildern.",
-         "optionen": [
-          "die",
-          "den"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Viele sind beeindruckt von ___ Licht in Monets Bildern.",
-         "optionen": [
-          "dem",
-          "das"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wir sind beeindruckt von ___ Ausstellung.",
-         "optionen": [
-          "die",
-          "der"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Wiederholung (01.12.): beeindruckt von + Dativ."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Genitiv",
-       "anweisung": "Wähle den richtigen Artikel.",
-       "items": [
-        {
-         "text": "die Bilder ___ Malers",
-         "optionen": [
-          "des",
-          "dem"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "die Farben ___ Seerosen",
-         "optionen": [
-          "die",
-          "der"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "der Garten ___ Künstlers",
-         "optionen": [
-          "des",
-          "der"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Genitiv: der Maler → des Malers, die Seerosen → der Seerosen."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wetter",
-     "titel": "Bald bis zu einem Meter Neuschnee",
-     "text": "In den österreichischen Alpen wird es bald richtig winterlich. Die Wettermodelle erwarten für nächste Woche viel Schnee, vor allem auf der Alpennordseite. Ab Mittwoch soll es intensiv schneien. An manchen Orten, zum Beispiel zwischen dem Tennengau und dem Salzkammergut oder am Arlberg, kann es über einen Meter Neuschnee geben.\n\nOb der Schnee auch bis ins Tal kommt, ist noch unklar. Die Meteorologen sagen außerdem: Die genauen Mengen können sich noch ändern. Für die Skigebiete ist das trotzdem eine gute Nachricht.",
-     "vokabeln": [
-      {
-       "de": "winterlich",
-       "im_text": "winterlich",
-       "erkl": "wie im Winter: kalt, mit Schnee"
-      },
-      {
-       "de": "erwarten",
-       "im_text": "erwarten",
-       "erkl": "glauben, dass etwas kommt"
-      },
-      {
-       "de": "intensiv",
-       "im_text": "intensiv",
-       "erkl": "sehr stark"
-      },
-      {
-       "de": "der Neuschnee",
-       "im_text": "Neuschnee",
-       "erkl": "frischer Schnee, er ist gerade gefallen"
-      },
-      {
-       "de": "das Tal",
-       "im_text": "Tal",
-       "erkl": "der tiefe Teil zwischen den Bergen"
-      },
-      {
-       "de": "unklar",
-       "im_text": "unklar",
-       "erkl": "man weiß es noch nicht genau"
-      },
-      {
-       "de": "das Skigebiet",
-       "im_text": "Skigebiete",
-       "erkl": "ein Ort in den Bergen zum Skifahren"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo soll besonders viel Schnee fallen?",
-       "optionen": [
-        "auf der Alpennordseite",
-        "in Wien",
-        "am Meer"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Man weiß schon sicher, dass der Schnee bis ins Tal kommt.",
-       "richtig": false,
-       "erkl": "Das ist noch unklar."
-      },
-      {
-       "typ": "rf",
-       "aussage": "An manchen Orten kann es über einen Meter Neuschnee geben.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Ab wann soll es intensiv schneien?",
-         "ab Mittwoch"
-        ],
-        [
-         "Für wen ist das eine gute Nachricht?",
-         "für die Skigebiete"
-        ],
-        [
-         "Was kann sich noch ändern?",
-         "die genauen Mengen"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Magst du den Winter? Warum (nicht)?",
-      "Was machst du gern, wenn es viel Schnee gibt?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Gegenteile",
-       "anweisung": "Schreib das Gegenteil.",
-       "items": [
-        {
-         "text": "viel ↔ ___",
-         "loesung": [
-          "wenig"
-         ]
-        },
-        {
-         "text": "unklar ↔ ___",
-         "loesung": [
-          "klar"
-         ]
-        },
-        {
-         "text": "gut ↔ ___",
-         "loesung": [
-          "schlecht"
-         ]
-        },
-        {
-         "text": "warm ↔ ___",
-         "loesung": [
-          "kalt"
-         ]
-        }
-       ],
-       "regel": "viel ↔ wenig, klar ↔ unklar (un- macht das Gegenteil)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "erwarten (Wiederholung)",
-       "anweisung": "Ergänze die richtige Form.",
-       "items": [
-        {
-         "text": "Die Wettermodelle ___ viel Schnee.",
-         "loesung": [
-          "erwarten"
-         ]
-        },
-        {
-         "text": "Ich ___ einen schönen Skiurlaub.",
-         "loesung": [
-          "erwarte"
-         ]
-        },
-        {
-         "text": "Was ___ du vom Winter?",
-         "loesung": [
-          "erwartest"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (01.12.): erwarten = glauben, dass etwas kommt."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Komparativ",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "In den Bergen ist es ___ als im Tal.",
-         "optionen": [
-          "kalter",
-          "kälter"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ein Meter Schnee ist ___ als zehn Zentimeter.",
-         "optionen": [
-          "mehr",
-          "vieler"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der Arlberg liegt ___ als Wien.",
-         "optionen": [
-          "hocher",
-          "höher"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Komparativ: kalt → kälter, viel → mehr, hoch → höher (+ als)."
       }
      ]
     }
