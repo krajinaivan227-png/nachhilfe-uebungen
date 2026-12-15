@@ -342,6 +342,146 @@ window.HEFT = {
           uebers: { fr: "Écris 5–6 phrases sur ton jeu préféré." }
         }
       ]
+    },
+    {
+      id: "2026-12-12",
+      titel: "Geld, Geschäfte und der digitale Euro",
+      vokabeln: [
+        { de: "mehr", en: "more", fr: "plus", beispiel: "Ich möchte mehr Lego." },
+        { de: "das Geld", en: "money", fr: "l'argent", beispiel: "Das ist Geld im Handy." },
+        { de: "das Geschäft, die Geschäfte", en: "the shop", fr: "le magasin", beispiel: "In der Stadt gibt es viele Geschäfte." },
+        { de: "das Land, die Länder", en: "the country", fr: "le pays", beispiel: "Frankreich und Deutschland sind Länder in der EU." },
+        { de: "die Münze, die Münzen", en: "the coin", fr: "la pièce (de monnaie)", beispiel: "Ich bezahle mit Münzen." },
+        { de: "der Schein, die Scheine", en: "the banknote", fr: "le billet", beispiel: "Ich bezahle mit einem Schein." },
+        { de: "bezahlen", en: "to pay", fr: "payer", beispiel: "Man kann mit Münzen und Scheinen bezahlen." },
+        { de: "die Regel, die Regeln", en: "the rule", fr: "la règle", beispiel: "Im Fußball gibt es viele Regeln." },
+        { de: "früh", en: "early", fr: "tôt", beispiel: "Ich stehe früh auf." },
+        { de: "frühestens", en: "at the earliest", fr: "au plus tôt", beispiel: "Den digitalen Euro gibt es frühestens 2029." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["die Münzen", "les pièces"], ["die Scheine", "les billets"], ["das Geschäft", "le magasin"], ["das Land", "le pays"], ["die Regel", "la règle"]],
+          regel: "Neue Wörter vom 12.12.",
+          uebers: { fr: "Associe les mots." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "das Land, zwei ___",
+          optionen: ["Lands", "Länder", "Lände"], richtig: 1,
+          regel: "das Land → die Länder (a wird ä, dazu -er).",
+          uebers: { fr: "Choisis le pluriel : deux pays." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "das Geschäft, viele ___",
+          optionen: ["Geschäfter", "Geschäften", "Geschäfte"], richtig: 2,
+          regel: "das Geschäft → die Geschäfte (Plural mit -e).",
+          uebers: { fr: "Choisis le pluriel : beaucoup de magasins." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "der Schein, zwei ___",
+          optionen: ["Scheine", "Scheinen", "Scheins"], richtig: 0,
+          regel: "der Schein → die Scheine. Nur nach „mit“ (Dativ Plural) kommt -n: mit Scheinen.",
+          uebers: { fr: "Choisis le pluriel : deux billets." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Ich möchte ___ Lego. (plus)",
+          antworten: ["mehr"],
+          regel: "mehr = plus: Ich möchte mehr Lego.",
+          uebers: { fr: "Complète : plus." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Ich stehe am Montag ___ auf. (tôt)",
+          antworten: ["früh"],
+          regel: "früh = tôt.",
+          uebers: { fr: "Complète : tôt." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Den digitalen Euro gibt es ___ 2029. (au plus tôt)",
+          antworten: ["frühestens"],
+          regel: "frühestens = au plus tôt (nicht vorher).",
+          uebers: { fr: "Complète : au plus tôt." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Text „Geld im Handy“: Was ist der digitale Euro?",
+          optionen: ["ein neues Geschäft", "Geld im Handy", "eine Münze aus Gold"], richtig: 1,
+          regel: "Im Text steht: Die EU plant einen digitalen Euro. Das ist Geld im Handy.",
+          uebers: { fr: "Texte : qu'est-ce que l'euro numérique ?" }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Text „Geld im Handy“: Bleibt das normale Geld?",
+          optionen: ["Nein, es gibt nur noch Geld im Handy.", "Nein, ab Donnerstag nicht mehr.", "Ja, man kann weiter mit Münzen und Scheinen bezahlen."], richtig: 2,
+          regel: "Im Text steht: Das normale Geld bleibt.",
+          uebers: { fr: "Texte : est-ce que l'argent normal reste ?" }
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Man", "kann", "mit", "Münzen", "bezahlen", "."],
+          loesung: "Man kann mit Münzen bezahlen .",
+          regel: "kann steht auf Platz 2, der Infinitiv bezahlen steht am Ende.",
+          uebers: { fr: "Forme la phrase : On peut payer avec des pièces." }
+        },
+        {
+          typ: "satz", stufe: 3,
+          woerter: ["Im", "Geschäft", "bezahle", "ich", "mit", "Scheinen", "."],
+          loesung: "Im Geschäft bezahle ich mit Scheinen .",
+          regel: "Im Geschäft steht am Anfang → das Verb bleibt auf Platz 2: Im Geschäft bezahle ich …",
+          uebers: { fr: "Forme la phrase : Au magasin, je paie avec des billets." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Wiederholung (05.12.): Die Sonne ___ heute nicht. (scheinen)",
+          antworten: ["scheint"],
+          regel: "Wiederholung (05.12.): die Sonne scheint.",
+          uebers: { fr: "Complète : briller." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wiederholung (05.12.): Was machst du heute ___?",
+          optionen: ["nach", "noch", "nicht"], richtig: 1,
+          regel: "Wiederholung (05.12.): Was noch? = Quoi d'autre ? → Was machst du heute noch?",
+          uebers: { fr: "Complète : Qu'est-ce que tu fais encore aujourd'hui ?" }
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Nach", "dem", "Frühstück", "gehe", "ich", "in", "die", "Schule", "."],
+          loesung: "Nach dem Frühstück gehe ich in die Schule .",
+          regel: "Wiederholung (05.12.): Nach dem … steht am Anfang → Verb auf Platz 2: Nach dem Frühstück gehe ich …",
+          uebers: { fr: "Forme la phrase : Après le petit-déjeuner, je vais à l'école." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Wiederholung (05.12.): Ich habe FIFA 27 ___. (acheté)",
+          antworten: ["gekauft"],
+          regel: "Wiederholung (05.12.): kaufen → Ich habe … gekauft.",
+          uebers: { fr: "Complète : acheté." }
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Erzähle: Wie bezahlst du im Geschäft – mit Münzen, mit Scheinen oder mit dem Handy? Was kaufst du gern? Möchtest du Geld im Handy haben? Nimm dich auf und höre dich an.",
+          hinweis: "Achtung: Im Geschäft bezahle ich mit … – das Verb steht auf Platz 2!",
+          uebers: { fr: "Raconte comment tu paies et ce que tu achètes, et enregistre-toi." }
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Schreibe 4–5 Sätze: Was kaufst du gern? In welchem Geschäft? Wie bezahlst du? Was möchtest du mehr haben?",
+          checkliste: [
+            "Ich habe den Plural richtig geschrieben (die Geschäfte, die Münzen, die Scheine).",
+            "Ich habe mit + Dativ benutzt (mit Münzen, mit Scheinen).",
+            "Nach Im Geschäft / Am Samstag steht das Verb auf Platz 2.",
+            "Ich habe jeden Satz mit Großbuchstabe und Punkt geschrieben."
+          ],
+          muster: "Ich kaufe gern Lego und Videospiele. Am Samstag gehe ich mit meiner Familie in ein Geschäft. Dort bezahle ich mit Scheinen oder mit Münzen. Ich möchte mehr Lego haben. Geld im Handy finde ich praktisch.",
+          uebers: { fr: "Écris 4–5 phrases sur tes achats." }
+        }
+      ]
     }
   ]
 };

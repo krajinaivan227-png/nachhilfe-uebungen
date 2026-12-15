@@ -1,7 +1,7 @@
 window.HEFT = {
   vorname: "Olga und Evan",
   niveau: "A1",
-  modus: "ruhig",
+  modus: "spielerisch",
   hilfe: "fr",
   stunden: [
     {
@@ -910,6 +910,196 @@ window.HEFT = {
           auftrag: "Du bist auf dem Weihnachtsmarkt. Was siehst du? Was machst du? Sprich 3 Sätze. Nimm dich auf und höre dich an.",
           hinweis: "Ich sehe ein Riesenrad. / Ich fahre Karussell. / Es ist kalt und nebelig.",
           uebers: { fr: "Tu es au marché de Noël. Qu'est-ce que tu vois ? Qu'est-ce que tu fais ? Dis 3 phrases. Enregistre-toi et écoute-toi." }
+        }
+      ]
+    },
+    {
+      id: "2026-12-07",
+      titel: "Weihnachtsmarkt, Winter und Glatteis",
+      vokabeln: [
+        { de: "gegangen (gehen)", en: "gone (to go)", fr: "allé (aller)", beispiel: "Ich bin zum Weihnachtsmarkt gegangen." },
+        { de: "violett", en: "purple", fr: "violet", beispiel: "Meine Lieblingsfarbe ist Violett." },
+        { de: "glatt", en: "slippery; smooth", fr: "glissant ; lisse", beispiel: "Das Eis ist glatt." },
+        { de: "das Glatteis", en: "black ice", fr: "le verglas", beispiel: "Vorsicht, Glatteis!" },
+        { de: "die Handschuhe", en: "the gloves", fr: "les gants", beispiel: "Im Winter trage ich Handschuhe." },
+        { de: "vorsichtig", en: "careful", fr: "prudent", beispiel: "Du musst vorsichtig sein." },
+        { de: "der Frosch", en: "the frog", fr: "la grenouille", beispiel: "Ich habe einen Frosch gesehen." },
+        { de: "der Schnee", en: "the snow", fr: "la neige", beispiel: "Der Schnee ist weiß." },
+        { de: "schneien", en: "to snow", fr: "neiger", beispiel: "Heute schneit es." },
+        { de: "der Unterschied", en: "the difference", fr: "la différence", beispiel: "Was ist der Unterschied?" }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["der Frosch", "la grenouille"], ["die Handschuhe", "les gants"], ["der Schnee", "la neige"], ["das Glatteis", "le verglas"], ["violett", "violet"]],
+          regel: "Neue Wörter der Stunde.",
+          uebers: { fr: "Relie les mots." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ich ___ zum Weihnachtsmarkt gegangen.",
+          optionen: ["habe", "bin", "ist"], richtig: 1,
+          regel: "gehen → Perfekt mit sein: ich bin gegangen.",
+          uebers: { fr: "Je suis allé au marché de Noël : choisis le bon mot." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Evan ___ nach Hause gegangen.",
+          optionen: ["ist", "hat", "bin"], richtig: 0,
+          regel: "sein: ich bin, du bist, er/sie ist → Evan ist gegangen.",
+          uebers: { fr: "Evan est rentré à la maison : choisis le bon mot." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Schuhe für die Hände sind …",
+          optionen: ["Hausschuhe", "Fußschuhe", "Handschuhe"], richtig: 2,
+          regel: "die Hand + die Schuhe = die Handschuhe (les gants).",
+          uebers: { fr: "Des « chaussures » pour les mains, ce sont …" }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Vorsicht! Das Eis ist ___. (glissant)",
+          antworten: ["glatt"],
+          regel: "glatt = glissant. Glattes Eis = das Glatteis.",
+          uebers: { fr: "Complète : glissant." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Heute ___ es. (il neige)",
+          antworten: ["schneit"],
+          regel: "schneien → es schneit.",
+          uebers: { fr: "Complète : il neige." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Du musst ___ sein! (prudent)",
+          antworten: ["vorsichtig"],
+          regel: "Vorsicht! = Attention ! vorsichtig = prudent.",
+          uebers: { fr: "Complète : prudent." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Der Schnee ist …",
+          optionen: ["violett", "weiß", "grün"], richtig: 1,
+          regel: "weiß = blanc. Der Schnee ist weiß.",
+          uebers: { fr: "La neige est …" }
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Ich", "habe", "einen", "Frosch", "gesehen", "."],
+          loesung: "Ich habe einen Frosch gesehen .",
+          regel: "Perfekt: habe auf Platz 2, gesehen am Ende.",
+          uebers: { fr: "Forme la phrase : J'ai vu une grenouille." }
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Im", "Winter", "trage", "ich", "Handschuhe", "."],
+          loesung: "Im Winter trage ich Handschuhe .",
+          regel: "Im Winter steht am Anfang → das Verb trage kommt auf Platz 2.",
+          uebers: { fr: "Forme la phrase : En hiver, je porte des gants." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wiederholung (30.11.): Ich habe ein ___ gesehen. (la grande roue)",
+          optionen: ["Karussell", "Riesenrad", "Tal"], richtig: 1,
+          regel: "Wiederholung (30.11.): das Riesenrad = la grande roue.",
+          uebers: { fr: "J'ai vu une grande roue." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Wiederholung (30.11.): der König, die ___",
+          antworten: ["Königin"],
+          regel: "Wiederholung (30.11.): der König → die Königin.",
+          uebers: { fr: "le roi, la reine." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wiederholung (30.11.): Heute ist viel ___. Ich sehe nichts!",
+          optionen: ["Nebel", "Sonne", "Schnee"], richtig: 0,
+          regel: "Wiederholung (30.11.): der Nebel = le brouillard.",
+          uebers: { fr: "Il y a beaucoup de brouillard, je ne vois rien !" }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Wiederholung (30.11.): Die Sonne geht im ___ auf.",
+          optionen: ["Westen", "Osten", "Norden"], richtig: 1,
+          regel: "Wiederholung (30.11.): Die Sonne geht im Osten auf und im Westen unter.",
+          uebers: { fr: "Le soleil se lève à l'…" }
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Erzähle: Warst du auf dem Weihnachtsmarkt? Was hast du gesehen? Was ziehst du im Winter an? Nimm dich auf und höre dich an.",
+          hinweis: "Ich bin … gegangen. Ich habe … gesehen. Im Winter trage ich …",
+          uebers: { fr: "Raconte et enregistre-toi : le marché de Noël et l'hiver." }
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Schreibe 3–4 Sätze über den Winter.",
+          checkliste: [
+            "Ich habe mindestens zwei neue Wörter benutzt (der Schnee, glatt, die Handschuhe …).",
+            "Nach Im Winter / Heute steht das Verb auf Platz 2.",
+            "Ich habe jeden Satz mit Großbuchstabe und Punkt geschrieben."
+          ],
+          muster: "Im Winter schneit es. Der Schnee ist weiß. Ich trage Handschuhe. Das Eis ist glatt, ich muss vorsichtig sein.",
+          uebers: { fr: "Écris 3–4 phrases sur l'hiver." }
+        }
+      ]
+    },
+    {
+      id: "2026-12-15",
+      titel: "Mini-Wiederholung: riesig, die Heizung, umziehen",
+      vokabeln: [
+        { de: "riesig", en: "huge", fr: "gigantesque, énorme", beispiel: "Ein Flugzeug ist riesig." },
+        { de: "die Heizung", en: "the heating", fr: "le chauffage", beispiel: "Die Heizung ist kalt." },
+        { de: "umziehen", en: "to move (house)", fr: "déménager", beispiel: "Ich ziehe nach Wien um." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["riesig", "gigantesque"], ["die Heizung", "le chauffage"], ["umziehen", "déménager"], ["der Schnee", "la neige"]],
+          regel: "Neue Wörter vom 15.12. und ein Wort vom 7.12.",
+          uebers: { fr: "Relie les mots." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Was ist riesig?",
+          optionen: ["eine Maus", "ein Flugzeug", "ein Frosch"], richtig: 1,
+          regel: "riesig = sehr, sehr groß.",
+          uebers: { fr: "Qu'est-ce qui est gigantesque ?" }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Die Heizung ___ kalt. (est)",
+          antworten: ["ist"],
+          regel: "Ein Satz braucht ein Verb: Die Heizung ist kalt.",
+          uebers: { fr: "Complète : Le chauffage est froid." }
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Ich", "ziehe", "nach", "Wien", "um", "."],
+          loesung: "Ich ziehe nach Wien um .",
+          regel: "umziehen ist trennbar: ich ziehe … um.",
+          uebers: { fr: "Forme la phrase : Je déménage à Vienne." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wiederholung (07.12.): Ich ___ nach Hause gegangen.",
+          optionen: ["habe", "hat", "bin"], richtig: 2,
+          regel: "Wiederholung (07.12.): gehen → ich bin gegangen.",
+          uebers: { fr: "Je suis rentré à la maison." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Wiederholung (07.12.): Im Winter trage ich ___. (des gants)",
+          antworten: ["Handschuhe"],
+          regel: "Wiederholung (07.12.): die Handschuhe = les gants.",
+          uebers: { fr: "Complète : des gants." }
+        },
+        {
+          typ: "sprechen", stufe: 1,
+          auftrag: "Was ist riesig? Nenne drei Dinge: „… ist riesig.“ Nimm dich auf und höre dich an.",
+          hinweis: "Ein Flugzeug ist riesig. Wien ist riesig. Ein Berg ist riesig.",
+          uebers: { fr: "Nomme trois choses gigantesques et enregistre-toi." }
         }
       ]
     }

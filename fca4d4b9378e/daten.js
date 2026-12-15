@@ -2812,6 +2812,149 @@ window.HEFT = {
           muster: "Im Fußball bestraft der Schiedsrichter die Spieler, wenn sie foulen. Ein Spieler bekommt eine gelbe Karte als Strafe. Manchmal widerspricht der Spieler dem Schiedsrichter. Das ist keine gute Idee, denn dann bekommt er vielleicht noch eine Strafe. Nach dem Spiel kommen alle wieder zusammen."
         }
       ]
+    },
+    {
+      id: "2026-12-15",
+      titel: "Drucken, Eindruck, Druck – und widersprechen",
+      vokabeln: [
+        { de: "die Seife", en: "the soap", fr: "le savon", beispiel: "Die Seife riecht gut." },
+        { de: "sich einseifen", en: "to soap oneself", fr: "se savonner", beispiel: "Ich habe mich eingeseift." },
+        { de: "beten (für + Akk.)", en: "to pray (for)", fr: "prier (pour)", beispiel: "Ich habe für dich gebetet." },
+        { de: "die Zahnspange", en: "the braces", fr: "l'appareil dentaire", beispiel: "Ich habe meine Zahnspange seit acht Jahren." },
+        { de: "der Drucker / drucken", en: "the printer / to print", fr: "l'imprimante / imprimer", beispiel: "Der Techniker hat meinen Drucker einen Tag behalten." },
+        { de: "der Ausdruck", en: "the expression", fr: "l'expression", beispiel: "„Fluctuat nec mergitur“ ist ein schöner Ausdruck." },
+        { de: "der Eindruck", en: "the impression", fr: "l'impression", beispiel: "Mein erster Eindruck war sehr positiv." },
+        { de: "der Druck", en: "the pressure", fr: "la pression", beispiel: "Am gestrigen Montag war der Druck sehr hoch." },
+        { de: "kennenlernen", en: "to get to know", fr: "faire connaissance", beispiel: "Ich habe ihn an der Uni kennengelernt." },
+        { de: "widerlegen", en: "to refute", fr: "réfuter", beispiel: "Ich widerlege deine These." },
+        { de: "die Auswahl", en: "the choice, selection", fr: "le choix", beispiel: "Im Restaurant gab es zu viel Auswahl." },
+        { de: "der Gefrierschrank", en: "the freezer", fr: "le congélateur", beispiel: "Viele Speisen kamen aus dem Gefrierschrank." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["der Drucker", "l'imprimante"], ["der Ausdruck", "l'expression"], ["der Eindruck", "l'impression"], ["der Druck", "la pression"], ["die Auswahl", "le choix"]],
+          regel: "Eine Wortfamilie: drucken → der Drucker, der Ausdruck, der Eindruck, der Druck."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ich habe ___ eingeseift.",
+          optionen: ["mir", "mich", "sich"], richtig: 1,
+          regel: "sich einseifen ist reflexiv mit Akkusativ: ich seife mich ein → ich habe mich eingeseift."
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Ich habe für ___ gebetet. (toi)",
+          antworten: ["dich"],
+          regel: "für + Akkusativ: für dich, für ihn, für meine Familie."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ich habe meine Zahnspange seit acht ___. (ans)",
+          antworten: ["Jahren"],
+          regel: "seit + Dativ; Dativ Plural bekommt -n: seit acht Jahren."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Mein erster ___ von Innsbruck war sehr positiv.",
+          optionen: ["Ausdruck", "Druck", "Eindruck"], richtig: 2,
+          regel: "der Eindruck = l'impression (was man fühlt/denkt). der Ausdruck = l'expression. der Druck = la pression."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "„Fluctuat nec mergitur“ ist ein schöner ___.",
+          optionen: ["Ausdruck", "Eindruck", "Drucker"], richtig: 0,
+          regel: "der Ausdruck = l'expression (eine feste Formulierung)."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Der Techniker hat meinen ___ einen Tag behalten. (imprimante)",
+          antworten: ["Drucker"],
+          regel: "drucken → der Drucker (Gerät, -er)."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Am heutigen Morgen hast du mir nicht ___. (widersprechen, Partizip)",
+          antworten: ["widersprochen"],
+          regel: "widersprechen ist nicht trennbar: Partizip ohne ge- → widersprochen."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Du widersprichst ___.",
+          optionen: ["mich", "mir", "ich"], richtig: 1,
+          regel: "widersprechen + Dativ: Du widersprichst mir. Ich widerspreche dir."
+        },
+        {
+          typ: "mc", stufe: 3,
+          frage: "Ich ___ dein Argument.",
+          optionen: ["widerlege", "wiederlege", "widerspreche"], richtig: 0,
+          regel: "widerlegen + Akkusativ (dein Argument). widersprechen braucht den Dativ (deinem Argument). wider = contre, ohne e."
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Im Restaurant gab es zu viel ___. (choix)",
+          antworten: ["Auswahl"],
+          regel: "die Auswahl = le choix (Präteritum: es gab)."
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Das Eis kommt aus dem ___. (congélateur)",
+          antworten: ["Gefrierschrank"],
+          regel: "gefrieren (geler) + der Schrank = der Gefrierschrank; aus + Dativ: aus dem Gefrierschrank."
+        },
+        {
+          typ: "satz", stufe: 3,
+          woerter: ["Bevor", "ich", "dich", "kennengelernt", "habe", ",", "habe", "ich", "anders", "gedacht", "."],
+          loesung: "Bevor ich dich kennengelernt habe , habe ich anders gedacht .",
+          regel: "Nebensatz mit bevor: Verb am Ende (kennengelernt habe). Danach beginnt der Hauptsatz mit dem Verb: habe ich …"
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Wiederholung (11.12.): Am ___ Samstag fahre ich zum Markt. (demain)",
+          optionen: ["morgen", "morgigen", "morgigem"], richtig: 1,
+          regel: "Wiederholung (11.12.): am morgigen / heutigen / gestrigen + Tag (Dativ, Endung -en)."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Wiederholung (11.12.): Ich habe einen Plan ___. (schmieden)",
+          antworten: ["geschmiedet"],
+          regel: "Wiederholung (11.12.): einen Plan schmieden → Partizip geschmiedet."
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Wiederholung (11.12.): Wenn du in Innsbruck falsch parkst, bekommst du eine ___. (punition)",
+          antworten: ["Strafe"],
+          regel: "Wiederholung (11.12.): bestrafen → die Strafe."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wiederholung (10.12.): Im Sommer fahre ich ___ Frankreich.",
+          optionen: ["zu", "nach", "in"], richtig: 1,
+          regel: "Wiederholung (10.12.): nach + Städte, Länder ohne Artikel und nach Hause."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Wiederholung (10.12.): Du hast keinen Knochenbruch ___. (erleiden)",
+          antworten: ["erlitten"],
+          regel: "Wiederholung (10.12.): erleiden → erlitten (ohne ge-, weil Vorsilbe er-)."
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Erzähle von einem ersten Eindruck: von Innsbruck, von der Uni oder von einem Restaurant. Was hat dich überrascht? Nimm dich auf und höre dich an.",
+          hinweis: "Mein erster Eindruck von … war … / Bevor ich … kennengelernt habe, …"
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Schreibe eine kurze Restaurantkritik (6–8 Sätze): Wie war die Auswahl? Wie war das Essen? Kam etwas aus dem Gefrierschrank? Wie war dein Eindruck?",
+          checkliste: [
+            "Ich habe das Präteritum benutzt (es gab, war, kamen).",
+            "Ich habe Eindruck / Ausdruck / Druck richtig benutzt.",
+            "Ich habe einen Nebensatz mit bevor oder weil (Verb am Ende).",
+            "Ich habe am gestrigen / am heutigen + Tag benutzt."
+          ],
+          muster: "Am gestrigen Samstag war ich in einem Restaurant in der Altstadt. Es gab zu viel Auswahl: Die Speisekarte hatte vier Seiten. Leider kamen viele Speisen aus dem Gefrierschrank. Der Fisch war trocken, aber der Nachtisch war gut. Bevor ich bestellt habe, habe ich die Bewertungen gelesen. Mein Eindruck war trotzdem nicht sehr positiv."
+        }
+      ]
     }
   ]
 };

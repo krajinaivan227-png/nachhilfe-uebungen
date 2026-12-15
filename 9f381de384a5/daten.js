@@ -1325,6 +1325,160 @@ window.HEFT = {
           uebers: { fr: "Qu'est-ce que tu veux pour Noël et pourquoi ? Écris 4 phrases." }
         }
       ]
+    },
+    {
+      id: "2026-12-15",
+      titel: "Wiederholen, Weihnachten und Neujahrsvorsätze",
+      vokabeln: [
+        { de: "wiederholen", en: "to revise, to repeat", fr: "réviser, répéter", beispiel: "Ich habe die Vokabeln wiederholt." },
+        { de: "die Wiederholung", en: "the revision", fr: "la révision", beispiel: "Heute machen wir eine Wiederholung." },
+        { de: "wiederkommen", en: "to come back", fr: "revenir", beispiel: "Ich komme morgen wieder." },
+        { de: "Stimmt das?", en: "Is that true?", fr: "C'est vrai ?", beispiel: "Du spielst jeden Tag Counter-Strike. Stimmt das?" },
+        { de: "Wie bitte?", en: "Pardon?", fr: "Pardon ?", beispiel: "Wie bitte? Kannst du das wiederholen?" },
+        { de: "beide", en: "both", fr: "les deux", beispiel: "Ich mag beide Fächer." },
+        { de: "mögen", en: "to like", fr: "aimer bien", beispiel: "Ich mag Pizza, aber keine Pizza Hawaii." },
+        { de: "der Vorsatz, die Vorsätze", en: "the resolution", fr: "la résolution", beispiel: "Hast du Neujahrsvorsätze?" },
+        { de: "der Durchschnitt", en: "the average", fr: "la moyenne", beispiel: "Der Durchschnitt ist 4,7." },
+        { de: "zählen", en: "to count", fr: "compter", beispiel: "Zähle auf Deutsch von 15 bis 20." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["wiederholen", "réviser"], ["beide", "les deux"], ["der Durchschnitt", "la moyenne"], ["zählen", "compter"], ["der Vorsatz", "la résolution"]],
+          regel: "Neue Wörter vom 15.12.",
+          uebers: { fr: "Associe les mots." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich habe die Vokabeln ___.",
+          optionen: ["gewiederholt", "wiederholt", "wiedergeholt"], richtig: 1,
+          regel: "wiederholen (= réviser) ist nicht trennbar: Partizip ohne ge- → wiederholt.",
+          uebers: { fr: "Choisis le participe : J'ai révisé le vocabulaire." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Was heißt „wiederkommen“?",
+          optionen: ["refaire", "réviser", "revenir"], richtig: 2,
+          regel: "wieder = noch einmal (re-): wiederkommen = revenir, wieder machen = refaire.",
+          uebers: { fr: "Que veut dire « wiederkommen » ?" }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Du hast etwas nicht verstanden. Was sagst du höflich?",
+          optionen: ["Wie bitte?", "Was ist?", "Stimmt das?"], richtig: 0,
+          regel: "Wie bitte? = Pardon ? (höflich nachfragen).",
+          uebers: { fr: "Tu n'as pas compris. Que dis-tu poliment ?" }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Du willst fragen: „C'est vrai ?“",
+          optionen: ["Ist das stimmt?", "Stimmt das?", "Stimmst du?"], richtig: 1,
+          regel: "Stimmt das? = C'est vrai ? Antwort: Ja, das stimmt.",
+          uebers: { fr: "Tu veux demander : C'est vrai ?" }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ich ___ Pizza.",
+          optionen: ["mögen", "möge", "mag"], richtig: 2,
+          regel: "mögen: ich mag, du magst, er/sie mag, wir mögen.",
+          uebers: { fr: "Complète : J'aime bien la pizza." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Du ___ Counter-Strike. (mögen)",
+          antworten: ["magst"],
+          regel: "mögen: ich mag, du magst, er mag.",
+          uebers: { fr: "Complète avec mögen (tu)." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Hast du ___ für das neue Jahr? (des résolutions)",
+          antworten: ["Vorsätze"],
+          regel: "der Vorsatz → die Vorsätze (Plural mit ä). Neujahr + Vorsätze = die Neujahrsvorsätze.",
+          uebers: { fr: "Complète : des résolutions." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Mein ___ in Mathe ist sehr gut. (la moyenne)",
+          antworten: ["Durchschnitt"],
+          regel: "der Durchschnitt = la moyenne.",
+          uebers: { fr: "Complète : la moyenne." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "___ auf Deutsch von 15 bis 20! (compte – à une personne)",
+          antworten: ["Zähle", "Zähl"],
+          regel: "Imperativ (du): zählen → Zähl! / Zähle!",
+          uebers: { fr: "Complète avec l'impératif de zählen." }
+        },
+        {
+          typ: "satz", stufe: 1,
+          woerter: ["Ich", "mag", "beide", "Fächer", "."],
+          loesung: "Ich mag beide Fächer .",
+          regel: "beide = les deux: Ich mag beide Fächer.",
+          uebers: { fr: "Forme la phrase : J'aime bien les deux matières." }
+        },
+        {
+          typ: "satz", stufe: 3,
+          woerter: ["Ich", "wiederhole", "die", "Vokabeln", ",", "weil", "ich", "morgen", "einen", "Test", "habe", "."],
+          loesung: "Ich wiederhole die Vokabeln , weil ich morgen einen Test habe .",
+          regel: "Nach weil steht das Verb am Ende: …, weil ich morgen einen Test habe.",
+          uebers: { fr: "Forme la phrase : Je révise le vocabulaire parce que j'ai un test demain." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wiederholung (08.12.): Die Vorbereitung dauert ___ 10 Uhr ___ 16:45 Uhr.",
+          optionen: ["von … zu", "von … bis", "ab … bis zu"], richtig: 1,
+          regel: "Wiederholung (08.12.): von … bis = de … à.",
+          uebers: { fr: "Complète : de 10 h à 16 h 45." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Wiederholung (08.12.): ___ habe ich gegessen, danach habe ich gespielt. (d'abord)",
+          antworten: ["Zuerst"],
+          regel: "Wiederholung (08.12.): zuerst = d'abord. Danach steht das Verb auf Platz 2: Zuerst habe ich …",
+          uebers: { fr: "Complète : d'abord." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Wiederholung (08.12.): Ich habe eine gute Note, …",
+          optionen: ["weil ich habe viel gelernt.", "weil habe ich viel gelernt.", "weil ich viel gelernt habe."], richtig: 2,
+          regel: "Wiederholung (08.12.): weil → Verb am Ende: …, weil ich viel gelernt habe.",
+          uebers: { fr: "Choisis la bonne phrase avec weil." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Wiederholung (01.12.): Ich ___ Geld zu Weihnachten. (recevoir, ich)",
+          antworten: ["bekomme"],
+          regel: "Wiederholung (01.12.): bekommen = recevoir: ich bekomme, du bekommst.",
+          uebers: { fr: "Complète : je reçois." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Wiederholung (01.12.): ___ GTA 6 für den Computer erscheint, kaufe ich es.",
+          optionen: ["Weil", "Falls", "Dass"], richtig: 1,
+          regel: "Wiederholung (01.12.): falls = au cas où / si. Das Verb steht am Ende: Falls GTA 6 … erscheint, …",
+          uebers: { fr: "Complète : Si GTA 6 sort pour l'ordinateur, je l'achète." }
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Erzähle: Feierst du Weihnachten? Was machst du in den Ferien? Hast du Neujahrsvorsätze? Nimm dich auf und höre dich an.",
+          hinweis: "Mein Vorsatz ist … / Ich will mehr …, weil … (Verb am Ende!)",
+          uebers: { fr: "Parle de Noël, des vacances et de tes résolutions, et enregistre-toi." }
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Schreibe 4–6 Sätze über deine Neujahrsvorsätze: Was willst du im neuen Jahr besser machen? Warum?",
+          checkliste: [
+            "Ich habe mindestens einen Satz mit weil (Verb am Ende).",
+            "Ich habe den Plural die Vorsätze richtig geschrieben.",
+            "Ich habe wollen/mögen richtig konjugiert (ich will, ich mag).",
+            "Ich habe jeden Satz mit Großbuchstabe und Punkt geschrieben."
+          ],
+          muster: "Ich habe drei Neujahrsvorsätze. Zuerst will ich mehr Deutsch lernen, weil Deutsch wichtig ist. Dann will ich jeden Tag die Vokabeln wiederholen. Ich möchte auch weniger Counter-Strike spielen. Mein Durchschnitt in Französisch soll besser werden.",
+          uebers: { fr: "Écris 4–6 phrases sur tes résolutions du nouvel an." }
+        }
+      ]
     }
   ]
 };

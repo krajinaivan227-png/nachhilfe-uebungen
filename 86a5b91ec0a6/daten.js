@@ -1998,6 +1998,309 @@ window.HEFT = {
           uebers: { fr: "Comment apprends-tu le mieux ? Qu'est-ce qui te distrait ? Écris 4–5 phrases." }
         }
       ]
+    },
+    {
+      id: "2026-12-13",
+      titel: "Wetter, Wahlen, Verantwortung und Wohnen",
+      vokabeln: [
+        { de: "trocken", en: "dry", fr: "sec", beispiel: "Im Sommer ist die Luft oft trocken." },
+        { de: "feucht", en: "humid, damp", fr: "humide", beispiel: "Das Wetter ist feucht." },
+        { de: "öffentlich", en: "public", fr: "public", beispiel: "Es gibt öffentliche Bibliotheken in Lüttich." },
+        { de: "die Sucht", en: "the addiction", fr: "l'addiction", beispiel: "Glücksspiel kann süchtig machen." },
+        { de: "wählen / die Wahl", en: "to vote / the election", fr: "voter / l'élection", beispiel: "Am Sonntag ist die Wahl." },
+        { de: "der/die Erwachsene", en: "the adult", fr: "l'adulte", beispiel: "Die Erwachsenen tragen die Verantwortung." },
+        { de: "die Verantwortung", en: "the responsibility", fr: "la responsabilité", beispiel: "Eltern tragen die Verantwortung für ihre Kinder." },
+        { de: "(von zu Hause) ausziehen", en: "to move out", fr: "quitter la maison des parents", beispiel: "Ich ziehe bald aus." },
+        { de: "die Wohngemeinschaft (WG)", en: "the shared flat", fr: "la colocation", beispiel: "Viele Studenten wohnen in einer WG." },
+        { de: "fernsehen", en: "to watch TV", fr: "regarder la télévision", beispiel: "Ich sehe eine Stunde pro Tag fern." },
+        { de: "überraschen / die Überraschung", en: "to surprise / the surprise", fr: "surprendre / la surprise", beispiel: "Das Ende des Krieges überrascht mich." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["trocken", "sec"], ["feucht", "humide"], ["öffentlich", "public"], ["die Sucht", "l'addiction"], ["die Wahl", "l'élection"]],
+          regel: "Neue Wörter vom 13.12.",
+          uebers: { fr: "Associe les mots." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Das Gegenteil von „trocken“ ist …",
+          optionen: ["warm", "feucht", "privat"], richtig: 1,
+          regel: "trocken (sec) ↔ feucht (humide).",
+          uebers: { fr: "Le contraire de « sec » est …" }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Das Gegenteil von „öffentlich“ ist …",
+          optionen: ["gemeinsam", "fern", "privat"], richtig: 2,
+          regel: "öffentlich (public) ↔ privat (privé).",
+          uebers: { fr: "Le contraire de « public » est …" }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Glücksspiel kann süchtig ___.",
+          optionen: ["machen", "sein", "haben"], richtig: 0,
+          regel: "süchtig machen = rendre accro. Kasinos machen süchtig. (süchtig sein = être accro)",
+          uebers: { fr: "Les jeux d'argent peuvent rendre accro." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Die Eltern tragen die ___ für die Kinder.",
+          optionen: ["verantwortungsvoll", "Verantwortung", "unverantwortlich"], richtig: 1,
+          regel: "die Verantwortung (Nomen) tragen; verantwortungsvoll = responsable (Adjektiv); unverantwortlich = irresponsable.",
+          uebers: { fr: "Les parents portent la responsabilité des enfants." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ab 18 Jahren ist man ___. (adulte)",
+          antworten: ["erwachsen"],
+          regel: "erwachsen (Adjektiv) = adulte; der/die Erwachsene = l'adulte (Person).",
+          uebers: { fr: "Complète : adulte." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Mit 20 bin ich von zu Hause ___.",
+          optionen: ["angezogen", "ausgezogen", "eingezogen"], richtig: 1,
+          regel: "von zu Hause ausziehen = quitter la maison des parents. Perfekt mit sein: ich bin ausgezogen.",
+          uebers: { fr: "À 20 ans, j'ai quitté la maison de mes parents." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Ich sehe jeden Abend eine Stunde ___. (regarder la télé)",
+          antworten: ["fern"],
+          regel: "fernsehen ist trennbar: Ich sehe … fern.",
+          uebers: { fr: "Complète : regarder la télévision." }
+        },
+        {
+          typ: "mc", stufe: 3,
+          frage: "Das Ende des Films ___ mich.",
+          optionen: ["überraschend", "Überraschung", "überrascht"], richtig: 2,
+          regel: "überraschen (Verb): Das Ende überrascht mich. Genitiv: der Film → das Ende des Films.",
+          uebers: { fr: "La fin du film me surprend." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Das war eine große ___! (une surprise)",
+          antworten: ["Überraschung"],
+          regel: "überraschen → die Überraschung (Nomen auf -ung sind feminin).",
+          uebers: { fr: "Complète : une surprise." }
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["In", "einer", "WG", "wohnen", "Studenten", "gemeinsam", "."],
+          loesung: "In einer WG wohnen Studenten gemeinsam .",
+          regel: "In einer WG steht am Anfang → das Verb wohnen kommt auf Platz 2.",
+          uebers: { fr: "Forme la phrase : Dans une colocation, des étudiants habitent ensemble." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Wer macht heute das ___? Ich spüle ab! (la vaisselle)",
+          antworten: ["Geschirr"],
+          regel: "das Geschirr = la vaisselle. Geschirr spülen / abwaschen = faire la vaisselle.",
+          uebers: { fr: "Complète : la vaisselle." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Wiederholung (10.12.): In der Bibliothek bin ich oft ___. (distrait)",
+          antworten: ["abgelenkt"],
+          regel: "Wiederholung (10.12.): ablenken → abgelenkt = distrait; die Ablenkung = la distraction.",
+          uebers: { fr: "Complète : distrait." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Wiederholung (10.12.): Die Politiker ___ sich.",
+          optionen: ["wiedersprechen", "widersprechen", "widerspricht"], richtig: 1,
+          regel: "Wiederholung (10.12.): wider = contre → widersprechen (ohne e!). wieder = re- (wiederholen).",
+          uebers: { fr: "Les politiciens se contredisent." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wiederholung (08.12.): Das Auto gefällt ___.",
+          optionen: ["mich", "ich", "mir"], richtig: 2,
+          regel: "Wiederholung (08.12.): gefallen + Dativ: Das Auto gefällt mir.",
+          uebers: { fr: "La voiture me plaît." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Wiederholung (08.12.): Das ist das Auto ___ Lehrers.",
+          optionen: ["des", "der", "dem"], richtig: 0,
+          regel: "Wiederholung (08.12.): Genitiv maskulin: der Lehrer → des Lehrers.",
+          uebers: { fr: "C'est la voiture du professeur." }
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Erzähle: Wann bist du von zu Hause ausgezogen? Hast du einmal in einer WG gewohnt? Wie viel siehst du fern? Nimm dich auf und höre dich an.",
+          hinweis: "Mit … Jahren bin ich ausgezogen. Ich sehe … fern. (Verb auf Platz 2!)",
+          uebers: { fr: "Raconte : quitter la maison, la colocation, la télé. Enregistre-toi." }
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Schreibe 5–6 Sätze: Macht das Handy Kinder süchtig? Ab wann sollen Kinder ein Handy haben? Wer trägt die Verantwortung?",
+          checkliste: [
+            "Ich habe süchtig machen und die Verantwortung tragen benutzt.",
+            "Ich habe mindestens einen Satz mit weil (Verb am Ende).",
+            "Nach Ab … Jahren / Für Kinder steht das Verb auf Platz 2.",
+            "Ich habe jeden Satz mit Großbuchstabe und Punkt geschrieben."
+          ],
+          muster: "Ich finde, Handys machen süchtig. Viele Kinder spielen jeden Tag stundenlang am Handy. Die Eltern tragen die Verantwortung. Ab 14 Jahren kann ein Kind vielleicht ein Handy haben, weil es dann vernünftiger ist. Das ist meine Meinung.",
+          uebers: { fr: "Écris 5–6 phrases sur les enfants et le téléphone." }
+        }
+      ]
+    },
+    {
+      id: "2026-12-15",
+      titel: "Einigkeit, Aussprache, Geld und Ratschläge",
+      vokabeln: [
+        { de: "sich einig sein", en: "to agree", fr: "être d'accord", beispiel: "Ich bin mir mit dir einig." },
+        { de: "unterschiedlich", en: "different", fr: "différent", beispiel: "Flamen und Wallonen sind unterschiedlich." },
+        { de: "wachsen", en: "to grow", fr: "grandir, pousser", beispiel: "Das Kind wächst schnell." },
+        { de: "das Bargeld", en: "cash", fr: "l'argent liquide", beispiel: "Ich bezahle mit Bargeld." },
+        { de: "das Trinkgeld", en: "the tip", fr: "le pourboire", beispiel: "Im Restaurant gebe ich Trinkgeld." },
+        { de: "gläubig", en: "religious, believing", fr: "croyant", beispiel: "Ich bin gläubig, ich glaube an Gott." },
+        { de: "der Reichtum", en: "wealth", fr: "la richesse", beispiel: "Der Reichtum eines Landes ist ungleich verteilt." },
+        { de: "das Mitglied", en: "the member", fr: "le membre", beispiel: "Belgien ist ein Mitglied der EU." },
+        { de: "etwa", en: "about, approximately", fr: "environ", beispiel: "Ich habe mein Diplom seit etwa zwei Jahren." },
+        { de: "der Ratschlag", en: "the advice", fr: "le conseil", beispiel: "Mein Ratschlag ist, nicht gestresst zu sein." },
+        { de: "das Praktikum", en: "the internship", fr: "le stage", beispiel: "Ich habe ein Praktikum in der IT gemacht." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["das Trinkgeld", "le pourboire"], ["das Bargeld", "l'argent liquide"], ["der Ratschlag", "le conseil"], ["das Praktikum", "le stage"], ["das Mitglied", "le membre"]],
+          regel: "Neue Wörter vom 15.12.",
+          uebers: { fr: "Associe les mots." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ich bin ___ mit dir einig. (me – Dativ)",
+          antworten: ["mir"],
+          regel: "sich einig sein mit Dativ-Reflexiv: ich bin mir einig, du bist dir einig.",
+          uebers: { fr: "Complète : Je suis d'accord avec toi." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Wir sind ___ einig.",
+          optionen: ["wir", "uns", "mir"], richtig: 1,
+          regel: "wir → uns: Wir sind uns einig.",
+          uebers: { fr: "Nous sommes d'accord." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Das Kind ___ schnell. (wachsen)",
+          antworten: ["wächst"],
+          regel: "wachsen: ich wachse, du wächst, er/sie/es wächst (a → ä).",
+          uebers: { fr: "Complète : L'enfant grandit vite." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Flamen und Wallonen sind sehr ___.",
+          optionen: ["unterschiedlich", "Unterschied", "unterscheiden"], richtig: 0,
+          regel: "der Unterschied (Nomen) → unterschiedlich (Adjektiv).",
+          uebers: { fr: "Les Flamands et les Wallons sont très différents." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wie spricht man „eu“ in „heute“ und „neu“?",
+          optionen: ["wie „é“", "wie „oi“", "wie „eu“ im Französischen"], richtig: 1,
+          regel: "eu und äu klingen wie „oi“: heute, neu, Europa, Häuser.",
+          uebers: { fr: "Comment prononce-t-on « eu » dans « heute » ?" }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wie spricht man „v“ in „der Vogel“ und „verlieren“?",
+          optionen: ["wie „v“ im Französischen", "wie „w“", "wie „f“"], richtig: 2,
+          regel: "v klingt meistens wie f: Vogel, verlieren, viel. Ausnahmen kommen oft aus anderen Sprachen (die Vase).",
+          uebers: { fr: "Comment prononce-t-on « v » dans « Vogel » ?" }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "___ Altertum",
+          optionen: ["der", "das", "die"], richtig: 1,
+          regel: "Wörter auf -tum sind meistens neutral: das Altertum, das Eigentum, das Christentum.",
+          uebers: { fr: "Choisis l'article : l'Antiquité." }
+        },
+        {
+          typ: "mc", stufe: 3,
+          frage: "___ Reichtum (Achtung, Ausnahme!)",
+          optionen: ["das", "die", "der"], richtig: 2,
+          regel: "-tum ist meistens neutral, aber zwei wichtige Ausnahmen sind maskulin: der Reichtum, der Irrtum.",
+          uebers: { fr: "Choisis l'article : la richesse (exception !)." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ich habe mein Diplom seit ___ zwei Jahren. (environ)",
+          antworten: ["etwa", "circa", "ca."],
+          regel: "etwa / circa = environ. seit + Dativ: seit zwei Jahren.",
+          uebers: { fr: "Complète : environ." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Sie sprechen ___ die Geschichte des Euro.",
+          optionen: ["auf", "an", "über"], richtig: 2,
+          regel: "sprechen über + Akkusativ (über die Geschichte) oder sprechen von + Dativ (von der Geschichte).",
+          uebers: { fr: "Ils parlent de l'histoire de l'euro." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Ich bin ___, ich glaube an Gott. (croyant)",
+          antworten: ["gläubig"],
+          regel: "glauben an + Akkusativ → gläubig = croyant.",
+          uebers: { fr: "Complète : croyant." }
+        },
+        {
+          typ: "satz", stufe: 3,
+          woerter: ["Mein", "Ratschlag", "ist", ",", "nicht", "gestresst", "zu", "sein", "."],
+          loesung: "Mein Ratschlag ist , nicht gestresst zu sein .",
+          regel: "Mein Ratschlag ist, … zu + Infinitiv am Ende: nicht gestresst zu sein.",
+          uebers: { fr: "Forme la phrase : Mon conseil est de ne pas être stressé." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Wiederholung (13.12.): Paris ist ___, Lüttich ist nah. (loin)",
+          antworten: ["weit", "fern", "weit weg"],
+          regel: "Wiederholung (13.12.): weit / fern = loin ↔ nah = proche.",
+          uebers: { fr: "Complète : loin." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Wiederholung (10.12.): Ich habe meinen Urlaub noch nicht ___. (décidé)",
+          antworten: ["beschlossen"],
+          regel: "Wiederholung (10.12.): beschließen → beschlossen (Partizip ohne ge-).",
+          uebers: { fr: "Complète : décidé." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Wiederholung (08.12.): Ich kann ___ kein Haus leisten.",
+          optionen: ["mich", "mir", "ich"], richtig: 1,
+          regel: "Wiederholung (08.12.): sich (Dativ) etwas leisten: Ich kann mir ein Handy leisten.",
+          uebers: { fr: "Je ne peux pas me permettre une maison." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Wiederholung (08.12.): Kaum ___ Belgier isst keine Pommes.",
+          optionen: ["ein", "einen", "kein"], richtig: 0,
+          regel: "Wiederholung (08.12.): kaum ein = pratiquement aucun: Kaum ein Belgier …",
+          uebers: { fr: "Pratiquement aucun Belge ne mange pas de frites." }
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Erzähle: Welche Unterschiede gibt es zwischen Flamen und Wallonen? Hast du ein Praktikum gemacht? Welchen Ratschlag gibst du einem jungen Menschen? Nimm dich auf und höre dich an.",
+          hinweis: "Achte auf die Aussprache: eu = oi (heute), v = f (viel), z = ts (das Zentrum).",
+          uebers: { fr: "Parle des différences, de ton stage et de tes conseils. Enregistre-toi." }
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Gib einem Freund oder einer Freundin Ratschläge für das erste Praktikum (5–6 Sätze).",
+          checkliste: [
+            "Ich habe mindestens einen Satz mit zu + Infinitiv (Mein Ratschlag ist, … zu …).",
+            "Ich habe das Perfekt richtig benutzt (Ich habe ein Praktikum gemacht).",
+            "Nach Zuerst / Dann / Im Praktikum steht das Verb auf Platz 2.",
+            "Ich habe jeden Satz mit Großbuchstabe und Punkt geschrieben."
+          ],
+          muster: "Ich habe vor etwa zwei Jahren ein Praktikum in der IT gemacht. Mein erster Ratschlag ist, pünktlich zu sein. Dann ist es wichtig, viele Fragen zu stellen. Im Praktikum lernst du sehr viel. Mein letzter Ratschlag ist, nicht gestresst zu sein.",
+          uebers: { fr: "Donne des conseils pour un premier stage (5–6 phrases)." }
+        }
+      ]
     }
   ]
 };
