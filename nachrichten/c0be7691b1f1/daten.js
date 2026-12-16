@@ -4,6 +4,869 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-16",
+   "nachrichten": [
+    {
+     "kategorie": "Europa",
+     "titel": "Autos mit Benzin: Was sagt die EU?",
+     "text": "Das Europäische Parlament hat am Dienstag abgestimmt. Das Thema sind Autos. Die alte Regel: Ab 2035 gibt es in der EU keine neuen Autos mit Benzin oder Diesel mehr. Jetzt sagt das Parlament: Auch nach 2035 sind diese Autos möglich. 363 Abgeordnete sagen Ja. Aber fertig ist das noch nicht. Die EU-Länder müssen auch Ja sagen.",
+     "vokabeln": [
+      {
+       "de": "abstimmen",
+       "im_text": "abgestimmt",
+       "erkl": "Ja oder Nein sagen, zum Beispiel im Parlament"
+      },
+      {
+       "de": "das Thema",
+       "im_text": "Thema",
+       "erkl": "darüber spricht man"
+      },
+      {
+       "de": "die Regel",
+       "im_text": "Regel",
+       "erkl": "das muss man so machen"
+      },
+      {
+       "de": "das Benzin",
+       "im_text": "Benzin",
+       "erkl": "damit fährt ein Auto"
+      },
+      {
+       "de": "möglich",
+       "im_text": "möglich",
+       "erkl": "das geht, das kann sein"
+      },
+      {
+       "de": "das Land",
+       "im_text": "Länder",
+       "erkl": "zum Beispiel Frankreich, Belgien oder Österreich"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was ist das Thema?",
+       "optionen": [
+        "Autos",
+        "Schule",
+        "Fußball"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Parlament hat am Montag abgestimmt.",
+       "richtig": false,
+       "erkl": "Es hat am Dienstag abgestimmt."
+      },
+      {
+       "typ": "rf",
+       "aussage": "363 Abgeordnete sagen Ja.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wann?",
+         "am Dienstag"
+        ],
+        [
+         "Wer stimmt ab?",
+         "das Parlament"
+        ],
+        [
+         "Was müssen die EU-Länder sagen?",
+         "auch Ja"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden: Zeit am Anfang",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Am",
+          "Dienstag",
+          "das",
+          "Parlament",
+          "hat",
+          "abgestimmt."
+         ],
+         "fehler": 4,
+         "korrektur": "Am Dienstag hat das Parlament abgestimmt.",
+         "erkl": "Zeit am Anfang → Verb auf Platz 2."
+        },
+        {
+         "woerter": [
+          "Heute",
+          "ich",
+          "fahre",
+          "mit",
+          "dem",
+          "Scooter."
+         ],
+         "fehler": 2,
+         "korrektur": "Heute fahre ich mit dem Scooter.",
+         "erkl": "Zeit am Anfang → Verb auf Platz 2."
+        },
+        {
+         "woerter": [
+          "Morgen",
+          "mein",
+          "Bruder",
+          "geht",
+          "in",
+          "die",
+          "Schule."
+         ],
+         "fehler": 3,
+         "korrektur": "Morgen geht mein Bruder in die Schule.",
+         "erkl": "Zeit am Anfang → Verb auf Platz 2."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Das Parlament ___ abgestimmt. (haben)",
+         "loesung": [
+          "hat"
+         ]
+        },
+        {
+         "text": "363 Abgeordnete ___ Ja gesagt. (haben)",
+         "loesung": [
+          "haben"
+         ]
+        },
+        {
+         "text": "Ich bin mit dem Auto nach Paris ___. (fahren)",
+         "loesung": [
+          "gefahren"
+         ]
+        },
+        {
+         "text": "Wir ___ ein neues Auto gekauft. (haben)",
+         "loesung": [
+          "haben"
+         ]
+        }
+       ],
+       "regel": "Perfekt: haben/sein + Partizip am Ende. fahren → ist gefahren."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Finde das Gegenteil.",
+       "paare": [
+        [
+         "ja",
+         "nein"
+        ],
+        [
+         "alt",
+         "neu"
+        ],
+        [
+         "möglich",
+         "unmöglich"
+        ],
+        [
+         "nach",
+         "vor"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Hat deine Familie ein Auto? Was für ein Auto?",
+      "Fährst du lieber Auto, Bus oder Scooter?"
+     ]
+    },
+    {
+     "kategorie": "Europa",
+     "titel": "Ein großes Treffen in Brüssel",
+     "text": "Heute ist in Brüssel ein großes Treffen. Die Chefs von 27 Ländern in Europa sind da. Sie sprechen über Geld, Firmen und die Ukraine. Am Abend kommt ein Gast aus Indien: Narendra Modi. Er ist der Chef der Regierung in Indien. Alle essen zusammen. Das Treffen dauert nur einen Tag.",
+     "vokabeln": [
+      {
+       "de": "das Treffen",
+       "im_text": "Treffen",
+       "erkl": "Menschen kommen an einen Ort und sprechen zusammen"
+      },
+      {
+       "de": "der Chef",
+       "im_text": "Chefs",
+       "erkl": "die Person, die bestimmt"
+      },
+      {
+       "de": "die Firma",
+       "im_text": "Firmen",
+       "erkl": "dort arbeiten Menschen und machen Produkte"
+      },
+      {
+       "de": "der Gast",
+       "im_text": "Gast",
+       "erkl": "eine Person, die man einlädt"
+      },
+      {
+       "de": "die Regierung",
+       "im_text": "Regierung",
+       "erkl": "diese Menschen leiten ein Land"
+      },
+      {
+       "de": "dauern",
+       "im_text": "dauert",
+       "erkl": "so lange geht etwas"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo ist das Treffen?",
+       "optionen": [
+        "in Brüssel",
+        "in Paris",
+        "in Indien"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Gast kommt aus Indien.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Treffen dauert drei Tage.",
+       "richtig": false,
+       "erkl": "Es dauert nur einen Tag."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wann kommt der Gast?",
+         "am Abend"
+        ],
+        [
+         "Wie heißt der Gast?",
+         "Narendra Modi"
+        ],
+        [
+         "Wie viele Länder sind da?",
+         "27"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "wo oder wohin?",
+       "anweisung": "Schreib wo oder wohin.",
+       "items": [
+        {
+         "text": "___ ist das Treffen? – In Brüssel.",
+         "loesung": [
+          "Wo"
+         ]
+        },
+        {
+         "text": "___ fährt Modi? – Nach Brüssel.",
+         "loesung": [
+          "Wohin"
+         ]
+        },
+        {
+         "text": "___ wohnst du? – In Frankreich.",
+         "loesung": [
+          "Wo"
+         ]
+        },
+        {
+         "text": "___ gehst du morgen? – In die Schule.",
+         "loesung": [
+          "Wohin"
+         ]
+        }
+       ],
+       "regel": "Wo? → man ist an einem Ort (in Brüssel). Wohin? → man geht oder fährt zu einem Ort (nach Brüssel, in die Schule)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Zeit am Anfang",
+       "anweisung": "Welcher Satz ist richtig?",
+       "items": [
+        {
+         "text": "Satz 1 oder Satz 2?",
+         "optionen": [
+          "Heute ist in Brüssel ein Treffen.",
+          "Heute in Brüssel ist ein Treffen."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Satz 1 oder Satz 2?",
+         "optionen": [
+          "Am Abend alle essen zusammen.",
+          "Am Abend essen alle zusammen."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Satz 1 oder Satz 2?",
+         "optionen": [
+          "Morgen ich habe Physik.",
+          "Morgen habe ich Physik."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Zeit am Anfang (heute, am Abend, morgen) → Verb auf Platz 2."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Finde das Gegenteil.",
+       "paare": [
+        [
+         "groß",
+         "klein"
+        ],
+        [
+         "der Abend",
+         "der Morgen"
+        ],
+        [
+         "zusammen",
+         "allein"
+        ],
+        [
+         "kommen",
+         "gehen"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was isst du gern am Abend?",
+      "Möchtest du einmal nach Indien reisen?"
+     ]
+    },
+    {
+     "kategorie": "Natur",
+     "titel": "Viel Schnee in Österreich",
+     "text": "In Österreich gibt es jetzt sehr viel Schnee. Seit letztem Mittwoch ist in manchen Bergen etwa ein Meter Neuschnee gefallen. Das ist schön für Skifahrer. Aber es ist auch gefährlich. Es kann Lawinen geben. Eine Lawine ist viel Schnee, er rutscht sehr schnell den Berg hinunter. Bleib im Winter immer auf der Piste!",
+     "vokabeln": [
+      {
+       "de": "der Berg",
+       "im_text": "Bergen",
+       "erkl": "er ist sehr hoch, oben liegt oft Schnee"
+      },
+      {
+       "de": "der Neuschnee",
+       "im_text": "Neuschnee",
+       "erkl": "neuer, frischer Schnee"
+      },
+      {
+       "de": "gefährlich",
+       "im_text": "gefährlich",
+       "erkl": "nicht sicher"
+      },
+      {
+       "de": "die Lawine",
+       "im_text": "Lawinen",
+       "erkl": "viel Schnee, er kommt schnell den Berg hinunter"
+      },
+      {
+       "de": "rutschen",
+       "im_text": "rutscht",
+       "erkl": "sich schnell auf einer glatten Fläche bewegen"
+      },
+      {
+       "de": "die Piste",
+       "im_text": "Piste",
+       "erkl": "dort fährt man Ski"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo gibt es viel Schnee?",
+       "optionen": [
+        "in Österreich",
+        "in Spanien",
+        "in Indien"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "In manchen Bergen liegt etwa ein Meter Neuschnee.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Lawinen sind nicht gefährlich.",
+       "richtig": false,
+       "erkl": "Lawinen sind gefährlich."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was ist eine Lawine?",
+       "loesung": "Viel Schnee, er rutscht sehr schnell den Berg hinunter."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Es ___ viel Schnee gefallen. (sein)",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Ich ___ Ski gefahren. (sein)",
+         "loesung": [
+          "bin"
+         ]
+        },
+        {
+         "text": "Wir ___ einen Schneemann gebaut. (haben)",
+         "loesung": [
+          "haben"
+         ]
+        },
+        {
+         "text": "Mein Bruder hat Fotos ___. (machen)",
+         "loesung": [
+          "gemacht"
+         ]
+        }
+       ],
+       "regel": "Perfekt mit sein: fallen, fahren (Bewegung). Mit haben: bauen, machen."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "wo oder wohin?",
+       "anweisung": "Schreib wo oder wohin.",
+       "items": [
+        {
+         "text": "___ liegt viel Schnee? – In Österreich.",
+         "loesung": [
+          "Wo"
+         ]
+        },
+        {
+         "text": "___ fahrt ihr im Winter? – In die Berge.",
+         "loesung": [
+          "Wohin"
+         ]
+        },
+        {
+         "text": "___ fährst du Ski? – Auf der Piste.",
+         "loesung": [
+          "Wo"
+         ]
+        }
+       ],
+       "regel": "Wo? + Dativ (in Österreich, auf der Piste). Wohin? + Akkusativ (in die Berge)."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Finde das Gegenteil.",
+       "paare": [
+        [
+         "kalt",
+         "warm"
+        ],
+        [
+         "viel",
+         "wenig"
+        ],
+        [
+         "schnell",
+         "langsam"
+        ],
+        [
+         "gefährlich",
+         "sicher"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Fährst du Ski oder Snowboard?",
+      "Was machst du gern im Schnee?"
+     ]
+    },
+    {
+     "kategorie": "Sport",
+     "titel": "Darts: Ein 17-Jähriger gewinnt",
+     "text": "In London ist die Darts-WM. Am Dienstag hat Archie Self gespielt. Er kommt aus England und ist erst 17 Jahre alt. Er hat 3:1 gewonnen! Dreimal hat er mit dem letzten Pfeil die Mitte von der Scheibe getroffen. Die Mitte heißt „Bullseye“. Das ist sehr schwer. Viele Fans staunen.",
+     "vokabeln": [
+      {
+       "de": "die WM",
+       "im_text": "WM",
+       "erkl": "die Weltmeisterschaft: die Besten aus der Welt spielen"
+      },
+      {
+       "de": "gewinnen",
+       "im_text": "gewonnen",
+       "erkl": "der Beste sein, nicht verlieren"
+      },
+      {
+       "de": "der Pfeil",
+       "im_text": "Pfeil",
+       "erkl": "beim Darts: man wirft ihn"
+      },
+      {
+       "de": "die Scheibe",
+       "im_text": "Scheibe",
+       "erkl": "das runde Ziel an der Wand"
+      },
+      {
+       "de": "treffen",
+       "im_text": "getroffen",
+       "erkl": "hier: mit dem Pfeil genau dort ankommen"
+      },
+      {
+       "de": "staunen",
+       "im_text": "staunen",
+       "erkl": "überrascht sein und etwas toll finden"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Woher kommt Archie Self?",
+       "optionen": [
+        "aus England",
+        "aus Spanien",
+        "aus Belgien"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Archie Self ist 71 Jahre alt.",
+       "richtig": false,
+       "erkl": "Er ist 17 Jahre alt."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Er hat gewonnen.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie heißt die Mitte von der Scheibe?",
+       "loesung": "Bullseye"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Self ___ 3:1 gewonnen. (haben)",
+         "loesung": [
+          "hat"
+         ]
+        },
+        {
+         "text": "Er hat die Mitte ___. (treffen)",
+         "loesung": [
+          "getroffen"
+         ]
+        },
+        {
+         "text": "Ich ___ nach London gefahren. (sein)",
+         "loesung": [
+          "bin"
+         ]
+        },
+        {
+         "text": "Wir haben das Spiel im Fernsehen ___. (sehen)",
+         "loesung": [
+          "gesehen"
+         ]
+        }
+       ],
+       "regel": "Perfekt: haben/sein + Partizip. treffen → getroffen, sehen → gesehen."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden: Zeit am Anfang",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Am",
+          "Dienstag",
+          "Self",
+          "hat",
+          "gespielt."
+         ],
+         "fehler": 3,
+         "korrektur": "Am Dienstag hat Self gespielt.",
+         "erkl": "Zeit am Anfang → Verb auf Platz 2."
+        },
+        {
+         "woerter": [
+          "Heute",
+          "ich",
+          "spiele",
+          "Darts."
+         ],
+         "fehler": 2,
+         "korrektur": "Heute spiele ich Darts.",
+         "erkl": "Zeit am Anfang → Verb auf Platz 2."
+        },
+        {
+         "woerter": [
+          "Nach",
+          "der",
+          "Schule",
+          "ich",
+          "lese",
+          "Manga."
+         ],
+         "fehler": 4,
+         "korrektur": "Nach der Schule lese ich Manga.",
+         "erkl": "Zeit am Anfang → Verb auf Platz 2."
+        }
+       ]
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wiederholung (11.12.)",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Überraschung",
+         "etwas, das man nicht erwartet"
+        ],
+        [
+         "erkennen",
+         "sehen und verstehen"
+        ],
+        [
+         "in der Nähe",
+         "nicht weit weg"
+        ],
+        [
+         "der Unterricht",
+         "Lernen in der Schule"
+        ]
+       ],
+       "regel": "Wiederholung (11.12.): überraschen → die Überraschung, nah → in der Nähe."
+      }
+     ],
+     "diskussion": [
+      "Welchen Sport machst du gern?",
+      "Hast du schon einmal Darts gespielt?"
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Eine Rakete fliegt ins All",
+     "text": "Am Dienstag ist in Neuseeland eine Rakete gestartet. Sie heißt „Electron“. Der Start war in der Nacht. Die Rakete hat einen Satelliten ins All gebracht. Der Satellit fliegt jetzt um die Erde. Er ist etwa 470 Kilometer hoch. Er beobachtet unseren Planeten. Für die Firma Rocket Lab war das schon der 23. Start in diesem Jahr.",
+     "vokabeln": [
+      {
+       "de": "die Rakete",
+       "im_text": "Rakete",
+       "erkl": "sie fliegt ins All"
+      },
+      {
+       "de": "starten",
+       "im_text": "gestartet",
+       "erkl": "losfliegen"
+      },
+      {
+       "de": "der Satellit",
+       "im_text": "Satelliten",
+       "erkl": "eine Maschine, sie fliegt um die Erde"
+      },
+      {
+       "de": "das All",
+       "im_text": "All",
+       "erkl": "der Raum über der Erde, mit Sternen und Planeten"
+      },
+      {
+       "de": "beobachten",
+       "im_text": "beobachtet",
+       "erkl": "lange und genau ansehen"
+      },
+      {
+       "de": "die Firma",
+       "im_text": "Firma",
+       "erkl": "dort arbeiten Menschen und machen Produkte"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo ist die Rakete gestartet?",
+       "optionen": [
+        "in Frankreich",
+        "in Neuseeland",
+        "in Österreich"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Start war am Morgen.",
+       "richtig": false,
+       "erkl": "Der Start war in der Nacht."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Satellit fliegt um die Erde.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie heißt die Rakete?",
+         "Electron"
+        ],
+        [
+         "Wie hoch ist der Satellit?",
+         "etwa 470 Kilometer"
+        ],
+        [
+         "Was macht der Satellit?",
+         "Er beobachtet die Erde."
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "wo oder wohin?",
+       "anweisung": "Schreib wo oder wohin.",
+       "items": [
+        {
+         "text": "___ fliegt die Rakete? – Ins All.",
+         "loesung": [
+          "Wohin"
+         ]
+        },
+        {
+         "text": "___ ist der Satellit jetzt? – Im All.",
+         "loesung": [
+          "Wo"
+         ]
+        },
+        {
+         "text": "___ ist Neuseeland? – Weit weg, im Pazifik.",
+         "loesung": [
+          "Wo"
+         ]
+        },
+        {
+         "text": "___ gehst du nach der Schule? – Nach Hause.",
+         "loesung": [
+          "Wohin"
+         ]
+        }
+       ],
+       "regel": "Wo? → in + Dativ (im All). Wohin? → in + Akkusativ (ins All)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Zeit am Anfang",
+       "anweisung": "Welcher Satz ist richtig?",
+       "items": [
+        {
+         "text": "Satz 1 oder Satz 2?",
+         "optionen": [
+          "Am Dienstag ist eine Rakete gestartet.",
+          "Am Dienstag eine Rakete ist gestartet."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Satz 1 oder Satz 2?",
+         "optionen": [
+          "In der Nacht der Start war.",
+          "In der Nacht war der Start."
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Satz 1 oder Satz 2?",
+         "optionen": [
+          "Jetzt fliegt der Satellit um die Erde.",
+          "Jetzt der Satellit fliegt um die Erde."
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Satz 1 oder Satz 2?",
+         "optionen": [
+          "Morgen ich habe Chemie.",
+          "Morgen habe ich Chemie."
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Zeit am Anfang → Verb auf Platz 2."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Gegenteile",
+       "anweisung": "Finde das Gegenteil.",
+       "paare": [
+        [
+         "der Tag",
+         "die Nacht"
+        ],
+        [
+         "hoch",
+         "tief"
+        ],
+        [
+         "starten",
+         "landen"
+        ],
+        [
+         "schnell",
+         "langsam"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Magst du Physik? Was findest du spannend?",
+      "Möchtest du einmal ins All fliegen?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-14",
    "nachrichten": [
     {
@@ -2476,788 +3339,6 @@ window.NACHRICHTEN = {
      "diskussion": [
       "Magst du Chemie? Welche Experimente macht ihr in der Schule?",
       "Was möchtest du im Meer sehen?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-08",
-   "nachrichten": [
-    {
-     "kategorie": "Welt",
-     "titel": "Eine Konferenz über Wasser",
-     "text": "Heute beginnt in Abu Dhabi eine große Konferenz. Das Thema ist Wasser. Viele Länder sind drei Tage lang dabei.\n\nViele Menschen auf der Welt haben kein sauberes Wasser. Es sind 2,1 Milliarden Menschen! Das Ziel: Bis 2030 sollen alle Menschen sauberes Wasser haben. Die Länder sprechen über Geld und Ideen. Die nächste Konferenz ist 2028.",
-     "vokabeln": [
-      {
-       "de": "die Konferenz",
-       "im_text": "Konferenz",
-       "erkl": "ein großes Treffen: Viele Menschen sprechen über ein Thema"
-      },
-      {
-       "de": "das Thema",
-       "im_text": "Thema",
-       "erkl": "darüber spricht man"
-      },
-      {
-       "de": "sauber",
-       "im_text": "sauberes",
-       "erkl": "nicht schmutzig"
-      },
-      {
-       "de": "die Milliarde",
-       "im_text": "Milliarden",
-       "erkl": "tausend Millionen"
-      },
-      {
-       "de": "das Ziel",
-       "im_text": "Ziel",
-       "erkl": "das möchte man erreichen"
-      },
-      {
-       "de": "die Idee",
-       "im_text": "Ideen",
-       "erkl": "ein neuer Gedanke, ein Plan"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo ist die Konferenz?",
-       "optionen": [
-        "in Wien",
-        "in Abu Dhabi",
-        "in Paris"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Konferenz dauert eine Woche.",
-       "richtig": false,
-       "erkl": "Sie dauert drei Tage."
-      },
-      {
-       "typ": "rf",
-       "aussage": "2,1 Milliarden Menschen haben kein sauberes Wasser.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was ist das Ziel?",
-       "loesung": "Bis 2030 sollen alle Menschen sauberes Wasser haben."
-      }
-     ],
-     "diskussion": [
-      "Wie viel Wasser trinkst du am Tag?",
-      "Wofür brauchst du jeden Tag Wasser?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Was ist das Gegenteil?",
-       "paare": [
-        [
-         "sauber",
-         "schmutzig"
-        ],
-        [
-         "groß",
-         "klein"
-        ],
-        [
-         "viele",
-         "wenige"
-        ],
-        [
-         "beginnen",
-         "enden"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Verb auf Position 2",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Heute …",
-         "optionen": [
-          "beginnt die Konferenz.",
-          "die Konferenz beginnt."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Im Jahr 2028 …",
-         "optionen": [
-          "die Länder treffen sich wieder.",
-          "treffen sich die Länder wieder."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Morgen …",
-         "optionen": [
-          "ich trinke viel Wasser.",
-          "trinke ich viel Wasser."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Steht eine Zeitangabe oder ein Wort wie dann, heute, hoffentlich am Anfang, kommt das Verb auf Position 2 – dann das Subjekt."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "wo oder wohin?",
-       "anweisung": "Wähle wo oder wohin.",
-       "items": [
-        {
-         "text": "… ist die Konferenz?",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "… fliegen die Politiker?",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "… gibt es kein sauberes Wasser?",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "wo? = Ort (ich bin in …). wohin? = Richtung (ich fahre nach …)."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Neue Bilder aus dem Weltall",
-     "text": "Die NASA hat am Montag neue Bilder aus dem Weltall gezeigt. Sie kommen von einem neuen Teleskop. Es heißt „Roman“. Das Teleskop fliegt seit August im All.\n\nAuf den Bildern sieht man eine große Wolke aus Gas, eine Galaxie und unsere Milchstraße. Forscher wollen mit dem Teleskop viele neue Planeten finden. Das Teleskop hat über 4 Milliarden Dollar gekostet.",
-     "vokabeln": [
-      {
-       "de": "das Weltall",
-       "im_text": "Weltall",
-       "erkl": "der Raum mit Sternen und Planeten, weit über der Erde"
-      },
-      {
-       "de": "das Teleskop",
-       "im_text": "Teleskop",
-       "erkl": "damit sieht man Dinge, die sehr weit weg sind"
-      },
-      {
-       "de": "die Wolke",
-       "im_text": "Wolke",
-       "erkl": "sie ist am Himmel, oft weiß oder grau"
-      },
-      {
-       "de": "die Galaxie",
-       "im_text": "Galaxie",
-       "erkl": "sehr viele Sterne zusammen"
-      },
-      {
-       "de": "die Milchstraße",
-       "im_text": "Milchstraße",
-       "erkl": "unsere Galaxie; hier ist auch die Erde"
-      },
-      {
-       "de": "kosten",
-       "im_text": "gekostet",
-       "erkl": "einen Preis haben"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie heißt das Teleskop?",
-       "optionen": [
-        "Hubble",
-        "Roman",
-        "Webb"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Teleskop ist seit August im All.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Auf den Bildern sieht man den Mond.",
-       "richtig": false,
-       "erkl": "Man sieht eine Wolke aus Gas, eine Galaxie und die Milchstraße."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie viel hat das Teleskop gekostet?",
-       "loesung": "Über 4 Milliarden Dollar."
-      }
-     ],
-     "diskussion": [
-      "Möchtest du einmal ins Weltall fliegen? Warum (nicht)?",
-      "Was siehst du gern am Himmel?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wörter zum Weltall",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Stern",
-         "er leuchtet in der Nacht"
-        ],
-        [
-         "der Planet",
-         "zum Beispiel die Erde oder der Mars"
-        ],
-        [
-         "das Teleskop",
-         "damit sieht man sehr weit"
-        ],
-        [
-         "der Mond",
-         "er fliegt um die Erde"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle haben oder sein.",
-       "items": [
-        {
-         "text": "Die NASA … neue Bilder gezeigt.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Das Teleskop … ins All geflogen.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Es … viel Geld gekostet.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Perfekt mit sein: Bewegung von A nach B und Veränderung (fahren, fliegen, kommen, gehen, werden). Sonst meistens haben."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Verb auf Position 2",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Seit August …",
-         "optionen": [
-          "ist das Teleskop im All.",
-          "das Teleskop ist im All."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Am Montag …",
-         "optionen": [
-          "die NASA hat Bilder gezeigt.",
-          "hat die NASA Bilder gezeigt."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Steht eine Zeitangabe oder ein Wort wie dann, heute, hoffentlich am Anfang, kommt das Verb auf Position 2 – dann das Subjekt."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Ein Pilz, der Strahlung mag",
-     "text": "In Tschernobyl in der Ukraine gibt es einen alten Atomreaktor. Dort ist sehr viel Strahlung. Für Menschen ist das gefährlich. Aber ein schwarzer Pilz wächst dort sehr gut. Mit Strahlung wächst er sogar besser! Eine Forscherin hat ihn schon 1997 untersucht. Jetzt haben Forscher eine Idee: Der Pilz kann vielleicht Astronauten im Weltall schützen.",
-     "vokabeln": [
-      {
-       "de": "die Strahlung",
-       "im_text": "Strahlung",
-       "erkl": "unsichtbare Energie; zu viel ist gefährlich"
-      },
-      {
-       "de": "gefährlich",
-       "im_text": "gefährlich",
-       "erkl": "es kann wehtun oder krank machen"
-      },
-      {
-       "de": "der Pilz",
-       "im_text": "Pilz",
-       "erkl": "er wächst im Wald oder an feuchten Orten; er ist keine Pflanze und kein Tier"
-      },
-      {
-       "de": "wachsen",
-       "im_text": "wächst",
-       "erkl": "größer werden"
-      },
-      {
-       "de": "untersuchen",
-       "im_text": "untersucht",
-       "erkl": "genau ansehen und testen"
-      },
-      {
-       "de": "schützen",
-       "im_text": "schützen",
-       "erkl": "aufpassen, dass nichts Schlechtes passiert"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Welche Farbe hat der Pilz?",
-       "optionen": [
-        "grün",
-        "weiß",
-        "schwarz"
-       ],
-       "richtig": 2
-      },
-      {
-       "typ": "rf",
-       "aussage": "Mit Strahlung wächst der Pilz schlechter.",
-       "richtig": false,
-       "erkl": "Mit Strahlung wächst er besser."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Strahlung ist für Menschen gefährlich.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wen kann der Pilz vielleicht schützen?",
-       "loesung": "Astronauten im Weltall."
-      }
-     ],
-     "diskussion": [
-      "Magst du Physik und Chemie? Was findest du spannend?",
-      "Möchtest du einmal Forscher sein? Was möchtest du untersuchen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Was ist das Gegenteil?",
-       "paare": [
-        [
-         "gefährlich",
-         "sicher"
-        ],
-        [
-         "besser",
-         "schlechter"
-        ],
-        [
-         "alt",
-         "neu"
-        ],
-        [
-         "viel",
-         "wenig"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Ergänze haben oder sein.",
-       "items": [
-        {
-         "text": "Eine Forscherin ___ den Pilz untersucht.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Der Pilz ___ sehr gut gewachsen.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Die Forscher ___ eine Idee gehabt.",
-         "loesung": [
-          "haben"
-         ]
-        }
-       ],
-       "regel": "Perfekt mit sein: Bewegung von A nach B und Veränderung (fahren, fliegen, kommen, gehen, werden). Sonst meistens haben."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "wo oder wohin?",
-       "anweisung": "Wähle wo oder wohin.",
-       "items": [
-        {
-         "text": "… wächst der Pilz?",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "… fliegen die Astronauten?",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "… liegt Tschernobyl?",
-         "optionen": [
-          "Wo",
-          "Wohin"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "wo? = Ort (ich bin in …). wohin? = Richtung (ich fahre nach …)."
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Handball: Österreich gewinnt!",
-     "text": "Österreich spielt bei der Handball-EM der Frauen. Am Sonntag hat Österreich gegen die Niederlande gespielt. Die Niederlande sind sehr stark. Aber Österreich hat 29:28 gewonnen! Johanna Reichert hat elf Tore geworfen. Das letzte Tor war in der letzten Minute.\n\nHeute um 18 Uhr spielt Österreich gegen Tschechien. Viele Fans schauen im Fernsehen zu.",
-     "vokabeln": [
-      {
-       "de": "die EM",
-       "im_text": "EM",
-       "erkl": "die Europameisterschaft: die besten Mannschaften aus Europa spielen"
-      },
-      {
-       "de": "stark",
-       "im_text": "stark",
-       "erkl": "sehr gut, mit viel Kraft"
-      },
-      {
-       "de": "gewinnen",
-       "im_text": "gewonnen",
-       "erkl": "Erster sein, mehr Tore haben"
-      },
-      {
-       "de": "das Tor",
-       "im_text": "Tore",
-       "erkl": "ein Punkt im Handball oder Fußball"
-      },
-      {
-       "de": "werfen",
-       "im_text": "geworfen",
-       "erkl": "den Ball mit der Hand fliegen lassen"
-      },
-      {
-       "de": "letzte",
-       "im_text": "letzten",
-       "erkl": "am Ende; danach kommt nichts mehr"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Gegen wen hat Österreich gewonnen?",
-       "optionen": [
-        "gegen Tschechien",
-        "gegen die Niederlande",
-        "gegen Deutschland"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Österreich hat 29:28 gewonnen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Johanna Reichert hat zwei Tore geworfen.",
-       "richtig": false,
-       "erkl": "Sie hat elf Tore geworfen."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann ist das nächste Spiel?",
-         "heute um 18 Uhr"
-        ],
-        [
-         "Wer hat elf Tore geworfen?",
-         "Johanna Reichert"
-        ],
-        [
-         "Wann war das letzte Tor?",
-         "in der letzten Minute"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welchen Sport machst du gern?",
-      "Spielst du lieber in einer Mannschaft oder allein? Warum?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Zahlen",
-       "anweisung": "Schreib die Zahl als Wort fertig.",
-       "items": [
-        {
-         "text": "29 = neunund___",
-         "loesung": [
-          "zwanzig"
-         ]
-        },
-        {
-         "text": "28 = ___undzwanzig",
-         "loesung": [
-          "acht"
-         ]
-        },
-        {
-         "text": "11 = ___",
-         "loesung": [
-          "elf"
-         ]
-        },
-        {
-         "text": "18 Uhr = ___ Uhr",
-         "loesung": [
-          "achtzehn"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Verb auf Position 2",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Am Sonntag …",
-         "optionen": [
-          "hat Österreich gewonnen.",
-          "Österreich hat gewonnen."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Heute um 18 Uhr …",
-         "optionen": [
-          "Österreich spielt gegen Tschechien.",
-          "spielt Österreich gegen Tschechien."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "In der letzten Minute …",
-         "optionen": [
-          "hat Reichert ein Tor geworfen.",
-          "Reichert hat ein Tor geworfen."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Steht eine Zeitangabe oder ein Wort wie dann, heute, hoffentlich am Anfang, kommt das Verb auf Position 2 – dann das Subjekt."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Ergänze haben oder sein.",
-       "items": [
-        {
-         "text": "Österreich ___ 29:28 gewonnen.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Die Spielerinnen ___ nach Brünn gefahren.",
-         "loesung": [
-          "sind"
-         ]
-        },
-        {
-         "text": "Reichert ___ elf Tore geworfen.",
-         "loesung": [
-          "hat"
-         ]
-        }
-       ],
-       "regel": "Perfekt mit sein: Bewegung von A nach B und Veränderung (fahren, fliegen, kommen, gehen, werden). Sonst meistens haben."
-      }
-     ]
-    },
-    {
-     "kategorie": "Schule",
-     "titel": "Medaillen für zwei Schüler",
-     "text": "Zwei Schüler aus Österreich haben bei einer internationalen Olympiade für Astronomie und Astrophysik Medaillen gewonnen. Die Olympiade war in Hanoi in Vietnam. Lukas und Simon haben beide Bronze bekommen. Das ist für Österreich ganz neu: Vorher hat das Land dort nie eine Medaille gewonnen. Lukas hat im Sommer auch bei der Physik-Olympiade Bronze geholt.",
-     "vokabeln": [
-      {
-       "de": "die Olympiade",
-       "im_text": "Olympiade",
-       "erkl": "ein Wettbewerb: Schüler lösen schwere Aufgaben"
-      },
-      {
-       "de": "die Medaille",
-       "im_text": "Medaillen",
-       "erkl": "ein Preis aus Metall: Gold, Silber oder Bronze"
-      },
-      {
-       "de": "die Astronomie",
-       "im_text": "Astronomie",
-       "erkl": "die Wissenschaft von Sternen und Planeten"
-      },
-      {
-       "de": "beide",
-       "im_text": "beide",
-       "erkl": "der eine und der andere"
-      },
-      {
-       "de": "vorher",
-       "im_text": "Vorher",
-       "erkl": "früher, vor dieser Zeit"
-      },
-      {
-       "de": "holen",
-       "im_text": "geholt",
-       "erkl": "hier: gewinnen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo war die Olympiade?",
-       "optionen": [
-        "in Wien",
-        "in Hanoi",
-        "in Paris"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Lukas und Simon haben Gold gewonnen.",
-       "richtig": false,
-       "erkl": "Sie haben beide Bronze gewonnen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Österreich hat dort zum ersten Mal Medaillen gewonnen.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was hat Lukas im Sommer gemacht?",
-       "loesung": "Er hat bei der Physik-Olympiade Bronze geholt."
-      }
-     ],
-     "diskussion": [
-      "Welches Schulfach ist für dich am interessantesten?",
-      "Möchtest du bei einer Olympiade mitmachen? Warum (nicht)?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Medaillen",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "Gold",
-         "der erste Platz"
-        ],
-        [
-         "Silber",
-         "der zweite Platz"
-        ],
-        [
-         "Bronze",
-         "der dritte Platz"
-        ],
-        [
-         "die Olympiade",
-         "ein Wettbewerb für Schüler"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Verb auf Position 2",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Im Juli …",
-         "optionen": [
-          "Lukas hat Bronze geholt.",
-          "hat Lukas Bronze geholt."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Jetzt …",
-         "optionen": [
-          "hat Österreich zwei Medaillen.",
-          "Österreich hat zwei Medaillen."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Steht eine Zeitangabe oder ein Wort wie dann, heute, hoffentlich am Anfang, kommt das Verb auf Position 2 – dann das Subjekt."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung",
-       "anweisung": "Schreib das richtige Wort.",
-       "items": [
-        {
-         "text": "Lukas und Simon fahren ___ nach Hanoi. (ensemble)",
-         "loesung": [
-          "zusammen"
-         ]
-        },
-        {
-         "text": "Ich habe ___ Physik gelernt. (déjà)",
-         "loesung": [
-          "schon"
-         ]
-        },
-        {
-         "text": "Meine Schule ist ___ 8 Uhr und 17 Uhr. (entre)",
-         "loesung": [
-          "zwischen"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (16.10.): zusammen, schon, zwischen, meistens."
-      }
      ]
     }
    ]

@@ -4,6 +4,987 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-16",
+   "nachrichten": [
+    {
+     "kategorie": "Europa",
+     "titel": "EU-Parlament: Das Verbrenner-Aus wird gelockert",
+     "text": "Das Europäische Parlament hat am Dienstag in Straßburg über die Zukunft von Benzin- und Dieselautos abgestimmt. Bisher gilt: Ab 2035 dürfen in der EU nur noch neue Autos zugelassen werden, die kein CO₂ ausstoßen. Diese Regel nennt man oft „Verbrenner-Aus“.\n\nNun will das Parlament die Regel lockern. 363 Abgeordnete stimmten dafür, 189 dagegen, 102 enthielten sich. Nach dem Willen des Parlaments sollen neue Benziner, Diesel und Hybridautos auch nach 2035 noch möglich sein. Eine feste Quote für solche Autos ist nicht vorgesehen.\n\nBeschlossen ist die Änderung allerdings noch nicht. Zuerst müssen sich die 27 EU-Staaten auf eine gemeinsame Position einigen. Danach verhandeln Parlament und Regierungen über das endgültige Gesetz.",
+     "vokabeln": [
+      {
+       "de": "abstimmen",
+       "im_text": "abgestimmt",
+       "erkl": "mit Ja oder Nein über etwas entscheiden"
+      },
+      {
+       "de": "zulassen",
+       "im_text": "zugelassen",
+       "erkl": "offiziell erlauben, dass ein Auto auf der Straße fährt"
+      },
+      {
+       "de": "ausstoßen",
+       "im_text": "ausstoßen",
+       "erkl": "Gase in die Luft abgeben"
+      },
+      {
+       "de": "lockern",
+       "im_text": "lockern",
+       "erkl": "eine Regel weniger streng machen"
+      },
+      {
+       "de": "sich enthalten",
+       "im_text": "enthielten sich",
+       "erkl": "weder Ja noch Nein sagen"
+      },
+      {
+       "de": "die Quote",
+       "im_text": "Quote",
+       "erkl": "ein fester Anteil, zum Beispiel 20 von 100"
+      },
+      {
+       "de": "endgültig",
+       "im_text": "endgültige",
+       "erkl": "so, dass man es danach nicht mehr ändert"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele Abgeordnete stimmten für die Lockerung?",
+       "optionen": [
+        "189",
+        "363",
+        "102"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Änderung ist schon ein fertiges Gesetz.",
+       "richtig": false,
+       "erkl": "Zuerst müssen sich noch die EU-Staaten einigen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Nach dem Vorschlag sollen auch Hybridautos nach 2035 möglich sein.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was muss als Nächstes passieren?",
+       "loesung": "Die 27 EU-Staaten müssen sich auf eine Position einigen. Danach verhandeln Parlament und Regierungen über das Gesetz."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -ung",
+       "anweisung": "Bilde das Nomen mit Artikel.",
+       "items": [
+        {
+         "text": "abstimmen → die ___",
+         "loesung": [
+          "Abstimmung"
+         ]
+        },
+        {
+         "text": "ändern → die ___",
+         "loesung": [
+          "Änderung"
+         ]
+        },
+        {
+         "text": "regieren → die ___",
+         "loesung": [
+          "Regierung"
+         ]
+        },
+        {
+         "text": "verhandeln → die ___",
+         "loesung": [
+          "Verhandlung"
+         ]
+        },
+        {
+         "text": "lockern → die ___",
+         "loesung": [
+          "Lockerung"
+         ]
+        }
+       ],
+       "regel": "Verb ohne -en + -ung = Nomen. Alle Nomen auf -ung sind feminin (die)."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden: Nebensatz",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Viele",
+          "finden",
+          "es",
+          "gut,",
+          "dass",
+          "das",
+          "Parlament",
+          "will",
+          "die",
+          "Regel",
+          "lockern."
+         ],
+         "fehler": 7,
+         "korrektur": "Viele finden es gut, dass das Parlament die Regel lockern will.",
+         "erkl": "Im dass-Satz steht das konjugierte Verb ganz am Ende."
+        },
+        {
+         "woerter": [
+          "Die",
+          "Änderung",
+          "gilt",
+          "noch",
+          "nicht,",
+          "weil",
+          "die",
+          "Staaten",
+          "müssen",
+          "sich",
+          "noch",
+          "einigen."
+         ],
+         "fehler": 8,
+         "korrektur": "Die Änderung gilt noch nicht, weil die Staaten sich noch einigen müssen.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Ich",
+          "weiß",
+          "nicht,",
+          "ob",
+          "ich",
+          "kaufe",
+          "2035",
+          "ein",
+          "Elektroauto."
+         ],
+         "fehler": 5,
+         "korrektur": "Ich weiß nicht, ob ich 2035 ein Elektroauto kaufe.",
+         "erkl": "Auch im ob-Satz steht das Verb am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (15.12.)",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Bei wichtigen Abstimmungen ist der ___ auf die Abgeordneten oft hoch. (drucken → Nomen)",
+         "loesung": [
+          "Druck"
+         ]
+        },
+        {
+         "text": "Mein erster ___: Die Regel wird schwächer.",
+         "loesung": [
+          "Eindruck"
+         ]
+        },
+        {
+         "text": "„Verbrenner-Aus“ ist ein ___ aus der Politik.",
+         "loesung": [
+          "Ausdruck"
+         ]
+        },
+        {
+         "text": "189 Abgeordnete haben dem Vorschlag ___. (widersprechen, Perfekt)",
+         "loesung": [
+          "widersprochen"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (15.12.): der Druck, der Eindruck, der Ausdruck kommen alle von drucken. widersprechen + Dativ → hat widersprochen."
+      }
+     ],
+     "diskussion": [
+      "Sollte die EU am Verbrenner-Aus festhalten? Warum (nicht)?",
+      "Würdest du dir als nächstes Auto ein Elektroauto kaufen?",
+      "Was ist wichtiger: Klimaschutz oder Arbeitsplätze in der Autoindustrie – oder geht beides?"
+     ]
+    },
+    {
+     "kategorie": "Europa",
+     "titel": "EU-Gipfel in Brüssel: Abendessen mit Modi",
+     "text": "Heute treffen sich die Staats- und Regierungschefs der 27 EU-Länder in Brüssel. Anders als sonst dauert der Gipfel diesmal nur einen Tag. Am Abend gibt es einen besonderen Gast: Indiens Premierminister Narendra Modi kommt zum Abendessen.\n\nAuf der Tagesordnung stehen vor allem zwei Themen. Erstens will die EU ihre Wirtschaft wettbewerbsfähiger machen, damit europäische Firmen weltweit besser mithalten können. Zweitens geht es um die weitere Unterstützung der Ukraine.\n\nDer Besuch von Modi ist auch deshalb interessant, weil Indien erst vor wenigen Tagen ein vorläufiges Handelsabkommen mit den USA geschlossen hat. Für die Menschen in Brüssel bedeutet der Gipfel vor allem eins: Rund um das EU-Viertel müssen Busse Umwege fahren.",
+     "vokabeln": [
+      {
+       "de": "der Gipfel",
+       "im_text": "Gipfel",
+       "erkl": "hier: ein Treffen von sehr wichtigen Politikern"
+      },
+      {
+       "de": "die Tagesordnung",
+       "im_text": "Tagesordnung",
+       "erkl": "die Liste der Themen für ein Treffen"
+      },
+      {
+       "de": "wettbewerbsfähig",
+       "im_text": "wettbewerbsfähiger",
+       "erkl": "so stark, dass man gegen andere gewinnen kann"
+      },
+      {
+       "de": "mithalten",
+       "im_text": "mithalten",
+       "erkl": "genauso gut sein wie die anderen"
+      },
+      {
+       "de": "die Unterstützung",
+       "im_text": "Unterstützung",
+       "erkl": "die Hilfe"
+      },
+      {
+       "de": "vorläufig",
+       "im_text": "vorläufiges",
+       "erkl": "nur für jetzt, später kommt etwas Endgültiges"
+      },
+      {
+       "de": "der Umweg",
+       "im_text": "Umwege",
+       "erkl": "ein Weg, der länger ist als der normale Weg"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie lange dauert der Gipfel diesmal?",
+       "optionen": [
+        "einen Tag",
+        "zwei Tage",
+        "eine Woche"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Modi kommt zum Mittagessen.",
+       "richtig": false,
+       "erkl": "Er kommt zum Abendessen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Indien hat vor Kurzem ein vorläufiges Handelsabkommen mit den USA geschlossen.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Welche zwei Themen stehen auf der Tagesordnung?",
+       "loesung": "Die EU will ihre Wirtschaft wettbewerbsfähiger machen, und es geht um die Unterstützung der Ukraine."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Präpositionen und Fälle",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Die Chefs treffen sich in … Hauptstadt Belgiens.",
+         "optionen": [
+          "die",
+          "der"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Es geht um … Unterstützung der Ukraine.",
+         "optionen": [
+          "die",
+          "der"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Busse fahren um … EU-Viertel herum.",
+         "optionen": [
+          "dem",
+          "das"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Modi isst mit … Staats- und Regierungschefs.",
+         "optionen": [
+          "den",
+          "die"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "in + Dativ bei „wo?“ (in der Hauptstadt). um + Akkusativ (um die Unterstützung, um das Viertel). mit + Dativ (mit den Chefs)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Trennbare Verben im Perfekt",
+       "anweisung": "Schreib das Partizip.",
+       "items": [
+        {
+         "text": "Indien hat ein Abkommen mit den USA ___. (abschließen)",
+         "loesung": [
+          "abgeschlossen"
+         ]
+        },
+        {
+         "text": "Die Politiker sind in Brüssel ___. (ankommen)",
+         "loesung": [
+          "angekommen"
+         ]
+        },
+        {
+         "text": "Modi hat die Einladung ___. (annehmen)",
+         "loesung": [
+          "angenommen"
+         ]
+        },
+        {
+         "text": "Ich habe mir die Nachrichten ___. (anschauen)",
+         "loesung": [
+          "angeschaut"
+         ]
+        }
+       ],
+       "regel": "Trennbare Verben: ge steht zwischen Vorsilbe und Verb (an-ge-kommen). ankommen bildet das Perfekt mit sein."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wiederholung (15.12.)",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "kennenlernen",
+         "jemanden zum ersten Mal treffen"
+        ],
+        [
+         "die Auswahl",
+         "viele Dinge, zwischen denen man wählen kann"
+        ],
+        [
+         "widerlegen",
+         "zeigen, dass etwas falsch ist"
+        ],
+        [
+         "schrecklich",
+         "sehr schlimm"
+        ]
+       ],
+       "regel": "Wiederholung (15.12.): kennenlernen (+ Akkusativ), widerlegen, die Auswahl, schrecklich."
+      }
+     ],
+     "diskussion": [
+      "Warum lädt die EU wohl den indischen Premierminister ein?",
+      "Welche Vorteile und Nachteile haben solche Gipfeltreffen?",
+      "Was sollte die EU tun, damit europäische Firmen stärker werden?"
+     ]
+    },
+    {
+     "kategorie": "Natur",
+     "titel": "Alpen: Viel Neuschnee und große Lawinengefahr",
+     "text": "In den österreichischen Alpen ist in den letzten Tagen sehr viel Schnee gefallen. In den Ybbstaler Alpen in Niederösterreich gab es seit vergangenem Mittwoch etwa einen Meter Neuschnee, auf dem Schneeberg rund einen halben Meter.\n\nWas für Skifahrer schön klingt, ist gefährlich: Am Hochkar und am Ötscher gilt Lawinenwarnstufe 4 – auf einer Skala von 1 bis 5. Weil es wärmer geworden ist, können sich Lawinen auch von selbst lösen. In großen Teilen der Alpen ist die Lage seit Tagen angespannt.\n\nIn der Schweiz sorgt außerdem ein Video für Kritik: Zwei Snowboarder haben in Samnaun abseits der Piste eine Lawine ausgelöst. Bei solchen Verhältnissen gilt: lieber auf den gesicherten Pisten bleiben.",
+     "vokabeln": [
+      {
+       "de": "der Neuschnee",
+       "im_text": "Neuschnee",
+       "erkl": "frischer Schnee, der gerade gefallen ist"
+      },
+      {
+       "de": "die Lawinenwarnstufe",
+       "im_text": "Lawinenwarnstufe",
+       "erkl": "eine Zahl, die zeigt, wie groß die Gefahr von Lawinen ist"
+      },
+      {
+       "de": "sich lösen",
+       "im_text": "lösen",
+       "erkl": "hier: sich plötzlich bewegen und den Berg hinunterrutschen"
+      },
+      {
+       "de": "angespannt",
+       "im_text": "angespannt",
+       "erkl": "schwierig und unsicher"
+      },
+      {
+       "de": "abseits",
+       "im_text": "abseits",
+       "erkl": "weg von, neben"
+      },
+      {
+       "de": "auslösen",
+       "im_text": "ausgelöst",
+       "erkl": "etwas beginnen lassen"
+      },
+      {
+       "de": "gesichert",
+       "im_text": "gesicherten",
+       "erkl": "so, dass jemand kontrolliert, dass es sicher ist"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viel Neuschnee gab es in den Ybbstaler Alpen?",
+       "optionen": [
+        "einen halben Meter",
+        "etwa einen Meter",
+        "zwei Meter"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Am Hochkar gilt die höchste Warnstufe.",
+       "richtig": false,
+       "erkl": "Dort gilt Stufe 4 – die höchste ist Stufe 5."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das wärmere Wetter macht die Lage gefährlicher.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum gibt es in der Schweiz Kritik?",
+       "loesung": "Zwei Snowboarder haben abseits der Piste eine Lawine ausgelöst, und es gibt ein Video davon."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle das richtige Hilfsverb.",
+       "items": [
+        {
+         "text": "Es … sehr viel Schnee gefallen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Zwei Snowboarder … eine Lawine ausgelöst.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Es … wärmer geworden.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Wir … am Wochenende auf den Berg gestiegen.",
+         "optionen": [
+          "sind",
+          "haben"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich … gestern Ski gefahren.",
+         "optionen": [
+          "habe",
+          "bin"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "sein bei Bewegung (fahren, steigen) und Veränderung (fallen, werden). haben bei Verben mit Akkusativ (eine Lawine auslösen)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -ung, -heit, -keit",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "sicher → die ___",
+         "loesung": [
+          "Sicherheit"
+         ]
+        },
+        {
+         "text": "warnen → die ___",
+         "loesung": [
+          "Warnung"
+         ]
+        },
+        {
+         "text": "schwierig → die ___",
+         "loesung": [
+          "Schwierigkeit"
+         ]
+        },
+        {
+         "text": "lösen → die ___",
+         "loesung": [
+          "Lösung"
+         ]
+        },
+        {
+         "text": "möglich → die ___",
+         "loesung": [
+          "Möglichkeit"
+         ]
+        }
+       ],
+       "regel": "Verb + -ung (warnen → die Warnung). Adjektiv + -heit/-keit (sicher → die Sicherheit, möglich → die Möglichkeit)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Präpositionen und Fälle",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Die Snowboarder fuhren abseits … Piste.",
+         "optionen": [
+          "die",
+          "der"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Bleib lieber auf … gesicherten Piste!",
+         "optionen": [
+          "der",
+          "die"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Es schneit seit … Mittwoch.",
+         "optionen": [
+          "letztem",
+          "letzten"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "In … Alpen liegt viel Schnee.",
+         "optionen": [
+          "die",
+          "den"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "abseits + Genitiv (abseits der Piste). auf, in + Dativ bei „wo?“ (auf der Piste, in den Alpen). seit + Dativ (seit letztem Mittwoch)."
+      }
+     ],
+     "diskussion": [
+      "Fährst du Ski oder wanderst du im Winter in den Bergen?",
+      "Sollten Menschen bestraft werden, die abseits der Piste eine Lawine auslösen?",
+      "Warum filmen manche Menschen gefährliche Situationen für das Internet?"
+     ]
+    },
+    {
+     "kategorie": "Sport",
+     "titel": "Darts-WM: 17-Jähriger begeistert im „Ally Pally“",
+     "text": "Bei der Darts-Weltmeisterschaft in London hat am Dienstag ein Teenager für Aufsehen gesorgt. Der 17-jährige Engländer Archie Self stand zum ersten Mal bei einer WM auf der Bühne – und gewann gleich sein Auftaktmatch gegen den Spanier Cristo Reyes mit 3:1 Sätzen.\n\nBesonders beeindruckend: Im vierten Satz beendete Self die ersten beiden Legs mit einem Wurf ins Bullseye, also in die Mitte der Scheibe. Insgesamt schaffte er das dreimal – so oft wie bisher kein anderer Spieler bei dieser WM.\n\nGanz unbekannt ist Self allerdings nicht: Im Dezember 2024 wurde er Jugend-Weltmeister. Gespielt wird im berühmten Alexandra Palace, den die Fans liebevoll „Ally Pally“ nennen.",
+     "vokabeln": [
+      {
+       "de": "für Aufsehen sorgen",
+       "im_text": "Aufsehen",
+       "erkl": "etwas tun, worüber viele Menschen staunen"
+      },
+      {
+       "de": "die Bühne",
+       "im_text": "Bühne",
+       "erkl": "der erhöhte Platz, auf dem man vor Publikum spielt"
+      },
+      {
+       "de": "das Auftaktmatch",
+       "im_text": "Auftaktmatch",
+       "erkl": "das erste Spiel in einem Turnier"
+      },
+      {
+       "de": "beeindruckend",
+       "im_text": "beeindruckend",
+       "erkl": "so gut, dass man staunt"
+      },
+      {
+       "de": "der Wurf",
+       "im_text": "Wurf",
+       "erkl": "das Werfen, hier: eines Pfeils"
+      },
+      {
+       "de": "bisher",
+       "im_text": "bisher",
+       "erkl": "bis jetzt"
+      },
+      {
+       "de": "liebevoll",
+       "im_text": "liebevoll",
+       "erkl": "mit viel Sympathie"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Woher kommt Cristo Reyes?",
+       "optionen": [
+        "aus England",
+        "aus Spanien",
+        "aus Irland"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Archie Self hat schon oft bei einer WM gespielt.",
+       "richtig": false,
+       "erkl": "Er stand zum ersten Mal bei einer WM auf der Bühne."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Self hat das Spiel mit 3:1 Sätzen gewonnen.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was ist das Bullseye?",
+       "loesung": "Die Mitte der Scheibe."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wo findet die WM statt?",
+         "im Alexandra Palace in London"
+        ],
+        [
+         "Wann wurde Self Jugend-Weltmeister?",
+         "im Dezember 2024"
+        ],
+        [
+         "Wie oft beendete Self ein Leg mit dem Bullseye?",
+         "dreimal"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "fehler",
+       "titel": "Fehler finden: Nebensatz",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Viele",
+          "staunen,",
+          "weil",
+          "Self",
+          "erst",
+          "ist",
+          "17",
+          "Jahre",
+          "alt."
+         ],
+         "fehler": 5,
+         "korrektur": "Viele staunen, weil Self erst 17 Jahre alt ist.",
+         "erkl": "Im weil-Satz steht das Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Ich",
+          "glaube,",
+          "dass",
+          "Self",
+          "wird",
+          "noch",
+          "viele",
+          "Spiele",
+          "gewinnen."
+         ],
+         "fehler": 4,
+         "korrektur": "Ich glaube, dass Self noch viele Spiele gewinnen wird.",
+         "erkl": "Im dass-Satz steht das konjugierte Verb (wird) ganz am Ende."
+        },
+        {
+         "woerter": [
+          "Weißt",
+          "du,",
+          "wo",
+          "die",
+          "WM",
+          "findet",
+          "statt?"
+         ],
+         "fehler": 5,
+         "korrektur": "Weißt du, wo die WM stattfindet?",
+         "erkl": "Im Nebensatz steht das trennbare Verb zusammen am Ende: stattfindet."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Trennbare Verben",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Die WM findet im Alexandra Palace ___. (stattfinden)",
+         "loesung": [
+          "statt"
+         ]
+        },
+        {
+         "text": "Self ist zum ersten Mal bei einer WM ___. (antreten, Partizip)",
+         "loesung": [
+          "angetreten"
+         ]
+        },
+        {
+         "text": "Er hat drei Legs mit dem Bullseye ___. (abschließen, Partizip)",
+         "loesung": [
+          "abgeschlossen"
+         ]
+        },
+        {
+         "text": "Heute Abend schaue ich mir die Spiele ___. (anschauen)",
+         "loesung": [
+          "an"
+         ]
+        }
+       ],
+       "regel": "Im Hauptsatz geht die Vorsilbe ans Ende (Die WM findet … statt.). Im Perfekt: an-ge-treten, ab-ge-schlossen."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (15.12.)",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Auf der großen Bühne steht Self unter großem ___.",
+         "loesung": [
+          "Druck"
+         ]
+        },
+        {
+         "text": "Sein Spiel hat einen starken ___ gemacht.",
+         "loesung": [
+          "Eindruck"
+         ]
+        },
+        {
+         "text": "Ich würde Self gern einmal ___. (zum ersten Mal treffen)",
+         "loesung": [
+          "kennenlernen",
+          "kennen lernen"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (15.12.): der Druck, der Eindruck, kennenlernen."
+      }
+     ],
+     "diskussion": [
+      "Ist Darts für dich ein echter Sport? Warum (nicht)?",
+      "Wie kann ein so junger Spieler mit dem Druck auf der großen Bühne umgehen?",
+      "Welche Aufgaben hat ein Schiedsrichter beim Darts im Vergleich zum Fußball?"
+     ]
+    },
+    {
+     "kategorie": "Technik",
+     "titel": "Deutschland: Der Führerschein kommt aufs Handy",
+     "text": "In Deutschland soll ab heute der Führerschein aufs Handy kommen. Das hat Bundesverkehrsminister Steffen Bilger angekündigt. Autofahrer können ihn dann in der kostenlosen i-Kfz-App des Kraftfahrt-Bundesamts speichern. Damit soll man zum Beispiel bei einer Verkehrskontrolle zeigen können, dass man fahren darf.\n\nEigentlich sollte der digitale Führerschein schon Ende November starten. Es gab aber technische Probleme, unter anderem beim Abrufen der Fotos von den Pass- und Ausweisbehörden.\n\nEinige Einschränkungen gibt es noch: Der digitale Führerschein gilt zunächst nur in Deutschland. Im Ausland braucht man weiterhin die Karte. Außerdem funktioniert die App nicht auf allen Smartphones. Die Nutzung ist freiwillig – der Führerschein aus Plastik bleibt gültig.",
+     "vokabeln": [
+      {
+       "de": "ankündigen",
+       "im_text": "angekündigt",
+       "erkl": "vorher sagen, dass etwas passieren wird"
+      },
+      {
+       "de": "kostenlos",
+       "im_text": "kostenlosen",
+       "erkl": "so, dass man nichts bezahlen muss"
+      },
+      {
+       "de": "speichern",
+       "im_text": "speichern",
+       "erkl": "Daten auf einem Gerät aufbewahren"
+      },
+      {
+       "de": "die Einschränkung",
+       "im_text": "Einschränkungen",
+       "erkl": "eine Grenze: etwas geht nicht ganz"
+      },
+      {
+       "de": "zunächst",
+       "im_text": "zunächst",
+       "erkl": "am Anfang, zuerst"
+      },
+      {
+       "de": "freiwillig",
+       "im_text": "freiwillig",
+       "erkl": "man muss nicht, man kann selbst entscheiden"
+      },
+      {
+       "de": "gültig",
+       "im_text": "gültig",
+       "erkl": "so, dass es offiziell akzeptiert wird"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo speichert man den digitalen Führerschein?",
+       "optionen": [
+        "im Personalausweis",
+        "in der i-Kfz-App",
+        "auf einer Website"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der digitale Führerschein gilt auch in Frankreich.",
+       "richtig": false,
+       "erkl": "Er gilt zunächst nur in Deutschland."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Start war schon für Ende November geplant.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Muss man den digitalen Führerschein benutzen?",
+       "loesung": "Nein, die Nutzung ist freiwillig. Der Führerschein aus Plastik bleibt gültig."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -ung, -heit, -keit",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "nutzen → die ___",
+         "loesung": [
+          "Nutzung"
+         ]
+        },
+        {
+         "text": "einschränken → die ___",
+         "loesung": [
+          "Einschränkung"
+         ]
+        },
+        {
+         "text": "gültig → die ___",
+         "loesung": [
+          "Gültigkeit"
+         ]
+        },
+        {
+         "text": "frei → die ___",
+         "loesung": [
+          "Freiheit"
+         ]
+        },
+        {
+         "text": "ankündigen → die ___",
+         "loesung": [
+          "Ankündigung"
+         ]
+        }
+       ],
+       "regel": "Verb + -ung (nutzen → die Nutzung). Adjektiv + -heit/-keit (frei → die Freiheit, gültig → die Gültigkeit)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Trennbare Verben",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Der Minister hat den Start ___. (ankündigen, Partizip)",
+         "loesung": [
+          "angekündigt"
+         ]
+        },
+        {
+         "text": "Ich lade mir die App heute ___. (herunterladen)",
+         "loesung": [
+          "herunter"
+         ]
+        },
+        {
+         "text": "Wann fängt der digitale Führerschein ___? (anfangen)",
+         "loesung": [
+          "an"
+         ]
+        },
+        {
+         "text": "Hast du dein Handy ___? (ausschalten, Partizip)",
+         "loesung": [
+          "ausgeschaltet"
+         ]
+        }
+       ],
+       "regel": "Im Hauptsatz steht die Vorsilbe am Ende (Ich lade die App herunter.). Im Perfekt steht ge in der Mitte: an-ge-kündigt."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Präpositionen und Fälle",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Der Führerschein kommt auf … Handy.",
+         "optionen": [
+          "dem",
+          "das"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Man speichert ihn in … App.",
+         "optionen": [
+          "der",
+          "die"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ohne … Karte geht es im Ausland nicht.",
+         "optionen": [
+          "die",
+          "der"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Wegen … Probleme gab es eine Verspätung.",
+         "optionen": [
+          "den",
+          "der"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "auf/in + Akkusativ bei „wohin?“ (aufs Handy), + Dativ bei „wo?“ (in der App). ohne + Akkusativ. wegen + Genitiv (wegen der Probleme)."
+      }
+     ],
+     "diskussion": [
+      "Würdest du deinen Führerschein lieber auf dem Handy haben? Warum (nicht)?",
+      "Welche Dokumente sollte man digital haben – und welche lieber auf Papier?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-14",
    "nachrichten": [
     {
@@ -2952,1811 +3933,6 @@ window.NACHRICHTEN = {
      "diskussion": [
       "Was weißt du über das Leben in der Tiefsee?",
       "Was kann jeder Einzelne gegen den Klimawandel tun?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-08",
-   "nachrichten": [
-    {
-     "kategorie": "Welt",
-     "titel": "UN-Wasserkonferenz in Abu Dhabi",
-     "text": "In Abu Dhabi hat am Dienstag die UN-Wasserkonferenz begonnen. Bis Donnerstag beraten Regierungen, Fachleute und Organisationen darüber, wie mehr Menschen Zugang zu sauberem Wasser bekommen können. Gastgeber sind die Vereinigten Arabischen Emirate und der Senegal.\n\nDie Zahlen zeigen, wie dringend das Thema ist: Laut UNO haben 2,1 Milliarden Menschen kein sicheres Trinkwasser, und 3,4 Milliarden Menschen haben keine sicheren Toiletten und Abwassersysteme. Bis 2030 sollen eigentlich alle Menschen versorgt sein, doch dafür müsste der Fortschritt etwa viermal so schnell werden. Ein verbindliches Abkommen wird in Abu Dhabi nicht erwartet. Stattdessen sollen die Staaten freiwillige Zusagen machen. Erst bei der nächsten Konferenz 2028 in Tadschikistan soll ein gemeinsamer Text beschlossen werden.",
-     "vokabeln": [
-      {
-       "de": "beraten",
-       "im_text": "beraten",
-       "erkl": "gemeinsam über etwas sprechen und eine Lösung suchen"
-      },
-      {
-       "de": "der Zugang",
-       "im_text": "Zugang",
-       "erkl": "die Möglichkeit, etwas zu bekommen oder zu benutzen"
-      },
-      {
-       "de": "der Gastgeber",
-       "im_text": "Gastgeber",
-       "erkl": "wer Gäste einlädt und ein Treffen organisiert"
-      },
-      {
-       "de": "dringend",
-       "im_text": "dringend",
-       "erkl": "sehr wichtig; man muss schnell handeln"
-      },
-      {
-       "de": "versorgen",
-       "im_text": "versorgt",
-       "erkl": "jemandem geben, was er braucht"
-      },
-      {
-       "de": "verbindlich",
-       "im_text": "verbindliches",
-       "erkl": "so, dass man sich daran halten muss"
-      },
-      {
-       "de": "die Zusage",
-       "im_text": "Zusagen",
-       "erkl": "ein Versprechen, etwas zu tun"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was wird in Abu Dhabi nicht erwartet?",
-       "optionen": [
-        "freiwillige Zusagen",
-        "ein verbindliches Abkommen",
-        "Gespräche über Wasser"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "3,4 Milliarden Menschen haben keine sicheren Toiletten und Abwassersysteme.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Ziele für 2030 werden sicher erreicht.",
-       "richtig": false,
-       "erkl": "Dafür müsste der Fortschritt etwa viermal so schnell werden."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer sind die Gastgeber?",
-         "die Emirate und der Senegal"
-        ],
-        [
-         "Bis wann dauert die Konferenz?",
-         "bis Donnerstag"
-        ],
-        [
-         "Wo ist die nächste Konferenz?",
-         "2028 in Tadschikistan"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Wie kann man im Alltag Wasser sparen?",
-      "Sollten reiche Länder ärmeren Ländern beim Wasser helfen? Wie?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Nomen und Verb",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Beratung",
-         "beraten"
-        ],
-        [
-         "die Versorgung",
-         "versorgen"
-        ],
-        [
-         "die Zusage",
-         "zusagen"
-        ],
-        [
-         "der Fortschritt",
-         "fortschreiten"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Präpositionen und Fälle",
-       "anweisung": "Ergänze die Endung bzw. den Artikel.",
-       "items": [
-        {
-         "text": "Viele Menschen haben keinen Zugang zu ___ Wasser. (sauber)",
-         "loesung": [
-          "sauberem"
-         ]
-        },
-        {
-         "text": "Die Länder sprechen über ___ Wasserkrise. (die)",
-         "loesung": [
-          "die"
-         ]
-        },
-        {
-         "text": "Laut ___ UNO fehlt vielen Menschen Trinkwasser. (die)",
-         "loesung": [
-          "der"
-         ]
-        }
-       ],
-       "regel": "zu, laut, mit, von → Dativ; über (worüber?) → Akkusativ; zu + dem = zum."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Nebensatz: Verb am Ende",
-       "anweisung": "Wähle die richtige Wortstellung.",
-       "items": [
-        {
-         "text": "Es ist wichtig, dass alle Menschen …",
-         "optionen": [
-          "sauberes Wasser haben.",
-          "haben sauberes Wasser."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Man diskutiert, wie man den Fortschritt …",
-         "optionen": [
-          "kann beschleunigen.",
-          "beschleunigen kann."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Niemand weiß, ob die Staaten ihre Zusagen …",
-         "optionen": [
-          "einhalten werden.",
-          "werden einhalten."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Im Nebensatz (dass, wie, ob …) steht das konjugierte Verb am Ende."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Erste Bilder vom Weltraumteleskop „Roman“",
-     "text": "Am Montag hat die US-Weltraumbehörde NASA die ersten Bilder ihres neuen Weltraumteleskops „Nancy Grace Roman“ veröffentlicht. Das Teleskop ist Ende August von Cape Canaveral in Florida gestartet und hat mehr als vier Milliarden Dollar gekostet.\n\nZu sehen sind unter anderem der Carinanebel, eine riesige Gaswolke, in der neue Sterne entstehen, die sogenannte Geistergalaxie Fornax A und ein Ausschnitt der Milchstraße. Das Besondere an Roman: Das Teleskop kann sehr große Bereiche des Himmels auf einmal fotografieren. Forscherinnen und Forscher hoffen, damit Tausende neue Planeten zu entdecken und mehr über die rätselhafte Dunkle Energie zu erfahren. Benannt ist das Teleskop nach der Astronomin Nancy Grace Roman, die als „Mutter des Hubble-Teleskops“ gilt.",
-     "vokabeln": [
-      {
-       "de": "veröffentlichen",
-       "im_text": "veröffentlicht",
-       "erkl": "für alle zugänglich machen"
-      },
-      {
-       "de": "entstehen",
-       "im_text": "entstehen",
-       "erkl": "neu werden, anfangen zu existieren"
-      },
-      {
-       "de": "sogenannt",
-       "im_text": "sogenannte",
-       "erkl": "so nennt man es"
-      },
-      {
-       "de": "der Ausschnitt",
-       "im_text": "Ausschnitt",
-       "erkl": "ein Teil von einem größeren Bild"
-      },
-      {
-       "de": "der Bereich",
-       "im_text": "Bereiche",
-       "erkl": "ein Teil, eine Fläche"
-      },
-      {
-       "de": "entdecken",
-       "im_text": "entdecken",
-       "erkl": "etwas zum ersten Mal finden"
-      },
-      {
-       "de": "rätselhaft",
-       "im_text": "rätselhafte",
-       "erkl": "so, dass man es noch nicht versteht"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was ist der Carinanebel?",
-       "optionen": [
-        "eine Galaxie",
-        "eine riesige Gaswolke",
-        "ein Planet"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Teleskop ist in Europa gestartet.",
-       "richtig": false,
-       "erkl": "Es ist von Cape Canaveral in Florida gestartet."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Roman kann große Bereiche des Himmels auf einmal fotografieren.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was hoffen die Forscher mit dem Teleskop zu erreichen?",
-       "loesung": "Tausende neue Planeten zu entdecken und mehr über die Dunkle Energie zu erfahren."
-      }
-     ],
-     "diskussion": [
-      "Ist es sinnvoll, so viel Geld für Weltraumforschung auszugeben?",
-      "Glaubst du, dass es irgendwo anders im Universum Leben gibt?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortbildung mit -ung",
-       "anweisung": "Welches Verb gehört zum Nomen?",
-       "paare": [
-        [
-         "die Veröffentlichung",
-         "veröffentlichen"
-        ],
-        [
-         "die Entdeckung",
-         "entdecken"
-        ],
-        [
-         "die Entstehung",
-         "entstehen"
-        ],
-        [
-         "die Forschung",
-         "forschen"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle haben oder sein.",
-       "items": [
-        {
-         "text": "Das Teleskop … Ende August gestartet.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die NASA … die Bilder veröffentlicht.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "In der Gaswolke … neue Sterne entstanden.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Das Projekt … über vier Milliarden Dollar gekostet.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Perfekt mit sein: Bewegung und Veränderung (fahren, kommen, wachsen, entstehen, werden) sowie Passiv (ist … worden). Sonst haben."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben",
-       "anweisung": "Ergänze den fehlenden Teil.",
-       "items": [
-        {
-         "text": "Viele Menschen sehen sich die Bilder ___. (ansehen)",
-         "loesung": [
-          "an"
-         ]
-        },
-        {
-         "text": "Das Teleskop ___ große Bereiche des Himmels auf. (aufnehmen)",
-         "loesung": [
-          "nimmt"
-         ]
-        },
-        {
-         "text": "Die Forscher stellen ihre Ergebnisse bald ___. (vorstellen)",
-         "loesung": [
-          "vor"
-         ]
-        }
-       ],
-       "regel": "Trennbare Verben: Das Präfix (an-, auf-, vor-) steht im Hauptsatz am Ende."
-      }
-     ]
-    },
-    {
-     "kategorie": "Geschichte",
-     "titel": "Rom öffnet eine Gladiatorenschule",
-     "text": "In Rom können Besucherinnen und Besucher jetzt eine antike Gladiatorenschule besichtigen. Der sogenannte Ludus Magnus liegt direkt neben dem Kolosseum und ist ab sofort täglich geöffnet. Laut der Stadt Rom hat die Restaurierung rund 3,5 Millionen Euro gekostet.\n\nGladiatoren waren Kämpfer, die im alten Rom zur Unterhaltung des Publikums auftraten. Der Ludus Magnus war die älteste und größte von vier Gladiatorenschulen in der Stadt. Hier trainierten die Kämpfer, bevor sie ins Kolosseum gingen. Zur Anlage gehörte eine eigene kleine Arena mit Platz für etwa 3.000 Zuschauer. Die Reste der Schule wurden erst 1937 wiederentdeckt. Wer das Kolosseum besucht, kann die Schule nun also gleich mit besichtigen.",
-     "vokabeln": [
-      {
-       "de": "antik",
-       "im_text": "antike",
-       "erkl": "aus der Zeit der alten Griechen und Römer"
-      },
-      {
-       "de": "besichtigen",
-       "im_text": "besichtigen",
-       "erkl": "sich etwas als Besucher genau ansehen"
-      },
-      {
-       "de": "die Restaurierung",
-       "im_text": "Restaurierung",
-       "erkl": "Arbeit, um etwas Altes zu reparieren und zu erhalten"
-      },
-      {
-       "de": "die Unterhaltung",
-       "im_text": "Unterhaltung",
-       "erkl": "etwas, das Spaß macht und die Zeit vertreibt"
-      },
-      {
-       "de": "auftreten",
-       "im_text": "auftraten",
-       "erkl": "vor Publikum erscheinen"
-      },
-      {
-       "de": "die Anlage",
-       "im_text": "Anlage",
-       "erkl": "mehrere Gebäude und Plätze, die zusammengehören"
-      },
-      {
-       "de": "wiederentdecken",
-       "im_text": "wiederentdeckt",
-       "erkl": "etwas Vergessenes wieder finden"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo liegt der Ludus Magnus?",
-       "optionen": [
-        "neben dem Kolosseum",
-        "am Meer",
-        "in Pompeji"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Restaurierung hat etwa 3,5 Millionen Euro gekostet.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Reste der Schule kennt man schon seit dem Mittelalter.",
-       "richtig": false,
-       "erkl": "Man hat sie erst 1937 wiederentdeckt."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie viele Zuschauer passten in die kleine Arena?",
-       "loesung": "Etwa 3.000."
-      }
-     ],
-     "diskussion": [
-      "Welche historischen Orte hast du schon besucht?",
-      "Warum interessieren sich heute so viele Menschen für die Antike?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle haben oder sein.",
-       "items": [
-        {
-         "text": "Die Restaurierung … rund 3,5 Millionen Euro gekostet.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Viele Touristen … nach Rom gereist.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Reste … 1937 entdeckt worden.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Stadt … die Anlage geöffnet.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Perfekt mit sein: Bewegung und Veränderung (fahren, kommen, wachsen, entstehen, werden) sowie Passiv (ist … worden). Sonst haben."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung -ung/-heit/-keit",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "restaurieren → die ___",
-         "loesung": [
-          "Restaurierung"
-         ]
-        },
-        {
-         "text": "öffnen → die ___",
-         "loesung": [
-          "Öffnung"
-         ]
-        },
-        {
-         "text": "unterhalten → die ___",
-         "loesung": [
-          "Unterhaltung"
-         ]
-        },
-        {
-         "text": "frei → die ___",
-         "loesung": [
-          "Freiheit"
-         ]
-        }
-       ],
-       "regel": "Verb + -ung, Adjektiv + -heit/-keit → feminine Nomen (die)."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden: Wortstellung",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle.",
-       "items": [
-        {
-         "woerter": [
-          "Ich",
-          "glaube,",
-          "dass",
-          "die",
-          "Gladiatoren",
-          "hatten",
-          "ein",
-          "hartes",
-          "Leben."
-         ],
-         "fehler": 5,
-         "korrektur": "Ich glaube, dass die Gladiatoren ein hartes Leben hatten.",
-         "erkl": "dass-Satz: Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Man",
-          "weiß",
-          "nicht",
-          "genau,",
-          "wie",
-          "viele",
-          "Kämpfer",
-          "lebten",
-          "dort."
-         ],
-         "fehler": 7,
-         "korrektur": "Man weiß nicht genau, wie viele Kämpfer dort lebten.",
-         "erkl": "Indirekte Frage: Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Wenn",
-          "ich",
-          "nach",
-          "Rom",
-          "fahre,",
-          "ich",
-          "besuche",
-          "das",
-          "Kolosseum."
-         ],
-         "fehler": 5,
-         "korrektur": "Wenn ich nach Rom fahre, besuche ich das Kolosseum.",
-         "erkl": "Nach dem wenn-Satz kommt zuerst das Verb."
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Natur",
-     "titel": "280.000 Bäume für einen seltenen Vogel",
-     "text": "Vor mehr als 40 Jahren pflanzten Freiwillige auf der Insel Tiritiri Matangi bei Auckland rund 280.000 Bäume. Heute zeigt sich, wie sehr sich die Arbeit gelohnt hat: Der seltene Hihi, ein kleiner Vogel, der nur in Neuseeland lebt, kommt dort wieder sehr gut zurecht.\n\nIn der Brutsaison 2024/25 flogen auf der Insel 277 junge Hihis aus – ein Rekord. Insgesamt gibt es heute etwa 2.000 Tiere. Das berichtet ein Forschungsteam der Universität Sheffield und der Zoologischen Gesellschaft London im Fachjournal „Journal of Applied Ecology“. Die Fachleute wollen nun herausfinden, wo man weitere Hihi-Gruppen ansiedeln könnte. Das Beispiel zeigt: Naturschutz braucht Geduld.",
-     "vokabeln": [
-      {
-       "de": "die Freiwilligen",
-       "im_text": "Freiwillige",
-       "erkl": "Menschen, die ohne Bezahlung helfen"
-      },
-      {
-       "de": "sich lohnen",
-       "im_text": "gelohnt",
-       "erkl": "einen guten Effekt haben; den Aufwand wert sein"
-      },
-      {
-       "de": "selten",
-       "im_text": "seltene",
-       "erkl": "es gibt nur wenige davon"
-      },
-      {
-       "de": "zurechtkommen",
-       "im_text": "zurecht",
-       "erkl": "mit einer Situation gut leben können"
-      },
-      {
-       "de": "die Brutsaison",
-       "im_text": "Brutsaison",
-       "erkl": "die Zeit, in der Vögel Eier legen und Junge bekommen"
-      },
-      {
-       "de": "ansiedeln",
-       "im_text": "ansiedeln",
-       "erkl": "Tiere an einen neuen Ort bringen, damit sie dort leben"
-      },
-      {
-       "de": "die Geduld",
-       "im_text": "Geduld",
-       "erkl": "warten können, ohne nervös zu werden"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele junge Hihis flogen 2024/25 aus?",
-       "optionen": [
-        "27",
-        "277",
-        "2.000"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Hihi lebt auf der ganzen Welt.",
-       "richtig": false,
-       "erkl": "Er lebt nur in Neuseeland."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Bäume wurden vor mehr als 40 Jahren gepflanzt.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was wollen die Fachleute jetzt herausfinden?",
-       "loesung": "Wo man weitere Hihi-Gruppen ansiedeln könnte."
-      }
-     ],
-     "diskussion": [
-      "Würdest du bei einer Pflanzaktion mitmachen? Warum (nicht)?",
-      "Welche Tiere sind in deinem Land selten geworden?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Ähnliche Bedeutung",
-       "anweisung": "Was bedeutet ungefähr dasselbe?",
-       "paare": [
-        [
-         "selten",
-         "nicht häufig"
-        ],
-        [
-         "sich lohnen",
-         "den Aufwand wert sein"
-        ],
-        [
-         "die Geduld",
-         "ruhig warten können"
-        ],
-        [
-         "ansiedeln",
-         "an einem neuen Ort leben lassen"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben",
-       "anweisung": "Ergänze den fehlenden Teil.",
-       "items": [
-        {
-         "text": "Die jungen Vögel fliegen im Frühling ___. (ausfliegen)",
-         "loesung": [
-          "aus"
-         ]
-        },
-        {
-         "text": "Die Forscher ___ neue Gruppen auf anderen Inseln an. (ansiedeln)",
-         "loesung": [
-          "siedeln"
-         ]
-        },
-        {
-         "text": "Der Hihi kommt dort gut ___. (zurechtkommen)",
-         "loesung": [
-          "zurecht"
-         ]
-        }
-       ],
-       "regel": "Trennbare Verben: Im Hauptsatz steht das Präfix am Ende."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden: Perfekt",
-       "anweisung": "In jedem Satz ist ein Wort falsch.",
-       "items": [
-        {
-         "woerter": [
-          "Die",
-          "Freiwilligen",
-          "sind",
-          "280.000",
-          "Bäume",
-          "gepflanzt."
-         ],
-         "fehler": 2,
-         "korrektur": "Die Freiwilligen haben 280.000 Bäume gepflanzt.",
-         "erkl": "pflanzen (mit Akkusativ) → haben."
-        },
-        {
-         "woerter": [
-          "277",
-          "junge",
-          "Vögel",
-          "haben",
-          "ausgeflogen."
-         ],
-         "fehler": 3,
-         "korrektur": "277 junge Vögel sind ausgeflogen.",
-         "erkl": "ausfliegen = Bewegung → sein."
-        },
-        {
-         "woerter": [
-          "Der",
-          "Hihi",
-          "ist",
-          "fast",
-          "verschwinden."
-         ],
-         "fehler": 4,
-         "korrektur": "Der Hihi ist fast verschwunden.",
-         "erkl": "Partizip II von verschwinden: verschwunden."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Präpositionen und Fälle",
-       "anweisung": "Ergänze den Artikel.",
-       "items": [
-        {
-         "text": "Die Vögel leben in ___ Wald. (der)",
-         "loesung": [
-          "dem"
-         ]
-        },
-        {
-         "text": "Die Forscher kommen aus ___ Universität Sheffield. (die)",
-         "loesung": [
-          "der"
-         ]
-        },
-        {
-         "text": "Die Studie erschien in ___ Fachjournal. (ein)",
-         "loesung": [
-          "einem"
-         ]
-        }
-       ],
-       "regel": "in (wo?), aus → Dativ."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Ein Pilz aus Tschernobyl als Strahlenschutz?",
-     "text": "In der Ruine des Reaktors von Tschernobyl, wo es 1986 zur Atomkatastrophe kam, wächst ein erstaunlicher Pilz. Der schwarze Schimmelpilz Cladosporium sphaerospermum gedeiht dort nicht nur trotz der Strahlung – mit Strahlung wächst er sogar besser. Untersucht hat das die ukrainische Pilzforscherin Nelli Schdanowa in den Jahren 1997 und 1998.\n\nDer Pilz enthält viel Melanin, einen dunklen Farbstoff, den es auch in der menschlichen Haut gibt. Fachleute vermuten, dass er damit Strahlung aufnehmen kann. Deshalb wird jetzt diskutiert, ob solche Pilze eines Tages Astronautinnen und Astronauten im Weltall vor Strahlung schützen könnten. Denn im All gibt es viel Strahlung, und ein guter Schutz für lange Reisen, zum Beispiel zum Mars, ist bis heute ein großes Problem.",
-     "vokabeln": [
-      {
-       "de": "die Ruine",
-       "im_text": "Ruine",
-       "erkl": "die Reste eines zerstörten Gebäudes"
-      },
-      {
-       "de": "erstaunlich",
-       "im_text": "erstaunlicher",
-       "erkl": "überraschend; man staunt"
-      },
-      {
-       "de": "gedeihen",
-       "im_text": "gedeiht",
-       "erkl": "gut wachsen"
-      },
-      {
-       "de": "der Farbstoff",
-       "im_text": "Farbstoff",
-       "erkl": "ein Stoff, der Farbe gibt"
-      },
-      {
-       "de": "vermuten",
-       "im_text": "vermuten",
-       "erkl": "glauben, dass etwas so ist, ohne es sicher zu wissen"
-      },
-      {
-       "de": "aufnehmen",
-       "im_text": "aufnehmen",
-       "erkl": "hier: in sich hineinnehmen"
-      },
-      {
-       "de": "schützen vor",
-       "im_text": "schützen",
-       "erkl": "aufpassen, dass etwas Schlechtes nicht passiert"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was passiert mit dem Pilz bei Strahlung?",
-       "optionen": [
-        "Er stirbt.",
-        "Er wächst besser.",
-        "Er wird weiß."
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Melanin gibt es auch in der menschlichen Haut.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Pilz schützt Astronauten schon heute.",
-       "richtig": false,
-       "erkl": "Man diskutiert erst, ob er das eines Tages könnte."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wer hat den Pilz untersucht?",
-       "loesung": "Die ukrainische Pilzforscherin Nelli Schdanowa."
-      }
-     ],
-     "diskussion": [
-      "Würdest du gern als Astronaut ins All fliegen? Was würde dir Sorgen machen?",
-      "Welche Ideen aus der Natur nutzen Menschen schon in der Technik?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Ähnliche Bedeutung",
-       "anweisung": "Was bedeutet ungefähr dasselbe?",
-       "paare": [
-        [
-         "erstaunlich",
-         "überraschend"
-        ],
-        [
-         "gedeihen",
-         "gut wachsen"
-        ],
-        [
-         "vermuten",
-         "annehmen"
-        ],
-        [
-         "eines Tages",
-         "irgendwann"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Nebensatz: Verb am Ende",
-       "anweisung": "Wähle die richtige Wortstellung.",
-       "items": [
-        {
-         "text": "Man vermutet, dass der Pilz Strahlung …",
-         "optionen": [
-          "aufnehmen kann.",
-          "kann aufnehmen."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Forscherin war überrascht, weil der Pilz …",
-         "optionen": [
-          "wuchs besser.",
-          "besser wuchs."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Es ist noch unklar, ob der Pilz Astronauten …",
-         "optionen": [
-          "schützen kann.",
-          "kann schützen."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Im Nebensatz (dass, weil, ob) steht das konjugierte Verb am Ende."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung",
-       "anweisung": "Schreib das richtige Wort.",
-       "items": [
-        {
-         "text": "Der Reparateur hat meinen Computer einen Tag ___. (garder)",
-         "loesung": [
-          "behalten"
-         ]
-        },
-        {
-         "text": "Strahlung kann ___ und Organe schädigen. (les os)",
-         "loesung": [
-          "Knochen"
-         ]
-        },
-        {
-         "text": "Die ___ filtert das Blut. (le rein)",
-         "loesung": [
-          "Niere"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (07.12.): behalten – behalten; der Knochen – die Knochen; die Niere."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-07",
-   "nachrichten": [
-    {
-     "kategorie": "Sport",
-     "titel": "Formel 1: Verstappen siegt im Finale, Antonelli feiert den Titel",
-     "text": "Mit einem spannenden Rennen ist am Sonntag in Abu Dhabi die Formel-1-Saison zu Ende gegangen. Lange sah alles nach einem Sieg für den Australier Oscar Piastri aus, der für McLaren fährt. Doch in der vorletzten Runde gelang Max Verstappen ein Überholmanöver, mit dem er sich den Sieg sicherte. Piastri wurde Zweiter, Kimi Antonelli von Mercedes Dritter.\n\nFür Antonelli ging es in Abu Dhabi um nichts mehr: Der Italiener steht schon seit Anfang November als Weltmeister fest. Mit 20 Jahren ist er der jüngste Champion in der Geschichte der Formel 1 und hat damit den bisherigen Rekord von Sebastian Vettel gebrochen. Für Verstappen war der Sieg immerhin ein versöhnliches Ende einer Saison, in der er den Titel verpasst hat.",
-     "vokabeln": [
-      {
-       "de": "zu Ende gehen",
-       "im_text": "zu Ende gegangen",
-       "erkl": "aufhören, vorbei sein"
-      },
-      {
-       "de": "das Überholmanöver",
-       "im_text": "Überholmanöver",
-       "erkl": "die Aktion, bei der man an einem anderen Fahrer vorbeifährt"
-      },
-      {
-       "de": "sich etwas sichern",
-       "im_text": "sicherte",
-       "erkl": "etwas fest bekommen, sodass man es nicht mehr verlieren kann"
-      },
-      {
-       "de": "feststehen",
-       "im_text": "als Weltmeister fest",
-       "erkl": "sicher sein, sich nicht mehr ändern"
-      },
-      {
-       "de": "einen Rekord brechen",
-       "im_text": "Rekord von Sebastian Vettel gebrochen",
-       "erkl": "eine bisher beste Leistung übertreffen"
-      },
-      {
-       "de": "versöhnlich",
-       "im_text": "versöhnliches",
-       "erkl": "so, dass man am Ende doch zufrieden sein kann"
-      },
-      {
-       "de": "verpassen",
-       "im_text": "verpasst",
-       "erkl": "etwas nicht bekommen oder nicht erreichen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "In welcher Runde überholte Verstappen Piastri?",
-       "optionen": [
-        "in der ersten Runde",
-        "in der vorletzten Runde",
-        "in der letzten Kurve"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Antonelli wurde in Abu Dhabi Weltmeister.",
-       "richtig": false,
-       "erkl": "Er steht schon seit Anfang November als Weltmeister fest."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Vor Antonelli hielt Sebastian Vettel den Rekord als jüngster Weltmeister.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Für welches Team fährt Piastri?",
-         "für McLaren"
-        ],
-        [
-         "Wie alt ist Antonelli?",
-         "20 Jahre"
-        ],
-        [
-         "Welchen Platz belegte Antonelli im Rennen?",
-         "den dritten Platz"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Ist es gut, wenn Sportler schon sehr jung so erfolgreich sind?",
-      "Welcher Sport begeistert dich am meisten – und warum?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle haben oder sein.",
-       "items": [
-        {
-         "text": "Verstappen … Piastri in der vorletzten Runde überholt.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Piastri … Zweiter geworden.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Antonelli … schon im November Weltmeister geworden.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Saison … am Sonntag zu Ende gegangen.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "werden, gehen, kommen → sein. überholen (untrennbar, mit Akkusativ) → haben."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "der Fahrer (Wiederholung)",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "Verstappen fährt Rennen. Er ist ein ___.",
-         "loesung": [
-          "Rennfahrer"
-         ]
-        },
-        {
-         "text": "Pogačar fährt Fahrrad. Er ist ein ___.",
-         "loesung": [
-          "Fahrradfahrer",
-          "Radfahrer"
-         ]
-        },
-        {
-         "text": "Daniel fährt am Mittwoch Ski. Er ist ein ___.",
-         "loesung": [
-          "Skifahrer",
-          "Schifahrer"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (06.12.): fahren → der Fahrer; Rennfahrer, Fahrradfahrer, Skifahrer."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "Wähle die richtige Wortstellung.",
-       "items": [
-        {
-         "text": "Antonelli ist schon Weltmeister, weil er im November genug Punkte …",
-         "optionen": [
-          "hatte.",
-          "hatte er."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich glaube, dass Verstappen nächstes Jahr wieder stark …",
-         "optionen": [
-          "wird sein.",
-          "sein wird."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Das Rennen war spannend, weil Verstappen erst in der vorletzten Runde …",
-         "optionen": [
-          "überholt hat.",
-          "hat überholt."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Im Nebensatz (weil, dass, wenn …) steht das konjugierte Verb am Ende."
-      }
-     ]
-    },
-    {
-     "kategorie": "Welt",
-     "titel": "Flug MH370: Neue Suche nach dem Wrack",
-     "text": "Mehr als zwölf Jahre nach dem Verschwinden von Flug MH370 wird wieder nach dem Wrack gesucht. Die Maschine von Malaysia Airlines war im März 2014 auf dem Weg von Kuala Lumpur nach Peking vom Radar verschwunden. Man vermutet, dass sie im südlichen Indischen Ozean abgestürzt ist, doch gefunden wurde sie nie.\n\nLaut Angehörigen und mehreren Medien hat die Firma Ocean Infinity die Suche am Wochenende mit einem Spezialschiff wieder aufgenommen. Eine offizielle Bestätigung gab es zunächst nicht. Das Unternehmen arbeitet nach dem Prinzip „kein Fund, kein Geld“: Nur wenn es das Flugzeug findet, wird es bezahlt. Eine frühere Suche im Jahr 2025 war erfolglos geblieben. Für die Familien ist die neue Suche ein Zeichen der Hoffnung.",
-     "vokabeln": [
-      {
-       "de": "das Verschwinden",
-       "im_text": "Verschwinden",
-       "erkl": "die Situation, dass jemand oder etwas plötzlich weg ist"
-      },
-      {
-       "de": "das Wrack",
-       "im_text": "Wrack",
-       "erkl": "die kaputten Reste eines Flugzeugs oder Schiffs"
-      },
-      {
-       "de": "vermuten",
-       "im_text": "vermutet",
-       "erkl": "glauben, dass etwas so ist, ohne es sicher zu wissen"
-      },
-      {
-       "de": "abstürzen",
-       "im_text": "abgestürzt",
-       "erkl": "aus der Luft nach unten fallen"
-      },
-      {
-       "de": "wieder aufnehmen",
-       "im_text": "wieder aufgenommen",
-       "erkl": "nach einer Pause neu beginnen"
-      },
-      {
-       "de": "die Bestätigung",
-       "im_text": "Bestätigung",
-       "erkl": "die Information, dass etwas wirklich stimmt"
-      },
-      {
-       "de": "erfolglos",
-       "im_text": "erfolglos",
-       "erkl": "ohne Ergebnis, ohne Erfolg"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Nach welchem Prinzip arbeitet Ocean Infinity?",
-       "optionen": [
-        "Bezahlung pro Tag",
-        "kein Fund, kein Geld",
-        "Bezahlung im Voraus"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Behörden haben den Start der Suche sofort offiziell bestätigt.",
-       "richtig": false,
-       "erkl": "Eine offizielle Bestätigung gab es zunächst nicht."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Schon 2025 wurde ohne Erfolg gesucht.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wohin war die Maschine unterwegs?",
-       "loesung": "Von Kuala Lumpur nach Peking."
-      }
-     ],
-     "diskussion": [
-      "Warum ist es für die Familien so wichtig, dass das Wrack gefunden wird?",
-      "Ist das Prinzip „kein Fund, kein Geld“ fair? Warum (nicht)?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: -ung",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "bestätigen → die ___",
-         "loesung": [
-          "Bestätigung"
-         ]
-        },
-        {
-         "text": "hoffen → die ___",
-         "loesung": [
-          "Hoffnung"
-         ]
-        },
-        {
-         "text": "bezahlen → die ___",
-         "loesung": [
-          "Bezahlung"
-         ]
-        },
-        {
-         "text": "vermuten → die ___",
-         "loesung": [
-          "Vermutung"
-         ]
-        }
-       ],
-       "regel": "Verb → Nomen mit -ung (immer feminin)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Trennbare Verben",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Seit Sonntag …",
-         "optionen": [
-          "nimmt die Firma die Suche wieder auf.",
-          "aufnimmt die Firma die Suche wieder."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Man weiß nicht genau, wo das Flugzeug …",
-         "optionen": [
-          "stürzte ab.",
-          "abstürzte."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Vielleicht muss die Firma die Suche im Sommer …",
-         "optionen": [
-          "abbrechen.",
-          "brechen ab."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Im Hauptsatz wird das trennbare Verb getrennt (nimmt … auf). Im Nebensatz und nach Modalverben bleibt es zusammen (abstürzte, abbrechen)."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden: Präpositionen",
-       "anweisung": "In jedem Satz ist ein Wort falsch.",
-       "items": [
-        {
-         "woerter": [
-          "Das",
-          "Flugzeug",
-          "war",
-          "auf",
-          "den",
-          "Weg",
-          "nach",
-          "Peking."
-         ],
-         "fehler": 4,
-         "korrektur": "Das Flugzeug war auf dem Weg nach Peking.",
-         "erkl": "auf + Dativ (wo?): auf dem Weg."
-        },
-        {
-         "woerter": [
-          "Seit",
-          "zwölf",
-          "Jahre",
-          "sucht",
-          "man",
-          "das",
-          "Wrack."
-         ],
-         "fehler": 2,
-         "korrektur": "Seit zwölf Jahren sucht man das Wrack.",
-         "erkl": "seit + Dativ: Plural mit -n (Jahren)."
-        },
-        {
-         "woerter": [
-          "Die",
-          "Firma",
-          "sucht",
-          "mit",
-          "ein",
-          "Spezialschiff."
-         ],
-         "fehler": 4,
-         "korrektur": "Die Firma sucht mit einem Spezialschiff.",
-         "erkl": "mit + Dativ: mit einem Schiff."
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Geschichte",
-     "titel": "85 Jahre nach Pearl Harbor",
-     "text": "Heute vor 85 Jahren, am 7. Dezember 1941, griff Japan den amerikanischen Marinestützpunkt Pearl Harbor auf Hawaii an. Der Angriff kam völlig überraschend, viele Schiffe wurden zerstört und zahlreiche Menschen verloren ihr Leben. Schon am nächsten Tag erklärten die USA Japan den Krieg – damit traten sie in den Zweiten Weltkrieg ein.\n\nAn den Jahrestag wird heute in Hawaii mit einer Gedenkfeier erinnert. Sie beginnt am Morgen um 7:50 Uhr Ortszeit, also ungefähr zu der Zeit, zu der damals der Angriff begann. Auch das Museum zum Zweiten Weltkrieg in New Orleans hält eine Schweigeminute ab und lässt Glocken läuten. Von den Soldaten, die den Angriff damals erlebt haben, leben heute nur noch sehr wenige.",
-     "vokabeln": [
-      {
-       "de": "angreifen",
-       "im_text": "griff",
-       "erkl": "einen Kampf beginnen, mit Waffen gegen jemanden vorgehen"
-      },
-      {
-       "de": "der Stützpunkt",
-       "im_text": "Marinestützpunkt",
-       "erkl": "ein Ort, an dem Soldaten und Schiffe stationiert sind"
-      },
-      {
-       "de": "überraschend",
-       "im_text": "überraschend",
-       "erkl": "ohne dass man es erwartet hat"
-      },
-      {
-       "de": "den Krieg erklären",
-       "im_text": "den Krieg",
-       "erkl": "offiziell sagen, dass man ab jetzt gegen ein Land kämpft"
-      },
-      {
-       "de": "der Jahrestag",
-       "im_text": "Jahrestag",
-       "erkl": "der Tag, an dem etwas genau vor einigen Jahren passiert ist"
-      },
-      {
-       "de": "die Gedenkfeier",
-       "im_text": "Gedenkfeier",
-       "erkl": "eine Feier, bei der man an Menschen oder ein Ereignis denkt"
-      },
-      {
-       "de": "die Schweigeminute",
-       "im_text": "Schweigeminute",
-       "erkl": "eine Minute, in der alle still sind und an etwas denken"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann fand der Angriff statt?",
-       "optionen": [
-        "am 7. Dezember 1941",
-        "am 7. Dezember 1945",
-        "am 1. September 1939"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die USA traten erst Jahre später in den Krieg ein.",
-       "richtig": false,
-       "erkl": "Schon am nächsten Tag erklärten sie Japan den Krieg."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Heute leben nur noch sehr wenige Soldaten, die den Angriff erlebt haben.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum beginnt die Gedenkfeier um 7:50 Uhr?",
-       "loesung": "Weil damals ungefähr um diese Zeit der Angriff begann."
-      }
-     ],
-     "diskussion": [
-      "Wie wird in Frankreich an die Weltkriege erinnert?",
-      "Warum ist es wichtig, auch nach 85 Jahren noch an solche Ereignisse zu erinnern?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle haben oder sein.",
-       "items": [
-        {
-         "text": "Japan … Pearl Harbor angegriffen.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die USA … in den Krieg eingetreten.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Viele Schiffe … gesunken.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Nur wenige Soldaten … bis heute überlebt.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "eintreten, sinken (Bewegung/Veränderung) → sein. angreifen, überleben → haben."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "still, leise, Glocke (Wiederholung)",
-       "anweisung": "Schreib das richtige Wort.",
-       "items": [
-        {
-         "text": "Bei der Schweigeminute sind alle ganz ___.",
-         "loesung": [
-          "still"
-         ]
-        },
-        {
-         "text": "Im Museum läutet eine große ___.",
-         "loesung": [
-          "Glocke"
-         ]
-        },
-        {
-         "text": "Bitte sprich ___, sonst störst du die Feier.",
-         "loesung": [
-          "leise"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (06.12.): still = ohne Geräusch, ohne Bewegung; leise = nicht laut. Die Glocke ist groß (Kirche), die Klingel klein (Tür)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Warum? – Weil … (Wiederholung)",
-       "anweisung": "Wähle die richtige Antwort.",
-       "items": [
-        {
-         "text": "Warum beginnt die Feier um 7:50 Uhr? – Weil der Angriff damals um diese Zeit …",
-         "optionen": [
-          "begann.",
-          "begann er."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Warum erinnert man daran? – Weil man die Opfer nicht …",
-         "optionen": [
-          "will vergessen.",
-          "vergessen will."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Warum gibt es kaum noch Zeitzeugen? – Weil die meisten schon …",
-         "optionen": [
-          "gestorben sind.",
-          "sind gestorben."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (06.12.): Warum? – Weil … + Verb am Ende."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wetter",
-     "titel": "Österreich: Wintereinbruch mit viel Neuschnee erwartet",
-     "text": "Nach ein paar ruhigen Tagen mit Nebel und Sonne steht Österreich offenbar ein kräftiger Wintereinbruch bevor. Laut mehreren Wetterprognosen soll ab Dienstag oder Mittwoch ein Tief über dem Mittelmeer feuchte Luft nach Mitteleuropa schicken. Gleichzeitig strömt kalte Luft ins Land – eine Kombination, die viel Schnee bringen kann.\n\nIn den Alpen sind regional bis zu einem Meter Neuschnee möglich, besonders am Arlberg und zwischen dem Tiroler Unterland und der Obersteiermark. Selbst in Wien könnten bis zu zehn Zentimeter fallen. In tiefen Tälern wie dem Inntal ist dagegen auch Regen möglich. Die Meteorologen betonen allerdings, dass die Prognose noch unsicher ist: Alles hängt davon ab, welchen Weg das Tief nimmt und wie stark es wird.",
-     "vokabeln": [
-      {
-       "de": "bevorstehen",
-       "im_text": "bevor",
-       "erkl": "bald passieren"
-      },
-      {
-       "de": "der Wintereinbruch",
-       "im_text": "Wintereinbruch",
-       "erkl": "plötzlicher Beginn von kaltem Winterwetter mit Schnee"
-      },
-      {
-       "de": "strömen",
-       "im_text": "strömt",
-       "erkl": "sich in großer Menge bewegen, fließen"
-      },
-      {
-       "de": "die Kombination",
-       "im_text": "Kombination",
-       "erkl": "eine Verbindung von zwei oder mehr Dingen"
-      },
-      {
-       "de": "das Tal",
-       "im_text": "Tälern",
-       "erkl": "das tiefe Land zwischen Bergen"
-      },
-      {
-       "de": "betonen",
-       "im_text": "betonen",
-       "erkl": "etwas besonders deutlich sagen"
-      },
-      {
-       "de": "abhängen von",
-       "im_text": "hängt davon ab",
-       "erkl": "durch etwas bestimmt werden"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was bringt das Tief über dem Mittelmeer?",
-       "optionen": [
-        "trockene Luft",
-        "feuchte Luft",
-        "warme Sonne"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "In Wien sind bis zu einem Meter Neuschnee möglich.",
-       "richtig": false,
-       "erkl": "In Wien sind es höchstens etwa zehn Zentimeter."
-      },
-      {
-       "typ": "rf",
-       "aussage": "In tiefen Tälern kann es auch regnen.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wovon hängt ab, wie viel Schnee kommt?",
-       "loesung": "Davon, welchen Weg das Tief nimmt und wie stark es wird."
-      }
-     ],
-     "diskussion": [
-      "Du fährst bald Ski: Freust du dich über den Neuschnee oder macht er dir eher Sorgen?",
-      "Wie bereitet man sich auf starken Schneefall vor?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: -ung, -heit, -keit",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "unsicher → die ___",
-         "loesung": [
-          "Unsicherheit"
-         ]
-        },
-        {
-         "text": "feucht → die ___",
-         "loesung": [
-          "Feuchtigkeit"
-         ]
-        },
-        {
-         "text": "möglich → die ___",
-         "loesung": [
-          "Möglichkeit"
-         ]
-        },
-        {
-         "text": "warnen → die ___",
-         "loesung": [
-          "Warnung"
-         ]
-        }
-       ],
-       "regel": "-heit/-keit aus Adjektiven (unsicher → Unsicherheit, möglich → Möglichkeit), -ung aus Verben (warnen → Warnung). Alle feminin."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden: Präpositionen",
-       "anweisung": "In jedem Satz ist ein Wort falsch.",
-       "items": [
-        {
-         "woerter": [
-          "Ein",
-          "Tief",
-          "über",
-          "das",
-          "Mittelmeer",
-          "bringt",
-          "feuchte",
-          "Luft."
-         ],
-         "fehler": 3,
-         "korrektur": "Ein Tief über dem Mittelmeer bringt feuchte Luft.",
-         "erkl": "über + Dativ (wo?): über dem Mittelmeer."
-        },
-        {
-         "woerter": [
-          "Kalte",
-          "Luft",
-          "strömt",
-          "in",
-          "dem",
-          "Land."
-         ],
-         "fehler": 4,
-         "korrektur": "Kalte Luft strömt in das Land (ins Land).",
-         "erkl": "in + Akkusativ (wohin?): in das Land."
-        },
-        {
-         "woerter": [
-          "Nach",
-          "ein",
-          "paar",
-          "ruhigen",
-          "Tage",
-          "kommt",
-          "der",
-          "Winter."
-         ],
-         "fehler": 4,
-         "korrektur": "Nach ein paar ruhigen Tagen kommt der Winter.",
-         "erkl": "nach + Dativ: Plural mit -n (Tagen)."
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "glatt, Knochenbruch, Reparatur (Wiederholung)",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Pass auf, die Straße ist …!",
-         "optionen": [
-          "glatt",
-          "still"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wer auf dem Eis stürzt, kann einen … bekommen.",
-         "optionen": [
-          "Knochenbruch",
-          "Klingel"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Meine Ski sind kaputt. Sie brauchen eine …",
-         "optionen": [
-          "Glocke",
-          "Reparatur"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Wiederholung (06.12.): glatt (Eis), der Knochenbruch, die Reparatur (-tur → immer feminin)."
-      }
-     ]
-    },
-    {
-     "kategorie": "Natur",
-     "titel": "Malediven: Erste bestätigte Kinderstube für Mantas",
-     "text": "Auf den Malediven hat ein Forschungsteam zum ersten Mal offiziell eine Kinderstube für Riffmantas nachgewiesen. Die Lagune Maamunagau im Norden des Inselstaates erfüllt alle drei Kriterien, die Fachleute für eine solche Kinderstube festgelegt haben. Weltweit sind damit nur sechs bestätigte Kinderstuben dieser Art bekannt. Die Ergebnisse wurden im „Journal of Fish Biology“ veröffentlicht.\n\nDie Forschenden haben in dem Gebiet 354 einzelne Mantas identifiziert, darunter 42 Tiere im ersten Lebensjahr und 146 Jungtiere. So viele junge Mantas wurden an einem solchen Ort noch nie gezählt. Da die Malediven die größte bekannte Population von Riffmantas haben, empfiehlt das Team besseren Schutz: Boote sollen in der Lagune langsamer fahren, und die Zahl der Boote soll begrenzt werden.",
-     "vokabeln": [
-      {
-       "de": "nachweisen",
-       "im_text": "nachgewiesen",
-       "erkl": "mit Fakten zeigen, dass etwas stimmt"
-      },
-      {
-       "de": "erfüllen",
-       "im_text": "erfüllt",
-       "erkl": "hier: allen Bedingungen entsprechen"
-      },
-      {
-       "de": "das Kriterium",
-       "im_text": "Kriterien",
-       "erkl": "eine Bedingung, nach der man etwas beurteilt"
-      },
-      {
-       "de": "veröffentlichen",
-       "im_text": "veröffentlicht",
-       "erkl": "für alle zugänglich machen, z. B. in einer Zeitschrift"
-      },
-      {
-       "de": "identifizieren",
-       "im_text": "identifiziert",
-       "erkl": "genau erkennen, wer jemand ist"
-      },
-      {
-       "de": "der Schutz",
-       "im_text": "Schutz",
-       "erkl": "Maßnahmen gegen Gefahr"
-      },
-      {
-       "de": "begrenzen",
-       "im_text": "begrenzt",
-       "erkl": "eine Grenze festlegen, nicht mehr erlauben als …"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele bestätigte Kinderstuben für Riffmantas gibt es weltweit?",
-       "optionen": [
-        "drei",
-        "sechs",
-        "42"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Forschenden haben in der Lagune nur erwachsene Mantas gefunden.",
-       "richtig": false,
-       "erkl": "Darunter waren 42 Tiere im ersten Lebensjahr und 146 Jungtiere."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Malediven haben die größte bekannte Population von Riffmantas.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was empfiehlt das Team zum Schutz der Mantas?",
-       "loesung": "Boote sollen in der Lagune langsamer fahren, und die Zahl der Boote soll begrenzt werden."
-      }
-     ],
-     "diskussion": [
-      "Darf Tourismus der Natur schaden, wenn er den Menschen vor Ort Geld bringt?",
-      "Welches Tier würdest du gern einmal in freier Natur sehen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Schreib das Partizip II.",
-       "items": [
-        {
-         "text": "Die Forscher haben die Lagune genau ___. (untersuchen)",
-         "loesung": [
-          "untersucht"
-         ]
-        },
-        {
-         "text": "Sie haben 354 Mantas ___. (zählen)",
-         "loesung": [
-          "gezählt"
-         ]
-        },
-        {
-         "text": "Viele junge Mantas sind in der Lagune ___. (aufwachsen)",
-         "loesung": [
-          "aufgewachsen"
-         ]
-        },
-        {
-         "text": "Das Team hat die Ergebnisse ___. (veröffentlichen)",
-         "loesung": [
-          "veröffentlicht"
-         ]
-        }
-       ],
-       "regel": "Verben auf -ieren und mit untrennbarer Vorsilbe (unter-, ver-) haben kein ge-. Trennbare Verben: auf-ge-wachsen."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Nomen und Verb",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Schutz",
-         "schützen"
-        ],
-        [
-         "die Zählung",
-         "zählen"
-        ],
-        [
-         "der Nachweis",
-         "nachweisen"
-        ],
-        [
-         "die Forschung",
-         "forschen"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "Wähle die richtige Wortstellung.",
-       "items": [
-        {
-         "text": "Die Lagune ist wichtig, weil dort viele junge Mantas …",
-         "optionen": [
-          "aufwachsen.",
-          "wachsen auf."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Das Team empfiehlt, dass Boote dort langsamer …",
-         "optionen": [
-          "sollen fahren.",
-          "fahren sollen."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Es ist das erste Mal, dass man auf den Malediven eine Kinderstube …",
-         "optionen": [
-          "hat nachgewiesen.",
-          "nachgewiesen hat."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Im Nebensatz (weil, dass, wenn …) steht das konjugierte Verb am Ende. Trennbare Verben bleiben dann zusammen (aufwachsen)."
-      }
      ]
     }
    ]
