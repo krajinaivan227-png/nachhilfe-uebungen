@@ -1041,6 +1041,152 @@ window.HEFT = {
           uebers: { en: "Write 4 sentences about your day yesterday." }
         }
       ]
+    },
+    {
+      id: "2026-12-17",
+      titel: "Weihnachten, welcher/welche/welches, Nachbarschaft, scharf",
+      vokabeln: [
+        { de: "(das) Weihnachten", en: "Christmas", fr: "Noël", beispiel: "Zu Weihnachten esse ich mit meiner Familie." },
+        { de: "das Weihnachtsgeschenk", en: "the Christmas present", fr: "le cadeau de Noël", beispiel: "Mein Weihnachtsgeschenk ist ein neues Handy." },
+        { de: "der Weihnachtsmann", en: "Santa Claus", fr: "le père Noël", beispiel: "Der Weihnachtsmann bringt die Geschenke." },
+        { de: "der Weihnachtsmarkt", en: "the Christmas market", fr: "le marché de Noël", beispiel: "Am Freitag gehe ich auf den Weihnachtsmarkt." },
+        { de: "der Nachbar / die Nachbarin", en: "the neighbour (man / woman)", fr: "le voisin / la voisine", beispiel: "Meine Nachbarin ist sehr nett." },
+        { de: "die Nachbarschaft", en: "the neighbourhood", fr: "le voisinage, le quartier", beispiel: "Meine Nachbarschaft ist ruhig." },
+        { de: "scharf", en: "spicy", fr: "épicé", beispiel: "Das Curry ist sehr scharf." },
+        { de: "bestellen", en: "to order", fr: "commander", beispiel: "Ich habe die Jacke online bestellt." },
+        { de: "Was ich sagen will, …", en: "What I want to say …", fr: "Ce que je veux dire …", beispiel: "Was ich sagen will: Das Essen war super." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["das Weihnachtsgeschenk", "the Christmas present"], ["der Weihnachtsmann", "Santa Claus"], ["der Weihnachtsmarkt", "the Christmas market"], ["die Nachbarschaft", "the neighbourhood"]],
+          regel: "Vier Wörter aus der Stunde. Weihnachts- + Nomen: Der Artikel kommt vom letzten Wort.",
+          uebers: { en: "Match the German words with the English words." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "___ Pullover gefällt dir?",
+          optionen: ["Welche", "Welcher", "Welches"], richtig: 1,
+          regel: "der Pullover → welcher Pullover.",
+          uebers: { en: "Choose the correct form of \"which\"." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "___ Jacke hast du gekauft?",
+          optionen: ["Welcher", "Welches", "Welche"], richtig: 2,
+          regel: "die Jacke → welche Jacke (auch im Akkusativ: welche).",
+          uebers: { en: "Choose the correct form of \"which\"." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "___ Geschenk möchtest du zu Weihnachten?",
+          optionen: ["Welches", "Welchen", "Welche"], richtig: 0,
+          regel: "das Geschenk → welches Geschenk.",
+          uebers: { en: "Choose the correct form of \"which\"." }
+        },
+        {
+          typ: "mc", stufe: 3,
+          frage: "In ___ Geschäft hast du die Jacke gekauft?",
+          optionen: ["welches", "welcher", "welchem"], richtig: 2,
+          regel: "in + Dativ (wo?): das Geschäft → in welchem Geschäft.",
+          uebers: { en: "Choose the correct form (\"in which shop\")." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ich habe die Jacke online ___. (bestellen)",
+          antworten: ["bestellt"],
+          regel: "bestellen → bestellt (kein ge-, weil das Verb mit be- beginnt).",
+          uebers: { en: "Fill in the past participle (\"ordered\")." }
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Ich", "habe", "ihn", "online", "bestellt"],
+          loesung: "Ich habe ihn online bestellt",
+          regel: "Perfekt: habe auf Position 2, das Partizip (bestellt) am Ende.",
+          uebers: { en: "Put the words in the correct order (\"I ordered it online\")." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Hast du schon Momos ___? (essen)",
+          antworten: ["gegessen"],
+          regel: "essen → ich habe gegessen.",
+          uebers: { en: "Fill in the past participle (\"eaten\")." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Nein, ich habe Momos ___ nicht gegessen.",
+          optionen: ["schon", "noch", "mehr"], richtig: 1,
+          regel: "noch nicht = not yet.",
+          uebers: { en: "Choose the correct word (\"not yet\")." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Meine ___ wohnt neben mir. Sie ist sehr nett.",
+          optionen: ["Nachbar", "Nachbarschaft", "Nachbarin"], richtig: 2,
+          regel: "der Nachbar = Mann, die Nachbarin = Frau, die Nachbarschaft = neighbourhood.",
+          uebers: { en: "Choose the correct word (a woman who lives next to me)." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Das Curry ist sehr ___. Ich brauche Wasser! (spicy)",
+          antworten: ["scharf"],
+          regel: "scharf = spicy.",
+          uebers: { en: "Fill in the German word for \"spicy\"." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Am Freitag gehe ich auf den ___. (Christmas market)",
+          antworten: ["Weihnachtsmarkt"],
+          regel: "der Weihnachtsmarkt; auf den Weihnachtsmarkt gehen (wohin? → Akkusativ).",
+          uebers: { en: "Fill in the German word for \"Christmas market\"." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Mbappé hat das Tor ___.",
+          optionen: ["getroffen", "getrefft", "treffen"], richtig: 0,
+          regel: "Wiederholung (10.12.): treffen → getroffen; das Tor treffen = to score.",
+          uebers: { en: "Choose the correct past participle." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Österreich ist ein sicheres Land. ___ wohne ich gern hier.",
+          optionen: ["Weil", "Deshalb", "Dass"], richtig: 1,
+          regel: "Wiederholung (10.12.): deshalb = therefore; danach kommt sofort das Verb: Deshalb wohne ich …",
+          uebers: { en: "Choose the correct word (\"therefore\")." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Im Sommer liege ich gern am ___.",
+          optionen: ["Tor", "Strand", "Ende"], richtig: 1,
+          regel: "Wiederholung (10.12.): der Strand = the beach.",
+          uebers: { en: "Choose the correct word (\"beach\")." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Gestern habe ich zu viel getrunken. Heute habe ich einen ___. (hangover)",
+          antworten: ["Kater"],
+          regel: "Wiederholung (27.11.): der Kater = the hangover (und auch: the male cat).",
+          uebers: { en: "Fill in the German word for \"hangover\"." }
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Wie verbringst du Weihnachten oder die Feiertage? Erzähle 4 Sätze: Was isst du? Welches Geschenk möchtest du? Gehst du auf einen Weihnachtsmarkt?",
+          hinweis: "Zu Weihnachten … / Ich möchte … / Was ich sagen will: …",
+          uebers: { en: "How do you spend Christmas or the holidays? Say 4 sentences. Record yourself and listen." }
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Schreibe 4–5 Sätze über deine Nachbarschaft und dein Lieblingsessen.",
+          checkliste: [
+            "Ich habe Nachbar, Nachbarin oder Nachbarschaft benutzt.",
+            "Ich habe eine Frage mit welcher / welche / welches geschrieben.",
+            "Ich habe einen Satz im Perfekt geschrieben (ich habe … gegessen / bestellt).",
+            "Ich habe das Wort scharf benutzt."
+          ],
+          muster: "Meine Nachbarschaft ist ruhig und international. Mein Nachbar kocht sehr scharf. Gestern habe ich bei ihm Curry gegessen. Welches Essen magst du am liebsten? Ich bestelle oft Döner online.",
+          uebers: { en: "Write 4–5 sentences about your neighbourhood and your favourite food." }
+        }
+      ]
     }
   ]
 };

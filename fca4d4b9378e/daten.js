@@ -2955,6 +2955,139 @@ window.HEFT = {
           muster: "Am gestrigen Samstag war ich in einem Restaurant in der Altstadt. Es gab zu viel Auswahl: Die Speisekarte hatte vier Seiten. Leider kamen viele Speisen aus dem Gefrierschrank. Der Fisch war trocken, aber der Nachtisch war gut. Bevor ich bestellt habe, habe ich die Bewertungen gelesen. Mein Eindruck war trotzdem nicht sehr positiv."
         }
       ]
+    },
+    {
+      id: "2026-12-17",
+      titel: "damit, jemanden bitten … zu tun, deshalb – kennen, kennenlernen, vor, seit",
+      vokabeln: [
+        { de: "sich langweilen", en: "to be bored", fr: "s'ennuyer", beispiel: "Ohne Handy langweile ich mich im Zug." },
+        { de: "damit", en: "so that", fr: "pour que", beispiel: "Ich erkläre es dir noch einmal, damit du es verstehst." },
+        { de: "jemanden bitten, etwas zu tun", en: "to ask someone to do something", fr: "demander à qn de faire qc", beispiel: "Ich bitte dich, mir die Mitschrift zu schicken." },
+        { de: "deshalb / deswegen", en: "that's why", fr: "c'est pourquoi", beispiel: "Der Druck war hoch, deshalb war ich nervös." },
+        { de: "sich räuspern", en: "to clear one's throat", fr: "se racler la gorge", beispiel: "Vor der Rede räuspere ich mich." },
+        { de: "kennenlernen", en: "to get to know, to meet", fr: "faire connaissance", beispiel: "Ich lerne jeden Tag neue Menschen kennen." },
+        { de: "vor (+ Dativ)", en: "ago", fr: "il y a", beispiel: "Ich bin vor drei Jahren in Hamburg gewesen." },
+        { de: "seit (+ Dativ)", en: "since, for", fr: "depuis", beispiel: "Ich kenne dich seit acht Monaten." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["sich langweilen", "s'ennuyer"], ["sich räuspern", "se racler la gorge"], ["kennenlernen", "faire connaissance"], ["damit", "pour que"], ["deswegen", "c'est pourquoi"]],
+          regel: "Fünf Wörter aus der Stunde."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Im Zug ohne Handy langweile ich ___.",
+          optionen: ["mir", "mich", "sich"], richtig: 1,
+          regel: "sich langweilen ist reflexiv mit Akkusativ: ich langweile mich, du langweilst dich."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Bevor ich spreche, ___ ich mich. (se racler la gorge)",
+          antworten: ["räuspere"],
+          regel: "sich räuspern: ich räuspere mich, du räusperst dich."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich erkläre es dir noch einmal, ___ du es verstehst.",
+          optionen: ["deshalb", "damit", "weil"], richtig: 1,
+          regel: "damit = pour que (Ziel). Nebensatz: Das Verb steht am Ende (… damit du es verstehst)."
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Ich", "bete", "für", "dich", ",", "damit", "du", "beim", "Test", "erfolgreich", "bist", "."],
+          loesung: "Ich bete für dich , damit du beim Test erfolgreich bist .",
+          regel: "Nach damit steht das Verb am Ende: …, damit du erfolgreich bist."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich bitte dich, mir die Mitschrift ___.",
+          optionen: ["schicken", "zu schicken", "zu geschickt"], richtig: 1,
+          regel: "jemanden bitten, etwas zu tun: zu + Infinitiv steht am Ende."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ich bitte ___, mir zu helfen. (toi)",
+          antworten: ["dich"],
+          regel: "bitten + Akkusativ: Ich bitte dich / ihn / meinen Freund."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Letzte Woche war der Druck sehr hoch, deshalb ___ am Mittwoch nervös.",
+          optionen: ["du warst", "warst du", "warst"], richtig: 1,
+          regel: "deshalb / deswegen steht auf Position 1 → das Verb kommt auf Position 2, danach das Subjekt: deshalb warst du …"
+        },
+        {
+          typ: "mc", stufe: 3,
+          frage: "Welcher Satz ist richtig?",
+          optionen: ["Ich war müde, das ist warum ich geschlafen habe.", "Ich war müde, deswegen ich habe geschlafen.", "Ich war müde, deswegen habe ich geschlafen."], richtig: 2,
+          regel: "„das ist warum“ ist eine wörtliche Übersetzung von „c'est pourquoi“. Auf Deutsch sagt man deshalb / deswegen + Verb auf Position 2."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich habe dich ___ acht Monaten kennengelernt.",
+          optionen: ["seit", "vor", "für"], richtig: 1,
+          regel: "vor + Dativ = il y a: ein Moment in der Vergangenheit, der vorbei ist (Perfekt)."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich kenne dich ___ acht Monaten.",
+          optionen: ["vor", "seit", "von"], richtig: 1,
+          regel: "seit + Dativ = depuis: Es dauert bis heute, deshalb steht das Verb im Präsens (ich kenne)."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "An der Uni lerne ich jeden Tag neue Menschen ___. (faire connaissance)",
+          antworten: ["kennen"],
+          regel: "kennenlernen ist trennbar: ich lerne … kennen."
+        },
+        {
+          typ: "luecke", stufe: 3,
+          text: "Wir haben uns vor drei Jahren ___. (kennenlernen, Partizip)",
+          antworten: ["kennengelernt"],
+          regel: "kennenlernen → Partizip kennengelernt (ge- steht vor „lernt“)."
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Wiederholung (15.12.): Am Montag war der ___ sehr hoch. (pression)",
+          antworten: ["Druck"],
+          regel: "Wiederholung (15.12.): der Druck = la pression (drucken → der Druck, der Eindruck, der Ausdruck)."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Wiederholung (15.12.): Ich widerspreche ___ Chef nie.",
+          optionen: ["meinen", "meinem", "mein"], richtig: 1,
+          regel: "Wiederholung (15.12.): widersprechen + Dativ: meinem Chef."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Wiederholung (11.12.): Am ___ Montag war ich in der Bibliothek. (hier)",
+          antworten: ["gestrigen"],
+          regel: "Wiederholung (11.12.): am gestrigen / heutigen / morgigen + Tag (Dativ, Endung -en)."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wiederholung (10.12.): Im Winter fahre ich ___ Österreich.",
+          optionen: ["nach", "zu", "in"], richtig: 0,
+          regel: "Wiederholung (10.12.): nach + Länder und Städte ohne Artikel."
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Erzähle: Wann und wo hast du einen guten Freund oder eine gute Freundin kennengelernt? Seit wann kennt ihr euch? Nimm dich auf und höre dich an.",
+          hinweis: "Ich habe … vor … kennengelernt. / Ich kenne … seit … / Deshalb …"
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Schreibe einem Freund vor seiner Prüfung eine kurze Nachricht (5–7 Sätze). Mach ihm Mut und bitte ihn um etwas.",
+          checkliste: [
+            "Ich habe einen Satz mit damit geschrieben (Verb am Ende).",
+            "Ich habe jemanden bitten, etwas zu tun benutzt.",
+            "Ich habe deshalb oder deswegen benutzt (Verb auf Position 2).",
+            "Ich habe vor oder seit richtig benutzt."
+          ],
+          muster: "Hallo Paul, morgen hast du deine Prüfung. Ich kenne dich seit vielen Jahren, deshalb weiß ich: Du schaffst das! Vor zwei Jahren hatte ich auch viel Druck, aber am Ende war alles gut. Schlaf heute gut, damit du morgen fit bist. Ich bitte dich, mir nach der Prüfung eine Nachricht zu schicken. Viel Erfolg!"
+        }
+      ]
     }
   ]
 };
