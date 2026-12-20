@@ -4,6 +4,906 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-20",
+   "nachrichten": [
+    {
+     "kategorie": "Welt",
+     "titel": "UNO vor dem Jahreswechsel: Übergangslösung für die Guterres-Nachfolge?",
+     "text": "Am 31. Dezember endet die zweite Amtszeit von UN-Generalsekretär António Guterres – doch eine Nachfolge ist nicht in Sicht. Der Sicherheitsrat hat inzwischen elf informelle Probeabstimmungen abgehalten, ohne sich auf eine Empfehlung zu einigen. Für eine solche Empfehlung braucht es mindestens neun Ja-Stimmen und kein Veto eines ständigen Mitglieds.\n\nAm weitesten vorn liegt die Costa-Ricanerin Rebeca Grynspan, die derzeit die UN-Handelsorganisation leitet. Sie wäre die erste Frau an der Spitze der Vereinten Nationen. Zwei der fünf Vetomächte haben sich jedoch gegen sie ausgesprochen.\n\nGuterres selbst hält eine Übergangslösung inzwischen für wahrscheinlich. Diplomaten zufolge könnte die langjährige UN-Managerin Catherine Pollard aus Guyana die Organisation zunächst für rund zwei Monate kommissarisch führen. Offiziell beschlossen ist das allerdings nicht; neben dem Sicherheitsrat müsste auch die Generalversammlung zustimmen. Die Zeit drängt: Bis zum Jahresende bleiben nur noch elf Tage. Beobachter sehen in der Blockade ein weiteres Zeichen dafür, wie tief die Gräben zwischen den Großmächten derzeit sind.",
+     "vokabeln": [
+      {
+       "de": "in Sicht sein",
+       "im_text": "in Sicht",
+       "erkl": "bald erreichbar oder zu erwarten sein"
+      },
+      {
+       "de": "abhalten",
+       "im_text": "abgehalten",
+       "erkl": "eine Sitzung oder Abstimmung stattfinden lassen"
+      },
+      {
+       "de": "die Empfehlung",
+       "im_text": "Empfehlung",
+       "erkl": "ein Vorschlag, was man tun oder wählen soll"
+      },
+      {
+       "de": "sich aussprechen gegen",
+       "im_text": "ausgesprochen",
+       "erkl": "öffentlich sagen, dass man etwas nicht will"
+      },
+      {
+       "de": "kommissarisch",
+       "im_text": "kommissarisch",
+       "erkl": "vorübergehend, bis eine endgültige Lösung gefunden ist"
+      },
+      {
+       "de": "die Blockade",
+       "im_text": "Blockade",
+       "erkl": "eine Situation, in der nichts vorangeht, weil jemand es verhindert"
+      },
+      {
+       "de": "der Graben",
+       "im_text": "Gräben",
+       "erkl": "hier: ein tiefer Unterschied oder Konflikt zwischen Gruppen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was braucht es für eine Empfehlung des Sicherheitsrats?",
+       "optionen": [
+        "fünf Ja-Stimmen",
+        "mindestens neun Ja-Stimmen und kein Veto",
+        "die Zustimmung von Guterres"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Rebeca Grynspan leitet derzeit die UN-Handelsorganisation.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Übergangslösung mit Catherine Pollard ist offiziell beschlossen.",
+       "richtig": false,
+       "erkl": "Sie wird nur von Diplomaten genannt; beschlossen ist noch nichts."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was sagt die Blockade laut Beobachtern über die Weltpolitik aus?",
+       "loesung": "Dass die Gräben bzw. Konflikte zwischen den Großmächten derzeit sehr tief sind."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Verben mit Präpositionen",
+       "anweisung": "Ergänze die Präposition.",
+       "items": [
+        {
+         "text": "Der Rat konnte sich nicht ___ eine Kandidatin einigen.",
+         "loesung": [
+          "auf"
+         ]
+        },
+        {
+         "text": "Zwei Vetomächte haben sich ___ Grynspan ausgesprochen.",
+         "loesung": [
+          "gegen"
+         ]
+        },
+        {
+         "text": "Viele Staaten warten ___ eine Entscheidung.",
+         "loesung": [
+          "auf"
+         ]
+        },
+        {
+         "text": "Die Lösung hängt ___ den Großmächten ab.",
+         "loesung": [
+          "von"
+         ]
+        },
+        {
+         "text": "Beobachter warnen ___ einer langen Blockade.",
+         "loesung": [
+          "vor"
+         ]
+        }
+       ],
+       "regel": "sich einigen auf + Akk., sich aussprechen gegen + Akk., warten auf + Akk., abhängen von + Dat., warnen vor + Dat."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Genitiv-Präpositionen",
+       "anweisung": "Wähle die passende Präposition.",
+       "items": [
+        {
+         "text": "… der Blockade gibt es noch keine Nachfolge.",
+         "optionen": [
+          "Trotz",
+          "Wegen",
+          "Während"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "… elf Abstimmungen gibt es kein Ergebnis.",
+         "optionen": [
+          "Trotz",
+          "Wegen",
+          "Innerhalb"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "… der Übergangszeit soll weiter gesucht werden.",
+         "optionen": [
+          "Trotz",
+          "Während",
+          "Statt"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Entscheidung soll … weniger Wochen fallen.",
+         "optionen": [
+          "innerhalb",
+          "wegen",
+          "trotz"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "wegen (Grund), trotz (Gegensatz), während (Zeit), innerhalb (Zeitraum) + Genitiv."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "kommissarisch",
+         "vorübergehend, bis eine feste Lösung da ist"
+        ],
+        [
+         "die Blockade",
+         "Stillstand, weil jemand etwas verhindert"
+        ],
+        [
+         "die Empfehlung",
+         "ein Vorschlag, was man wählen soll"
+        ],
+        [
+         "in Sicht sein",
+         "bald zu erwarten sein"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Ist das Vetorecht der fünf ständigen Mitglieder noch zeitgemäß?",
+      "Was würde es bedeuten, wenn erstmals eine Frau die UNO führt?",
+      "Ist die UNO in der heutigen Weltlage überhaupt noch handlungsfähig?"
+     ]
+    },
+    {
+     "kategorie": "Europa",
+     "titel": "EU-Erweiterung: Ungarn gibt nach – Ukraine und Moldau verhandeln über alle Bereiche",
+     "text": "Für die Ukraine und die Republik Moldau ist es ein symbolischer Durchbruch: In dieser Woche hat die Europäische Union mit beiden Ländern auch die letzten noch ausstehenden Verhandlungsbereiche eröffnet. Damit wird nun über sämtliche Politikfelder gesprochen, die ein Beitrittskandidat erfüllen muss – von Rechtsstaatlichkeit und Justiz bis hin zu Landwirtschaft und Umwelt.\n\nMöglich wurde der Schritt, weil Ungarn seinen langjährigen Widerstand aufgegeben hat. Budapest hatte seine Zustimmung an bessere Rechte für die ungarische Minderheit in der Westukraine geknüpft. Das ukrainische Parlament hat inzwischen ein entsprechendes Gesetz verabschiedet. Für Kiew und Chișinău ist das vor allem ein wichtiges politisches Signal.\n\nAm Ziel sind die beiden Länder damit noch lange nicht. Sie müssen umfangreiche Reformen umsetzen, etwa im Kampf gegen Korruption, und am Ende müssen alle 27 Mitgliedstaaten dem Beitritt zustimmen. Offen ist außerdem, wie die Ukraine finanziell weiter unterstützt wird: Eine Entscheidung über neue Kredite für 2027 haben die Staats- und Regierungschefs auf Januar verschoben.",
+     "vokabeln": [
+      {
+       "de": "der Durchbruch",
+       "im_text": "Durchbruch",
+       "erkl": "ein wichtiger Erfolg nach langer Zeit ohne Fortschritt"
+      },
+      {
+       "de": "ausstehen",
+       "im_text": "ausstehenden",
+       "erkl": "noch fehlen, noch nicht erledigt sein"
+      },
+      {
+       "de": "sämtlich",
+       "im_text": "sämtliche",
+       "erkl": "alle, ohne Ausnahme"
+      },
+      {
+       "de": "knüpfen an",
+       "im_text": "geknüpft",
+       "erkl": "zur Bedingung machen"
+      },
+      {
+       "de": "verabschieden",
+       "im_text": "verabschiedet",
+       "erkl": "hier: ein Gesetz offiziell beschließen"
+      },
+      {
+       "de": "umfangreich",
+       "im_text": "umfangreiche",
+       "erkl": "groß, mit vielen Teilen"
+      },
+      {
+       "de": "verschieben",
+       "im_text": "verschoben",
+       "erkl": "auf einen späteren Zeitpunkt legen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Woran hatte Ungarn seine Zustimmung geknüpft?",
+       "optionen": [
+        "an niedrigere Zölle",
+        "an bessere Rechte für die ungarische Minderheit",
+        "an mehr Geld aus Brüssel"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Ukraine und Moldau verhandeln jetzt über alle Politikfelder.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Über neue Kredite für die Ukraine wurde bereits endgültig entschieden.",
+       "richtig": false,
+       "erkl": "Die Entscheidung wurde auf Januar verschoben."
+      },
+      {
+       "typ": "offen",
+       "frage": "Welche Hürden gibt es noch bis zum Beitritt? Nenne zwei.",
+       "loesung": "umfangreiche Reformen (z. B. gegen Korruption); Zustimmung aller 27 Mitgliedstaaten"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Genitiv-Präpositionen",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "Trotz … Widerstands gab es Fortschritte.",
+         "optionen": [
+          "des langen",
+          "dem langen",
+          "den langen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Wegen … neuen Gesetzes gab Ungarn nach.",
+         "optionen": [
+          "dem",
+          "des",
+          "das"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Innerhalb … nächsten Jahre sind viele Reformen nötig.",
+         "optionen": [
+          "der",
+          "die",
+          "den"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Aufgrund … Korruption ist der Weg noch lang.",
+         "optionen": [
+          "die",
+          "der",
+          "den"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "trotz, wegen, innerhalb, aufgrund + Genitiv: des (m./n.), der (f./Pl.)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Verben mit Präpositionen",
+       "anweisung": "Ergänze die Präposition.",
+       "items": [
+        {
+         "text": "Die EU verhandelt ___ beiden Ländern.",
+         "loesung": [
+          "mit"
+         ]
+        },
+        {
+         "text": "Sie sprechen ___ die Rechtsstaatlichkeit.",
+         "loesung": [
+          "über"
+         ]
+        },
+        {
+         "text": "Budapest bestand ___ besseren Minderheitenrechten.",
+         "loesung": [
+          "auf"
+         ]
+        },
+        {
+         "text": "Die Ukraine kämpft ___ Korruption.",
+         "loesung": [
+          "gegen"
+         ]
+        }
+       ],
+       "regel": "verhandeln mit + Dat., sprechen über + Akk., bestehen auf + Dat., kämpfen gegen + Akk."
+      },
+      {
+       "typ": "fehler",
+       "titel": "„gegenüber“ mit Pronomen",
+       "anweisung": "Ein Wort steht an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Brüssel",
+          "war",
+          "gegenüber",
+          "ihnen",
+          "lange",
+          "vorsichtig."
+         ],
+         "fehler": 2,
+         "korrektur": "Brüssel war ihnen gegenüber lange vorsichtig.",
+         "erkl": "Bei Personalpronomen steht „gegenüber“ nach dem Pronomen: ihnen gegenüber. (Bei Nomen geht beides: gegenüber der Ukraine / der Ukraine gegenüber.)"
+        },
+        {
+         "woerter": [
+          "Ungarn",
+          "verhält",
+          "sich",
+          "gegenüber",
+          "ihr",
+          "jetzt",
+          "offener."
+         ],
+         "fehler": 3,
+         "korrektur": "Ungarn verhält sich ihr gegenüber jetzt offener.",
+         "erkl": "Bei Personalpronomen steht „gegenüber“ immer nach dem Pronomen: ihr gegenüber."
+        }
+       ]
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wiederholung (05.12.)",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Gesetz",
+         "eine offizielle Regel des Staates"
+        ],
+        [
+         "gesetzlich",
+         "so, wie es ein Gesetz bestimmt"
+        ],
+        [
+         "sich beschweren über",
+         "sagen, dass man mit etwas unzufrieden ist"
+        ],
+        [
+         "die Beschwerde",
+         "eine Klage über etwas, das schlecht ist"
+        ]
+       ],
+       "regel": "Wiederholung (05.12.): das Gesetz → gesetzlich; sich beschweren über + Akk. → die Beschwerde."
+      }
+     ],
+     "diskussion": [
+      "Sollte die EU vor weiteren Erweiterungen zuerst ihre eigenen Regeln reformieren?",
+      "Wie viel Einfluss sollte ein einzelner Mitgliedstaat auf solche Entscheidungen haben?",
+      "Welche Bedeutung hat der Minderheitenschutz für ein friedliches Zusammenleben?"
+     ]
+    },
+    {
+     "kategorie": "Gesundheitssystem",
+     "titel": "Pflegereform passiert den Bundesrat: Stabilisierung oder Sparpaket?",
+     "text": "Der Bundesrat hat am Freitag die Reform der sozialen Pflegeversicherung gebilligt. Da die Länderkammer den Vermittlungsausschuss nicht angerufen hat, kann das Gesetz nun ausgefertigt und verkündet werden. Der Großteil der Neuregelungen gilt ab dem 1. Januar 2027, einzelne Teile erst ab 2028.\n\nHintergrund ist die angespannte Finanzlage der Pflegeversicherung. Die Bundesregierung will mit der Reform eine drohende Milliardenlücke schließen, damit der allgemeine Beitragssatz 2027 stabil bleibt. Dafür werden unter anderem die Schwellenwerte angehoben, ab denen Menschen neu in einen Pflegegrad eingestuft werden. Betroffen sind vor allem Menschen, die ab 2027 erstmals eingestuft werden: Sie müssen einen höheren Hilfebedarf nachweisen als bisher. Das Gesetz gilt dabei nur als erste Stufe eines größeren Umbaus.\n\nIn den Ländern fielen die Reaktionen geteilt aus. Bayerns Gesundheitsministerin Judith Gerlach sprach von einem ersten Schritt, betonte aber, die eigentliche Pflegereform stehe noch aus. Aus Schleswig-Holstein kam deutlichere Kritik: Es handle sich eher um ein Sparpaket als um eine echte Reform.",
+     "vokabeln": [
+      {
+       "de": "den Vermittlungsausschuss anrufen",
+       "im_text": "Vermittlungsausschuss",
+       "erkl": "ein Gremium aus Bundestag und Bundesrat einschalten, das einen Kompromiss sucht"
+      },
+      {
+       "de": "verkünden",
+       "im_text": "verkündet",
+       "erkl": "hier: ein Gesetz offiziell veröffentlichen"
+      },
+      {
+       "de": "angespannt",
+       "im_text": "angespannte",
+       "erkl": "schwierig, mit wenig Spielraum"
+      },
+      {
+       "de": "drohend",
+       "im_text": "drohende",
+       "erkl": "so, dass etwas Negatives bald passieren könnte"
+      },
+      {
+       "de": "der Schwellenwert",
+       "im_text": "Schwellenwerte",
+       "erkl": "eine Grenze, ab der etwas gilt"
+      },
+      {
+       "de": "betroffen sein",
+       "im_text": "Betroffen",
+       "erkl": "von etwas direkt Folgen spüren"
+      },
+      {
+       "de": "geteilt",
+       "im_text": "geteilt",
+       "erkl": "hier: unterschiedlich, nicht einheitlich"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Warum kann das Gesetz jetzt verkündet werden?",
+       "optionen": [
+        "Weil der Bundesrat den Vermittlungsausschuss nicht angerufen hat.",
+        "Weil der Bundestag noch einmal abgestimmt hat.",
+        "Weil ein Gericht zugestimmt hat."
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die höheren Schwellenwerte betreffen vor allem Menschen, die ab 2027 erstmals eingestuft werden.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Alle Regeln gelten erst ab 2028.",
+       "richtig": false,
+       "erkl": "Der Großteil gilt ab dem 1. Januar 2027, nur einzelne Teile ab 2028."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was ist das Ziel der Reform?",
+       "loesung": "Eine drohende Milliardenlücke schließen, damit der allgemeine Beitragssatz 2027 stabil bleibt."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "„Wem …, der …“ – Relativsätze",
+       "anweisung": "Ergänze das passende Pronomen (wer/wem/wen bzw. der/dem/den).",
+       "items": [
+        {
+         "text": "Wem die Reform zu wenig ist, ___ fordert weitere Schritte.",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "___ schon einen Pflegegrad hat, der ist zunächst nicht betroffen.",
+         "loesung": [
+          "Wer"
+         ]
+        },
+        {
+         "text": "Wer neu einen Antrag stellt, ___ gelten strengere Grenzen.",
+         "loesung": [
+          "dem"
+         ]
+        },
+        {
+         "text": "___ die Pflege am Herzen liegt, der sollte die Debatte verfolgen.",
+         "loesung": [
+          "Wem"
+         ]
+        }
+       ],
+       "regel": "Der Kasus von wer/wem/wen kommt vom Verb im ersten Teil, der Kasus von der/dem/den vom Verb im zweiten Teil: Wem … gefällt, der … / Wer …, dem …"
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Verben mit Präpositionen",
+       "anweisung": "Wähle die richtige Präposition.",
+       "items": [
+        {
+         "text": "Viele Familien sorgen sich … ihre Angehörigen.",
+         "optionen": [
+          "um",
+          "für",
+          "über"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Manche Familien beschweren sich … die strengeren Regeln.",
+         "optionen": [
+          "auf",
+          "über",
+          "von"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Regierung reagiert … die Finanzlücke.",
+         "optionen": [
+          "auf",
+          "an",
+          "mit"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Der Beitragssatz hängt … der Finanzlage ab.",
+         "optionen": [
+          "an",
+          "von",
+          "aus"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Wiederholung (05.12.): sich sorgen um + Akk., sich beschweren über + Akk.; außerdem reagieren auf + Akk., abhängen von + Dat."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Schwellenwert",
+         "eine Grenze, ab der etwas gilt"
+        ],
+        [
+         "angespannt",
+         "schwierig, mit wenig Spielraum"
+        ],
+        [
+         "verkünden",
+         "ein Gesetz offiziell veröffentlichen"
+        ],
+        [
+         "betroffen sein",
+         "direkt Folgen spüren"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Sollte Pflege stärker über Steuern statt über Beiträge finanziert werden?",
+      "Welche Verantwortung tragen Familien, welche der Staat?",
+      "Wie wird die Pflege alter Menschen in deinem Herkunftsland organisiert?"
+     ]
+    },
+    {
+     "kategorie": "Wohnen",
+     "titel": "Neues Wohngeldgesetz: Keine Erhöhung 2027, aber auch keine großen Kürzungen",
+     "text": "Neben der Pflegereform hat der Bundesrat am Freitag auch ein neues Wohngeldgesetz gebilligt. Es tritt am 1. Januar 2027 in Kraft und betrifft Haushalte mit geringem Einkommen, die einen Zuschuss zur Miete erhalten.\n\nFür viele Betroffene ist die wichtigste Nachricht eine schlechte: Die eigentlich alle zwei Jahre vorgesehene Anpassung des Wohngelds an Mieten und Preise fällt 2027 einmalig aus. Gleichzeitig wurden einige Kürzungen, die ursprünglich geplant waren, wieder gestrichen. So bleibt etwa der Zuschuss für Heizkosten in der bisherigen Höhe erhalten.\n\nAußerdem soll das Verfahren einfacher werden, etwa beim Nachweis einer Schwerbehinderung oder Pflegebedürftigkeit. Neu ist auch, dass sehr kleine Beträge unter 15 Euro im Monat nicht mehr ausgezahlt werden. Für viele Haushalte ist die Nullrunde ein Problem, denn die Mieten steigen in vielen Städten weiter. Wer schon einen Antrag gestellt hat, über den noch nicht entschieden wurde, wird für Dezember nach altem und ab Januar nach neuem Recht berechnet.",
+     "vokabeln": [
+      {
+       "de": "der Zuschuss",
+       "im_text": "Zuschuss",
+       "erkl": "Geld, das man als Hilfe dazubekommt"
+      },
+      {
+       "de": "die Anpassung",
+       "im_text": "Anpassung",
+       "erkl": "eine Änderung, damit etwas wieder zur Situation passt"
+      },
+      {
+       "de": "ursprünglich",
+       "im_text": "ursprünglich",
+       "erkl": "am Anfang, zuerst"
+      },
+      {
+       "de": "streichen",
+       "im_text": "gestrichen",
+       "erkl": "hier: einen Plan wieder wegnehmen"
+      },
+      {
+       "de": "der Nachweis",
+       "im_text": "Nachweis",
+       "erkl": "ein Dokument, das etwas beweist"
+      },
+      {
+       "de": "die Nullrunde",
+       "im_text": "Nullrunde",
+       "erkl": "eine Zeit, in der ein Betrag nicht erhöht wird"
+      },
+      {
+       "de": "den Antrag stellen",
+       "im_text": "Antrag gestellt",
+       "erkl": "offiziell um etwas bitten, meist mit einem Formular"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was passiert 2027 mit der regelmäßigen Anpassung des Wohngelds?",
+       "optionen": [
+        "Sie fällt einmalig aus.",
+        "Sie wird verdoppelt.",
+        "Sie findet jedes Jahr statt."
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Zuschuss für Heizkosten wird halbiert.",
+       "richtig": false,
+       "erkl": "Diese Kürzung wurde gestrichen; der Heizkostenzuschuss bleibt in der bisherigen Höhe."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Beträge unter 15 Euro im Monat werden künftig nicht mehr ausgezahlt.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum ist die Nullrunde für viele Haushalte ein Problem?",
+       "loesung": "Weil die Mieten in vielen Städten weiter steigen."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Verben mit Präpositionen",
+       "anweisung": "Ergänze die Präposition.",
+       "items": [
+        {
+         "text": "Viele Haushalte sind ___ das Wohngeld angewiesen.",
+         "loesung": [
+          "auf"
+         ]
+        },
+        {
+         "text": "Mieter klagen ___ steigende Mieten.",
+         "loesung": [
+          "über"
+         ]
+        },
+        {
+         "text": "Das Amt entscheidet ___ den Antrag.",
+         "loesung": [
+          "über"
+         ]
+        },
+        {
+         "text": "Man kann sich ___ der Wohngeldstelle informieren.",
+         "loesung": [
+          "bei"
+         ]
+        }
+       ],
+       "regel": "angewiesen sein auf + Akk., klagen über + Akk., entscheiden über + Akk., sich informieren bei + Dat."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Genitiv-Präpositionen",
+       "anweisung": "Wähle die passende Präposition.",
+       "items": [
+        {
+         "text": "… der Nullrunde steigen die Mieten weiter.",
+         "optionen": [
+          "Trotz",
+          "Wegen",
+          "Statt"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "… einer Erhöhung gibt es 2027 eine Nullrunde.",
+         "optionen": [
+          "Statt",
+          "Während",
+          "Innerhalb"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "… der hohen Mieten brauchen viele Familien Hilfe.",
+         "optionen": [
+          "Trotz",
+          "Aufgrund",
+          "Statt"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "trotz (Gegensatz), statt/anstatt (Alternative), aufgrund (Grund) + Genitiv."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Zuschuss",
+         "Geld als Hilfe dazu"
+        ],
+        [
+         "die Nullrunde",
+         "keine Erhöhung"
+        ],
+        [
+         "ursprünglich",
+         "am Anfang geplant"
+        ],
+        [
+         "der Nachweis",
+         "ein Dokument als Beweis"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Wie schwierig ist es, in Gießen oder in anderen Universitätsstädten eine bezahlbare Wohnung zu finden?",
+      "Sollte der Staat Mieten stärker regulieren oder lieber mehr Wohngeld zahlen?",
+      "Welche Erfahrungen hast du mit Behörden und Anträgen in Deutschland gemacht?"
+     ]
+    },
+    {
+     "kategorie": "Gesellschaft & Kultur",
+     "titel": "Wintersonnenwende: Warum der kürzeste Tag in vielen Kulturen gefeiert wird",
+     "text": "Morgen, am Montag um 21:50 Uhr mitteleuropäischer Zeit, ist Wintersonnenwende. Die Sonne erreicht dann ihren südlichsten Punkt, und auf der Nordhalbkugel beginnt der astronomische Winter. In Mitteleuropa ist es der Tag mit dem wenigsten Tageslicht: In Wien etwa geht die Sonne gegen 7:42 Uhr auf und bereits um 16:02 Uhr wieder unter – das sind nur rund acht Stunden und zwanzig Minuten.\n\nSeit Jahrtausenden hat dieser Moment für Menschen eine besondere Bedeutung, denn ab jetzt werden die Tage wieder länger. Viele Kulturen haben die Rückkehr des Lichts deshalb mit Festen begangen. Bekannt sind etwa das germanische Julfest oder das persische Yalda, bei dem Familien die längste Nacht des Jahres gemeinsam verbringen. Auch Weihnachten liegt in dieser Zeit, und Lichter spielen in vielen religiösen Festen des Winters eine zentrale Rolle.\n\nAstronomisch betrachtet geht es zunächst nur sehr langsam bergauf: Anfangs gewinnen die Tage lediglich wenige Sekunden, im Januar dann mehrere Minuten täglich.",
+     "vokabeln": [
+      {
+       "de": "die Wintersonnenwende",
+       "im_text": "Wintersonnenwende",
+       "erkl": "der Zeitpunkt, an dem der Tag am kürzesten ist"
+      },
+      {
+       "de": "seit Jahrtausenden",
+       "im_text": "Seit Jahrtausenden",
+       "erkl": "schon seit mehreren tausend Jahren"
+      },
+      {
+       "de": "die Rückkehr",
+       "im_text": "Rückkehr",
+       "erkl": "das Zurückkommen"
+      },
+      {
+       "de": "ein Fest begehen",
+       "im_text": "begangen",
+       "erkl": "ein Fest feiern"
+      },
+      {
+       "de": "zentral",
+       "im_text": "zentrale",
+       "erkl": "sehr wichtig, im Mittelpunkt"
+      },
+      {
+       "de": "lediglich",
+       "im_text": "lediglich",
+       "erkl": "nur"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie lange ist es morgen in Wien ungefähr hell?",
+       "optionen": [
+        "rund 6 Stunden",
+        "rund 8 Stunden und 20 Minuten",
+        "rund 10 Stunden"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Bei Yalda verbringen Familien die längste Nacht des Jahres gemeinsam.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Ab Dienstag werden die Tage sofort um mehrere Minuten länger.",
+       "richtig": false,
+       "erkl": "Anfangs gewinnen die Tage nur wenige Sekunden, erst im Januar mehrere Minuten täglich."
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum haben viele Kulturen die Wintersonnenwende gefeiert?",
+       "loesung": "Weil danach die Tage wieder länger werden – man feierte die Rückkehr des Lichts."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Genitiv-Präpositionen",
+       "anweisung": "Wähle die passende Präposition.",
+       "items": [
+        {
+         "text": "… der langen Nächte feiern viele Menschen Lichterfeste.",
+         "optionen": [
+          "Während",
+          "Trotz",
+          "Statt"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "… der Kälte gehen viele zu den Weihnachtsmärkten.",
+         "optionen": [
+          "Wegen",
+          "Trotz",
+          "Innerhalb"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "… weniger Wochen gewinnen die Tage mehrere Minuten.",
+         "optionen": [
+          "Innerhalb",
+          "Statt",
+          "Trotz"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "während (Zeit), trotz (Gegensatz), innerhalb (Zeitraum) + Genitiv."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "„Wem …, der …“ – Relativsätze",
+       "anweisung": "Ergänze das passende Pronomen.",
+       "items": [
+        {
+         "text": "Wer im Winter wenig Licht bekommt, ___ fühlt sich oft müde.",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "___ die dunklen Abende gefallen, der freut sich auf Kerzen und Tee.",
+         "loesung": [
+          "Wem"
+         ]
+        },
+        {
+         "text": "Wen die Kälte stört, ___ hilft vielleicht ein Spaziergang in der Mittagssonne.",
+         "loesung": [
+          "dem"
+         ]
+        }
+       ],
+       "regel": "Wer (Nom.) / Wem (Dat.) / Wen (Akk.) richtet sich nach dem ersten Verb, der/dem/den nach dem zweiten: Wem … gefällt, der …"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (05.12.)",
+       "anweisung": "Ergänze das passende Wort.",
+       "items": [
+        {
+         "text": "In der Mensa habe ich mich mit einer Kommilitonin aus dem Iran ___ (Freunde werden, Partizip II).",
+         "loesung": [
+          "angefreundet"
+         ]
+        },
+        {
+         "text": "Sie hat mir von Yalda erzählt – ich glaube nicht, dass sie ___ hat. (lügen, Partizip II)",
+         "loesung": [
+          "gelogen"
+         ]
+        },
+        {
+         "text": "Viele Menschen machen sich im Winter Sorgen ___ ihre Gesundheit.",
+         "loesung": [
+          "um"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (05.12.): sich anfreunden mit + Dat. → hat sich angefreundet; lügen → hat gelogen; sich Sorgen machen um + Akk."
+      }
+     ],
+     "diskussion": [
+      "Welche Winter- oder Lichterfeste kennst du aus deiner Kultur?",
+      "Sind religiöse Feste in einer säkularen Gesellschaft noch wichtig? Warum (nicht)?",
+      "Wie gehst du mit den dunklen Wintermonaten um?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-14",
    "nachrichten": [
     {
@@ -1855,840 +2755,6 @@ window.NACHRICHTEN = {
          "wichtige Basisfähigkeit wie Lesen oder Rechnen"
         ]
        ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-08",
-   "nachrichten": [
-    {
-     "kategorie": "Welt",
-     "titel": "UN-Wasserkonferenz: viel Druck, wenig Verbindlichkeit",
-     "text": "Seit Dienstag tagt in Abu Dhabi die UN-Wasserkonferenz. Bis Donnerstag beraten Delegationen aus aller Welt darüber, wie sich die globale Wasserkrise eindämmen lässt. Ausgerichtet wird das Treffen gemeinsam von den Vereinigten Arabischen Emiraten und dem Senegal.\n\nDie Ausgangslage ist ernüchternd: Nach UN-Angaben haben 2,1 Milliarden Menschen keinen Zugang zu sicherem Trinkwasser, 3,4 Milliarden Menschen fehlt eine sichere Sanitärversorgung. Zwar haben zwischen 2015 und 2024 mehr als 961 Millionen Menschen neu Zugang zu sauberem Trinkwasser erhalten, doch um die Ziele bis 2030 zu erreichen, müsste sich das Tempo etwa vervierfachen. Hinzu kommt eine gewaltige Finanzierungslücke, die auf rund 6,7 Billionen US-Dollar geschätzt wird.\n\nEin rechtlich bindendes Abkommen ist in Abu Dhabi nicht vorgesehen; stattdessen sollen die Staaten freiwillige Verpflichtungen eingehen. Erst die nächste Konferenz 2028 in Duschanbe soll ein verhandeltes Abschlussdokument verabschieden. Ab 2031 will die UNO ihre Wasserkonferenzen dann alle drei Jahre abhalten. Das Treffen in Abu Dhabi ist erst die dritte Konferenz dieser Art in rund einem halben Jahrhundert.",
-     "vokabeln": [
-      {
-       "de": "tagen",
-       "im_text": "tagt",
-       "erkl": "eine Sitzung oder Konferenz abhalten"
-      },
-      {
-       "de": "eindämmen",
-       "im_text": "eindämmen",
-       "erkl": "begrenzen; verhindern, dass etwas größer wird"
-      },
-      {
-       "de": "ernüchternd",
-       "im_text": "ernüchternd",
-       "erkl": "enttäuschend, weil die Realität schlechter ist als erhofft"
-      },
-      {
-       "de": "sich vervierfachen",
-       "im_text": "vervierfachen",
-       "erkl": "viermal so groß werden"
-      },
-      {
-       "de": "die Finanzierungslücke",
-       "im_text": "Finanzierungslücke",
-       "erkl": "es fehlt Geld für etwas Geplantes"
-      },
-      {
-       "de": "eine Verpflichtung eingehen",
-       "im_text": "Verpflichtungen",
-       "erkl": "sich verbindlich zu etwas bereit erklären"
-      },
-      {
-       "de": "verabschieden",
-       "im_text": "verabschieden",
-       "erkl": "hier: offiziell beschließen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was soll in Abu Dhabi stattdessen passieren?",
-       "optionen": [
-        "ein bindendes Abkommen",
-        "freiwillige Verpflichtungen",
-        "gar nichts"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Zwischen 2015 und 2024 haben über 961 Millionen Menschen neu Zugang zu Trinkwasser erhalten.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Finanzierungslücke beträgt rund 6,7 Milliarden Dollar.",
-       "richtig": false,
-       "erkl": "Sie wird auf rund 6,7 Billionen Dollar geschätzt."
-      },
-      {
-       "typ": "offen",
-       "frage": "Was ändert sich ab 2031?",
-       "loesung": "Die UNO will die Wasserkonferenzen alle drei Jahre abhalten."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer richtet die Konferenz aus?",
-         "die Emirate und der Senegal"
-        ],
-        [
-         "Wo findet die nächste Konferenz statt?",
-         "2028 in Duschanbe"
-        ],
-        [
-         "Wie stark müsste sich das Tempo erhöhen?",
-         "etwa um das Vierfache"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Ist eine Konferenz ohne bindendes Abkommen sinnvoll?",
-      "Wer sollte die Finanzierungslücke schließen: Staaten, Unternehmen oder internationale Organisationen?",
-      "Welche Rolle spielt Wasser in der Politik deines Herkunftslandes?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Verben mit Präposition",
-       "anweisung": "Welche Präposition gehört zum Verb?",
-       "paare": [
-        [
-         "beraten",
-         "über + Akkusativ"
-        ],
-        [
-         "sich einsetzen",
-         "für + Akkusativ"
-        ],
-        [
-         "abhängen",
-         "von + Dativ"
-        ],
-        [
-         "teilnehmen",
-         "an + Dativ"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Präpositionen mit Genitiv",
-       "anweisung": "Ergänze die passende Präposition.",
-       "items": [
-        {
-         "text": "___ der hohen Kosten fehlt vielen Ländern Geld. (= wegen)",
-         "loesung": [
-          "Aufgrund",
-          "Wegen"
-         ]
-        },
-        {
-         "text": "___ eines Abkommens gibt es freiwillige Zusagen. (= anstelle)",
-         "loesung": [
-          "Statt",
-          "Anstatt",
-          "Anstelle"
-         ]
-        },
-        {
-         "text": "___ der Konferenz finden viele Gespräche statt. (= in der Zeit)",
-         "loesung": [
-          "Während"
-         ]
-        }
-       ],
-       "regel": "Präpositionen mit Genitiv: wegen, aufgrund, trotz, während, statt/anstelle, innerhalb, außerhalb."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung: sich Sorgen machen, sich beschweren",
-       "anweisung": "Ergänze die Präposition.",
-       "items": [
-        {
-         "text": "Viele Fachleute machen sich Sorgen ___ die Wasserversorgung.",
-         "loesung": [
-          "um"
-         ]
-        },
-        {
-         "text": "Einige Organisationen beschweren sich ___ das langsame Tempo.",
-         "loesung": [
-          "über"
-         ]
-        },
-        {
-         "text": "Ein Abkommen, das ___ bindend ist, gibt es nicht. (Adjektiv zu „das Gesetz“)",
-         "loesung": [
-          "gesetzlich",
-          "rechtlich"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (05.12.): sich Sorgen machen um + Akk.; sich beschweren über + Akk.; das Gesetz → gesetzlich."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "„Roman“: Ein neuer Blick ins Universum",
-     "text": "Die US-Raumfahrtbehörde NASA hat die ersten Bilder ihres neuen Weltraumteleskops „Nancy Grace Roman“ veröffentlicht. Das Observatorium war Ende August von Cape Canaveral in Florida aus gestartet; die Kosten belaufen sich auf über vier Milliarden US-Dollar. Seine Arbeitsposition liegt rund 1,5 Millionen Kilometer von der Erde entfernt, an einem Punkt, an dem es stabil um die Sonne kreisen kann.\n\nZu sehen sind unter anderem der Carinanebel, eine gewaltige Gas- und Staubwolke, in der neue Sterne entstehen, die sogenannte „Geistergalaxie“ Fornax A sowie ein Ausschnitt der Milchstraße.\n\nDie Stärke des Teleskops liegt in seinem außergewöhnlich großen Sichtfeld: Roman kann auf einer einzigen Aufnahme ein Vielfaches der Himmelsfläche erfassen, die das Hubble-Teleskop abbildet. Forschende erhoffen sich davon Tausende neu entdeckte Exoplaneten sowie neue Erkenntnisse über die Dunkle Energie, die für die beschleunigte Ausdehnung des Universums verantwortlich gemacht wird. Benannt ist das Teleskop nach der Astronomin Nancy Grace Roman, die als „Mutter des Hubble-Teleskops“ gilt. In den kommenden Jahren soll Roman große Teile des Himmels systematisch durchmustern.",
-     "vokabeln": [
-      {
-       "de": "sich belaufen auf",
-       "im_text": "belaufen",
-       "erkl": "betragen (bei Zahlen und Kosten)"
-      },
-      {
-       "de": "gewaltig",
-       "im_text": "gewaltige",
-       "erkl": "sehr groß, enorm"
-      },
-      {
-       "de": "das Sichtfeld",
-       "im_text": "Sichtfeld",
-       "erkl": "der Bereich, den man auf einmal sehen kann"
-      },
-      {
-       "de": "erfassen",
-       "im_text": "erfassen",
-       "erkl": "aufnehmen, registrieren"
-      },
-      {
-       "de": "die Erkenntnis",
-       "im_text": "Erkenntnisse",
-       "erkl": "neues Wissen, eine neue Einsicht"
-      },
-      {
-       "de": "die Ausdehnung",
-       "im_text": "Ausdehnung",
-       "erkl": "das Größerwerden, die Ausweitung"
-      },
-      {
-       "de": "gelten als",
-       "im_text": "gilt",
-       "erkl": "von vielen so gesehen werden"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wonach ist das Teleskop benannt?",
-       "optionen": [
-        "nach einer Astronomin",
-        "nach einer Stadt",
-        "nach einer Galaxie"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Roman hat ein kleineres Sichtfeld als Hubble.",
-       "richtig": false,
-       "erkl": "Es kann ein Vielfaches der Himmelsfläche erfassen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im Carinanebel entstehen neue Sterne.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was erhoffen sich die Forschenden?",
-       "loesung": "Tausende neue Exoplaneten und neue Erkenntnisse über die Dunkle Energie."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wofür wird die Dunkle Energie verantwortlich gemacht?",
-       "loesung": "Für die beschleunigte Ausdehnung des Universums."
-      }
-     ],
-     "diskussion": [
-      "Rechtfertigt der wissenschaftliche Nutzen die hohen Kosten?",
-      "Sollte Grundlagenforschung vor allem staatlich finanziert werden?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präposition",
-       "anweisung": "Ergänze die Präposition.",
-       "items": [
-        {
-         "text": "Die Forschenden erhoffen sich viel ___ dem Teleskop.",
-         "loesung": [
-          "von"
-         ]
-        },
-        {
-         "text": "Die Kosten belaufen sich ___ über vier Milliarden Dollar.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Die Dunkle Energie wird ___ die Ausdehnung verantwortlich gemacht.",
-         "loesung": [
-          "für"
-         ]
-        },
-        {
-         "text": "Das Teleskop ist ___ einer Astronomin benannt.",
-         "loesung": [
-          "nach"
-         ]
-        }
-       ],
-       "regel": "sich erhoffen von + Dat., sich belaufen auf + Akk., verantwortlich machen für + Akk., benennen nach + Dat."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wer …, der … / Wem …, der …",
-       "anweisung": "Ergänze Wer oder Wem.",
-       "items": [
-        {
-         "text": "___ sich für das All interessiert, sollte sich die Bilder ansehen.",
-         "loesung": [
-          "Wer"
-         ]
-        },
-        {
-         "text": "___ die Bilder gefallen, der wird auch die Milchstraße lieben.",
-         "loesung": [
-          "Wem"
-         ]
-        },
-        {
-         "text": "___ man die Aufnahmen zeigt, der staunt.",
-         "loesung": [
-          "Wem"
-         ]
-        }
-       ],
-       "regel": "Wer … (Nominativ), der …; Wem … (Dativ), der/dem … – das Pronomen im Hauptsatz richtet sich nach dessen Verb."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "gegenüber",
-       "anweisung": "Wähle die richtige Stellung.",
-       "items": [
-        {
-         "text": "Die NASA ist … sehr offen. (wir)",
-         "optionen": [
-          "gegenüber uns",
-          "uns gegenüber"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Viele sind … skeptisch. (das Projekt → es)",
-         "optionen": [
-          "ihm gegenüber",
-          "gegenüber ihm"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich bin … neugierig. (die Bilder → sie)",
-         "optionen": [
-          "gegenüber ihnen",
-          "ihnen gegenüber"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "gegenüber + Pronomen: nachgestellt (ihm gegenüber). Mit Nomen meist davor (gegenüber den Kunden), nachgestellt ist auch möglich."
-      }
-     ]
-    },
-    {
-     "kategorie": "Bildung",
-     "titel": "„Tumo“: Kostenloses Digital-Lernen in Potsdam",
-     "text": "In Potsdam entsteht ein neues Lernzentrum für Jugendliche: „Tumo“. Ab dem kommenden Frühjahr sollen dort Hunderte Teenager kostenlos lernen können, wie man programmiert, digitale Designs gestaltet oder Filme dreht. Das Zentrum wird im neuen Kreativquartier der Stadt eingerichtet. Seit Montag ist die Internetseite online; Jugendliche können sich bereits für kostenlose Kurse und Workshops anmelden. Ein genaues Eröffnungsdatum steht noch nicht fest.\n\nDas Konzept stammt ursprünglich aus Armenien, wo das erste Tumo-Zentrum 2011 in Jerewan eröffnet wurde. Inzwischen gibt es Tumo-Zentren in mehreren Ländern, unter anderem in Frankreich und Deutschland. Angesprochen sind vor allem Jugendliche im Alter von etwa zwölf bis 18 Jahren. Typisch ist, dass die Jugendlichen in ihrer Freizeit kommen und ihren Lernweg weitgehend selbst bestimmen: Sie arbeiten teils selbstständig am Computer, teils in Workshops mit Fachleuten.\n\nDamit greift das Angebot eine bekannte bildungspolitische Frage auf: Wie lassen sich digitale Kompetenzen vermitteln, für die im regulären Schulalltag oft zu wenig Zeit bleibt? Ob das Modell die Erwartungen erfüllt, wird sich ab dem Frühjahr zeigen.",
-     "vokabeln": [
-      {
-       "de": "einrichten",
-       "im_text": "eingerichtet",
-       "erkl": "aufbauen und ausstatten"
-      },
-      {
-       "de": "sich anmelden",
-       "im_text": "anmelden",
-       "erkl": "sich offiziell für etwas eintragen"
-      },
-      {
-       "de": "ursprünglich",
-       "im_text": "ursprünglich",
-       "erkl": "am Anfang, zuerst"
-      },
-      {
-       "de": "weitgehend",
-       "im_text": "weitgehend",
-       "erkl": "zum größten Teil"
-      },
-      {
-       "de": "aufgreifen",
-       "im_text": "greift",
-       "erkl": "ein Thema aufnehmen und behandeln"
-      },
-      {
-       "de": "vermitteln",
-       "im_text": "vermitteln",
-       "erkl": "Wissen an andere weitergeben"
-      },
-      {
-       "de": "die Erwartung",
-       "im_text": "Erwartungen",
-       "erkl": "was man hofft oder glaubt, dass passiert"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was kostet das Angebot für die Jugendlichen?",
-       "optionen": [
-        "nichts",
-        "50 Euro im Monat",
-        "das ist noch unklar"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Tumo-Konzept stammt aus Armenien.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Zentrum ist seit Montag geöffnet.",
-       "richtig": false,
-       "erkl": "Seit Montag ist nur die Internetseite online; das Zentrum startet im Frühjahr."
-      },
-      {
-       "typ": "offen",
-       "frage": "Was können Jugendliche dort lernen?",
-       "loesung": "Programmieren, digitale Designs gestalten und Filme drehen."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie lernen die Jugendlichen bei Tumo?",
-       "loesung": "Sie bestimmen ihren Lernweg weitgehend selbst, teils allein am Computer, teils in Workshops mit Fachleuten."
-      }
-     ],
-     "diskussion": [
-      "Sollte Programmieren ein Pflichtfach in der Schule sein?",
-      "Lernen Jugendliche besser, wenn sie ihren Lernweg selbst bestimmen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Verben mit Präposition",
-       "anweisung": "Welche Präposition gehört zum Verb?",
-       "paare": [
-        [
-         "sich anmelden",
-         "für + Akkusativ"
-        ],
-        [
-         "sich bewerben",
-         "um + Akkusativ"
-        ],
-        [
-         "teilnehmen",
-         "an + Dativ"
-        ],
-        [
-         "stammen",
-         "aus + Dativ"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung: Verben mit Präposition",
-       "anweisung": "Ergänze die Präposition.",
-       "items": [
-        {
-         "text": "In den Workshops kann man sich ___ anderen Jugendlichen anfreunden.",
-         "loesung": [
-          "mit"
-         ]
-        },
-        {
-         "text": "Eltern machen sich oft Sorgen ___ die Bildschirmzeit ihrer Kinder.",
-         "loesung": [
-          "um"
-         ]
-        },
-        {
-         "text": "Manche Lehrkräfte beschweren sich ___ zu wenig Zeit für digitale Themen.",
-         "loesung": [
-          "über"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (05.12.): sich anfreunden mit + Dat.; sich Sorgen machen um + Akk.; sich beschweren über + Akk."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen mit Genitiv",
-       "anweisung": "Wähle die passende Präposition.",
-       "items": [
-        {
-         "text": "… des großen Interesses gibt es schon viele Anmeldungen.",
-         "optionen": [
-          "Aufgrund",
-          "Durch"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "… des regulären Unterrichts bleibt oft wenig Zeit für Digitales.",
-         "optionen": [
-          "Außer",
-          "Innerhalb"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "… eines Schulfachs ist Tumo ein Freizeitangebot.",
-         "optionen": [
-          "Seit",
-          "Statt"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Präpositionen mit Genitiv: wegen, aufgrund, trotz, während, statt/anstelle, innerhalb, außerhalb."
-      }
-     ]
-    },
-    {
-     "kategorie": "Gesellschaft",
-     "titel": "Kalifornien: Recht auf einen Menschen am Telefon",
-     "text": "Wer bei einer Hotline anruft und nur mit einem Sprachcomputer spricht, kennt die Frustration. In Kalifornien sollen Verbraucherinnen und Verbraucher künftig einen Anspruch auf einen echten Menschen haben: Ab dem 1. Januar 2027 gilt dort der „Right to Human Customer Service Act“, auch bekannt als AB 1609. Gouverneur Gavin Newsom hat das Gesetz bereits Ende September unterzeichnet.\n\nDie Regelung betrifft allerdings nur große Unternehmen; kleinere Firmen sind ausgenommen. Im Kern geht es darum, dass Kundinnen und Kunden auf Wunsch mit einem Menschen statt mit einer Maschine sprechen können. Hintergrund ist der zunehmende Einsatz automatisierter Systeme und KI-Chatbots im Kundenservice, mit denen Unternehmen Personalkosten sparen wollen.\n\nDas Gesetz wirft grundsätzliche Fragen auf: Wie viel Automatisierung ist im Umgang mit Kundinnen und Kunden zumutbar? Und wer trägt die Kosten, wenn wieder mehr Personal eingestellt werden muss? Da Kalifornien in der Technologiebranche oft eine Vorreiterrolle spielt, dürfte die Debatte auch in anderen Regionen aufmerksam verfolgt werden. Ob die Regel tatsächlich zu besserem Service führt, wird sich erst in der Praxis zeigen.",
-     "vokabeln": [
-      {
-       "de": "der Anspruch",
-       "im_text": "Anspruch",
-       "erkl": "das Recht, etwas zu bekommen"
-      },
-      {
-       "de": "unterzeichnen",
-       "im_text": "unterzeichnet",
-       "erkl": "offiziell unterschreiben"
-      },
-      {
-       "de": "ausgenommen",
-       "im_text": "ausgenommen",
-       "erkl": "nicht betroffen; die Regel gilt nicht für sie"
-      },
-      {
-       "de": "der Einsatz",
-       "im_text": "Einsatz",
-       "erkl": "die Nutzung, die Verwendung"
-      },
-      {
-       "de": "zumutbar",
-       "im_text": "zumutbar",
-       "erkl": "so, dass man es von jemandem erwarten kann"
-      },
-      {
-       "de": "die Vorreiterrolle",
-       "im_text": "Vorreiterrolle",
-       "erkl": "man macht etwas als Erster, andere folgen"
-      },
-      {
-       "de": "verfolgen",
-       "im_text": "verfolgt",
-       "erkl": "hier: genau beobachten"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Für wen gilt das Gesetz?",
-       "optionen": [
-        "für alle Firmen",
-        "nur für große Unternehmen",
-        "nur für Behörden"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Gesetz gilt schon seit September.",
-       "richtig": false,
-       "erkl": "Unterzeichnet wurde es Ende September; es gilt ab dem 1. Januar 2027."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Gesetz ist auch als AB 1609 bekannt.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Welche grundsätzlichen Fragen wirft das Gesetz auf?",
-       "loesung": "Wie viel Automatisierung zumutbar ist und wer die Kosten für mehr Personal trägt."
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum setzen Unternehmen Chatbots ein?",
-       "loesung": "Um Personalkosten zu sparen."
-      }
-     ],
-     "diskussion": [
-      "Sollte es auch in der EU ein Recht auf menschlichen Kundenservice geben?",
-      "Wo ist KI im Kundenservice hilfreich, wo eher nicht?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung: Beschwerde und Gesetz",
-       "anweisung": "Ergänze das passende Wort.",
-       "items": [
-        {
-         "text": "Viele Kunden ___ sich über lange Warteschleifen. (sich beschweren)",
-         "loesung": [
-          "beschweren"
-         ]
-        },
-        {
-         "text": "Die Zahl der ___ (Nomen zu „sich beschweren“, Plural) ist hoch.",
-         "loesung": [
-          "Beschwerden"
-         ]
-        },
-        {
-         "text": "Ab 2027 ist ein menschlicher Ansprechpartner ___ vorgeschrieben. (Adjektiv zu „das Gesetz“)",
-         "loesung": [
-          "gesetzlich"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (05.12.): sich beschweren über + Akk. → die Beschwerde; das Gesetz → gesetzlich."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wer …, der … / Wem …, der …",
-       "anweisung": "Ergänze Wer oder Wem.",
-       "items": [
-        {
-         "text": "___ ein Chatbot nicht hilft, der kann ab 2027 einen Menschen verlangen.",
-         "loesung": [
-          "Wem"
-         ]
-        },
-        {
-         "text": "___ bei einer Hotline anruft, kennt das Problem.",
-         "loesung": [
-          "Wer"
-         ]
-        },
-        {
-         "text": "___ das Gesetz nicht gefällt, der kann sich beschweren.",
-         "loesung": [
-          "Wem"
-         ]
-        }
-       ],
-       "regel": "Wer … (Nominativ), der …; Wem … (Dativ), der/dem … – das Pronomen im Hauptsatz richtet sich nach dessen Verb."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "gegenüber",
-       "anweisung": "Wähle die richtige Stellung.",
-       "items": [
-        {
-         "text": "Viele Kunden sind … misstrauisch. (die Chatbots → sie)",
-         "optionen": [
-          "ihnen gegenüber",
-          "gegenüber ihnen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Das Unternehmen verhält sich … fair. (der Kunde → er)",
-         "optionen": [
-          "gegenüber ihm",
-          "ihm gegenüber"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Firma war … nicht ehrlich. (ich)",
-         "optionen": [
-          "mir gegenüber",
-          "gegenüber mir"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "gegenüber + Pronomen: nachgestellt (ihm gegenüber). Mit Nomen meist davor (gegenüber den Kunden), nachgestellt ist auch möglich."
-      }
-     ]
-    },
-    {
-     "kategorie": "Technik",
-     "titel": "OpenEuroLLM: Europas offenes Sprachmodell",
-     "text": "Mit „Prelude 9B“ hat das europäische Konsortium OpenEuroLLM sein erstes eigenes KI-Sprachmodell vorgestellt. Das Modell umfasst neun Milliarden Parameter und wurde mit Daten in 35 Sprachen trainiert. Im Unterschied zu vielen kommerziellen Angeboten ist es weitgehend offen: Gewichte, Trainingscode und Trainingsprotokolle sind frei verfügbar, die Trainingsdaten bislang allerdings nur teilweise. Veröffentlicht wurde es unter der freien Lizenz Apache 2.0. Parameter sind, vereinfacht gesagt, die internen Stellgrößen, die ein Modell beim Training lernt.\n\nTrainiert wurde auf 1.024 Grafikprozessoren des Supercomputers Leonardo in Bologna. Dabei wuchs das sogenannte Kontextfenster von rund 4.000 auf etwa 262.000 Tokens – das Modell kann also sehr lange Texte auf einmal verarbeiten. Dem Projekt gehörten zum Start rund 20 europäische Forschungseinrichtungen, Unternehmen und Rechenzentren an; das Budget lag bei 37,4 Millionen Euro, davon 20,6 Millionen aus dem EU-Programm „Digitales Europa“.\n\nAuffällig ist, dass rund 80 Prozent der Trainingsdaten aus englischen Texten, Mathematik und Programmcode bestehen. Zudem handelt es sich zunächst um ein Basismodell und nicht um einen Chatbot; eine weiter trainierte Version soll in den kommenden Wochen folgen.",
-     "vokabeln": [
-      {
-       "de": "das Konsortium",
-       "im_text": "Konsortium",
-       "erkl": "ein Zusammenschluss mehrerer Organisationen für ein Projekt"
-      },
-      {
-       "de": "umfassen",
-       "im_text": "umfasst",
-       "erkl": "enthalten, beinhalten"
-      },
-      {
-       "de": "kommerziell",
-       "im_text": "kommerziellen",
-       "erkl": "mit dem Ziel, Geld zu verdienen"
-      },
-      {
-       "de": "verfügbar",
-       "im_text": "verfügbar",
-       "erkl": "so, dass man es bekommen und benutzen kann"
-      },
-      {
-       "de": "bislang",
-       "im_text": "bislang",
-       "erkl": "bis jetzt"
-      },
-      {
-       "de": "auffällig",
-       "im_text": "Auffällig",
-       "erkl": "so, dass man es bemerkt"
-      },
-      {
-       "de": "sich handeln um",
-       "im_text": "handelt",
-       "erkl": "sein; es geht um"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viel Geld kam aus dem EU-Programm?",
-       "optionen": [
-        "37,4 Millionen Euro",
-        "20,6 Millionen Euro",
-        "9 Millionen Euro"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Alle Trainingsdaten sind vollständig veröffentlicht.",
-       "richtig": false,
-       "erkl": "Die Trainingsdaten sind bislang nur teilweise verfügbar."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Rund 80 Prozent der Daten sind englische Texte, Mathematik und Code.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was soll in den kommenden Wochen folgen?",
-       "loesung": "Eine weiter trainierte Version, die zum Chatten gedacht ist."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wo wurde das Modell trainiert?",
-       "loesung": "Auf dem Supercomputer Leonardo in Bologna."
-      }
-     ],
-     "diskussion": [
-      "Wie wichtig ist es, dass KI-Modelle offen und überprüfbar sind?",
-      "Sollten öffentliche Gelder eher in KI-Entwicklung oder in Bildung fließen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Verben mit Präposition",
-       "anweisung": "Welche Präposition gehört zum Verb?",
-       "paare": [
-        [
-         "bestehen",
-         "aus + Dativ"
-        ],
-        [
-         "gehören",
-         "zu + Dativ"
-        ],
-        [
-         "sich handeln",
-         "um + Akkusativ"
-        ],
-        [
-         "profitieren",
-         "von + Dativ"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Präpositionen mit Genitiv",
-       "anweisung": "Ergänze die Präposition oder den Artikel.",
-       "items": [
-        {
-         "text": "___ des großen Rechenaufwands brauchte man einen Supercomputer. (= wegen)",
-         "loesung": [
-          "Aufgrund",
-          "Wegen"
-         ]
-        },
-        {
-         "text": "___ des Trainings wuchs das Kontextfenster. (= in der Zeit)",
-         "loesung": [
-          "Während"
-         ]
-        },
-        {
-         "text": "Trotz ___ offenen Lizenz sind nicht alle Daten verfügbar.",
-         "loesung": [
-          "der"
-         ]
-        }
-       ],
-       "regel": "Präpositionen mit Genitiv: wegen, aufgrund, trotz, während, statt/anstelle, innerhalb, außerhalb."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wer …, der … / Wem …, der …",
-       "anweisung": "Ergänze Wer oder Wem.",
-       "items": [
-        {
-         "text": "___ Datenschutz wichtig ist, dem gefällt ein offenes Modell.",
-         "loesung": [
-          "Wem"
-         ]
-        },
-        {
-         "text": "___ das Modell testen will, kann es herunterladen.",
-         "loesung": [
-          "Wer"
-         ]
-        },
-        {
-         "text": "___ Englisch nicht liegt, der hofft auf mehr Daten in anderen Sprachen.",
-         "loesung": [
-          "Wem"
-         ]
-        }
-       ],
-       "regel": "Wer … (Nominativ), der …; Wem … (Dativ), der/dem … – das Pronomen im Hauptsatz richtet sich nach dessen Verb."
       }
      ]
     }

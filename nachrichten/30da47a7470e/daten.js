@@ -4,6 +4,942 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-20",
+   "nachrichten": [
+    {
+     "kategorie": "Welt",
+     "titel": "Die UNO sucht eine neue Chefin oder einen neuen Chef",
+     "text": "Der Generalsekretär der Vereinten Nationen (UNO) heißt António Guterres. Seine Zeit als Chef endet am 31. Dezember. Wer kommt danach? Das ist noch nicht klar.\n\nDer Sicherheitsrat hat schon elf Probeabstimmungen gemacht, aber es gibt kein Ergebnis. Eine Kandidatin aus Costa Rica hat die meisten Stimmen bekommen. Aber zwei von den fünf wichtigsten Ländern im Rat sind gegen sie.\n\nJetzt gibt es vielleicht eine Übergangslösung: Eine erfahrene Mitarbeiterin der UNO soll die Organisation für etwa zwei Monate leiten. In dieser Zeit suchen die Länder weiter nach einer festen Lösung.",
+     "vokabeln": [
+      {
+       "de": "der Generalsekretär",
+       "im_text": "Generalsekretär",
+       "erkl": "der höchste Chef der UNO"
+      },
+      {
+       "de": "die Probeabstimmung",
+       "im_text": "Probeabstimmungen",
+       "erkl": "eine Abstimmung zum Testen, sie ist noch nicht endgültig"
+      },
+      {
+       "de": "das Ergebnis",
+       "im_text": "Ergebnis",
+       "erkl": "das, was am Ende herauskommt"
+      },
+      {
+       "de": "die Stimme",
+       "im_text": "Stimmen",
+       "erkl": "hier: ein „Ja“ bei einer Abstimmung"
+      },
+      {
+       "de": "die Übergangslösung",
+       "im_text": "Übergangslösung",
+       "erkl": "eine Lösung nur für kurze Zeit"
+      },
+      {
+       "de": "erfahren",
+       "im_text": "erfahrene",
+       "erkl": "so, dass man etwas schon lange macht und gut kennt"
+      },
+      {
+       "de": "leiten",
+       "im_text": "leiten",
+       "erkl": "der Chef sein, führen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wann endet die Zeit von António Guterres als Chef?",
+       "optionen": [
+        "am 1. Januar",
+        "im März",
+        "am 31. Dezember"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Kandidatin aus Costa Rica ist schon gewählt.",
+       "richtig": false,
+       "erkl": "Zwei wichtige Länder sind gegen sie. Es gibt noch kein Ergebnis."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Übergangslösung soll etwa zwei Monate dauern.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum gibt es noch keine neue Chefin?",
+       "loesung": "Zwei von den fünf wichtigsten Ländern im Sicherheitsrat sind gegen die Kandidatin aus Costa Rica."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Generalsekretär",
+         "der höchste Chef der UNO"
+        ],
+        [
+         "die Probeabstimmung",
+         "eine Abstimmung zum Testen, sie ist noch nicht endgültig"
+        ],
+        [
+         "das Ergebnis",
+         "das, was am Ende herauskommt"
+        ],
+        [
+         "die Stimme",
+         "hier: ein „Ja“ bei einer Abstimmung"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Nomen auf -heit/-keit",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "sicher → die ___ (wie im Wort Sicherheitsrat)",
+         "loesung": [
+          "Sicherheit"
+         ]
+        },
+        {
+         "text": "möglich → die ___",
+         "loesung": [
+          "Möglichkeit"
+         ]
+        },
+        {
+         "text": "schwierig → die ___",
+         "loesung": [
+          "Schwierigkeit"
+         ]
+        },
+        {
+         "text": "frei → die ___",
+         "loesung": [
+          "Freiheit"
+         ]
+        }
+       ],
+       "regel": "Nomen auf -heit/-keit sind immer feminin (die). Nach -ig, -lich, -bar meistens -keit: möglich → die Möglichkeit."
+      },
+      {
+       "typ": "fehler",
+       "titel": "dass-Sätze",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Ich",
+          "glaube,",
+          "dass",
+          "die",
+          "UNO",
+          "braucht",
+          "bald",
+          "eine",
+          "Chefin."
+         ],
+         "fehler": 5,
+         "korrektur": "Ich glaube, dass die UNO bald eine Chefin braucht.",
+         "erkl": "Im dass-Satz steht das konjugierte Verb ganz am Ende."
+        },
+        {
+         "woerter": [
+          "Es",
+          "ist",
+          "klar,",
+          "dass",
+          "Guterres",
+          "hört",
+          "am",
+          "31.",
+          "Dezember",
+          "auf."
+         ],
+         "fehler": 5,
+         "korrektur": "Es ist klar, dass Guterres am 31. Dezember aufhört.",
+         "erkl": "Im dass-Satz steht das konjugierte Verb ganz am Ende. Trennbare Verben stehen dann zusammen: aufhört."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (15.12.)",
+       "anweisung": "Schreib das passende Wort.",
+       "items": [
+        {
+         "text": "Der Rat muss die Abstimmung noch einmal machen. Er muss sie ___.",
+         "loesung": [
+          "wiederholen"
+         ]
+        },
+        {
+         "text": "„Guterres hört am 31. Dezember auf.“ – „___ das?“ – „Ja!“",
+         "loesung": [
+          "Stimmt"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (15.12.): wiederholen = noch einmal machen; Stimmt das? = Ist das richtig?"
+      }
+     ],
+     "diskussion": [
+      "Sollte zum ersten Mal eine Frau die UNO leiten? Warum (nicht)?",
+      "Ist es fair, dass fünf Länder im Sicherheitsrat so viel Macht haben?",
+      "Welche Aufgaben hat die UNO deiner Meinung nach?"
+     ]
+    },
+    {
+     "kategorie": "Europa",
+     "titel": "Die Ukraine und Moldau kommen der EU näher",
+     "text": "Die Ukraine und Moldau möchten Mitglieder der Europäischen Union werden. Dafür müssen sie mit der EU über viele Themen verhandeln, zum Beispiel über Wirtschaft, Justiz und Umwelt.\n\nLange hat Ungarn „Nein“ gesagt. Ungarn wollte zuerst mehr Rechte für die ungarische Minderheit in der Ukraine. Jetzt hat das ukrainische Parlament ein Gesetz dafür beschlossen. Deshalb hat Ungarn sein Veto aufgegeben.\n\nIn dieser Woche hat die EU mit beiden Ländern die letzten Verhandlungsthemen geöffnet. Aber Mitglieder sind die Ukraine und Moldau noch nicht. Bis dahin ist es noch ein langer Weg.",
+     "vokabeln": [
+      {
+       "de": "das Mitglied",
+       "im_text": "Mitglieder",
+       "erkl": "eine Person oder ein Land, das zu einer Gruppe gehört"
+      },
+      {
+       "de": "verhandeln",
+       "im_text": "verhandeln",
+       "erkl": "lange miteinander sprechen, bis man eine Lösung findet"
+      },
+      {
+       "de": "die Minderheit",
+       "im_text": "Minderheit",
+       "erkl": "eine kleine Gruppe in einem Land, zum Beispiel mit einer anderen Sprache"
+      },
+      {
+       "de": "beschließen",
+       "im_text": "beschlossen",
+       "erkl": "offiziell entscheiden"
+      },
+      {
+       "de": "das Veto",
+       "im_text": "Veto",
+       "erkl": "ein offizielles „Nein“, das eine Entscheidung stoppt"
+      },
+      {
+       "de": "aufgeben",
+       "im_text": "aufgegeben",
+       "erkl": "mit etwas aufhören, etwas nicht mehr wollen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Welches Land hat lange „Nein“ gesagt?",
+       "optionen": [
+        "Polen",
+        "Ungarn",
+        "Frankreich"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Ukraine ist jetzt Mitglied der EU.",
+       "richtig": false,
+       "erkl": "Die Verhandlungen gehen weiter. Bis zum Beitritt ist es noch ein langer Weg."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Was wollte Ungarn?",
+         "mehr Rechte für die ungarische Minderheit"
+        ],
+        [
+         "Wer hat ein Gesetz beschlossen?",
+         "das ukrainische Parlament"
+        ],
+        [
+         "Wann hat die EU die letzten Themen geöffnet?",
+         "in dieser Woche"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Über welche Themen verhandeln die Länder mit der EU? Nenne zwei.",
+       "loesung": "zum Beispiel über Wirtschaft, Justiz und Umwelt"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Mitglied",
+         "eine Person oder ein Land, das zu einer Gruppe gehört"
+        ],
+        [
+         "verhandeln",
+         "lange miteinander sprechen, bis man eine Lösung findet"
+        ],
+        [
+         "die Minderheit",
+         "eine kleine Gruppe in einem Land, zum Beispiel mit einer anderen Sprache"
+        ],
+        [
+         "beschließen",
+         "offiziell entscheiden"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Schreib das Partizip II.",
+       "items": [
+        {
+         "text": "Ungarn hat lange Nein ___. (sagen)",
+         "loesung": [
+          "gesagt"
+         ]
+        },
+        {
+         "text": "Das Parlament hat ein Gesetz ___. (beschließen)",
+         "loesung": [
+          "beschlossen"
+         ]
+        },
+        {
+         "text": "Ungarn hat sein Veto ___. (aufgeben)",
+         "loesung": [
+          "aufgegeben"
+         ]
+        },
+        {
+         "text": "Die Ukraine ist der EU näher ___. (kommen)",
+         "loesung": [
+          "gekommen"
+         ]
+        }
+       ],
+       "regel": "Perfekt: haben/sein + Partizip II am Ende. sein bei Bewegung oder Veränderung (fahren, fallen, kommen), sonst haben."
+      },
+      {
+       "typ": "fehler",
+       "titel": "weil-Sätze",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Ungarn",
+          "hat",
+          "Ja",
+          "gesagt,",
+          "weil",
+          "das",
+          "Parlament",
+          "hat",
+          "ein",
+          "Gesetz",
+          "beschlossen."
+         ],
+         "fehler": 7,
+         "korrektur": "Ungarn hat Ja gesagt, weil das Parlament ein Gesetz beschlossen hat.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb ganz am Ende."
+        },
+        {
+         "woerter": [
+          "Die",
+          "Ukraine",
+          "ist",
+          "noch",
+          "kein",
+          "Mitglied,",
+          "weil",
+          "die",
+          "Verhandlungen",
+          "dauern",
+          "lange."
+         ],
+         "fehler": 9,
+         "korrektur": "Die Ukraine ist noch kein Mitglied, weil die Verhandlungen lange dauern.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb ganz am Ende."
+        }
+       ]
+      }
+     ],
+     "diskussion": [
+      "Sollte die EU noch größer werden? Warum (nicht)?",
+      "Welche Vorteile hat ein Land in der EU?",
+      "Gibt es in deinem Land eine Minderheit mit einer anderen Sprache?"
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Morgen ist der kürzeste Tag des Jahres",
+     "text": "Morgen, am Montag, ist Wintersonnenwende. Genau um 21:50 Uhr beginnt der astronomische Winter. Mittags steht die Sonne so tief wie an keinem anderen Tag. Deshalb ist der 21. Dezember auf der Nordhalbkugel der kürzeste Tag des Jahres, und die Nacht ist am längsten.\n\nIn Wien geht die Sonne morgen um etwa 7:42 Uhr auf und um 16:02 Uhr unter. Das sind nur rund acht Stunden und zwanzig Minuten Tageslicht. Im Juni sind es fast sechzehn Stunden.\n\nAb Dienstag werden die Tage wieder länger: zuerst nur ein paar Sekunden, später mehrere Minuten pro Tag.",
+     "vokabeln": [
+      {
+       "de": "die Wintersonnenwende",
+       "im_text": "Wintersonnenwende",
+       "erkl": "der Tag im Jahr mit dem kürzesten Tageslicht"
+      },
+      {
+       "de": "tief",
+       "im_text": "tief",
+       "erkl": "weit unten"
+      },
+      {
+       "de": "mittags",
+       "im_text": "Mittags",
+       "erkl": "um 12 Uhr am Tag"
+      },
+      {
+       "de": "die Nordhalbkugel",
+       "im_text": "Nordhalbkugel",
+       "erkl": "der nördliche Teil der Erde, zum Beispiel Europa"
+      },
+      {
+       "de": "das Tageslicht",
+       "im_text": "Tageslicht",
+       "erkl": "das Licht von der Sonne am Tag"
+      },
+      {
+       "de": "rund",
+       "im_text": "rund",
+       "erkl": "hier: ungefähr"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wann beginnt der astronomische Winter?",
+       "optionen": [
+        "heute um 16:02 Uhr",
+        "am Dienstag um 7:42 Uhr",
+        "morgen um 21:50 Uhr"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "In Wien gibt es morgen etwa acht Stunden Tageslicht.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Ab Dienstag werden die Tage sofort eine Stunde länger.",
+       "richtig": false,
+       "erkl": "Zuerst werden die Tage nur ein paar Sekunden länger."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie viele Stunden Tageslicht gibt es in Wien im Juni?",
+       "loesung": "fast sechzehn Stunden"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Wintersonnenwende",
+         "der Tag im Jahr mit dem kürzesten Tageslicht"
+        ],
+        [
+         "tief",
+         "weit unten"
+        ],
+        [
+         "mittags",
+         "um 12 Uhr am Tag"
+        ],
+        [
+         "die Nordhalbkugel",
+         "der nördliche Teil der Erde, zum Beispiel Europa"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Rechnen und zählen",
+       "anweisung": "Schreib die Zahl oder das Wort.",
+       "items": [
+        {
+         "text": "8 Stunden und 20 Minuten Tageslicht sind ___ Minuten.",
+         "loesung": [
+          "500"
+         ]
+        },
+        {
+         "text": "Im Juni gibt es fast 16 Stunden Tageslicht. Das ist fast ___ so viel wie morgen. (zweimal)",
+         "loesung": [
+          "doppelt"
+         ]
+        },
+        {
+         "text": "Ich ___ die Stunden bis zum Sonnenuntergang. (zählen)",
+         "loesung": [
+          "zähle"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (15.12.): zählen – ich zähle; doppelt = zweimal so viel."
+      },
+      {
+       "typ": "fehler",
+       "titel": "dass- und weil-Sätze",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Ich",
+          "finde",
+          "gut,",
+          "dass",
+          "die",
+          "Tage",
+          "werden",
+          "wieder",
+          "länger."
+         ],
+         "fehler": 6,
+         "korrektur": "Ich finde gut, dass die Tage wieder länger werden.",
+         "erkl": "Im dass-Satz steht das konjugierte Verb ganz am Ende."
+        },
+        {
+         "woerter": [
+          "Um",
+          "16",
+          "Uhr",
+          "ist",
+          "es",
+          "dunkel,",
+          "weil",
+          "die",
+          "Sonne",
+          "geht",
+          "früh",
+          "unter."
+         ],
+         "fehler": 9,
+         "korrektur": "Um 16 Uhr ist es dunkel, weil die Sonne früh untergeht.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb ganz am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Nomen auf -heit/-keit",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "dunkel → die ___",
+         "loesung": [
+          "Dunkelheit"
+         ]
+        },
+        {
+         "text": "hell → die ___",
+         "loesung": [
+          "Helligkeit"
+         ]
+        },
+        {
+         "text": "wichtig → die ___",
+         "loesung": [
+          "Wichtigkeit"
+         ]
+        }
+       ],
+       "regel": "Nomen auf -heit/-keit sind immer feminin (die). Nach -ig, -lich, -bar meistens -keit: möglich → die Möglichkeit."
+      }
+     ],
+     "diskussion": [
+      "Magst du die dunkle Jahreszeit? Warum (nicht)?",
+      "Was machst du gern an langen, dunklen Abenden?",
+      "Welche Jahreszeit ist deine Lieblingsjahreszeit?"
+     ]
+    },
+    {
+     "kategorie": "Tiere",
+     "titel": "Nur zwei Gramm: Eine neue Spitzmaus in den USA",
+     "text": "Forscher aus Colorado in den USA haben eine neue Tierart beschrieben: eine winzige Spitzmaus. Sie wiegt nur etwa zwei Gramm. Eine Ein-Euro-Münze ist viel schwerer! Die Tiere leben in den San Juan Mountains, einem Gebirge im Südwesten von Colorado.\n\nDie Suche war sehr lang. Die Forscher haben sehr viele Fallen aufgestellt und immer wieder kontrolliert. Bis jetzt kennt man nur neun Exemplare. Der Name der Art kommt aus der Sprache der Ute, eines indigenen Volkes, und bedeutet „winzig“.\n\nLaut den Forschern ist es das erste neue Säugetier an Land in den USA seit vielen Jahrzehnten.",
+     "vokabeln": [
+      {
+       "de": "die Tierart",
+       "im_text": "Tierart",
+       "erkl": "eine Gruppe von Tieren, die gleich aussehen und zusammen Junge bekommen können"
+      },
+      {
+       "de": "winzig",
+       "im_text": "winzige",
+       "erkl": "sehr, sehr klein"
+      },
+      {
+       "de": "wiegen",
+       "im_text": "wiegt",
+       "erkl": "ein bestimmtes Gewicht haben"
+      },
+      {
+       "de": "die Falle",
+       "im_text": "Fallen",
+       "erkl": "ein Gerät, mit dem man Tiere fängt"
+      },
+      {
+       "de": "das Exemplar",
+       "im_text": "Exemplare",
+       "erkl": "ein einzelnes Tier oder Stück von einer Art"
+      },
+      {
+       "de": "das Säugetier",
+       "im_text": "Säugetier",
+       "erkl": "ein Tier, dessen Babys Milch von der Mutter trinken"
+      },
+      {
+       "de": "bedeuten",
+       "im_text": "bedeutet",
+       "erkl": "einen bestimmten Sinn haben"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viel wiegt die neue Spitzmaus?",
+       "optionen": [
+        "etwa zwei Gramm",
+        "etwa zwanzig Gramm",
+        "etwa ein Kilo"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Man kennt schon Hunderte Exemplare.",
+       "richtig": false,
+       "erkl": "Man kennt bis jetzt nur neun Exemplare."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Name kommt aus der Sprache der Ute.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wo leben die Spitzmäuse?",
+       "loesung": "in den San Juan Mountains, einem Gebirge im Südwesten von Colorado (USA)"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Tierart",
+         "eine Gruppe von Tieren, die gleich aussehen und zusammen Junge bekommen können"
+        ],
+        [
+         "winzig",
+         "sehr, sehr klein"
+        ],
+        [
+         "wiegen",
+         "ein bestimmtes Gewicht haben"
+        ],
+        [
+         "die Falle",
+         "ein Gerät, mit dem man Tiere fängt"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Die Forscher ___ eine neue Tierart beschrieben. (haben)",
+         "loesung": [
+          "haben"
+         ]
+        },
+        {
+         "text": "Sie haben sehr lange ___. (suchen)",
+         "loesung": [
+          "gesucht"
+         ]
+        },
+        {
+         "text": "Sie haben viele Fallen ___. (aufstellen)",
+         "loesung": [
+          "aufgestellt"
+         ]
+        },
+        {
+         "text": "Eine Spitzmaus ist in die Falle ___. (gehen)",
+         "loesung": [
+          "gegangen"
+         ]
+        }
+       ],
+       "regel": "Perfekt: haben/sein + Partizip II am Ende. sein bei Bewegung oder Veränderung (fahren, fallen, kommen), sonst haben."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (15.12.)",
+       "anweisung": "Schreib das passende Wort.",
+       "items": [
+        {
+         "text": "Im ___ wiegt die Spitzmaus etwa zwei Gramm. (der mittlere Wert)",
+         "loesung": [
+          "Durchschnitt"
+         ]
+        },
+        {
+         "text": "Die Forscher ___ die Tiere: Es sind nur neun. (zählen)",
+         "loesung": [
+          "zählen"
+         ]
+        },
+        {
+         "text": "„Eine Ein-Euro-Münze ist schwerer.“ – „___ das?“ – „Ja!“",
+         "loesung": [
+          "Stimmt"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (15.12.): der Durchschnitt, zählen, Stimmt das?"
+      },
+      {
+       "typ": "fehler",
+       "titel": "dass-Sätze",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Die",
+          "Forscher",
+          "sagen,",
+          "dass",
+          "die",
+          "Spitzmaus",
+          "wiegt",
+          "nur",
+          "zwei",
+          "Gramm."
+         ],
+         "fehler": 6,
+         "korrektur": "Die Forscher sagen, dass die Spitzmaus nur zwei Gramm wiegt.",
+         "erkl": "Im dass-Satz steht das konjugierte Verb ganz am Ende."
+        }
+       ]
+      }
+     ],
+     "diskussion": [
+      "Warum ist es wichtig, neue Tierarten zu entdecken?",
+      "Welches Tier findest du besonders interessant? Warum?",
+      "Möchtest du später als Forscher oder Forscherin arbeiten?"
+     ]
+    },
+    {
+     "kategorie": "Reisen",
+     "titel": "Weihnachtsferien: Volle Straßen und volle Züge",
+     "text": "In Deutschland beginnen die Weihnachtsferien. In fünf Bundesländern hatten die Kinder schon am Freitag den letzten Schultag. In den anderen Ländern beginnen die Ferien am Mittwoch.\n\nViele Familien fahren jetzt zu Verwandten oder in den Urlaub. Der Autoclub ADAC hat für Freitag und Samstag besonders viele Staus erwartet. Am Sonntag soll es ruhiger sein. Auch auf den Strecken über die Alpen, zum Beispiel am Brenner, gibt es oft Stau.\n\nDie Deutsche Bahn erwartet die meisten Fahrgäste am 22. und 23. Dezember. Besonders gefragt sind Züge zwischen den großen Städten.",
+     "vokabeln": [
+      {
+       "de": "die Ferien",
+       "im_text": "Ferien",
+       "erkl": "die freie Zeit ohne Schule"
+      },
+      {
+       "de": "der/die Verwandte",
+       "im_text": "Verwandten",
+       "erkl": "eine Person aus der Familie, zum Beispiel Onkel oder Cousine"
+      },
+      {
+       "de": "der Stau",
+       "im_text": "Staus",
+       "erkl": "viele Autos stehen auf der Straße und fahren nur langsam"
+      },
+      {
+       "de": "erwarten",
+       "im_text": "erwartet",
+       "erkl": "glauben, dass etwas passiert"
+      },
+      {
+       "de": "die Strecke",
+       "im_text": "Strecken",
+       "erkl": "der Weg zwischen zwei Orten"
+      },
+      {
+       "de": "der Fahrgast",
+       "im_text": "Fahrgäste",
+       "erkl": "eine Person, die mit dem Zug oder Bus fährt"
+      },
+      {
+       "de": "gefragt",
+       "im_text": "gefragt",
+       "erkl": "von vielen Menschen gewünscht"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wann erwartet die Bahn die meisten Fahrgäste?",
+       "optionen": [
+        "am Sonntag",
+        "am 22. und 23. Dezember",
+        "am 24. Dezember"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "In allen Bundesländern war am Freitag der letzte Schultag.",
+       "richtig": false,
+       "erkl": "Nur in fünf Bundesländern. In den anderen beginnen die Ferien am Mittwoch."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Am Sonntag soll es weniger Stau geben.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wohin fahren viele Familien in den Ferien?",
+       "loesung": "zu Verwandten oder in den Urlaub"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Ferien",
+         "die freie Zeit ohne Schule"
+        ],
+        [
+         "der/die Verwandte",
+         "eine Person aus der Familie, zum Beispiel Onkel oder Cousine"
+        ],
+        [
+         "der Stau",
+         "viele Autos stehen auf der Straße und fahren nur langsam"
+        ],
+        [
+         "erwarten",
+         "glauben, dass etwas passiert"
+        ]
+       ]
+      },
+      {
+       "typ": "fehler",
+       "titel": "weil- und dass-Sätze",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Die",
+          "Kinder",
+          "sind",
+          "froh,",
+          "weil",
+          "die",
+          "Ferien",
+          "beginnen",
+          "bald."
+         ],
+         "fehler": 7,
+         "korrektur": "Die Kinder sind froh, weil die Ferien bald beginnen.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb ganz am Ende."
+        },
+        {
+         "woerter": [
+          "Ich",
+          "glaube,",
+          "dass",
+          "die",
+          "Züge",
+          "sind",
+          "sehr",
+          "voll."
+         ],
+         "fehler": 5,
+         "korrektur": "Ich glaube, dass die Züge sehr voll sind.",
+         "erkl": "Im dass-Satz steht das konjugierte Verb ganz am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Nomen auf -heit/-keit",
+       "anweisung": "Bilde das Nomen.",
+       "items": [
+        {
+         "text": "pünktlich → die ___",
+         "loesung": [
+          "Pünktlichkeit"
+         ]
+        },
+        {
+         "text": "sicher → die ___",
+         "loesung": [
+          "Sicherheit"
+         ]
+        },
+        {
+         "text": "frei → die ___",
+         "loesung": [
+          "Freiheit"
+         ]
+        }
+       ],
+       "regel": "Nomen auf -heit/-keit sind immer feminin (die). Nach -ig, -lich, -bar meistens -keit: möglich → die Möglichkeit."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (15.12.)",
+       "anweisung": "Schreib das passende Wort.",
+       "items": [
+        {
+         "text": "Mein ___ für 2027: mehr Deutsch lernen. (ein Vorsatz für das neue Jahr)",
+         "loesung": [
+          "Neujahrsvorsatz",
+          "Vorsatz"
+         ]
+        },
+        {
+         "text": "Nach den Ferien ___ ich wieder in die Schule. (wiederkommen → ich … wieder)",
+         "loesung": [
+          "komme"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (15.12.): der Neujahrsvorsatz – die Neujahrsvorsätze (ohne „-es-“ in der Mitte); wiederkommen."
+      }
+     ],
+     "diskussion": [
+      "Fährst du in den Ferien lieber mit dem Auto oder mit dem Zug? Warum?",
+      "Was machst du auf einer langen Reise gegen Langeweile?",
+      "Wo verbringst du die Feiertage?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-14",
    "nachrichten": [
     {
@@ -893,1609 +1829,6 @@ window.NACHRICHTEN = {
      "diskussion": [
       "Welche Mannschaft wird deiner Meinung nach Meister?",
       "Schaust du Fußball lieber im Stadion oder zu Hause?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-08",
-   "nachrichten": [
-    {
-     "kategorie": "Welt",
-     "titel": "Die UN-Wasserkonferenz beginnt",
-     "text": "Heute beginnt in Abu Dhabi die UN-Wasserkonferenz. Bis Donnerstag treffen sich dort Politikerinnen, Politiker und Fachleute aus vielen Ländern. Die Vereinigten Arabischen Emirate und der Senegal organisieren die Konferenz zusammen.\n\nDas Problem ist groß: 2,1 Milliarden Menschen haben kein sicheres Trinkwasser. Die UNO will das bis 2030 ändern, aber es geht zu langsam. Ein festes Abkommen gibt es wahrscheinlich nicht. Die Länder sollen aber freiwillig versprechen, was sie tun. Die nächste Konferenz findet 2028 in Tadschikistan statt.",
-     "vokabeln": [
-      {
-       "de": "die Konferenz",
-       "im_text": "Konferenz",
-       "erkl": "ein großes Treffen, bei dem man über ein Thema spricht"
-      },
-      {
-       "de": "sich treffen",
-       "im_text": "treffen",
-       "erkl": "zusammenkommen"
-      },
-      {
-       "de": "die Fachleute",
-       "im_text": "Fachleute",
-       "erkl": "Menschen, die viel über ein Thema wissen"
-      },
-      {
-       "de": "das Trinkwasser",
-       "im_text": "Trinkwasser",
-       "erkl": "Wasser, das man trinken kann"
-      },
-      {
-       "de": "das Abkommen",
-       "im_text": "Abkommen",
-       "erkl": "ein Vertrag zwischen Ländern"
-      },
-      {
-       "de": "freiwillig",
-       "im_text": "freiwillig",
-       "erkl": "man muss nicht, man will"
-      },
-      {
-       "de": "versprechen",
-       "im_text": "versprechen",
-       "erkl": "sagen: Ich mache das sicher"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer organisiert die Konferenz?",
-       "optionen": [
-        "Österreich und Deutschland",
-        "die Emirate und der Senegal",
-        "die USA"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "2,1 Milliarden Menschen haben kein sicheres Trinkwasser.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Länder unterschreiben sicher ein festes Abkommen.",
-       "richtig": false,
-       "erkl": "Ein festes Abkommen gibt es wahrscheinlich nicht."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wo ist die nächste Konferenz?",
-       "loesung": "2028 in Tadschikistan."
-      }
-     ],
-     "diskussion": [
-      "Sparst du zu Hause Wasser? Wie?",
-      "Was ist für dich wichtiger: Wasser oder Internet? Warum?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wörter mit Wasser",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "Wasser zum Trinken = das ___",
-         "loesung": [
-          "Trinkwasser"
-         ]
-        },
-        {
-         "text": "Wasser aus dem Meer = das ___",
-         "loesung": [
-          "Meerwasser"
-         ]
-        },
-        {
-         "text": "Wasser aus dem Regen = das ___",
-         "loesung": [
-          "Regenwasser"
-         ]
-        }
-       ],
-       "regel": "Bei zusammengesetzten Nomen kommt der Artikel vom letzten Wort: das Wasser → das Trinkwasser."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "weil und dass: Verb am Ende",
-       "anweisung": "Wähle die richtige Wortstellung.",
-       "items": [
-        {
-         "text": "Die Konferenz ist wichtig, weil …",
-         "optionen": [
-          "viele Menschen kein Trinkwasser haben.",
-          "viele Menschen haben kein Trinkwasser."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich denke, dass …",
-         "optionen": [
-          "das Problem ist groß.",
-          "das Problem groß ist."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Wir sparen Wasser, weil …",
-         "optionen": [
-          "es wichtig ist.",
-          "es ist wichtig."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Im weil- und dass-Satz steht das konjugierte Verb ganz am Ende."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Ergänze haben oder sein.",
-       "items": [
-        {
-         "text": "Die Konferenz ___ heute begonnen.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Viele Politiker ___ nach Abu Dhabi geflogen.",
-         "loesung": [
-          "sind"
-         ]
-        },
-        {
-         "text": "Ich ___ heute schon zwei Gläser Wasser getrunken.",
-         "loesung": [
-          "habe"
-         ]
-        }
-       ],
-       "regel": "Perfekt mit sein: Bewegung von A nach B und Veränderung (fahren, fliegen, kommen, gehen, werden). Sonst meistens haben."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Die ersten Bilder vom Teleskop „Roman“",
-     "text": "Die US-Weltraumbehörde NASA hat am Montag die ersten Bilder von ihrem neuen Weltraumteleskop gezeigt. Es heißt „Nancy Grace Roman“ und ist Ende August in Florida gestartet. Das Teleskop hat über vier Milliarden Dollar gekostet.\n\nAuf den ersten Bildern sieht man den Carinanebel, eine riesige Wolke aus Gas, und eine Galaxie mit dem Namen Fornax A. Auch die Milchstraße ist zu sehen. Mit dem Teleskop wollen Forscherinnen und Forscher in den nächsten Jahren viele neue Planeten finden.",
-     "vokabeln": [
-      {
-       "de": "die Behörde",
-       "im_text": "Weltraumbehörde",
-       "erkl": "ein Amt vom Staat"
-      },
-      {
-       "de": "starten",
-       "im_text": "gestartet",
-       "erkl": "losfliegen"
-      },
-      {
-       "de": "kosten",
-       "im_text": "gekostet",
-       "erkl": "einen Preis haben"
-      },
-      {
-       "de": "riesig",
-       "im_text": "riesige",
-       "erkl": "sehr, sehr groß"
-      },
-      {
-       "de": "die Galaxie",
-       "im_text": "Galaxie",
-       "erkl": "sehr viele Sterne zusammen, wie die Milchstraße"
-      },
-      {
-       "de": "der Planet",
-       "im_text": "Planeten",
-       "erkl": "ein großer Himmelskörper, der um einen Stern fliegt, wie die Erde"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann ist das Teleskop gestartet?",
-       "optionen": [
-        "Ende August",
-        "im Januar",
-        "am Montag"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Carinanebel ist eine Wolke aus Gas.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Teleskop hat vier Millionen Dollar gekostet.",
-       "richtig": false,
-       "erkl": "Es hat über vier Milliarden Dollar gekostet."
-      },
-      {
-       "typ": "offen",
-       "frage": "Was wollen die Forscher mit dem Teleskop finden?",
-       "loesung": "Viele neue Planeten."
-      }
-     ],
-     "diskussion": [
-      "Interessierst du dich für das Weltall? Warum (nicht)?",
-      "Soll ein Land so viel Geld für die Raumfahrt ausgeben?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Im Weltall",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Stern",
-         "Die Sonne ist einer."
-        ],
-        [
-         "der Planet",
-         "Die Erde ist einer."
-        ],
-        [
-         "die Galaxie",
-         "Die Milchstraße ist eine."
-        ],
-        [
-         "der Mond",
-         "Er fliegt um die Erde."
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Nomen mit -heit/-keit",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "schön → die ___",
-         "loesung": [
-          "Schönheit"
-         ]
-        },
-        {
-         "text": "genau → die ___",
-         "loesung": [
-          "Genauigkeit"
-         ]
-        },
-        {
-         "text": "möglich → die ___",
-         "loesung": [
-          "Möglichkeit"
-         ]
-        },
-        {
-         "text": "dunkel → die ___",
-         "loesung": [
-          "Dunkelheit"
-         ]
-        }
-       ],
-       "regel": "-heit oder -keit macht aus einem Adjektiv ein Nomen. Diese Nomen sind immer feminin (die). Nach -ig und -lich kommt -keit."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "dass: Verb am Ende",
-       "anweisung": "Wähle die richtige Wortstellung.",
-       "items": [
-        {
-         "text": "Ich wusste nicht, dass es so viele Galaxien …",
-         "optionen": [
-          "gibt.",
-          "gibt es."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die NASA sagt, dass das Teleskop …",
-         "optionen": [
-          "funktioniert gut.",
-          "gut funktioniert."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ich finde toll, dass man die Milchstraße …",
-         "optionen": [
-          "so gut sieht.",
-          "sieht so gut."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Im weil- und dass-Satz steht das konjugierte Verb ganz am Ende."
-      }
-     ]
-    },
-    {
-     "kategorie": "Schule",
-     "titel": "Erste Medaillen bei der Astrophysik-Olympiade",
-     "text": "Zwei Schüler aus Österreich haben bei der internationalen Olympiade für Astronomie und Astrophysik in Hanoi in Vietnam Bronze gewonnen. Lukas Doktor geht in eine HTL in Mattersburg, Simon Spitaler in ein Gymnasium in Hollabrunn. Für Österreich sind das die ersten Medaillen bei diesem Wettbewerb.\n\nLukas ist besonders erfolgreich: Schon im Juli hat er bei der Internationalen Physik-Olympiade in Kolumbien Bronze geholt. Die Aufgaben bei solchen Olympiaden sind sehr schwer. Man braucht viel Wissen in Mathematik und Physik.",
-     "vokabeln": [
-      {
-       "de": "der Wettbewerb",
-       "im_text": "Wettbewerb",
-       "erkl": "viele Personen machen mit und wollen gewinnen"
-      },
-      {
-       "de": "die Medaille",
-       "im_text": "Medaillen",
-       "erkl": "ein Preis aus Metall: Gold, Silber oder Bronze"
-      },
-      {
-       "de": "erfolgreich",
-       "im_text": "erfolgreich",
-       "erkl": "mit gutem Ergebnis"
-      },
-      {
-       "de": "holen",
-       "im_text": "geholt",
-       "erkl": "hier: gewinnen"
-      },
-      {
-       "de": "die Aufgabe",
-       "im_text": "Aufgaben",
-       "erkl": "etwas, das man lösen muss"
-      },
-      {
-       "de": "das Wissen",
-       "im_text": "Wissen",
-       "erkl": "alles, was man weiß"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Welche Medaille haben die beiden gewonnen?",
-       "optionen": [
-        "Gold",
-        "Silber",
-        "Bronze"
-       ],
-       "richtig": 2
-      },
-      {
-       "typ": "rf",
-       "aussage": "Österreich hat dort schon oft Medaillen gewonnen.",
-       "richtig": false,
-       "erkl": "Es sind die ersten Medaillen für Österreich."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Lukas hat auch bei der Physik-Olympiade Bronze geholt.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wo war die Physik-Olympiade?",
-       "loesung": "In Kolumbien."
-      }
-     ],
-     "diskussion": [
-      "Hast du schon bei einer Olympiade oder einem Wettbewerb mitgemacht? Wie war es?",
-      "Was ist für dich schwerer: Mathe oder Physik?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "dass und weil: Verb am Ende",
-       "anweisung": "Wähle die richtige Wortstellung.",
-       "items": [
-        {
-         "text": "Ich glaube, dass die Aufgaben …",
-         "optionen": [
-          "sehr schwer sind.",
-          "sind sehr schwer."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Lukas ist stolz, weil er …",
-         "optionen": [
-          "hat zwei Medaillen.",
-          "zwei Medaillen hat."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ich lerne viel, weil ich bei der Olympiade …",
-         "optionen": [
-          "mitmachen will.",
-          "will mitmachen."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Im weil- und dass-Satz steht das konjugierte Verb ganz am Ende."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Nomen mit -heit/-keit",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "schwierig → die ___",
-         "loesung": [
-          "Schwierigkeit"
-         ]
-        },
-        {
-         "text": "frei → die ___",
-         "loesung": [
-          "Freiheit"
-         ]
-        },
-        {
-         "text": "sicher → die ___",
-         "loesung": [
-          "Sicherheit"
-         ]
-        }
-       ],
-       "regel": "-heit/-keit macht aus einem Adjektiv ein feminines Nomen; nach -ig/-lich steht -keit."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung",
-       "anweisung": "Schreib das richtige Wort.",
-       "items": [
-        {
-         "text": "___ ich eine Medaille bekomme, feiere ich. (= wenn, aber unsicher)",
-         "loesung": [
-          "Falls"
-         ]
-        },
-        {
-         "text": "Lukas hat eine Medaille ___. (recevoir, Partizip)",
-         "loesung": [
-          "bekommen"
-         ]
-        },
-        {
-         "text": "Physik ist für mich nie ___. (= boring)",
-         "loesung": [
-          "langweilig"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (01.12.): falls = wenn (vielleicht); bekommen – bekommen; langweilig."
-      }
-     ]
-    },
-    {
-     "kategorie": "Tiere",
-     "titel": "Gestohlener Hund nach Jahren zurück",
-     "text": "In Berlin haben Unbekannte vor viereinhalb Jahren einen Hund gestohlen. Am Sonntag – am Nikolaustag – hat jemand den Hund als Fundhund bei der Polizei abgegeben. Die Polizisten haben seinen Mikrochip gelesen. So ein Chip ist nur so groß wie ein Reiskorn. Die Telefonnummer im System war alt, deshalb sind sie zu der Adresse gefahren.\n\nDann sind die Besitzer zur Polizei gekommen. Ihr Hund Caspar hat sie sofort erkannt. Für die Polizei war das ein wunderschönes Geschenk zum Nikolaus.",
-     "vokabeln": [
-      {
-       "de": "unbekannt",
-       "im_text": "Unbekannte",
-       "erkl": "hier: Personen, die niemand kennt"
-      },
-      {
-       "de": "stehlen",
-       "im_text": "gestohlen",
-       "erkl": "etwas nehmen, das nicht dir gehört"
-      },
-      {
-       "de": "der Fundhund",
-       "im_text": "Fundhund",
-       "erkl": "ein Hund, den jemand gefunden hat"
-      },
-      {
-       "de": "abgeben",
-       "im_text": "abgegeben",
-       "erkl": "etwas zu jemandem bringen und dort lassen"
-      },
-      {
-       "de": "der Besitzer",
-       "im_text": "Besitzer",
-       "erkl": "die Person, der etwas gehört"
-      },
-      {
-       "de": "erkennen",
-       "im_text": "erkannt",
-       "erkl": "sehen und wissen: Das kenne ich!"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann hat jemand den Hund zur Polizei gebracht?",
-       "optionen": [
-        "am Nikolaustag",
-        "an Weihnachten",
-        "im Sommer"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Telefonnummer war richtig.",
-       "richtig": false,
-       "erkl": "Sie war alt, deshalb sind die Polizisten zur Adresse gefahren."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Caspar hat seine Besitzer sofort erkannt.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie lange war Caspar weg?",
-       "loesung": "Viereinhalb Jahre."
-      }
-     ],
-     "diskussion": [
-      "Wie fühlt man sich wohl, wenn der eigene Hund nach Jahren zurückkommt?",
-      "Sollen alle Hunde einen Chip haben? Warum (nicht)?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortfamilien",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "stehlen",
-         "der Dieb"
-        ],
-        [
-         "finden",
-         "der Fund"
-        ],
-        [
-         "besitzen",
-         "der Besitzer"
-        ],
-        [
-         "schenken",
-         "das Geschenk"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle haben oder sein.",
-       "items": [
-        {
-         "text": "Die Polizisten … zur Adresse gefahren.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Jemand … den Hund abgegeben.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Besitzer … zur Polizei gekommen.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Caspar … seine Familie erkannt.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Perfekt mit sein: Bewegung von A nach B und Veränderung (fahren, fliegen, kommen, gehen, werden). Sonst meistens haben."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden: Verb am Ende",
-       "anweisung": "In jedem Satz steht ein Wort falsch.",
-       "items": [
-        {
-         "woerter": [
-          "Ich",
-          "bin",
-          "froh,",
-          "weil",
-          "Caspar",
-          "ist",
-          "wieder",
-          "zu",
-          "Hause."
-         ],
-         "fehler": 5,
-         "korrektur": "Ich bin froh, weil Caspar wieder zu Hause ist.",
-         "erkl": "weil: Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Die",
-          "Polizei",
-          "sagt,",
-          "dass",
-          "der",
-          "Hund",
-          "hat",
-          "einen",
-          "Chip."
-         ],
-         "fehler": 6,
-         "korrektur": "Die Polizei sagt, dass der Hund einen Chip hat.",
-         "erkl": "dass: Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Ich",
-          "glaube,",
-          "dass",
-          "Hunde",
-          "sind",
-          "sehr",
-          "treu."
-         ],
-         "fehler": 4,
-         "korrektur": "Ich glaube, dass Hunde sehr treu sind.",
-         "erkl": "dass: Verb am Ende."
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Schach-WM: Gukesh gewinnt endlich",
-     "text": "Bei der Schach-WM hat Titelverteidiger Gukesh Dommaraju aus Indien endlich seine erste Partie gewonnen. Am Montag hat er gegen Jawochir Sindarow aus Usbekistan nach mehr als fünf Stunden und 68 Zügen gesiegt. Jetzt steht es 5:6 – Sindarow führt noch.\n\nFür einen Sieg gibt es einen Punkt, für ein Unentschieden einen halben. Wer zuerst 7,5 Punkte hat, ist Weltmeister. Die WM findet in einem Museum am Genfersee statt. Heute um 15 Uhr geht es weiter. Insgesamt gibt es 2,5 Millionen Dollar Preisgeld.",
-     "vokabeln": [
-      {
-       "de": "der Titelverteidiger",
-       "im_text": "Titelverteidiger",
-       "erkl": "der Weltmeister vom letzten Mal"
-      },
-      {
-       "de": "die Partie",
-       "im_text": "Partie",
-       "erkl": "ein Spiel (beim Schach)"
-      },
-      {
-       "de": "der Zug",
-       "im_text": "Zügen",
-       "erkl": "beim Schach: eine Figur bewegen"
-      },
-      {
-       "de": "führen",
-       "im_text": "führt",
-       "erkl": "vorne sein"
-      },
-      {
-       "de": "das Unentschieden",
-       "im_text": "Unentschieden",
-       "erkl": "kein Sieg und keine Niederlage"
-      },
-      {
-       "de": "insgesamt",
-       "im_text": "Insgesamt",
-       "erkl": "alles zusammen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Woher kommt Sindarow?",
-       "optionen": [
-        "aus Indien",
-        "aus Usbekistan",
-        "aus der Schweiz"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Gukesh führt jetzt.",
-       "richtig": false,
-       "erkl": "Es steht 5:6, Sindarow führt."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Wer zuerst 7,5 Punkte hat, ist Weltmeister.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie lange hat die Partie gedauert?",
-       "loesung": "Mehr als fünf Stunden."
-      }
-     ],
-     "diskussion": [
-      "Spielst du Schach oder ein anderes Denkspiel?",
-      "Ist Schach ein Sport? Warum (nicht)?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Was ist das Gegenteil?",
-       "paare": [
-        [
-         "gewinnen",
-         "verlieren"
-        ],
-        [
-         "der Sieg",
-         "die Niederlage"
-        ],
-        [
-         "vorne",
-         "hinten"
-        ],
-        [
-         "schnell",
-         "langsam"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung",
-       "anweisung": "Schreib das richtige Wort.",
-       "items": [
-        {
-         "text": "___ Gukesh heute gewinnt, steht es 6:6. (= wenn, aber unsicher)",
-         "loesung": [
-          "Falls"
-         ]
-        },
-        {
-         "text": "Fünf Stunden Schach? Für mich ist das nicht ___. (= boring)",
-         "loesung": [
-          "langweilig"
-         ]
-        },
-        {
-         "text": "Sindarow hat keine ___ vor Gukesh. (= peur)",
-         "loesung": [
-          "Angst"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (01.12.): falls; langweilig; Angst haben vor + Dativ."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "dass und weil: Verb am Ende",
-       "anweisung": "Wähle die richtige Wortstellung.",
-       "items": [
-        {
-         "text": "Es ist spannend, dass die WM …",
-         "optionen": [
-          "in einem Museum stattfindet.",
-          "findet in einem Museum statt."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Sindarow weiß, dass er …",
-         "optionen": [
-          "führt noch.",
-          "noch führt."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Gukesh ist froh, weil er …",
-         "optionen": [
-          "endlich gewonnen hat.",
-          "hat endlich gewonnen."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Im weil- und dass-Satz steht das konjugierte Verb ganz am Ende."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-07",
-   "nachrichten": [
-    {
-     "kategorie": "Sport",
-     "titel": "Formel 1: Verstappen gewinnt das Finale",
-     "text": "Das letzte Formel-1-Rennen der Saison hat am Sonntag in Abu Dhabi stattgefunden. Lange war der Australier Oscar Piastri (McLaren) vorne. Aber in der vorletzten Runde hat Max Verstappen (Red Bull) ihn überholt und das Rennen gewonnen. Piastri ist Zweiter geworden.\n\nDritter war Kimi Antonelli von Mercedes. Für ihn war das Rennen nicht mehr so wichtig: Er ist schon seit Anfang November Weltmeister. Antonelli ist erst 20 Jahre alt und damit der jüngste Weltmeister in der Geschichte der Formel 1. Jetzt beginnt für die Fahrer die Winterpause.",
-     "vokabeln": [
-      {
-       "de": "die Saison",
-       "im_text": "Saison",
-       "erkl": "die Zeit im Jahr, in der die Rennen stattfinden"
-      },
-      {
-       "de": "stattfinden",
-       "im_text": "stattgefunden",
-       "erkl": "passieren (bei Terminen und Veranstaltungen)"
-      },
-      {
-       "de": "die Runde",
-       "im_text": "Runde",
-       "erkl": "einmal um die ganze Strecke"
-      },
-      {
-       "de": "überholen",
-       "im_text": "überholt",
-       "erkl": "an jemandem vorbeifahren"
-      },
-      {
-       "de": "der Weltmeister",
-       "im_text": "Weltmeister",
-       "erkl": "der beste Sportler der Welt in einem Jahr"
-      },
-      {
-       "de": "jung – am jüngsten",
-       "im_text": "jüngste",
-       "erkl": "am wenigsten alt"
-      },
-      {
-       "de": "die Winterpause",
-       "im_text": "Winterpause",
-       "erkl": "die freie Zeit im Winter ohne Rennen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer hat das Rennen gewonnen?",
-       "optionen": [
-        "Piastri",
-        "Verstappen",
-        "Antonelli"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Antonelli ist in Abu Dhabi Weltmeister geworden.",
-       "richtig": false,
-       "erkl": "Er ist schon seit Anfang November Weltmeister."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Verstappen hat Piastri kurz vor dem Ende überholt.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist Antonelli etwas Besonderes?",
-       "loesung": "Er ist mit 20 Jahren der jüngste Weltmeister in der Geschichte der Formel 1."
-      }
-     ],
-     "diskussion": [
-      "Schaust du Formel 1 oder einen anderen Sport im Fernsehen?",
-      "Sind Autorennen heute noch zeitgemäß? Warum (nicht)?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "dass und weil: Verb am Ende",
-       "anweisung": "Wähle die richtige Wortstellung.",
-       "items": [
-        {
-         "text": "Ich finde, dass das Rennen …",
-         "optionen": [
-          "spannend war.",
-          "war spannend."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Verstappen freut sich, weil er …",
-         "optionen": [
-          "hat gewonnen.",
-          "gewonnen hat."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Viele wissen nicht, dass Antonelli erst 20 Jahre …",
-         "optionen": [
-          "alt ist.",
-          "ist alt."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Im dass- und weil-Satz steht das konjugierte Verb am Ende."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wörter aus der Stunde (Wiederholung)",
-       "anweisung": "Schreib das richtige Wort.",
-       "items": [
-        {
-         "text": "F1 ist die ___ für Formel 1.",
-         "loesung": [
-          "Abkürzung"
-         ]
-        },
-        {
-         "text": "Antonelli hat eine gute ___ zu seinem Team.",
-         "loesung": [
-          "Beziehung"
-         ]
-        },
-        {
-         "text": "Nach dem Rennen ___ Verstappen den Pokal auf den Tisch. (stellen)",
-         "loesung": [
-          "stellt"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (01.12.): die Abkürzung, die Beziehung, stellen."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wörter zum Rennen",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "überholen",
-         "an jemandem vorbeifahren"
-        ],
-        [
-         "gewinnen",
-         "Erster werden"
-        ],
-        [
-         "die Runde",
-         "einmal um die Strecke"
-        ],
-        [
-         "die Saison",
-         "alle Rennen eines Jahres"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Welt",
-     "titel": "Flug MH370: Die Suche geht weiter",
-     "text": "Im März 2014 ist ein Flugzeug von Malaysia Airlines verschwunden. Es war auf dem Weg von Kuala Lumpur nach Peking. Bis heute weiß niemand genau, wo es liegt. Man vermutet es tief im südlichen Indischen Ozean.\n\nSeit dem Wochenende sucht die Firma Ocean Infinity wieder mit einem Spezialschiff. Das berichten Angehörige und mehrere Medien. Die Firma bekommt nur Geld, wenn sie das Wrack findet. Schon 2025 hat sie gesucht – ohne Erfolg. Für die Familien bedeutet die Suche neue Hoffnung.",
-     "vokabeln": [
-      {
-       "de": "verschwinden",
-       "im_text": "verschwunden",
-       "erkl": "plötzlich weg sein"
-      },
-      {
-       "de": "vermuten",
-       "im_text": "vermutet",
-       "erkl": "denken, dass etwas so ist, aber es nicht sicher wissen"
-      },
-      {
-       "de": "die Angehörigen",
-       "im_text": "Angehörige",
-       "erkl": "die Familie einer Person"
-      },
-      {
-       "de": "das Wrack",
-       "im_text": "Wrack",
-       "erkl": "die kaputten Teile von einem Flugzeug oder Schiff"
-      },
-      {
-       "de": "der Erfolg",
-       "im_text": "Erfolg",
-       "erkl": "ein gutes Ergebnis; man schafft, was man will"
-      },
-      {
-       "de": "die Hoffnung",
-       "im_text": "Hoffnung",
-       "erkl": "der Wunsch, dass etwas Gutes passiert"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wohin wollte das Flugzeug fliegen?",
-       "optionen": [
-        "nach Kuala Lumpur",
-        "nach Peking",
-        "nach Wien"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Man hat das Flugzeug 2025 gefunden.",
-       "richtig": false,
-       "erkl": "2025 hat man ohne Erfolg gesucht."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Firma bekommt nur Geld, wenn sie das Wrack findet.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wo liegt das Flugzeug wahrscheinlich?",
-       "loesung": "Tief im südlichen Indischen Ozean."
-      }
-     ],
-     "diskussion": [
-      "Fliegst du gern oder bist du im Flugzeug nervös?",
-      "Sollte man nach so vielen Jahren weiter suchen? Warum (nicht)?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle haben oder sein.",
-       "items": [
-        {
-         "text": "Das Schiff … in den Süden gefahren.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Firma … wieder mit der Suche begonnen.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Das Flugzeug … verschwunden.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Perfekt mit sein: Bewegung von A nach B und Veränderung (fahren, kommen, werden, verschwinden, bleiben). Sonst meistens haben."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Nomen mit -heit und -keit",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "möglich → die ___",
-         "loesung": [
-          "Möglichkeit"
-         ]
-        },
-        {
-         "text": "sicher → die ___",
-         "loesung": [
-          "Sicherheit"
-         ]
-        },
-        {
-         "text": "schwierig → die ___",
-         "loesung": [
-          "Schwierigkeit"
-         ]
-        },
-        {
-         "text": "wahr → die ___",
-         "loesung": [
-          "Wahrheit"
-         ]
-        }
-       ],
-       "regel": "Adjektiv + -heit/-keit → Nomen, immer feminin (die). -ig und -lich bekommen meistens -keit."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "dass: Verb am Ende",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Die Familien hoffen, …",
-         "optionen": [
-          "dass man findet das Wrack bald.",
-          "dass man das Wrack bald findet."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Man glaubt, …",
-         "optionen": [
-          "dass das Flugzeug im Ozean liegt.",
-          "dass liegt das Flugzeug im Ozean."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Es ist komisch, …",
-         "optionen": [
-          "dass niemand weiß, wo es ist.",
-          "dass niemand weiß, wo ist es."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Im dass-Satz steht das Verb am Ende. Auch nach wo (Nebensatz): wo es ist."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Drei Sterne und ein Rätsel",
-     "text": "Astronominnen und Astronomen haben ein seltsames System aus drei Sternen entdeckt. Es heißt Welopōʻai und ist nur etwa 28 Lichtjahre von der Erde entfernt – für das Weltall ist das sehr nah. In dem System gibt es einen kleinen roten Stern und zwei sogenannte Weiße Zwerge. Das sind die Reste von alten Sternen.\n\nDas Rätsel: Einer dieser Sterne war früher riesig und hat den roten Stern fast verschluckt. Trotzdem hat der rote Stern überlebt. Wie das möglich war, wissen die Forscher noch nicht.",
-     "vokabeln": [
-      {
-       "de": "seltsam",
-       "im_text": "seltsames",
-       "erkl": "komisch, anders als normal"
-      },
-      {
-       "de": "entdecken",
-       "im_text": "entdeckt",
-       "erkl": "etwas Neues zum ersten Mal finden"
-      },
-      {
-       "de": "entfernt",
-       "im_text": "entfernt",
-       "erkl": "weit weg"
-      },
-      {
-       "de": "der Rest",
-       "im_text": "Reste",
-       "erkl": "das, was übrig bleibt"
-      },
-      {
-       "de": "das Rätsel",
-       "im_text": "Rätsel",
-       "erkl": "eine Frage, auf die man noch keine Antwort hat"
-      },
-      {
-       "de": "verschlucken",
-       "im_text": "verschluckt",
-       "erkl": "ganz in sich aufnehmen, wie beim Schlucken"
-      },
-      {
-       "de": "überleben",
-       "im_text": "überlebt",
-       "erkl": "nicht sterben, am Leben bleiben"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Sterne gibt es im System Welopōʻai?",
-       "optionen": [
-        "zwei",
-        "drei",
-        "vier"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Weiße Zwerge sind die Reste von alten Sternen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Forscher wissen genau, warum der rote Stern überlebt hat.",
-       "richtig": false,
-       "erkl": "Das wissen sie noch nicht."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie weit ist das System von der Erde entfernt?",
-       "loesung": "Etwa 28 Lichtjahre."
-      }
-     ],
-     "diskussion": [
-      "Interessierst du dich für das Weltall? Was findest du spannend?",
-      "Glaubst du, dass es irgendwo anders im Weltall Leben gibt?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Schreib das Partizip II.",
-       "items": [
-        {
-         "text": "Forscher haben drei Sterne ___. (entdecken)",
-         "loesung": [
-          "entdeckt"
-         ]
-        },
-        {
-         "text": "Der rote Stern hat ___. (überleben)",
-         "loesung": [
-          "überlebt"
-         ]
-        },
-        {
-         "text": "Ein Stern ist früher riesig ___. (werden)",
-         "loesung": [
-          "geworden"
-         ]
-        },
-        {
-         "text": "Er hat den roten Stern fast ___. (verschlucken)",
-         "loesung": [
-          "verschluckt"
-         ]
-        }
-       ],
-       "regel": "Verben mit ent-, über-, ver- haben kein ge-: entdeckt, überlebt, verschluckt. werden → ist geworden."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "weil: Verb am Ende",
-       "anweisung": "Wähle die richtige Wortstellung.",
-       "items": [
-        {
-         "text": "Das System ist ein Rätsel, weil der rote Stern …",
-         "optionen": [
-          "überlebt hat.",
-          "hat überlebt."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Forscher sind überrascht, weil so ein System sehr …",
-         "optionen": [
-          "ist selten.",
-          "selten ist."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Im weil-Satz steht das konjugierte Verb am Ende."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wörter zur Nachricht",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "seltsam",
-         "komisch"
-        ],
-        [
-         "entdecken",
-         "zum ersten Mal finden"
-        ],
-        [
-         "überleben",
-         "am Leben bleiben"
-        ],
-        [
-         "das Rätsel",
-         "eine Frage ohne Antwort"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Natur",
-     "titel": "Malediven: Eine Kinderstube für Mantas",
-     "text": "Auf den Malediven haben Forscherinnen und Forscher eine besondere Lagune untersucht: Maamunagau im Norden des Landes. Ihr Ergebnis: Die Lagune ist eine Kinderstube für Riffmantas. Das ist die erste bestätigte Kinderstube dieser Art auf den Malediven und eine von nur sechs auf der ganzen Welt.\n\nDas Team hat 354 Mantas erkannt – mehr als die Hälfte davon sind junge Tiere. Die jungen Mantas finden in der ruhigen Lagune Schutz. Die Forscher wünschen sich deshalb mehr Regeln: Boote sollen dort langsamer fahren.",
-     "vokabeln": [
-      {
-       "de": "untersuchen",
-       "im_text": "untersucht",
-       "erkl": "genau prüfen und anschauen"
-      },
-      {
-       "de": "die Kinderstube",
-       "im_text": "Kinderstube",
-       "erkl": "ein Ort, an dem junge Tiere sicher aufwachsen"
-      },
-      {
-       "de": "bestätigen",
-       "im_text": "bestätigte",
-       "erkl": "zeigen, dass etwas wirklich stimmt"
-      },
-      {
-       "de": "erkennen",
-       "im_text": "erkannt",
-       "erkl": "sehen und wissen, wer oder was es ist"
-      },
-      {
-       "de": "der Schutz",
-       "im_text": "Schutz",
-       "erkl": "Sicherheit vor Gefahr"
-      },
-      {
-       "de": "die Regel",
-       "im_text": "Regeln",
-       "erkl": "das, was man machen muss oder nicht machen darf"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was ist die Lagune Maamunagau?",
-       "optionen": [
-        "ein Hotel",
-        "eine Kinderstube für Mantas",
-        "ein Hafen"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Es gibt auf der Welt nur sechs bestätigte Kinderstuben für Riffmantas.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die meisten Mantas in der Lagune sind alt.",
-       "richtig": false,
-       "erkl": "Mehr als die Hälfte sind junge Tiere."
-      },
-      {
-       "typ": "offen",
-       "frage": "Was wünschen sich die Forscher?",
-       "loesung": "Mehr Regeln: Boote sollen in der Lagune langsamer fahren."
-      }
-     ],
-     "diskussion": [
-      "Warst du schon einmal tauchen oder schnorcheln? Was hast du gesehen?",
-      "Sollen Touristen mit Booten in solche Lagunen fahren dürfen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Nomen mit -heit und -keit",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "frei → die ___",
-         "loesung": [
-          "Freiheit"
-         ]
-        },
-        {
-         "text": "gesund → die ___",
-         "loesung": [
-          "Gesundheit"
-         ]
-        },
-        {
-         "text": "selten → die ___",
-         "loesung": [
-          "Seltenheit"
-         ]
-        },
-        {
-         "text": "ehrlich → die ___",
-         "loesung": [
-          "Ehrlichkeit"
-         ]
-        }
-       ],
-       "regel": "Adjektiv + -heit/-keit → Nomen, immer feminin (die)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "dass: Verb am Ende",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Die Forscher sagen, …",
-         "optionen": [
-          "dass Boote langsamer fahren sollen.",
-          "dass Boote sollen langsamer fahren."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Toll ist, …",
-         "optionen": [
-          "dass gibt es so viele junge Mantas.",
-          "dass es so viele junge Mantas gibt."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Im dass-Satz steht das konjugierte Verb am Ende."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wörter zur Nachricht",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "untersuchen",
-         "genau prüfen"
-        ],
-        [
-         "der Schutz",
-         "Sicherheit vor Gefahr"
-        ],
-        [
-         "die Kinderstube",
-         "Ort, an dem junge Tiere aufwachsen"
-        ],
-        [
-         "erkennen",
-         "sehen und wissen, wer es ist"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Kultur",
-     "titel": "40 Jahre Musée d’Orsay",
-     "text": "Das Musée d’Orsay in Paris feiert seinen 40. Geburtstag. Das Museum ist in einem alten Bahnhof an der Seine. Es ist besonders für Bilder der Impressionisten bekannt, zum Beispiel von Monet.\n\nAm Samstag und Sonntag war der Eintritt gratis. Normalerweise kostet ein Ticket 16 Euro. Es gab Konzerte in der großen Halle und ein Treffen mit der Künstlerin Sophie Calle. Die Feier ist aber noch nicht vorbei: Am 12. Dezember gibt es eine große Party im Stil von 1986.",
-     "vokabeln": [
-      {
-       "de": "feiern",
-       "im_text": "feiert",
-       "erkl": "ein Fest machen, weil etwas Schönes passiert ist"
-      },
-      {
-       "de": "der Bahnhof",
-       "im_text": "Bahnhof",
-       "erkl": "ein Ort, wo Züge ankommen und abfahren"
-      },
-      {
-       "de": "bekannt für",
-       "im_text": "bekannt",
-       "erkl": "viele Leute kennen es wegen …"
-      },
-      {
-       "de": "der Eintritt",
-       "im_text": "Eintritt",
-       "erkl": "das Recht, hineinzugehen; oft muss man dafür bezahlen"
-      },
-      {
-       "de": "gratis",
-       "im_text": "gratis",
-       "erkl": "kostenlos"
-      },
-      {
-       "de": "die Künstlerin",
-       "im_text": "Künstlerin",
-       "erkl": "eine Frau, die Kunst macht"
-      },
-      {
-       "de": "vorbei",
-       "im_text": "vorbei",
-       "erkl": "zu Ende"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was war das Gebäude früher?",
-       "optionen": [
-        "ein Bahnhof",
-        "ein Schloss",
-        "eine Kirche"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Am Wochenende hat ein Ticket 16 Euro gekostet.",
-       "richtig": false,
-       "erkl": "Am Wochenende war der Eintritt gratis. Normalerweise kostet ein Ticket 16 Euro."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Museum ist für Bilder der Impressionisten bekannt.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was passiert am 12. Dezember?",
-       "loesung": "Es gibt eine große Party im Stil von 1986."
-      }
-     ],
-     "diskussion": [
-      "Welches Museum gefällt dir am besten? Warum?",
-      "Sollten Museen immer gratis sein?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle haben oder sein.",
-       "items": [
-        {
-         "text": "Viele Leute … ins Museum gekommen.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Sie … Konzerte gehört.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Das Museum … 40 Jahre alt geworden.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Perfekt mit sein: Bewegung von A nach B und Veränderung (fahren, kommen, werden, verschwinden, bleiben). Sonst meistens haben."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wörter aus der Stunde (Wiederholung)",
-       "anweisung": "Schreib das richtige Wort.",
-       "items": [
-        {
-         "text": "In Paris fährt manchmal keine Metro, weil die Fahrer einen ___ machen.",
-         "loesung": [
-          "Streik"
-         ]
-        },
-        {
-         "text": "Der Wächter sperrt das Museum am Abend mit einem ___ zu.",
-         "loesung": [
-          "Schlüssel"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (01.12.): der Streik, der Schlüssel."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "weil und dass: Verb am Ende",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Der Eintritt war gratis, …",
-         "optionen": [
-          "weil das Museum Geburtstag hatte.",
-          "weil hatte das Museum Geburtstag."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich wusste nicht, …",
-         "optionen": [
-          "dass war das Museum ein Bahnhof.",
-          "dass das Museum ein Bahnhof war."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Im weil- und dass-Satz steht das konjugierte Verb am Ende."
-      }
      ]
     }
    ]

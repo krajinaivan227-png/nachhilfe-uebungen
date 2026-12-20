@@ -4,6 +4,910 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-20",
+   "nachrichten": [
+    {
+     "kategorie": "Welt",
+     "titel": "Die UNO sucht eine neue Chefin oder einen neuen Chef",
+     "text": "Der Generalsekretär der Vereinten Nationen (UNO) heißt António Guterres. Seine Zeit als Chef endet am 31. Dezember. Wer kommt danach? Das ist noch nicht klar.\n\nDer Sicherheitsrat hat schon elf Probeabstimmungen gemacht, aber es gibt kein Ergebnis. Eine Kandidatin aus Costa Rica hat die meisten Stimmen bekommen. Aber zwei von den fünf wichtigsten Ländern im Rat sind gegen sie.\n\nJetzt gibt es vielleicht eine Übergangslösung: Eine erfahrene Mitarbeiterin der UNO soll die Organisation für etwa zwei Monate leiten. In dieser Zeit suchen die Länder weiter nach einer festen Lösung.",
+     "vokabeln": [
+      {
+       "de": "der Generalsekretär",
+       "im_text": "Generalsekretär",
+       "erkl": "der höchste Chef der UNO"
+      },
+      {
+       "de": "die Probeabstimmung",
+       "im_text": "Probeabstimmungen",
+       "erkl": "eine Abstimmung zum Testen, sie ist noch nicht endgültig"
+      },
+      {
+       "de": "das Ergebnis",
+       "im_text": "Ergebnis",
+       "erkl": "das, was am Ende herauskommt"
+      },
+      {
+       "de": "die Stimme",
+       "im_text": "Stimmen",
+       "erkl": "hier: ein „Ja“ bei einer Abstimmung"
+      },
+      {
+       "de": "die Übergangslösung",
+       "im_text": "Übergangslösung",
+       "erkl": "eine Lösung nur für kurze Zeit"
+      },
+      {
+       "de": "erfahren",
+       "im_text": "erfahrene",
+       "erkl": "so, dass man etwas schon lange macht und gut kennt"
+      },
+      {
+       "de": "leiten",
+       "im_text": "leiten",
+       "erkl": "der Chef sein, führen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wann endet die Zeit von António Guterres als Chef?",
+       "optionen": [
+        "am 1. Januar",
+        "im März",
+        "am 31. Dezember"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Kandidatin aus Costa Rica ist schon gewählt.",
+       "richtig": false,
+       "erkl": "Zwei wichtige Länder sind gegen sie. Es gibt noch kein Ergebnis."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Übergangslösung soll etwa zwei Monate dauern.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum gibt es noch keine neue Chefin?",
+       "loesung": "Zwei von den fünf wichtigsten Ländern im Sicherheitsrat sind gegen die Kandidatin aus Costa Rica."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Generalsekretär",
+         "der höchste Chef der UNO"
+        ],
+        [
+         "die Probeabstimmung",
+         "eine Abstimmung zum Testen, sie ist noch nicht endgültig"
+        ],
+        [
+         "das Ergebnis",
+         "das, was am Ende herauskommt"
+        ],
+        [
+         "die Stimme",
+         "hier: ein „Ja“ bei einer Abstimmung"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "werden – Konjugation",
+       "anweisung": "Schreib „werden“ in der richtigen Form.",
+       "items": [
+        {
+         "text": "Wer ___ der neue Chef der UNO?",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Ich ___ nie Generalsekretär.",
+         "loesung": [
+          "werde"
+         ]
+        },
+        {
+         "text": "Du ___ bestimmt einmal Chef in deiner Firma.",
+         "loesung": [
+          "wirst"
+         ]
+        },
+        {
+         "text": "Wir ___ es bald wissen.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "Ihr ___ sehen: Es dauert lange.",
+         "loesung": [
+          "werdet"
+         ]
+        }
+       ],
+       "regel": "werden: ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie/Sie werden."
+      },
+      {
+       "typ": "fehler",
+       "titel": "weil-Sätze",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Es",
+          "gibt",
+          "noch",
+          "keine",
+          "Chefin,",
+          "weil",
+          "zwei",
+          "Länder",
+          "sind",
+          "dagegen."
+         ],
+         "fehler": 8,
+         "korrektur": "Es gibt noch keine Chefin, weil zwei Länder dagegen sind.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb ganz am Ende."
+        },
+        {
+         "woerter": [
+          "Die",
+          "UNO",
+          "braucht",
+          "eine",
+          "Übergangslösung,",
+          "weil",
+          "Guterres",
+          "hört",
+          "am",
+          "31.",
+          "Dezember",
+          "auf."
+         ],
+         "fehler": 7,
+         "korrektur": "Die UNO braucht eine Übergangslösung, weil Guterres am 31. Dezember aufhört.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb ganz am Ende. Trennbare Verben stehen dann zusammen: aufhört."
+        }
+       ]
+      }
+     ],
+     "diskussion": [
+      "Sollte zum ersten Mal eine Frau die UNO leiten? Warum (nicht)?",
+      "Ist es fair, dass fünf Länder im Sicherheitsrat so viel Macht haben?",
+      "Welche Aufgaben hat die UNO deiner Meinung nach?"
+     ]
+    },
+    {
+     "kategorie": "Europa",
+     "titel": "Die Ukraine und Moldau kommen der EU näher",
+     "text": "Die Ukraine und Moldau möchten Mitglieder der Europäischen Union werden. Dafür müssen sie mit der EU über viele Themen verhandeln, zum Beispiel über Wirtschaft, Justiz und Umwelt.\n\nLange hat Ungarn „Nein“ gesagt. Ungarn wollte zuerst mehr Rechte für die ungarische Minderheit in der Ukraine. Jetzt hat das ukrainische Parlament ein Gesetz dafür beschlossen. Deshalb hat Ungarn sein Veto aufgegeben.\n\nIn dieser Woche hat die EU mit beiden Ländern die letzten Verhandlungsthemen geöffnet. Aber Mitglieder sind die Ukraine und Moldau noch nicht. Bis dahin ist es noch ein langer Weg.",
+     "vokabeln": [
+      {
+       "de": "das Mitglied",
+       "im_text": "Mitglieder",
+       "erkl": "eine Person oder ein Land, das zu einer Gruppe gehört"
+      },
+      {
+       "de": "verhandeln",
+       "im_text": "verhandeln",
+       "erkl": "lange miteinander sprechen, bis man eine Lösung findet"
+      },
+      {
+       "de": "die Minderheit",
+       "im_text": "Minderheit",
+       "erkl": "eine kleine Gruppe in einem Land, zum Beispiel mit einer anderen Sprache"
+      },
+      {
+       "de": "beschließen",
+       "im_text": "beschlossen",
+       "erkl": "offiziell entscheiden"
+      },
+      {
+       "de": "das Veto",
+       "im_text": "Veto",
+       "erkl": "ein offizielles „Nein“, das eine Entscheidung stoppt"
+      },
+      {
+       "de": "aufgeben",
+       "im_text": "aufgegeben",
+       "erkl": "mit etwas aufhören, etwas nicht mehr wollen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Welches Land hat lange „Nein“ gesagt?",
+       "optionen": [
+        "Polen",
+        "Ungarn",
+        "Frankreich"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Ukraine ist jetzt Mitglied der EU.",
+       "richtig": false,
+       "erkl": "Die Verhandlungen gehen weiter. Bis zum Beitritt ist es noch ein langer Weg."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Was wollte Ungarn?",
+         "mehr Rechte für die ungarische Minderheit"
+        ],
+        [
+         "Wer hat ein Gesetz beschlossen?",
+         "das ukrainische Parlament"
+        ],
+        [
+         "Wann hat die EU die letzten Themen geöffnet?",
+         "in dieser Woche"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Über welche Themen verhandeln die Länder mit der EU? Nenne zwei.",
+       "loesung": "zum Beispiel über Wirtschaft, Justiz und Umwelt"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Mitglied",
+         "eine Person oder ein Land, das zu einer Gruppe gehört"
+        ],
+        [
+         "verhandeln",
+         "lange miteinander sprechen, bis man eine Lösung findet"
+        ],
+        [
+         "die Minderheit",
+         "eine kleine Gruppe in einem Land, zum Beispiel mit einer anderen Sprache"
+        ],
+        [
+         "beschließen",
+         "offiziell entscheiden"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wiederholung (15.11.): deswegen",
+       "anweisung": "Wähle die richtige Wortstellung.",
+       "items": [
+        {
+         "text": "Das Parlament hat ein Gesetz beschlossen, deswegen … sein Veto aufgegeben.",
+         "optionen": [
+          "hat Ungarn",
+          "Ungarn hat"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Länder sind noch keine Mitglieder, deswegen … weiter verhandeln.",
+         "optionen": [
+          "sie müssen",
+          "müssen sie"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ich interessiere mich für Politik, deswegen … oft Nachrichten.",
+         "optionen": [
+          "lese ich",
+          "ich lese"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (15.11.): Nach „deswegen“ kommt sofort das Verb (Position 2), dann das Subjekt."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Schreib das Partizip II oder „ist“/„hat“.",
+       "items": [
+        {
+         "text": "Ungarn hat lange Nein ___. (sagen)",
+         "loesung": [
+          "gesagt"
+         ]
+        },
+        {
+         "text": "Das Parlament hat ein Gesetz ___. (beschließen)",
+         "loesung": [
+          "beschlossen"
+         ]
+        },
+        {
+         "text": "Ungarn hat sein Veto ___. (aufgeben)",
+         "loesung": [
+          "aufgegeben"
+         ]
+        },
+        {
+         "text": "Die EU hat die letzten Themen ___. (öffnen)",
+         "loesung": [
+          "geöffnet"
+         ]
+        },
+        {
+         "text": "Der Minister ___ nach Brüssel gefahren. (haben oder sein?)",
+         "loesung": [
+          "ist"
+         ]
+        }
+       ],
+       "regel": "Perfekt: haben/sein + Partizip II am Ende. sein bei Bewegung oder Veränderung (fahren, fallen, kommen), sonst haben."
+      }
+     ],
+     "diskussion": [
+      "Sollte die EU noch größer werden? Warum (nicht)?",
+      "Welche Vorteile hat ein Land in der EU?",
+      "Gibt es in deinem Land eine Minderheit mit einer anderen Sprache?"
+     ]
+    },
+    {
+     "kategorie": "Österreich",
+     "titel": "Letzter Einkaufssamstag: Volle Geschäfte in Österreich",
+     "text": "Am Samstag war in Österreich der letzte Einkaufssamstag vor Weihnachten. In vielen Städten waren die Geschäfte und Einkaufszentren sehr voll. In Klagenfurt sind zum Beispiel auch viele Touristen und Menschen aus der Steiermark einkaufen gegangen.\n\nDer Handelsverband sagt: Am Samstag sind fast zehn Prozent mehr Menschen gekommen als am letzten Adventsamstag im Vorjahr, und die Geschäfte haben auch mehr verkauft.\n\nFür das ganze Weihnachtsgeschäft erwartet der Handel etwa 1,24 Milliarden Euro zusätzlichen Umsatz. Das ist ungefähr so viel wie im letzten Jahr.",
+     "vokabeln": [
+      {
+       "de": "das Geschäft",
+       "im_text": "Geschäfte",
+       "erkl": "ein Laden, in dem man etwas kaufen kann"
+      },
+      {
+       "de": "das Einkaufszentrum",
+       "im_text": "Einkaufszentren",
+       "erkl": "ein großes Gebäude mit vielen Geschäften"
+      },
+      {
+       "de": "der Handelsverband",
+       "im_text": "Handelsverband",
+       "erkl": "eine Organisation, die für die Geschäfte spricht"
+      },
+      {
+       "de": "verkaufen",
+       "im_text": "verkauft",
+       "erkl": "etwas gegen Geld weggeben"
+      },
+      {
+       "de": "zusätzlich",
+       "im_text": "zusätzlichen",
+       "erkl": "noch dazu, extra"
+      },
+      {
+       "de": "der Umsatz",
+       "im_text": "Umsatz",
+       "erkl": "das ganze Geld, das ein Geschäft mit Verkaufen bekommt"
+      },
+      {
+       "de": "ungefähr",
+       "im_text": "ungefähr",
+       "erkl": "nicht ganz genau, etwa"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele Menschen mehr kamen am Samstag als im Vorjahr?",
+       "optionen": [
+        "fast 50 Prozent mehr",
+        "fast 10 Prozent mehr",
+        "genauso viele"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "In Klagenfurt haben auch Touristen eingekauft.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Handel erwartet viel weniger Umsatz als im letzten Jahr.",
+       "richtig": false,
+       "erkl": "Der Umsatz ist ungefähr so hoch wie im letzten Jahr."
+      },
+      {
+       "typ": "offen",
+       "frage": "Woher kamen in Klagenfurt viele Kunden?",
+       "loesung": "aus der Steiermark; außerdem viele Touristen"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Geschäft",
+         "ein Laden, in dem man etwas kaufen kann"
+        ],
+        [
+         "das Einkaufszentrum",
+         "ein großes Gebäude mit vielen Geschäften"
+        ],
+        [
+         "der Handelsverband",
+         "eine Organisation, die für die Geschäfte spricht"
+        ],
+        [
+         "verkaufen",
+         "etwas gegen Geld weggeben"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (15.11.)",
+       "anweisung": "Schreib das passende Wort.",
+       "items": [
+        {
+         "text": "Die Verkäufer haben am Samstag sehr viel zu tun. Sie sind sehr ___.",
+         "loesung": [
+          "beschäftigt"
+         ]
+        },
+        {
+         "text": "In der Innenstadt gibt es viele ___. (Plural von „das Geschäft“)",
+         "loesung": [
+          "Geschäfte"
+         ]
+        },
+        {
+         "text": "Zu Weihnachten ___ ich viele Geschenke. (bekommen)",
+         "loesung": [
+          "bekomme"
+         ]
+        },
+        {
+         "text": "Die Verkäuferin will dort nicht mehr arbeiten. Sie ___. (kündigen)",
+         "loesung": [
+          "kündigt"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (15.11.): beschäftigt (viel zu tun haben), das Geschäft – die Geschäfte, bekommen, kündigen → die Kündigung."
+      },
+      {
+       "typ": "fehler",
+       "titel": "weil-Sätze",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Die",
+          "Geschäfte",
+          "waren",
+          "voll,",
+          "weil",
+          "viele",
+          "Menschen",
+          "haben",
+          "Geschenke",
+          "gekauft."
+         ],
+         "fehler": 7,
+         "korrektur": "Die Geschäfte waren voll, weil viele Menschen Geschenke gekauft haben.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb ganz am Ende. Beim Perfekt steht „haben“ ganz am Ende."
+        },
+        {
+         "woerter": [
+          "Ich",
+          "kaufe",
+          "online,",
+          "weil",
+          "ich",
+          "habe",
+          "keine",
+          "Zeit."
+         ],
+         "fehler": 5,
+         "korrektur": "Ich kaufe online, weil ich keine Zeit habe.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb ganz am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Schreib das Partizip II.",
+       "items": [
+        {
+         "text": "Viele Menschen haben Geschenke ___. (kaufen)",
+         "loesung": [
+          "gekauft"
+         ]
+        },
+        {
+         "text": "Die Geschäfte haben mehr ___. (verkaufen)",
+         "loesung": [
+          "verkauft"
+         ]
+        },
+        {
+         "text": "Touristen sind nach Klagenfurt ___. (kommen)",
+         "loesung": [
+          "gekommen"
+         ]
+        }
+       ],
+       "regel": "Perfekt: haben/sein + Partizip II am Ende. sein bei Bewegung oder Veränderung (fahren, fallen, kommen), sonst haben."
+      }
+     ],
+     "diskussion": [
+      "Kaufst du Geschenke lieber im Geschäft oder online? Warum?",
+      "Ist Weihnachten zu sehr ein Fest zum Einkaufen geworden?",
+      "Was war das beste Geschenk, das du je bekommen hast?"
+     ]
+    },
+    {
+     "kategorie": "Wetter",
+     "titel": "Weiße Weihnachten? Viel Schnee in den Alpen",
+     "text": "In den letzten Tagen hat es in den Nordalpen sehr viel geschneit. An vielen Orten liegen jetzt zwischen einem und eineinhalb Metern Schnee. Für die Skigebiete ist das eine gute Nachricht.\n\nAber gibt es auch in den Städten weiße Weihnachten? Das weiß man noch nicht sicher. Laut ORF soll es am Heiligen Abend und am Christtag entlang der Alpennordseite von Vorarlberg bis Niederösterreich Niederschlag geben: Regen oder Schnee.\n\nOb es in Wien und im Osten weiß wird, ist noch offen. Die Wetterexperten wollen ihre Prognose in den nächsten Tagen genauer machen.",
+     "vokabeln": [
+      {
+       "de": "schneien",
+       "im_text": "geschneit",
+       "erkl": "Schnee fällt vom Himmel"
+      },
+      {
+       "de": "das Skigebiet",
+       "im_text": "Skigebiete",
+       "erkl": "ein Ort in den Bergen, wo man Ski fahren kann"
+      },
+      {
+       "de": "der Heilige Abend",
+       "im_text": "Heiligen Abend",
+       "erkl": "der 24. Dezember"
+      },
+      {
+       "de": "entlang",
+       "im_text": "entlang",
+       "erkl": "an etwas vorbei, zum Beispiel an einem Fluss oder an Bergen"
+      },
+      {
+       "de": "der Niederschlag",
+       "im_text": "Niederschlag",
+       "erkl": "Regen oder Schnee, der vom Himmel fällt"
+      },
+      {
+       "de": "offen",
+       "im_text": "offen",
+       "erkl": "hier: noch nicht entschieden, noch nicht klar"
+      },
+      {
+       "de": "die Prognose",
+       "im_text": "Prognose",
+       "erkl": "eine Aussage darüber, wie etwas in der Zukunft wird"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viel Schnee liegt an vielen Orten in den Nordalpen?",
+       "optionen": [
+        "10 bis 15 Zentimeter",
+        "1 bis 1,5 Meter",
+        "3 Meter"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Man weiß schon sicher, dass es in Wien weiße Weihnachten gibt.",
+       "richtig": false,
+       "erkl": "Das ist noch offen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Für die Skigebiete ist der Schnee eine gute Nachricht.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was ist der Christtag?",
+       "loesung": "der 25. Dezember, der erste Weihnachtsfeiertag"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "schneien",
+         "Schnee fällt vom Himmel"
+        ],
+        [
+         "das Skigebiet",
+         "ein Ort in den Bergen, wo man Ski fahren kann"
+        ],
+        [
+         "der Heilige Abend",
+         "der 24. Dezember"
+        ],
+        [
+         "entlang",
+         "an etwas vorbei, zum Beispiel an einem Fluss oder an Bergen"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Schreib das Partizip II.",
+       "items": [
+        {
+         "text": "Es hat sehr viel ___. (schneien)",
+         "loesung": [
+          "geschneit"
+         ]
+        },
+        {
+         "text": "Viel Schnee ist ___. (fallen)",
+         "loesung": [
+          "gefallen"
+         ]
+        },
+        {
+         "text": "Wir sind am Wochenende Ski ___. (fahren)",
+         "loesung": [
+          "gefahren"
+         ]
+        },
+        {
+         "text": "Ich habe einen Schneemann ___. (bauen)",
+         "loesung": [
+          "gebaut"
+         ]
+        }
+       ],
+       "regel": "Perfekt: haben/sein + Partizip II am Ende. sein bei Bewegung oder Veränderung (fahren, fallen, kommen), sonst haben."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "werden – Konjugation",
+       "anweisung": "Wähle die richtige Form.",
+       "items": [
+        {
+         "text": "… es weiße Weihnachten geben?",
+         "optionen": [
+          "Wird",
+          "Werden"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich … im Winter immer müde.",
+         "optionen": [
+          "wird",
+          "werde"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Tage … bald wieder länger.",
+         "optionen": [
+          "wird",
+          "werden"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Du … sehen: Es schneit bald!",
+         "optionen": [
+          "wirst",
+          "werdet"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "werden: ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie/Sie werden."
+      }
+     ],
+     "diskussion": [
+      "Ist weiße Weihnachten für dich wichtig? Warum (nicht)?",
+      "Fährst du gern Ski oder machst du lieber etwas anderes im Winter?",
+      "Wie ist das Wetter zu Weihnachten in deinem Heimatland?"
+     ]
+    },
+    {
+     "kategorie": "Reisen",
+     "titel": "Weihnachtsferien: Volle Straßen und volle Züge",
+     "text": "In Deutschland beginnen die Weihnachtsferien. In fünf Bundesländern hatten die Kinder schon am Freitag den letzten Schultag. In den anderen Ländern beginnen die Ferien am Mittwoch.\n\nViele Familien fahren jetzt zu Verwandten oder in den Urlaub. Der Autoclub ADAC hat für Freitag und Samstag besonders viele Staus erwartet. Am Sonntag soll es ruhiger sein. Auch auf den Strecken über die Alpen, zum Beispiel am Brenner, gibt es oft Stau.\n\nDie Deutsche Bahn erwartet die meisten Fahrgäste am 22. und 23. Dezember. Besonders gefragt sind Züge zwischen den großen Städten.",
+     "vokabeln": [
+      {
+       "de": "die Ferien",
+       "im_text": "Ferien",
+       "erkl": "die freie Zeit ohne Schule"
+      },
+      {
+       "de": "der/die Verwandte",
+       "im_text": "Verwandten",
+       "erkl": "eine Person aus der Familie, zum Beispiel Onkel oder Cousine"
+      },
+      {
+       "de": "der Stau",
+       "im_text": "Staus",
+       "erkl": "viele Autos stehen auf der Straße und fahren nur langsam"
+      },
+      {
+       "de": "erwarten",
+       "im_text": "erwartet",
+       "erkl": "glauben, dass etwas passiert"
+      },
+      {
+       "de": "die Strecke",
+       "im_text": "Strecken",
+       "erkl": "der Weg zwischen zwei Orten"
+      },
+      {
+       "de": "der Fahrgast",
+       "im_text": "Fahrgäste",
+       "erkl": "eine Person, die mit dem Zug oder Bus fährt"
+      },
+      {
+       "de": "gefragt",
+       "im_text": "gefragt",
+       "erkl": "von vielen Menschen gewünscht"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wann erwartet die Bahn die meisten Fahrgäste?",
+       "optionen": [
+        "am Sonntag",
+        "am 22. und 23. Dezember",
+        "am 24. Dezember"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "In allen Bundesländern war am Freitag der letzte Schultag.",
+       "richtig": false,
+       "erkl": "Nur in fünf Bundesländern. In den anderen beginnen die Ferien am Mittwoch."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Am Sonntag soll es weniger Stau geben.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wohin fahren viele Familien in den Ferien?",
+       "loesung": "zu Verwandten oder in den Urlaub"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Ferien",
+         "die freie Zeit ohne Schule"
+        ],
+        [
+         "der/die Verwandte",
+         "eine Person aus der Familie, zum Beispiel Onkel oder Cousine"
+        ],
+        [
+         "der Stau",
+         "viele Autos stehen auf der Straße und fahren nur langsam"
+        ],
+        [
+         "erwarten",
+         "glauben, dass etwas passiert"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "deswegen",
+       "anweisung": "Wähle die richtige Wortstellung.",
+       "items": [
+        {
+         "text": "Viele Familien fahren in den Urlaub, deswegen … viel Stau.",
+         "optionen": [
+          "gibt es",
+          "es gibt"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Züge sind voll, deswegen … früh am Bahnhof sein.",
+         "optionen": [
+          "ich will",
+          "will ich"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Am Brenner ist eine Baustelle, deswegen … oft warten.",
+         "optionen": [
+          "muss man",
+          "man muss"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (15.11.): Nach „deswegen“ kommt sofort das Verb, dann das Subjekt."
+      },
+      {
+       "typ": "fehler",
+       "titel": "weil-Sätze",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Viele",
+          "fahren",
+          "mit",
+          "dem",
+          "Zug,",
+          "weil",
+          "sie",
+          "wollen",
+          "keinen",
+          "Stau."
+         ],
+         "fehler": 7,
+         "korrektur": "Viele fahren mit dem Zug, weil sie keinen Stau wollen.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb ganz am Ende."
+        },
+        {
+         "woerter": [
+          "Ich",
+          "bleibe",
+          "zu",
+          "Hause,",
+          "weil",
+          "ich",
+          "bin",
+          "krank."
+         ],
+         "fehler": 6,
+         "korrektur": "Ich bleibe zu Hause, weil ich krank bin.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb ganz am Ende."
+        }
+       ]
+      }
+     ],
+     "diskussion": [
+      "Fährst du in den Ferien lieber mit dem Auto oder mit dem Zug? Warum?",
+      "Was machst du auf einer langen Reise gegen Langeweile?",
+      "Wo verbringst du die Feiertage?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-14",
    "nachrichten": [
     {
@@ -878,1664 +1782,6 @@ window.NACHRICHTEN = {
      "diskussion": [
       "Welches Brot isst du am liebsten?",
       "Was glaubst du: Warum hat man die Brote so lange für Pilze gehalten?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-08",
-   "nachrichten": [
-    {
-     "kategorie": "Welt",
-     "titel": "Die UN-Wasserkonferenz beginnt",
-     "text": "Heute beginnt in Abu Dhabi die UN-Wasserkonferenz. Bis Donnerstag treffen sich dort Politikerinnen, Politiker und Fachleute aus vielen Ländern. Die Vereinigten Arabischen Emirate und der Senegal organisieren die Konferenz zusammen.\n\nDas Problem ist groß: 2,1 Milliarden Menschen haben kein sicheres Trinkwasser. Die UNO will das bis 2030 ändern, aber es geht zu langsam. Ein festes Abkommen gibt es wahrscheinlich nicht. Die Länder sollen aber freiwillig versprechen, was sie tun. Die nächste Konferenz findet 2028 in Tadschikistan statt.",
-     "vokabeln": [
-      {
-       "de": "die Konferenz",
-       "im_text": "Konferenz",
-       "erkl": "ein großes Treffen, bei dem man über ein Thema spricht"
-      },
-      {
-       "de": "sich treffen",
-       "im_text": "treffen",
-       "erkl": "zusammenkommen"
-      },
-      {
-       "de": "die Fachleute",
-       "im_text": "Fachleute",
-       "erkl": "Menschen, die viel über ein Thema wissen"
-      },
-      {
-       "de": "das Trinkwasser",
-       "im_text": "Trinkwasser",
-       "erkl": "Wasser, das man trinken kann"
-      },
-      {
-       "de": "das Abkommen",
-       "im_text": "Abkommen",
-       "erkl": "ein Vertrag zwischen Ländern"
-      },
-      {
-       "de": "freiwillig",
-       "im_text": "freiwillig",
-       "erkl": "man muss nicht, man will"
-      },
-      {
-       "de": "versprechen",
-       "im_text": "versprechen",
-       "erkl": "sagen: Ich mache das sicher"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer organisiert die Konferenz?",
-       "optionen": [
-        "Österreich und Deutschland",
-        "die Emirate und der Senegal",
-        "die USA"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "2,1 Milliarden Menschen haben kein sicheres Trinkwasser.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Länder unterschreiben sicher ein festes Abkommen.",
-       "richtig": false,
-       "erkl": "Ein festes Abkommen gibt es wahrscheinlich nicht."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wo ist die nächste Konferenz?",
-       "loesung": "2028 in Tadschikistan."
-      }
-     ],
-     "diskussion": [
-      "Sparst du zu Hause Wasser? Wie?",
-      "Was ist für dich wichtiger: Wasser oder Internet? Warum?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wörter mit Wasser",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "Wasser zum Trinken = das ___",
-         "loesung": [
-          "Trinkwasser"
-         ]
-        },
-        {
-         "text": "Wasser aus dem Meer = das ___",
-         "loesung": [
-          "Meerwasser"
-         ]
-        },
-        {
-         "text": "Wasser aus dem Regen = das ___",
-         "loesung": [
-          "Regenwasser"
-         ]
-        }
-       ],
-       "regel": "Bei zusammengesetzten Nomen kommt der Artikel vom letzten Wort: das Wasser → das Trinkwasser."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "deswegen + Verb",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Viele Menschen haben kein sicheres Trinkwasser, deswegen …",
-         "optionen": [
-          "ist die Konferenz wichtig.",
-          "die Konferenz ist wichtig."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Es gibt kein festes Abkommen, deswegen …",
-         "optionen": [
-          "die Länder versprechen freiwillig etwas.",
-          "versprechen die Länder freiwillig etwas."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ich will Wasser sparen, deswegen …",
-         "optionen": [
-          "dusche ich kurz.",
-          "ich dusche kurz."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Nach deswegen kommt sofort das Verb (Position 2), dann das Subjekt."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "werden",
-       "anweisung": "Schreib die richtige Form von werden.",
-       "items": [
-        {
-         "text": "Bis 2030 ___ es hoffentlich besser.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Ich ___ ab jetzt Wasser sparen.",
-         "loesung": [
-          "werde"
-         ]
-        },
-        {
-         "text": "Wir ___ sehen, was die Länder versprechen.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "___ du morgen über die Konferenz lesen?",
-         "loesung": [
-          "Wirst"
-         ]
-        }
-       ],
-       "regel": "ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie/Sie werden."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Die ersten Bilder vom Teleskop „Roman“",
-     "text": "Die US-Weltraumbehörde NASA hat am Montag die ersten Bilder von ihrem neuen Weltraumteleskop gezeigt. Es heißt „Nancy Grace Roman“ und ist Ende August in Florida gestartet. Das Teleskop hat über vier Milliarden Dollar gekostet.\n\nAuf den ersten Bildern sieht man den Carinanebel, eine riesige Wolke aus Gas, und eine Galaxie mit dem Namen Fornax A. Auch die Milchstraße ist zu sehen. Mit dem Teleskop wollen Forscherinnen und Forscher in den nächsten Jahren viele neue Planeten finden.",
-     "vokabeln": [
-      {
-       "de": "die Behörde",
-       "im_text": "Weltraumbehörde",
-       "erkl": "ein Amt vom Staat"
-      },
-      {
-       "de": "starten",
-       "im_text": "gestartet",
-       "erkl": "losfliegen"
-      },
-      {
-       "de": "kosten",
-       "im_text": "gekostet",
-       "erkl": "einen Preis haben"
-      },
-      {
-       "de": "riesig",
-       "im_text": "riesige",
-       "erkl": "sehr, sehr groß"
-      },
-      {
-       "de": "die Galaxie",
-       "im_text": "Galaxie",
-       "erkl": "sehr viele Sterne zusammen, wie die Milchstraße"
-      },
-      {
-       "de": "der Planet",
-       "im_text": "Planeten",
-       "erkl": "ein großer Himmelskörper, der um einen Stern fliegt, wie die Erde"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann ist das Teleskop gestartet?",
-       "optionen": [
-        "Ende August",
-        "im Januar",
-        "am Montag"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Carinanebel ist eine Wolke aus Gas.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Teleskop hat vier Millionen Dollar gekostet.",
-       "richtig": false,
-       "erkl": "Es hat über vier Milliarden Dollar gekostet."
-      },
-      {
-       "typ": "offen",
-       "frage": "Was wollen die Forscher mit dem Teleskop finden?",
-       "loesung": "Viele neue Planeten."
-      }
-     ],
-     "diskussion": [
-      "Interessierst du dich für das Weltall? Warum (nicht)?",
-      "Soll ein Land so viel Geld für die Raumfahrt ausgeben?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Im Weltall",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Stern",
-         "Die Sonne ist einer."
-        ],
-        [
-         "der Planet",
-         "Die Erde ist einer."
-        ],
-        [
-         "die Galaxie",
-         "Die Milchstraße ist eine."
-        ],
-        [
-         "der Mond",
-         "Er fliegt um die Erde."
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle haben oder sein.",
-       "items": [
-        {
-         "text": "Das Teleskop … Ende August gestartet.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die NASA … die Bilder gezeigt.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Das Projekt … viel Geld gekostet.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Das Teleskop … ins All geflogen.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Perfekt mit sein: Bewegung von A nach B und Veränderung (fahren, fliegen, kommen, gehen, werden). Sonst meistens haben."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "weil: Verb am Ende",
-       "anweisung": "Wähle die richtige Wortstellung.",
-       "items": [
-        {
-         "text": "Die Forscher sind glücklich, weil die Bilder …",
-         "optionen": [
-          "so schön sind.",
-          "sind so schön."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich mag das Weltall, weil es …",
-         "optionen": [
-          "ist so groß.",
-          "so groß ist."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Das Teleskop ist teuer, weil es …",
-         "optionen": [
-          "sehr modern ist.",
-          "ist sehr modern."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Im weil- und dass-Satz steht das konjugierte Verb ganz am Ende."
-      }
-     ]
-    },
-    {
-     "kategorie": "Österreich",
-     "titel": "Einkaufen am Feiertag",
-     "text": "Heute ist in Österreich ein Feiertag: Mariä Empfängnis. Trotzdem haben viele Geschäfte offen. Das ist seit 1995 erlaubt. Viele Menschen kaufen heute Weihnachtsgeschenke ein. Aber nicht alle Geschäfte sind offen: Billa, Penny, Bipa, Adeg und Lidl bleiben zu. Für die Angestellten ist die Arbeit heute freiwillig. Sie bekommen mehr Geld und später freie Zeit.\n\nWien ist übrigens auch bei Touristen beliebt: Das Magazin „Time Out“ zählt die Stadt zu den sechs besten Shoppingstädten Europas.",
-     "vokabeln": [
-      {
-       "de": "der Feiertag",
-       "im_text": "Feiertag",
-       "erkl": "ein freier Tag, zum Beispiel Weihnachten"
-      },
-      {
-       "de": "trotzdem",
-       "im_text": "Trotzdem",
-       "erkl": "aber es ist doch so"
-      },
-      {
-       "de": "erlaubt",
-       "im_text": "erlaubt",
-       "erkl": "man darf es machen"
-      },
-      {
-       "de": "das Geschenk",
-       "im_text": "Weihnachtsgeschenke",
-       "erkl": "etwas, das man jemandem gibt, zum Beispiel zum Geburtstag"
-      },
-      {
-       "de": "die Angestellten",
-       "im_text": "Angestellten",
-       "erkl": "Menschen, die in einer Firma arbeiten"
-      },
-      {
-       "de": "freiwillig",
-       "im_text": "freiwillig",
-       "erkl": "man muss nicht, man will"
-      },
-      {
-       "de": "beliebt",
-       "im_text": "beliebt",
-       "erkl": "viele Menschen mögen es"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Seit wann dürfen die Geschäfte am 8. Dezember offen haben?",
-       "optionen": [
-        "seit 1955",
-        "seit 1995",
-        "seit 2020"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Billa und Lidl haben heute offen.",
-       "richtig": false,
-       "erkl": "Sie bleiben heute zu."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Angestellten müssen heute nicht arbeiten, wenn sie nicht wollen.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was sagt das Magazin „Time Out“ über Wien?",
-       "loesung": "Wien ist eine der sechs besten Shoppingstädte Europas."
-      }
-     ],
-     "diskussion": [
-      "Gehst du an einem Feiertag einkaufen? Warum (nicht)?",
-      "Sollen Geschäfte auch am Sonntag offen haben?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Was bedeutet das?",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Feiertag",
-         "ein freier Tag"
-        ],
-        [
-         "offen",
-         "nicht geschlossen"
-        ],
-        [
-         "zu",
-         "geschlossen"
-        ],
-        [
-         "einkaufen",
-         "Sachen im Geschäft kaufen"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "weil: Verb am Ende",
-       "anweisung": "Wähle die richtige Wortstellung.",
-       "items": [
-        {
-         "text": "Viele Leute gehen heute einkaufen, weil sie …",
-         "optionen": [
-          "Geschenke brauchen.",
-          "brauchen Geschenke."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich bleibe heute zu Hause, weil ich …",
-         "optionen": [
-          "bin müde.",
-          "müde bin."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Verkäuferin arbeitet heute, weil sie mehr Geld …",
-         "optionen": [
-          "bekommt.",
-          "bekommt sie."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Im weil- und dass-Satz steht das konjugierte Verb ganz am Ende."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "das Geschäft (Wiederholung)",
-       "anweisung": "Schreib das richtige Wort.",
-       "items": [
-        {
-         "text": "Ein Laden heißt auch ein ___.",
-         "loesung": [
-          "Geschäft"
-         ]
-        },
-        {
-         "text": "Heute haben viele ___ offen. (Plural)",
-         "loesung": [
-          "Geschäfte"
-         ]
-        },
-        {
-         "text": "Die Verkäufer haben heute viel zu tun. Sie sind sehr ___.",
-         "loesung": [
-          "beschäftigt"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (15.11.): das Geschäft – die Geschäfte; beschäftigt = viel zu tun haben."
-      }
-     ]
-    },
-    {
-     "kategorie": "USA",
-     "titel": "Ein Recht auf echte Menschen",
-     "text": "Kennst du das? Du rufst bei einer Firma an, aber du sprichst nur mit einem Computer. In Kalifornien soll sich das bald ändern. Ab dem 1. Januar 2027 gilt dort ein neues Gesetz: Kundinnen und Kunden haben ein Recht auf einen echten Menschen im Kundenservice.\n\nDer Gouverneur Gavin Newsom hat das Gesetz schon Ende September unterschrieben. Es gilt aber nur für große Firmen. Kleine Firmen müssen nichts ändern. Das Gesetz hat einen langen Namen: „Right to Human Customer Service Act“.",
-     "vokabeln": [
-      {
-       "de": "der Kundenservice",
-       "im_text": "Kundenservice",
-       "erkl": "die Hilfe einer Firma für ihre Kunden"
-      },
-      {
-       "de": "das Gesetz",
-       "im_text": "Gesetz",
-       "erkl": "eine Regel vom Staat"
-      },
-      {
-       "de": "das Recht",
-       "im_text": "Recht",
-       "erkl": "das darf man haben oder verlangen"
-      },
-      {
-       "de": "echt",
-       "im_text": "echten",
-       "erkl": "wirklich, nicht künstlich"
-      },
-      {
-       "de": "unterschreiben",
-       "im_text": "unterschrieben",
-       "erkl": "den Namen auf ein Papier schreiben"
-      },
-      {
-       "de": "gelten",
-       "im_text": "gilt",
-       "erkl": "eine Regel ist aktiv"
-      },
-      {
-       "de": "ändern",
-       "im_text": "ändern",
-       "erkl": "anders machen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Ab wann gilt das Gesetz?",
-       "optionen": [
-        "ab sofort",
-        "ab dem 1. Januar 2027",
-        "ab 2030"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Gesetz gilt für alle Firmen.",
-       "richtig": false,
-       "erkl": "Es gilt nur für große Firmen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Gavin Newsom hat das Gesetz unterschrieben.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Welches Recht haben die Kunden bald?",
-       "loesung": "Ein Recht auf einen echten Menschen im Kundenservice."
-      }
-     ],
-     "diskussion": [
-      "Sprichst du lieber mit einem Menschen oder mit einem Chatbot? Warum?",
-      "Hast du schon einmal mit Kunden gearbeitet? Wie war das?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Was bedeutet das?",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "anrufen",
-         "telefonieren"
-        ],
-        [
-         "unterschreiben",
-         "den Namen schreiben"
-        ],
-        [
-         "ändern",
-         "anders machen"
-        ],
-        [
-         "gelten",
-         "aktiv sein (eine Regel)"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "werden",
-       "anweisung": "Schreib die richtige Form von werden.",
-       "items": [
-        {
-         "text": "Ab 2027 ___ der Kundenservice in Kalifornien anders.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Ich ___ immer nervös, wenn mich ein Computer nicht versteht.",
-         "loesung": [
-          "werde"
-         ]
-        },
-        {
-         "text": "Die Firmen ___ mehr Mitarbeiter brauchen.",
-         "loesung": [
-          "werden"
-         ]
-        }
-       ],
-       "regel": "ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle haben oder sein.",
-       "items": [
-        {
-         "text": "Newsom … das Gesetz unterschrieben.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der Kunde … sehr wütend geworden.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ich … gestern beim Kundenservice angerufen.",
-         "optionen": [
-          "habe",
-          "bin"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wir … zur Firma gefahren.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Perfekt mit sein: Bewegung von A nach B und Veränderung (fahren, fliegen, kommen, gehen, werden). Sonst meistens haben."
-      }
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Sensation bei der Handball-EM",
-     "text": "Österreichs Handballerinnen haben bei der Europameisterschaft eine Sensation geschafft. Am Sonntag haben sie in Brünn in Tschechien gegen die Niederlande 29:28 gewonnen. Die Niederlande sind eine sehr starke Mannschaft. Zur Pause hat Österreich noch 16:17 hinten gelegen. Johanna Reichert hat elf Tore geworfen – das letzte in der letzten Minute.\n\nHeute um 18 Uhr spielt Österreich gegen Tschechien. Es ist das letzte Gruppenspiel, und es geht um die Hauptrunde. Das Spiel kommt live in ORF 1.",
-     "vokabeln": [
-      {
-       "de": "die Handballerin",
-       "im_text": "Handballerinnen",
-       "erkl": "eine Frau, die Handball spielt"
-      },
-      {
-       "de": "die Sensation",
-       "im_text": "Sensation",
-       "erkl": "eine sehr große Überraschung"
-      },
-      {
-       "de": "die Mannschaft",
-       "im_text": "Mannschaft",
-       "erkl": "ein Team"
-      },
-      {
-       "de": "die Pause",
-       "im_text": "Pause",
-       "erkl": "eine kurze Zeit in der Mitte vom Spiel"
-      },
-      {
-       "de": "werfen",
-       "im_text": "geworfen",
-       "erkl": "den Ball mit der Hand fliegen lassen"
-      },
-      {
-       "de": "das Gruppenspiel",
-       "im_text": "Gruppenspiel",
-       "erkl": "ein Spiel in der ersten Runde, in einer Gruppe"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie ist das Spiel ausgegangen?",
-       "optionen": [
-        "28:29 für die Niederlande",
-        "29:28 für Österreich",
-        "unentschieden"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Österreich hat zur Pause vorne gelegen.",
-       "richtig": false,
-       "erkl": "Zur Pause hat Österreich 16:17 hinten gelegen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Johanna Reichert hat das letzte Tor geworfen.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Gegen wen spielt Österreich heute?",
-       "loesung": "Gegen Tschechien."
-      }
-     ],
-     "diskussion": [
-      "Schaust du Sport im Fernsehen? Welchen?",
-      "Warum sind Überraschungen im Sport so spannend?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wörter zum Sport",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "das Tor",
-         "ein Punkt im Handball"
-        ],
-        [
-         "die Mannschaft",
-         "das Team"
-        ],
-        [
-         "gewinnen",
-         "Erster sein"
-        ],
-        [
-         "verlieren",
-         "nicht gewinnen"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "deswegen + Verb",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Reichert hat elf Tore geworfen, deswegen …",
-         "optionen": [
-          "ist sie die Heldin.",
-          "sie ist die Heldin."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Das Spiel ist um 18 Uhr, deswegen …",
-         "optionen": [
-          "ich schaue es nach der Arbeit.",
-          "schaue ich es nach der Arbeit."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Niederlande sind sehr stark, deswegen …",
-         "optionen": [
-          "war der Sieg eine Sensation.",
-          "der Sieg war eine Sensation."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Nach deswegen kommt sofort das Verb (Position 2), dann das Subjekt."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle haben oder sein.",
-       "items": [
-        {
-         "text": "Österreich … 29:28 gewonnen.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Spielerinnen … nach Brünn gefahren.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Reichert … elf Tore geworfen.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der Sieg … eine Sensation geworden.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Perfekt mit sein: Bewegung von A nach B und Veränderung (fahren, fliegen, kommen, gehen, werden). Sonst meistens haben."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-07",
-   "nachrichten": [
-    {
-     "kategorie": "Sport",
-     "titel": "Formel 1: Verstappen gewinnt das Finale",
-     "text": "Das letzte Formel-1-Rennen der Saison hat am Sonntag in Abu Dhabi stattgefunden. Lange war der Australier Oscar Piastri (McLaren) vorne. Aber in der vorletzten Runde hat Max Verstappen (Red Bull) ihn überholt und das Rennen gewonnen. Piastri ist Zweiter geworden.\n\nDritter war Kimi Antonelli von Mercedes. Für ihn war das Rennen nicht mehr so wichtig: Er ist schon seit Anfang November Weltmeister. Antonelli ist erst 20 Jahre alt und damit der jüngste Weltmeister in der Geschichte der Formel 1. Jetzt beginnt für die Fahrer die Winterpause.",
-     "vokabeln": [
-      {
-       "de": "die Saison",
-       "im_text": "Saison",
-       "erkl": "die Zeit im Jahr, in der die Rennen stattfinden"
-      },
-      {
-       "de": "stattfinden",
-       "im_text": "stattgefunden",
-       "erkl": "passieren (bei Terminen und Veranstaltungen)"
-      },
-      {
-       "de": "die Runde",
-       "im_text": "Runde",
-       "erkl": "einmal um die ganze Strecke"
-      },
-      {
-       "de": "überholen",
-       "im_text": "überholt",
-       "erkl": "an jemandem vorbeifahren"
-      },
-      {
-       "de": "der Weltmeister",
-       "im_text": "Weltmeister",
-       "erkl": "der beste Sportler der Welt in einem Jahr"
-      },
-      {
-       "de": "jung – am jüngsten",
-       "im_text": "jüngste",
-       "erkl": "am wenigsten alt"
-      },
-      {
-       "de": "die Winterpause",
-       "im_text": "Winterpause",
-       "erkl": "die freie Zeit im Winter ohne Rennen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer hat das Rennen gewonnen?",
-       "optionen": [
-        "Piastri",
-        "Verstappen",
-        "Antonelli"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Antonelli ist in Abu Dhabi Weltmeister geworden.",
-       "richtig": false,
-       "erkl": "Er ist schon seit Anfang November Weltmeister."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Verstappen hat Piastri kurz vor dem Ende überholt.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist Antonelli etwas Besonderes?",
-       "loesung": "Er ist mit 20 Jahren der jüngste Weltmeister in der Geschichte der Formel 1."
-      }
-     ],
-     "diskussion": [
-      "Schaust du Formel 1 oder einen anderen Sport im Fernsehen?",
-      "Sind Autorennen heute noch zeitgemäß? Warum (nicht)?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "weil: Verb am Ende",
-       "anweisung": "Wähle die richtige Wortstellung.",
-       "items": [
-        {
-         "text": "Antonelli ist glücklich, weil er …",
-         "optionen": [
-          "ist Weltmeister.",
-          "Weltmeister ist."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Verstappen hat gewonnen, weil er Piastri …",
-         "optionen": [
-          "überholt hat.",
-          "hat überholt."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich schaue Formel 1, weil die Rennen …",
-         "optionen": [
-          "sind spannend.",
-          "spannend sind."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Im weil-Satz steht das konjugierte Verb ganz am Ende."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "deswegen + Verb",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Die Saison ist vorbei, deswegen …",
-         "optionen": [
-          "die Fahrer machen Pause.",
-          "machen die Fahrer Pause."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Verstappen war schneller, deswegen …",
-         "optionen": [
-          "hat er gewonnen.",
-          "er hat gewonnen."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Antonelli ist erst 20, deswegen …",
-         "optionen": [
-          "ist sein Rekord besonders.",
-          "sein Rekord ist besonders."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Nach deswegen kommt sofort das Verb (Position 2), dann das Subjekt."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wörter zum Rennen",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "überholen",
-         "an jemandem vorbeifahren"
-        ],
-        [
-         "gewinnen",
-         "Erster werden"
-        ],
-        [
-         "die Runde",
-         "einmal um die Strecke"
-        ],
-        [
-         "die Saison",
-         "alle Rennen eines Jahres"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Welt",
-     "titel": "Flug MH370: Die Suche geht weiter",
-     "text": "Im März 2014 ist ein Flugzeug von Malaysia Airlines verschwunden. Es war auf dem Weg von Kuala Lumpur nach Peking. Bis heute weiß niemand genau, wo es liegt. Man vermutet es tief im südlichen Indischen Ozean.\n\nSeit dem Wochenende sucht die Firma Ocean Infinity wieder mit einem Spezialschiff. Das berichten Angehörige und mehrere Medien. Die Firma bekommt nur Geld, wenn sie das Wrack findet. Schon 2025 hat sie gesucht – ohne Erfolg. Für die Familien bedeutet die Suche neue Hoffnung.",
-     "vokabeln": [
-      {
-       "de": "verschwinden",
-       "im_text": "verschwunden",
-       "erkl": "plötzlich weg sein"
-      },
-      {
-       "de": "vermuten",
-       "im_text": "vermutet",
-       "erkl": "denken, dass etwas so ist, aber es nicht sicher wissen"
-      },
-      {
-       "de": "die Angehörigen",
-       "im_text": "Angehörige",
-       "erkl": "die Familie einer Person"
-      },
-      {
-       "de": "das Wrack",
-       "im_text": "Wrack",
-       "erkl": "die kaputten Teile von einem Flugzeug oder Schiff"
-      },
-      {
-       "de": "der Erfolg",
-       "im_text": "Erfolg",
-       "erkl": "ein gutes Ergebnis; man schafft, was man will"
-      },
-      {
-       "de": "die Hoffnung",
-       "im_text": "Hoffnung",
-       "erkl": "der Wunsch, dass etwas Gutes passiert"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wohin wollte das Flugzeug fliegen?",
-       "optionen": [
-        "nach Kuala Lumpur",
-        "nach Peking",
-        "nach Wien"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Man hat das Flugzeug 2025 gefunden.",
-       "richtig": false,
-       "erkl": "2025 hat man ohne Erfolg gesucht."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Firma bekommt nur Geld, wenn sie das Wrack findet.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wo liegt das Flugzeug wahrscheinlich?",
-       "loesung": "Tief im südlichen Indischen Ozean."
-      }
-     ],
-     "diskussion": [
-      "Fliegst du gern oder bist du im Flugzeug nervös?",
-      "Sollte man nach so vielen Jahren weiter suchen? Warum (nicht)?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle haben oder sein.",
-       "items": [
-        {
-         "text": "Das Flugzeug … 2014 verschwunden.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Firma … schon 2025 gesucht.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Das Flugzeug … in Kuala Lumpur losgeflogen.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Man … das Wrack nie gefunden.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Perfekt mit sein: Bewegung von A nach B und Veränderung (fahren, kommen, werden, verschwinden, bleiben). Sonst meistens haben."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Himmelsrichtungen und Küste (Wiederholung)",
-       "anweisung": "Schreib das richtige Wort.",
-       "items": [
-        {
-         "text": "Das Flugzeug wollte von Malaysia nach China, also nach ___.",
-         "loesung": [
-          "Norden"
-         ]
-        },
-        {
-         "text": "Man sucht im ___ des Indischen Ozeans.",
-         "loesung": [
-          "Süden"
-         ]
-        },
-        {
-         "text": "Das Land direkt am Meer heißt die ___.",
-         "loesung": [
-          "Küste"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (15.11.): Norden, Süden, Osten, Westen; die Küste."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "werden",
-       "anweisung": "Schreib die richtige Form von werden.",
-       "items": [
-        {
-         "text": "Die Suche ___ vielleicht lange dauern.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Ich ___ nervös, wenn ich fliege.",
-         "loesung": [
-          "werde"
-         ]
-        },
-        {
-         "text": "___ du auch nervös im Flugzeug?",
-         "loesung": [
-          "Wirst"
-         ]
-        },
-        {
-         "text": "Die Familien ___ hoffentlich bald Antworten bekommen.",
-         "loesung": [
-          "werden"
-         ]
-        }
-       ],
-       "regel": "werden: ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Fiskalrat warnt: Bald größere Sparpakete?",
-     "text": "Christoph Badelt ist der Chef des Fiskalrats. Dieser Rat kontrolliert, wie Österreich mit seinem Geld umgeht. Am Sonntag hat Badelt im ORF gewarnt: Ohne große Reformen kommen in etwa fünf Jahren noch viel größere Sparpakete.\n\nDer Staat gibt zu viel Geld aus und macht neue Schulden. Die Zinsen kosten in drei Jahren wohl fast doppelt so viel. Am meisten Sorgen machen Badelt die Spitäler. Bei den Pensionen wünscht er sich unter anderem ein höheres Pensionsalter. Am Donnerstag präsentiert der Fiskalrat neue Zahlen.",
-     "vokabeln": [
-      {
-       "de": "mit etwas umgehen",
-       "im_text": "umgeht",
-       "erkl": "etwas auf eine bestimmte Art behandeln"
-      },
-      {
-       "de": "warnen",
-       "im_text": "gewarnt",
-       "erkl": "sagen, dass etwas Schlechtes kommen kann"
-      },
-      {
-       "de": "die Reform",
-       "im_text": "Reformen",
-       "erkl": "eine große Änderung, damit etwas besser funktioniert"
-      },
-      {
-       "de": "das Sparpaket",
-       "im_text": "Sparpakete",
-       "erkl": "viele Maßnahmen auf einmal, damit der Staat weniger Geld ausgibt"
-      },
-      {
-       "de": "die Schulden",
-       "im_text": "Schulden",
-       "erkl": "Geld, das man geliehen hat und zurückzahlen muss"
-      },
-      {
-       "de": "die Zinsen",
-       "im_text": "Zinsen",
-       "erkl": "Geld, das man extra bezahlt, wenn man Geld leiht"
-      },
-      {
-       "de": "das Spital",
-       "im_text": "Spitäler",
-       "erkl": "österreichisch für Krankenhaus"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer ist Christoph Badelt?",
-       "optionen": [
-        "der Finanzminister",
-        "der Chef des Fiskalrats",
-        "ein Arzt"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Badelt sagt: Ohne Reformen werden die Sparpakete kleiner.",
-       "richtig": false,
-       "erkl": "Ohne Reformen kommen noch viel größere Sparpakete."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Badelt macht sich große Sorgen wegen der Spitäler.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was wünscht sich Badelt bei den Pensionen?",
-       "loesung": "Unter anderem ein höheres Pensionsalter."
-      }
-     ],
-     "diskussion": [
-      "Wo sollte der Staat sparen – und wo auf keinen Fall?",
-      "Zahlst du lieber mehr Steuern oder bekommst du lieber weniger Leistungen vom Staat?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wörter aus der Stunde (Wiederholung)",
-       "anweisung": "Schreib das richtige Wort.",
-       "items": [
-        {
-         "text": "Der Staat muss besser mit seinem Geld ___.",
-         "loesung": [
-          "umgehen"
-         ]
-        },
-        {
-         "text": "Badelt macht keine Witze. Er nimmt die Schulden sehr ___.",
-         "loesung": [
-          "ernst"
-         ]
-        },
-        {
-         "text": "Wenn man Geld leiht, muss man extra ___ zahlen.",
-         "loesung": [
-          "Zinsen"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (15.11.): mit etwas umgehen; ernst."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "weil: Verb am Ende",
-       "anweisung": "Wähle die richtige Wortstellung.",
-       "items": [
-        {
-         "text": "Badelt warnt, weil der Staat zu viel Geld …",
-         "optionen": [
-          "ausgibt.",
-          "gibt aus."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Zinsen steigen, weil Österreich neue Schulden …",
-         "optionen": [
-          "macht.",
-          "macht es."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Viele sind unzufrieden, weil sie vielleicht länger …",
-         "optionen": [
-          "müssen arbeiten.",
-          "arbeiten müssen."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Im weil-Satz steht das Verb am Ende. Trennbare Verben bleiben dann zusammen (ausgibt)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "deswegen + Verb",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Die Zinsen steigen, deswegen …",
-         "optionen": [
-          "muss der Staat sparen.",
-          "der Staat muss sparen."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Spitäler kosten viel Geld, deswegen …",
-         "optionen": [
-          "Badelt macht sich Sorgen.",
-          "macht sich Badelt Sorgen."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ohne Reformen fehlt Geld, deswegen …",
-         "optionen": [
-          "kommen größere Sparpakete.",
-          "größere Sparpakete kommen."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Nach deswegen: Verb auf Position 2, dann das Subjekt."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wetter",
-     "titel": "Österreich: Der Winter kommt",
-     "text": "Der Winter kommt mit voller Kraft nach Österreich – zumindest laut den Wetterprognosen. Am Montag ist es noch ruhig, mit Nebel und Sonne. Ab Dienstag oder Mittwoch soll sich das ändern. Ein Tief über dem Mittelmeer bringt wahrscheinlich feuchte Luft, gleichzeitig kommt kalte Luft nach Österreich.\n\nIn den Alpen kann regional bis zu einem Meter Neuschnee fallen, zum Beispiel am Arlberg. In Wien sind bis zu zehn Zentimeter möglich. Aber die Meteorologen sind vorsichtig: Wie viel Schnee wirklich kommt, ist noch unsicher.",
-     "vokabeln": [
-      {
-       "de": "die Prognose",
-       "im_text": "Wetterprognosen",
-       "erkl": "eine Vorhersage: So wird es wahrscheinlich"
-      },
-      {
-       "de": "der Nebel",
-       "im_text": "Nebel",
-       "erkl": "eine graue Wolke ganz unten; man sieht nicht weit"
-      },
-      {
-       "de": "das Tief",
-       "im_text": "Tief",
-       "erkl": "ein Wettergebiet, das oft Regen oder Schnee bringt"
-      },
-      {
-       "de": "feucht",
-       "im_text": "feuchte",
-       "erkl": "ein bisschen nass"
-      },
-      {
-       "de": "der Neuschnee",
-       "im_text": "Neuschnee",
-       "erkl": "frischer Schnee, der gerade gefallen ist"
-      },
-      {
-       "de": "vorsichtig",
-       "im_text": "vorsichtig",
-       "erkl": "man passt auf und verspricht nichts"
-      },
-      {
-       "de": "unsicher",
-       "im_text": "unsicher",
-       "erkl": "man weiß es noch nicht genau"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie ist das Wetter am Montag?",
-       "optionen": [
-        "Schneesturm",
-        "ruhig, mit Nebel und Sonne",
-        "sehr heiß"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "In Wien kann bis zu einem Meter Schnee fallen.",
-       "richtig": false,
-       "erkl": "In Wien sind bis zu zehn Zentimeter möglich, ein Meter nur in den Alpen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Meteorologen wissen schon genau, wie viel Schnee kommt.",
-       "richtig": false,
-       "erkl": "Das ist noch unsicher."
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum kann so viel Schnee kommen?",
-       "loesung": "Ein Tief über dem Mittelmeer bringt feuchte Luft, und gleichzeitig kommt kalte Luft nach Österreich."
-      }
-     ],
-     "diskussion": [
-      "Magst du Schnee? Was machst du gern im Winter?",
-      "Wie ist der Winter in deinem Heimatland?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "werden",
-       "anweisung": "Schreib die richtige Form von werden.",
-       "items": [
-        {
-         "text": "Das Wetter ___ ab Mittwoch kalt.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Die Straßen ___ glatt.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "Ich ___ im Winter oft krank.",
-         "loesung": [
-          "werde"
-         ]
-        },
-        {
-         "text": "Ihr ___ nass, wenn ihr keinen Schirm habt.",
-         "loesung": [
-          "werdet"
-         ]
-        }
-       ],
-       "regel": "werden: ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "deswegen + Verb",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "In den Alpen kommt viel Schnee, deswegen …",
-         "optionen": [
-          "freuen sich die Skifahrer.",
-          "die Skifahrer freuen sich."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Prognose ist unsicher, deswegen …",
-         "optionen": [
-          "die Meteorologen sind vorsichtig.",
-          "sind die Meteorologen vorsichtig."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Es wird kalt, deswegen …",
-         "optionen": [
-          "ziehe ich eine Jacke an.",
-          "ich ziehe eine Jacke an."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Nach deswegen: Verb auf Position 2."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wetter-Wörter",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Nebel",
-         "man sieht nicht weit"
-        ],
-        [
-         "der Neuschnee",
-         "frischer Schnee"
-        ],
-        [
-         "feucht",
-         "ein bisschen nass"
-        ],
-        [
-         "die Prognose",
-         "eine Vorhersage"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Natur",
-     "titel": "Malediven: Eine Kinderstube für Mantas",
-     "text": "Auf den Malediven haben Forscherinnen und Forscher eine besondere Lagune untersucht: Maamunagau im Norden des Landes. Ihr Ergebnis: Die Lagune ist eine Kinderstube für Riffmantas. Das ist die erste bestätigte Kinderstube dieser Art auf den Malediven und eine von nur sechs auf der ganzen Welt.\n\nDas Team hat 354 Mantas erkannt – mehr als die Hälfte davon sind junge Tiere. Die jungen Mantas finden in der ruhigen Lagune Schutz. Die Forscher wünschen sich deshalb mehr Regeln: Boote sollen dort langsamer fahren.",
-     "vokabeln": [
-      {
-       "de": "untersuchen",
-       "im_text": "untersucht",
-       "erkl": "genau prüfen und anschauen"
-      },
-      {
-       "de": "die Kinderstube",
-       "im_text": "Kinderstube",
-       "erkl": "ein Ort, an dem junge Tiere sicher aufwachsen"
-      },
-      {
-       "de": "bestätigen",
-       "im_text": "bestätigte",
-       "erkl": "zeigen, dass etwas wirklich stimmt"
-      },
-      {
-       "de": "erkennen",
-       "im_text": "erkannt",
-       "erkl": "sehen und wissen, wer oder was es ist"
-      },
-      {
-       "de": "der Schutz",
-       "im_text": "Schutz",
-       "erkl": "Sicherheit vor Gefahr"
-      },
-      {
-       "de": "die Regel",
-       "im_text": "Regeln",
-       "erkl": "das, was man machen muss oder nicht machen darf"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was ist die Lagune Maamunagau?",
-       "optionen": [
-        "ein Hotel",
-        "eine Kinderstube für Mantas",
-        "ein Hafen"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Es gibt auf der Welt nur sechs bestätigte Kinderstuben für Riffmantas.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die meisten Mantas in der Lagune sind alt.",
-       "richtig": false,
-       "erkl": "Mehr als die Hälfte sind junge Tiere."
-      },
-      {
-       "typ": "offen",
-       "frage": "Was wünschen sich die Forscher?",
-       "loesung": "Mehr Regeln: Boote sollen in der Lagune langsamer fahren."
-      }
-     ],
-     "diskussion": [
-      "Warst du schon einmal tauchen oder schnorcheln? Was hast du gesehen?",
-      "Sollen Touristen mit Booten in solche Lagunen fahren dürfen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle haben oder sein.",
-       "items": [
-        {
-         "text": "Die Forscher … eine Lagune untersucht.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Viele Taucher … auf die Malediven gereist.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Das Team … 354 Mantas erkannt.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die jungen Mantas … in der Lagune geblieben.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Perfekt mit sein: Bewegung von A nach B und Veränderung (fahren, kommen, werden, verschwinden, bleiben). Sonst meistens haben."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "weil: Verb am Ende",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Die Lagune ist wichtig, …",
-         "optionen": [
-          "weil junge Mantas dort Schutz finden.",
-          "weil junge Mantas finden dort Schutz."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Boote sollen langsam fahren, …",
-         "optionen": [
-          "weil sie können die Tiere verletzen.",
-          "weil sie die Tiere verletzen können."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Viele Touristen reisen auf die Malediven, …",
-         "optionen": [
-          "weil sie Mantas sehen wollen.",
-          "weil sie wollen Mantas sehen."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "weil + … + Verb am Ende (mit Modalverb: Infinitiv + Modalverb am Ende)."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wörter zur Nachricht",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "untersuchen",
-         "genau prüfen"
-        ],
-        [
-         "der Schutz",
-         "Sicherheit vor Gefahr"
-        ],
-        [
-         "die Kinderstube",
-         "Ort, an dem junge Tiere aufwachsen"
-        ],
-        [
-         "erkennen",
-         "sehen und wissen, wer es ist"
-        ]
-       ]
-      }
      ]
     }
    ]

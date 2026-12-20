@@ -4,6 +4,995 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-20",
+   "nachrichten": [
+    {
+     "kategorie": "Welt",
+     "titel": "UNO ohne Chef? Die Suche nach Guterres' Nachfolge stockt",
+     "text": "Die Amtszeit von UN-Generalsekretär António Guterres endet am 31. Dezember. Eine Nachfolgerin oder ein Nachfolger ist aber noch nicht gefunden. Der Sicherheitsrat hat bereits elf Probeabstimmungen durchgeführt – ohne Ergebnis.\n\nDie meiste Unterstützung bekam bisher Rebeca Grynspan aus Costa Rica. Zwei der fünf ständigen Mitglieder, die ein Vetorecht haben, sind jedoch gegen sie.\n\nGuterres selbst hält nun eine Übergangslösung für wahrscheinlich. Nach Angaben von Diplomaten könnte eine erfahrene UN-Managerin aus Guyana, Catherine Pollard, die Organisation zunächst für etwa zwei Monate kommissarisch leiten. Entschieden ist das aber noch nicht: Auch die Generalversammlung müsste zustimmen. Die Zeit drängt, denn bis zum Jahresende bleiben nur noch wenige Tage.",
+     "vokabeln": [
+      {
+       "de": "die Amtszeit",
+       "im_text": "Amtszeit",
+       "erkl": "die Zeit, in der jemand ein offizielles Amt hat"
+      },
+      {
+       "de": "der Nachfolger / die Nachfolgerin",
+       "im_text": "Nachfolgerin",
+       "erkl": "die Person, die nach jemandem die Aufgabe übernimmt"
+      },
+      {
+       "de": "durchführen",
+       "im_text": "durchgeführt",
+       "erkl": "etwas machen, organisieren und zu Ende bringen"
+      },
+      {
+       "de": "ständig",
+       "im_text": "ständigen",
+       "erkl": "hier: immer dabei, nicht nur für eine bestimmte Zeit"
+      },
+      {
+       "de": "das Vetorecht",
+       "im_text": "Vetorecht",
+       "erkl": "das Recht, mit einem „Nein“ eine Entscheidung zu stoppen"
+      },
+      {
+       "de": "kommissarisch",
+       "im_text": "kommissarisch",
+       "erkl": "nur vorübergehend, bis es eine feste Lösung gibt"
+      },
+      {
+       "de": "zustimmen",
+       "im_text": "zustimmen",
+       "erkl": "Ja zu etwas sagen, einverstanden sein"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele Probeabstimmungen gab es bisher?",
+       "optionen": [
+        "fünf",
+        "elf",
+        "zwei"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Rebeca Grynspan hat bisher die meiste Unterstützung bekommen.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Catherine Pollard ist schon offiziell gewählt.",
+       "richtig": false,
+       "erkl": "Das ist noch nicht entschieden; sie wird nur von Diplomaten genannt."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wer müsste einer Übergangslösung außer dem Sicherheitsrat noch zustimmen?",
+       "loesung": "die Generalversammlung der UNO"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Amtszeit",
+         "die Zeit, in der jemand ein offizielles Amt hat"
+        ],
+        [
+         "der Nachfolger / die Nachfolgerin",
+         "die Person, die nach jemandem die Aufgabe übernimmt"
+        ],
+        [
+         "durchführen",
+         "etwas machen, organisieren und zu Ende bringen"
+        ],
+        [
+         "ständig",
+         "hier: immer dabei, nicht nur für eine bestimmte Zeit"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Futur mit werden",
+       "anweisung": "Schreib „werden“ in der richtigen Form.",
+       "items": [
+        {
+         "text": "Wer ___ die UNO im Januar leiten?",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Ich glaube, die Länder ___ sich bald einigen.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "___ du die Nachrichten weiter verfolgen?",
+         "loesung": [
+          "Wirst"
+         ]
+        },
+        {
+         "text": "Wir ___ es im neuen Jahr erfahren.",
+         "loesung": [
+          "werden"
+         ]
+        }
+       ],
+       "regel": "Futur I: werden (konjugiert) + Infinitiv am Satzende: Wer wird die UNO leiten?"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Partizip II",
+       "anweisung": "Schreib das Partizip II.",
+       "items": [
+        {
+         "text": "Eine Nachfolgerin ist noch nicht ___. (finden)",
+         "loesung": [
+          "gefunden"
+         ]
+        },
+        {
+         "text": "Entschieden ist noch nichts. – Der Rat hat noch nicht ___. (entscheiden)",
+         "loesung": [
+          "entschieden"
+         ]
+        },
+        {
+         "text": "Der Rat hat elf Abstimmungen ___. (durchführen)",
+         "loesung": [
+          "durchgeführt"
+         ]
+        },
+        {
+         "text": "Grynspan hat die meiste Unterstützung ___. (bekommen)",
+         "loesung": [
+          "bekommen"
+         ]
+        }
+       ],
+       "regel": "Partizip II: ge-…-t (regelmäßig), ge-…-en (unregelmäßig). Ohne ge- bei be-, er-, ver-, ent- und bei -ieren. Trennbar: an-ge-kündigt."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (08.12.)",
+       "anweisung": "Schreib das passende Wort.",
+       "items": [
+        {
+         "text": "Die Lösung mit Pollard ist noch nicht offiziell ___. (bestätigen)",
+         "loesung": [
+          "bestätigt"
+         ]
+        },
+        {
+         "text": "Die UNO hat noch keine Entscheidung ___. (ankündigen)",
+         "loesung": [
+          "angekündigt"
+         ]
+        },
+        {
+         "text": "Die Länder können sich ___ nicht einigen. (anscheinend)",
+         "loesung": [
+          "offenbar"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (08.12.): bestätigen → bestätigt; ankündigen → angekündigt; offenbar = anscheinend."
+      }
+     ],
+     "diskussion": [
+      "Sollte das Vetorecht der fünf ständigen Mitglieder abgeschafft werden? Warum (nicht)?",
+      "Wäre es Zeit für die erste Frau an der Spitze der UNO?",
+      "Welche Rolle spielt die UNO heute noch?"
+     ]
+    },
+    {
+     "kategorie": "Europa",
+     "titel": "EU-Beitritt: Ukraine und Moldau verhandeln jetzt über alle Bereiche",
+     "text": "Die Ukraine und die Republik Moldau sind dem EU-Beitritt einen wichtigen Schritt nähergekommen. In dieser Woche hat die EU mit beiden Ländern die letzten noch fehlenden Verhandlungsbereiche eröffnet. Damit wird nun über alle Themen verhandelt, von der Justiz bis zur Landwirtschaft. Für beide Länder ist das ein wichtiges politisches Signal.\n\nMöglich wurde das, weil Ungarn sein Veto aufgegeben hat. Budapest hatte verlangt, dass die Rechte der ungarischen Minderheit in der Westukraine besser geschützt werden. Das ukrainische Parlament hat dazu inzwischen ein Gesetz beschlossen.\n\nMitglieder sind die beiden Länder damit aber noch nicht. Bis zum Beitritt müssen sie viele Reformen umsetzen, und am Ende müssen alle EU-Staaten zustimmen.",
+     "vokabeln": [
+      {
+       "de": "der Beitritt",
+       "im_text": "Beitritt",
+       "erkl": "der Moment, in dem man Mitglied einer Gruppe wird"
+      },
+      {
+       "de": "eröffnen",
+       "im_text": "eröffnet",
+       "erkl": "offiziell beginnen lassen"
+      },
+      {
+       "de": "verlangen",
+       "im_text": "verlangt",
+       "erkl": "deutlich sagen, dass man etwas haben will"
+      },
+      {
+       "de": "die Minderheit",
+       "im_text": "Minderheit",
+       "erkl": "eine kleine Gruppe in einem Land, zum Beispiel mit einer anderen Sprache"
+      },
+      {
+       "de": "schützen",
+       "im_text": "geschützt",
+       "erkl": "dafür sorgen, dass jemandem nichts passiert"
+      },
+      {
+       "de": "inzwischen",
+       "im_text": "inzwischen",
+       "erkl": "in der Zeit bis jetzt"
+      },
+      {
+       "de": "umsetzen",
+       "im_text": "umsetzen",
+       "erkl": "einen Plan in die Praxis bringen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Welches Land hat sein Veto aufgegeben?",
+       "optionen": [
+        "Österreich",
+        "Polen",
+        "Ungarn"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Ukraine und Moldau sind jetzt EU-Mitglieder.",
+       "richtig": false,
+       "erkl": "Sie verhandeln weiter; Mitglieder sind sie noch nicht."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Ungarn wollte mehr Schutz für die ungarische Minderheit in der Westukraine.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was muss passieren, bevor die beiden Länder Mitglied werden?",
+       "loesung": "Sie müssen viele Reformen umsetzen, und am Ende müssen alle EU-Staaten zustimmen."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Beitritt",
+         "der Moment, in dem man Mitglied einer Gruppe wird"
+        ],
+        [
+         "eröffnen",
+         "offiziell beginnen lassen"
+        ],
+        [
+         "verlangen",
+         "deutlich sagen, dass man etwas haben will"
+        ],
+        [
+         "die Minderheit",
+         "eine kleine Gruppe in einem Land, zum Beispiel mit einer anderen Sprache"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Reflexive Verben",
+       "anweisung": "Wähle das richtige Pronomen.",
+       "items": [
+        {
+         "text": "Die Länder haben … auf einen Weg geeinigt.",
+         "optionen": [
+          "sich",
+          "ihnen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich kann … gut vorstellen, dass die Ukraine bald Mitglied wird.",
+         "optionen": [
+          "mich",
+          "mir"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Freust du … über die Nachricht?",
+         "optionen": [
+          "dir",
+          "dich"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Wir interessieren … für Europa.",
+         "optionen": [
+          "uns",
+          "euch"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "sich (Dat.) etwas vorstellen = sich etwas denken → mir/dir. Sonst meistens Akkusativ: mich/dich/sich/uns/euch."
+      },
+      {
+       "typ": "fehler",
+       "titel": "wenn-Sätze",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Ungarn",
+          "sagt",
+          "Ja,",
+          "wenn",
+          "die",
+          "Minderheit",
+          "hat",
+          "mehr",
+          "Rechte."
+         ],
+         "fehler": 6,
+         "korrektur": "Ungarn sagt Ja, wenn die Minderheit mehr Rechte hat.",
+         "erkl": "Im wenn-Satz steht das konjugierte Verb am Ende. Steht der wenn-Satz vorne, kommt im Hauptsatz zuerst das Verb."
+        },
+        {
+         "woerter": [
+          "Die",
+          "Länder",
+          "werden",
+          "Mitglieder,",
+          "wenn",
+          "alle",
+          "Staaten",
+          "das",
+          "wollen",
+          "akzeptieren."
+         ],
+         "fehler": 8,
+         "korrektur": "Die Länder werden Mitglieder, wenn alle Staaten das akzeptieren wollen.",
+         "erkl": "Im wenn-Satz steht das Modalverb (wollen) ganz am Ende, nach dem Infinitiv."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (08.12.)",
+       "anweisung": "Schreib das passende Wort.",
+       "items": [
+        {
+         "text": "Für einen EU-Beitritt braucht man viel ___. (man kann lange warten)",
+         "loesung": [
+          "Geduld"
+         ]
+        },
+        {
+         "text": "Viele Menschen in der Ukraine sind ___. Sie wollen schnell Mitglied werden. (Gegenteil von „geduldig“)",
+         "loesung": [
+          "ungeduldig"
+         ]
+        },
+        {
+         "text": "Die Reformen ___ sich langfristig. (sich lohnen)",
+         "loesung": [
+          "lohnen"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (08.12.): die Geduld – geduldig – ungeduldig; sich lohnen."
+      }
+     ],
+     "diskussion": [
+      "Sollte die EU weiter wachsen? Welche Chancen und Risiken siehst du?",
+      "Wie wichtig ist der Schutz von Minderheiten in einem Staat?",
+      "Was weißt du über Moldau?"
+     ]
+    },
+    {
+     "kategorie": "Kunst",
+     "titel": "Belgien trauert um den Comic-Zeichner François Walthéry",
+     "text": "Der belgische Comic-Zeichner François Walthéry ist am Samstag im Alter von 80 Jahren in Lüttich gestorben. Das teilten seine Familie und sein Verlag Dupuis mit. Eine Todesursache wurde nicht genannt.\n\nBerühmt wurde Walthéry vor allem mit der Serie „Natacha“, die er gemeinsam mit dem Autor Gos erfunden hat. Die Heldin ist eine selbstbewusste Stewardess, die um die Welt reist und gefährliche Abenteuer erlebt. Das erste Album erschien 1971, der 24. Band kam 2025 zum 55. Geburtstag der Figur heraus.\n\nWalthéry gilt als wichtiger Vertreter der sogenannten Schule von Marcinelle, eines typisch belgischen Comic-Stils. Sein Verlag würdigte ihn als einen seiner treuesten Zeichner.",
+     "vokabeln": [
+      {
+       "de": "der Verlag",
+       "im_text": "Verlag",
+       "erkl": "eine Firma, die Bücher oder Comics herausgibt"
+      },
+      {
+       "de": "die Todesursache",
+       "im_text": "Todesursache",
+       "erkl": "der Grund, warum jemand gestorben ist"
+      },
+      {
+       "de": "die Heldin",
+       "im_text": "Heldin",
+       "erkl": "die wichtigste, mutige Figur in einer Geschichte"
+      },
+      {
+       "de": "selbstbewusst",
+       "im_text": "selbstbewusste",
+       "erkl": "sicher, mit Vertrauen in sich selbst"
+      },
+      {
+       "de": "der Vertreter",
+       "im_text": "Vertreter",
+       "erkl": "hier: eine typische Person für eine Gruppe oder einen Stil"
+      },
+      {
+       "de": "würdigen",
+       "im_text": "würdigte",
+       "erkl": "öffentlich sagen, wie wichtig jemand oder etwas war"
+      },
+      {
+       "de": "treu",
+       "im_text": "treuesten",
+       "erkl": "immer dabei, zuverlässig"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Welchen Beruf hat die Comic-Figur Natacha?",
+       "optionen": [
+        "Pilotin",
+        "Stewardess",
+        "Journalistin"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Verlag hat die Todesursache genannt.",
+       "richtig": false,
+       "erkl": "Eine Todesursache wurde nicht genannt."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der 24. Band von „Natacha“ ist 2025 erschienen.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was ist die „Schule von Marcinelle“?",
+       "loesung": "ein typisch belgischer Comic-Stil"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Verlag",
+         "eine Firma, die Bücher oder Comics herausgibt"
+        ],
+        [
+         "die Todesursache",
+         "der Grund, warum jemand gestorben ist"
+        ],
+        [
+         "die Heldin",
+         "die wichtigste, mutige Figur in einer Geschichte"
+        ],
+        [
+         "selbstbewusst",
+         "sicher, mit Vertrauen in sich selbst"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Partizip II",
+       "anweisung": "Schreib das Partizip II.",
+       "items": [
+        {
+         "text": "Walthéry ist am Samstag ___. (sterben)",
+         "loesung": [
+          "gestorben"
+         ]
+        },
+        {
+         "text": "Er hat Natacha zusammen mit Gos ___. (erfinden)",
+         "loesung": [
+          "erfunden"
+         ]
+        },
+        {
+         "text": "Das erste Album ist 1971 ___. (erscheinen)",
+         "loesung": [
+          "erschienen"
+         ]
+        },
+        {
+         "text": "Der Verlag hat keine Todesursache ___. (nennen)",
+         "loesung": [
+          "genannt"
+         ]
+        },
+        {
+         "text": "Die Familie hat den Tod ___. (mitteilen)",
+         "loesung": [
+          "mitgeteilt"
+         ]
+        }
+       ],
+       "regel": "Partizip II: ge-…-t (regelmäßig), ge-…-en (unregelmäßig). Ohne ge- bei be-, er-, ver-, ent- und bei -ieren. Trennbar: an-ge-kündigt."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wiederholung (08.12.): sich vorstellen",
+       "anweisung": "Wähle das richtige Pronomen.",
+       "items": [
+        {
+         "text": "Ich kann … gut vorstellen, wie Natacha um die Welt fliegt.",
+         "optionen": [
+          "mich",
+          "mir"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Kannst du … ein Leben ohne Comics vorstellen?",
+         "optionen": [
+          "dir",
+          "dich"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Darf ich … vorstellen? Ich heiße Eugenie.",
+         "optionen": [
+          "mich",
+          "mir"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (08.12.): sich (Dat.) etwas vorstellen = sich etwas denken (mir/dir). sich (Akk.) vorstellen = seinen Namen sagen (mich/dich)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Futur mit werden",
+       "anweisung": "Schreib „werden“ in der richtigen Form.",
+       "items": [
+        {
+         "text": "Die Fans ___ ihn nie vergessen.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "___ du jetzt ein Natacha-Album lesen?",
+         "loesung": [
+          "Wirst"
+         ]
+        },
+        {
+         "text": "Ich ___ mir die Bilder in einer Ausstellung ansehen.",
+         "loesung": [
+          "werde"
+         ]
+        }
+       ],
+       "regel": "Futur I: werden (konjugiert) + Infinitiv am Satzende: Wer wird die UNO leiten?"
+      }
+     ],
+     "diskussion": [
+      "Sind Comics für dich Kunst? Warum (nicht)?",
+      "Welche Comics oder Zeichner aus Frankreich oder Belgien kennst du?",
+      "Sollte es mehr Museen für Comics geben?"
+     ]
+    },
+    {
+     "kategorie": "Verkehr",
+     "titel": "Weihnachtsreisewelle: Staus auf der Autobahn, volle Züge",
+     "text": "In Deutschland hat die große Reisewelle vor Weihnachten begonnen. In Hamburg, Mecklenburg-Vorpommern, dem Saarland, Sachsen-Anhalt und Schleswig-Holstein war am Freitag der letzte Schultag; die übrigen Bundesländer folgen am Mittwoch.\n\nDer ADAC hatte für Freitag und Samstag die größte Staugefahr vorhergesagt, am Sonntag sollte es deutlich ruhiger werden. Auch auf den Routen in den Süden ist Geduld gefragt: Auf der Brenner-, der Tauern- und der Gotthardroute kommt es immer wieder zu Staus, auf der Brennerautobahn unter anderem wegen einer Baustelle an der Luegbrücke in Tirol.\n\nDie Deutsche Bahn rechnet mit den meisten Fahrgästen am 22. und 23. Dezember. Besonders gefragt sind Verbindungen zwischen den großen Städten.",
+     "vokabeln": [
+      {
+       "de": "die Reisewelle",
+       "im_text": "Reisewelle",
+       "erkl": "eine Zeit, in der sehr viele Menschen gleichzeitig verreisen"
+      },
+      {
+       "de": "übrig",
+       "im_text": "übrigen",
+       "erkl": "die anderen, die noch bleiben"
+      },
+      {
+       "de": "die Staugefahr",
+       "im_text": "Staugefahr",
+       "erkl": "die Möglichkeit, dass es viele Staus gibt"
+      },
+      {
+       "de": "vorhersagen",
+       "im_text": "vorhergesagt",
+       "erkl": "sagen, was in der Zukunft passieren wird"
+      },
+      {
+       "de": "die Baustelle",
+       "im_text": "Baustelle",
+       "erkl": "ein Ort, an dem gebaut oder repariert wird"
+      },
+      {
+       "de": "rechnen mit",
+       "im_text": "rechnet mit",
+       "erkl": "erwarten"
+      },
+      {
+       "de": "die Verbindung",
+       "im_text": "Verbindungen",
+       "erkl": "hier: eine Zugfahrt von einem Ort zu einem anderen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Für welche Tage hatte der ADAC die größte Staugefahr vorhergesagt?",
+       "optionen": [
+        "Freitag und Samstag",
+        "Sonntag und Montag",
+        "22. und 23. Dezember"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "In allen Bundesländern beginnen die Ferien am Mittwoch.",
+       "richtig": false,
+       "erkl": "In fünf Bundesländern war schon am Freitag der letzte Schultag."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Auf der Brennerautobahn gibt es eine Baustelle an der Luegbrücke.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Welche Zugverbindungen sind besonders gefragt?",
+       "loesung": "Verbindungen zwischen den großen Städten"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Reisewelle",
+         "eine Zeit, in der sehr viele Menschen gleichzeitig verreisen"
+        ],
+        [
+         "übrig",
+         "die anderen, die noch bleiben"
+        ],
+        [
+         "die Staugefahr",
+         "die Möglichkeit, dass es viele Staus gibt"
+        ],
+        [
+         "vorhersagen",
+         "sagen, was in der Zukunft passieren wird"
+        ]
+       ]
+      },
+      {
+       "typ": "fehler",
+       "titel": "wenn-Sätze",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Ich",
+          "nehme",
+          "den",
+          "Zug,",
+          "wenn",
+          "die",
+          "Autobahn",
+          "ist",
+          "voll."
+         ],
+         "fehler": 7,
+         "korrektur": "Ich nehme den Zug, wenn die Autobahn voll ist.",
+         "erkl": "Im wenn-Satz steht das konjugierte Verb am Ende. Steht der wenn-Satz vorne, kommt im Hauptsatz zuerst das Verb."
+        },
+        {
+         "woerter": [
+          "Wenn",
+          "ich",
+          "fahre",
+          "nach",
+          "Tirol,",
+          "nehme",
+          "ich",
+          "den",
+          "Zug."
+         ],
+         "fehler": 2,
+         "korrektur": "Wenn ich nach Tirol fahre, nehme ich den Zug.",
+         "erkl": "Im wenn-Satz steht das konjugierte Verb am Ende. Steht der wenn-Satz vorne, kommt im Hauptsatz zuerst das Verb."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Partizip II",
+       "anweisung": "Schreib das Partizip II.",
+       "items": [
+        {
+         "text": "Die Reisewelle hat ___. (beginnen)",
+         "loesung": [
+          "begonnen"
+         ]
+        },
+        {
+         "text": "Der ADAC hat viele Staus ___. (vorhersagen)",
+         "loesung": [
+          "vorhergesagt"
+         ]
+        },
+        {
+         "text": "Viele Familien sind zu Verwandten ___. (fahren)",
+         "loesung": [
+          "gefahren"
+         ]
+        },
+        {
+         "text": "Ich habe meinen Sitzplatz ___. (reservieren)",
+         "loesung": [
+          "reserviert"
+         ]
+        }
+       ],
+       "regel": "Partizip II: ge-…-t (regelmäßig), ge-…-en (unregelmäßig). Ohne ge- bei be-, er-, ver-, ent- und bei -ieren. Trennbar: an-ge-kündigt."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (08.12.)",
+       "anweisung": "Schreib das passende Wort.",
+       "items": [
+        {
+         "text": "In einer fremden Stadt ___ ich mich schnell zurecht. (sich zurechtfinden)",
+         "loesung": [
+          "finde"
+         ]
+        },
+        {
+         "text": "Im Stau braucht man viel ___.",
+         "loesung": [
+          "Geduld"
+         ]
+        },
+        {
+         "text": "Ich fahre früh los, ___ den Stau zu vermeiden.",
+         "loesung": [
+          "um"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (08.12.): sich zurechtfinden (ich finde mich zurecht); die Geduld; um … zu (Ziel)."
+      }
+     ],
+     "diskussion": [
+      "Reist du in der Weihnachtszeit? Wie vermeidest du Stress?",
+      "Sollten Schulferien in allen Regionen gleichzeitig beginnen? Warum (nicht)?",
+      "Wie könnten Städte den Verkehr in der Weihnachtszeit besser organisieren?"
+     ]
+    },
+    {
+     "kategorie": "Natur",
+     "titel": "Wintersonnenwende: Ab Dienstag wird es wieder heller",
+     "text": "Morgen, am Montag, ist der kürzeste Tag des Jahres. Um 21:50 Uhr mitteleuropäischer Zeit erreicht die Sonne ihren südlichsten Punkt – damit beginnt der astronomische Winter. Auf der Nordhalbkugel steht die Sonne mittags so tief wie an keinem anderen Tag.\n\nIn Wien geht die Sonne morgen gegen 7:42 Uhr auf und schon um 16:02 Uhr unter. Das ergibt nur etwa acht Stunden und zwanzig Minuten Tageslicht; im Juni ist es fast doppelt so viel.\n\nInteressant ist: Abends wird es schon seit einigen Tagen wieder etwas später dunkel. Die frühesten Sonnenuntergänge gibt es nämlich schon Mitte Dezember. Ab Dienstag werden die Tage insgesamt wieder länger, zunächst nur um Sekunden, im Januar dann um mehrere Minuten pro Tag.",
+     "vokabeln": [
+      {
+       "de": "erreichen",
+       "im_text": "erreicht",
+       "erkl": "an einen Punkt oder ein Ziel kommen"
+      },
+      {
+       "de": "tief",
+       "im_text": "tief",
+       "erkl": "weit unten"
+      },
+      {
+       "de": "ergeben",
+       "im_text": "ergibt",
+       "erkl": "als Resultat haben"
+      },
+      {
+       "de": "das Tageslicht",
+       "im_text": "Tageslicht",
+       "erkl": "das Licht der Sonne am Tag"
+      },
+      {
+       "de": "der Sonnenuntergang",
+       "im_text": "Sonnenuntergänge",
+       "erkl": "der Moment, in dem die Sonne verschwindet"
+      },
+      {
+       "de": "insgesamt",
+       "im_text": "insgesamt",
+       "erkl": "alles zusammen betrachtet"
+      },
+      {
+       "de": "zunächst",
+       "im_text": "zunächst",
+       "erkl": "zuerst, am Anfang"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wann beginnt der astronomische Winter?",
+       "optionen": [
+        "am Sonntag um 16:02 Uhr",
+        "am Montag um 21:50 Uhr",
+        "am Dienstag um 7:42 Uhr"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Im Juni gibt es in Wien fast doppelt so viel Tageslicht wie morgen.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Abende werden erst ab Januar wieder heller.",
+       "richtig": false,
+       "erkl": "Die frühesten Sonnenuntergänge gibt es schon Mitte Dezember; seitdem wird es abends etwas später dunkel."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie verändern sich die Tage ab Dienstag?",
+       "loesung": "Sie werden wieder länger, zuerst nur um Sekunden, im Januar um mehrere Minuten pro Tag."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "erreichen",
+         "an einen Punkt oder ein Ziel kommen"
+        ],
+        [
+         "tief",
+         "weit unten"
+        ],
+        [
+         "ergeben",
+         "als Resultat haben"
+        ],
+        [
+         "das Tageslicht",
+         "das Licht der Sonne am Tag"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Futur mit werden",
+       "anweisung": "Schreib „werden“ in der richtigen Form.",
+       "items": [
+        {
+         "text": "Im Januar ___ die Tage um mehrere Minuten länger werden.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "Ich ___ morgen den kürzesten Tag genießen.",
+         "loesung": [
+          "werde"
+         ]
+        },
+        {
+         "text": "Wann ___ die Sonne morgen untergehen?",
+         "loesung": [
+          "wird"
+         ]
+        }
+       ],
+       "regel": "Futur I: werden (konjugiert) + Infinitiv am Satzende: Wer wird die UNO leiten?"
+      },
+      {
+       "typ": "fehler",
+       "titel": "wenn-Sätze",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Wenn",
+          "es",
+          "ist",
+          "dunkel,",
+          "zünde",
+          "ich",
+          "Kerzen",
+          "an."
+         ],
+         "fehler": 2,
+         "korrektur": "Wenn es dunkel ist, zünde ich Kerzen an.",
+         "erkl": "Im wenn-Satz steht das konjugierte Verb am Ende. Steht der wenn-Satz vorne, kommt im Hauptsatz zuerst das Verb."
+        },
+        {
+         "woerter": [
+          "Ich",
+          "gehe",
+          "spazieren,",
+          "wenn",
+          "die",
+          "Sonne",
+          "scheint",
+          "mittags."
+         ],
+         "fehler": 6,
+         "korrektur": "Ich gehe spazieren, wenn die Sonne mittags scheint.",
+         "erkl": "Im wenn-Satz steht das konjugierte Verb am Ende. Steht der wenn-Satz vorne, kommt im Hauptsatz zuerst das Verb."
+        }
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Reflexive Verben",
+       "anweisung": "Wähle das richtige Pronomen.",
+       "items": [
+        {
+         "text": "Im Winter fühle ich … oft müde.",
+         "optionen": [
+          "mich",
+          "mir"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Wir freuen … auf längere Tage.",
+         "optionen": [
+          "euch",
+          "uns"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Kannst du … einen Winter ohne Licht vorstellen?",
+         "optionen": [
+          "dir",
+          "dich"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "sich (Dat.) etwas vorstellen = sich etwas denken → mir/dir. Sonst meistens Akkusativ: mich/dich/sich/uns/euch."
+      }
+     ],
+     "diskussion": [
+      "Wie wirkt sich die Dunkelheit im Winter auf deine Stimmung aus?",
+      "Welche Traditionen rund um Licht im Winter kennst du?",
+      "Würdest du gern in einem Land leben, in dem es im Winter fast immer dunkel ist?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-14",
    "nachrichten": [
     {
@@ -926,1670 +1915,6 @@ window.NACHRICHTEN = {
      "diskussion": [
       "Welche traditionellen Lebensmittel gibt es in deiner Region?",
       "Warum hat man die Brote wohl so lange für Pilze gehalten?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-08",
-   "nachrichten": [
-    {
-     "kategorie": "Welt",
-     "titel": "UN-Wasserkonferenz in Abu Dhabi",
-     "text": "In Abu Dhabi hat am Dienstag die UN-Wasserkonferenz begonnen. Bis Donnerstag beraten Regierungen, Fachleute und Organisationen darüber, wie mehr Menschen Zugang zu sauberem Wasser bekommen können. Gastgeber sind die Vereinigten Arabischen Emirate und der Senegal.\n\nDie Zahlen zeigen, wie dringend das Thema ist: Laut UNO haben 2,1 Milliarden Menschen kein sicheres Trinkwasser, und 3,4 Milliarden Menschen haben keine sicheren Toiletten und Abwassersysteme. Bis 2030 sollen eigentlich alle Menschen versorgt sein, doch dafür müsste der Fortschritt etwa viermal so schnell werden. Ein verbindliches Abkommen wird in Abu Dhabi nicht erwartet. Stattdessen sollen die Staaten freiwillige Zusagen machen. Erst bei der nächsten Konferenz 2028 in Tadschikistan soll ein gemeinsamer Text beschlossen werden.",
-     "vokabeln": [
-      {
-       "de": "beraten",
-       "im_text": "beraten",
-       "erkl": "gemeinsam über etwas sprechen und eine Lösung suchen"
-      },
-      {
-       "de": "der Zugang",
-       "im_text": "Zugang",
-       "erkl": "die Möglichkeit, etwas zu bekommen oder zu benutzen"
-      },
-      {
-       "de": "der Gastgeber",
-       "im_text": "Gastgeber",
-       "erkl": "wer Gäste einlädt und ein Treffen organisiert"
-      },
-      {
-       "de": "dringend",
-       "im_text": "dringend",
-       "erkl": "sehr wichtig; man muss schnell handeln"
-      },
-      {
-       "de": "versorgen",
-       "im_text": "versorgt",
-       "erkl": "jemandem geben, was er braucht"
-      },
-      {
-       "de": "verbindlich",
-       "im_text": "verbindliches",
-       "erkl": "so, dass man sich daran halten muss"
-      },
-      {
-       "de": "die Zusage",
-       "im_text": "Zusagen",
-       "erkl": "ein Versprechen, etwas zu tun"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was wird in Abu Dhabi nicht erwartet?",
-       "optionen": [
-        "freiwillige Zusagen",
-        "ein verbindliches Abkommen",
-        "Gespräche über Wasser"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "3,4 Milliarden Menschen haben keine sicheren Toiletten und Abwassersysteme.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Ziele für 2030 werden sicher erreicht.",
-       "richtig": false,
-       "erkl": "Dafür müsste der Fortschritt etwa viermal so schnell werden."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer sind die Gastgeber?",
-         "die Emirate und der Senegal"
-        ],
-        [
-         "Bis wann dauert die Konferenz?",
-         "bis Donnerstag"
-        ],
-        [
-         "Wo ist die nächste Konferenz?",
-         "2028 in Tadschikistan"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Wie kann man im Alltag Wasser sparen?",
-      "Sollten reiche Länder ärmeren Ländern beim Wasser helfen? Wie?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Nomen und Verb",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Beratung",
-         "beraten"
-        ],
-        [
-         "die Versorgung",
-         "versorgen"
-        ],
-        [
-         "die Zusage",
-         "zusagen"
-        ],
-        [
-         "der Fortschritt",
-         "fortschreiten"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Futur mit werden",
-       "anweisung": "Ergänze die Form von werden.",
-       "items": [
-        {
-         "text": "Die Konferenz ___ am Donnerstag enden.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Die Staaten ___ freiwillige Zusagen machen.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "___ ihr in Zukunft mehr Wasser sparen?",
-         "loesung": [
-          "Werdet"
-         ]
-        }
-       ],
-       "regel": "Futur I: werden (konjugiert) + Infinitiv am Ende: ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "wenn-Sätze",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Wenn alle mitmachen, …",
-         "optionen": [
-          "wird es besser.",
-          "es wird besser."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wenn ich dusche, …",
-         "optionen": [
-          "ich spare Wasser.",
-          "spare ich Wasser."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ich trinke Leitungswasser, wenn ich …",
-         "optionen": [
-          "Durst habe.",
-          "habe Durst."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Nach dem wenn-Satz kommt zuerst das Verb. Im wenn-Satz steht das Verb am Ende."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Erste Bilder vom Weltraumteleskop „Roman“",
-     "text": "Am Montag hat die US-Weltraumbehörde NASA die ersten Bilder ihres neuen Weltraumteleskops „Nancy Grace Roman“ veröffentlicht. Das Teleskop ist Ende August von Cape Canaveral in Florida gestartet und hat mehr als vier Milliarden Dollar gekostet.\n\nZu sehen sind unter anderem der Carinanebel, eine riesige Gaswolke, in der neue Sterne entstehen, die sogenannte Geistergalaxie Fornax A und ein Ausschnitt der Milchstraße. Das Besondere an Roman: Das Teleskop kann sehr große Bereiche des Himmels auf einmal fotografieren. Forscherinnen und Forscher hoffen, damit Tausende neue Planeten zu entdecken und mehr über die rätselhafte Dunkle Energie zu erfahren. Benannt ist das Teleskop nach der Astronomin Nancy Grace Roman, die als „Mutter des Hubble-Teleskops“ gilt.",
-     "vokabeln": [
-      {
-       "de": "veröffentlichen",
-       "im_text": "veröffentlicht",
-       "erkl": "für alle zugänglich machen"
-      },
-      {
-       "de": "entstehen",
-       "im_text": "entstehen",
-       "erkl": "neu werden, anfangen zu existieren"
-      },
-      {
-       "de": "sogenannt",
-       "im_text": "sogenannte",
-       "erkl": "so nennt man es"
-      },
-      {
-       "de": "der Ausschnitt",
-       "im_text": "Ausschnitt",
-       "erkl": "ein Teil von einem größeren Bild"
-      },
-      {
-       "de": "der Bereich",
-       "im_text": "Bereiche",
-       "erkl": "ein Teil, eine Fläche"
-      },
-      {
-       "de": "entdecken",
-       "im_text": "entdecken",
-       "erkl": "etwas zum ersten Mal finden"
-      },
-      {
-       "de": "rätselhaft",
-       "im_text": "rätselhafte",
-       "erkl": "so, dass man es noch nicht versteht"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was ist der Carinanebel?",
-       "optionen": [
-        "eine Galaxie",
-        "eine riesige Gaswolke",
-        "ein Planet"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Teleskop ist in Europa gestartet.",
-       "richtig": false,
-       "erkl": "Es ist von Cape Canaveral in Florida gestartet."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Roman kann große Bereiche des Himmels auf einmal fotografieren.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was hoffen die Forscher mit dem Teleskop zu erreichen?",
-       "loesung": "Tausende neue Planeten zu entdecken und mehr über die Dunkle Energie zu erfahren."
-      }
-     ],
-     "diskussion": [
-      "Ist es sinnvoll, so viel Geld für Weltraumforschung auszugeben?",
-      "Glaubst du, dass es irgendwo anders im Universum Leben gibt?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortbildung mit -ung",
-       "anweisung": "Welches Verb gehört zum Nomen?",
-       "paare": [
-        [
-         "die Veröffentlichung",
-         "veröffentlichen"
-        ],
-        [
-         "die Entdeckung",
-         "entdecken"
-        ],
-        [
-         "die Entstehung",
-         "entstehen"
-        ],
-        [
-         "die Forschung",
-         "forschen"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Bilde das Partizip II.",
-       "items": [
-        {
-         "text": "veröffentlichen → hat ___",
-         "loesung": [
-          "veröffentlicht"
-         ]
-        },
-        {
-         "text": "starten → ist ___",
-         "loesung": [
-          "gestartet"
-         ]
-        },
-        {
-         "text": "entdecken → hat ___",
-         "loesung": [
-          "entdeckt"
-         ]
-        },
-        {
-         "text": "entstehen → sind ___",
-         "loesung": [
-          "entstanden"
-         ]
-        }
-       ],
-       "regel": "Verben mit ver-, ent-, be- und auf -ieren: kein ge-. Unregelmäßig: entstehen → entstanden."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Reflexive Verben",
-       "anweisung": "Ergänze das Reflexivpronomen.",
-       "items": [
-        {
-         "text": "Ich interessiere ___ für Astronomie.",
-         "loesung": [
-          "mich"
-         ]
-        },
-        {
-         "text": "Kannst du ___ vorstellen, wie groß das All ist?",
-         "loesung": [
-          "dir"
-         ]
-        },
-        {
-         "text": "Die Forscher freuen ___ über die Bilder.",
-         "loesung": [
-          "sich"
-         ]
-        }
-       ],
-       "regel": "Akkusativ: mich, dich, sich, uns, euch, sich. Mit einem zweiten Objekt Dativ: Ich stelle mir etwas vor."
-      }
-     ]
-    },
-    {
-     "kategorie": "Geschichte",
-     "titel": "Rom öffnet eine Gladiatorenschule",
-     "text": "In Rom können Besucherinnen und Besucher jetzt eine antike Gladiatorenschule besichtigen. Der sogenannte Ludus Magnus liegt direkt neben dem Kolosseum und ist ab sofort täglich geöffnet. Laut der Stadt Rom hat die Restaurierung rund 3,5 Millionen Euro gekostet.\n\nGladiatoren waren Kämpfer, die im alten Rom zur Unterhaltung des Publikums auftraten. Der Ludus Magnus war die älteste und größte von vier Gladiatorenschulen in der Stadt. Hier trainierten die Kämpfer, bevor sie ins Kolosseum gingen. Zur Anlage gehörte eine eigene kleine Arena mit Platz für etwa 3.000 Zuschauer. Die Reste der Schule wurden erst 1937 wiederentdeckt. Wer das Kolosseum besucht, kann die Schule nun also gleich mit besichtigen.",
-     "vokabeln": [
-      {
-       "de": "antik",
-       "im_text": "antike",
-       "erkl": "aus der Zeit der alten Griechen und Römer"
-      },
-      {
-       "de": "besichtigen",
-       "im_text": "besichtigen",
-       "erkl": "sich etwas als Besucher genau ansehen"
-      },
-      {
-       "de": "die Restaurierung",
-       "im_text": "Restaurierung",
-       "erkl": "Arbeit, um etwas Altes zu reparieren und zu erhalten"
-      },
-      {
-       "de": "die Unterhaltung",
-       "im_text": "Unterhaltung",
-       "erkl": "etwas, das Spaß macht und die Zeit vertreibt"
-      },
-      {
-       "de": "auftreten",
-       "im_text": "auftraten",
-       "erkl": "vor Publikum erscheinen"
-      },
-      {
-       "de": "die Anlage",
-       "im_text": "Anlage",
-       "erkl": "mehrere Gebäude und Plätze, die zusammengehören"
-      },
-      {
-       "de": "wiederentdecken",
-       "im_text": "wiederentdeckt",
-       "erkl": "etwas Vergessenes wieder finden"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo liegt der Ludus Magnus?",
-       "optionen": [
-        "neben dem Kolosseum",
-        "am Meer",
-        "in Pompeji"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Restaurierung hat etwa 3,5 Millionen Euro gekostet.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Reste der Schule kennt man schon seit dem Mittelalter.",
-       "richtig": false,
-       "erkl": "Man hat sie erst 1937 wiederentdeckt."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie viele Zuschauer passten in die kleine Arena?",
-       "loesung": "Etwa 3.000."
-      }
-     ],
-     "diskussion": [
-      "Welche historischen Orte hast du schon besucht?",
-      "Warum interessieren sich heute so viele Menschen für die Antike?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "wenn-Sätze",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Wenn ich nach Rom fahre, …",
-         "optionen": [
-          "ich besuche den Ludus Magnus.",
-          "besuche ich den Ludus Magnus."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Wenn man Geschichte mag, …",
-         "optionen": [
-          "lohnt sich der Besuch.",
-          "der Besuch lohnt sich."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich bin glücklich, wenn ich alte Orte …",
-         "optionen": [
-          "besichtige.",
-          "besichtige ich."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Nach dem wenn-Satz kommt zuerst das Verb. Im wenn-Satz steht das Verb am Ende."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Futur mit werden",
-       "anweisung": "Ergänze die Form von werden.",
-       "items": [
-        {
-         "text": "Nächstes Jahr ___ ich nach Rom fahren.",
-         "loesung": [
-          "werde"
-         ]
-        },
-        {
-         "text": "Viele Touristen ___ den Ludus Magnus besuchen.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "___ du dir die Gladiatorenschule ansehen?",
-         "loesung": [
-          "Wirst"
-         ]
-        }
-       ],
-       "regel": "Futur I: werden (konjugiert) + Infinitiv am Ende: ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "sich vorstellen (Wiederholung)",
-       "anweisung": "Ergänze das Pronomen.",
-       "items": [
-        {
-         "text": "Ich kann ___ gut vorstellen, wie laut die Arena war.",
-         "loesung": [
-          "mir"
-         ]
-        },
-        {
-         "text": "Kannst du ___ das Leben eines Gladiators vorstellen?",
-         "loesung": [
-          "dir"
-         ]
-        },
-        {
-         "text": "Darf ich ___ vorstellen? Ich heiße Eugenie.",
-         "loesung": [
-          "mich"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (04.12.): sich etwas vorstellen = s'imaginer (mir/dir); sich vorstellen = se présenter (mich/dich)."
-      }
-     ]
-    },
-    {
-     "kategorie": "Kunst",
-     "titel": "Das „Kanal“ in Brüssel ist eröffnet",
-     "text": "In Brüssel ist ein außergewöhnliches Kulturzentrum eröffnet worden: das „Kanal“. Es befindet sich in einer ehemaligen Citroën-Garage direkt am Kanal von Brüssel, die 1934 von den Architekten Dumont, van Goethem und Ravazé gebaut wurde. Früher wurden hier Autos ausgestellt, verkauft und repariert.\n\nDie Dimensionen sind beeindruckend: Der Komplex ist rund zwei Hektar groß, bis zu 25 Meter hoch, und 80 Meter lange Rampen verbinden die Ebenen. Nach der aufwendigen Sanierung beherbergt das Gebäude unter anderem einen Ableger des Pariser Centre Pompidou. Damit bekommt Brüssel einen neuen großen Ort für moderne und zeitgenössische Kunst – in einem Gebäude, das selbst ein Stück Industriegeschichte ist.",
-     "vokabeln": [
-      {
-       "de": "außergewöhnlich",
-       "im_text": "außergewöhnliches",
-       "erkl": "besonders, nicht normal"
-      },
-      {
-       "de": "ehemalig",
-       "im_text": "ehemaligen",
-       "erkl": "früher, aber nicht mehr jetzt"
-      },
-      {
-       "de": "beeindruckend",
-       "im_text": "beeindruckend",
-       "erkl": "so, dass man staunt"
-      },
-      {
-       "de": "die Ebene",
-       "im_text": "Ebenen",
-       "erkl": "ein Stockwerk"
-      },
-      {
-       "de": "die Sanierung",
-       "im_text": "Sanierung",
-       "erkl": "die Renovierung eines alten Gebäudes"
-      },
-      {
-       "de": "beherbergen",
-       "im_text": "beherbergt",
-       "erkl": "Platz für etwas haben; etwas in sich haben"
-      },
-      {
-       "de": "der Ableger",
-       "im_text": "Ableger",
-       "erkl": "ein Teil einer größeren Institution an einem anderen Ort"
-      },
-      {
-       "de": "zeitgenössisch",
-       "im_text": "zeitgenössische",
-       "erkl": "aus unserer Zeit, von heute"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was war das Gebäude früher?",
-       "optionen": [
-        "ein Bahnhof",
-        "eine Citroën-Garage",
-        "ein Hafen"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Gebäude ist bis zu 25 Meter hoch.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Centre Pompidou zieht komplett von Paris nach Brüssel.",
-       "richtig": false,
-       "erkl": "In Brüssel gibt es einen Ableger; das Pariser Museum bleibt."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wann wurde die Garage gebaut?",
-       "loesung": "1934."
-      }
-     ],
-     "diskussion": [
-      "Welches Museum in Paris oder Brüssel würdest du einem Gast empfehlen?",
-      "Sollte man alte Industriegebäude für Kultur nutzen? Warum (nicht)?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Ähnliche Bedeutung",
-       "anweisung": "Was bedeutet ungefähr dasselbe?",
-       "paare": [
-        [
-         "ehemalig",
-         "früher"
-        ],
-        [
-         "beeindruckend",
-         "erstaunlich"
-        ],
-        [
-         "die Sanierung",
-         "die Renovierung"
-        ],
-        [
-         "zeitgenössisch",
-         "modern, von heute"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Bilde das Partizip II.",
-       "items": [
-        {
-         "text": "Das Gebäude wurde 1934 ___. (bauen)",
-         "loesung": [
-          "gebaut"
-         ]
-        },
-        {
-         "text": "Das Kanal ist jetzt ___ worden. (eröffnen)",
-         "loesung": [
-          "eröffnet"
-         ]
-        },
-        {
-         "text": "Die Garage wurde aufwendig ___. (sanieren)",
-         "loesung": [
-          "saniert"
-         ]
-        },
-        {
-         "text": "Viele Besucher sind schon ___. (kommen)",
-         "loesung": [
-          "gekommen"
-         ]
-        }
-       ],
-       "regel": "Verben mit er-, be-, ver- und auf -ieren: kein ge- (eröffnet, saniert)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung",
-       "anweisung": "Ergänze das richtige Wort.",
-       "items": [
-        {
-         "text": "Die Eröffnung war lange vorher ___. (ankündigen, Partizip II)",
-         "loesung": [
-          "angekündigt"
-         ]
-        },
-        {
-         "text": "Die Museumsleitung hat die Pläne ___. (bestätigen, Partizip II)",
-         "loesung": [
-          "bestätigt"
-         ]
-        },
-        {
-         "text": "Das Projekt ist ___ ein großer Erfolg. (= apparemment)",
-         "loesung": [
-          "offenbar"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (04.12.): ankündigen → angekündigt, bestätigen → bestätigt, offenbar = apparemment."
-      }
-     ]
-    },
-    {
-     "kategorie": "Frankreich",
-     "titel": "Lyon leuchtet: die Fête des Lumières",
-     "text": "In diesen Tagen feiert Lyon wieder die Fête des Lumières, das berühmte Lichterfest. Die ganze Stadt leuchtet in bunten Farben: Auf die Fassaden von Kirchen, Museen und alten Häusern werden Lichtkunstwerke projiziert, dazu gibt es Tanzaufführungen und Konzerte auf der Straße.\n\nDie Tradition geht auf das Jahr 1643 zurück. Damals dankten die Einwohner der Jungfrau Maria nach einer Pestepidemie mit einem Gelübde. Noch heute stellen viele Menschen in Lyon am 8. Dezember Kerzen in ihre Fenster. Das Fest zieht jedes Jahr sehr viele Besucherinnen und Besucher aus dem In- und Ausland an und gehört zu den bekanntesten Veranstaltungen Frankreichs im Winter.",
-     "vokabeln": [
-      {
-       "de": "berühmt",
-       "im_text": "berühmte",
-       "erkl": "sehr bekannt"
-      },
-      {
-       "de": "die Fassade",
-       "im_text": "Fassaden",
-       "erkl": "die Vorderseite eines Gebäudes"
-      },
-      {
-       "de": "projizieren",
-       "im_text": "projiziert",
-       "erkl": "ein Bild mit Licht auf eine Fläche werfen"
-      },
-      {
-       "de": "zurückgehen auf",
-       "im_text": "zurück",
-       "erkl": "seinen Ursprung in etwas haben"
-      },
-      {
-       "de": "die Pest",
-       "im_text": "Pestepidemie",
-       "erkl": "eine sehr gefährliche Krankheit, besonders im Mittelalter und danach"
-      },
-      {
-       "de": "das Gelübde",
-       "im_text": "Gelübde",
-       "erkl": "ein feierliches Versprechen, oft an Gott"
-      },
-      {
-       "de": "die Veranstaltung",
-       "im_text": "Veranstaltungen",
-       "erkl": "ein organisiertes Ereignis, z. B. ein Fest oder Konzert"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Seit wann gibt es die Tradition?",
-       "optionen": [
-        "seit 1643",
-        "seit 1943",
-        "seit 2000"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Lichtkunstwerke werden auf Fassaden projiziert.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Kerzen stellt man am 24. Dezember ins Fenster.",
-       "richtig": false,
-       "erkl": "Man stellt sie am 8. Dezember ins Fenster."
-      },
-      {
-       "typ": "offen",
-       "frage": "Was gibt es neben dem Licht noch?",
-       "loesung": "Tanzaufführungen und Konzerte auf der Straße."
-      }
-     ],
-     "diskussion": [
-      "Warst du schon einmal in Lyon? Was hat dir dort gefallen?",
-      "Welche Traditionen im Advent findest du schön?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Nomen und Verb",
-       "anweisung": "Welches Verb gehört zum Nomen?",
-       "paare": [
-        [
-         "das Licht",
-         "leuchten"
-        ],
-        [
-         "der Tanz",
-         "tanzen"
-        ],
-        [
-         "die Feier",
-         "feiern"
-        ],
-        [
-         "der Besuch",
-         "besuchen"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Reflexive Verben",
-       "anweisung": "Ergänze das Reflexivpronomen.",
-       "items": [
-        {
-         "text": "Viele Besucher freuen ___ auf das Fest.",
-         "loesung": [
-          "sich"
-         ]
-        },
-        {
-         "text": "Ich interessiere ___ für Lichtkunst.",
-         "loesung": [
-          "mich"
-         ]
-        },
-        {
-         "text": "Wir treffen ___ am Abend auf dem Platz.",
-         "loesung": [
-          "uns"
-         ]
-        },
-        {
-         "text": "Kannst du ___ Lyon ohne Lichter vorstellen?",
-         "loesung": [
-          "dir"
-         ]
-        }
-       ],
-       "regel": "Reflexivpronomen: mich, dich, sich, uns, euch, sich – mit Akkusativobjekt: mir, dir."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Futur mit werden",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Nächstes Jahr … ich nach Lyon fahren.",
-         "optionen": [
-          "werde",
-          "wird"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Das Fest … wieder viele Menschen anziehen.",
-         "optionen": [
-          "werden",
-          "wird"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "… ihr am 8. Dezember Kerzen ins Fenster stellen?",
-         "optionen": [
-          "Werdet",
-          "Wirst"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Futur I: werden (konjugiert) + Infinitiv am Ende: ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-07",
-   "nachrichten": [
-    {
-     "kategorie": "Sport",
-     "titel": "Formel 1: Verstappen siegt im Finale, Antonelli feiert den Titel",
-     "text": "Mit einem spannenden Rennen ist am Sonntag in Abu Dhabi die Formel-1-Saison zu Ende gegangen. Lange sah alles nach einem Sieg für den Australier Oscar Piastri aus, der für McLaren fährt. Doch in der vorletzten Runde gelang Max Verstappen ein Überholmanöver, mit dem er sich den Sieg sicherte. Piastri wurde Zweiter, Kimi Antonelli von Mercedes Dritter.\n\nFür Antonelli ging es in Abu Dhabi um nichts mehr: Der Italiener steht schon seit Anfang November als Weltmeister fest. Mit 20 Jahren ist er der jüngste Champion in der Geschichte der Formel 1 und hat damit den bisherigen Rekord von Sebastian Vettel gebrochen. Für Verstappen war der Sieg immerhin ein versöhnliches Ende einer Saison, in der er den Titel verpasst hat.",
-     "vokabeln": [
-      {
-       "de": "zu Ende gehen",
-       "im_text": "zu Ende gegangen",
-       "erkl": "aufhören, vorbei sein"
-      },
-      {
-       "de": "das Überholmanöver",
-       "im_text": "Überholmanöver",
-       "erkl": "die Aktion, bei der man an einem anderen Fahrer vorbeifährt"
-      },
-      {
-       "de": "sich etwas sichern",
-       "im_text": "sicherte",
-       "erkl": "etwas fest bekommen, sodass man es nicht mehr verlieren kann"
-      },
-      {
-       "de": "feststehen",
-       "im_text": "als Weltmeister fest",
-       "erkl": "sicher sein, sich nicht mehr ändern"
-      },
-      {
-       "de": "einen Rekord brechen",
-       "im_text": "Rekord von Sebastian Vettel gebrochen",
-       "erkl": "eine bisher beste Leistung übertreffen"
-      },
-      {
-       "de": "versöhnlich",
-       "im_text": "versöhnliches",
-       "erkl": "so, dass man am Ende doch zufrieden sein kann"
-      },
-      {
-       "de": "verpassen",
-       "im_text": "verpasst",
-       "erkl": "etwas nicht bekommen oder nicht erreichen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "In welcher Runde überholte Verstappen Piastri?",
-       "optionen": [
-        "in der ersten Runde",
-        "in der vorletzten Runde",
-        "in der letzten Kurve"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Antonelli wurde in Abu Dhabi Weltmeister.",
-       "richtig": false,
-       "erkl": "Er steht schon seit Anfang November als Weltmeister fest."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Vor Antonelli hielt Sebastian Vettel den Rekord als jüngster Weltmeister.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Für welches Team fährt Piastri?",
-         "für McLaren"
-        ],
-        [
-         "Wie alt ist Antonelli?",
-         "20 Jahre"
-        ],
-        [
-         "Welchen Platz belegte Antonelli im Rennen?",
-         "den dritten Platz"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Ist es gut, wenn Sportler schon sehr jung so erfolgreich sind?",
-      "Welcher Sport begeistert dich am meisten – und warum?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Futur mit werden",
-       "anweisung": "Schreib die richtige Form von werden.",
-       "items": [
-        {
-         "text": "Verstappen ___ nächstes Jahr wieder angreifen.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Die Fahrer ___ jetzt erst einmal Urlaub machen.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "Ich glaube, du ___ Antonelli noch oft im Fernsehen sehen.",
-         "loesung": [
-          "wirst"
-         ]
-        },
-        {
-         "text": "Wir ___ die nächste Saison sicher wieder anschauen.",
-         "loesung": [
-          "werden"
-         ]
-        }
-       ],
-       "regel": "Futur: werden (konjugiert, Position 2) + Infinitiv am Ende."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Partizip II",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Verstappen hat das Rennen …",
-         "optionen": [
-          "gewinnt.",
-          "gewonnen."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Er hat Piastri …",
-         "optionen": [
-          "überholt.",
-          "geüberholt."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Saison ist zu Ende …",
-         "optionen": [
-          "gegangen.",
-          "gegeht."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Antonelli hat den Rekord …",
-         "optionen": [
-          "gebrecht.",
-          "gebrochen."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Unregelmäßig: gewonnen, gegangen, gebrochen. Untrennbare Vorsilbe (über-): kein ge- → überholt."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wörter zur Nachricht",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "verpassen",
-         "nicht erreichen"
-        ],
-        [
-         "versöhnlich",
-         "am Ende doch zufrieden"
-        ],
-        [
-         "feststehen",
-         "sicher sein"
-        ],
-        [
-         "das Überholmanöver",
-         "das Vorbeifahren"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Welt",
-     "titel": "Flug MH370: Neue Suche nach dem Wrack",
-     "text": "Mehr als zwölf Jahre nach dem Verschwinden von Flug MH370 wird wieder nach dem Wrack gesucht. Die Maschine von Malaysia Airlines war im März 2014 auf dem Weg von Kuala Lumpur nach Peking vom Radar verschwunden. Man vermutet, dass sie im südlichen Indischen Ozean abgestürzt ist, doch gefunden wurde sie nie.\n\nLaut Angehörigen und mehreren Medien hat die Firma Ocean Infinity die Suche am Wochenende mit einem Spezialschiff wieder aufgenommen. Eine offizielle Bestätigung gab es zunächst nicht. Das Unternehmen arbeitet nach dem Prinzip „kein Fund, kein Geld“: Nur wenn es das Flugzeug findet, wird es bezahlt. Eine frühere Suche im Jahr 2025 war erfolglos geblieben. Für die Familien ist die neue Suche ein Zeichen der Hoffnung.",
-     "vokabeln": [
-      {
-       "de": "das Verschwinden",
-       "im_text": "Verschwinden",
-       "erkl": "die Situation, dass jemand oder etwas plötzlich weg ist"
-      },
-      {
-       "de": "das Wrack",
-       "im_text": "Wrack",
-       "erkl": "die kaputten Reste eines Flugzeugs oder Schiffs"
-      },
-      {
-       "de": "vermuten",
-       "im_text": "vermutet",
-       "erkl": "glauben, dass etwas so ist, ohne es sicher zu wissen"
-      },
-      {
-       "de": "abstürzen",
-       "im_text": "abgestürzt",
-       "erkl": "aus der Luft nach unten fallen"
-      },
-      {
-       "de": "wieder aufnehmen",
-       "im_text": "wieder aufgenommen",
-       "erkl": "nach einer Pause neu beginnen"
-      },
-      {
-       "de": "die Bestätigung",
-       "im_text": "Bestätigung",
-       "erkl": "die Information, dass etwas wirklich stimmt"
-      },
-      {
-       "de": "erfolglos",
-       "im_text": "erfolglos",
-       "erkl": "ohne Ergebnis, ohne Erfolg"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Nach welchem Prinzip arbeitet Ocean Infinity?",
-       "optionen": [
-        "Bezahlung pro Tag",
-        "kein Fund, kein Geld",
-        "Bezahlung im Voraus"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Behörden haben den Start der Suche sofort offiziell bestätigt.",
-       "richtig": false,
-       "erkl": "Eine offizielle Bestätigung gab es zunächst nicht."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Schon 2025 wurde ohne Erfolg gesucht.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wohin war die Maschine unterwegs?",
-       "loesung": "Von Kuala Lumpur nach Peking."
-      }
-     ],
-     "diskussion": [
-      "Warum ist es für die Familien so wichtig, dass das Wrack gefunden wird?",
-      "Ist das Prinzip „kein Fund, kein Geld“ fair? Warum (nicht)?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "wenn-Sätze",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Wenn die Firma das Wrack findet, …",
-         "optionen": [
-          "bekommt sie Geld.",
-          "sie bekommt Geld."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "…, wenn sie nichts findet.",
-         "optionen": [
-          "Bekommt die Firma kein Geld",
-          "Die Firma bekommt kein Geld"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Wenn man das Wrack findet, …",
-         "optionen": [
-          "die Familien bekommen Antworten.",
-          "bekommen die Familien Antworten."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Im wenn-Satz steht das Verb am Ende. Steht der wenn-Satz vorne, beginnt der Hauptsatz mit dem Verb: Wenn …, bekommt sie …"
-      },
-      {
-       "typ": "eingabe",
-       "titel": "offenbar, Fortschritt, ersetzen (Wiederholung)",
-       "anweisung": "Schreib das richtige Wort.",
-       "items": [
-        {
-         "text": "Das Wrack liegt ___ sehr tief im Meer. (= anscheinend)",
-         "loesung": [
-          "offenbar"
-         ]
-        },
-        {
-         "text": "Die Technik von heute ist ein großer ___ im Vergleich zu 2014.",
-         "loesung": [
-          "Fortschritt"
-         ]
-        },
-        {
-         "text": "Unterwasser-Roboter ___ heute oft die Taucher.",
-         "loesung": [
-          "ersetzen"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (04.12.): offenbar (= anscheinend), der Fortschritt, ersetzen."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Schreib das Partizip II.",
-       "items": [
-        {
-         "text": "Das Flugzeug ist 2014 ___. (verschwinden)",
-         "loesung": [
-          "verschwunden"
-         ]
-        },
-        {
-         "text": "Man hat die Suche wieder ___. (aufnehmen)",
-         "loesung": [
-          "aufgenommen"
-         ]
-        },
-        {
-         "text": "Niemand hat das Wrack ___. (finden)",
-         "loesung": [
-          "gefunden"
-         ]
-        },
-        {
-         "text": "Die Familien haben lange ___. (warten)",
-         "loesung": [
-          "gewartet"
-         ]
-        }
-       ],
-       "regel": "Trennbare Verben: auf-ge-nommen. Unregelmäßig: verschwunden, gefunden. Regelmäßig: gewartet."
-      }
-     ]
-    },
-    {
-     "kategorie": "Politik",
-     "titel": "Le Pen und Meloni: Annäherung in Rom",
-     "text": "Nach Jahren der Distanz sind Marine Le Pen und Giorgia Meloni am Sonntag in Rom öffentlich aufeinander zugegangen. Die bekannteste Politikerin des französischen Rassemblement National war Gast bei „Atreju“, dem jährlichen Fest von Melonis Partei Fratelli d’Italia. Laut Berichten war es das erste öffentlich bekannte Treffen der beiden Politikerinnen seit rund zehn Jahren. Vor ihrem Auftritt aßen sie gemeinsam zu Mittag.\n\nIn ihrer Rede warb Le Pen für eine engere Zusammenarbeit der rechten Parteien in Europa. Eine gemeinsame Wahlkampagne sei aber derzeit nicht vorgesehen. Die Parteien der beiden Frauen gehören im Europäischen Parlament zu unterschiedlichen Fraktionen; vor allem in der Ukraine-Politik waren sie sich lange uneinig. Beobachter sehen das Treffen deshalb eher als taktischen Schritt.",
-     "vokabeln": [
-      {
-       "de": "aufeinander zugehen",
-       "im_text": "aufeinander zugegangen",
-       "erkl": "versuchen, sich nach einem Streit wieder anzunähern"
-      },
-      {
-       "de": "der Auftritt",
-       "im_text": "Auftritt",
-       "erkl": "das Erscheinen und Sprechen vor Publikum"
-      },
-      {
-       "de": "werben für",
-       "im_text": "warb",
-       "erkl": "andere von einer Idee überzeugen wollen"
-      },
-      {
-       "de": "vorsehen",
-       "im_text": "vorgesehen",
-       "erkl": "planen"
-      },
-      {
-       "de": "die Fraktion",
-       "im_text": "Fraktionen",
-       "erkl": "eine Gruppe von Abgeordneten im Parlament"
-      },
-      {
-       "de": "uneinig",
-       "im_text": "uneinig",
-       "erkl": "nicht der gleichen Meinung"
-      },
-      {
-       "de": "taktisch",
-       "im_text": "taktischen",
-       "erkl": "geplant, um einen Vorteil zu bekommen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was ist „Atreju“?",
-       "optionen": [
-        "eine Zeitung",
-        "das Fest von Melonis Partei",
-        "eine Fraktion im EU-Parlament"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Le Pen und Meloni planen eine gemeinsame Wahlkampagne.",
-       "richtig": false,
-       "erkl": "Eine gemeinsame Wahlkampagne ist derzeit nicht vorgesehen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Vor allem bei der Ukraine-Politik waren die beiden lange uneinig.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wofür warb Le Pen in ihrer Rede?",
-       "loesung": "Für eine engere Zusammenarbeit der rechten Parteien in Europa."
-      }
-     ],
-     "diskussion": [
-      "Wie wird dieses Treffen wohl in Frankreich wahrgenommen?",
-      "Was würde eine engere Zusammenarbeit der rechten Parteien für Europa bedeuten?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Reflexive Verben",
-       "anweisung": "Schreib das Reflexivpronomen.",
-       "items": [
-        {
-         "text": "Le Pen und Meloni haben ___ in Rom getroffen.",
-         "loesung": [
-          "sich"
-         ]
-        },
-        {
-         "text": "Ich kann ___ eine gemeinsame Kampagne im Moment nicht vorstellen.",
-         "loesung": [
-          "mir"
-         ]
-        },
-        {
-         "text": "Kannst du ___ vorstellen, dass die beiden zusammenarbeiten?",
-         "loesung": [
-          "dir"
-         ]
-        },
-        {
-         "text": "Wir stellen ___ vor, wie Europa in zehn Jahren aussieht.",
-         "loesung": [
-          "uns"
-         ]
-        }
-       ],
-       "regel": "sich etwas vorstellen (= im Kopf sehen): Dativ – ich stelle mir vor, du stellst dir vor. sich treffen: sie treffen sich."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wörter zur Nachricht",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "uneinig",
-         "nicht der gleichen Meinung"
-        ],
-        [
-         "die Fraktion",
-         "eine Gruppe im Parlament"
-        ],
-        [
-         "werben für",
-         "andere überzeugen wollen"
-        ],
-        [
-         "taktisch",
-         "geplant, um einen Vorteil zu bekommen"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Futur mit werden",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Vielleicht … Le Pen in Zukunft enger mit Meloni zusammenarbeiten.",
-         "optionen": [
-          "wird",
-          "werden"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die beiden Parteien … wohl in verschiedenen Fraktionen bleiben.",
-         "optionen": [
-          "wird",
-          "werden"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "… du die nächste Europawahl verfolgen?",
-         "optionen": [
-          "Wirst",
-          "Werdet"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Futur: werden + Infinitiv. ich werde, du wirst, er/sie wird, wir/sie werden, ihr werdet."
-      }
-     ]
-    },
-    {
-     "kategorie": "Kultur",
-     "titel": "Das Musée d’Orsay wird 40",
-     "text": "Das Musée d’Orsay feiert in diesen Tagen seinen 40. Geburtstag. Das Museum wurde im Dezember 1986 in einem ehemaligen Bahnhof am Ufer der Seine eröffnet und ist heute vor allem für seine Sammlung impressionistischer Kunst bekannt. Zum Jubiläum öffnete es am vergangenen Wochenende kostenlos seine Türen – normalerweise kostet ein Ticket 16 Euro.\n\nDie Besucherinnen und Besucher erwartete ein volles Programm: Konzerte in der großen Halle des Museums, ein Gespräch mit der Künstlerin Sophie Calle und ein Rundgang zur Geschichte des Hauses. Bereits Anfang Dezember hatten Fachleute bei einem internationalen Kolloquium über die vergangenen 40 Jahre diskutiert. Der Höhepunkt der Feiern steht allerdings noch bevor: Am 12. Dezember lädt das Museum zu einer großen Party im Stil von 1986 ein.",
-     "vokabeln": [
-      {
-       "de": "ehemalig",
-       "im_text": "ehemaligen",
-       "erkl": "früher, aber heute nicht mehr"
-      },
-      {
-       "de": "das Ufer",
-       "im_text": "Ufer",
-       "erkl": "das Land direkt am Rand eines Flusses oder Sees"
-      },
-      {
-       "de": "die Sammlung",
-       "im_text": "Sammlung",
-       "erkl": "viele Kunstwerke, die zusammen aufbewahrt werden"
-      },
-      {
-       "de": "das Jubiläum",
-       "im_text": "Jubiläum",
-       "erkl": "ein runder Jahrestag, z. B. 10, 25 oder 40 Jahre"
-      },
-      {
-       "de": "der Rundgang",
-       "im_text": "Rundgang",
-       "erkl": "ein Weg durch ein Gebäude, bei dem man vieles anschaut"
-      },
-      {
-       "de": "der Höhepunkt",
-       "im_text": "Höhepunkt",
-       "erkl": "der schönste oder wichtigste Moment"
-      },
-      {
-       "de": "bevorstehen",
-       "im_text": "steht allerdings noch bevor",
-       "erkl": "bald kommen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann wurde das Museum eröffnet?",
-       "optionen": [
-        "1968",
-        "1986",
-        "2006"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Am Wochenende kostete der Eintritt 16 Euro.",
-       "richtig": false,
-       "erkl": "Am Wochenende war der Eintritt kostenlos; normalerweise kostet ein Ticket 16 Euro."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die große Party findet erst noch statt.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wofür ist das Museum vor allem bekannt?",
-       "loesung": "Für seine Sammlung impressionistischer Kunst."
-      }
-     ],
-     "diskussion": [
-      "Welches Werk im Musée d’Orsay gefällt dir am besten?",
-      "Ist es eine gute Idee, alte Gebäude wie Bahnhöfe in Museen umzubauen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Schreib das Partizip II.",
-       "items": [
-        {
-         "text": "Das Museum wurde 1986 ___. (eröffnen)",
-         "loesung": [
-          "eröffnet"
-         ]
-        },
-        {
-         "text": "Viele Besucher sind am Wochenende ___. (kommen)",
-         "loesung": [
-          "gekommen"
-         ]
-        },
-        {
-         "text": "Sophie Calle hat mit dem Publikum ___. (sprechen)",
-         "loesung": [
-          "gesprochen"
-         ]
-        },
-        {
-         "text": "Der Bahnhof wurde zu einem Museum ___. (umbauen)",
-         "loesung": [
-          "umgebaut"
-         ]
-        }
-       ],
-       "regel": "Regelmäßig: ge-…-t (umgebaut). Unregelmäßig: ge-…-en (gekommen, gesprochen). Untrennbare Vorsilbe (er-): kein ge- → eröffnet."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "wenn-Sätze",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Wenn der Eintritt gratis ist, …",
-         "optionen": [
-          "kommen viele Menschen.",
-          "viele Menschen kommen."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wenn du am 12. Dezember in Paris bist, …",
-         "optionen": [
-          "du kannst zur Party gehen.",
-          "kannst du zur Party gehen."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ich gehe ins Museum, wenn ich Zeit …",
-         "optionen": [
-          "habe.",
-          "habe ich."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Im wenn-Satz steht das Verb am Ende. Steht der wenn-Satz vorne, beginnt der Hauptsatz mit dem Verb."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "offenbar, leiten, Fortschritt (Wiederholung)",
-       "anweisung": "Schreib das richtige Wort.",
-       "items": [
-        {
-         "text": "Das Museum war am Wochenende ___ sehr voll. (= anscheinend)",
-         "loesung": [
-          "offenbar"
-         ]
-        },
-        {
-         "text": "Eine Direktorin oder ein Direktor ___ das Museum.",
-         "loesung": [
-          "leitet"
-         ]
-        },
-        {
-         "text": "Die Impressionisten haben die Malerei verändert – das war ein großer ___.",
-         "loesung": [
-          "Fortschritt"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (04.12.): offenbar, leiten, der Fortschritt."
-      }
-     ]
-    },
-    {
-     "kategorie": "Natur",
-     "titel": "Malediven: Erste bestätigte Kinderstube für Mantas",
-     "text": "Auf den Malediven hat ein Forschungsteam zum ersten Mal offiziell eine Kinderstube für Riffmantas nachgewiesen. Die Lagune Maamunagau im Norden des Inselstaates erfüllt alle drei Kriterien, die Fachleute für eine solche Kinderstube festgelegt haben. Weltweit sind damit nur sechs bestätigte Kinderstuben dieser Art bekannt. Die Ergebnisse wurden im „Journal of Fish Biology“ veröffentlicht.\n\nDie Forschenden haben in dem Gebiet 354 einzelne Mantas identifiziert, darunter 42 Tiere im ersten Lebensjahr und 146 Jungtiere. So viele junge Mantas wurden an einem solchen Ort noch nie gezählt. Da die Malediven die größte bekannte Population von Riffmantas haben, empfiehlt das Team besseren Schutz: Boote sollen in der Lagune langsamer fahren, und die Zahl der Boote soll begrenzt werden.",
-     "vokabeln": [
-      {
-       "de": "nachweisen",
-       "im_text": "nachgewiesen",
-       "erkl": "mit Fakten zeigen, dass etwas stimmt"
-      },
-      {
-       "de": "erfüllen",
-       "im_text": "erfüllt",
-       "erkl": "hier: allen Bedingungen entsprechen"
-      },
-      {
-       "de": "das Kriterium",
-       "im_text": "Kriterien",
-       "erkl": "eine Bedingung, nach der man etwas beurteilt"
-      },
-      {
-       "de": "veröffentlichen",
-       "im_text": "veröffentlicht",
-       "erkl": "für alle zugänglich machen, z. B. in einer Zeitschrift"
-      },
-      {
-       "de": "identifizieren",
-       "im_text": "identifiziert",
-       "erkl": "genau erkennen, wer jemand ist"
-      },
-      {
-       "de": "der Schutz",
-       "im_text": "Schutz",
-       "erkl": "Maßnahmen gegen Gefahr"
-      },
-      {
-       "de": "begrenzen",
-       "im_text": "begrenzt",
-       "erkl": "eine Grenze festlegen, nicht mehr erlauben als …"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele bestätigte Kinderstuben für Riffmantas gibt es weltweit?",
-       "optionen": [
-        "drei",
-        "sechs",
-        "42"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Forschenden haben in der Lagune nur erwachsene Mantas gefunden.",
-       "richtig": false,
-       "erkl": "Darunter waren 42 Tiere im ersten Lebensjahr und 146 Jungtiere."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Malediven haben die größte bekannte Population von Riffmantas.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was empfiehlt das Team zum Schutz der Mantas?",
-       "loesung": "Boote sollen in der Lagune langsamer fahren, und die Zahl der Boote soll begrenzt werden."
-      }
-     ],
-     "diskussion": [
-      "Darf Tourismus der Natur schaden, wenn er den Menschen vor Ort Geld bringt?",
-      "Welches Tier würdest du gern einmal in freier Natur sehen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "werden",
-       "anweisung": "Schreib die richtige Form von werden.",
-       "items": [
-        {
-         "text": "Die Boote ___ in Zukunft langsamer fahren müssen.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "Die jungen Mantas ___ in der Lagune groß.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "Der Schutz der Tiere ___ hoffentlich besser.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Ich ___ eines Tages auf den Malediven tauchen.",
-         "loesung": [
-          "werde"
-         ]
-        }
-       ],
-       "regel": "werden + Infinitiv = Futur (ich werde tauchen). werden + Adjektiv = sich verändern (groß werden)."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Nomen und Verb",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Schutz",
-         "schützen"
-        ],
-        [
-         "die Zählung",
-         "zählen"
-        ],
-        [
-         "der Nachweis",
-         "nachweisen"
-        ],
-        [
-         "die Forschung",
-         "forschen"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Reflexive Verben",
-       "anweisung": "Wähle das richtige Pronomen.",
-       "items": [
-        {
-         "text": "Die jungen Mantas fühlen … in der Lagune sicher.",
-         "optionen": [
-          "sich",
-          "ihnen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich kann … gut vorstellen, dort zu tauchen.",
-         "optionen": [
-          "mich",
-          "mir"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Interessierst du … für Meerestiere?",
-         "optionen": [
-          "dich",
-          "dir"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "sich fühlen, sich interessieren: Akkusativ (mich, dich). sich etwas vorstellen: Dativ (mir, dir)."
-      }
      ]
     }
    ]

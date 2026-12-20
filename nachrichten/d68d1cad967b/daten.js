@@ -4,6 +4,816 @@ window.NACHRICHTEN = {
  "spiel": true,
  "tage": [
   {
+   "datum": "2026-12-20",
+   "nachrichten": [
+    {
+     "kategorie": "Welt",
+     "titel": "Die UNO sucht einen neuen Chef",
+     "text": "Die UNO ist eine große Gruppe. Fast alle Länder der Welt sind Mitglied. Der Chef heißt António Guterres. Am 31. Dezember hört er auf.\n\nWer kommt dann? Das ist noch nicht klar. Die Länder finden keine Lösung. Vielleicht gibt es zuerst eine Chefin nur für zwei Monate.",
+     "vokabeln": [
+      {
+       "de": "das Land",
+       "im_text": "Länder",
+       "erkl": "zum Beispiel Österreich, Frankreich oder Italien"
+      },
+      {
+       "de": "das Mitglied",
+       "im_text": "Mitglied",
+       "erkl": "jemand, der zu einer Gruppe gehört"
+      },
+      {
+       "de": "der Chef",
+       "im_text": "Chef",
+       "erkl": "die wichtigste Person, sie bestimmt"
+      },
+      {
+       "de": "aufhören",
+       "im_text": "hört",
+       "erkl": "nicht mehr weitermachen"
+      },
+      {
+       "de": "klar",
+       "im_text": "klar",
+       "erkl": "so, dass man es sicher weiß"
+      },
+      {
+       "de": "die Lösung",
+       "im_text": "Lösung",
+       "erkl": "die Antwort auf ein Problem"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie heißt der Chef der UNO?",
+       "optionen": [
+        "António Guterres",
+        "Brawl Stars",
+        "Evan"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Am 31. Dezember hört der Chef auf.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die neue Chefin ist schon da.",
+       "richtig": false,
+       "erkl": "Das ist noch nicht klar."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie lange bleibt die Chefin vielleicht?",
+       "loesung": "zwei Monate"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wochentage",
+       "anweisung": "Welcher Tag kommt?",
+       "items": [
+        {
+         "text": "Heute ist Sonntag. Morgen ist ___.",
+         "loesung": [
+          "Montag"
+         ]
+        },
+        {
+         "text": "Nach Dienstag kommt ___.",
+         "loesung": [
+          "Mittwoch"
+         ]
+        },
+        {
+         "text": "Vor Samstag kommt ___.",
+         "loesung": [
+          "Freitag"
+         ]
+        },
+        {
+         "text": "Der 24. Dezember ist ein ___. (Tipp: heute ist Sonntag, der 20.)",
+         "loesung": [
+          "Donnerstag"
+         ]
+        }
+       ],
+       "regel": "Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Chef",
+         "die wichtigste Person"
+        ],
+        [
+         "das Land",
+         "zum Beispiel Österreich"
+        ],
+        [
+         "aufhören",
+         "nicht mehr weitermachen"
+        ],
+        [
+         "die Lösung",
+         "die Antwort auf ein Problem"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wiederholung (15.12.)",
+       "anweisung": "Wähle das richtige Wort.",
+       "items": [
+        {
+         "text": "Die UNO ist … groß. Fast alle Länder sind dabei.",
+         "optionen": [
+          "riesig",
+          "winzig"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Der Chef wohnt bald woanders. Er … um.",
+         "optionen": [
+          "zieht",
+          "geht"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Im Winter ist es kalt. Wir machen die … an.",
+         "optionen": [
+          "Heizung",
+          "Rutsche"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (15.12.): riesig = sehr, sehr groß; umziehen (Ich ziehe um.); die Heizung."
+      }
+     ],
+     "diskussion": [
+      "Möchtest du einmal Chef oder Chefin sein? Von was?",
+      "Welche Länder kennst du schon?"
+     ]
+    },
+    {
+     "kategorie": "Natur",
+     "titel": "Viel Schnee in den Bergen",
+     "text": "In den Bergen in Österreich liegt jetzt sehr viel Schnee. An vielen Orten ist er mehr als einen Meter hoch! Das ist riesig viel.\n\nKinder können Ski fahren, rodeln und einen Schneemann bauen. Gibt es auch in Wien Schnee zu Weihnachten? Das wissen wir noch nicht.",
+     "vokabeln": [
+      {
+       "de": "der Berg",
+       "im_text": "Bergen",
+       "erkl": "sehr hohe Erde und Steine, zum Beispiel die Alpen"
+      },
+      {
+       "de": "der Schnee",
+       "im_text": "Schnee",
+       "erkl": "weißes, kaltes Wasser, es fällt im Winter vom Himmel"
+      },
+      {
+       "de": "hoch",
+       "im_text": "hoch",
+       "erkl": "weit nach oben"
+      },
+      {
+       "de": "rodeln",
+       "im_text": "rodeln",
+       "erkl": "mit einem Schlitten den Berg hinunterfahren"
+      },
+      {
+       "de": "der Schneemann",
+       "im_text": "Schneemann",
+       "erkl": "eine Figur aus Schnee, oft mit Karotte als Nase"
+      },
+      {
+       "de": "Weihnachten",
+       "im_text": "Weihnachten",
+       "erkl": "das Fest am 24. und 25. Dezember"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie hoch ist der Schnee an vielen Orten?",
+       "optionen": [
+        "mehr als einen Meter",
+        "zwei Zentimeter",
+        "zehn Meter"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Wir wissen schon: In Wien gibt es Schnee zu Weihnachten.",
+       "richtig": false,
+       "erkl": "Das wissen wir noch nicht."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Kinder können im Schnee rodeln.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wo liegt viel Schnee?",
+         "in den Bergen"
+        ],
+        [
+         "Was können Kinder bauen?",
+         "einen Schneemann"
+        ],
+        [
+         "Wann ist Weihnachten?",
+         "am 24. und 25. Dezember"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "sich entspannen",
+       "anweisung": "Wähle das richtige Wort.",
+       "items": [
+        {
+         "text": "Nach dem Skifahren entspanne … mich.",
+         "optionen": [
+          "ich",
+          "du"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Evan, entspannst du … am Abend?",
+         "optionen": [
+          "mich",
+          "dich"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Wir entspannen … in der warmen Hütte.",
+         "optionen": [
+          "uns",
+          "euch"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Mama entspannt … mit einem Tee.",
+         "optionen": [
+          "sich",
+          "mich"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "ich entspanne mich, du entspannst dich, er/sie entspannt sich, wir entspannen uns."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "empfehlen",
+       "anweisung": "Schreib das Verb „empfehlen“ in der richtigen Form.",
+       "items": [
+        {
+         "text": "Ich ___ dir das Rodeln.",
+         "loesung": [
+          "empfehle"
+         ]
+        },
+        {
+         "text": "Was ___ du mir? Ski oder Schlitten?",
+         "loesung": [
+          "empfiehlst"
+         ]
+        },
+        {
+         "text": "Papa ___ warme Handschuhe.",
+         "loesung": [
+          "empfiehlt"
+         ]
+        }
+       ],
+       "regel": "ich empfehle, du empfiehlst, er/sie empfiehlt (e → ie)."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "rodeln",
+         "mit dem Schlitten fahren"
+        ],
+        [
+         "der Schneemann",
+         "eine Figur aus Schnee"
+        ],
+        [
+         "der Berg",
+         "zum Beispiel die Alpen"
+        ],
+        [
+         "hoch",
+         "weit nach oben"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was machst du am liebsten im Schnee?",
+      "Wünschst du dir Schnee zu Weihnachten? Warum?"
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Morgen ist der kürzeste Tag",
+     "text": "Morgen ist Montag. Morgen ist der kürzeste Tag im Jahr. In Wien ist es nur etwa acht Stunden hell.\n\nDie Sonne geht kurz nach 16 Uhr unter. Dann ist es schon dunkel! Im Sommer ist es fast 16 Stunden hell. Ab Dienstag werden die Tage wieder länger.",
+     "vokabeln": [
+      {
+       "de": "kurz",
+       "im_text": "kürzeste",
+       "erkl": "nicht lang"
+      },
+      {
+       "de": "hell",
+       "im_text": "hell",
+       "erkl": "mit viel Licht"
+      },
+      {
+       "de": "die Sonne",
+       "im_text": "Sonne",
+       "erkl": "der große, heiße Stern am Himmel"
+      },
+      {
+       "de": "untergehen",
+       "im_text": "unter",
+       "erkl": "am Abend verschwindet die Sonne"
+      },
+      {
+       "de": "dunkel",
+       "im_text": "dunkel",
+       "erkl": "ohne Licht"
+      },
+      {
+       "de": "der Sommer",
+       "im_text": "Sommer",
+       "erkl": "die warme Jahreszeit, zum Beispiel Juli"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie lange ist es morgen in Wien hell?",
+       "optionen": [
+        "etwa acht Stunden",
+        "etwa zwei Stunden",
+        "etwa zwanzig Stunden"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Im Sommer ist es viel länger hell.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Ab Dienstag werden die Tage kürzer.",
+       "richtig": false,
+       "erkl": "Ab Dienstag werden die Tage wieder länger."
+      },
+      {
+       "typ": "offen",
+       "frage": "Welcher Tag ist morgen?",
+       "loesung": "Montag"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Gegenteile",
+       "anweisung": "Schreib das Gegenteil.",
+       "items": [
+        {
+         "text": "hell ↔ ___",
+         "loesung": [
+          "dunkel"
+         ]
+        },
+        {
+         "text": "kurz ↔ ___",
+         "loesung": [
+          "lang"
+         ]
+        },
+        {
+         "text": "der Tag ↔ die ___",
+         "loesung": [
+          "Nacht"
+         ]
+        },
+        {
+         "text": "der Sommer ↔ der ___",
+         "loesung": [
+          "Winter"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wochentage",
+       "anweisung": "Wähle den richtigen Tag.",
+       "items": [
+        {
+         "text": "Morgen ist der kürzeste Tag. Morgen ist …",
+         "optionen": [
+          "Montag",
+          "Freitag"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Tage werden ab … länger.",
+         "optionen": [
+          "Samstag",
+          "Dienstag"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Heute ist …",
+         "optionen": [
+          "Mittwoch",
+          "Sonntag"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Heute ist Sonntag, morgen ist Montag, übermorgen ist Dienstag."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Sonne",
+         "der heiße Stern am Himmel"
+        ],
+        [
+         "hell",
+         "mit viel Licht"
+        ],
+        [
+         "dunkel",
+         "ohne Licht"
+        ],
+        [
+         "der Sommer",
+         "die warme Jahreszeit"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was machst du, wenn es draußen schon dunkel ist?",
+      "Magst du den Sommer oder den Winter lieber?"
+     ]
+    },
+    {
+     "kategorie": "Tiere",
+     "titel": "Ein winziges Tier: die neue Spitzmaus",
+     "text": "Forscher in Amerika haben ein neues Tier entdeckt: eine Spitzmaus. Sie ist winzig und wiegt nur zwei Gramm. Ein Euro ist viel schwerer!\n\nDie Spitzmaus lebt in den Bergen in Colorado. Die Forscher haben sehr lange gesucht. Der Name von der Spitzmaus bedeutet „winzig“.",
+     "vokabeln": [
+      {
+       "de": "der Forscher",
+       "im_text": "Forscher",
+       "erkl": "eine Person, die Neues herausfinden will"
+      },
+      {
+       "de": "entdecken",
+       "im_text": "entdeckt",
+       "erkl": "etwas Neues zum ersten Mal finden"
+      },
+      {
+       "de": "winzig",
+       "im_text": "winzig",
+       "erkl": "sehr, sehr klein"
+      },
+      {
+       "de": "wiegen",
+       "im_text": "wiegt",
+       "erkl": "so schwer sein"
+      },
+      {
+       "de": "schwer",
+       "im_text": "schwerer",
+       "erkl": "mit viel Gewicht"
+      },
+      {
+       "de": "suchen",
+       "im_text": "gesucht",
+       "erkl": "etwas finden wollen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viel wiegt die Spitzmaus?",
+       "optionen": [
+        "zwei Gramm",
+        "zwei Kilo",
+        "zwanzig Kilo"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Spitzmaus lebt in Wien.",
+       "richtig": false,
+       "erkl": "Sie lebt in den Bergen in Colorado, in Amerika."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Ein Euro ist schwerer als die Spitzmaus.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was bedeutet der Name von der Spitzmaus?",
+       "loesung": "winzig"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "nah oder weit?",
+       "anweisung": "Wähle das richtige Wort.",
+       "items": [
+        {
+         "text": "Amerika ist … weg von Wien.",
+         "optionen": [
+          "weit",
+          "nah"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Der Park ist nur fünf Minuten von zu Hause. Er ist …",
+         "optionen": [
+          "weit",
+          "nah"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Colorado ist … weit weg.",
+         "optionen": [
+          "sehr",
+          "nicht"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "nah = nicht weit, nur ein paar Minuten. weit = man braucht lange, zum Beispiel mit dem Flugzeug."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Gegenteile",
+       "anweisung": "Schreib das Gegenteil.",
+       "items": [
+        {
+         "text": "winzig ↔ ___ (sehr, sehr groß)",
+         "loesung": [
+          "riesig"
+         ]
+        },
+        {
+         "text": "schwer ↔ ___",
+         "loesung": [
+          "leicht"
+         ]
+        },
+        {
+         "text": "neu ↔ ___",
+         "loesung": [
+          "alt"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (15.12.): riesig ist das Gegenteil von winzig."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Forscher",
+         "will Neues herausfinden"
+        ],
+        [
+         "entdecken",
+         "zum ersten Mal finden"
+        ],
+        [
+         "winzig",
+         "sehr, sehr klein"
+        ],
+        [
+         "wiegen",
+         "so schwer sein"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welches Tier ist für dich das schönste? Warum?",
+      "Möchtest du auch ein neues Tier entdecken? Wo würdest du suchen?"
+     ]
+    },
+    {
+     "kategorie": "Wien",
+     "titel": "Heute im Zoo: Tiere aus der Weihnachtsgeschichte",
+     "text": "Heute ist Sonntag. Im Tiergarten Schönbrunn in Wien gibt es heute eine Führung für Kinder. Das Thema sind die Krippentiere.\n\nIn der Weihnachtsgeschichte gibt es zum Beispiel einen Esel, einen Ochsen und Schafe. Der Zoo ist im Dezember jeden Tag offen, auch an Weihnachten.",
+     "vokabeln": [
+      {
+       "de": "der Tiergarten",
+       "im_text": "Tiergarten",
+       "erkl": "ein anderes Wort für Zoo"
+      },
+      {
+       "de": "die Führung",
+       "im_text": "Führung",
+       "erkl": "jemand zeigt einer Gruppe einen Ort und erklärt viel"
+      },
+      {
+       "de": "die Krippentiere",
+       "im_text": "Krippentiere",
+       "erkl": "Tiere aus der Weihnachtsgeschichte; sie stehen bei der Krippe mit dem Baby Jesus"
+      },
+      {
+       "de": "der Esel",
+       "im_text": "Esel",
+       "erkl": "ein graues Tier mit langen Ohren, ein bisschen wie ein kleines Pferd"
+      },
+      {
+       "de": "das Schaf",
+       "im_text": "Schafe",
+       "erkl": "ein Tier mit weicher Wolle, es sagt „mäh“"
+      },
+      {
+       "de": "offen",
+       "im_text": "offen",
+       "erkl": "man kann hineingehen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo ist heute die Führung?",
+       "optionen": [
+        "im Tiergarten Schönbrunn",
+        "in den Bergen",
+        "in Amerika"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Zoo ist an Weihnachten geschlossen.",
+       "richtig": false,
+       "erkl": "Der Zoo ist im Dezember jeden Tag offen, auch an Weihnachten."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Ein Esel gehört zu den Krippentieren.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Welcher Tag ist heute?",
+         "Sonntag"
+        ],
+        [
+         "Für wen ist die Führung?",
+         "für Kinder"
+        ],
+        [
+         "Was ist das Thema?",
+         "die Krippentiere"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "verbieten – verboten",
+       "anweisung": "Wähle das richtige Wort.",
+       "items": [
+        {
+         "text": "Im Zoo ist Füttern …",
+         "optionen": [
+          "verboten",
+          "verbieten"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Tierpfleger … das Klopfen an die Scheibe.",
+         "optionen": [
+          "verboten",
+          "verbieten"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Hier ist Rauchen …",
+         "optionen": [
+          "verboten",
+          "verbietet"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "verbieten = sagen: Das darfst du nicht. Etwas ist verboten = man darf es nicht machen."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "empfehlen",
+       "anweisung": "Schreib „empfehlen“ in der richtigen Form.",
+       "items": [
+        {
+         "text": "Ich ___ euch den Zoo in Schönbrunn.",
+         "loesung": [
+          "empfehle"
+         ]
+        },
+        {
+         "text": "Evan ___ die Pinguine.",
+         "loesung": [
+          "empfiehlt"
+         ]
+        },
+        {
+         "text": "Welches Tier ___ du mir?",
+         "loesung": [
+          "empfiehlst"
+         ]
+        }
+       ],
+       "regel": "ich empfehle, du empfiehlst, er/sie empfiehlt."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wörter",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Tiergarten",
+         "der Zoo"
+        ],
+        [
+         "der Esel",
+         "hat lange Ohren"
+        ],
+        [
+         "das Schaf",
+         "hat weiche Wolle"
+        ],
+        [
+         "offen",
+         "man kann hineingehen"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welches Tier möchtest du im Zoo sehen?",
+      "Was ist in deiner Weihnachtsgeschichte oder an Weihnachten wichtig?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-14",
    "nachrichten": [
     {
@@ -1646,1569 +2456,6 @@ window.NACHRICHTEN = {
         }
        ],
        "regel": "Wiederholung (30.11.): Der König hat eine goldene Krone. die Farbe – die Farben."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-08",
-   "nachrichten": [
-    {
-     "kategorie": "Welt",
-     "titel": "Eine Konferenz über Wasser",
-     "text": "Heute beginnt in Abu Dhabi eine große Konferenz. Das Thema ist Wasser. Viele Länder sind drei Tage lang dabei.\n\nViele Menschen auf der Welt haben kein sauberes Wasser. Es sind 2,1 Milliarden Menschen! Das Ziel: Bis 2030 sollen alle Menschen sauberes Wasser haben. Die Länder sprechen über Geld und Ideen. Die nächste Konferenz ist 2028.",
-     "vokabeln": [
-      {
-       "de": "die Konferenz",
-       "im_text": "Konferenz",
-       "erkl": "ein großes Treffen: Viele Menschen sprechen über ein Thema"
-      },
-      {
-       "de": "das Thema",
-       "im_text": "Thema",
-       "erkl": "darüber spricht man"
-      },
-      {
-       "de": "sauber",
-       "im_text": "sauberes",
-       "erkl": "nicht schmutzig"
-      },
-      {
-       "de": "die Milliarde",
-       "im_text": "Milliarden",
-       "erkl": "tausend Millionen"
-      },
-      {
-       "de": "das Ziel",
-       "im_text": "Ziel",
-       "erkl": "das möchte man erreichen"
-      },
-      {
-       "de": "die Idee",
-       "im_text": "Ideen",
-       "erkl": "ein neuer Gedanke, ein Plan"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo ist die Konferenz?",
-       "optionen": [
-        "in Wien",
-        "in Abu Dhabi",
-        "in Paris"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Konferenz dauert eine Woche.",
-       "richtig": false,
-       "erkl": "Sie dauert drei Tage."
-      },
-      {
-       "typ": "rf",
-       "aussage": "2,1 Milliarden Menschen haben kein sauberes Wasser.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was ist das Ziel?",
-       "loesung": "Bis 2030 sollen alle Menschen sauberes Wasser haben."
-      }
-     ],
-     "diskussion": [
-      "Wie viel Wasser trinkst du am Tag?",
-      "Wofür brauchst du jeden Tag Wasser?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Was ist das Gegenteil?",
-       "paare": [
-        [
-         "sauber",
-         "schmutzig"
-        ],
-        [
-         "groß",
-         "klein"
-        ],
-        [
-         "viele",
-         "wenige"
-        ],
-        [
-         "beginnen",
-         "enden"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wochentage",
-       "anweisung": "Schreib den Wochentag.",
-       "items": [
-        {
-         "text": "Heute ist Dienstag. Morgen ist ___.",
-         "loesung": [
-          "Mittwoch"
-         ]
-        },
-        {
-         "text": "Die Konferenz endet am ___ (der Tag nach Mittwoch).",
-         "loesung": [
-          "Donnerstag"
-         ]
-        },
-        {
-         "text": "Gestern war ___.",
-         "loesung": [
-          "Montag"
-         ]
-        }
-       ],
-       "regel": "Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "nah oder weit?",
-       "anweisung": "Wähle nah oder weit.",
-       "items": [
-        {
-         "text": "Abu Dhabi ist … von Wien.",
-         "optionen": [
-          "nah",
-          "weit"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Der Wasserhahn ist nur zwei Schritte weg. Er ist …",
-         "optionen": [
-          "nah",
-          "weit"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der Mond ist sehr … von der Erde.",
-         "optionen": [
-          "nah",
-          "weit"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "nah = nicht weit weg. weit = weit weg."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Neue Bilder aus dem Weltall",
-     "text": "Die NASA hat am Montag neue Bilder aus dem Weltall gezeigt. Sie kommen von einem neuen Teleskop. Es heißt „Roman“. Das Teleskop fliegt seit August im All.\n\nAuf den Bildern sieht man eine große Wolke aus Gas, eine Galaxie und unsere Milchstraße. Forscher wollen mit dem Teleskop viele neue Planeten finden. Das Teleskop hat über 4 Milliarden Dollar gekostet.",
-     "vokabeln": [
-      {
-       "de": "das Weltall",
-       "im_text": "Weltall",
-       "erkl": "der Raum mit Sternen und Planeten, weit über der Erde"
-      },
-      {
-       "de": "das Teleskop",
-       "im_text": "Teleskop",
-       "erkl": "damit sieht man Dinge, die sehr weit weg sind"
-      },
-      {
-       "de": "die Wolke",
-       "im_text": "Wolke",
-       "erkl": "sie ist am Himmel, oft weiß oder grau"
-      },
-      {
-       "de": "die Galaxie",
-       "im_text": "Galaxie",
-       "erkl": "sehr viele Sterne zusammen"
-      },
-      {
-       "de": "die Milchstraße",
-       "im_text": "Milchstraße",
-       "erkl": "unsere Galaxie; hier ist auch die Erde"
-      },
-      {
-       "de": "kosten",
-       "im_text": "gekostet",
-       "erkl": "einen Preis haben"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie heißt das Teleskop?",
-       "optionen": [
-        "Hubble",
-        "Roman",
-        "Webb"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Teleskop ist seit August im All.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Auf den Bildern sieht man den Mond.",
-       "richtig": false,
-       "erkl": "Man sieht eine Wolke aus Gas, eine Galaxie und die Milchstraße."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie viel hat das Teleskop gekostet?",
-       "loesung": "Über 4 Milliarden Dollar."
-      }
-     ],
-     "diskussion": [
-      "Möchtest du einmal ins Weltall fliegen? Warum (nicht)?",
-      "Was siehst du gern am Himmel?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wörter zum Weltall",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Stern",
-         "er leuchtet in der Nacht"
-        ],
-        [
-         "der Planet",
-         "zum Beispiel die Erde oder der Mars"
-        ],
-        [
-         "das Teleskop",
-         "damit sieht man sehr weit"
-        ],
-        [
-         "der Mond",
-         "er fliegt um die Erde"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "empfehlen",
-       "anweisung": "Schreib die richtige Form von empfehlen.",
-       "items": [
-        {
-         "text": "Ich ___ dir das Bild von der Milchstraße.",
-         "loesung": [
-          "empfehle"
-         ]
-        },
-        {
-         "text": "Was ___ du?",
-         "loesung": [
-          "empfiehlst"
-         ]
-        },
-        {
-         "text": "Ivan ___ uns das Video.",
-         "loesung": [
-          "empfiehlt"
-         ]
-        }
-       ],
-       "regel": "ich empfehle, du empfiehlst, er/sie empfiehlt, wir empfehlen."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "sich entspannen",
-       "anweisung": "Ergänze.",
-       "items": [
-        {
-         "text": "Nach der Schule ___ ich mich. (sich entspannen)",
-         "loesung": [
-          "entspanne"
-         ]
-        },
-        {
-         "text": "Wir entspannen ___ und schauen die Sterne an.",
-         "loesung": [
-          "uns"
-         ]
-        },
-        {
-         "text": "Evan entspannt ___ im Garten.",
-         "loesung": [
-          "sich"
-         ]
-        }
-       ],
-       "regel": "ich entspanne mich, du entspannst dich, er entspannt sich, wir entspannen uns."
-      }
-     ]
-    },
-    {
-     "kategorie": "Tiere",
-     "titel": "Ein Wald für den Hihi",
-     "text": "In Neuseeland lebt ein kleiner Vogel. Er heißt Hihi. Früher hat es nur noch sehr wenige Hihis gegeben.\n\nVor über 40 Jahren haben viele Menschen auf einer Insel Bäume gepflanzt – 280.000 Bäume! Jetzt ist dort ein Wald. Die Hihis haben hier ein gutes Zuhause. Heute gibt es etwa 2.000 Hihis. In einem Jahr haben dort 277 Hihi-Babys fliegen gelernt. Das ist ein Rekord!",
-     "vokabeln": [
-      {
-       "de": "der Vogel",
-       "im_text": "Vogel",
-       "erkl": "ein Tier mit Federn; es kann meistens fliegen"
-      },
-      {
-       "de": "die Insel",
-       "im_text": "Insel",
-       "erkl": "Land mit Wasser rundherum"
-      },
-      {
-       "de": "pflanzen",
-       "im_text": "gepflanzt",
-       "erkl": "eine Pflanze in die Erde tun"
-      },
-      {
-       "de": "der Wald",
-       "im_text": "Wald",
-       "erkl": "viele Bäume zusammen"
-      },
-      {
-       "de": "das Zuhause",
-       "im_text": "Zuhause",
-       "erkl": "der Ort, wo man lebt"
-      },
-      {
-       "de": "der Rekord",
-       "im_text": "Rekord",
-       "erkl": "so viel wie nie vorher"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo lebt der Hihi?",
-       "optionen": [
-        "in Österreich",
-        "in Neuseeland",
-        "in Kanada"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Menschen haben 280.000 Bäume gepflanzt.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Heute gibt es nur 20 Hihis.",
-       "richtig": false,
-       "erkl": "Heute gibt es etwa 2.000 Hihis."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie viele Hihi-Babys haben in einem Jahr fliegen gelernt?",
-       "loesung": "277."
-      }
-     ],
-     "diskussion": [
-      "Welcher Vogel ist dein Lieblingsvogel?",
-      "Möchtest du einmal einen Baum pflanzen? Wo?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Tiere und ihr Zuhause",
-       "anweisung": "Wo wohnt das Tier?",
-       "paare": [
-        [
-         "der Vogel",
-         "das Nest"
-        ],
-        [
-         "der Fisch",
-         "das Meer"
-        ],
-        [
-         "die Biene",
-         "der Bienenstock"
-        ],
-        [
-         "der Hund",
-         "die Hundehütte"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "verboten oder erlaubt?",
-       "anweisung": "Was passt?",
-       "items": [
-        {
-         "text": "Im Wald ein Feuer machen ist oft …",
-         "optionen": [
-          "verboten",
-          "erlaubt"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Im Park spielen ist …",
-         "optionen": [
-          "verboten",
-          "erlaubt"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Im Zoo die Tiere füttern ist meistens …",
-         "optionen": [
-          "verboten",
-          "erlaubt"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "verboten = man darf es nicht. erlaubt = man darf es."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Himmelsrichtungen (Wiederholung)",
-       "anweisung": "Schreib die Himmelsrichtung.",
-       "items": [
-        {
-         "text": "Neuseeland liegt im ___ der Erde.",
-         "loesung": [
-          "Süden"
-         ]
-        },
-        {
-         "text": "Die Sonne geht im ___ auf.",
-         "loesung": [
-          "Osten"
-         ]
-        },
-        {
-         "text": "Die Sonne geht im ___ unter.",
-         "loesung": [
-          "Westen"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (30.11.): Norden, Süden, Osten, Westen."
-      }
-     ]
-    },
-    {
-     "kategorie": "Tiere",
-     "titel": "Caspar ist wieder da!",
-     "text": "In Berlin haben Diebe vor viereinhalb Jahren einen Hund gestohlen. Der Hund heißt Caspar.\n\nAm Sonntag hat jemand Caspar zur Polizei gebracht. Caspar hat einen kleinen Chip. Mit dem Chip findet die Polizei die Adresse von seiner Familie. Polizisten sind zu der Adresse gefahren. Dann ist die Familie zur Polizei gekommen. Caspar hat sie sofort erkannt!",
-     "vokabeln": [
-      {
-       "de": "der Dieb",
-       "im_text": "Diebe",
-       "erkl": "eine Person, die etwas stiehlt"
-      },
-      {
-       "de": "stehlen",
-       "im_text": "gestohlen",
-       "erkl": "etwas nehmen, das nicht dir gehört"
-      },
-      {
-       "de": "die Polizei",
-       "im_text": "Polizei",
-       "erkl": "sie hilft und passt auf, dass alle die Regeln beachten"
-      },
-      {
-       "de": "die Adresse",
-       "im_text": "Adresse",
-       "erkl": "Straße, Hausnummer und Stadt"
-      },
-      {
-       "de": "erkennen",
-       "im_text": "erkannt",
-       "erkl": "sehen und wissen: Das kenne ich!"
-      },
-      {
-       "de": "sofort",
-       "im_text": "sofort",
-       "erkl": "gleich, ohne Warten"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie heißt der Hund?",
-       "optionen": [
-        "Max",
-        "Caspar",
-        "Bello"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Caspar war nur vier Wochen weg.",
-       "richtig": false,
-       "erkl": "Er war viereinhalb Jahre weg."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Caspar hat seine Familie sofort erkannt.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie hat die Polizei die Familie gefunden?",
-       "loesung": "Mit dem Chip."
-      }
-     ],
-     "diskussion": [
-      "Hast du ein Haustier oder möchtest du eins?",
-      "Was macht ein Hund gern?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wer macht was?",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Dieb",
-         "stiehlt etwas"
-        ],
-        [
-         "die Polizei",
-         "hilft und sucht"
-        ],
-        [
-         "der Hund",
-         "bellt"
-        ],
-        [
-         "die Familie",
-         "freut sich"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wochentage",
-       "anweisung": "Schreib den Wochentag.",
-       "items": [
-        {
-         "text": "Am ___ (Nikolaustag, 6.12.) hat jemand Caspar zur Polizei gebracht.",
-         "loesung": [
-          "Sonntag"
-         ]
-        },
-        {
-         "text": "Der Tag nach Sonntag heißt ___.",
-         "loesung": [
-          "Montag"
-         ]
-        },
-        {
-         "text": "Heute (8.12.) ist ___.",
-         "loesung": [
-          "Dienstag"
-         ]
-        }
-       ],
-       "regel": "Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "sich entspannen",
-       "anweisung": "Ergänze.",
-       "items": [
-        {
-         "text": "Jetzt ___ sich Caspar zu Hause. (sich entspannen)",
-         "loesung": [
-          "entspannt"
-         ]
-        },
-        {
-         "text": "Die Familie entspannt ___ mit Caspar auf dem Sofa.",
-         "loesung": [
-          "sich"
-         ]
-        },
-        {
-         "text": "Ich entspanne ___ mit meinem Hund.",
-         "loesung": [
-          "mich"
-         ]
-        }
-       ],
-       "regel": "ich entspanne mich, du entspannst dich, er/sie entspannt sich."
-      }
-     ]
-    },
-    {
-     "kategorie": "Kultur",
-     "titel": "Lichterfest in Lyon",
-     "text": "In Lyon in Frankreich ist gerade ein großes Fest: das Lichterfest. Die ganze Stadt leuchtet in vielen Farben. Auf Häusern und Kirchen sieht man bunte Bilder aus Licht. Es gibt auch Tanz und Musik auf der Straße.\n\nDas Fest ist sehr alt: Die Tradition gibt es seit fast 400 Jahren. Viele Menschen stellen Kerzen ins Fenster.",
-     "vokabeln": [
-      {
-       "de": "das Fest",
-       "im_text": "Fest",
-       "erkl": "eine Feier für viele Menschen"
-      },
-      {
-       "de": "das Licht",
-       "im_text": "Licht",
-       "erkl": "es macht hell, zum Beispiel eine Lampe"
-      },
-      {
-       "de": "leuchten",
-       "im_text": "leuchtet",
-       "erkl": "hell sein, Licht machen"
-      },
-      {
-       "de": "bunt",
-       "im_text": "bunte",
-       "erkl": "mit vielen Farben"
-      },
-      {
-       "de": "die Tradition",
-       "im_text": "Tradition",
-       "erkl": "das macht man schon sehr lange so"
-      },
-      {
-       "de": "die Kerze",
-       "im_text": "Kerzen",
-       "erkl": "sie ist aus Wachs und brennt mit einer kleinen Flamme"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "In welchem Land ist Lyon?",
-       "optionen": [
-        "in Frankreich",
-        "in Österreich",
-        "in Italien"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Fest ist ganz neu.",
-       "richtig": false,
-       "erkl": "Die Tradition gibt es seit fast 400 Jahren."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Es gibt Tanz und Musik auf der Straße.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was stellen viele Menschen ins Fenster?",
-       "loesung": "Kerzen."
-      }
-     ],
-     "diskussion": [
-      "Welche Farbe magst du am liebsten?",
-      "Welches Fest feierst du gern?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Farben (Wiederholung)",
-       "anweisung": "Welche Farbe passt?",
-       "paare": [
-        [
-         "rot",
-         "wie eine Tomate"
-        ],
-        [
-         "gelb",
-         "wie die Sonne"
-        ],
-        [
-         "blau",
-         "wie der Himmel"
-        ],
-        [
-         "grün",
-         "wie das Gras"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "empfehlen",
-       "anweisung": "Schreib die richtige Form von empfehlen.",
-       "items": [
-        {
-         "text": "Ich ___ dir das Lichterfest.",
-         "loesung": [
-          "empfehle"
-         ]
-        },
-        {
-         "text": "Mama ___ uns warme Jacken.",
-         "loesung": [
-          "empfiehlt"
-         ]
-        },
-        {
-         "text": "Was ___ ihr?",
-         "loesung": [
-          "empfehlt"
-         ]
-        }
-       ],
-       "regel": "ich empfehle, du empfiehlst, er/sie empfiehlt, wir empfehlen, ihr empfehlt."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "nah oder weit?",
-       "anweisung": "Wähle nah oder weit.",
-       "items": [
-        {
-         "text": "Lyon ist … von Wien.",
-         "optionen": [
-          "nah",
-          "weit"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Kerze steht … am Fenster.",
-         "optionen": [
-          "nah",
-          "weit"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "nah = nicht weit weg. weit = weit weg."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-07",
-   "nachrichten": [
-    {
-     "kategorie": "Sport",
-     "titel": "Verstappen gewinnt das letzte Rennen",
-     "text": "Am Sonntag war das letzte Formel-1-Rennen in diesem Jahr. Es war in Abu Dhabi. Max Verstappen hat gewonnen. Lange war Oscar Piastri vorne. Aber in der vorletzten Runde hat Verstappen ihn überholt. Piastri ist Zweiter geworden.\n\nDer Weltmeister ist Kimi Antonelli. Er ist erst 20 Jahre alt. Kein Weltmeister war jemals so jung. Im Rennen ist er Dritter geworden.",
-     "vokabeln": [
-      {
-       "de": "das Rennen",
-       "im_text": "Rennen",
-       "erkl": "ein Wettkampf: Wer ist am schnellsten?"
-      },
-      {
-       "de": "gewinnen",
-       "im_text": "gewonnen",
-       "erkl": "Erster sein"
-      },
-      {
-       "de": "vorne",
-       "im_text": "vorne",
-       "erkl": "ganz am Anfang, an erster Stelle"
-      },
-      {
-       "de": "die Runde",
-       "im_text": "Runde",
-       "erkl": "einmal ganz um die Strecke herum"
-      },
-      {
-       "de": "überholen",
-       "im_text": "überholt",
-       "erkl": "an jemandem vorbeifahren"
-      },
-      {
-       "de": "der Weltmeister",
-       "im_text": "Weltmeister",
-       "erkl": "der Beste von der ganzen Welt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo war das Rennen?",
-       "optionen": [
-        "in Wien",
-        "in Abu Dhabi",
-        "in Paris"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Piastri hat gewonnen.",
-       "richtig": false,
-       "erkl": "Verstappen hat gewonnen. Piastri ist Zweiter."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Antonelli ist 20 Jahre alt.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann war das Rennen?",
-         "am Sonntag"
-        ],
-        [
-         "Wer ist Weltmeister?",
-         "Kimi Antonelli"
-        ],
-        [
-         "Wann hat Verstappen überholt?",
-         "in der vorletzten Runde"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welchen Sport schaust du gern?",
-      "Möchtest du einmal in einem Rennauto sitzen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wer ist wo?",
-       "anweisung": "Wer ist Erster, Zweiter, Dritter?",
-       "paare": [
-        [
-         "Verstappen",
-         "Erster"
-        ],
-        [
-         "Piastri",
-         "Zweiter"
-        ],
-        [
-         "Antonelli",
-         "Dritter"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Riesenrad oder Karussell? (Wiederholung)",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Es ist ein großes Rad, ganz hoch. Das ist ein …",
-         "optionen": [
-          "Riesenrad",
-          "Karussell"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Kleine Kinder fahren im Kreis auf Pferden. Das ist ein …",
-         "optionen": [
-          "Riesenrad",
-          "Karussell"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ein Rennauto fährt schnell. Ein Karussell fährt …",
-         "optionen": [
-          "langsam",
-          "schnell"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (30.11.): das Riesenrad, das Karussell – am Weihnachtsmarkt."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wochentage",
-       "anweisung": "Schreib den Wochentag.",
-       "items": [
-        {
-         "text": "Das Rennen war am ___. (der Tag nach Samstag)",
-         "loesung": [
-          "Sonntag"
-         ]
-        },
-        {
-         "text": "Nach Sonntag kommt ___.",
-         "loesung": [
-          "Montag"
-         ]
-        },
-        {
-         "text": "Vor Sonntag kommt ___.",
-         "loesung": [
-          "Samstag"
-         ]
-        }
-       ],
-       "regel": "Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag."
-      }
-     ]
-    },
-    {
-     "kategorie": "Welt",
-     "titel": "Ein Schiff sucht ein Flugzeug",
-     "text": "Im Jahr 2014 ist ein Flugzeug verschwunden. Es war auf dem Weg von Malaysia nach China. Niemand weiß, wo es heute ist. Wahrscheinlich liegt es tief im Indischen Ozean.\n\nJetzt sucht wieder ein Schiff mit Unterwasser-Robotern. Die Roboter tauchen ganz tief. Die Firma bekommt nur Geld, wenn sie das Flugzeug findet. Viele Familien warten seit Jahren auf eine Antwort.",
-     "vokabeln": [
-      {
-       "de": "verschwinden",
-       "im_text": "verschwunden",
-       "erkl": "weg sein, man sieht es nicht mehr"
-      },
-      {
-       "de": "der Ozean",
-       "im_text": "Ozean",
-       "erkl": "ein sehr, sehr großes Meer"
-      },
-      {
-       "de": "suchen",
-       "im_text": "sucht",
-       "erkl": "etwas finden wollen"
-      },
-      {
-       "de": "das Schiff",
-       "im_text": "Schiff",
-       "erkl": "ein großes Boot"
-      },
-      {
-       "de": "tauchen",
-       "im_text": "tauchen",
-       "erkl": "unter Wasser gehen"
-      },
-      {
-       "de": "tief",
-       "im_text": "tief",
-       "erkl": "weit nach unten"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann ist das Flugzeug verschwunden?",
-       "optionen": [
-        "2004",
-        "2014",
-        "2024"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Man weiß genau, wo das Flugzeug ist.",
-       "richtig": false,
-       "erkl": "Niemand weiß, wo es ist."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Firma bekommt immer Geld.",
-       "richtig": false,
-       "erkl": "Sie bekommt nur Geld, wenn sie das Flugzeug findet."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wohin wollte das Flugzeug?",
-         "nach China"
-        ],
-        [
-         "Was sucht das Schiff?",
-         "das Flugzeug"
-        ],
-        [
-         "Wer wartet auf eine Antwort?",
-         "viele Familien"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Warst du schon einmal auf einem Schiff?",
-      "Was möchtest du gern unter Wasser sehen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Was ist das Gegenteil?",
-       "paare": [
-        [
-         "tief",
-         "hoch"
-        ],
-        [
-         "finden",
-         "verlieren"
-        ],
-        [
-         "viel",
-         "wenig"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "nah oder weit?",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Malaysia ist von Wien sehr …",
-         "optionen": [
-          "nah",
-          "weit"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Der Spielplatz ist neben unserem Haus. Er ist ganz …",
-         "optionen": [
-          "nah",
-          "weit"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der Indische Ozean ist … weg von Österreich.",
-         "optionen": [
-          "nah",
-          "weit"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "nah = nicht viele Kilometer; weit = viele Kilometer."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "empfehlen",
-       "anweisung": "Schreib die richtige Form von empfehlen.",
-       "items": [
-        {
-         "text": "Ich ___ dir ein Buch über das Meer.",
-         "loesung": [
-          "empfehle"
-         ]
-        },
-        {
-         "text": "Mama ___ uns einen Film über Schiffe.",
-         "loesung": [
-          "empfiehlt"
-         ]
-        },
-        {
-         "text": "Was ___ du mir?",
-         "loesung": [
-          "empfiehlst"
-         ]
-        }
-       ],
-       "regel": "empfehlen: ich empfehle, du empfiehlst, er/sie empfiehlt."
-      }
-     ]
-    },
-    {
-     "kategorie": "Tiere",
-     "titel": "Ein Kindergarten für Mantas",
-     "text": "Mantas sind große, flache Fische. Im Wasser sehen sie aus wie Vögel. Auf den Malediven gibt es eine Lagune. Dort leben sehr viele junge Mantas.\n\nForscher haben 354 Mantas gezählt. Viele sind noch Babys oder Kinder. Die Lagune ist wie ein Kindergarten für die Tiere. Die Forscher sagen: Die Boote sollen hier langsam fahren.",
-     "vokabeln": [
-      {
-       "de": "flach",
-       "im_text": "flache",
-       "erkl": "nicht dick, wie ein Blatt Papier"
-      },
-      {
-       "de": "die Lagune",
-       "im_text": "Lagune",
-       "erkl": "ruhiges, flaches Meerwasser, fast wie ein See"
-      },
-      {
-       "de": "jung",
-       "im_text": "junge",
-       "erkl": "noch nicht alt"
-      },
-      {
-       "de": "der Forscher",
-       "im_text": "Forscher",
-       "erkl": "eine Person, die Neues herausfindet"
-      },
-      {
-       "de": "zählen",
-       "im_text": "gezählt",
-       "erkl": "1, 2, 3 … sagen und schauen: Wie viele sind es?"
-      },
-      {
-       "de": "langsam",
-       "im_text": "langsam",
-       "erkl": "nicht schnell"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo ist die Lagune?",
-       "optionen": [
-        "auf den Malediven",
-        "in Österreich",
-        "in Paris"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "In der Lagune leben nur alte Mantas.",
-       "richtig": false,
-       "erkl": "Dort leben viele junge Mantas."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Boote sollen langsam fahren.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie viele Mantas haben die Forscher gezählt?",
-         "354"
-        ],
-        [
-         "Wie sehen Mantas im Wasser aus?",
-         "wie Vögel"
-        ],
-        [
-         "Was ist die Lagune für die Tiere?",
-         "wie ein Kindergarten"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welches Tier im Meer findest du toll?",
-      "Möchtest du einmal mit Fischen tauchen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Was ist das Gegenteil?",
-       "paare": [
-        [
-         "jung",
-         "alt"
-        ],
-        [
-         "langsam",
-         "schnell"
-        ],
-        [
-         "groß",
-         "klein"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "sich entspannen",
-       "anweisung": "Schreib das richtige Wort: mich, dich oder sich.",
-       "items": [
-        {
-         "text": "Die Mantas schwimmen ruhig. Sie entspannen ___.",
-         "loesung": [
-          "sich"
-         ]
-        },
-        {
-         "text": "Im Urlaub entspanne ich ___ am Meer.",
-         "loesung": [
-          "mich"
-         ]
-        },
-        {
-         "text": "Wo entspannst du ___ gern?",
-         "loesung": [
-          "dich"
-         ]
-        }
-       ],
-       "regel": "sich entspannen: ich entspanne mich, du entspannst dich, er/sie/es entspannt sich, sie entspannen sich."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Welche Wissenschaft? (Wiederholung)",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Man lernt über Tiere und Pflanzen. Das ist …",
-         "optionen": [
-          "Biologie",
-          "Mathe"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Man rechnet mit Zahlen. Das ist …",
-         "optionen": [
-          "Physik",
-          "Mathe"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Man lernt über Licht und Strom. Das ist …",
-         "optionen": [
-          "Physik",
-          "Biologie"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (30.11.): die Wissenschaft – Biologie, Mathe, Physik, Chemie."
-      }
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Drei Sterne – ein Rätsel",
-     "text": "Forscher haben drei Sterne zusammen gefunden. Sie sind 28 Lichtjahre von der Erde weg. Das ist für Sterne nah.\n\nEin Stern ist ein kleiner roter Stern. Die anderen zwei Sterne sind schon „tot“. Ein toter Stern war früher viel größer. Er hat den roten Stern fast gefressen. Aber der rote Stern lebt noch. Warum? Das wissen die Forscher noch nicht.",
-     "vokabeln": [
-      {
-       "de": "der Stern",
-       "im_text": "Sterne",
-       "erkl": "ein Licht am Himmel in der Nacht"
-      },
-      {
-       "de": "das Lichtjahr",
-       "im_text": "Lichtjahre",
-       "erkl": "so weit fliegt Licht in einem Jahr – sehr, sehr weit"
-      },
-      {
-       "de": "die Erde",
-       "im_text": "Erde",
-       "erkl": "unser Planet, hier leben wir"
-      },
-      {
-       "de": "tot",
-       "im_text": "tot",
-       "erkl": "nicht mehr lebendig"
-      },
-      {
-       "de": "früher",
-       "im_text": "früher",
-       "erkl": "vor langer Zeit"
-      },
-      {
-       "de": "fressen",
-       "im_text": "gefressen",
-       "erkl": "essen – so sagt man bei Tieren und Monstern"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Sterne haben die Forscher gefunden?",
-       "optionen": [
-        "zwei",
-        "drei",
-        "vier"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Alle drei Sterne sind tot.",
-       "richtig": false,
-       "erkl": "Der kleine rote Stern lebt noch."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Forscher wissen alles über die Sterne.",
-       "richtig": false,
-       "erkl": "Sie wissen noch nicht, warum der rote Stern noch lebt."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie weit sind die Sterne weg?",
-         "28 Lichtjahre"
-        ],
-        [
-         "Welche Farbe hat der kleine Stern?",
-         "rot"
-        ],
-        [
-         "Wie war ein toter Stern früher?",
-         "viel größer"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Schaust du gern in der Nacht die Sterne an?",
-      "Möchtest du einmal ins Weltall fliegen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "nah oder weit?",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "28 Lichtjahre – für uns Menschen ist das sehr …",
-         "optionen": [
-          "nah",
-          "weit"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Für Sterne sind 28 Lichtjahre …",
-         "optionen": [
-          "nah",
-          "weit"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Schule ist zwei Minuten von meinem Haus. Sie ist …",
-         "optionen": [
-          "weit",
-          "nah"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "nah = nicht weit weg; weit = weit weg."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Farben (Wiederholung)",
-       "anweisung": "Schreib die Farbe.",
-       "items": [
-        {
-         "text": "Der kleine Stern ist ___.",
-         "loesung": [
-          "rot"
-         ]
-        },
-        {
-         "text": "Die Sonne ist ___.",
-         "loesung": [
-          "gelb"
-         ]
-        },
-        {
-         "text": "Der Himmel in der Nacht ist ___.",
-         "loesung": [
-          "schwarz",
-          "dunkel",
-          "dunkelblau"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (30.11.): die Farbe – rot, gelb, blau, schwarz, grün …"
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Was ist das Gegenteil?",
-       "paare": [
-        [
-         "tot",
-         "lebendig"
-        ],
-        [
-         "früher",
-         "heute"
-        ],
-        [
-         "dunkel",
-         "hell"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Kultur",
-     "titel": "Ein Museum hat Geburtstag",
-     "text": "Das Musée d’Orsay in Paris ist ein berühmtes Museum. Früher war es ein Bahnhof. Jetzt hängen dort viele bekannte Bilder.\n\nDas Museum ist 40 Jahre alt geworden. Am Samstag und am Sonntag gab es ein großes Fest. Der Eintritt war gratis. Es gab Konzerte im Museum. Am 12. Dezember gibt es noch eine Party.",
-     "vokabeln": [
-      {
-       "de": "berühmt",
-       "im_text": "berühmtes",
-       "erkl": "sehr viele Menschen kennen es"
-      },
-      {
-       "de": "der Bahnhof",
-       "im_text": "Bahnhof",
-       "erkl": "dort kommen Züge an und fahren ab"
-      },
-      {
-       "de": "das Bild",
-       "im_text": "Bilder",
-       "erkl": "ein Kunstwerk mit Farben"
-      },
-      {
-       "de": "das Fest",
-       "im_text": "Fest",
-       "erkl": "eine Feier, eine Party"
-      },
-      {
-       "de": "der Eintritt",
-       "im_text": "Eintritt",
-       "erkl": "das Geld für die Karte, dann darf man hinein"
-      },
-      {
-       "de": "gratis",
-       "im_text": "gratis",
-       "erkl": "es kostet nichts"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was war das Museum früher?",
-       "optionen": [
-        "ein Bahnhof",
-        "eine Schule",
-        "ein Schloss"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Museum ist 40 Jahre alt.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Eintritt am Wochenende war teuer.",
-       "richtig": false,
-       "erkl": "Der Eintritt war gratis."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo ist das Museum?",
-         "in Paris"
-        ],
-        [
-         "Wann war das Fest?",
-         "am Samstag und am Sonntag"
-        ],
-        [
-         "Wann gibt es noch eine Party?",
-         "am 12. Dezember"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Was machst du gern an deinem Geburtstag?",
-      "Welches Museum in Wien kennst du?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "verboten oder erlaubt?",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Im Museum darf man nicht laut schreien. Das ist …",
-         "optionen": [
-          "verboten",
-          "erlaubt"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Man darf die Bilder anschauen. Das ist …",
-         "optionen": [
-          "erlaubt",
-          "verboten"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Man darf die Bilder nicht anfassen. Das ist …",
-         "optionen": [
-          "erlaubt",
-          "verboten"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "verboten = man darf es nicht machen; erlaubt = man darf es machen."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Was ist das Gegenteil?",
-       "paare": [
-        [
-         "berühmt",
-         "unbekannt"
-        ],
-        [
-         "gratis",
-         "teuer"
-        ],
-        [
-         "laut",
-         "leise"
-        ],
-        [
-         "offen",
-         "zu"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wochentage",
-       "anweisung": "Schreib den Wochentag.",
-       "items": [
-        {
-         "text": "Das Fest war am Samstag und am ___.",
-         "loesung": [
-          "Sonntag"
-         ]
-        },
-        {
-         "text": "Heute ist Montag. Morgen ist ___.",
-         "loesung": [
-          "Dienstag"
-         ]
-        },
-        {
-         "text": "Der Tag nach Mittwoch heißt ___.",
-         "loesung": [
-          "Donnerstag"
-         ]
-        }
-       ],
-       "regel": "Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag."
       }
      ]
     }
