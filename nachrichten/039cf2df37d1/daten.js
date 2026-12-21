@@ -4,6 +4,938 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-21",
+   "nachrichten": [
+    {
+     "kategorie": "Welt",
+     "titel": "Frankreich: Proteste gegen hohe Lebenskosten gehen weiter",
+     "text": "Am letzten Wochenende vor Weihnachten sind in Frankreich erneut Zehntausende Menschen gegen die hohen Lebenskosten auf die Straße gegangen. Nach Angaben des Innenministeriums demonstrierten am Samstag landesweit rund 73.000 Menschen, davon etwa 5.500 in Paris. Die Regierung hatte vorsorglich 70.000 Polizisten im Einsatz, weil im Oktober Proteste in Gewalt und Plünderungen geendet hatten. In der Pariser Innenstadt und in anderen Städten waren Demonstrationszüge verboten.\n\nDie meisten Kundgebungen, etwa in Marseille und Lyon, blieben friedlich. In einigen Städten setzte die Polizei jedoch Tränengas ein. Insgesamt wurden 662 Menschen festgenommen. Die Teilnehmerzahlen sind allerdings deutlich niedriger als beim Höhepunkt der Proteste im Oktober. Viele Geschäfte hatten ihre Schaufenster zur Sicherheit mit Holzplatten geschützt.",
+     "vokabeln": [
+      {
+       "de": "die Lebenskosten",
+       "im_text": "Lebenskosten",
+       "erkl": "das Geld, das man für das normale Leben braucht"
+      },
+      {
+       "de": "nach Angaben",
+       "im_text": "Angaben",
+       "erkl": "so, wie es jemand offiziell sagt"
+      },
+      {
+       "de": "landesweit",
+       "im_text": "landesweit",
+       "erkl": "im ganzen Land"
+      },
+      {
+       "de": "vorsorglich",
+       "im_text": "vorsorglich",
+       "erkl": "zur Sicherheit, schon bevor etwas passiert"
+      },
+      {
+       "de": "die Kundgebung",
+       "im_text": "Kundgebungen",
+       "erkl": "ein Treffen vieler Menschen auf der Straße, um eine Meinung zu zeigen"
+      },
+      {
+       "de": "das Tränengas",
+       "im_text": "Tränengas",
+       "erkl": "ein Gas, das in den Augen brennt; die Polizei benutzt es gegen Menschenmengen"
+      },
+      {
+       "de": "der Höhepunkt",
+       "im_text": "Höhepunkt",
+       "erkl": "der stärkste oder wichtigste Moment"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele Polizisten waren im Einsatz?",
+       "optionen": [
+        "5.500",
+        "70.000",
+        "73.000"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "In der Pariser Innenstadt durften Demonstrationszüge stattfinden.",
+       "richtig": false,
+       "erkl": "Sie waren verboten."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Im Oktober waren mehr Menschen auf der Straße als jetzt.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum hatte die Regierung so viele Polizisten im Einsatz?",
+       "loesung": "Weil die Proteste im Oktober in Gewalt und Plünderungen geendet hatten."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Lebenskosten",
+         "das Geld, das man für das normale Leben braucht"
+        ],
+        [
+         "nach Angaben",
+         "so, wie es jemand offiziell sagt"
+        ],
+        [
+         "landesweit",
+         "im ganzen Land"
+        ],
+        [
+         "vorsorglich",
+         "zur Sicherheit, schon bevor etwas passiert"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung",
+       "anweisung": "Schreib das passende Nomen.",
+       "items": [
+        {
+         "text": "demonstrieren → die ___",
+         "loesung": [
+          "Demonstration"
+         ]
+        },
+        {
+         "text": "protestieren → der ___",
+         "loesung": [
+          "Protest"
+         ]
+        },
+        {
+         "text": "festnehmen → die ___",
+         "loesung": [
+          "Festnahme"
+         ]
+        },
+        {
+         "text": "teilnehmen → der ___ (Person)",
+         "loesung": [
+          "Teilnehmer"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung im Nebensatz",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Die",
+          "Regierung",
+          "schickte",
+          "viele",
+          "Polizisten,",
+          "weil",
+          "es",
+          "gab",
+          "im",
+          "Oktober",
+          "Gewalt."
+         ],
+         "fehler": 7,
+         "korrektur": "Die Regierung schickte viele Polizisten, weil es im Oktober Gewalt gab.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (20.12.)",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Vor Weihnachten möchten viele Menschen gemütlich durch die Stadt ___.",
+         "loesung": [
+          "bummeln"
+         ]
+        },
+        {
+         "text": "Wer im Geschäft etwas kauft, bekommt eine ___. (der Zettel mit dem Preis)",
+         "loesung": [
+          "Quittung"
+         ]
+        },
+        {
+         "text": "Der Minister wurde bei seiner Rede oft ___. (unterbrechen)",
+         "loesung": [
+          "unterbrochen"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (20.12.): bummeln; die Quittung (Aussprache: „Kwittung“); unterbrechen – unterbrochen."
+      }
+     ],
+     "diskussion": [
+      "Was kann eine Regierung gegen hohe Lebenskosten tun?",
+      "Sind Demonstrationen ein gutes Mittel, um etwas zu ändern?",
+      "Wie hat sich das Leben in deinem Land preislich verändert?"
+     ]
+    },
+    {
+     "kategorie": "Weltall",
+     "titel": "Starship-Testflug in letzter Minute abgesagt",
+     "text": "Der 16. Testflug der Riesenrakete Starship ist am Sonntag kurz vor dem Start abgesagt worden. SpaceX meldete zunächst nur ein „Problem am Boden“. Später erklärte ein Sprecher, dass beim Betanken der Rakete ein großes Leck im Treibstoffsystem am Boden aufgetreten sei. Die Flugkontrolle brach den Countdown daraufhin ab.\n\nFirmenchef Elon Musk nannte auf der Plattform X noch weitere Gründe: unsicheres Wetter, Schiffe zu nahe an der Flugroute und Störungen an der Startrampe. Ein neuer Versuch ist für Montag oder Dienstag geplant.\n\nBeim letzten Testflug im November hatte es Probleme gegeben: Damals gelang es nicht, die untere Raketenstufe bei der Rückkehr mit riesigen Greifarmen am Startturm aufzufangen.",
+     "vokabeln": [
+      {
+       "de": "absagen",
+       "im_text": "abgesagt",
+       "erkl": "sagen, dass etwas nicht stattfindet"
+      },
+      {
+       "de": "zunächst",
+       "im_text": "zunächst",
+       "erkl": "zuerst, am Anfang"
+      },
+      {
+       "de": "das Betanken",
+       "im_text": "Betanken",
+       "erkl": "Treibstoff in ein Fahrzeug füllen"
+      },
+      {
+       "de": "auftreten",
+       "im_text": "aufgetreten",
+       "erkl": "hier: plötzlich passieren, entstehen"
+      },
+      {
+       "de": "abbrechen",
+       "im_text": "brach",
+       "erkl": "etwas stoppen, bevor es fertig ist"
+      },
+      {
+       "de": "die Störung",
+       "im_text": "Störungen",
+       "erkl": "ein Problem, durch das etwas nicht richtig funktioniert"
+      },
+      {
+       "de": "auffangen",
+       "im_text": "aufzufangen",
+       "erkl": "etwas, das fällt, festhalten"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was war laut SpaceX das Problem?",
+       "optionen": [
+        "ein Feuer in der Rakete",
+        "ein Leck im Treibstoffsystem am Boden",
+        "ein Streik"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Musk nannte auch das Wetter als Grund.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Beim 15. Testflug hat das Auffangen der unteren Stufe funktioniert.",
+       "richtig": false,
+       "erkl": "Im November gelang es nicht."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wann ist ein neuer Versuch geplant?",
+       "loesung": "am Montag oder Dienstag"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "absagen",
+         "sagen, dass etwas nicht stattfindet"
+        ],
+        [
+         "zunächst",
+         "zuerst, am Anfang"
+        ],
+        [
+         "das Betanken",
+         "Treibstoff in ein Fahrzeug füllen"
+        ],
+        [
+         "auftreten",
+         "hier: plötzlich passieren, entstehen"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Nomen auf -ung",
+       "anweisung": "Schreib das Nomen.",
+       "items": [
+        {
+         "text": "stören → die ___",
+         "loesung": [
+          "Störung"
+         ]
+        },
+        {
+         "text": "landen → die ___",
+         "loesung": [
+          "Landung"
+         ]
+        },
+        {
+         "text": "planen → die ___",
+         "loesung": [
+          "Planung"
+         ]
+        },
+        {
+         "text": "warnen → die ___",
+         "loesung": [
+          "Warnung"
+         ]
+        }
+       ],
+       "regel": "Viele Verben bilden ein Nomen mit -ung. Diese Nomen sind immer feminin: die …ung."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Trennbare Verben",
+       "anweisung": "Schreib das Präfix.",
+       "items": [
+        {
+         "text": "SpaceX sagte den Flug kurz vor dem Start ___.",
+         "loesung": [
+          "ab"
+         ]
+        },
+        {
+         "text": "Beim Betanken trat ein Leck ___.",
+         "loesung": [
+          "auf"
+         ]
+        },
+        {
+         "text": "Die Greifarme fangen die Raketenstufe ___.",
+         "loesung": [
+          "auf"
+         ]
+        },
+        {
+         "text": "Musk kündigte einen neuen Versuch ___.",
+         "loesung": [
+          "an"
+         ]
+        }
+       ],
+       "regel": "Trennbare Verben: Im Hauptsatz steht das Präfix (ab, auf, an …) am Satzende."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle das richtige Hilfsverb.",
+       "items": [
+        {
+         "text": "Ein Leck … aufgetreten.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "SpaceX … den Flug abgesagt.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Rakete … nicht gestartet.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Musk … auf X geschrieben.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Perfekt mit sein: Bewegung oder Veränderung (starten, auftreten, passieren). Sonst mit haben."
+      }
+     ],
+     "diskussion": [
+      "Sollte viel Geld in die Raumfahrt fließen – oder lieber in Probleme auf der Erde?",
+      "Würdest du als Tourist ins All fliegen?"
+     ]
+    },
+    {
+     "kategorie": "Geschichte",
+     "titel": "Neuer Streit um ein U-Boot aus dem Ersten Weltkrieg",
+     "text": "Mehr als hundert Jahre lag das deutsche U-Boot „U 16“ aus dem Ersten Weltkrieg auf dem Meeresgrund. Nach Kriegsende musste das Kaiserreich seine U-Boote an die Siegermächte abgeben. Auch U 16 sollte nach Großbritannien gebracht werden, kam dort aber nie an und sank vor der Elbmündung.\n\n2025 wurde das Wrack in der Nähe der Insel Scharhörn geborgen – allerdings ohne Genehmigung. Dabei brach der Rumpf in zwei Teile. Nun gibt es neuen Streit: Ein Museum in Benneckenstein im Harz beansprucht weiterhin den Turm des Bootes. Außerdem kritisiert der Museumsdirektor, dass die historische Zentrale zerstört wurde und das Periskop verloren gegangen ist. Für Historiker ist das Wrack ein wichtiges Zeugnis der Geschichte.",
+     "vokabeln": [
+      {
+       "de": "der Meeresgrund",
+       "im_text": "Meeresgrund",
+       "erkl": "der Boden ganz unten im Meer"
+      },
+      {
+       "de": "die Siegermacht",
+       "im_text": "Siegermächte",
+       "erkl": "ein Land, das einen Krieg gewonnen hat"
+      },
+      {
+       "de": "bergen",
+       "im_text": "geborgen",
+       "erkl": "etwas aus dem Wasser oder aus einer gefährlichen Lage holen"
+      },
+      {
+       "de": "die Genehmigung",
+       "im_text": "Genehmigung",
+       "erkl": "die offizielle Erlaubnis"
+      },
+      {
+       "de": "der Rumpf",
+       "im_text": "Rumpf",
+       "erkl": "der Hauptteil eines Schiffs"
+      },
+      {
+       "de": "beanspruchen",
+       "im_text": "beansprucht",
+       "erkl": "sagen: Das gehört mir, das will ich haben"
+      },
+      {
+       "de": "das Zeugnis",
+       "im_text": "Zeugnis",
+       "erkl": "hier: etwas, das zeigt, wie es früher war"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo ist U 16 gesunken?",
+       "optionen": [
+        "im Ärmelkanal",
+        "vor der Elbmündung",
+        "vor Norwegen"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Wrack wurde mit offizieller Genehmigung geborgen.",
+       "richtig": false,
+       "erkl": "Es wurde ohne Genehmigung geborgen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Museum im Harz möchte den Turm des Bootes.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was kritisiert der Museumsdirektor?",
+       "loesung": "dass die historische Zentrale zerstört wurde und das Periskop verloren gegangen ist"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Meeresgrund",
+         "der Boden ganz unten im Meer"
+        ],
+        [
+         "die Siegermacht",
+         "ein Land, das einen Krieg gewonnen hat"
+        ],
+        [
+         "bergen",
+         "etwas aus dem Wasser oder aus einer gefährlichen Lage holen"
+        ],
+        [
+         "die Genehmigung",
+         "die offizielle Erlaubnis"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Lückentext",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Das U-Boot lag mehr als hundert Jahre auf dem ___.",
+         "loesung": [
+          "Meeresgrund"
+         ]
+        },
+        {
+         "text": "Das Wrack wurde ohne ___ geborgen.",
+         "loesung": [
+          "Genehmigung"
+         ]
+        },
+        {
+         "text": "Dabei brach der ___ in zwei Teile.",
+         "loesung": [
+          "Rumpf"
+         ]
+        },
+        {
+         "text": "Ein Museum ___ den Turm des Bootes.",
+         "loesung": [
+          "beansprucht"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Präpositionen und Fälle",
+       "anweisung": "Schreib den Artikel.",
+       "items": [
+        {
+         "text": "Das Boot lag auf ___ Meeresgrund. (der)",
+         "loesung": [
+          "dem"
+         ]
+        },
+        {
+         "text": "Es sank vor ___ Elbmündung. (die)",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "Der Streit geht um ___ Turm. (der)",
+         "loesung": [
+          "den"
+         ]
+        },
+        {
+         "text": "Nach ___ Krieg mussten die U-Boote weg. (der)",
+         "loesung": [
+          "dem"
+         ]
+        }
+       ],
+       "regel": "Wo? → Dativ (auf dem Meeresgrund, vor der Elbmündung). um → immer Akkusativ. nach → immer Dativ."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (20.12.)",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Ingenieure haben das U-Boot vor über hundert Jahren ___. (entwerfen)",
+         "loesung": [
+          "entworfen"
+         ]
+        },
+        {
+         "text": "Kann ich dein Buch über U-Boote ___? (leihen und später zurückgeben)",
+         "loesung": [
+          "ausleihen"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (20.12.): entwerfen – hat entworfen; etwas ausleihen – ausleihbar."
+      }
+     ],
+     "diskussion": [
+      "Wem sollte ein altes Wrack gehören – dem Staat, einem Museum oder dem Finder?",
+      "Welche historischen Orte oder Museen findest du besonders spannend?",
+      "Was weißt du über den Ersten Weltkrieg in deinem Land?"
+     ]
+    },
+    {
+     "kategorie": "Fußball",
+     "titel": "Freiburg überwintert auf Platz zwei",
+     "text": "Der SC Freiburg geht als Tabellenzweiter in die Winterpause der Fußball-Bundesliga. Im baden-württembergischen Derby gegen den VfB Stuttgart erzielten die Freiburger am Sonntag in letzter Minute den Treffer zum 2:1-Sieg. Damit belohnte sich die Mannschaft für starke Wochen.\n\nFür den Verein aus dem Breisgau ist das ein großer Erfolg. Stuttgart dagegen muss mit einer bitteren Niederlage in die Pause gehen. Für Spieler und Schiedsrichter war es das letzte Bundesligaspiel des Jahres.\n\nDie Spieler haben jetzt einige Tage frei, bevor das Training für das neue Jahr beginnt. Im neuen Jahr geht es dann weiter – und die Fans fragen sich schon, ob Freiburg den zweiten Platz halten kann.",
+     "vokabeln": [
+      {
+       "de": "der Tabellenzweite",
+       "im_text": "Tabellenzweiter",
+       "erkl": "die Mannschaft auf Platz zwei"
+      },
+      {
+       "de": "erzielen",
+       "im_text": "erzielten",
+       "erkl": "hier: ein Tor schießen"
+      },
+      {
+       "de": "der Treffer",
+       "im_text": "Treffer",
+       "erkl": "das Tor"
+      },
+      {
+       "de": "sich belohnen",
+       "im_text": "belohnte sich",
+       "erkl": "nach harter Arbeit etwas Gutes bekommen"
+      },
+      {
+       "de": "die Niederlage",
+       "im_text": "Niederlage",
+       "erkl": "das Verlieren eines Spiels"
+      },
+      {
+       "de": "bitter",
+       "im_text": "bitteren",
+       "erkl": "hier: sehr enttäuschend, schmerzhaft"
+      },
+      {
+       "de": "halten",
+       "im_text": "halten",
+       "erkl": "hier: behalten, nicht verlieren"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wann fiel das Siegtor?",
+       "optionen": [
+        "in der ersten Minute",
+        "kurz vor der Halbzeit",
+        "in der letzten Minute"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Stuttgart geht als Tabellenzweiter in die Pause.",
+       "richtig": false,
+       "erkl": "Freiburg ist Tabellenzweiter."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Freiburg liegt im Breisgau.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was fragen sich die Fans?",
+       "loesung": "ob Freiburg den zweiten Platz halten kann"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Tabellenzweite",
+         "die Mannschaft auf Platz zwei"
+        ],
+        [
+         "erzielen",
+         "hier: ein Tor schießen"
+        ],
+        [
+         "der Treffer",
+         "das Tor"
+        ],
+        [
+         "sich belohnen",
+         "nach harter Arbeit etwas Gutes bekommen"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Gegenteile",
+       "anweisung": "Schreib das Gegenteil.",
+       "items": [
+        {
+         "text": "der Sieg – die ___",
+         "loesung": [
+          "Niederlage"
+         ]
+        },
+        {
+         "text": "gewinnen – ___",
+         "loesung": [
+          "verlieren"
+         ]
+        },
+        {
+         "text": "die erste Minute – die ___ Minute",
+         "loesung": [
+          "letzte"
+         ]
+        },
+        {
+         "text": "stark – ___",
+         "loesung": [
+          "schwach"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung im Nebensatz",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Die",
+          "Fans",
+          "fragen",
+          "sich,",
+          "ob",
+          "Freiburg",
+          "kann",
+          "den",
+          "Platz",
+          "halten."
+         ],
+         "fehler": 6,
+         "korrektur": "Die Fans fragen sich, ob Freiburg den Platz halten kann.",
+         "erkl": "Im ob-Satz steht das konjugierte Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Der",
+          "Schiedsrichter",
+          "pfiff",
+          "ab,",
+          "nachdem",
+          "Freiburg",
+          "hatte",
+          "getroffen."
+         ],
+         "fehler": 6,
+         "korrektur": "Der Schiedsrichter pfiff ab, nachdem Freiburg getroffen hatte.",
+         "erkl": "Im nachdem-Satz steht das konjugierte Verb am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (20.12.)",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Von allen Sportarten mag ich Fußball am ___.",
+         "loesung": [
+          "meisten"
+         ]
+        },
+        {
+         "text": "Die Fans haben ihren Verein sehr ___. (sehr gern haben)",
+         "loesung": [
+          "lieb"
+         ]
+        },
+        {
+         "text": "Du ___ zu viel über Fußball! (reden)",
+         "loesung": [
+          "redest"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (20.12.): am meisten mögen; jemanden lieb haben; du redest, du arbeitest (mit -e-)."
+      }
+     ],
+     "diskussion": [
+      "Wie wichtig ist ein Derby im Vergleich zu einem normalen Spiel?",
+      "Was muss ein guter Schiedsrichter in einem so wichtigen Spiel beachten?",
+      "Wer wird am Ende der Saison Meister? Warum?"
+     ]
+    },
+    {
+     "kategorie": "Wetter",
+     "titel": "Weiße Weihnachten? Nur in den Bergen",
+     "text": "Wer sich weiße Weihnachten wünscht, muss in Österreich dieses Jahr in die Berge fahren. Nach der aktuellen Prognose von GeoSphere Austria wird es am 24. Dezember in keiner Landeshauptstadt schneien. In Wien rechnen Meteorologen eher mit Regen und Temperaturen um sieben Grad.\n\nGanz anders sieht es entlang der Alpennordseite aus: Dort liegt die Schneefallgrenze bei etwa 700 bis 800 Metern, und die Wahrscheinlichkeit für Schnee beträgt laut dem Meteorologen Christian Csekits beachtliche 80 bis 90 Prozent. In den höchsten Lagen, etwa am Arlberg, gelten weiße Weihnachten als so gut wie sicher. Im Süden des Landes ist es dagegen zu warm.\n\nAuch andere Wetterdienste erwarten grüne Feiertage im Flachland.",
+     "vokabeln": [
+      {
+       "de": "die Prognose",
+       "im_text": "Prognose",
+       "erkl": "eine Vorhersage, was passieren wird"
+      },
+      {
+       "de": "rechnen mit",
+       "im_text": "rechnen",
+       "erkl": "erwarten, dass etwas passiert"
+      },
+      {
+       "de": "die Schneefallgrenze",
+       "im_text": "Schneefallgrenze",
+       "erkl": "die Höhe, ab der es schneit und nicht regnet"
+      },
+      {
+       "de": "betragen",
+       "im_text": "beträgt",
+       "erkl": "eine bestimmte Zahl oder Menge sein"
+      },
+      {
+       "de": "beachtlich",
+       "im_text": "beachtliche",
+       "erkl": "ziemlich groß, bemerkenswert"
+      },
+      {
+       "de": "gelten als",
+       "im_text": "gelten",
+       "erkl": "von vielen so gesehen werden"
+      },
+      {
+       "de": "das Flachland",
+       "im_text": "Flachland",
+       "erkl": "ein Gebiet ohne Berge"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo sind weiße Weihnachten so gut wie sicher?",
+       "optionen": [
+        "in Wien",
+        "am Arlberg",
+        "im Süden"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "In mindestens einer Landeshauptstadt soll es schneien.",
+       "richtig": false,
+       "erkl": "Es schneit in keiner Landeshauptstadt."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Im Süden ist es zu warm für Schnee.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wo liegt die Schneefallgrenze an der Alpennordseite?",
+       "loesung": "bei etwa 700 bis 800 Metern"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Prognose",
+         "eine Vorhersage, was passieren wird"
+        ],
+        [
+         "rechnen mit",
+         "erwarten, dass etwas passiert"
+        ],
+        [
+         "die Schneefallgrenze",
+         "die Höhe, ab der es schneit und nicht regnet"
+        ],
+        [
+         "betragen",
+         "eine bestimmte Zahl oder Menge sein"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Lückentext",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Die ___ von GeoSphere Austria sagt: kein Schnee in den Landeshauptstädten.",
+         "loesung": [
+          "Prognose"
+         ]
+        },
+        {
+         "text": "In Wien ___ die Meteorologen eher mit Regen.",
+         "loesung": [
+          "rechnen"
+         ]
+        },
+        {
+         "text": "Die ___ liegt bei etwa 700 bis 800 Metern.",
+         "loesung": [
+          "Schneefallgrenze"
+         ]
+        },
+        {
+         "text": "Im ___ gibt es wahrscheinlich grüne Feiertage.",
+         "loesung": [
+          "Flachland"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Nomen auf -ung, -heit, -keit",
+       "anweisung": "Schreib das Nomen.",
+       "items": [
+        {
+         "text": "wahrscheinlich → die ___",
+         "loesung": [
+          "Wahrscheinlichkeit"
+         ]
+        },
+        {
+         "text": "warnen → die ___",
+         "loesung": [
+          "Warnung"
+         ]
+        },
+        {
+         "text": "sicher → die ___",
+         "loesung": [
+          "Sicherheit"
+         ]
+        },
+        {
+         "text": "erwärmen → die ___",
+         "loesung": [
+          "Erwärmung"
+         ]
+        }
+       ],
+       "regel": "Verb → -ung (warnen → die Warnung). Adjektiv → -heit/-keit (sicher → die Sicherheit). Alle diese Nomen sind feminin."
+      }
+     ],
+     "diskussion": [
+      "Gehören Schnee und Weihnachten für dich zusammen?",
+      "Was machst du im Winter gern in der Natur?",
+      "Merkst du in deiner Heimat, dass sich das Klima verändert?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-20",
    "nachrichten": [
     {

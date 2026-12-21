@@ -4,6 +4,849 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-21",
+   "nachrichten": [
+    {
+     "kategorie": "Welt",
+     "titel": "Frankreich: Protest gegen hohe Preise",
+     "text": "In Frankreich sind am Samstag wieder viele Menschen auf die Straße gegangen. Sie protestieren gegen die hohen Lebenskosten, also gegen hohe Preise im Alltag. Laut Innenministerium haben etwa 73.000 Menschen demonstriert, 5.500 davon in Paris. Die Regierung hat 70.000 Polizisten geschickt, und in der Innenstadt von Paris waren Demonstrationen verboten. Die meisten Proteste sind friedlich geblieben. Trotzdem hat die Polizei 662 Menschen festgenommen. Im Oktober waren die Proteste noch viel größer. Es war das letzte Wochenende vor Weihnachten.",
+     "vokabeln": [
+      {
+       "de": "die Lebenskosten",
+       "im_text": "Lebenskosten",
+       "erkl": "das Geld, das man für das normale Leben braucht"
+      },
+      {
+       "de": "der Alltag",
+       "im_text": "Alltag",
+       "erkl": "das normale Leben an jedem Tag"
+      },
+      {
+       "de": "demonstrieren",
+       "im_text": "demonstriert",
+       "erkl": "mit vielen Menschen auf die Straße gehen und zeigen, was man will"
+      },
+      {
+       "de": "schicken",
+       "im_text": "geschickt",
+       "erkl": "hier: Menschen an einen Ort gehen lassen"
+      },
+      {
+       "de": "verboten",
+       "im_text": "verboten",
+       "erkl": "nicht erlaubt"
+      },
+      {
+       "de": "friedlich",
+       "im_text": "friedlich",
+       "erkl": "ruhig, ohne Gewalt"
+      },
+      {
+       "de": "festnehmen",
+       "im_text": "festgenommen",
+       "erkl": "Die Polizei nimmt eine Person mit."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele Menschen haben in ganz Frankreich demonstriert?",
+       "optionen": [
+        "etwa 5.500",
+        "etwa 73.000",
+        "etwa 662"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "In der Innenstadt von Paris waren Demonstrationen erlaubt.",
+       "richtig": false,
+       "erkl": "Sie waren verboten."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Im Oktober waren die Proteste größer.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wogegen protestieren die Menschen?",
+       "loesung": "gegen die hohen Lebenskosten / gegen hohe Preise im Alltag"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Lebenskosten",
+         "das Geld, das man für das normale Leben braucht"
+        ],
+        [
+         "der Alltag",
+         "das normale Leben an jedem Tag"
+        ],
+        [
+         "demonstrieren",
+         "mit vielen Menschen auf die Straße gehen und zeigen, was man will"
+        ],
+        [
+         "schicken",
+         "hier: Menschen an einen Ort gehen lassen"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Lückentext",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Die Menschen protestieren gegen die hohen ___.",
+         "loesung": [
+          "Lebenskosten"
+         ]
+        },
+        {
+         "text": "In der Innenstadt von Paris waren Demonstrationen ___.",
+         "loesung": [
+          "verboten"
+         ]
+        },
+        {
+         "text": "Die meisten Proteste sind ___ geblieben.",
+         "loesung": [
+          "friedlich"
+         ]
+        },
+        {
+         "text": "Die Polizei hat 662 Menschen ___.",
+         "loesung": [
+          "festgenommen"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Komparativ",
+       "anweisung": "Schreib den Komparativ.",
+       "items": [
+        {
+         "text": "Im Oktober waren die Proteste ___ als jetzt. (groß)",
+         "loesung": [
+          "größer"
+         ]
+        },
+        {
+         "text": "Für viele Menschen ist das Leben heute ___ als früher. (teuer)",
+         "loesung": [
+          "teurer"
+         ]
+        },
+        {
+         "text": "Die Proteste sind jetzt ___ als im Oktober. (klein)",
+         "loesung": [
+          "kleiner"
+         ]
+        }
+       ],
+       "regel": "Komparativ: Adjektiv + -er (+ als). Oft mit Umlaut: groß → größer. Achtung: teuer → teurer."
+      }
+     ],
+     "diskussion": [
+      "Was ist in deinem Land in den letzten Jahren teurer geworden?",
+      "Findest du Demonstrationen sinnvoll? Warum (nicht)?"
+     ]
+    },
+    {
+     "kategorie": "Weltall",
+     "titel": "Starship: Problem beim Tanken",
+     "text": "Die US-Firma SpaceX baut die größte Rakete der Welt, das Starship. Am Sonntag wollte SpaceX den 16. Testflug machen. Aber kurz vor dem Start hat es ein Problem gegeben: Beim Tanken hat ein System am Boden ein großes Leck gehabt. Die Kontrollzentrale hat den Start deshalb abgebrochen. Firmenchef Elon Musk hat geschrieben, dass auch das Wetter nicht gut genug war und Schiffe zu nah an der Flugroute waren. SpaceX will es am Montag oder Dienstag noch einmal versuchen. Im November ist beim letzten Testflug nicht alles gut gegangen.",
+     "vokabeln": [
+      {
+       "de": "die Rakete",
+       "im_text": "Rakete",
+       "erkl": "Damit fliegt man ins Weltall."
+      },
+      {
+       "de": "der Testflug",
+       "im_text": "Testflug",
+       "erkl": "ein Flug, mit dem man etwas ausprobiert"
+      },
+      {
+       "de": "das Leck",
+       "im_text": "Leck",
+       "erkl": "ein Loch, durch das etwas herauskommt"
+      },
+      {
+       "de": "abbrechen",
+       "im_text": "abgebrochen",
+       "erkl": "etwas stoppen, bevor es fertig ist"
+      },
+      {
+       "de": "die Flugroute",
+       "im_text": "Flugroute",
+       "erkl": "der Weg, den etwas in der Luft fliegt"
+      },
+      {
+       "de": "versuchen",
+       "im_text": "versuchen",
+       "erkl": "probieren"
+      },
+      {
+       "de": "die Kontrollzentrale",
+       "im_text": "Kontrollzentrale",
+       "erkl": "der Raum, in dem Menschen den Flug überwachen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Der wievielte Testflug sollte es sein?",
+       "optionen": [
+        "der 6.",
+        "der 16.",
+        "der 60."
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Problem war in der Rakete selbst.",
+       "richtig": false,
+       "erkl": "Das Problem war am Boden, beim Tanken."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Musk hat auch das Wetter als Grund genannt.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wann will SpaceX es noch einmal versuchen?",
+       "loesung": "am Montag oder Dienstag"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Rakete",
+         "Damit fliegt man ins Weltall."
+        ],
+        [
+         "der Testflug",
+         "ein Flug, mit dem man etwas ausprobiert"
+        ],
+        [
+         "das Leck",
+         "ein Loch, durch das etwas herauskommt"
+        ],
+        [
+         "abbrechen",
+         "etwas stoppen, bevor es fertig ist"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Nomen aus Verben",
+       "anweisung": "Schreib das Nomen.",
+       "items": [
+        {
+         "text": "fliegen → der ___",
+         "loesung": [
+          "Flug"
+         ]
+        },
+        {
+         "text": "starten → der ___",
+         "loesung": [
+          "Start"
+         ]
+        },
+        {
+         "text": "testen → der ___",
+         "loesung": [
+          "Test"
+         ]
+        },
+        {
+         "text": "versuchen → der ___",
+         "loesung": [
+          "Versuch"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "mit + Dativ",
+       "anweisung": "Schreib den Artikel im Dativ.",
+       "items": [
+        {
+         "text": "SpaceX fliegt mit ___ größten Rakete der Welt. (die)",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "Die Firma arbeitet mit ___ Technikern. (die, Plural)",
+         "loesung": [
+          "den"
+         ]
+        },
+        {
+         "text": "Musk spricht mit ___ Fans auf X. (die, Plural)",
+         "loesung": [
+          "den"
+         ]
+        },
+        {
+         "text": "Ich reise lieber mit ___ Flugzeug. (das)",
+         "loesung": [
+          "dem"
+         ]
+        }
+       ],
+       "regel": "mit + Dativ: der → dem, die → der, das → dem, Plural die → den."
+      }
+     ],
+     "diskussion": [
+      "Sollen private Firmen ins Weltall fliegen? Was denkst du?",
+      "Würdest du mit einer Rakete fliegen? Warum (nicht)?"
+     ]
+    },
+    {
+     "kategorie": "Geschichte",
+     "titel": "Streit um ein altes U-Boot",
+     "text": "Im Ersten Weltkrieg hatte Deutschland viele U-Boote. Nach dem Krieg musste Deutschland sie an die Sieger abgeben. Das U-Boot „U 16“ sollte nach Großbritannien fahren, ist aber nie angekommen: Es ist vor der Elbmündung gesunken. 2025 hat man das Wrack aus dem Meer geholt – ohne Erlaubnis. Dabei ist das Boot in zwei Teile zerbrochen. Jetzt gibt es neuen Streit: Ein Museum im Harz möchte den Turm des U-Boots haben. Es sagt auch, dass wichtige Teile fehlen, zum Beispiel das Periskop.",
+     "vokabeln": [
+      {
+       "de": "das U-Boot",
+       "im_text": "U-Boote",
+       "erkl": "ein Schiff, das unter Wasser fahren kann"
+      },
+      {
+       "de": "der Sieger",
+       "im_text": "Sieger",
+       "erkl": "die Person oder das Land, das gewinnt"
+      },
+      {
+       "de": "sinken",
+       "im_text": "gesunken",
+       "erkl": "unter Wasser nach unten gehen"
+      },
+      {
+       "de": "das Wrack",
+       "im_text": "Wrack",
+       "erkl": "ein kaputtes, altes Schiff"
+      },
+      {
+       "de": "die Erlaubnis",
+       "im_text": "Erlaubnis",
+       "erkl": "Man darf etwas machen, weil jemand Ja gesagt hat."
+      },
+      {
+       "de": "zerbrechen",
+       "im_text": "zerbrochen",
+       "erkl": "in Stücke kaputtgehen"
+      },
+      {
+       "de": "fehlen",
+       "im_text": "fehlen",
+       "erkl": "nicht da sein"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wohin sollte U 16 fahren?",
+       "optionen": [
+        "nach Frankreich",
+        "nach Großbritannien",
+        "nach Norwegen"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das U-Boot ist in Großbritannien angekommen.",
+       "richtig": false,
+       "erkl": "Es ist vor der Elbmündung gesunken."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Beim Herausholen ist das Boot zerbrochen.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was möchte das Museum im Harz haben?",
+       "loesung": "den Turm des U-Boots"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das U-Boot",
+         "ein Schiff, das unter Wasser fahren kann"
+        ],
+        [
+         "der Sieger",
+         "die Person oder das Land, das gewinnt"
+        ],
+        [
+         "sinken",
+         "unter Wasser nach unten gehen"
+        ],
+        [
+         "das Wrack",
+         "ein kaputtes, altes Schiff"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Lückentext",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Nach dem Krieg musste Deutschland die U-Boote an die ___ abgeben.",
+         "loesung": [
+          "Sieger"
+         ]
+        },
+        {
+         "text": "U 16 ist vor der Elbmündung ___.",
+         "loesung": [
+          "gesunken"
+         ]
+        },
+        {
+         "text": "2025 hat man das ___ aus dem Meer geholt.",
+         "loesung": [
+          "Wrack"
+         ]
+        },
+        {
+         "text": "Man hatte keine ___.",
+         "loesung": [
+          "Erlaubnis"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Genitiv",
+       "anweisung": "Schreib den Artikel im Genitiv.",
+       "items": [
+        {
+         "text": "Das Museum möchte den Turm ___ U-Boots. (das)",
+         "loesung": [
+          "des"
+         ]
+        },
+        {
+         "text": "Das ist das Wrack ___ alten Schiffs. (ein)",
+         "loesung": [
+          "eines"
+         ]
+        },
+        {
+         "text": "Die Geschichte ___ Wracks ist spannend. (das)",
+         "loesung": [
+          "des"
+         ]
+        }
+       ],
+       "regel": "Genitiv: der/das → des (+ -s/-es), ein → eines, die/Plural → der."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "mit + Dativ",
+       "anweisung": "Schreib den Artikel im Dativ.",
+       "items": [
+        {
+         "text": "Taucher tauchen mit ___ Maske. (eine)",
+         "loesung": [
+          "einer"
+         ]
+        },
+        {
+         "text": "Ich fahre mit ___ Boot aufs Meer. (ein)",
+         "loesung": [
+          "einem"
+         ]
+        }
+       ],
+       "regel": "mit + Dativ: ein → einem, eine → einer."
+      }
+     ],
+     "diskussion": [
+      "Sollen alte Wracks im Meer bleiben oder ins Museum kommen?",
+      "Welches Museum hast du zuletzt besucht? Wie war es?"
+     ]
+    },
+    {
+     "kategorie": "Arbeit",
+     "titel": "Ardo schließt Werk in Niederösterreich",
+     "text": "Die belgische Firma Ardo macht Tiefkühlgemüse. In Groß-Enzersdorf in Niederösterreich hat sie ein Werk. Im September hat Ardo gesagt: Wir schließen das Werk Ende August 2027. Etwa 190 Mitarbeiter und rund 50 Leiharbeiter verlieren dann dort ihre Arbeit. Die Gewerkschaften und die Firma haben lange über einen Sozialplan verhandelt. Der Plan regelt zum Beispiel, wie viel Geld die Mitarbeiter bekommen. Im November haben die Beschäftigten auch vor dem Werk protestiert. Am Montag will die Firma den Plan präsentieren.",
+     "vokabeln": [
+      {
+       "de": "das Tiefkühlgemüse",
+       "im_text": "Tiefkühlgemüse",
+       "erkl": "Gemüse, das man gefroren (sehr kalt) kauft"
+      },
+      {
+       "de": "das Werk",
+       "im_text": "Werk",
+       "erkl": "eine große Fabrik"
+      },
+      {
+       "de": "schließen",
+       "im_text": "schließen",
+       "erkl": "hier: für immer zumachen"
+      },
+      {
+       "de": "der Leiharbeiter",
+       "im_text": "Leiharbeiter",
+       "erkl": "eine Person, die über eine andere Firma für eine bestimmte Zeit kommt"
+      },
+      {
+       "de": "die Gewerkschaft",
+       "im_text": "Gewerkschaften",
+       "erkl": "eine Organisation, die für die Rechte der Arbeiter kämpft"
+      },
+      {
+       "de": "verhandeln",
+       "im_text": "verhandelt",
+       "erkl": "lange miteinander sprechen, bis man eine Lösung findet"
+      },
+      {
+       "de": "präsentieren",
+       "im_text": "präsentieren",
+       "erkl": "zeigen und erklären"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Woher kommt die Firma Ardo?",
+       "optionen": [
+        "aus Österreich",
+        "aus Belgien",
+        "aus Deutschland"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Werk schließt schon im Januar.",
+       "richtig": false,
+       "erkl": "Es schließt Ende August 2027."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Etwa 190 Mitarbeiter verlieren ihre Arbeit.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was regelt ein Sozialplan zum Beispiel?",
+       "loesung": "wie viel Geld die Mitarbeiter bekommen"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Tiefkühlgemüse",
+         "Gemüse, das man gefroren (sehr kalt) kauft"
+        ],
+        [
+         "das Werk",
+         "eine große Fabrik"
+        ],
+        [
+         "schließen",
+         "hier: für immer zumachen"
+        ],
+        [
+         "der Leiharbeiter",
+         "eine Person, die über eine andere Firma für eine bestimmte Zeit kommt"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Lückentext",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Ardo macht ___.",
+         "loesung": [
+          "Tiefkühlgemüse"
+         ]
+        },
+        {
+         "text": "Die Firma will das ___ schließen.",
+         "loesung": [
+          "Werk"
+         ]
+        },
+        {
+         "text": "Die ___ kämpfen für die Mitarbeiter.",
+         "loesung": [
+          "Gewerkschaften"
+         ]
+        },
+        {
+         "text": "Am Montag will die Firma den Plan ___.",
+         "loesung": [
+          "präsentieren"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Genitiv",
+       "anweisung": "Schreib den Artikel im Genitiv.",
+       "items": [
+        {
+         "text": "Die Mitarbeiter ___ Firma protestieren. (die)",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "Das Ende ___ Werks kommt 2027. (das)",
+         "loesung": [
+          "des"
+         ]
+        },
+        {
+         "text": "Die Zukunft ___ Mitarbeiter ist unsicher. (die, Plural)",
+         "loesung": [
+          "der"
+         ]
+        }
+       ],
+       "regel": "Genitiv: der/das → des (+ -s/-es), die/Plural → der."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "gefallen",
+       "anweisung": "Schreib die richtige Form von „gefallen“.",
+       "items": [
+        {
+         "text": "Die Nachricht ___ den Mitarbeitern nicht.",
+         "loesung": [
+          "gefällt"
+         ]
+        },
+        {
+         "text": "Tiefkühlgemüse ___ mir nicht so gut.",
+         "loesung": [
+          "gefällt"
+         ]
+        },
+        {
+         "text": "Frische Tomaten ___ mir besser.",
+         "loesung": [
+          "gefallen"
+         ]
+        }
+       ],
+       "regel": "gefallen + Dativ: Etwas gefällt mir. Mehrere Dinge gefallen mir."
+      }
+     ],
+     "diskussion": [
+      "Was kann man machen, wenn man seine Arbeit verliert?",
+      "Kaufst du lieber Tiefkühlgemüse oder frisches Gemüse? Warum?"
+     ]
+    },
+    {
+     "kategorie": "Kurioses",
+     "titel": "Die lustigsten Geschichten des Jahres",
+     "text": "Kurz vor Jahresende sammelt die Nachrichtenagentur dpa die lustigsten Geschichten des Jahres aus Deutschland. Eine Geschichte handelt von Harry, einer griechischen Landschildkröte aus Opfenbach in Bayern. Harry ist vor vier Jahren verschwunden. In diesem Jahr hat ein Radfahrer ihn auf einer Straße entdeckt. Die Besitzerin hat in der Nähe gewohnt, und Harry ist wieder zu Hause. In Dortmund hat es in einem Supermarkt stark gestunken. Polizei und Feuerwehr sind gekommen. Der Grund: eine kaputte Dose mit verdorbenem Thunfisch. Verletzt hat sich niemand.",
+     "vokabeln": [
+      {
+       "de": "sammeln",
+       "im_text": "sammelt",
+       "erkl": "viele Dinge an einem Ort zusammenbringen"
+      },
+      {
+       "de": "die Landschildkröte",
+       "im_text": "Landschildkröte",
+       "erkl": "eine Schildkröte, die nicht im Wasser, sondern an Land lebt"
+      },
+      {
+       "de": "verschwinden",
+       "im_text": "verschwunden",
+       "erkl": "plötzlich weg sein"
+      },
+      {
+       "de": "entdecken",
+       "im_text": "entdeckt",
+       "erkl": "etwas sehen oder finden, das man nicht erwartet hat"
+      },
+      {
+       "de": "stinken",
+       "im_text": "gestunken",
+       "erkl": "sehr schlecht riechen"
+      },
+      {
+       "de": "verdorben",
+       "im_text": "verdorbenem",
+       "erkl": "nicht mehr gut; man darf es nicht mehr essen"
+      },
+      {
+       "de": "die Feuerwehr",
+       "im_text": "Feuerwehr",
+       "erkl": "Sie kommt, wenn es brennt oder ein großes Problem gibt."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer hat Harry gefunden?",
+       "optionen": [
+        "ein Polizist",
+        "ein Radfahrer",
+        "seine Besitzerin"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Harry war zwei Jahre weg.",
+       "richtig": false,
+       "erkl": "Er war vier Jahre weg."
+      },
+      {
+       "typ": "rf",
+       "aussage": "In Dortmund hat eine Dose mit Thunfisch gestunken.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wer ist in den Supermarkt gekommen?",
+       "loesung": "Polizei und Feuerwehr"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "sammeln",
+         "viele Dinge an einem Ort zusammenbringen"
+        ],
+        [
+         "die Landschildkröte",
+         "eine Schildkröte, die nicht im Wasser, sondern an Land lebt"
+        ],
+        [
+         "verschwinden",
+         "plötzlich weg sein"
+        ],
+        [
+         "entdecken",
+         "etwas sehen oder finden, das man nicht erwartet hat"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Lückentext",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Harry ist vor vier Jahren ___.",
+         "loesung": [
+          "verschwunden"
+         ]
+        },
+        {
+         "text": "Ein Radfahrer hat ihn auf einer Straße ___.",
+         "loesung": [
+          "entdeckt"
+         ]
+        },
+        {
+         "text": "Im Supermarkt hat es stark ___.",
+         "loesung": [
+          "gestunken"
+         ]
+        },
+        {
+         "text": "Der Thunfisch war ___.",
+         "loesung": [
+          "verdorben"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "gefallen und Komparativ",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Die Geschichte von Harry ___ mir. (gefallen)",
+         "loesung": [
+          "gefällt"
+         ]
+        },
+        {
+         "text": "Die lustigen Geschichten ___ vielen Menschen. (gefallen)",
+         "loesung": [
+          "gefallen"
+         ]
+        },
+        {
+         "text": "Die Dose hat ___ gestunken als normal. (stark)",
+         "loesung": [
+          "stärker"
+         ]
+        },
+        {
+         "text": "Eine Schildkröte ist ___ als ein Radfahrer. (langsam)",
+         "loesung": [
+          "langsamer"
+         ]
+        }
+       ],
+       "regel": "gefallen: es gefällt mir / sie gefallen mir. Komparativ: stark → stärker, langsam → langsamer."
+      }
+     ],
+     "diskussion": [
+      "Was war für dich die lustigste Geschichte in diesem Jahr?",
+      "Hast du schon einmal etwas verloren und später wiedergefunden?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-20",
    "nachrichten": [
     {
@@ -2740,854 +3583,6 @@ window.NACHRICHTEN = {
      "diskussion": [
       "Hast du schon einmal Sternschnuppen gesehen? Wo?",
       "Interessierst du dich für das Weltall? Warum (nicht)?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-13",
-   "nachrichten": [
-    {
-     "kategorie": "Welt",
-     "titel": "USA: Kein Shutdown",
-     "text": "In den USA haben die Politiker lange über Geld gestritten. Ohne ein neues Gesetz müssen viele Ämter schließen. Das nennt man „Shutdown“. Am Freitag hat der Senat dann doch Ja gesagt – nur drei Stunden vor dem Ende der Frist. Am Samstag hat Präsident Trump das Gesetz unterschrieben.\n\nJetzt haben die meisten Ämter Geld bis zum 19. März 2027. Die Mitarbeiter bekommen ihren Lohn also auch über Weihnachten. Aber der Streit ist noch nicht vorbei: Im März beginnt die Diskussion wieder.",
-     "vokabeln": [
-      {
-       "de": "streiten",
-       "im_text": "gestritten",
-       "erkl": "nicht einer Meinung sein und laut diskutieren"
-      },
-      {
-       "de": "das Amt",
-       "im_text": "Ämter",
-       "erkl": "ein Büro vom Staat, z. B. für Pässe oder Steuern"
-      },
-      {
-       "de": "die Frist",
-       "im_text": "Frist",
-       "erkl": "die Zeit, bis wann man etwas machen muss"
-      },
-      {
-       "de": "unterschreiben",
-       "im_text": "unterschrieben",
-       "erkl": "seinen Namen auf ein Dokument schreiben"
-      },
-      {
-       "de": "der Lohn",
-       "im_text": "Lohn",
-       "erkl": "das Geld, das man für die Arbeit bekommt"
-      },
-      {
-       "de": "vorbei",
-       "im_text": "vorbei",
-       "erkl": "zu Ende, fertig"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann hat Trump das Gesetz unterschrieben?",
-       "optionen": [
-        "am Mittwoch",
-        "am Samstag",
-        "am Montag"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Senat hat drei Tage vor dem Ende der Frist Ja gesagt.",
-       "richtig": false,
-       "erkl": "Nur drei Stunden vor dem Ende der Frist."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im März beginnt die Diskussion wieder.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Bis wann haben die meisten Ämter jetzt Geld?",
-       "loesung": "Bis zum 19. März 2027."
-      }
-     ],
-     "diskussion": [
-      "Was passiert in deinem Land, wenn die Politiker kein Budget beschließen?",
-      "Worüber streiten die Menschen in Belgien gerade oft?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Genitiv",
-       "anweisung": "Ergänze den Artikel im Genitiv.",
-       "items": [
-        {
-         "text": "das Ende ___ Frist (die)",
-         "loesung": [
-          "der"
-         ]
-        },
-        {
-         "text": "die Unterschrift ___ Präsidenten (der)",
-         "loesung": [
-          "des"
-         ]
-        },
-        {
-         "text": "das Geld ___ Staates (der)",
-         "loesung": [
-          "des"
-         ]
-        },
-        {
-         "text": "der Lohn ___ Mitarbeiter (die, Plural)",
-         "loesung": [
-          "der"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (08.12.): der → des, die → der, das → des, Plural die → der."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung (10.12.): Wörter aus der Stunde",
-       "anweisung": "Ergänze das passende Wort.",
-       "items": [
-        {
-         "text": "Der Senat hat das Gesetz am Freitag ___. (beschließen, Partizip)",
-         "loesung": [
-          "beschlossen"
-         ]
-        },
-        {
-         "text": "Die Politiker ___ sich oft. (widersprechen, Präsens)",
-         "loesung": [
-          "widersprechen"
-         ]
-        },
-        {
-         "text": "Der Streit ist ___ vorbei. (bis jetzt nicht, aber vielleicht bald)",
-         "loesung": [
-          "noch nicht"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (10.12.): beschließen → hat beschlossen; widersprechen → der Widerspruch; noch nicht = bis jetzt nicht, aber vielleicht bald."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Komparativ",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Drei Stunden sind … als drei Tage.",
-         "optionen": [
-          "kurz",
-          "kürzer",
-          "am kürzesten"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Der Streit im März wird vielleicht noch …",
-         "optionen": [
-          "härter",
-          "hart",
-          "harter"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ein Haushalt für ein ganzes Jahr ist … als für drei Monate.",
-         "optionen": [
-          "guter",
-          "gut",
-          "besser"
-         ],
-         "richtig": 2
-        }
-       ],
-       "regel": "Komparativ: Adjektiv + -er (hart → härter, kurz → kürzer). Besonders: gut → besser."
-      }
-     ]
-    },
-    {
-     "kategorie": "Reisen",
-     "titel": "Malaysia: Ein neuer Zug an der Ostküste",
-     "text": "In Malaysia gibt es seit Samstag eine neue Bahnstrecke. Der Zug fährt von Kota Bharu im Nordosten bis nach Gombak bei der Hauptstadt Kuala Lumpur. Mit dem Auto dauert die Reise etwa sieben Stunden, mit dem Zug nur noch etwa vier Stunden.\n\nDie Strecke ist sehr teuer: Sie kostet rund 18 Milliarden US-Dollar. Ein großer Teil des Geldes kommt aus China. Unter der Woche fahren jeden Tag zwölf Züge, von Freitag bis Sonntag sechzehn. Später soll der Zug auch bis zur Westküste fahren.",
-     "vokabeln": [
-      {
-       "de": "die Bahnstrecke",
-       "im_text": "Bahnstrecke",
-       "erkl": "der Weg, auf dem ein Zug fährt"
-      },
-      {
-       "de": "der Nordosten",
-       "im_text": "Nordosten",
-       "erkl": "die Richtung zwischen Norden und Osten"
-      },
-      {
-       "de": "die Hauptstadt",
-       "im_text": "Hauptstadt",
-       "erkl": "die wichtigste Stadt in einem Land; dort ist oft die Regierung"
-      },
-      {
-       "de": "dauern",
-       "im_text": "dauert",
-       "erkl": "so viel Zeit braucht etwas"
-      },
-      {
-       "de": "teuer",
-       "im_text": "teuer",
-       "erkl": "es kostet viel Geld"
-      },
-      {
-       "de": "unter der Woche",
-       "im_text": "Unter der Woche",
-       "erkl": "von Montag bis Freitag, nicht am Wochenende"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie lange dauert die Reise mit dem Zug?",
-       "optionen": [
-        "etwa sieben Stunden",
-        "etwa zwölf Stunden",
-        "etwa vier Stunden"
-       ],
-       "richtig": 2
-      },
-      {
-       "typ": "rf",
-       "aussage": "Am Wochenende fahren weniger Züge.",
-       "richtig": false,
-       "erkl": "Von Freitag bis Sonntag fahren sechzehn Züge, unter der Woche zwölf."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Viel Geld für die Strecke kommt aus China.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wohin soll der Zug später fahren?",
-       "loesung": "Bis zur Westküste."
-      }
-     ],
-     "diskussion": [
-      "Reist du lieber mit dem Zug oder mit dem Auto? Warum?",
-      "Möchtest du einmal nach Malaysia reisen? Was möchtest du dort sehen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Komparativ",
-       "anweisung": "Ergänze den Komparativ.",
-       "items": [
-        {
-         "text": "Der Zug ist ___ als das Auto. (schnell)",
-         "loesung": [
-          "schneller"
-         ]
-        },
-        {
-         "text": "Mit dem Auto ist die Reise ___. (lang)",
-         "loesung": [
-          "länger"
-         ]
-        },
-        {
-         "text": "Am Wochenende fahren ___ Züge. (viel)",
-         "loesung": [
-          "mehr"
-         ]
-        },
-        {
-         "text": "Für viele Menschen ist der Zug ___ als das Auto. (bequem)",
-         "loesung": [
-          "bequemer"
-         ]
-        }
-       ],
-       "regel": "Komparativ: Adjektiv + -er (schnell → schneller). Oft mit Umlaut: lang → länger. Besonders: viel → mehr."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "mit + Dativ",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Ich reise gern mit … Zug.",
-         "optionen": [
-          "den",
-          "dem",
-          "der"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Sie fährt mit … Auto nach Kuala Lumpur.",
-         "optionen": [
-          "ihrem",
-          "ihr",
-          "ihren"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wir fahren mit … Bahn ans Meer.",
-         "optionen": [
-          "die",
-          "dem",
-          "der"
-         ],
-         "richtig": 2
-        },
-        {
-         "text": "Er reist mit … Freunden.",
-         "optionen": [
-          "seine",
-          "seinen",
-          "seiner"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "mit + Dativ: mit dem Zug (der), mit dem Auto (das), mit der Bahn (die), mit den Freunden (Plural, + n)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "gefallen",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Die neue Strecke … den Reisenden.",
-         "optionen": [
-          "gefällt",
-          "gefallen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die schnellen Züge … mir sehr.",
-         "optionen": [
-          "gefällt",
-          "gefallen"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Gefällt … Zugfahren?",
-         "optionen": [
-          "du",
-          "dir"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Das Meer an der Ostküste gefällt … (wir)",
-         "optionen": [
-          "uns",
-          "wir"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "gefallen + Dativ: Die Person steht im Dativ (mir, dir, uns). Das Verb passt zur Sache: Die Strecke gefällt mir. Die Züge gefallen mir."
-      }
-     ]
-    },
-    {
-     "kategorie": "Belgien",
-     "titel": "Belgien: Die Regierung ist gescheitert",
-     "text": "In Belgien gibt es eine politische Krise. Die Regierung von Premierminister Bart De Wever ist am Samstag gescheitert. Der Grund: Die fünf Regierungsparteien haben sich beim Haushalt nicht geeinigt. Es geht um ein Sparpaket von rund zehn Milliarden Euro. Viele Menschen haben in Brüssel gegen das Sparen demonstriert.\n\nDe Wever hat dem König seinen Rücktritt angeboten. Wie es jetzt weitergeht, ist noch nicht klar. Möglich sind eine neue Koalition oder Neuwahlen. Bis dahin arbeitet die Regierung weiter.",
-     "vokabeln": [
-      {
-       "de": "die Krise",
-       "im_text": "Krise",
-       "erkl": "eine sehr schwierige, gefährliche Situation"
-      },
-      {
-       "de": "scheitern",
-       "im_text": "gescheitert",
-       "erkl": "keinen Erfolg haben, nicht funktionieren"
-      },
-      {
-       "de": "sich einigen",
-       "im_text": "geeinigt",
-       "erkl": "nach einer Diskussion dieselbe Lösung finden"
-      },
-      {
-       "de": "das Sparpaket",
-       "im_text": "Sparpaket",
-       "erkl": "viele Pläne zusammen: Der Staat will weniger Geld ausgeben."
-      },
-      {
-       "de": "der Rücktritt",
-       "im_text": "Rücktritt",
-       "erkl": "Man gibt sein Amt oder seine Arbeit freiwillig auf."
-      },
-      {
-       "de": "die Neuwahl",
-       "im_text": "Neuwahlen",
-       "erkl": "Die Menschen wählen früher als geplant noch einmal."
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Worum geht es im Streit?",
-       "optionen": [
-        "um ein Fußballspiel",
-        "um ein Sparpaket",
-        "um eine neue Bahnstrecke"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "De Wever hat dem König seinen Rücktritt angeboten.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Es ist schon klar, wer die neue Regierung bildet.",
-       "richtig": false,
-       "erkl": "Wie es weitergeht, ist noch nicht klar."
-      },
-      {
-       "typ": "offen",
-       "frage": "Was ist jetzt möglich?",
-       "loesung": "Eine neue Koalition oder Neuwahlen."
-      }
-     ],
-     "diskussion": [
-      "Was denkst du über die Krise in Belgien?",
-      "Wo sollte ein Staat zuerst sparen – und wo nie?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Genitiv",
-       "anweisung": "Ergänze den Artikel im Genitiv.",
-       "items": [
-        {
-         "text": "die Regierung ___ Premierministers (der)",
-         "loesung": [
-          "des"
-         ]
-        },
-        {
-         "text": "der Rücktritt ___ Regierung (die)",
-         "loesung": [
-          "der"
-         ]
-        },
-        {
-         "text": "die Hauptstadt ___ Landes (das)",
-         "loesung": [
-          "des"
-         ]
-        },
-        {
-         "text": "der Streit ___ Parteien (die, Plural)",
-         "loesung": [
-          "der"
-         ]
-        }
-       ],
-       "regel": "Genitiv: der → des (+ s/es), die → der, das → des (+ s/es), Plural die → der."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wiederholung: Wörter aus der Stunde",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "beschließen",
-         "etwas offiziell entscheiden"
-        ],
-        [
-         "widersprechen",
-         "sagen: Das stimmt nicht, ich sehe das anders."
-        ],
-        [
-         "der Widerspruch",
-         "zwei Aussagen passen nicht zusammen"
-        ],
-        [
-         "sich etwas leisten können",
-         "genug Geld für etwas haben"
-        ]
-       ],
-       "regel": "Wiederholung (10.12. und 08.12.): Die Parteien widersprechen sich. Der Staat kann sich nicht alles leisten."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "mit + Dativ",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "De Wever hat mit … König gesprochen.",
-         "optionen": [
-          "den",
-          "der",
-          "dem"
-         ],
-         "richtig": 2
-        },
-        {
-         "text": "Die Partei ist nicht zufrieden mit … Plan.",
-         "optionen": [
-          "dem",
-          "den",
-          "das"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Menschen demonstrieren mit … Freunden.",
-         "optionen": [
-          "ihre",
-          "ihren",
-          "ihr"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "mit + Dativ: mit dem König, mit dem Plan, mit ihren Freunden (Plural)."
-      }
-     ]
-    },
-    {
-     "kategorie": "Filme",
-     "titel": "Tokio: Die Comic Con feiert Geburtstag",
-     "text": "In Japan gibt es dieses Wochenende ein großes Fest für Fans von Filmen, Serien und Comics: die Tokyo Comic Con. Sie findet zum zehnten Mal statt, von Freitag bis Sonntag in einer großen Messehalle bei Tokio.\n\nEin Star ist der Schauspieler Nicolas Cage. Er kommt zum ersten Mal zur Comic Con nach Tokio. Viele Fans kommen im Kostüm – das nennt man Cosplay. Letztes Jahr hat die Messe einen Rekord gehabt: Mehr als 90.000 Menschen haben sie besucht. Fans können dort auch Fotos mit den Stars machen.",
-     "vokabeln": [
-      {
-       "de": "der Fan",
-       "im_text": "Fans",
-       "erkl": "eine Person, die jemanden oder etwas sehr mag"
-      },
-      {
-       "de": "stattfinden",
-       "im_text": "findet",
-       "erkl": "passieren, zu einer bestimmten Zeit an einem Ort sein (ein Fest, ein Treffen)"
-      },
-      {
-       "de": "die Messehalle",
-       "im_text": "Messehalle",
-       "erkl": "ein sehr großes Gebäude für Ausstellungen und Veranstaltungen"
-      },
-      {
-       "de": "der Schauspieler",
-       "im_text": "Schauspieler",
-       "erkl": "eine Person, die in Filmen oder im Theater spielt"
-      },
-      {
-       "de": "das Kostüm",
-       "im_text": "Kostüm",
-       "erkl": "besondere Kleidung: Man sieht aus wie eine andere Person oder Figur."
-      },
-      {
-       "de": "der Rekord",
-       "im_text": "Rekord",
-       "erkl": "so viel oder so gut wie nie vorher"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Zum wievielten Mal findet die Tokyo Comic Con statt?",
-       "optionen": [
-        "zum ersten Mal",
-        "zum zehnten Mal",
-        "zum hundertsten Mal"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Nicolas Cage war schon oft bei der Comic Con in Tokio.",
-       "richtig": false,
-       "erkl": "Er kommt zum ersten Mal."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Viele Fans kommen im Kostüm.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie viele Menschen haben die Messe letztes Jahr besucht?",
-       "loesung": "Mehr als 90.000."
-      }
-     ],
-     "diskussion": [
-      "Welcher Schauspieler oder welche Schauspielerin gefällt dir? Warum?",
-      "Würdest du im Kostüm zu einer Comic Con gehen? Als welche Figur?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "gefallen",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Die Kostüme … den Besuchern.",
-         "optionen": [
-          "gefällt",
-          "gefallen"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Welcher Film … dir am besten?",
-         "optionen": [
-          "gefällt",
-          "gefallen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Nicolas Cage gefällt … (meine Mutter)",
-         "optionen": [
-          "meine Mutter",
-          "meiner Mutter"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "„Der Pate“ gefällt … sehr. (ich)",
-         "optionen": [
-          "mir",
-          "mich"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (08.12.): gefallen + Dativ. Das Auto gefällt mir. Die Filme gefallen meiner Mutter."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Komparativ",
-       "anweisung": "Ergänze den Komparativ.",
-       "items": [
-        {
-         "text": "Japan ist ___ von Belgien entfernt als Deutschland. (weit)",
-         "loesung": [
-          "weiter"
-         ]
-        },
-        {
-         "text": "„Der Pate“ ist ___ als die meisten Filme von heute. (alt)",
-         "loesung": [
-          "älter"
-         ]
-        },
-        {
-         "text": "Filme im Kino finde ich ___ als Filme auf dem Handy. (gut)",
-         "loesung": [
-          "besser"
-         ]
-        },
-        {
-         "text": "Die Messe ist dieses Jahr vielleicht noch ___. (groß)",
-         "loesung": [
-          "größer"
-         ]
-        }
-       ],
-       "regel": "Komparativ: + -er, oft mit Umlaut (alt → älter, groß → größer). Besonders: gut → besser."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung: noch nicht / noch nie / nie",
-       "anweisung": "Ergänze „noch nicht“ oder „noch nie“.",
-       "items": [
-        {
-         "text": "Ich war ___ in Japan. (bis heute kein einziges Mal)",
-         "loesung": [
-          "noch nie"
-         ]
-        },
-        {
-         "text": "Ich habe mein Ticket ___ gekauft. (aber ich mache es bald)",
-         "loesung": [
-          "noch nicht"
-         ]
-        },
-        {
-         "text": "Vor diesem Jahr war Nicolas Cage ___ bei der Comic Con in Tokio. (kein einziges Mal)",
-         "loesung": [
-          "noch nie"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (10.12.): noch nicht = bis jetzt nicht, aber vielleicht bald. noch nie = bis jetzt kein einziges Mal. nie = zu keiner Zeit. Besser: Ich bin noch nie nach Japan geflogen."
-      }
-     ]
-    },
-    {
-     "kategorie": "Reisen",
-     "titel": "Ab heute: Ein neuer Fahrplan",
-     "text": "Heute ist ein wichtiger Tag für Bahnfahrer: In vielen Ländern Europas gilt ab heute ein neuer Fahrplan. In Österreich gibt es zum Beispiel einen neuen Zug in der Nacht von Wien nach Stuttgart. Auch zwischen Wien und Salzburg gibt es mehr Verbindungen.\n\nNach einer langen Baustelle fahren die ICE-Züge über Passau nach Deutschland wieder. Aber es gibt auch eine schlechte Nachricht: Die Tickets der ÖBB, der Bahn in Österreich, sind ab heute im Durchschnitt 3,5 Prozent teurer.",
-     "vokabeln": [
-      {
-       "de": "der Fahrplan",
-       "im_text": "Fahrplan",
-       "erkl": "eine Liste: Wann fährt welcher Zug wohin?"
-      },
-      {
-       "de": "gelten",
-       "im_text": "gilt",
-       "erkl": "richtig und gültig sein, man muss es benutzen"
-      },
-      {
-       "de": "die Verbindung",
-       "im_text": "Verbindungen",
-       "erkl": "hier: ein Zug oder Bus von einem Ort zu einem anderen"
-      },
-      {
-       "de": "die Baustelle",
-       "im_text": "Baustelle",
-       "erkl": "ein Ort, an dem man etwas baut oder repariert"
-      },
-      {
-       "de": "die Nachricht",
-       "im_text": "Nachricht",
-       "erkl": "eine neue Information"
-      },
-      {
-       "de": "im Durchschnitt",
-       "im_text": "Durchschnitt",
-       "erkl": "wenn man alles zusammen sieht; normalerweise"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wohin fährt der neue Zug in der Nacht?",
-       "optionen": [
-        "von Wien nach Paris",
-        "von Wien nach Stuttgart",
-        "von Graz nach Rom"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die ÖBB-Tickets sind ab heute billiger.",
-       "richtig": false,
-       "erkl": "Sie sind im Durchschnitt 3,5 Prozent teurer."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die ICE-Züge über Passau fahren wieder.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum sind die ICE-Züge über Passau lange nicht gefahren?",
-       "loesung": "Wegen einer langen Baustelle."
-      }
-     ],
-     "diskussion": [
-      "Fährst du in Belgien oft mit dem Zug? Wohin?",
-      "Fährst du lieber mit dem Nachtzug oder fliegst du lieber in den Urlaub? Warum?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Genitiv",
-       "anweisung": "Ergänze den Artikel im Genitiv.",
-       "items": [
-        {
-         "text": "die Tickets ___ Bahn (die)",
-         "loesung": [
-          "der"
-         ]
-        },
-        {
-         "text": "der Fahrplan ___ Jahres (das)",
-         "loesung": [
-          "des"
-         ]
-        },
-        {
-         "text": "das Ende ___ Baustelle (die)",
-         "loesung": [
-          "der"
-         ]
-        },
-        {
-         "text": "der Preis ___ Tickets (das)",
-         "loesung": [
-          "des"
-         ]
-        }
-       ],
-       "regel": "Genitiv: der → des, die → der, das → des, Plural die → der. Bei der/das bekommt das Nomen oft -s oder -es: des Jahres, des Tickets."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "mit + Dativ",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Ich fahre mit … Nachtzug nach Stuttgart.",
-         "optionen": [
-          "den",
-          "dem",
-          "der"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Wir reisen mit … Familie.",
-         "optionen": [
-          "unserer",
-          "unsere",
-          "unser"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Fährst du mit … Kindern?",
-         "optionen": [
-          "deine",
-          "dein",
-          "deinen"
-         ],
-         "richtig": 2
-        }
-       ],
-       "regel": "mit + Dativ: mit dem Nachtzug, mit unserer Familie, mit deinen Kindern (Plural, + n)."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz: Bahn",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Bahnsteig",
-         "Dort wartet man auf den Zug."
-        ],
-        [
-         "die Verspätung",
-         "Der Zug kommt zu spät."
-        ],
-        [
-         "umsteigen",
-         "von einem Zug in einen anderen Zug gehen"
-        ],
-        [
-         "die Fahrkarte",
-         "das Ticket für die Reise"
-        ]
-       ]
-      }
      ]
     }
    ]

@@ -4,6 +4,811 @@ window.NACHRICHTEN = {
  "spiel": true,
  "tage": [
   {
+   "datum": "2026-12-21",
+   "nachrichten": [
+    {
+     "kategorie": "Weltall",
+     "titel": "Starship: Der Start fällt aus",
+     "text": "Die Firma SpaceX hat eine sehr große Rakete. Sie heißt Starship. Am Sonntag wollte SpaceX in den USA wieder einen Testflug machen. Aber kurz vor dem Start gab es ein Problem: Ein Teil am Boden für das Tanken hatte ein Leck. Der Start ist deshalb ausgefallen. Firmenchef Elon Musk will es bald wieder versuchen.",
+     "vokabeln": [
+      {
+       "de": "die Rakete",
+       "im_text": "Rakete",
+       "erkl": "Damit fliegt man ins Weltall."
+      },
+      {
+       "de": "der Testflug",
+       "im_text": "Testflug",
+       "erkl": "ein Flug zum Probieren"
+      },
+      {
+       "de": "der Start",
+       "im_text": "Start",
+       "erkl": "der Moment, wenn die Rakete losfliegt"
+      },
+      {
+       "de": "der Boden",
+       "im_text": "Boden",
+       "erkl": "unten, die Erde unter unseren Füßen"
+      },
+      {
+       "de": "das Leck",
+       "im_text": "Leck",
+       "erkl": "ein kleines Loch; da kommt etwas heraus"
+      },
+      {
+       "de": "ausfallen",
+       "im_text": "ausgefallen",
+       "erkl": "nicht stattfinden"
+      },
+      {
+       "de": "versuchen",
+       "im_text": "versuchen",
+       "erkl": "probieren"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie heißt die Rakete?",
+       "optionen": [
+        "SpaceX",
+        "Starship",
+        "Musk"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Rakete ist am Sonntag geflogen.",
+       "richtig": false,
+       "erkl": "Der Start ist ausgefallen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Problem war am Boden.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wer ist der Firmenchef?",
+         "Elon Musk"
+        ],
+        [
+         "Wann wollte SpaceX fliegen?",
+         "am Sonntag"
+        ],
+        [
+         "Was hatte ein Leck?",
+         "ein Teil für das Tanken"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Rakete",
+         "Damit fliegt man ins Weltall."
+        ],
+        [
+         "der Testflug",
+         "ein Flug zum Probieren"
+        ],
+        [
+         "der Start",
+         "der Moment, wenn die Rakete losfliegt"
+        ],
+        [
+         "der Boden",
+         "unten, die Erde unter unseren Füßen"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Gegenteile",
+       "anweisung": "Schreib das Gegenteil.",
+       "items": [
+        {
+         "text": "groß – ___",
+         "loesung": [
+          "klein"
+         ]
+        },
+        {
+         "text": "kurz – ___",
+         "loesung": [
+          "lang"
+         ]
+        },
+        {
+         "text": "vor dem Start – ___ dem Start",
+         "loesung": [
+          "nach"
+         ]
+        },
+        {
+         "text": "oben – ___",
+         "loesung": [
+          "unten"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wochentage und weit",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Der Testflug war am ___ geplant. (der Tag nach Samstag)",
+         "loesung": [
+          "Sonntag"
+         ]
+        },
+        {
+         "text": "Vielleicht fliegt die Rakete am ___. (der Tag nach Sonntag)",
+         "loesung": [
+          "Montag"
+         ]
+        },
+        {
+         "text": "Das Weltall ist sehr ___. (Gegenteil von nah)",
+         "loesung": [
+          "weit"
+         ]
+        }
+       ]
+      }
+     ],
+     "diskussion": [
+      "Möchtest du einmal ins Weltall fliegen? Warum (nicht)?",
+      "Was möchtest du im Weltall sehen?"
+     ]
+    },
+    {
+     "kategorie": "Tiere",
+     "titel": "Harry ist wieder da!",
+     "text": "Harry ist eine Schildkröte aus Opfenbach in Bayern. Vor vier Jahren ist Harry plötzlich verschwunden. In diesem Jahr hat ein Radfahrer eine Schildkröte auf einer Straße gesehen. Es war Harry! Die Besitzerin hat ganz in der Nähe gewohnt. Jetzt ist Harry wieder zu Hause. Die Geschichte ist eine von vielen lustigen Meldungen aus dem Jahr 2026.",
+     "vokabeln": [
+      {
+       "de": "die Schildkröte",
+       "im_text": "Schildkröte",
+       "erkl": "ein Tier mit einem harten Panzer auf dem Rücken; es ist sehr langsam"
+      },
+      {
+       "de": "verschwinden",
+       "im_text": "verschwunden",
+       "erkl": "plötzlich weg sein"
+      },
+      {
+       "de": "der Radfahrer",
+       "im_text": "Radfahrer",
+       "erkl": "ein Mann, der mit dem Fahrrad fährt"
+      },
+      {
+       "de": "die Besitzerin",
+       "im_text": "Besitzerin",
+       "erkl": "die Frau, der etwas oder ein Tier gehört"
+      },
+      {
+       "de": "in der Nähe",
+       "im_text": "Nähe",
+       "erkl": "nicht weit weg"
+      },
+      {
+       "de": "zu Hause",
+       "im_text": "zu Hause",
+       "erkl": "in der eigenen Wohnung oder im eigenen Haus"
+      },
+      {
+       "de": "lustig",
+       "im_text": "lustigen",
+       "erkl": "so, dass man lachen muss"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie lange war Harry weg?",
+       "optionen": [
+        "ein Jahr",
+        "vier Jahre",
+        "zehn Jahre"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Ein Radfahrer hat Harry gesehen.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Besitzerin hat sehr weit weg gewohnt.",
+       "richtig": false,
+       "erkl": "Sie hat ganz in der Nähe gewohnt."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wo ist Harry jetzt?",
+       "loesung": "wieder zu Hause"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Schildkröte",
+         "ein Tier mit einem harten Panzer auf dem Rücken; es ist sehr langsam"
+        ],
+        [
+         "verschwinden",
+         "plötzlich weg sein"
+        ],
+        [
+         "der Radfahrer",
+         "ein Mann, der mit dem Fahrrad fährt"
+        ],
+        [
+         "die Besitzerin",
+         "die Frau, der etwas oder ein Tier gehört"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Lückentext",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Harry ist eine ___.",
+         "loesung": [
+          "Schildkröte"
+         ]
+        },
+        {
+         "text": "Vor vier Jahren ist Harry ___.",
+         "loesung": [
+          "verschwunden"
+         ]
+        },
+        {
+         "text": "Ein ___ hat Harry gesehen.",
+         "loesung": [
+          "Radfahrer"
+         ]
+        },
+        {
+         "text": "Jetzt ist Harry wieder zu ___.",
+         "loesung": [
+          "Hause"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "nah und empfehlen",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Die Besitzerin wohnt ganz ___. (nicht weit)",
+         "loesung": [
+          "nah"
+         ]
+        },
+        {
+         "text": "Ich ___ dir: Pass gut auf dein Haustier auf! (empfehlen)",
+         "loesung": [
+          "empfehle"
+         ]
+        },
+        {
+         "text": "Was ___ du mir? (empfehlen)",
+         "loesung": [
+          "empfiehlst"
+         ]
+        }
+       ],
+       "regel": "empfehlen: ich empfehle, du empfiehlst, er/sie empfiehlt."
+      }
+     ],
+     "diskussion": [
+      "Hast du ein Haustier? Erzähl!",
+      "Was machst du, wenn du ein Tier auf der Straße siehst?"
+     ]
+    },
+    {
+     "kategorie": "Kurioses",
+     "titel": "Was stinkt denn da?",
+     "text": "In einem Supermarkt in Dortmund hat es plötzlich sehr schlimm gestunken. Die Menschen haben gedacht: Das ist vielleicht gefährlich! Die Feuerwehr und die Polizei sind gekommen. Dann haben sie gesehen: Eine kaputte Dose mit altem Thunfisch hat so gestunken. Niemand ist verletzt. Die Geschichte gehört zu den lustigsten Meldungen aus dem Jahr 2026.",
+     "vokabeln": [
+      {
+       "de": "stinken",
+       "im_text": "gestunken",
+       "erkl": "sehr schlecht riechen"
+      },
+      {
+       "de": "gefährlich",
+       "im_text": "gefährlich",
+       "erkl": "so, dass etwas Schlimmes passieren kann"
+      },
+      {
+       "de": "die Feuerwehr",
+       "im_text": "Feuerwehr",
+       "erkl": "Sie kommt, wenn es brennt oder ein großes Problem gibt."
+      },
+      {
+       "de": "kaputt",
+       "im_text": "kaputte",
+       "erkl": "nicht mehr in Ordnung"
+      },
+      {
+       "de": "die Dose",
+       "im_text": "Dose",
+       "erkl": "ein kleiner Behälter aus Metall, zum Beispiel für Fisch"
+      },
+      {
+       "de": "verletzt",
+       "im_text": "verletzt",
+       "erkl": "Man hat sich bei einem Unfall wehgetan."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "In welcher Stadt war das?",
+       "optionen": [
+        "in Wien",
+        "in Dortmund",
+        "in Berlin"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Eine Dose mit Thunfisch hat gestunken.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Viele Menschen sind verletzt.",
+       "richtig": false,
+       "erkl": "Niemand ist verletzt."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wer ist gekommen?",
+         "die Feuerwehr und die Polizei"
+        ],
+        [
+         "Wo hat es gestunken?",
+         "in einem Supermarkt"
+        ],
+        [
+         "Was war kaputt?",
+         "eine Dose"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "stinken",
+         "sehr schlecht riechen"
+        ],
+        [
+         "gefährlich",
+         "so, dass etwas Schlimmes passieren kann"
+        ],
+        [
+         "die Feuerwehr",
+         "Sie kommt, wenn es brennt oder ein großes Problem gibt."
+        ],
+        [
+         "kaputt",
+         "nicht mehr in Ordnung"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Lückentext",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Im Supermarkt hat es sehr schlimm ___.",
+         "loesung": [
+          "gestunken"
+         ]
+        },
+        {
+         "text": "Die ___ und die Polizei sind gekommen.",
+         "loesung": [
+          "Feuerwehr"
+         ]
+        },
+        {
+         "text": "Eine ___ Dose hat gestunken.",
+         "loesung": [
+          "kaputte"
+         ]
+        },
+        {
+         "text": "Niemand ist ___.",
+         "loesung": [
+          "verletzt"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "verboten",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Der Polizist sagt: Hier hinein? Das ist ___! (verbieten)",
+         "loesung": [
+          "verboten"
+         ]
+        },
+        {
+         "text": "Im Supermarkt ist Rauchen ___. (verbieten)",
+         "loesung": [
+          "verboten"
+         ]
+        },
+        {
+         "text": "Mama ___ uns Süßigkeiten vor dem Essen. (verbieten)",
+         "loesung": [
+          "verbietet"
+         ]
+        }
+       ],
+       "regel": "verbieten: ich verbiete, du verbietest, er/sie verbietet – Partizip: verboten."
+      }
+     ],
+     "diskussion": [
+      "Welches Essen magst du gar nicht? Wie riecht es?",
+      "Was macht die Feuerwehr noch alles?"
+     ]
+    },
+    {
+     "kategorie": "Fußball",
+     "titel": "Freiburg gewinnt in letzter Minute",
+     "text": "Am Sonntag hat der SC Freiburg in der Bundesliga gegen den VfB Stuttgart gespielt. Das Spiel war sehr spannend. Ganz am Ende hat Freiburg noch ein Tor geschossen und 2:1 gewonnen. Jetzt hat die Bundesliga Winterpause. Freiburg ist in der Tabelle auf Platz zwei. Das ist ein sehr gutes Ergebnis für Freiburg.",
+     "vokabeln": [
+      {
+       "de": "spannend",
+       "im_text": "spannend",
+       "erkl": "so interessant, dass man immer weiter zuschauen will"
+      },
+      {
+       "de": "das Tor",
+       "im_text": "Tor",
+       "erkl": "hier: Der Ball geht ins Netz. Das ist ein Punkt im Fußball."
+      },
+      {
+       "de": "schießen",
+       "im_text": "geschossen",
+       "erkl": "den Ball fest mit dem Fuß treten"
+      },
+      {
+       "de": "gewinnen",
+       "im_text": "gewonnen",
+       "erkl": "am Ende besser sein als die anderen"
+      },
+      {
+       "de": "die Winterpause",
+       "im_text": "Winterpause",
+       "erkl": "eine Zeit im Winter ohne Spiele"
+      },
+      {
+       "de": "die Tabelle",
+       "im_text": "Tabelle",
+       "erkl": "eine Liste: Wer ist Erster, wer ist Zweiter …?"
+      },
+      {
+       "de": "das Ergebnis",
+       "im_text": "Ergebnis",
+       "erkl": "wie ein Spiel am Ende steht, zum Beispiel 2:1"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie ist das Spiel ausgegangen?",
+       "optionen": [
+        "1:1",
+        "2:1 für Freiburg",
+        "2:1 für Stuttgart"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Freiburg hat das Tor ganz am Anfang geschossen.",
+       "richtig": false,
+       "erkl": "Das Tor war ganz am Ende."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Freiburg ist jetzt auf Platz zwei.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was hat die Bundesliga jetzt?",
+       "loesung": "Winterpause"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "spannend",
+         "so interessant, dass man immer weiter zuschauen will"
+        ],
+        [
+         "das Tor",
+         "hier: Der Ball geht ins Netz. Das ist ein Punkt im Fußball."
+        ],
+        [
+         "schießen",
+         "den Ball fest mit dem Fuß treten"
+        ],
+        [
+         "gewinnen",
+         "am Ende besser sein als die anderen"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Lückentext",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Das Spiel war sehr ___.",
+         "loesung": [
+          "spannend"
+         ]
+        },
+        {
+         "text": "Ganz am Ende hat Freiburg ein ___ geschossen.",
+         "loesung": [
+          "Tor"
+         ]
+        },
+        {
+         "text": "Freiburg ist in der ___ auf Platz zwei.",
+         "loesung": [
+          "Tabelle"
+         ]
+        },
+        {
+         "text": "Jetzt hat die Bundesliga ___.",
+         "loesung": [
+          "Winterpause"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wochentage und sich entspannen",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Das Spiel war am ___. (der Tag nach Samstag)",
+         "loesung": [
+          "Sonntag"
+         ]
+        },
+        {
+         "text": "Der Tag vor Sonntag ist der ___.",
+         "loesung": [
+          "Samstag"
+         ]
+        },
+        {
+         "text": "Nach dem Spiel ___ sich die Spieler. (entspannen)",
+         "loesung": [
+          "entspannen"
+         ]
+        }
+       ],
+       "regel": "sich entspannen: ich entspanne mich, du entspannst dich, sie entspannen sich."
+      }
+     ],
+     "diskussion": [
+      "Spielst du gern Fußball oder schaust du lieber zu?",
+      "Welche Mannschaft magst du? Warum?"
+     ]
+    },
+    {
+     "kategorie": "Wetter",
+     "titel": "Weihnachten: Schnee nur in den Bergen",
+     "text": "Viele Menschen wünschen sich weiße Weihnachten. Das heißt: Am 24. Dezember liegt Schnee. Dieses Jahr gibt es in den großen Städten in Österreich wahrscheinlich keinen Schnee. In Wien regnet es vielleicht, und es hat etwa sieben Grad. In den Bergen ist es anders: Auf der Nordseite der Alpen gibt es ab etwa 800 Metern sehr wahrscheinlich Schnee.",
+     "vokabeln": [
+      {
+       "de": "sich etwas wünschen",
+       "im_text": "wünschen sich",
+       "erkl": "etwas sehr gern haben wollen"
+      },
+      {
+       "de": "weiß",
+       "im_text": "weiße",
+       "erkl": "die Farbe von Schnee"
+      },
+      {
+       "de": "der Schnee",
+       "im_text": "Schnee",
+       "erkl": "kleine weiße Flocken aus Eis; sie fallen im Winter vom Himmel"
+      },
+      {
+       "de": "wahrscheinlich",
+       "im_text": "wahrscheinlich",
+       "erkl": "fast sicher, aber nicht ganz sicher"
+      },
+      {
+       "de": "regnen",
+       "im_text": "regnet",
+       "erkl": "Wasser fällt vom Himmel."
+      },
+      {
+       "de": "der Berg",
+       "im_text": "Bergen",
+       "erkl": "Er ist sehr hoch. Oben ist es oft kalt."
+      },
+      {
+       "de": "anders",
+       "im_text": "anders",
+       "erkl": "nicht gleich"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie warm ist es an Weihnachten vielleicht in Wien?",
+       "optionen": [
+        "minus 10 Grad",
+        "etwa 7 Grad",
+        "etwa 20 Grad"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "In Wien gibt es wahrscheinlich viel Schnee.",
+       "richtig": false,
+       "erkl": "In Wien regnet es vielleicht."
+      },
+      {
+       "typ": "rf",
+       "aussage": "In den Bergen gibt es sehr wahrscheinlich Schnee.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was heißt „weiße Weihnachten“?",
+       "loesung": "Am 24. Dezember liegt Schnee."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "sich etwas wünschen",
+         "etwas sehr gern haben wollen"
+        ],
+        [
+         "weiß",
+         "die Farbe von Schnee"
+        ],
+        [
+         "der Schnee",
+         "kleine weiße Flocken aus Eis; sie fallen im Winter vom Himmel"
+        ],
+        [
+         "wahrscheinlich",
+         "fast sicher, aber nicht ganz sicher"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Gegenteile",
+       "anweisung": "Schreib das Gegenteil.",
+       "items": [
+        {
+         "text": "warm – ___",
+         "loesung": [
+          "kalt"
+         ]
+        },
+        {
+         "text": "viel – ___",
+         "loesung": [
+          "wenig"
+         ]
+        },
+        {
+         "text": "weiß – ___",
+         "loesung": [
+          "schwarz"
+         ]
+        },
+        {
+         "text": "hoch – ___",
+         "loesung": [
+          "tief",
+          "niedrig"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "empfehlen und sich entspannen",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Ich ___ dir warme Handschuhe. (empfehlen)",
+         "loesung": [
+          "empfehle"
+         ]
+        },
+        {
+         "text": "Nach dem Rodeln ___ wir uns zu Hause. (entspannen)",
+         "loesung": [
+          "entspannen"
+         ]
+        },
+        {
+         "text": "Wohnst du nah an den Bergen oder ___ weg? (Gegenteil von nah)",
+         "loesung": [
+          "weit"
+         ]
+        }
+       ]
+      }
+     ],
+     "diskussion": [
+      "Wie ist das Wetter bei dir zu Weihnachten?",
+      "Magst du Schnee? Warum (nicht)?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-20",
    "nachrichten": [
     {
@@ -1677,786 +2482,6 @@ window.NACHRICHTEN = {
      "diskussion": [
       "Welches Brot isst du gern?",
       "Was isst du zum Frühstück?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-13",
-   "nachrichten": [
-    {
-     "kategorie": "Welt",
-     "titel": "Amerika: Die Ämter bleiben offen",
-     "text": "In Amerika haben die Politiker lange über Geld gestritten. Ohne Geld müssen viele Ämter zumachen. Am Freitag hat der Senat dann Ja gesagt. Am Samstag hat Präsident Trump unterschrieben. Jetzt ist das Geld bis März da. Die Menschen in den Ämtern bekommen weiter ihr Geld – auch zu Weihnachten.",
-     "vokabeln": [
-      {
-       "de": "der Politiker",
-       "im_text": "Politiker",
-       "erkl": "eine Person, die in der Regierung oder im Parlament arbeitet"
-      },
-      {
-       "de": "streiten",
-       "im_text": "gestritten",
-       "erkl": "nicht einer Meinung sein und laut diskutieren"
-      },
-      {
-       "de": "das Amt",
-       "im_text": "Ämter",
-       "erkl": "ein Büro vom Staat"
-      },
-      {
-       "de": "zumachen",
-       "im_text": "zumachen",
-       "erkl": "schließen; nicht mehr offen sein"
-      },
-      {
-       "de": "unterschreiben",
-       "im_text": "unterschrieben",
-       "erkl": "seinen Namen auf ein Papier schreiben"
-      },
-      {
-       "de": "Weihnachten",
-       "im_text": "Weihnachten",
-       "erkl": "das Fest im Dezember mit Christbaum und Geschenken"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann hat Trump unterschrieben?",
-       "optionen": [
-        "am Montag",
-        "am Samstag",
-        "am Sonntag"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Senat hat Nein gesagt.",
-       "richtig": false,
-       "erkl": "Der Senat hat Ja gesagt."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Jetzt ist das Geld bis März da.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wer hat lange über Geld gestritten?",
-       "loesung": "Die Politiker in Amerika."
-      }
-     ],
-     "diskussion": [
-      "Was macht man in einem Amt?",
-      "Worüber streitest du manchmal? Mit wem?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wochentage",
-       "anweisung": "Welcher Tag ist das?",
-       "paare": [
-        [
-         "der Tag nach Freitag",
-         "Samstag"
-        ],
-        [
-         "der Tag nach Samstag",
-         "Sonntag"
-        ],
-        [
-         "der Tag vor Freitag",
-         "Donnerstag"
-        ],
-        [
-         "der erste Tag der Woche",
-         "Montag"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Gegenteile",
-       "anweisung": "Schreib das Gegenteil.",
-       "items": [
-        {
-         "text": "offen ↔ ___",
-         "loesung": [
-          "zu",
-          "geschlossen"
-         ]
-        },
-        {
-         "text": "lang ↔ ___",
-         "loesung": [
-          "kurz"
-         ]
-        },
-        {
-         "text": "Ja ↔ ___",
-         "loesung": [
-          "Nein"
-         ]
-        },
-        {
-         "text": "viel ↔ ___",
-         "loesung": [
-          "wenig"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt mit haben",
-       "anweisung": "Was passt?",
-       "items": [
-        {
-         "text": "Trump … unterschrieben.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Politiker … lange gestritten.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der Senat … Ja gesagt.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Die meisten Verben haben im Perfekt „haben“: Ich habe gesagt. Er hat unterschrieben."
-      }
-     ]
-    },
-    {
-     "kategorie": "Reisen",
-     "titel": "Ein neuer Zug in Malaysia",
-     "text": "In Malaysia fährt seit Samstag ein neuer Zug. Er fährt von Kota Bharu bis in die Nähe von Kuala Lumpur. Kuala Lumpur ist die Hauptstadt. Mit dem Auto braucht man sieben Stunden. Mit dem Zug braucht man nur vier Stunden! Am Wochenende fahren jeden Tag 16 Züge. Das sind viele!",
-     "vokabeln": [
-      {
-       "de": "der Zug",
-       "im_text": "Zug",
-       "erkl": "ein langes Fahrzeug auf Schienen"
-      },
-      {
-       "de": "die Nähe",
-       "im_text": "Nähe",
-       "erkl": "ein Ort ist nicht weit weg, er ist nah"
-      },
-      {
-       "de": "die Hauptstadt",
-       "im_text": "Hauptstadt",
-       "erkl": "die wichtigste Stadt in einem Land, wie Wien in Österreich"
-      },
-      {
-       "de": "brauchen",
-       "im_text": "braucht",
-       "erkl": "hier: so viel Zeit dauert es"
-      },
-      {
-       "de": "die Stunde",
-       "im_text": "Stunden",
-       "erkl": "60 Minuten"
-      },
-      {
-       "de": "das Wochenende",
-       "im_text": "Wochenende",
-       "erkl": "Samstag und Sonntag"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Stunden braucht der Zug?",
-       "optionen": [
-        "sieben",
-        "zehn",
-        "vier"
-       ],
-       "richtig": 2
-      },
-      {
-       "typ": "rf",
-       "aussage": "Mit dem Auto braucht man sieben Stunden.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Zug fährt seit Montag.",
-       "richtig": false,
-       "erkl": "Er fährt seit Samstag."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie heißt die Hauptstadt von Malaysia?",
-       "loesung": "Kuala Lumpur."
-      }
-     ],
-     "diskussion": [
-      "Möchtest du einmal nach Malaysia fliegen? Was möchtest du dort sehen?",
-      "Welches Land ist sehr weit weg von deinem Zuhause?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "nah oder weit?",
-       "anweisung": "Was passt?",
-       "items": [
-        {
-         "text": "Nach Malaysia fliegt man viele Stunden. Es ist …",
-         "optionen": [
-          "nah",
-          "weit"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Schule ist nur fünf Minuten zu Fuß. Sie ist …",
-         "optionen": [
-          "nah",
-          "weit"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der Park ist gleich neben unserem Haus. Er ist …",
-         "optionen": [
-          "weit",
-          "nah"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "nah = nicht viele Minuten, gleich da. weit = viele Kilometer, lange Reise."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "fahren im Perfekt (Wiederholung)",
-       "anweisung": "bin oder habe?",
-       "items": [
-        {
-         "text": "Ich … mit dem Zug gefahren.",
-         "optionen": [
-          "habe",
-          "bin"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Wir … Karussell gefahren.",
-         "optionen": [
-          "sind",
-          "haben"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Evan … mit dem Auto nach Hause gefahren.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Wiederholung (30.11.): fahren → Ich bin gefahren. Evan ist nach Hause gefahren."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wie reist man?",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Zug",
-         "fährt auf Schienen"
-        ],
-        [
-         "das Flugzeug",
-         "fliegt in der Luft"
-        ],
-        [
-         "das Schiff",
-         "fährt auf dem Wasser"
-        ],
-        [
-         "das Auto",
-         "fährt auf der Straße"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Tiere",
-     "titel": "Ein Nashorn-Baby sucht einen Namen",
-     "text": "Im Zoo von Chester in England lebt ein kleines Nashorn. Es ist ein Junge und erst zwei Monate alt. Seit Freitag können die Besucher das Baby sehen. Es ist ein Panzernashorn. Diese Nashörner haben nur ein Horn. Sie sind sehr selten. Das Baby hat noch keinen Namen. Die Besucher dürfen mithelfen und einen Namen aussuchen!",
-     "vokabeln": [
-      {
-       "de": "das Nashorn",
-       "im_text": "Nashorn",
-       "erkl": "ein sehr großes, schweres Tier mit einem oder zwei Hörnern auf der Nase"
-      },
-      {
-       "de": "das Horn",
-       "im_text": "Horn",
-       "erkl": "etwas Hartes und Spitzes am Kopf von manchen Tieren"
-      },
-      {
-       "de": "der Besucher",
-       "im_text": "Besucher",
-       "erkl": "eine Person, die zu Besuch kommt, zum Beispiel in den Zoo"
-      },
-      {
-       "de": "selten",
-       "im_text": "selten",
-       "erkl": "es gibt nur wenige davon"
-      },
-      {
-       "de": "der Name",
-       "im_text": "Namen",
-       "erkl": "so heißt man, zum Beispiel Evan oder Olga"
-      },
-      {
-       "de": "aussuchen",
-       "im_text": "aussuchen",
-       "erkl": "von vielen Sachen eine nehmen; wählen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie alt ist das Nashorn-Baby?",
-       "optionen": [
-        "zwei Jahre",
-        "zwei Monate",
-        "zwei Wochen"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Panzernashörner haben zwei Hörner.",
-       "richtig": false,
-       "erkl": "Sie haben nur ein Horn."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Baby hat schon einen Namen.",
-       "richtig": false,
-       "erkl": "Es hat noch keinen Namen."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wer darf beim Namen helfen?",
-       "loesung": "Die Besucher."
-      }
-     ],
-     "diskussion": [
-      "Welchen Namen findest du gut für das Nashorn-Baby?",
-      "Welches Tier möchtest du im Zoo sehen? Warum?"
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "verboten oder erlaubt?",
-       "anweisung": "Was passt?",
-       "items": [
-        {
-         "text": "Im Zoo die Nashörner füttern ist …",
-         "optionen": [
-          "erlaubt",
-          "verboten"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Im Zoo Fotos machen ist meistens …",
-         "optionen": [
-          "erlaubt",
-          "verboten"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Zu den Tieren ins Gehege klettern ist …",
-         "optionen": [
-          "erlaubt",
-          "verboten"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "verboten = man darf es nicht. erlaubt = man darf es."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "sich entspannen",
-       "anweisung": "Schreib die richtige Form.",
-       "items": [
-        {
-         "text": "Das Nashorn ___ sich im Schlamm. (es)",
-         "loesung": [
-          "entspannt"
-         ]
-        },
-        {
-         "text": "Ich ___ mich im Park. (ich)",
-         "loesung": [
-          "entspanne"
-         ]
-        },
-        {
-         "text": "Wir ___ uns am Wochenende. (wir)",
-         "loesung": [
-          "entspannen"
-         ]
-        },
-        {
-         "text": "___ du dich gern beim Lesen? (du)",
-         "loesung": [
-          "Entspannst"
-         ]
-        }
-       ],
-       "regel": "ich entspanne mich, du entspannst dich, er/sie/es entspannt sich, wir entspannen uns."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Tierbabys",
-       "anweisung": "Wer ist das Baby?",
-       "paare": [
-        [
-         "die Kuh",
-         "das Kalb"
-        ],
-        [
-         "der Hund",
-         "der Welpe"
-        ],
-        [
-         "die Katze",
-         "das Kätzchen"
-        ],
-        [
-         "das Pferd",
-         "das Fohlen"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Wien",
-     "titel": "Neue Züge für Wien",
-     "text": "Heute ist Sonntag. Ab heute gibt es einen neuen Fahrplan für die Züge in Österreich. Es gibt neue Züge: Ein Zug fährt in der Nacht von Wien nach Stuttgart in Deutschland. Von Montag bis Freitag fährt jetzt ein Zug mehr von Wien nach Wiener Neustadt. Aber die Tickets sind ab heute ein bisschen teurer.",
-     "vokabeln": [
-      {
-       "de": "der Fahrplan",
-       "im_text": "Fahrplan",
-       "erkl": "eine Liste: Wann fährt welcher Zug?"
-      },
-      {
-       "de": "die Nacht",
-       "im_text": "Nacht",
-       "erkl": "die Zeit, wenn es dunkel ist und wir schlafen"
-      },
-      {
-       "de": "neu",
-       "im_text": "neuen",
-       "erkl": "nicht alt, gerade gekommen"
-      },
-      {
-       "de": "mehr",
-       "im_text": "mehr",
-       "erkl": "nicht weniger; plus"
-      },
-      {
-       "de": "das Ticket",
-       "im_text": "Tickets",
-       "erkl": "ein Papier oder eine App: Damit darf man mit dem Zug fahren."
-      },
-      {
-       "de": "teuer",
-       "im_text": "teurer",
-       "erkl": "es kostet viel Geld"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wohin fährt der neue Zug in der Nacht?",
-       "optionen": [
-        "nach Paris",
-        "nach Rom",
-        "nach Stuttgart"
-       ],
-       "richtig": 2
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Tickets sind ab heute billiger.",
-       "richtig": false,
-       "erkl": "Sie sind ein bisschen teurer."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Von Montag bis Freitag fährt ein Zug mehr nach Wiener Neustadt.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Welcher Tag ist heute?",
-       "loesung": "Sonntag."
-      }
-     ],
-     "diskussion": [
-      "Bist du schon einmal in der Nacht mit dem Zug gefahren?",
-      "Wohin möchtest du mit dem Zug fahren?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wochentage",
-       "anweisung": "Welcher Tag fehlt?",
-       "items": [
-        {
-         "text": "Montag, Dienstag, ___, Donnerstag",
-         "loesung": [
-          "Mittwoch"
-         ]
-        },
-        {
-         "text": "Donnerstag, ___, Samstag",
-         "loesung": [
-          "Freitag"
-         ]
-        },
-        {
-         "text": "Samstag und ___ sind das Wochenende.",
-         "loesung": [
-          "Sonntag"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Himmelsrichtungen (Wiederholung)",
-       "anweisung": "Schreib die Himmelsrichtung.",
-       "items": [
-        {
-         "text": "Wiener Neustadt liegt im ___ von Wien.",
-         "loesung": [
-          "Süden"
-         ]
-        },
-        {
-         "text": "Stuttgart liegt im ___ von Wien.",
-         "loesung": [
-          "Westen"
-         ]
-        },
-        {
-         "text": "Die Sonne geht im ___ auf.",
-         "loesung": [
-          "Osten"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (30.11.): Norden, Süden, Osten, Westen."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Was ist das Gegenteil?",
-       "paare": [
-        [
-         "neu",
-         "alt"
-        ],
-        [
-         "teuer",
-         "billig"
-        ],
-        [
-         "der Tag",
-         "die Nacht"
-        ],
-        [
-         "mehr",
-         "weniger"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Spaß",
-     "titel": "Comic Con in Tokio: Fans im Kostüm",
-     "text": "In Japan gibt es dieses Wochenende ein großes Fest: die Comic Con in Tokio. Hier treffen sich Fans von Filmen, Serien und Comics. Viele Fans tragen ein Kostüm. Sie sehen aus wie Superhelden oder wie Figuren aus Anime. Auch Filmstars sind da. Das Fest dauert drei Tage: von Freitag bis Sonntag.",
-     "vokabeln": [
-      {
-       "de": "das Fest",
-       "im_text": "Fest",
-       "erkl": "eine Party oder Feier mit vielen Menschen"
-      },
-      {
-       "de": "der Fan",
-       "im_text": "Fans",
-       "erkl": "eine Person, die etwas sehr, sehr mag"
-      },
-      {
-       "de": "das Kostüm",
-       "im_text": "Kostüm",
-       "erkl": "besondere Kleidung, wie zu Halloween"
-      },
-      {
-       "de": "tragen",
-       "im_text": "tragen",
-       "erkl": "hier: Kleidung anhaben"
-      },
-      {
-       "de": "der Superheld",
-       "im_text": "Superhelden",
-       "erkl": "eine starke Figur mit besonderen Kräften, sie hilft anderen"
-      },
-      {
-       "de": "dauern",
-       "im_text": "dauert",
-       "erkl": "so lange geht etwas"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie lange dauert das Fest?",
-       "optionen": [
-        "einen Tag",
-        "drei Tage",
-        "eine Woche"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Viele Fans tragen ein Kostüm.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Comic Con ist in China.",
-       "richtig": false,
-       "erkl": "Sie ist in Japan, in Tokio."
-      },
-      {
-       "typ": "offen",
-       "frage": "An welchen Tagen ist das Fest?",
-       "loesung": "Von Freitag bis Sonntag."
-      }
-     ],
-     "diskussion": [
-      "Welches Kostüm möchtest du tragen?",
-      "Wer ist dein Lieblingsbrawler in Brawl Stars? Warum?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "empfehlen",
-       "anweisung": "Schreib die richtige Form von „empfehlen“.",
-       "items": [
-        {
-         "text": "Was ___ du mir als Kostüm? (du)",
-         "loesung": [
-          "empfiehlst"
-         ]
-        },
-        {
-         "text": "Ich ___ dir Brawl Stars. (ich)",
-         "loesung": [
-          "empfehle"
-         ]
-        },
-        {
-         "text": "Evan ___ seiner Mama einen Film. (er)",
-         "loesung": [
-          "empfiehlt"
-         ]
-        }
-       ],
-       "regel": "empfehlen: ich empfehle, du empfiehlst, er/sie empfiehlt, wir empfehlen."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "verboten oder erlaubt?",
-       "anweisung": "Was passt?",
-       "items": [
-        {
-         "text": "Auf der Comic Con ein Kostüm tragen ist …",
-         "optionen": [
-          "erlaubt",
-          "verboten"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Im Kino laut telefonieren ist …",
-         "optionen": [
-          "erlaubt",
-          "verboten"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Im Museum die Bilder anfassen ist …",
-         "optionen": [
-          "verboten",
-          "erlaubt"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "verboten = man darf es nicht. erlaubt = man darf es."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Farben (Wiederholung)",
-       "anweisung": "Welche Farbe?",
-       "items": [
-        {
-         "text": "Der König hat eine ___ Krone. (wie Gold)",
-         "loesung": [
-          "goldene"
-         ]
-        },
-        {
-         "text": "Die Banane ist ___.",
-         "loesung": [
-          "gelb"
-         ]
-        },
-        {
-         "text": "Der Himmel ist ___.",
-         "loesung": [
-          "blau"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (30.11.): Der König hat eine goldene Krone. die Farbe – die Farben."
-      }
      ]
     }
    ]

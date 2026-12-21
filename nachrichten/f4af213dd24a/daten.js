@@ -4,6 +4,915 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-21",
+   "nachrichten": [
+    {
+     "kategorie": "Welt",
+     "titel": "Frankreich: Protestbewegung verliert an Zulauf – aber nicht an Brisanz",
+     "text": "Am letzten Wochenende vor Weihnachten haben in Frankreich erneut Zehntausende Menschen gegen die hohen Lebenshaltungskosten protestiert. Nach Angaben des Innenministeriums gingen am Samstag landesweit rund 73.000 Menschen auf die Straße, etwa 5.500 davon in Paris. Innenminister Laurent Nuñez hatte vorab 70.000 Einsatzkräfte mobilisiert, da man eine Wiederholung der Ausschreitungen und Plünderungen vom Oktober befürchtete. In der Pariser Innenstadt sowie in mehreren anderen Städten waren Demonstrationszüge untersagt.\n\nDer Großteil der Kundgebungen, etwa in Marseille und Lyon, verlief friedlich; vereinzelt setzte die Polizei Tränengas ein. Dennoch nahmen die Behörden im Laufe des Tages 662 Personen fest. Was als Protest gegen gestiegene Preise begann, hat sich inzwischen zu einer breiteren Bewegung entwickelt, der sich auch Gewerkschaften und politische Aktivisten angeschlossen haben.\n\nAuffällig ist allerdings, dass die Beteiligung seit dem Höhepunkt im Oktober deutlich zurückgegangen ist. Für den Einzelhandel bleibt die Lage dennoch angespannt: Zahlreiche Geschäfte hatten ihre Schaufenster vorsorglich mit Holzplatten verbarrikadiert – und das mitten im Weihnachtsgeschäft, der wichtigsten Zeit des Jahres.",
+     "vokabeln": [
+      {
+       "de": "die Lebenshaltungskosten",
+       "im_text": "Lebenshaltungskosten",
+       "erkl": "alle Kosten für das tägliche Leben: Miete, Essen, Energie usw."
+      },
+      {
+       "de": "mobilisieren",
+       "im_text": "mobilisiert",
+       "erkl": "viele Menschen für eine Aufgabe zusammenholen und einsetzen"
+      },
+      {
+       "de": "die Ausschreitung",
+       "im_text": "Ausschreitungen",
+       "erkl": "gewalttätige Aktionen, zum Beispiel bei einer Demonstration"
+      },
+      {
+       "de": "untersagen",
+       "im_text": "untersagt",
+       "erkl": "offiziell verbieten"
+      },
+      {
+       "de": "verlaufen",
+       "im_text": "verlief",
+       "erkl": "hier: auf eine bestimmte Art passieren"
+      },
+      {
+       "de": "sich anschließen",
+       "im_text": "angeschlossen",
+       "erkl": "bei einer Gruppe oder Bewegung mitmachen"
+      },
+      {
+       "de": "verbarrikadieren",
+       "im_text": "verbarrikadiert",
+       "erkl": "etwas mit Brettern o. Ä. verschließen, damit niemand hineinkommt"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer hatte die Einsatzkräfte mobilisiert?",
+       "optionen": [
+        "der Präsident",
+        "Innenminister Laurent Nuñez",
+        "die Bürgermeisterin von Paris"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Beteiligung ist seit Oktober gestiegen.",
+       "richtig": false,
+       "erkl": "Sie ist deutlich zurückgegangen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Auch Gewerkschaften haben sich der Bewegung angeschlossen.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum ist die Lage für den Einzelhandel angespannt?",
+       "loesung": "Viele Geschäfte mussten ihre Schaufenster mitten im Weihnachtsgeschäft verbarrikadieren."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie viele Menschen demonstrierten in Paris?",
+         "etwa 5.500"
+        ],
+        [
+         "Wie viele Personen wurden festgenommen?",
+         "662"
+        ],
+        [
+         "Wo blieben die Kundgebungen friedlich?",
+         "etwa in Marseille und Lyon"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Lebenshaltungskosten",
+         "alle Kosten für das tägliche Leben: Miete, Essen, Energie usw."
+        ],
+        [
+         "mobilisieren",
+         "viele Menschen für eine Aufgabe zusammenholen und einsetzen"
+        ],
+        [
+         "die Ausschreitung",
+         "gewalttätige Aktionen, zum Beispiel bei einer Demonstration"
+        ],
+        [
+         "untersagen",
+         "offiziell verbieten"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Synonyme",
+       "anweisung": "Schreib ein Wort mit derselben Bedeutung.",
+       "items": [
+        {
+         "text": "untersagen = ___",
+         "loesung": [
+          "verbieten"
+         ]
+        },
+        {
+         "text": "vereinzelt = ___ (nur an wenigen Orten)",
+         "loesung": [
+          "manchmal",
+          "stellenweise",
+          "teilweise"
+         ]
+        },
+        {
+         "text": "zahlreich = ___",
+         "loesung": [
+          "viele"
+         ]
+        },
+        {
+         "text": "befürchten = Angst ___",
+         "loesung": [
+          "haben"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Verben mit Präpositionen",
+       "anweisung": "Schreib die Präposition.",
+       "items": [
+        {
+         "text": "Die Menschen protestieren ___ die hohen Preise.",
+         "loesung": [
+          "gegen"
+         ]
+        },
+        {
+         "text": "Viele Familien leiden ___ den gestiegenen Kosten.",
+         "loesung": [
+          "unter"
+         ]
+        },
+        {
+         "text": "Die Regierung reagierte ___ die Proteste mit einem Großaufgebot.",
+         "loesung": [
+          "auf"
+         ]
+        },
+        {
+         "text": "Gewerkschaften haben sich ___ der Bewegung beteiligt.",
+         "loesung": [
+          "an"
+         ]
+        }
+       ],
+       "regel": "protestieren gegen + Akk., leiden unter + Dat., reagieren auf + Akk., sich beteiligen an + Dat."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Präpositionen mit Genitiv",
+       "anweisung": "Wähle die passende Präposition.",
+       "items": [
+        {
+         "text": "… der Proteste blieben viele Schaufenster verbarrikadiert.",
+         "optionen": [
+          "Wegen",
+          "Trotz"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "… des Weihnachtsgeschäfts waren viele Läden zugenagelt.",
+         "optionen": [
+          "Wegen",
+          "Trotz"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "… des Tages stieg die Zahl der Festnahmen.",
+         "optionen": [
+          "Während",
+          "Statt"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "wegen, trotz, während, statt + Genitiv."
+      }
+     ],
+     "diskussion": [
+      "Ab wann ist Protest gegen eine Regierung legitim, und wo liegen die Grenzen?",
+      "Wie geht die Politik in Deutschland mit hohen Lebenshaltungskosten um?",
+      "Würdest du für ein soziales Anliegen auf die Straße gehen?"
+     ]
+    },
+    {
+     "kategorie": "Raumfahrt",
+     "titel": "Starship: Leck stoppt 16. Testflug",
+     "text": "Der mit Spannung erwartete 16. Testflug von SpaceX’ Starship ist am Sonntag noch während der Startvorbereitungen abgesagt worden. Zunächst sprach das Unternehmen auf X lediglich von einem „Problem am Boden“. Einem Bericht des Senders CNN zufolge trat beim Betanken der Rakete jedoch ein erhebliches Leck im bodenseitigen Treibstoffsystem auf, woraufhin die Flugkontrolleure den Vorgang abbrachen.\n\nFirmenchef Elon Musk führte in einem weiteren Beitrag zusätzliche Gründe an: fragwürdige Wetterbedingungen, Schiffe, die sich zu nah an der Flugbahn befanden, sowie Störungen an der Startrampe. Ein neuer Startversuch ist frühestens für Montag vorgesehen, möglicherweise auch erst für Dienstag.\n\nDas Starship gilt als Schlüsselprojekt für Musks Pläne, Menschen zum Mond und langfristig zum Mars zu bringen. Bei früheren Flügen ist es mehrfach gelungen, die untere Raketenstufe bei ihrer Rückkehr mit gewaltigen Greifarmen am Startturm aufzufangen. Beim 15. Testflug im November scheiterte dieses Manöver allerdings – umso genauer dürfte die Öffentlichkeit den nächsten Anlauf verfolgen.",
+     "vokabeln": [
+      {
+       "de": "mit Spannung erwartet",
+       "im_text": "Spannung",
+       "erkl": "Viele Menschen warten neugierig darauf."
+      },
+      {
+       "de": "lediglich",
+       "im_text": "lediglich",
+       "erkl": "nur"
+      },
+      {
+       "de": "erheblich",
+       "im_text": "erhebliches",
+       "erkl": "ziemlich groß, bedeutend"
+      },
+      {
+       "de": "anführen",
+       "im_text": "führte",
+       "erkl": "hier: als Grund oder Argument nennen"
+      },
+      {
+       "de": "vorsehen",
+       "im_text": "vorgesehen",
+       "erkl": "planen"
+      },
+      {
+       "de": "scheitern",
+       "im_text": "scheiterte",
+       "erkl": "keinen Erfolg haben"
+      },
+      {
+       "de": "der Anlauf",
+       "im_text": "Anlauf",
+       "erkl": "hier: ein Versuch"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Laut welchem Medium trat ein Leck auf?",
+       "optionen": [
+        "BBC",
+        "CNN",
+        "Le Monde"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Musk nannte ausschließlich das Leck als Grund.",
+       "richtig": false,
+       "erkl": "Er nannte auch Wetter, Schiffe und Störungen an der Startrampe."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Beim 15. Testflug scheiterte das Auffangen der unteren Stufe.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wofür gilt das Starship als Schlüsselprojekt?",
+       "loesung": "für Musks Pläne, Menschen zum Mond und langfristig zum Mars zu bringen"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "mit Spannung erwartet",
+         "Viele Menschen warten neugierig darauf."
+        ],
+        [
+         "lediglich",
+         "nur"
+        ],
+        [
+         "erheblich",
+         "ziemlich groß, bedeutend"
+        ],
+        [
+         "anführen",
+         "hier: als Grund oder Argument nennen"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Nominalisierung",
+       "anweisung": "Schreib das passende Nomen.",
+       "items": [
+        {
+         "text": "starten → der ___",
+         "loesung": [
+          "Start"
+         ]
+        },
+        {
+         "text": "versuchen → der ___",
+         "loesung": [
+          "Versuch"
+         ]
+        },
+        {
+         "text": "abbrechen → der ___",
+         "loesung": [
+          "Abbruch"
+         ]
+        },
+        {
+         "text": "berichten → der ___",
+         "loesung": [
+          "Bericht"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "gegenüber und Relativsätze mit wer/wem",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Den Fans ___ erklärte Musk die Verschiebung auf X.",
+         "loesung": [
+          "gegenüber"
+         ]
+        },
+        {
+         "text": "Wer ins All will, ___ braucht viel Geduld.",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "Wem die Raumfahrt gefällt, ___ wird dieser Flug interessieren.",
+         "loesung": [
+          "den"
+         ]
+        }
+       ],
+       "regel": "gegenüber steht oft nach dem Nomen (Dativ): den Fans gegenüber. Wer …, der … / Wem …, den …: Das zweite Pronomen richtet sich nach dem Verb im Hauptsatz."
+      }
+     ],
+     "diskussion": [
+      "Sollten private Firmen die Raumfahrt dominieren?",
+      "Welche Chancen und Risiken siehst du in bemannten Flügen zum Mars?"
+     ]
+    },
+    {
+     "kategorie": "Politik",
+     "titel": "Malaysia: Koalitionspartner kündigt Anwar die Gefolgschaft",
+     "text": "In Malaysia gerät die Regierung von Premierminister Anwar Ibrahim ins Wanken. Die Koalition Barisan Nasional (BN), zu der die traditionsreiche Partei UMNO gehört, hat Anwar das Vertrauen entzogen und sich aus der sogenannten Einheitsregierung zurückgezogen. Sämtliche BN-Minister und stellvertretenden Minister sind inzwischen von ihren Ämtern zurückgetreten. Für Anwar, der seit 2022 an der Spitze einer Einheitsregierung aus mehreren politischen Lagern steht, ist das ein schwerer Rückschlag.\n\nBN-Chef Ahmad Zahid Hamidi begründete den Bruch damit, dass Anwar bei der Besetzung von Kabinettsposten gegen die Koalitionsvereinbarung von 2022 verstoßen habe. Diese sieht vor, dass solche Entscheidungen von den Spitzen aller Partner gemeinsam getroffen werden. Bereits zuvor hatten Verbündete Bedenken wegen Korruptionsvorwürfen und der Rücknahme demokratischer Reformen geäußert.\n\nDie Folgen sind beträchtlich: Ohne BN verfügt Anwar nicht mehr über die Zweidrittelmehrheit, die für Verfassungsänderungen nötig ist – darunter die geplante Begrenzung der Amtszeit des Premierministers. Beobachter halten eine vorgezogene Neuwahl für möglich. Eine offizielle Reaktion Anwars stand zunächst noch aus.",
+     "vokabeln": [
+      {
+       "de": "ins Wanken geraten",
+       "im_text": "Wanken",
+       "erkl": "unsicher werden, fast fallen"
+      },
+      {
+       "de": "sich zurückziehen",
+       "im_text": "zurückgezogen",
+       "erkl": "eine Gruppe oder ein Projekt verlassen"
+      },
+      {
+       "de": "verstoßen gegen",
+       "im_text": "verstoßen",
+       "erkl": "eine Regel oder einen Vertrag nicht beachten"
+      },
+      {
+       "de": "die Bedenken",
+       "im_text": "Bedenken",
+       "erkl": "Zweifel, Sorgen"
+      },
+      {
+       "de": "äußern",
+       "im_text": "geäußert",
+       "erkl": "sagen, ausdrücken"
+      },
+      {
+       "de": "verfügen über",
+       "im_text": "verfügt",
+       "erkl": "haben, besitzen"
+      },
+      {
+       "de": "ausstehen",
+       "im_text": "stand zunächst noch aus",
+       "erkl": "noch nicht da sein, noch fehlen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Welche Partei gehört zu Barisan Nasional?",
+       "optionen": [
+        "UMNO",
+        "die CDU",
+        "die Labour Party"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Koalitionsvereinbarung sieht gemeinsame Personalentscheidungen vor.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Anwar kann Verfassungsänderungen jetzt problemlos beschließen.",
+       "richtig": false,
+       "erkl": "Ihm fehlt die Zweidrittelmehrheit."
+      },
+      {
+       "typ": "offen",
+       "frage": "Welche Bedenken hatten Verbündete schon vorher geäußert?",
+       "loesung": "Bedenken wegen Korruptionsvorwürfen und der Rücknahme demokratischer Reformen"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "ins Wanken geraten",
+         "unsicher werden, fast fallen"
+        ],
+        [
+         "sich zurückziehen",
+         "eine Gruppe oder ein Projekt verlassen"
+        ],
+        [
+         "verstoßen gegen",
+         "eine Regel oder einen Vertrag nicht beachten"
+        ],
+        [
+         "die Bedenken",
+         "Zweifel, Sorgen"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Lückentext",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Die Regierung gerät ins ___.",
+         "loesung": [
+          "Wanken"
+         ]
+        },
+        {
+         "text": "Anwar habe gegen die Vereinbarung ___.",
+         "loesung": [
+          "verstoßen"
+         ]
+        },
+        {
+         "text": "Verbündete hatten schon vorher ___ geäußert.",
+         "loesung": [
+          "Bedenken"
+         ]
+        },
+        {
+         "text": "Ohne BN ___ Anwar nicht mehr über eine Zweidrittelmehrheit.",
+         "loesung": [
+          "verfügt"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Präpositionen mit Genitiv",
+       "anweisung": "Wähle die passende Präposition.",
+       "items": [
+        {
+         "text": "… des Streits um Ministerposten verließ BN die Regierung.",
+         "optionen": [
+          "Trotz",
+          "Wegen"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "… einer Einigung droht nun eine Neuwahl.",
+         "optionen": [
+          "Statt",
+          "Wegen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "… der nächsten Wochen könnte sich viel ändern.",
+         "optionen": [
+          "Innerhalb",
+          "Trotz"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "wegen, statt, innerhalb, trotz + Genitiv."
+      }
+     ],
+     "diskussion": [
+      "Was macht eine Koalition stabil?",
+      "Sollte es überall eine Begrenzung der Amtszeit für Regierungschefs geben?"
+     ]
+    },
+    {
+     "kategorie": "Wirtschaft",
+     "titel": "Ardo-Werksschließung: Sozialplan nach zähem Ringen",
+     "text": "Der belgische Tiefkühlgemüse-Konzern Ardo schließt sein Werk im niederösterreichischen Groß-Enzersdorf Ende August 2027. Von der Entscheidung, die das Unternehmen im September bekanntgab, sind rund 190 Beschäftigte sowie etwa 50 Leiharbeitskräfte betroffen. Doch die Folgen reichen weiter: Das Werk im Marchfeld verarbeitet Gemüse zahlreicher Landwirte aus der Region, denen nun ein zentraler Abnehmer wegbricht. Zudem produziert Ardo unter anderem für bekannte Marken und große Handelsketten.\n\nDie Verhandlungen über einen Sozialplan gestalteten sich zäh. Nach mehreren ergebnislosen Runden riefen die Gewerkschaften PRO-GE und GPA im November zu einer Kundgebung vor dem Werk auf; zwischenzeitlich beschäftigte die Auseinandersetzung sogar das Landesgericht Korneuburg. Ende November signalisierte das Management schließlich, sein Angebot nachbessern zu wollen. Am Montag soll der Sozialplan nun offiziell präsentiert werden.\n\nDer Fall wirft ein Schlaglicht auf die Frage, wie abhängig regionale Landwirtschaft von wenigen industriellen Abnehmern ist – und darauf, wie viel Verantwortung internationale Konzerne gegenüber einem Standort und seinen Menschen tragen.",
+     "vokabeln": [
+      {
+       "de": "bekanntgeben",
+       "im_text": "bekanntgab",
+       "erkl": "öffentlich mitteilen"
+      },
+      {
+       "de": "wegbrechen",
+       "im_text": "wegbricht",
+       "erkl": "plötzlich verloren gehen"
+      },
+      {
+       "de": "zäh",
+       "im_text": "zäh",
+       "erkl": "hier: langsam und schwierig"
+      },
+      {
+       "de": "ergebnislos",
+       "im_text": "ergebnislosen",
+       "erkl": "ohne Ergebnis"
+      },
+      {
+       "de": "aufrufen zu",
+       "im_text": "riefen",
+       "erkl": "Menschen bitten, bei etwas mitzumachen"
+      },
+      {
+       "de": "nachbessern",
+       "im_text": "nachbessern",
+       "erkl": "etwas verbessern, nachdem es kritisiert wurde"
+      },
+      {
+       "de": "ein Schlaglicht werfen auf",
+       "im_text": "Schlaglicht",
+       "erkl": "ein Problem deutlich sichtbar machen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Welche Gewerkschaften riefen zur Kundgebung auf?",
+       "optionen": [
+        "ver.di und IG Metall",
+        "PRO-GE und GPA",
+        "CGT und CFDT"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Werk schließt noch 2026.",
+       "richtig": false,
+       "erkl": "Es schließt Ende August 2027."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Auch Landwirte aus der Region sind betroffen.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was signalisierte das Management Ende November?",
+       "loesung": "dass es sein Angebot nachbessern will"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "bekanntgeben",
+         "öffentlich mitteilen"
+        ],
+        [
+         "wegbrechen",
+         "plötzlich verloren gehen"
+        ],
+        [
+         "zäh",
+         "hier: langsam und schwierig"
+        ],
+        [
+         "ergebnislos",
+         "ohne Ergebnis"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Lückentext",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Den Landwirten ___ ein zentraler Abnehmer weg.",
+         "loesung": [
+          "bricht"
+         ]
+        },
+        {
+         "text": "Die Verhandlungen gestalteten sich ___.",
+         "loesung": [
+          "zäh"
+         ]
+        },
+        {
+         "text": "Nach mehreren ___ Runden gab es eine Kundgebung.",
+         "loesung": [
+          "ergebnislosen"
+         ]
+        },
+        {
+         "text": "Das Management wollte sein Angebot ___.",
+         "loesung": [
+          "nachbessern"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Verben mit Präpositionen",
+       "anweisung": "Schreib die Präposition.",
+       "items": [
+        {
+         "text": "Die Beschäftigten kämpfen ___ einen fairen Sozialplan.",
+         "loesung": [
+          "um",
+          "für"
+         ]
+        },
+        {
+         "text": "Die Gewerkschaften riefen ___ einer Kundgebung auf.",
+         "loesung": [
+          "zu"
+         ]
+        },
+        {
+         "text": "Viele Bauern sind ___ Ardo abhängig.",
+         "loesung": [
+          "von"
+         ]
+        },
+        {
+         "text": "Den Beschäftigten ___ hat die Firma eine Verantwortung.",
+         "loesung": [
+          "gegenüber"
+         ]
+        }
+       ],
+       "regel": "kämpfen um/für + Akk., aufrufen zu + Dat., abhängig sein von + Dat., jemandem gegenüber (Dativ, oft nachgestellt)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (05.12.)",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Viele Beschäftigte ___ sich um ihre Zukunft. (sorgen)",
+         "loesung": [
+          "sorgen"
+         ]
+        },
+        {
+         "text": "Die Gewerkschaft könnte eine ___ einreichen. (Nomen zu „sich beschweren“)",
+         "loesung": [
+          "Beschwerde"
+         ]
+        },
+        {
+         "text": "Ein Sozialplan ist in Österreich ___ geregelt. (Adjektiv zu „das Gesetz“)",
+         "loesung": [
+          "gesetzlich"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (05.12.): sich Sorgen machen um / sich sorgen um; sich beschweren – die Beschwerde; das Gesetz – gesetzlich."
+      }
+     ],
+     "diskussion": [
+      "Welche Verantwortung haben internationale Konzerne gegenüber einer Region?",
+      "Wie sollte ein fairer Sozialplan aussehen?"
+     ]
+    },
+    {
+     "kategorie": "Bildung",
+     "titel": "Energiekrise im Iran: Schulen und Behörden erneut geschlossen",
+     "text": "Der Iran steckt mitten im Winter in einer schweren Energiekrise. Laut Staatsfernsehen sollen am Dienstag landesweit Behörden, staatliche Einrichtungen und Schulen für einen Tag geschlossen bleiben, um Energie zu sparen. Es ist nicht die erste Maßnahme dieser Art: Bereits Anfang Dezember hatte die Regierung öffentliche Einrichtungen tageweise geschlossen; in Teheran und in den meisten Provinzen wurden die Schulen bis zum 21. Dezember auf Online-Unterricht umgestellt.\n\nNach Angaben der Regierungssprecherin Fatemeh Mohajerani muss der Energieverbrauch um rund 20 Prozent sinken, um Versorgungsunterbrechungen zu verhindern. Die nationale Gasgesellschaft macht Schäden an vier Aufbereitungsanlagen verantwortlich, die im Krieg mit den USA und Israel beschädigt worden seien. Das wiegt schwer, denn laut der Internationalen Energieagentur stammen rund 70 Prozent des iranischen Energiemixes aus Erdgas.\n\nDie Engpässe treffen auch die Wirtschaft: Einige Fabriken erhalten weniger Gas, aus der Zement- und der Petrochemiebranche wird über Produktionsausfälle berichtet. Für Millionen Schülerinnen und Schüler bedeutet die Krise erneut Unterricht unter erschwerten Bedingungen.",
+     "vokabeln": [
+      {
+       "de": "die Einrichtung",
+       "im_text": "Einrichtungen",
+       "erkl": "eine Institution, zum Beispiel ein Amt oder eine Schule"
+      },
+      {
+       "de": "umstellen auf",
+       "im_text": "umgestellt",
+       "erkl": "von einer Methode zu einer anderen wechseln"
+      },
+      {
+       "de": "die Versorgungsunterbrechung",
+       "im_text": "Versorgungsunterbrechungen",
+       "erkl": "eine Zeit, in der Strom oder Gas nicht geliefert wird"
+      },
+      {
+       "de": "verantwortlich machen",
+       "im_text": "verantwortlich",
+       "erkl": "sagen, dass jemand oder etwas schuld ist"
+      },
+      {
+       "de": "schwer wiegen",
+       "im_text": "wiegt schwer",
+       "erkl": "sehr wichtig sein, große Folgen haben"
+      },
+      {
+       "de": "der Engpass",
+       "im_text": "Engpässe",
+       "erkl": "Es gibt zu wenig von etwas."
+      },
+      {
+       "de": "erschwert",
+       "im_text": "erschwerten",
+       "erkl": "schwieriger gemacht"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Um wie viel Prozent muss der Energieverbrauch laut Regierung sinken?",
+       "optionen": [
+        "um 5 Prozent",
+        "um 20 Prozent",
+        "um 70 Prozent"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Erdgas spielt im iranischen Energiemix kaum eine Rolle.",
+       "richtig": false,
+       "erkl": "Rund 70 Prozent stammen aus Erdgas."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Auch Fabriken bekommen weniger Gas.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie wurde in Teheran bis zum 21. Dezember unterrichtet?",
+       "loesung": "online (Online-Unterricht)"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Einrichtung",
+         "eine Institution, zum Beispiel ein Amt oder eine Schule"
+        ],
+        [
+         "umstellen auf",
+         "von einer Methode zu einer anderen wechseln"
+        ],
+        [
+         "die Versorgungsunterbrechung",
+         "eine Zeit, in der Strom oder Gas nicht geliefert wird"
+        ],
+        [
+         "verantwortlich machen",
+         "sagen, dass jemand oder etwas schuld ist"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Lückentext",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Behörden und staatliche ___ bleiben geschlossen.",
+         "loesung": [
+          "Einrichtungen"
+         ]
+        },
+        {
+         "text": "Die Schulen wurden auf Online-Unterricht ___.",
+         "loesung": [
+          "umgestellt"
+         ]
+        },
+        {
+         "text": "Die Gasgesellschaft macht Schäden an Anlagen ___.",
+         "loesung": [
+          "verantwortlich"
+         ]
+        },
+        {
+         "text": "Die ___ treffen auch die Wirtschaft.",
+         "loesung": [
+          "Engpässe"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Präpositionen mit Genitiv",
+       "anweisung": "Wähle die passende Präposition.",
+       "items": [
+        {
+         "text": "… der Energiekrise bleiben die Schulen geschlossen.",
+         "optionen": [
+          "Wegen",
+          "Trotz"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "… eines normalen Schultags gibt es Online-Unterricht.",
+         "optionen": [
+          "Wegen",
+          "Statt"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "… der Schließung lernen viele Kinder zu Hause.",
+         "optionen": [
+          "Während",
+          "Trotz"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "wegen, statt, während, trotz + Genitiv."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "wer …, der … / wem …, der …",
+       "anweisung": "Schreib das fehlende Pronomen.",
+       "items": [
+        {
+         "text": "Wer zu Hause lernt, ___ braucht stabiles Internet.",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "Wem die Energie fehlt, ___ muss sparen.",
+         "loesung": [
+          "der"
+         ]
+        }
+       ],
+       "regel": "Das zweite Pronomen richtet sich nach dem Verb im Hauptsatz: „brauchen“ und „müssen“ brauchen ein Subjekt (Nominativ) → der."
+      }
+     ],
+     "diskussion": [
+      "Wie sinnvoll ist Online-Unterricht in Krisenzeiten?",
+      "Was kann ein Land tun, um nicht von einem einzigen Energieträger abhängig zu sein?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-20",
    "nachrichten": [
     {
@@ -1815,947 +2724,6 @@ window.NACHRICHTEN = {
      "diskussion": [
       "Sollten Städte nachts weniger Licht nutzen, um Lichtverschmutzung zu verringern?",
       "Welche Rolle spielt der Sternenhimmel in Religion und Kultur?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-13",
-   "nachrichten": [
-    {
-     "kategorie": "Welt",
-     "titel": "USA: Shutdown in letzter Minute abgewendet",
-     "text": "In den USA ist ein sogenannter Shutdown, also ein teilweiser Stillstand der Bundesverwaltung, knapp verhindert worden. Am Freitagabend stimmte der Senat mit 82 zu 14 Stimmen für einen Übergangshaushalt – rund drei Stunden, bevor das Geld für viele Behörden ausgelaufen wäre. Das Repräsentantenhaus hatte dem Gesetz bereits am Mittwoch mit deutlicher Mehrheit zugestimmt. Am Samstag unterzeichnete Präsident Donald Trump den Beschluss.\n\nDamit sind die meisten Bundesbehörden bis zum 19. März 2027 finanziert. Die Ausgaben bleiben weitgehend auf dem bisherigen Niveau. Für einige Bereiche, etwa den Bau militärischer Anlagen und die Versorgung von Kriegsveteranen, gilt der Haushalt sogar bis September 2027.\n\nGelöst ist der Streit damit allerdings nicht, sondern nur vertagt. Zwischen den Demokraten und der Regierung Trump gibt es weiterhin große Meinungsverschiedenheiten. Beobachter rechnen deshalb damit, dass im März die nächste harte Auseinandersetzung um das Budget beginnt. Für Millionen Staatsbedienstete bedeutet die Einigung zumindest vorerst Sicherheit: Sie bekommen auch über die Feiertage ihr Gehalt.",
-     "vokabeln": [
-      {
-       "de": "der Stillstand",
-       "im_text": "Stillstand",
-       "erkl": "Zustand, in dem nichts mehr funktioniert oder weitergeht"
-      },
-      {
-       "de": "auslaufen",
-       "im_text": "ausgelaufen",
-       "erkl": "hier: zu Ende gehen, nicht mehr gültig sein (z. B. Geld, ein Vertrag)"
-      },
-      {
-       "de": "der Übergangshaushalt",
-       "im_text": "Übergangshaushalt",
-       "erkl": "ein Budget nur für eine kurze Zeit, bis es eine dauerhafte Lösung gibt"
-      },
-      {
-       "de": "unterzeichnen",
-       "im_text": "unterzeichnete",
-       "erkl": "offiziell unterschreiben"
-      },
-      {
-       "de": "vertagen",
-       "im_text": "vertagt",
-       "erkl": "auf einen späteren Zeitpunkt verschieben"
-      },
-      {
-       "de": "die Meinungsverschiedenheit",
-       "im_text": "Meinungsverschiedenheiten",
-       "erkl": "Situation, in der Menschen unterschiedliche Ansichten haben"
-      },
-      {
-       "de": "der/die Staatsbedienstete",
-       "im_text": "Staatsbedienstete",
-       "erkl": "Person, die für den Staat arbeitet"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Bis wann sind die meisten Bundesbehörden jetzt finanziert?",
-       "optionen": [
-        "bis Ende Dezember 2026",
-        "bis zum 19. März 2027",
-        "bis September 2028"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Senat stimmte erst nach Ablauf der Frist ab.",
-       "richtig": false,
-       "erkl": "Er stimmte rund drei Stunden vor Ablauf der Frist ab."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Repräsentantenhaus hatte schon vor dem Senat zugestimmt.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist der Streit laut Text nur vertagt?",
-       "loesung": "Weil es weiter große Meinungsverschiedenheiten gibt und im März die nächste Auseinandersetzung um das Budget erwartet wird."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer unterzeichnete das Gesetz?",
-         "Präsident Trump"
-        ],
-        [
-         "Mit welchem Ergebnis stimmte der Senat ab?",
-         "82 zu 14"
-        ],
-        [
-         "Für welche Bereiche gilt der Haushalt bis September 2027?",
-         "z. B. militärische Bauten und Veteranen"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Sollte eine Regierung automatisch weiterarbeiten dürfen, wenn kein Haushalt beschlossen ist?",
-      "Wie wird in deinem Herkunftsland über den Staatshaushalt entschieden?"
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Verben mit Präposition",
-       "anweisung": "Welche Präposition gehört zum Verb?",
-       "paare": [
-        [
-         "stimmen",
-         "für + Akkusativ"
-        ],
-        [
-         "sich einigen",
-         "auf + Akkusativ"
-        ],
-        [
-         "rechnen",
-         "mit + Dativ"
-        ],
-        [
-         "sich streiten",
-         "über + Akkusativ"
-        ]
-       ],
-       "regel": "Der Senat stimmte für den Haushalt. Beide Seiten einigten sich auf einen Kompromiss. Beobachter rechnen mit neuem Streit. Sie streiten über das Budget."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Präpositionen mit Genitiv",
-       "anweisung": "Ergänze die passende Präposition.",
-       "items": [
-        {
-         "text": "___ der langen Verhandlungen gab es am Ende eine Einigung. (Gegensatz)",
-         "loesung": [
-          "Trotz"
-         ]
-        },
-        {
-         "text": "___ des Streits um das Budget drohte ein Shutdown. (Grund)",
-         "loesung": [
-          "Wegen",
-          "Aufgrund"
-         ]
-        },
-        {
-         "text": "Der Senat stimmte ___ der letzten drei Stunden vor Fristende ab. (zeitlich)",
-         "loesung": [
-          "innerhalb",
-          "während"
-         ]
-        }
-       ],
-       "regel": "Präpositionen mit Genitiv: wegen, aufgrund, trotz, während, innerhalb, statt."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: Verb → Nomen",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "unterzeichnen → die ___",
-         "loesung": [
-          "Unterzeichnung"
-         ]
-        },
-        {
-         "text": "verhindern → die ___",
-         "loesung": [
-          "Verhinderung"
-         ]
-        },
-        {
-         "text": "zustimmen → die ___",
-         "loesung": [
-          "Zustimmung"
-         ]
-        },
-        {
-         "text": "verwalten → die ___",
-         "loesung": [
-          "Verwaltung"
-         ]
-        }
-       ],
-       "regel": "Viele Verben bilden Nomen auf -ung. Sie sind immer feminin: die Zustimmung."
-      }
-     ]
-    },
-    {
-     "kategorie": "Asien",
-     "titel": "Malaysia: Neue Bahnstrecke an der Ostküste eröffnet",
-     "text": "In Malaysia ist am Samstag eine neue Bahnstrecke in Betrieb gegangen. Der erste Personenzug der sogenannten East Coast Rail Link fuhr zwischen Kota Bharu im Nordosten des Landes und Gombak am Rand der Hauptstadt Kuala Lumpur. Premierminister Anwar Ibrahim eröffnete die Strecke gemeinsam mit einem Vertreter Chinas.\n\nDas Projekt kostet umgerechnet rund 18 Milliarden US-Dollar und wird zu einem großen Teil von China finanziert. Es gilt als wichtiges Vorhaben der chinesischen Initiative „Neue Seidenstraße“. Vor einigen Jahren lag es zeitweise sogar auf Eis, wurde dann aber neu verhandelt und fortgesetzt.\n\nFür Reisende bringt die Strecke einen deutlichen Zeitgewinn: Statt rund sieben Stunden mit dem Auto braucht man mit dem Zug nur noch etwa vier Stunden. Von Montag bis Donnerstag fahren täglich zwölf Züge, von Freitag bis Sonntag sechzehn. Ein zweiter Abschnitt bis zur Westküste soll in den kommenden Jahren folgen. Manche Beobachter sehen die hohen Schulden gegenüber China allerdings seit Langem mit Sorge.",
-     "vokabeln": [
-      {
-       "de": "in Betrieb gehen",
-       "im_text": "in Betrieb",
-       "erkl": "anfangen zu funktionieren und benutzt zu werden"
-      },
-      {
-       "de": "der Vertreter",
-       "im_text": "Vertreter",
-       "erkl": "Person, die für jemand anderen (z. B. ein Land) spricht und handelt"
-      },
-      {
-       "de": "umgerechnet",
-       "im_text": "umgerechnet",
-       "erkl": "in eine andere Währung oder Einheit übertragen"
-      },
-      {
-       "de": "das Vorhaben",
-       "im_text": "Vorhaben",
-       "erkl": "ein Plan, ein Projekt"
-      },
-      {
-       "de": "auf Eis liegen",
-       "im_text": "auf Eis",
-       "erkl": "vorübergehend gestoppt sein"
-      },
-      {
-       "de": "der Zeitgewinn",
-       "im_text": "Zeitgewinn",
-       "erkl": "man spart Zeit, weil etwas schneller geht"
-      },
-      {
-       "de": "der Abschnitt",
-       "im_text": "Abschnitt",
-       "erkl": "ein Teil einer Strecke oder eines Textes"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie lange dauert die Fahrt mit dem Zug ungefähr?",
-       "optionen": [
-        "etwa zwei Stunden",
-        "etwa vier Stunden",
-        "etwa sieben Stunden"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Projekt wird vor allem von Japan finanziert.",
-       "richtig": false,
-       "erkl": "Es wird zu einem großen Teil von China finanziert."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Von Freitag bis Sonntag fahren mehr Züge als unter der Woche.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was ist mit dem zweiten Abschnitt geplant?",
-       "loesung": "Er soll in den kommenden Jahren bis zur Westküste folgen."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer eröffnete die Strecke?",
-         "Anwar Ibrahim und ein Vertreter Chinas"
-        ],
-        [
-         "Wie viel kostet das Projekt?",
-         "rund 18 Milliarden US-Dollar"
-        ],
-        [
-         "Wo endet die Strecke bisher?",
-         "in Gombak bei Kuala Lumpur"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Sind große Infrastrukturprojekte mit ausländischem Geld eher eine Chance oder ein Risiko?",
-      "Wie wichtig ist dir eine gute Bahnverbindung bei der Wahl deines Wohnorts?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "gegenüber",
-       "anweisung": "Ergänze das Wort in Klammern mit „gegenüber“ in der richtigen Form.",
-       "items": [
-        {
-         "text": "Viele Bürger sind ___ skeptisch. (das Projekt)",
-         "loesung": [
-          "dem Projekt gegenüber",
-          "gegenüber dem Projekt"
-         ]
-        },
-        {
-         "text": "Die Kritiker sind ___ misstrauisch. (die Regierung)",
-         "loesung": [
-          "der Regierung gegenüber",
-          "gegenüber der Regierung"
-         ]
-        },
-        {
-         "text": "Die Bahn hat ___ eine große Verantwortung. (die Reisenden)",
-         "loesung": [
-          "den Reisenden gegenüber",
-          "gegenüber den Reisenden"
-         ]
-        },
-        {
-         "text": "Der Minister war ___ sehr freundlich. (er)",
-         "loesung": [
-          "ihm gegenüber"
-         ]
-        }
-       ],
-       "regel": "gegenüber + Dativ. Bei Nomen steht es vor oder nach dem Nomen (gegenüber dem Projekt / dem Projekt gegenüber). Bei Pronomen steht es immer danach: ihm gegenüber."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Verben mit Präposition",
-       "anweisung": "Welche Präposition gehört zum Verb?",
-       "paare": [
-        [
-         "hinweisen",
-         "auf + Akkusativ"
-        ],
-        [
-         "sich beteiligen",
-         "an + Dativ"
-        ],
-        [
-         "abhängen",
-         "von + Dativ"
-        ],
-        [
-         "sich sorgen",
-         "um + Akkusativ"
-        ]
-       ],
-       "regel": "Wiederholung (05.12.): Ich sorge mich um meine Schüler. Außerdem: Kritiker weisen auf die Schulden hin. Der Erfolg hängt von den Fahrgästen ab."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wörter aus dem Text",
-       "anweisung": "Wähle das passende Wort.",
-       "items": [
-        {
-         "text": "Die Strecke ist seit Samstag in …",
-         "optionen": [
-          "Arbeit",
-          "Betrieb",
-          "Bewegung"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Das Projekt lag zeitweise auf …",
-         "optionen": [
-          "Eis",
-          "Schnee",
-          "Wasser"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der Zug bringt einen deutlichen Zeit…",
-         "optionen": [
-          "punkt",
-          "verlust",
-          "gewinn"
-         ],
-         "richtig": 2
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Gesellschaft",
-     "titel": "„Anpassungskrise“ ist das Wort des Jahres",
-     "text": "Die Gesellschaft für deutsche Sprache (GfdS) hat am Freitag in Wiesbaden ihr Wort des Jahres 2026 bekannt gegeben: „Anpassungskrise“. Nach Ansicht der Jury beschreibt der Begriff treffend, womit sich viele Menschen in Deutschland derzeit konfrontiert sehen. Als Beispiele nennt die GfdS die alternde Gesellschaft, den technologischen Wandel und die steigenden Lebenshaltungskosten. Das Wort verbindet zwei Gedanken: Man muss sich ständig an Neues anpassen, und dieser Prozess fühlt sich für viele wie eine Krise an.\n\nAuf den zweiten Platz wählte die Jury den Ausdruck „digitale Gewalt“, Platz drei belegte die „Brandmauer“. Insgesamt umfasst die Liste zehn Begriffe. Für die Auswahl wurden mehrere Tausend Vorschläge aus Medien und Einsendungen gesichtet. Entscheidend ist dabei nicht, wie oft ein Wort benutzt wurde, sondern wie bedeutsam und populär es im Laufe des Jahres war.\n\nIm vergangenen Jahr hatte die GfdS „KI-Ära“ gekürt. Die Wahl ist seit Jahrzehnten eine feste Tradition und soll zeigen, welche Themen die öffentliche Debatte besonders geprägt haben.",
-     "vokabeln": [
-      {
-       "de": "bekannt geben",
-       "im_text": "bekannt gegeben",
-       "erkl": "offiziell mitteilen"
-      },
-      {
-       "de": "treffend",
-       "im_text": "treffend",
-       "erkl": "sehr passend, genau richtig formuliert"
-      },
-      {
-       "de": "sich mit etwas konfrontiert sehen",
-       "im_text": "konfrontiert",
-       "erkl": "einer Schwierigkeit gegenüberstehen"
-      },
-      {
-       "de": "der Wandel",
-       "im_text": "Wandel",
-       "erkl": "eine langsame, große Veränderung"
-      },
-      {
-       "de": "die Lebenshaltungskosten",
-       "im_text": "Lebenshaltungskosten",
-       "erkl": "das Geld, das man für Wohnen, Essen usw. braucht"
-      },
-      {
-       "de": "sichten",
-       "im_text": "gesichtet",
-       "erkl": "hier: prüfen und ordnen"
-      },
-      {
-       "de": "küren",
-       "im_text": "gekürt",
-       "erkl": "feierlich auswählen, zum Sieger erklären"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Welcher Begriff kam auf Platz zwei?",
-       "optionen": [
-        "Brandmauer",
-        "digitale Gewalt",
-        "KI-Ära"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Wort des Jahres ist das Wort, das am häufigsten benutzt wurde.",
-       "richtig": false,
-       "erkl": "Entscheidend sind Bedeutung und Popularität, nicht die Häufigkeit."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Jury hat mehrere Tausend Vorschläge geprüft.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Welche Beispiele nennt die GfdS für die Herausforderungen?",
-       "loesung": "Die alternde Gesellschaft, den technologischen Wandel und die steigenden Lebenshaltungskosten."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo wurde das Wort bekannt gegeben?",
-         "in Wiesbaden"
-        ],
-        [
-         "Was war das Wort des Jahres 2025?",
-         "KI-Ära"
-        ],
-        [
-         "Wie viele Begriffe stehen auf der Liste?",
-         "zehn"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welches Wort würdest du für dein persönliches Jahr 2026 wählen?",
-      "Erlebst du die vielen Veränderungen eher als Krise oder als Chance?",
-      "Welche Wörter hast du in Deutschland in diesem Jahr besonders oft gehört?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wer …, der … / Wem …, der …",
-       "anweisung": "Ergänze Wer, Wen oder Wem.",
-       "items": [
-        {
-         "text": "___ sich ständig an Neues anpassen muss, der fühlt sich oft erschöpft.",
-         "loesung": [
-          "Wer"
-         ]
-        },
-        {
-         "text": "___ die hohen Preise Sorgen machen, der spart beim Einkaufen.",
-         "loesung": [
-          "Wem"
-         ]
-        },
-        {
-         "text": "___ man nach dem Wort des Jahres fragt, der nennt oft etwas Überraschendes.",
-         "loesung": [
-          "Wen"
-         ]
-        }
-       ],
-       "regel": "Das Fragewort richtet sich nach dem Verb im ersten Teil: Wer (Nominativ), Wen (Akkusativ: jemanden fragen), Wem (Dativ: jemandem Sorgen machen)."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Verben mit Präposition",
-       "anweisung": "Welche Präposition passt?",
-       "paare": [
-        [
-         "sich anpassen",
-         "an + Akkusativ"
-        ],
-        [
-         "konfrontiert sein",
-         "mit + Dativ"
-        ],
-        [
-         "abstimmen",
-         "über + Akkusativ"
-        ],
-        [
-         "sich fürchten",
-         "vor + Dativ"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: Adjektiv → Nomen",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "bedeutsam → die ___",
-         "loesung": [
-          "Bedeutsamkeit"
-         ]
-        },
-        {
-         "text": "populär → die ___",
-         "loesung": [
-          "Popularität"
-         ]
-        },
-        {
-         "text": "öffentlich → die ___",
-         "loesung": [
-          "Öffentlichkeit"
-         ]
-        }
-       ],
-       "regel": "-keit oft nach -sam, -lich, -ig, -bar; Fremdwörter oft auf -ität. Alle sind feminin."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung: Wörter aus der Stunde",
-       "anweisung": "Ergänze das passende Wort.",
-       "items": [
-        {
-         "text": "Für manche ist der technologische Wandel ___. (Wort aus der Stunde: macht Angst)",
-         "loesung": [
-          "angsteinflößend",
-          "angstmachend"
-         ]
-        },
-        {
-         "text": "Viele Menschen ___ sich über die hohen Preise. (sich beschweren)",
-         "loesung": [
-          "beschweren"
-         ]
-        },
-        {
-         "text": "In der Mensa hat er sich schnell ___ einem Kommilitonen angefreundet.",
-         "loesung": [
-          "mit"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (05.12.): angsteinflößend; sich beschweren über + Akk. → die Beschwerde; sich mit jemandem (+ Dat.) anfreunden."
-      }
-     ]
-    },
-    {
-     "kategorie": "Gesundheit",
-     "titel": "Pflegereform: Bundestag beschließt erste Stufe",
-     "text": "Nach monatelangem Ringen hat der Bundestag am Freitag die erste Stufe der Pflegereform beschlossen. Für das sogenannte Pflegeneuordnungsgesetz stimmten 305 Abgeordnete, 269 stimmten dagegen, eine Person enthielt sich. Zuvor hatten sich Union und SPD noch auf mehrere Änderungen am Entwurf geeinigt.\n\nDas wichtigste Ziel der Koalition ist es, die Finanzen der Pflegeversicherung zu stabilisieren. Die Kassen stehen seit Längerem unter Druck, weil immer mehr Menschen Pflege brauchen und die Kosten steigen. Nach Angaben des Gesundheitsministeriums ist die Versorgung ab dem 1. Januar 2027 damit wieder gesichert.\n\nFür Betroffene ändert sich einiges: Neu geregelt werden unter anderem die Einstufung in Pflegegrade sowie Leistungen für die Pflege zu Hause, etwa die Verhinderungspflege. Sie hilft, wenn pflegende Angehörige selbst eine Pause brauchen oder krank sind. Das knappe Ergebnis der Abstimmung zeigt, wie umstritten die Reform ist. Als Nächstes muss sich noch der Bundesrat mit dem Gesetz befassen, bevor es in Kraft treten kann.",
-     "vokabeln": [
-      {
-       "de": "das Ringen",
-       "im_text": "Ringen",
-       "erkl": "hier: ein langer, schwieriger Streit um eine Lösung"
-      },
-      {
-       "de": "sich enthalten",
-       "im_text": "enthielt",
-       "erkl": "bei einer Abstimmung weder Ja noch Nein sagen"
-      },
-      {
-       "de": "unter Druck stehen",
-       "im_text": "unter Druck",
-       "erkl": "in einer schwierigen Lage sein, schnell handeln müssen"
-      },
-      {
-       "de": "die Einstufung",
-       "im_text": "Einstufung",
-       "erkl": "die Zuordnung zu einer Stufe oder Kategorie"
-      },
-      {
-       "de": "der/die Angehörige",
-       "im_text": "Angehörige",
-       "erkl": "Person aus der Familie"
-      },
-      {
-       "de": "umstritten",
-       "im_text": "umstritten",
-       "erkl": "so, dass viele Menschen verschiedener Meinung darüber sind"
-      },
-      {
-       "de": "in Kraft treten",
-       "im_text": "in Kraft",
-       "erkl": "offiziell gültig werden (ein Gesetz)"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Abgeordnete stimmten für das Gesetz?",
-       "optionen": [
-        "269",
-        "305",
-        "eine Person"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Reform soll vor allem die Finanzen der Pflegeversicherung stabilisieren.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Nach der Abstimmung im Bundestag ist das Gesetz sofort gültig.",
-       "richtig": false,
-       "erkl": "Als Nächstes muss sich noch der Bundesrat damit befassen."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wann hilft die Verhinderungspflege?",
-       "loesung": "Wenn pflegende Angehörige selbst eine Pause brauchen oder krank sind."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Ab wann soll die Versorgung gesichert sein?",
-         "ab dem 1. Januar 2027"
-        ],
-        [
-         "Wer hatte sich auf Änderungen geeinigt?",
-         "Union und SPD"
-        ],
-        [
-         "Was wird unter anderem neu geregelt?",
-         "die Einstufung in Pflegegrade"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Wer sollte sich hauptsächlich um alte Menschen kümmern: die Familie, der Staat oder private Anbieter?",
-      "Wie ist die Pflege alter Menschen in deinem Herkunftsland organisiert?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Präpositionen mit Genitiv",
-       "anweisung": "Ergänze die passende Präposition.",
-       "items": [
-        {
-         "text": "___ der steigenden Kosten steht die Pflegeversicherung unter Druck. (Grund)",
-         "loesung": [
-          "Wegen",
-          "Aufgrund"
-         ]
-        },
-        {
-         "text": "___ der Kritik wurde das Gesetz beschlossen. (Gegensatz)",
-         "loesung": [
-          "Trotz"
-         ]
-        },
-        {
-         "text": "___ einer großen Reform gibt es zunächst nur eine erste Stufe. (an Stelle von)",
-         "loesung": [
-          "Statt",
-          "Anstatt",
-          "Anstelle"
-         ]
-        }
-       ],
-       "regel": "Präpositionen mit Genitiv: wegen, aufgrund, trotz, statt/anstatt/anstelle, während, innerhalb."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Verben mit Präposition",
-       "anweisung": "Welche Präposition gehört zum Verb?",
-       "paare": [
-        [
-         "sich befassen",
-         "mit + Dativ"
-        ],
-        [
-         "sich kümmern",
-         "um + Akkusativ"
-        ],
-        [
-         "leiden",
-         "unter + Dativ"
-        ],
-        [
-         "sich verlassen",
-         "auf + Akkusativ"
-        ]
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden",
-       "anweisung": "In jedem Satz ist ein Wort falsch. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Wer",
-          "die",
-          "Kosten",
-          "Sorgen",
-          "machen,",
-          "der",
-          "schaut",
-          "genau",
-          "hin."
-         ],
-         "fehler": 0,
-         "korrektur": "Wem die Kosten Sorgen machen, der schaut genau hin.",
-         "erkl": "jemandem Sorgen machen → Dativ → Wem."
-        },
-        {
-         "woerter": [
-          "Wegen",
-          "den",
-          "hohen",
-          "Kosten",
-          "braucht",
-          "es",
-          "eine",
-          "Reform."
-         ],
-         "fehler": 1,
-         "korrektur": "Wegen der hohen Kosten braucht es eine Reform.",
-         "erkl": "wegen + Genitiv: der hohen Kosten (Plural)."
-        },
-        {
-         "woerter": [
-          "Viele",
-          "Angehörige",
-          "kümmern",
-          "sich",
-          "für",
-          "ihre",
-          "Eltern."
-         ],
-         "fehler": 4,
-         "korrektur": "Viele Angehörige kümmern sich um ihre Eltern.",
-         "erkl": "sich kümmern um + Akkusativ."
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Bildung",
-     "titel": "Schweiz: Viele Lehrlinge lesen am Ende schlechter",
-     "text": "Eine Untersuchung aus der Schweiz sorgt für Diskussionen über die Berufsausbildung. Claudio Caduff, emeritierter Professor für Berufsbildung an der Pädagogischen Hochschule Zürich, hat die Lesefähigkeit von rund 240 Lernenden an einem Berufsbildungszentrum für Bau und Gewerbe in Luzern untersucht. Dafür verglich er standardisierte Lesetests vom Beginn und vom Ende der Ausbildung.\n\nDas Ergebnis, über das Schweizer Sonntagszeitungen berichten, ist ernüchternd: Etwa ein Viertel der Lehrlinge las am Ende der Lehre schlechter als am Anfang. Bei einem weiteren Siebtel gab es keinen Fortschritt. Im Durchschnitt fiel das Ergebnis zwar leicht besser aus, doch die Unterschiede zwischen den Jugendlichen waren groß. Mehr als ein Fünftel erreichte am Ende nicht einmal die Mindestanforderungen beim Lesen.\n\nDer Arbeitgeberverband warnt allerdings vor voreiligen Schlüssen: Die Studie beziehe sich nur auf einen einzigen Standort und auf eine begrenzte Auswahl an Berufen. Trotzdem stellt sich die Frage, ob in der Berufsschule genug gelesen wird und wer dafür sorgt, dass Grundkompetenzen nicht verloren gehen.",
-     "vokabeln": [
-      {
-       "de": "emeritiert",
-       "im_text": "emeritierter",
-       "erkl": "im Ruhestand (bei Professorinnen und Professoren)"
-      },
-      {
-       "de": "der/die Lernende",
-       "im_text": "Lernenden",
-       "erkl": "in der Schweiz: Person in einer Berufslehre, Lehrling"
-      },
-      {
-       "de": "ernüchternd",
-       "im_text": "ernüchternd",
-       "erkl": "enttäuschend, weil die Realität schlechter ist als erhofft"
-      },
-      {
-       "de": "der Fortschritt",
-       "im_text": "Fortschritt",
-       "erkl": "eine Entwicklung zum Besseren"
-      },
-      {
-       "de": "die Mindestanforderung",
-       "im_text": "Mindestanforderungen",
-       "erkl": "das, was man mindestens können oder erfüllen muss"
-      },
-      {
-       "de": "voreilig",
-       "im_text": "voreiligen",
-       "erkl": "zu schnell, ohne genug nachzudenken"
-      },
-      {
-       "de": "die Grundkompetenz",
-       "im_text": "Grundkompetenzen",
-       "erkl": "wichtige Basisfähigkeit wie Lesen, Schreiben oder Rechnen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Welcher Anteil der Lehrlinge las am Ende schlechter als am Anfang?",
-       "optionen": [
-        "fast niemand",
-        "etwa ein Viertel",
-        "etwa drei Viertel"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Studie wurde an vielen Schulen in der ganzen Schweiz durchgeführt.",
-       "richtig": false,
-       "erkl": "Sie bezieht sich auf einen einzigen Standort in Luzern."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im Durchschnitt war das Ergebnis am Ende leicht besser.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was kritisiert der Arbeitgeberverband an der Studie?",
-       "loesung": "Sie bezieht sich nur auf einen Standort und auf eine begrenzte Auswahl an Berufen."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer hat die Studie durchgeführt?",
-         "Claudio Caduff"
-        ],
-        [
-         "Wie viele Lernende wurden untersucht?",
-         "rund 240"
-        ],
-        [
-         "Bei welchem Anteil gab es keinen Fortschritt?",
-         "bei etwa einem Siebtel"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Wer ist verantwortlich dafür, dass Lehrlinge gut lesen können: die Schule, der Betrieb oder die Jugendlichen selbst?",
-      "Wie viel liest du pro Woche – und was?",
-      "Sollte es in jeder Berufsausbildung Pflichtlektüre geben?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wer …, der … / Wem …, der …",
-       "anweisung": "Ergänze Wer, Wen oder Wem.",
-       "items": [
-        {
-         "text": "___ in der Lehre kaum liest, der verliert leicht den Anschluss.",
-         "loesung": [
-          "Wer"
-         ]
-        },
-        {
-         "text": "___ das Lesen schwerfällt, dem sollte man früh helfen.",
-         "loesung": [
-          "Wem"
-         ]
-        },
-        {
-         "text": "___ die Studie überzeugt, der fordert mehr Leseförderung.",
-         "loesung": [
-          "Wen"
-         ]
-        }
-       ],
-       "regel": "Wer (Nominativ), Wen (Akkusativ: jemanden überzeugen), Wem (Dativ: jemandem schwerfallen). Im zweiten Teil steht der, den oder dem – je nach Verb."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präposition",
-       "anweisung": "Ergänze die Präposition.",
-       "items": [
-        {
-         "text": "Die Zeitungen berichten ___ die Studie.",
-         "loesung": [
-          "über"
-         ]
-        },
-        {
-         "text": "Der Verband warnt ___ voreiligen Schlüssen.",
-         "loesung": [
-          "vor"
-         ]
-        },
-        {
-         "text": "Die Studie bezieht sich ___ einen einzigen Standort.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Der Erfolg hängt stark ___ der Schule ab.",
-         "loesung": [
-          "von"
-         ]
-        }
-       ],
-       "regel": "berichten über + Akk., warnen vor + Dat., sich beziehen auf + Akk., abhängen von + Dat."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz: Ausbildung",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Lehre",
-         "Berufsausbildung im Betrieb und in der Berufsschule"
-        ],
-        [
-         "der Lehrling",
-         "Person, die eine Lehre macht"
-        ],
-        [
-         "der Abschluss",
-         "das offizielle Ende einer Ausbildung mit Prüfung"
-        ],
-        [
-         "die Grundkompetenz",
-         "wichtige Basisfähigkeit wie Lesen oder Rechnen"
-        ]
-       ]
-      }
      ]
     }
    ]

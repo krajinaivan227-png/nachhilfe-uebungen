@@ -4,6 +4,886 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-21",
+   "nachrichten": [
+    {
+     "kategorie": "Welt",
+     "titel": "Frankreich: Protest gegen hohe Preise",
+     "text": "In Frankreich sind am Samstag wieder viele Menschen auf die Straße gegangen. Sie protestieren gegen die hohen Lebenskosten, also gegen hohe Preise im Alltag. Laut Innenministerium haben etwa 73.000 Menschen demonstriert, 5.500 davon in Paris. Die Regierung hat 70.000 Polizisten geschickt, und in der Innenstadt von Paris waren Demonstrationen verboten. Die meisten Proteste sind friedlich geblieben. Trotzdem hat die Polizei 662 Menschen festgenommen. Im Oktober waren die Proteste noch viel größer. Es war das letzte Wochenende vor Weihnachten.",
+     "vokabeln": [
+      {
+       "de": "die Lebenskosten",
+       "im_text": "Lebenskosten",
+       "erkl": "das Geld, das man für das normale Leben braucht"
+      },
+      {
+       "de": "der Alltag",
+       "im_text": "Alltag",
+       "erkl": "das normale Leben an jedem Tag"
+      },
+      {
+       "de": "demonstrieren",
+       "im_text": "demonstriert",
+       "erkl": "mit vielen Menschen auf die Straße gehen und zeigen, was man will"
+      },
+      {
+       "de": "schicken",
+       "im_text": "geschickt",
+       "erkl": "hier: Menschen an einen Ort gehen lassen"
+      },
+      {
+       "de": "verboten",
+       "im_text": "verboten",
+       "erkl": "nicht erlaubt"
+      },
+      {
+       "de": "friedlich",
+       "im_text": "friedlich",
+       "erkl": "ruhig, ohne Gewalt"
+      },
+      {
+       "de": "festnehmen",
+       "im_text": "festgenommen",
+       "erkl": "Die Polizei nimmt eine Person mit."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele Menschen haben in ganz Frankreich demonstriert?",
+       "optionen": [
+        "etwa 5.500",
+        "etwa 73.000",
+        "etwa 662"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "In der Innenstadt von Paris waren Demonstrationen erlaubt.",
+       "richtig": false,
+       "erkl": "Sie waren verboten."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Im Oktober waren die Proteste größer.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wogegen protestieren die Menschen?",
+       "loesung": "gegen die hohen Lebenskosten / gegen hohe Preise im Alltag"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Lebenskosten",
+         "das Geld, das man für das normale Leben braucht"
+        ],
+        [
+         "der Alltag",
+         "das normale Leben an jedem Tag"
+        ],
+        [
+         "demonstrieren",
+         "mit vielen Menschen auf die Straße gehen und zeigen, was man will"
+        ],
+        [
+         "schicken",
+         "hier: Menschen an einen Ort gehen lassen"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Lückentext",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Die Menschen protestieren gegen die hohen ___.",
+         "loesung": [
+          "Lebenskosten"
+         ]
+        },
+        {
+         "text": "In der Innenstadt von Paris waren Demonstrationen ___.",
+         "loesung": [
+          "verboten"
+         ]
+        },
+        {
+         "text": "Die meisten Proteste sind ___ geblieben.",
+         "loesung": [
+          "friedlich"
+         ]
+        },
+        {
+         "text": "Die Polizei hat 662 Menschen ___.",
+         "loesung": [
+          "festgenommen"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "fehler",
+       "titel": "dass und Inversion",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Die",
+          "Menschen",
+          "sagen,",
+          "dass",
+          "das",
+          "Leben",
+          "ist",
+          "zu",
+          "teuer."
+         ],
+         "fehler": 6,
+         "korrektur": "Die Menschen sagen, dass das Leben zu teuer ist.",
+         "erkl": "Im dass-Satz steht das konjugierte Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Hoffentlich",
+          "die",
+          "Proteste",
+          "bleiben",
+          "friedlich."
+         ],
+         "fehler": 3,
+         "korrektur": "Hoffentlich bleiben die Proteste friedlich.",
+         "erkl": "Nach „hoffentlich“ steht das Verb auf Position 2."
+        }
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was ist in deinem Land in den letzten Jahren teurer geworden?",
+      "Findest du Demonstrationen sinnvoll? Warum (nicht)?"
+     ]
+    },
+    {
+     "kategorie": "Weltall",
+     "titel": "Starship: Problem beim Tanken",
+     "text": "Die US-Firma SpaceX baut die größte Rakete der Welt, das Starship. Am Sonntag wollte SpaceX den 16. Testflug machen. Aber kurz vor dem Start hat es ein Problem gegeben: Beim Tanken hat ein System am Boden ein großes Leck gehabt. Die Kontrollzentrale hat den Start deshalb abgebrochen. Firmenchef Elon Musk hat geschrieben, dass auch das Wetter nicht gut genug war und Schiffe zu nah an der Flugroute waren. SpaceX will es am Montag oder Dienstag noch einmal versuchen. Im November ist beim letzten Testflug nicht alles gut gegangen.",
+     "vokabeln": [
+      {
+       "de": "die Rakete",
+       "im_text": "Rakete",
+       "erkl": "Damit fliegt man ins Weltall."
+      },
+      {
+       "de": "der Testflug",
+       "im_text": "Testflug",
+       "erkl": "ein Flug, mit dem man etwas ausprobiert"
+      },
+      {
+       "de": "das Leck",
+       "im_text": "Leck",
+       "erkl": "ein Loch, durch das etwas herauskommt"
+      },
+      {
+       "de": "abbrechen",
+       "im_text": "abgebrochen",
+       "erkl": "etwas stoppen, bevor es fertig ist"
+      },
+      {
+       "de": "die Flugroute",
+       "im_text": "Flugroute",
+       "erkl": "der Weg, den etwas in der Luft fliegt"
+      },
+      {
+       "de": "versuchen",
+       "im_text": "versuchen",
+       "erkl": "probieren"
+      },
+      {
+       "de": "die Kontrollzentrale",
+       "im_text": "Kontrollzentrale",
+       "erkl": "der Raum, in dem Menschen den Flug überwachen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Der wievielte Testflug sollte es sein?",
+       "optionen": [
+        "der 6.",
+        "der 16.",
+        "der 60."
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Problem war in der Rakete selbst.",
+       "richtig": false,
+       "erkl": "Das Problem war am Boden, beim Tanken."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Musk hat auch das Wetter als Grund genannt.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wann will SpaceX es noch einmal versuchen?",
+       "loesung": "am Montag oder Dienstag"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Rakete",
+         "Damit fliegt man ins Weltall."
+        ],
+        [
+         "der Testflug",
+         "ein Flug, mit dem man etwas ausprobiert"
+        ],
+        [
+         "das Leck",
+         "ein Loch, durch das etwas herauskommt"
+        ],
+        [
+         "abbrechen",
+         "etwas stoppen, bevor es fertig ist"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Nomen aus Verben",
+       "anweisung": "Schreib das Nomen.",
+       "items": [
+        {
+         "text": "fliegen → der ___",
+         "loesung": [
+          "Flug"
+         ]
+        },
+        {
+         "text": "starten → der ___",
+         "loesung": [
+          "Start"
+         ]
+        },
+        {
+         "text": "testen → der ___",
+         "loesung": [
+          "Test"
+         ]
+        },
+        {
+         "text": "versuchen → der ___",
+         "loesung": [
+          "Versuch"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "um … zu",
+       "anweisung": "Schreib „um“ oder „zu“.",
+       "items": [
+        {
+         "text": "SpaceX macht Testflüge, ___ die Rakete zu verbessern.",
+         "loesung": [
+          "um"
+         ]
+        },
+        {
+         "text": "Die Kontrollzentrale stoppt den Start, um Probleme ___ vermeiden.",
+         "loesung": [
+          "zu"
+         ]
+        },
+        {
+         "text": "Musk schreibt auf X, um die Fans ___ informieren.",
+         "loesung": [
+          "zu"
+         ]
+        }
+       ],
+       "regel": "um … zu + Infinitiv: Ziel. „um“ steht am Anfang, „zu“ direkt vor dem Verb am Ende."
+      }
+     ],
+     "diskussion": [
+      "Sollen private Firmen ins Weltall fliegen? Was denkst du?",
+      "Würdest du mit einer Rakete fliegen? Warum (nicht)?"
+     ]
+    },
+    {
+     "kategorie": "Fußball",
+     "titel": "Last-Minute-Sieg: Freiburg auf Platz zwei",
+     "text": "Am Sonntag hat der SC Freiburg in der Fußball-Bundesliga gegen den VfB Stuttgart gespielt. Das Spiel war ein Derby, denn beide Vereine kommen aus Baden-Württemberg. Freiburg ist eine Stadt im Südwesten von Deutschland, nicht weit von Frankreich und der Schweiz. Erst ganz am Ende hat Freiburg das Tor zum 2:1 geschossen. Mit diesem Sieg ist Freiburg jetzt auf Platz zwei der Tabelle. Für die Bundesliga beginnt nun die Winterpause. Die Mannschaften spielen erst im neuen Jahr wieder.",
+     "vokabeln": [
+      {
+       "de": "das Derby",
+       "im_text": "Derby",
+       "erkl": "ein Spiel zwischen zwei Mannschaften aus derselben Region"
+      },
+      {
+       "de": "der Verein",
+       "im_text": "Vereine",
+       "erkl": "eine Gruppe mit einem gemeinsamen Hobby, zum Beispiel ein Fußballklub"
+      },
+      {
+       "de": "das Tor",
+       "im_text": "Tor",
+       "erkl": "Der Ball geht ins Netz – ein Punkt im Fußball."
+      },
+      {
+       "de": "der Sieg",
+       "im_text": "Sieg",
+       "erkl": "das Gewinnen"
+      },
+      {
+       "de": "die Tabelle",
+       "im_text": "Tabelle",
+       "erkl": "eine Liste: Wer ist Erster, wer ist Zweiter …?"
+      },
+      {
+       "de": "die Winterpause",
+       "im_text": "Winterpause",
+       "erkl": "eine Zeit im Winter ohne Spiele"
+      },
+      {
+       "de": "die Mannschaft",
+       "im_text": "Mannschaften",
+       "erkl": "die Spieler, die zusammen spielen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Auf welchem Platz ist Freiburg jetzt?",
+       "optionen": [
+        "Platz eins",
+        "Platz zwei",
+        "Platz drei"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Freiburg und Stuttgart kommen aus Bayern.",
+       "richtig": false,
+       "erkl": "Beide kommen aus Baden-Württemberg."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Siegtor ist ganz am Ende gefallen.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wann spielen die Mannschaften wieder?",
+       "loesung": "erst im neuen Jahr"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Derby",
+         "ein Spiel zwischen zwei Mannschaften aus derselben Region"
+        ],
+        [
+         "der Verein",
+         "eine Gruppe mit einem gemeinsamen Hobby, zum Beispiel ein Fußballklub"
+        ],
+        [
+         "das Tor",
+         "Der Ball geht ins Netz – ein Punkt im Fußball."
+        ],
+        [
+         "der Sieg",
+         "das Gewinnen"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Lückentext",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Ein Spiel zwischen zwei Vereinen aus derselben Region ist ein ___.",
+         "loesung": [
+          "Derby"
+         ]
+        },
+        {
+         "text": "Mit diesem ___ ist Freiburg auf Platz zwei.",
+         "loesung": [
+          "Sieg"
+         ]
+        },
+        {
+         "text": "Freiburg ist auf Platz zwei der ___.",
+         "loesung": [
+          "Tabelle"
+         ]
+        },
+        {
+         "text": "Für die Bundesliga beginnt nun die ___.",
+         "loesung": [
+          "Winterpause"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Verb auf Position 2",
+       "anweisung": "Schreib das Verb in der richtigen Form.",
+       "items": [
+        {
+         "text": "Erst ganz am Ende ___ Freiburg das Tor geschossen. (haben)",
+         "loesung": [
+          "hat"
+         ]
+        },
+        {
+         "text": "Jetzt ___ die Winterpause. (beginnen)",
+         "loesung": [
+          "beginnt"
+         ]
+        },
+        {
+         "text": "Hoffentlich ___ Freiburg auch im neuen Jahr gut. (spielen)",
+         "loesung": [
+          "spielt"
+         ]
+        },
+        {
+         "text": "Ab sofort ___ die Spieler frei. (haben)",
+         "loesung": [
+          "haben"
+         ]
+        }
+       ],
+       "regel": "Nach einer Zeitangabe oder einem Adverb am Satzanfang steht das Verb auf Position 2, dann kommt das Subjekt."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "um … zu",
+       "anweisung": "Schreib „um“ oder „zu“.",
+       "items": [
+        {
+         "text": "Die Spieler trainieren viel, um besser ___ werden.",
+         "loesung": [
+          "zu"
+         ]
+        },
+        {
+         "text": "Viele Fans fahren ins Stadion, ___ das Derby zu sehen.",
+         "loesung": [
+          "um"
+         ]
+        }
+       ],
+       "regel": "um … zu + Infinitiv: Ziel."
+      }
+     ],
+     "diskussion": [
+      "Welche Mannschaft ist dein Favorit? Warum?",
+      "Gibt es in deiner Stadt oder in deinem Land auch ein großes Derby?"
+     ]
+    },
+    {
+     "kategorie": "Kurioses",
+     "titel": "Die lustigsten Geschichten des Jahres",
+     "text": "Kurz vor Jahresende sammelt die Nachrichtenagentur dpa die lustigsten Geschichten des Jahres aus Deutschland. Eine Geschichte handelt von Harry, einer griechischen Landschildkröte aus Opfenbach in Bayern. Harry ist vor vier Jahren verschwunden. In diesem Jahr hat ein Radfahrer ihn auf einer Straße entdeckt. Die Besitzerin hat in der Nähe gewohnt, und Harry ist wieder zu Hause. In Dortmund hat es in einem Supermarkt stark gestunken. Polizei und Feuerwehr sind gekommen. Der Grund: eine kaputte Dose mit verdorbenem Thunfisch. Verletzt hat sich niemand.",
+     "vokabeln": [
+      {
+       "de": "sammeln",
+       "im_text": "sammelt",
+       "erkl": "viele Dinge an einem Ort zusammenbringen"
+      },
+      {
+       "de": "die Landschildkröte",
+       "im_text": "Landschildkröte",
+       "erkl": "eine Schildkröte, die nicht im Wasser, sondern an Land lebt"
+      },
+      {
+       "de": "verschwinden",
+       "im_text": "verschwunden",
+       "erkl": "plötzlich weg sein"
+      },
+      {
+       "de": "entdecken",
+       "im_text": "entdeckt",
+       "erkl": "etwas sehen oder finden, das man nicht erwartet hat"
+      },
+      {
+       "de": "stinken",
+       "im_text": "gestunken",
+       "erkl": "sehr schlecht riechen"
+      },
+      {
+       "de": "verdorben",
+       "im_text": "verdorbenem",
+       "erkl": "nicht mehr gut; man darf es nicht mehr essen"
+      },
+      {
+       "de": "die Feuerwehr",
+       "im_text": "Feuerwehr",
+       "erkl": "Sie kommt, wenn es brennt oder ein großes Problem gibt."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer hat Harry gefunden?",
+       "optionen": [
+        "ein Polizist",
+        "ein Radfahrer",
+        "seine Besitzerin"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Harry war zwei Jahre weg.",
+       "richtig": false,
+       "erkl": "Er war vier Jahre weg."
+      },
+      {
+       "typ": "rf",
+       "aussage": "In Dortmund hat eine Dose mit Thunfisch gestunken.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wer ist in den Supermarkt gekommen?",
+       "loesung": "Polizei und Feuerwehr"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "sammeln",
+         "viele Dinge an einem Ort zusammenbringen"
+        ],
+        [
+         "die Landschildkröte",
+         "eine Schildkröte, die nicht im Wasser, sondern an Land lebt"
+        ],
+        [
+         "verschwinden",
+         "plötzlich weg sein"
+        ],
+        [
+         "entdecken",
+         "etwas sehen oder finden, das man nicht erwartet hat"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Lückentext",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Harry ist vor vier Jahren ___.",
+         "loesung": [
+          "verschwunden"
+         ]
+        },
+        {
+         "text": "Ein Radfahrer hat ihn auf einer Straße ___.",
+         "loesung": [
+          "entdeckt"
+         ]
+        },
+        {
+         "text": "Im Supermarkt hat es stark ___.",
+         "loesung": [
+          "gestunken"
+         ]
+        },
+        {
+         "text": "Der Thunfisch war ___.",
+         "loesung": [
+          "verdorben"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "fehler",
+       "titel": "Verb auf Position 2",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Dann",
+          "die",
+          "Feuerwehr",
+          "ist",
+          "gekommen."
+         ],
+         "fehler": 3,
+         "korrektur": "Dann ist die Feuerwehr gekommen.",
+         "erkl": "Nach „dann“ steht das Verb auf Position 2."
+        },
+        {
+         "woerter": [
+          "Zum",
+          "Glück",
+          "niemand",
+          "hat",
+          "sich",
+          "verletzt."
+         ],
+         "fehler": 3,
+         "korrektur": "Zum Glück hat sich niemand verletzt.",
+         "erkl": "Nach „zum Glück“ steht das Verb auf Position 2."
+        },
+        {
+         "woerter": [
+          "Hoffentlich",
+          "Harry",
+          "bleibt",
+          "jetzt",
+          "zu",
+          "Hause."
+         ],
+         "fehler": 2,
+         "korrektur": "Hoffentlich bleibt Harry jetzt zu Hause.",
+         "erkl": "Nach „hoffentlich“ steht das Verb auf Position 2."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (17.12.)",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Die Besitzerin hat in der ___ gewohnt. (Nachbar → ?)",
+         "loesung": [
+          "Nachbarschaft"
+         ]
+        },
+        {
+         "text": "___ Tier ist Harry? – Eine Schildkröte. (welch-)",
+         "loesung": [
+          "Welches"
+         ]
+        },
+        {
+         "text": "Hast du schon Thunfisch aus der Dose gegessen? – Nein, ich habe noch ___ Thunfisch aus der Dose gegessen.",
+         "loesung": [
+          "keinen"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (17.12.): die Nachbarschaft; welcher/welches/welche; noch nicht / noch kein-."
+      }
+     ],
+     "diskussion": [
+      "Was war für dich die lustigste Geschichte in diesem Jahr?",
+      "Hast du schon einmal etwas verloren und später wiedergefunden?"
+     ]
+    },
+    {
+     "kategorie": "Arbeit",
+     "titel": "Ardo schließt Werk in Niederösterreich",
+     "text": "Die belgische Firma Ardo macht Tiefkühlgemüse. In Groß-Enzersdorf in Niederösterreich hat sie ein Werk. Im September hat Ardo gesagt: Wir schließen das Werk Ende August 2027. Etwa 190 Mitarbeiter und rund 50 Leiharbeiter verlieren dann dort ihre Arbeit. Die Gewerkschaften und die Firma haben lange über einen Sozialplan verhandelt. Der Plan regelt zum Beispiel, wie viel Geld die Mitarbeiter bekommen. Im November haben die Beschäftigten auch vor dem Werk protestiert. Am Montag will die Firma den Plan präsentieren.",
+     "vokabeln": [
+      {
+       "de": "das Tiefkühlgemüse",
+       "im_text": "Tiefkühlgemüse",
+       "erkl": "Gemüse, das man gefroren (sehr kalt) kauft"
+      },
+      {
+       "de": "das Werk",
+       "im_text": "Werk",
+       "erkl": "eine große Fabrik"
+      },
+      {
+       "de": "schließen",
+       "im_text": "schließen",
+       "erkl": "hier: für immer zumachen"
+      },
+      {
+       "de": "der Leiharbeiter",
+       "im_text": "Leiharbeiter",
+       "erkl": "eine Person, die über eine andere Firma für eine bestimmte Zeit kommt"
+      },
+      {
+       "de": "die Gewerkschaft",
+       "im_text": "Gewerkschaften",
+       "erkl": "eine Organisation, die für die Rechte der Arbeiter kämpft"
+      },
+      {
+       "de": "verhandeln",
+       "im_text": "verhandelt",
+       "erkl": "lange miteinander sprechen, bis man eine Lösung findet"
+      },
+      {
+       "de": "präsentieren",
+       "im_text": "präsentieren",
+       "erkl": "zeigen und erklären"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Woher kommt die Firma Ardo?",
+       "optionen": [
+        "aus Österreich",
+        "aus Belgien",
+        "aus Deutschland"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Werk schließt schon im Januar.",
+       "richtig": false,
+       "erkl": "Es schließt Ende August 2027."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Etwa 190 Mitarbeiter verlieren ihre Arbeit.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was regelt ein Sozialplan zum Beispiel?",
+       "loesung": "wie viel Geld die Mitarbeiter bekommen"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Tiefkühlgemüse",
+         "Gemüse, das man gefroren (sehr kalt) kauft"
+        ],
+        [
+         "das Werk",
+         "eine große Fabrik"
+        ],
+        [
+         "schließen",
+         "hier: für immer zumachen"
+        ],
+        [
+         "der Leiharbeiter",
+         "eine Person, die über eine andere Firma für eine bestimmte Zeit kommt"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Lückentext",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Ardo macht ___.",
+         "loesung": [
+          "Tiefkühlgemüse"
+         ]
+        },
+        {
+         "text": "Die Firma will das ___ schließen.",
+         "loesung": [
+          "Werk"
+         ]
+        },
+        {
+         "text": "Die ___ kämpfen für die Mitarbeiter.",
+         "loesung": [
+          "Gewerkschaften"
+         ]
+        },
+        {
+         "text": "Am Montag will die Firma den Plan ___.",
+         "loesung": [
+          "präsentieren"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "dass-Sätze",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Ardo hat gesagt, ___ das Werk schließt.",
+         "loesung": [
+          "dass"
+         ]
+        },
+        {
+         "text": "Die Gewerkschaft sagt, dass die Mitarbeiter mehr Geld ___. (brauchen)",
+         "loesung": [
+          "brauchen"
+         ]
+        }
+       ],
+       "regel": "Im dass-Satz steht das konjugierte Verb am Ende."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Verb auf Position 2",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Am",
+          "Montag",
+          "die",
+          "Firma",
+          "präsentiert",
+          "den",
+          "Plan."
+         ],
+         "fehler": 4,
+         "korrektur": "Am Montag präsentiert die Firma den Plan.",
+         "erkl": "Nach einer Zeitangabe steht das Verb auf Position 2."
+        }
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was kann man machen, wenn man seine Arbeit verliert?",
+      "Kaufst du lieber Tiefkühlgemüse oder frisches Gemüse? Warum?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-16",
    "nachrichten": [
     {
@@ -1868,1683 +2748,6 @@ window.NACHRICHTEN = {
      "diskussion": [
       "Hast du schon einmal Sternschnuppen gesehen? Wo?",
       "Interessierst du dich für das Weltall? Warum (nicht)?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-10",
-   "nachrichten": [
-    {
-     "kategorie": "Europa",
-     "titel": "Der digitale Euro kommt",
-     "text": "Die EU hat einen großen Plan: den digitalen Euro. In der Nacht auf Donnerstag haben sich das EU-Parlament und die EU-Länder auf Regeln geeinigt. Mit dem digitalen Euro kann man später zum Beispiel mit dem Handy bezahlen.\n\nDas Bargeld bleibt aber. Geschäfte müssen Münzen und Scheine weiter annehmen. Wie viel digitales Geld eine Person haben darf, ist noch nicht ganz klar. Die Chefin der Europäischen Zentralbank spricht von etwa 3000 Euro. Frühestens 2029 kann es den digitalen Euro geben.",
-     "vokabeln": [
-      {
-       "de": "der Plan",
-       "im_text": "Plan",
-       "erkl": "eine Idee für die Zukunft: Das wollen wir machen."
-      },
-      {
-       "de": "sich einigen",
-       "im_text": "geeinigt",
-       "erkl": "nach einer Diskussion dieselbe Meinung haben"
-      },
-      {
-       "de": "das Bargeld",
-       "im_text": "Bargeld",
-       "erkl": "Münzen und Scheine, also Geld in der Hand"
-      },
-      {
-       "de": "die Münze",
-       "im_text": "Münzen",
-       "erkl": "ein kleines, rundes Geldstück aus Metall"
-      },
-      {
-       "de": "annehmen",
-       "im_text": "annehmen",
-       "erkl": "etwas bekommen und akzeptieren"
-      },
-      {
-       "de": "frühestens",
-       "im_text": "Frühestens",
-       "erkl": "nicht früher als, vielleicht auch später"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Womit kann man mit dem digitalen Euro zum Beispiel bezahlen?",
-       "optionen": [
-        "mit dem Handy",
-        "mit Gold",
-        "mit einem Scheck"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Bargeld gibt es bald nicht mehr.",
-       "richtig": false,
-       "erkl": "Das Bargeld bleibt. Geschäfte müssen es weiter annehmen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Den digitalen Euro gibt es frühestens 2029.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie viel digitales Geld soll eine Person ungefähr haben dürfen?",
-       "loesung": "Etwa 3000 Euro – das ist aber noch nicht ganz klar."
-      }
-     ],
-     "diskussion": [
-      "Bezahlst du lieber bar oder mit dem Handy? Warum?",
-      "Möchtest du den digitalen Euro benutzen?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "um … zu",
-       "anweisung": "Ergänze das Verb mit zu.",
-       "items": [
-        {
-         "text": "Ich nehme mein Handy mit, um im Geschäft ___. (bezahlen)",
-         "loesung": [
-          "zu bezahlen"
-         ]
-        },
-        {
-         "text": "Ich gehe zum Bankomaten, um Bargeld ___. (holen)",
-         "loesung": [
-          "zu holen"
-         ]
-        },
-        {
-         "text": "Die EU macht Regeln, um das Bargeld ___. (schützen)",
-         "loesung": [
-          "zu schützen"
-         ]
-        },
-        {
-         "text": "Ich spare, um neue Sneakers ___. (kaufen)",
-         "loesung": [
-          "zu kaufen"
-         ]
-        }
-       ],
-       "regel": "um … zu + Infinitiv am Ende: Ich spare, um Schuhe zu kaufen. (= Mein Ziel ist: Schuhe kaufen.)"
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Inversion nach Adverbien",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Später …",
-         "optionen": [
-          "man kann mit dem Handy bezahlen.",
-          "kann man mit dem Handy bezahlen."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Hoffentlich …",
-         "optionen": [
-          "bleibt das Bargeld.",
-          "das Bargeld bleibt."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ab 2029 …",
-         "optionen": [
-          "es gibt vielleicht den digitalen Euro.",
-          "gibt es vielleicht den digitalen Euro."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Steht ein Adverb oder eine Zeitangabe am Anfang (später, hoffentlich, ab 2029), kommt danach sofort das Verb: Position 2!"
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz: Geld",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Münze",
-         "rundes Geld aus Metall"
-        ],
-        [
-         "der Schein",
-         "Geld aus Papier"
-        ],
-        [
-         "die Kasse",
-         "dort bezahlt man im Geschäft"
-        ],
-        [
-         "der Preis",
-         "so viel kostet etwas"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Welt",
-     "titel": "Australien: Ein Jahr ohne Social Media für Jugendliche",
-     "text": "In Australien gibt es seit genau einem Jahr eine strenge Regel: Jugendliche unter 16 Jahren dürfen auf vielen sozialen Netzwerken kein eigenes Konto haben. Die Firmen müssen das kontrollieren. Sonst müssen sie eine hohe Strafe bezahlen.\n\nJetzt gibt es eine erste Bilanz. Die Regierung sagt: Millionen Konten sind gesperrt oder gelöscht. Aber eine kleine Studie zeigt: Die meisten Jugendlichen nutzen soziale Medien fast so oft wie früher. Ob die Regel den Jugendlichen wirklich hilft, wissen die Forscher noch nicht.",
-     "vokabeln": [
-      {
-       "de": "streng",
-       "im_text": "strenge",
-       "erkl": "mit klaren, harten Regeln; man darf nicht viel"
-      },
-      {
-       "de": "das Konto",
-       "im_text": "Konto",
-       "erkl": "hier: der persönliche Zugang zu einer App oder Webseite"
-      },
-      {
-       "de": "die Strafe",
-       "im_text": "Strafe",
-       "erkl": "Man muss zahlen oder etwas Unangenehmes tun, weil man eine Regel gebrochen hat."
-      },
-      {
-       "de": "die Bilanz",
-       "im_text": "Bilanz",
-       "erkl": "ein Rückblick: Was war gut, was war schlecht?"
-      },
-      {
-       "de": "sperren",
-       "im_text": "gesperrt",
-       "erkl": "so machen, dass man etwas nicht mehr benutzen kann"
-      },
-      {
-       "de": "nutzen",
-       "im_text": "nutzen",
-       "erkl": "benutzen, verwenden"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer darf in Australien kein Konto auf vielen sozialen Netzwerken haben?",
-       "optionen": [
-        "alle Erwachsenen",
-        "Jugendliche unter 16 Jahren",
-        "Lehrer"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Firmen müssen eine Strafe bezahlen, wenn sie nicht kontrollieren.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Laut einer Studie nutzen die Jugendlichen soziale Medien jetzt viel weniger.",
-       "richtig": false,
-       "erkl": "Die meisten nutzen sie fast so oft wie früher."
-      },
-      {
-       "typ": "offen",
-       "frage": "Was wissen die Forscher noch nicht?",
-       "loesung": "Ob die Regel den Jugendlichen wirklich hilft."
-      }
-     ],
-     "diskussion": [
-      "Findest du die Regel aus Australien gut? Warum (nicht)?",
-      "Wie viele Stunden pro Tag bist du in sozialen Netzwerken?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "dass-Sätze",
-       "anweisung": "Ergänze das Verb am Ende.",
-       "items": [
-        {
-         "text": "Die Regierung sagt, dass Millionen Konten gesperrt ___. (sein)",
-         "loesung": [
-          "sind"
-         ]
-        },
-        {
-         "text": "Eine Studie zeigt, dass die Jugendlichen weiter online ___. (sein)",
-         "loesung": [
-          "sind"
-         ]
-        },
-        {
-         "text": "Ich glaube, dass die Regel nicht ___. (funktionieren)",
-         "loesung": [
-          "funktioniert"
-         ]
-        },
-        {
-         "text": "Meine Schwester findet, dass TikTok Spaß ___. (machen)",
-         "loesung": [
-          "macht"
-         ]
-        }
-       ],
-       "regel": "Im dass-Satz steht das Verb ganz am Ende: Ich glaube, dass die Regel gut ist."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Inversion nach Adverbien",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Seit",
-          "einem",
-          "Jahr",
-          "es",
-          "gibt",
-          "eine",
-          "strenge",
-          "Regel."
-         ],
-         "fehler": 3,
-         "korrektur": "Seit einem Jahr gibt es eine strenge Regel.",
-         "erkl": "Nach der Zeitangabe kommt zuerst das Verb (gibt), dann das Subjekt (es)."
-        },
-        {
-         "woerter": [
-          "Leider",
-          "die",
-          "Regel",
-          "hilft",
-          "vielleicht",
-          "nicht."
-         ],
-         "fehler": 1,
-         "korrektur": "Leider hilft die Regel vielleicht nicht.",
-         "erkl": "Nach leider steht das Verb auf Position 2."
-        },
-        {
-         "woerter": [
-          "Dann",
-          "die",
-          "Firmen",
-          "müssen",
-          "eine",
-          "Strafe",
-          "bezahlen."
-         ],
-         "fehler": 1,
-         "korrektur": "Dann müssen die Firmen eine Strafe bezahlen.",
-         "erkl": "Nach dann kommt das Verb (müssen) direkt auf Position 2."
-        }
-       ],
-       "regel": "Wort 1 = Adverb oder Zeit, Wort 2 = Verb, dann Subjekt: Leider hilft die Regel nicht."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Was ist das Gegenteil?",
-       "paare": [
-        [
-         "streng",
-         "locker"
-        ],
-        [
-         "oft",
-         "selten"
-        ],
-        [
-         "gesperrt",
-         "offen"
-        ],
-        [
-         "hoch",
-         "niedrig"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "kategorie": "Fußball",
-     "titel": "Mbappé trifft doppelt: Real gewinnt bei Arsenal",
-     "text": "Am Mittwoch hat Real Madrid in der Champions League bei Arsenal in London gespielt. Das Spiel war sehr spannend, und Real hat am Ende 4:2 gewonnen.\n\nDer Star war wieder Kylian Mbappé. Er hat schon in der zweiten Minute ein Tor geschossen und später noch ein zweites. Auch Jude Bellingham hat getroffen. Für Real ist es der sechste Sieg im sechsten Spiel. Deshalb steht die Mannschaft schon sicher im Achtelfinale. Es ist außerdem der erste Sieg von Real gegen Arsenal überhaupt.",
-     "vokabeln": [
-      {
-       "de": "spannend",
-       "im_text": "spannend",
-       "erkl": "so interessant, dass man gespannt zusieht und wissen will, wie es weitergeht"
-      },
-      {
-       "de": "der Star",
-       "im_text": "Star",
-       "erkl": "eine sehr bekannte und erfolgreiche Person"
-      },
-      {
-       "de": "treffen",
-       "im_text": "getroffen",
-       "erkl": "hier: ein Tor schießen"
-      },
-      {
-       "de": "der Sieg",
-       "im_text": "Sieg",
-       "erkl": "wenn man ein Spiel gewinnt"
-      },
-      {
-       "de": "das Achtelfinale",
-       "im_text": "Achtelfinale",
-       "erkl": "die Runde mit den letzten 16 Mannschaften"
-      },
-      {
-       "de": "überhaupt",
-       "im_text": "überhaupt",
-       "erkl": "hier: in der ganzen Geschichte, noch nie vorher"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie ist das Spiel ausgegangen?",
-       "optionen": [
-        "Arsenal – Real 4:2",
-        "Arsenal – Real 2:4",
-        "Arsenal – Real 2:2"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Mbappé hat zwei Tore geschossen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Real hat schon oft gegen Arsenal gewonnen.",
-       "richtig": false,
-       "erkl": "Es ist der erste Sieg von Real gegen Arsenal überhaupt."
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist Real schon sicher im Achtelfinale?",
-       "loesung": "Weil Real sechs Spiele von sechs gewonnen hat."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "fehler",
-       "titel": "Inversion nach Adverbien",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Deshalb",
-          "die",
-          "Mannschaft",
-          "steht",
-          "im",
-          "Achtelfinale."
-         ],
-         "fehler": 1,
-         "korrektur": "Deshalb steht die Mannschaft im Achtelfinale.",
-         "erkl": "Nach deshalb kommt sofort das Verb (steht)."
-        },
-        {
-         "woerter": [
-          "In",
-          "der",
-          "zweiten",
-          "Minute",
-          "Mbappé",
-          "hat",
-          "getroffen."
-         ],
-         "fehler": 4,
-         "korrektur": "In der zweiten Minute hat Mbappé getroffen.",
-         "erkl": "Nach der Zeitangabe: zuerst das Verb (hat), dann das Subjekt (Mbappé)."
-        },
-        {
-         "woerter": [
-          "Am",
-          "Ende",
-          "Real",
-          "hat",
-          "4:2",
-          "gewonnen."
-         ],
-         "fehler": 2,
-         "korrektur": "Am Ende hat Real 4:2 gewonnen.",
-         "erkl": "Am Ende = Position 1, dann das Verb (hat)."
-        }
-       ],
-       "regel": "Position 1: Adverb/Zeit (deshalb, am Ende). Position 2: Verb. Dann das Subjekt."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "dass-Sätze",
-       "anweisung": "Mach aus zwei Sätzen einen Satz mit dass. Schreib nur den dass-Satz.",
-       "items": [
-        {
-         "text": "Ich finde: Mbappé ist der beste Spieler. → Ich finde, dass ___.",
-         "loesung": [
-          "Mbappé der beste Spieler ist"
-         ]
-        },
-        {
-         "text": "Ich weiß: Real hat 4:2 gewonnen. → Ich weiß, dass ___.",
-         "loesung": [
-          "Real 4:2 gewonnen hat"
-         ]
-        },
-        {
-         "text": "Die Fans hoffen: Arsenal spielt besser. → Die Fans hoffen, dass ___.",
-         "loesung": [
-          "Arsenal besser spielt"
-         ]
-        }
-       ],
-       "regel": "dass-Satz: Das konjugierte Verb geht ans Ende (ist, hat, spielt)."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Fußball-Wörter",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "das Tor",
-         "ein Punkt im Fußball"
-        ],
-        [
-         "der Trainer",
-         "er plant das Training und die Taktik"
-        ],
-        [
-         "das Stadion",
-         "dort spielt die Mannschaft"
-        ],
-        [
-         "der Fan",
-         "eine Person, die ein Team sehr mag"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Wer ist für dich der beste Fußballspieler der Welt? Warum?",
-      "Siehst du Champions-League-Spiele lieber zu Hause oder in einer Bar mit Freunden?"
-     ]
-    },
-    {
-     "kategorie": "Fußball",
-     "titel": "Dortmund gewinnt in der letzten Minute",
-     "text": "Auch Borussia Dortmund hat am Mittwoch in der Champions League gespielt, und zwar gegen Inter Mailand. Lange hat es nicht gut ausgesehen: Inter hat kurz vor der Pause das 1:0 geschossen.\n\nIn der zweiten Halbzeit hat Dortmund einen Elfmeter bekommen. Serhou Guirassy hat ihn sicher verwandelt: 1:1. Ganz am Ende, in der Nachspielzeit, ist Maximilian Beier allein auf das Tor gelaufen und hat den Ball ins leere Tor geschossen. 2:1 für Dortmund! Jetzt hat der Verein 13 Punkte und gute Chancen auf das Achtelfinale.",
-     "vokabeln": [
-      {
-       "de": "die Pause",
-       "im_text": "Pause",
-       "erkl": "hier: die Zeit zwischen den zwei Halbzeiten"
-      },
-      {
-       "de": "die Halbzeit",
-       "im_text": "Halbzeit",
-       "erkl": "eine der zwei Hälften von einem Fußballspiel"
-      },
-      {
-       "de": "der Elfmeter",
-       "im_text": "Elfmeter",
-       "erkl": "ein Schuss vom Punkt vor dem Tor, nach einem Foul"
-      },
-      {
-       "de": "die Nachspielzeit",
-       "im_text": "Nachspielzeit",
-       "erkl": "Extra-Minuten am Ende von einem Spiel"
-      },
-      {
-       "de": "leer",
-       "im_text": "leere",
-       "erkl": "ohne etwas drin; hier: ohne Torwart"
-      },
-      {
-       "de": "die Chance",
-       "im_text": "Chancen",
-       "erkl": "die Möglichkeit, dass etwas Gutes passiert"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer hat das 2:1 für Dortmund geschossen?",
-       "optionen": [
-        "Serhou Guirassy",
-        "Maximilian Beier",
-        "ein Spieler von Inter"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Dortmund hat das erste Tor geschossen.",
-       "richtig": false,
-       "erkl": "Inter hat kurz vor der Pause das 1:0 geschossen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Guirassy hat einen Elfmeter verwandelt.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Gegen wen hat Dortmund gespielt?",
-         "gegen Inter Mailand"
-        ],
-        [
-         "Wie viele Punkte hat Dortmund jetzt?",
-         "13"
-        ],
-        [
-         "Wann ist das Siegtor gefallen?",
-         "in der Nachspielzeit"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "um … zu",
-       "anweisung": "Ergänze mit um … zu.",
-       "items": [
-        {
-         "text": "Beier ist schnell gelaufen, um ein Tor ___. (schießen)",
-         "loesung": [
-          "zu schießen"
-         ]
-        },
-        {
-         "text": "Die Fans sind ins Stadion gegangen, um das Spiel live ___. (sehen)",
-         "loesung": [
-          "zu sehen"
-         ]
-        },
-        {
-         "text": "Dortmund muss gewinnen, um ins Achtelfinale ___. (kommen)",
-         "loesung": [
-          "zu kommen"
-         ]
-        }
-       ],
-       "regel": "um … zu + Infinitiv = das Ziel: Er läuft, um ein Tor zu schießen."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Inversion nach Adverbien",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Dann …",
-         "optionen": [
-          "Beier hat das 2:1 geschossen.",
-          "hat Beier das 2:1 geschossen."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ab sofort …",
-         "optionen": [
-          "hat Dortmund 13 Punkte.",
-          "Dortmund hat 13 Punkte."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Hoffentlich …",
-         "optionen": [
-          "Dortmund kommt ins Achtelfinale.",
-          "kommt Dortmund ins Achtelfinale."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Nach dann, ab sofort, hoffentlich: Verb auf Position 2, Subjekt danach."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Was ist das Gegenteil?",
-       "paare": [
-        [
-         "gewinnen",
-         "verlieren"
-        ],
-        [
-         "leer",
-         "voll"
-        ],
-        [
-         "allein",
-         "zusammen"
-        ],
-        [
-         "am Ende",
-         "am Anfang"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Hast du schon einmal ein Spiel im Stadion gesehen? Wie war es?",
-      "Welches Team gewinnt deiner Meinung nach die Champions League?"
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Elefant als Essen für die ersten Menschen?",
-     "text": "Was haben die ersten Menschen gegessen? Ein neuer Fund aus Äthiopien zeigt: vielleicht auch Elefanten! Forscher haben dort die Knochen eines großen Elefanten gefunden. Er war etwa zehn Tonnen schwer und ist vor 2,6 Millionen Jahren gestorben.\n\nNeben dem Skelett lagen Hunderte Steinwerkzeuge. Frühe Menschen haben mit diesen Werkzeugen wahrscheinlich das Fleisch geschnitten. Gejagt haben sie den Elefanten aber vermutlich nicht. Die Forscher sagen: Das ist der älteste bekannte Fund dieser Art.",
-     "vokabeln": [
-      {
-       "de": "der Fund",
-       "im_text": "Fund",
-       "erkl": "etwas, das man gefunden hat"
-      },
-      {
-       "de": "der Knochen",
-       "im_text": "Knochen",
-       "erkl": "ein harter, weißer Teil im Körper von Menschen und Tieren"
-      },
-      {
-       "de": "das Werkzeug",
-       "im_text": "Werkzeugen",
-       "erkl": "ein Ding, mit dem man arbeitet, zum Beispiel ein Messer oder ein Hammer"
-      },
-      {
-       "de": "schneiden",
-       "im_text": "geschnitten",
-       "erkl": "mit einem Messer in Stücke teilen"
-      },
-      {
-       "de": "jagen",
-       "im_text": "Gejagt",
-       "erkl": "Tiere suchen und töten, um sie zu essen"
-      },
-      {
-       "de": "vermutlich",
-       "im_text": "vermutlich",
-       "erkl": "man glaubt es, aber man weiß es nicht sicher"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie schwer war der Elefant?",
-       "optionen": [
-        "etwa eine Tonne",
-        "etwa zehn Tonnen",
-        "etwa hundert Tonnen"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Neben dem Skelett lagen viele Steinwerkzeuge.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Menschen haben den Elefanten sicher gejagt.",
-       "richtig": false,
-       "erkl": "Sie haben ihn vermutlich nicht gejagt."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo war der Fund?",
-         "in Äthiopien"
-        ],
-        [
-         "Wann ist der Elefant gestorben?",
-         "vor 2,6 Millionen Jahren"
-        ],
-        [
-         "Was haben die Menschen geschnitten?",
-         "das Fleisch"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Was glaubst du: Wie haben die ersten Menschen gelebt?",
-      "Isst du gern Fleisch, oder isst du lieber vegetarisch?"
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "um … zu",
-       "anweisung": "Ergänze das Verb mit zu.",
-       "items": [
-        {
-         "text": "Die Menschen haben Steine gesucht, um Werkzeuge ___. (machen)",
-         "loesung": [
-          "zu machen"
-         ]
-        },
-        {
-         "text": "Sie haben die Werkzeuge benutzt, um Fleisch ___. (schneiden)",
-         "loesung": [
-          "zu schneiden"
-         ]
-        },
-        {
-         "text": "Ich gehe heute zum Döner-Laden, um einen Döner ___. (essen)",
-         "loesung": [
-          "zu essen"
-         ]
-        },
-        {
-         "text": "Die Forscher arbeiten in Äthiopien, um alte Knochen ___. (finden)",
-         "loesung": [
-          "zu finden"
-         ]
-        }
-       ],
-       "regel": "um … zu + Infinitiv steht am Ende: um einen Döner zu essen."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Inversion nach Adverbien",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Vielleicht",
-          "die",
-          "Menschen",
-          "haben",
-          "Elefanten",
-          "gegessen."
-         ],
-         "fehler": 1,
-         "korrektur": "Vielleicht haben die Menschen Elefanten gegessen.",
-         "erkl": "Nach vielleicht kommt das Verb (haben) auf Position 2."
-        },
-        {
-         "woerter": [
-          "Vor",
-          "2,6",
-          "Millionen",
-          "Jahren",
-          "der",
-          "Elefant",
-          "ist",
-          "gestorben."
-         ],
-         "fehler": 4,
-         "korrektur": "Vor 2,6 Millionen Jahren ist der Elefant gestorben.",
-         "erkl": "Nach der Zeitangabe zuerst das Verb (ist), dann das Subjekt."
-        }
-       ],
-       "regel": "Position 1: Adverb oder Zeit. Position 2: Verb."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "dass-Sätze",
-       "anweisung": "Ergänze das Verb am Ende.",
-       "items": [
-        {
-         "text": "Die Forscher glauben, dass die Menschen Fleisch geschnitten ___. (haben)",
-         "loesung": [
-          "haben"
-         ]
-        },
-        {
-         "text": "Ich denke, dass Döner besser als Elefant ___. (schmecken)",
-         "loesung": [
-          "schmeckt"
-         ]
-        },
-        {
-         "text": "Es ist klar, dass der Elefant sehr groß ___. (sein, Präteritum)",
-         "loesung": [
-          "war"
-         ]
-        }
-       ],
-       "regel": "dass-Satz: Verb am Ende. Im Perfekt steht das Hilfsverb ganz am Ende: …, dass sie Fleisch geschnitten haben."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-09",
-   "nachrichten": [
-    {
-     "kategorie": "Deutschland",
-     "titel": "Neue Regeln für die Organspende?",
-     "text": "Heute stimmt der Bundestag in Deutschland über die Organspende ab. Bis jetzt gilt: Man spendet nach dem Tod nur dann Organe, wenn man vorher klar Ja gesagt hat. Zum Beispiel hat man einen Organspendeausweis.\n\nViele Abgeordnete wollen das ändern. Dann ist jeder ein möglicher Spender, wenn er nicht Nein sagt. Die Familie fragt man aber trotzdem. Andere Politiker wollen die alte Regel behalten. Schon 2020 hat der Bundestag eine ähnliche Änderung abgelehnt. Das Ergebnis kommt wahrscheinlich heute Abend.",
-     "vokabeln": [
-      {
-       "de": "die Organspende",
-       "im_text": "Organspende",
-       "erkl": "man gibt nach dem Tod ein Organ (z. B. das Herz) für einen kranken Menschen"
-      },
-      {
-       "de": "spenden",
-       "im_text": "spendet",
-       "erkl": "etwas schenken, damit es anderen hilft"
-      },
-      {
-       "de": "der Organspendeausweis",
-       "im_text": "Organspendeausweis",
-       "erkl": "eine kleine Karte: Darauf steht, ob man Organe spenden möchte"
-      },
-      {
-       "de": "der/die Abgeordnete",
-       "im_text": "Abgeordnete",
-       "erkl": "eine Person, die im Parlament sitzt; das Volk hat sie gewählt"
-      },
-      {
-       "de": "trotzdem",
-       "im_text": "trotzdem",
-       "erkl": "auch wenn es so ist"
-      },
-      {
-       "de": "ablehnen",
-       "im_text": "abgelehnt",
-       "erkl": "Nein zu etwas sagen"
-      },
-      {
-       "de": "das Ergebnis",
-       "im_text": "Ergebnis",
-       "erkl": "das kommt am Ende heraus"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Worüber stimmt der Bundestag heute ab?",
-       "optionen": [
-        "über die Schule",
-        "über die Organspende",
-        "über das Wetter"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Mit der neuen Regel fragt man die Familie nicht mehr.",
-       "richtig": false,
-       "erkl": "Man fragt die Familie trotzdem."
-      },
-      {
-       "typ": "rf",
-       "aussage": "2020 hat der Bundestag eine ähnliche Änderung abgelehnt.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann kommt das Ergebnis?",
-         "wahrscheinlich heute Abend"
-        ],
-        [
-         "Was hat man zum Beispiel?",
-         "einen Organspendeausweis"
-        ],
-        [
-         "Wer stimmt heute ab?",
-         "der Bundestag"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Verb auf Position 2",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Heute …",
-         "optionen": [
-          "stimmt der Bundestag ab.",
-          "der Bundestag stimmt ab."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Hoffentlich …",
-         "optionen": [
-          "viele Menschen helfen.",
-          "helfen viele Menschen."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Dann …",
-         "optionen": [
-          "ist jeder ein Spender.",
-          "jeder ist ein Spender."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ab sofort …",
-         "optionen": [
-          "ich trage meinen Ausweis immer.",
-          "trage ich meinen Ausweis immer."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Steht eine Zeitangabe oder ein Wort wie heute, dann, jetzt, hoffentlich am Anfang, kommt das Verb auf Position 2 – dann das Subjekt."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "dass-Sätze",
-       "anweisung": "Ergänze das Verb am Ende.",
-       "items": [
-        {
-         "text": "Viele finden: Die Regel ist gut. → Viele finden, dass die Regel gut ___.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Ich hoffe: Das Ergebnis kommt heute. → Ich hoffe, dass das Ergebnis heute ___.",
-         "loesung": [
-          "kommt"
-         ]
-        },
-        {
-         "text": "Er sagt: Er hat einen Ausweis. → Er sagt, dass er einen Ausweis ___.",
-         "loesung": [
-          "hat"
-         ]
-        }
-       ],
-       "regel": "Im dass-Satz steht das konjugierte Verb am Ende."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Was ist das Gegenteil?",
-       "paare": [
-        [
-         "Ja",
-         "Nein"
-        ],
-        [
-         "alt",
-         "neu"
-        ],
-        [
-         "vorher",
-         "nachher"
-        ],
-        [
-         "ändern",
-         "behalten"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Möchtest du nach dem Tod Organe spenden? Warum (nicht)?",
-      "Gibt es so eine Regel auch in deinem Land?"
-     ]
-    },
-    {
-     "kategorie": "Österreich",
-     "titel": "Österreich: Eine große Einigung",
-     "text": "In Österreich gibt es eine große Einigung. Die Regierung, die Bundesländer und die Gemeinden haben lange verhandelt – rund eineinhalb Jahre. In der Nacht auf Dienstag haben sie sich geeinigt.\n\nWas ist neu? Es soll 75 neue Zentren mit Fachärzten geben. Dafür zahlt der Staat ab 2028 jedes Jahr 50 Millionen Euro. Außerdem sollen Kinder zwei Jahre lang in den Kindergarten gehen müssen, nicht nur ein Jahr. Nicht alle sind zufrieden: Die Opposition kritisiert die Pläne. Jetzt muss man die Gesetze dafür beschließen.",
-     "vokabeln": [
-      {
-       "de": "die Einigung",
-       "im_text": "Einigung",
-       "erkl": "man findet zusammen eine Lösung"
-      },
-      {
-       "de": "verhandeln",
-       "im_text": "verhandelt",
-       "erkl": "lange miteinander sprechen, um eine Lösung zu finden"
-      },
-      {
-       "de": "der Facharzt",
-       "im_text": "Fachärzten",
-       "erkl": "ein Arzt für einen bestimmten Bereich, z. B. für die Augen"
-      },
-      {
-       "de": "zahlen",
-       "im_text": "zahlt",
-       "erkl": "Geld geben"
-      },
-      {
-       "de": "zufrieden",
-       "im_text": "zufrieden",
-       "erkl": "man findet etwas gut und ist glücklich damit"
-      },
-      {
-       "de": "kritisieren",
-       "im_text": "kritisiert",
-       "erkl": "sagen, was schlecht ist"
-      },
-      {
-       "de": "das Gesetz",
-       "im_text": "Gesetze",
-       "erkl": "eine Regel vom Staat"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele neue Zentren soll es geben?",
-       "optionen": [
-        "50",
-        "75",
-        "2028"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Kinder sollen zwei Jahre lang in den Kindergarten gehen müssen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Alle finden die Pläne gut.",
-       "richtig": false,
-       "erkl": "Die Opposition kritisiert die Pläne."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie viel Geld zahlt der Staat ab 2028 für die Zentren?",
-       "loesung": "50 Millionen Euro pro Jahr."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "um … zu",
-       "anweisung": "Ergänze zu + Verb.",
-       "items": [
-        {
-         "text": "Sie haben lange verhandelt, um eine Lösung ___. (finden)",
-         "loesung": [
-          "zu finden"
-         ]
-        },
-        {
-         "text": "Der Staat zahlt Geld, um neue Zentren ___. (bauen)",
-         "loesung": [
-          "zu bauen"
-         ]
-        },
-        {
-         "text": "Kinder gehen in den Kindergarten, um mit anderen Kindern ___. (spielen)",
-         "loesung": [
-          "zu spielen"
-         ]
-        }
-       ],
-       "regel": "um … zu + Infinitiv am Ende: So sagt man das Ziel (Wozu?)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Verb auf Position 2",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Ab 2028 …",
-         "optionen": [
-          "zahlt der Staat mehr Geld.",
-          "der Staat zahlt mehr Geld."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Jetzt …",
-         "optionen": [
-          "das Parlament muss entscheiden.",
-          "muss das Parlament entscheiden."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Hoffentlich …",
-         "optionen": [
-          "es gibt bald mehr Ärzte.",
-          "gibt es bald mehr Ärzte."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Steht eine Zeitangabe oder ein Wort wie heute, dann, jetzt, hoffentlich am Anfang, kommt das Verb auf Position 2 – dann das Subjekt."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Welcher Arzt?",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Kinderarzt",
-         "Arzt für Kinder"
-        ],
-        [
-         "der Augenarzt",
-         "Arzt für die Augen"
-        ],
-        [
-         "der Zahnarzt",
-         "Arzt für die Zähne"
-        ],
-        [
-         "der Hautarzt",
-         "Arzt für die Haut"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Wie lange warst du im Kindergarten?",
-      "Wie lange musst du auf einen Termin beim Arzt warten?"
-     ]
-    },
-    {
-     "kategorie": "Spiele",
-     "titel": "Neues Update für GTA 6",
-     "text": "Für das Spiel GTA 6 gibt es ein neues Update. Rockstar hat es am Dienstag für die PlayStation 5 und die Xbox Series X|S veröffentlicht. Auf der PS5 ist es nur etwa 600 Megabyte groß.\n\nDas Update repariert vor allem Fehler in drei Missionen der Geschichte. Auch das Handy im Spiel funktioniert jetzt besser, und die Sterne für die Polizeisuche sind wieder richtig. Außerdem hat Rockstar das automatische Speichern verbessert. Manche Fans wünschen sich aber noch mehr: Sie möchten fertige Missionen noch einmal spielen können.",
-     "vokabeln": [
-      {
-       "de": "veröffentlichen",
-       "im_text": "veröffentlicht",
-       "erkl": "für alle öffentlich machen"
-      },
-      {
-       "de": "reparieren",
-       "im_text": "repariert",
-       "erkl": "etwas Kaputtes wieder gut machen"
-      },
-      {
-       "de": "der Fehler",
-       "im_text": "Fehler",
-       "erkl": "etwas ist falsch oder funktioniert nicht"
-      },
-      {
-       "de": "funktionieren",
-       "im_text": "funktioniert",
-       "erkl": "gut laufen, richtig arbeiten"
-      },
-      {
-       "de": "speichern",
-       "im_text": "Speichern",
-       "erkl": "Daten sichern, damit sie nicht verloren gehen"
-      },
-      {
-       "de": "verbessern",
-       "im_text": "verbessert",
-       "erkl": "besser machen"
-      },
-      {
-       "de": "sich wünschen",
-       "im_text": "wünschen",
-       "erkl": "etwas gern haben wollen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Für welche Konsolen ist das Update?",
-       "optionen": [
-        "nur für den PC",
-        "für die PS5 und die Xbox Series X|S",
-        "für die Nintendo Switch"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Update repariert Fehler in drei Missionen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Update ist auf der PS5 sehr groß, über 50 Gigabyte.",
-       "richtig": false,
-       "erkl": "Es ist nur etwa 600 Megabyte groß."
-      },
-      {
-       "typ": "offen",
-       "frage": "Was wünschen sich manche Fans?",
-       "loesung": "Sie möchten fertige Missionen noch einmal spielen können."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "dass-Sätze",
-       "anweisung": "Wähle die richtige Wortstellung.",
-       "items": [
-        {
-         "text": "Rockstar sagt, dass …",
-         "optionen": [
-          "das Update Fehler repariert.",
-          "das Update repariert Fehler."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich hoffe, dass …",
-         "optionen": [
-          "ich kann die Mission noch einmal spielen.",
-          "ich die Mission noch einmal spielen kann."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Es ist gut, dass …",
-         "optionen": [
-          "speichert das Spiel automatisch.",
-          "das Spiel automatisch speichert."
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Im dass-Satz steht das konjugierte Verb am Ende."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "um … zu",
-       "anweisung": "Ergänze zu + Verb.",
-       "items": [
-        {
-         "text": "Ich spiele am Abend, um mich ___. (entspannen)",
-         "loesung": [
-          "zu entspannen"
-         ]
-        },
-        {
-         "text": "Rockstar macht ein Update, um Fehler ___. (reparieren)",
-         "loesung": [
-          "zu reparieren"
-         ]
-        },
-        {
-         "text": "Ich speichere oft, um nichts ___. (verlieren)",
-         "loesung": [
-          "zu verlieren"
-         ]
-        }
-       ],
-       "regel": "um … zu + Infinitiv am Ende: So sagt man das Ziel (Wozu?)."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Verb und Nomen",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "speichern",
-         "das Speichern"
-        ],
-        [
-         "verbessern",
-         "die Verbesserung"
-        ],
-        [
-         "reparieren",
-         "die Reparatur"
-        ],
-        [
-         "veröffentlichen",
-         "die Veröffentlichung"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welche Mission in einem Spiel hat dir am besten gefallen?",
-      "Was ist wichtiger in einem Spiel: die Geschichte oder die Grafik?"
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Große Überraschung: Bayern verliert gegen Prag",
-     "text": "In der Champions League gibt es eine große Überraschung: Der FC Bayern München hat am Dienstag zu Hause gegen Slavia Prag mit 3:5 verloren. Dabei hat das Spiel gut begonnen. Schon in der fünften Minute hat Bayern das erste Tor geschossen.\n\nDann hat aber vor allem Prag gespielt. Zwei Spieler aus Prag haben je zwei Tore geschossen. Vorher hat Bayern in dieser Phase 40 Heimspiele lang nicht verloren. Trainer Vincent Kompany war sehr unzufrieden. Jetzt muss Bayern um einen direkten Platz im Achtelfinale kämpfen.",
-     "vokabeln": [
-      {
-       "de": "die Überraschung",
-       "im_text": "Überraschung",
-       "erkl": "etwas, das man nicht erwartet"
-      },
-      {
-       "de": "verlieren",
-       "im_text": "verloren",
-       "erkl": "nicht gewinnen"
-      },
-      {
-       "de": "beginnen",
-       "im_text": "begonnen",
-       "erkl": "anfangen"
-      },
-      {
-       "de": "das Heimspiel",
-       "im_text": "Heimspiele",
-       "erkl": "ein Spiel im eigenen Stadion"
-      },
-      {
-       "de": "unzufrieden",
-       "im_text": "unzufrieden",
-       "erkl": "nicht zufrieden, nicht glücklich mit etwas"
-      },
-      {
-       "de": "kämpfen",
-       "im_text": "kämpfen",
-       "erkl": "sich sehr anstrengen, um etwas zu bekommen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie ist das Spiel ausgegangen?",
-       "optionen": [
-        "5:3 für Bayern",
-        "3:5 – Prag hat gewonnen",
-        "1:1"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Spiel war in Prag.",
-       "richtig": false,
-       "erkl": "Es war in München, zu Hause bei Bayern."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Bayern hat das erste Tor geschossen.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann war das erste Tor?",
-         "in der fünften Minute"
-        ],
-        [
-         "Wer ist der Trainer von Bayern?",
-         "Vincent Kompany"
-        ],
-        [
-         "Wie viele Tore hat Prag geschossen?",
-         "fünf"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Verb auf Position 2",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Schon in der fünften Minute …",
-         "optionen": [
-          "hat Bayern ein Tor geschossen.",
-          "Bayern hat ein Tor geschossen."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Dann …",
-         "optionen": [
-          "Prag hat besser gespielt.",
-          "hat Prag besser gespielt."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Jetzt …",
-         "optionen": [
-          "Bayern muss kämpfen.",
-          "muss Bayern kämpfen."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Hoffentlich …",
-         "optionen": [
-          "gewinnt mein Team am Samstag.",
-          "mein Team gewinnt am Samstag."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Steht eine Zeitangabe oder ein Wort wie heute, dann, jetzt, hoffentlich am Anfang, kommt das Verb auf Position 2 – dann das Subjekt."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "dass-Sätze",
-       "anweisung": "Ergänze das Verb am Ende.",
-       "items": [
-        {
-         "text": "Kompany sagt: Die Mannschaft war nicht gut. → Kompany sagt, dass die Mannschaft nicht gut ___.",
-         "loesung": [
-          "war"
-         ]
-        },
-        {
-         "text": "Die Fans glauben: Bayern schafft das noch. → Die Fans glauben, dass Bayern das noch ___.",
-         "loesung": [
-          "schafft"
-         ]
-        },
-        {
-         "text": "Ich finde: Fußball ist spannend. → Ich finde, dass Fußball spannend ___.",
-         "loesung": [
-          "ist"
-         ]
-        }
-       ],
-       "regel": "Im dass-Satz steht das konjugierte Verb am Ende."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Was ist das Gegenteil?",
-       "paare": [
-        [
-         "gewinnen",
-         "verlieren"
-        ],
-        [
-         "zufrieden",
-         "unzufrieden"
-        ],
-        [
-         "beginnen",
-         "enden"
-        ],
-        [
-         "vorne",
-         "hinten"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Für welche Mannschaft bist du?",
-      "Hast du schon einmal ein Fußballspiel im Stadion gesehen?"
-     ]
-    },
-    {
-     "kategorie": "USA",
-     "titel": "USA: Steigen heute die Zinsen?",
-     "text": "Heute ist ein wichtiger Tag für die Wirtschaft in den USA. Die US-Notenbank, die Federal Reserve, entscheidet über den Leitzins. Der Leitzins ist wichtig: Er bestimmt, wie teuer Kredite für Banken sind – und damit auch für Firmen und Kunden.\n\nIm Moment liegt der Zins bei 3,75 bis 4 Prozent. Die Preise in den USA steigen aber immer noch stark. Darum erwarten viele Experten, dass die Fed den Zins heute erhöht. In Europa erfährt man das Ergebnis erst am Abend, um 20 Uhr.",
-     "vokabeln": [
-      {
-       "de": "die Notenbank",
-       "im_text": "Notenbank",
-       "erkl": "die Bank des Staates; sie kümmert sich um das Geld eines Landes"
-      },
-      {
-       "de": "der Zins",
-       "im_text": "Zins",
-       "erkl": "das Geld, das man extra zahlt, wenn man Geld leiht"
-      },
-      {
-       "de": "der Kredit",
-       "im_text": "Kredite",
-       "erkl": "Geld, das man von einer Bank leiht"
-      },
-      {
-       "de": "steigen",
-       "im_text": "steigen",
-       "erkl": "nach oben gehen, mehr werden"
-      },
-      {
-       "de": "erwarten",
-       "im_text": "erwarten",
-       "erkl": "glauben, dass etwas passiert"
-      },
-      {
-       "de": "erhöhen",
-       "im_text": "erhöht",
-       "erkl": "höher machen"
-      },
-      {
-       "de": "erfahren",
-       "im_text": "erfährt",
-       "erkl": "eine Information bekommen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo liegt der Zins im Moment?",
-       "optionen": [
-        "bei 10 Prozent",
-        "bei 0 Prozent",
-        "bei 3,75 bis 4 Prozent"
-       ],
-       "richtig": 2
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Preise in den USA sinken stark.",
-       "richtig": false,
-       "erkl": "Sie steigen immer noch stark."
-      },
-      {
-       "typ": "rf",
-       "aussage": "In Europa erfährt man das Ergebnis erst am Abend.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was erwarten viele Experten?",
-       "loesung": "Dass die Fed den Zins heute erhöht."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Verb auf Position 2",
-       "anweisung": "Wähle den richtigen Satz.",
-       "items": [
-        {
-         "text": "Heute …",
-         "optionen": [
-          "entscheidet die Fed über den Zins.",
-          "die Fed entscheidet über den Zins."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Darum …",
-         "optionen": [
-          "viele Experten erwarten eine Erhöhung.",
-          "erwarten viele Experten eine Erhöhung."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Am Abend …",
-         "optionen": [
-          "erfahren wir das Ergebnis.",
-          "wir erfahren das Ergebnis."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Steht eine Zeitangabe oder ein Wort wie heute, dann, jetzt, hoffentlich am Anfang, kommt das Verb auf Position 2 – dann das Subjekt."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "dass-Sätze",
-       "anweisung": "Ergänze das Verb im Präsens.",
-       "items": [
-        {
-         "text": "Viele erwarten, dass die Fed den Zins ___. (erhöhen)",
-         "loesung": [
-          "erhöht"
-         ]
-        },
-        {
-         "text": "Ich glaube, dass Kredite teurer ___. (werden)",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "Es ist klar, dass die Preise ___. (steigen)",
-         "loesung": [
-          "steigen"
-         ]
-        }
-       ],
-       "regel": "Im dass-Satz steht das konjugierte Verb am Ende."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Einkaufen und Geld",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "teuer",
-         "kostet viel"
-        ],
-        [
-         "billig",
-         "kostet wenig"
-        ],
-        [
-         "der Kunde",
-         "kauft etwas"
-        ],
-        [
-         "der Preis",
-         "so viel kostet etwas"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Was ist in den letzten Monaten für dich teurer geworden?",
-      "Würdest du einen Kredit für ein Auto nehmen? Warum (nicht)?"
      ]
     }
    ]

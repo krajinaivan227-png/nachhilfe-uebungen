@@ -4,6 +4,860 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-21",
+   "nachrichten": [
+    {
+     "kategorie": "Welt",
+     "titel": "Frankreich: Protest gegen hohe Preise",
+     "text": "In Frankreich sind am Samstag wieder viele Menschen auf die Straße gegangen. Sie protestieren gegen die hohen Lebenskosten, also gegen hohe Preise im Alltag. Laut Innenministerium haben etwa 73.000 Menschen demonstriert, 5.500 davon in Paris. Die Regierung hat 70.000 Polizisten geschickt, und in der Innenstadt von Paris waren Demonstrationen verboten. Die meisten Proteste sind friedlich geblieben. Trotzdem hat die Polizei 662 Menschen festgenommen. Im Oktober waren die Proteste noch viel größer. Es war das letzte Wochenende vor Weihnachten.",
+     "vokabeln": [
+      {
+       "de": "die Lebenskosten",
+       "im_text": "Lebenskosten",
+       "erkl": "das Geld, das man für das normale Leben braucht"
+      },
+      {
+       "de": "der Alltag",
+       "im_text": "Alltag",
+       "erkl": "das normale Leben an jedem Tag"
+      },
+      {
+       "de": "demonstrieren",
+       "im_text": "demonstriert",
+       "erkl": "mit vielen Menschen auf die Straße gehen und zeigen, was man will"
+      },
+      {
+       "de": "schicken",
+       "im_text": "geschickt",
+       "erkl": "hier: Menschen an einen Ort gehen lassen"
+      },
+      {
+       "de": "verboten",
+       "im_text": "verboten",
+       "erkl": "nicht erlaubt"
+      },
+      {
+       "de": "friedlich",
+       "im_text": "friedlich",
+       "erkl": "ruhig, ohne Gewalt"
+      },
+      {
+       "de": "festnehmen",
+       "im_text": "festgenommen",
+       "erkl": "Die Polizei nimmt eine Person mit."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele Menschen haben in ganz Frankreich demonstriert?",
+       "optionen": [
+        "etwa 5.500",
+        "etwa 73.000",
+        "etwa 662"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "In der Innenstadt von Paris waren Demonstrationen erlaubt.",
+       "richtig": false,
+       "erkl": "Sie waren verboten."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Im Oktober waren die Proteste größer.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wogegen protestieren die Menschen?",
+       "loesung": "gegen die hohen Lebenskosten / gegen hohe Preise im Alltag"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Lebenskosten",
+         "das Geld, das man für das normale Leben braucht"
+        ],
+        [
+         "der Alltag",
+         "das normale Leben an jedem Tag"
+        ],
+        [
+         "demonstrieren",
+         "mit vielen Menschen auf die Straße gehen und zeigen, was man will"
+        ],
+        [
+         "schicken",
+         "hier: Menschen an einen Ort gehen lassen"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Lückentext",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Die Menschen protestieren gegen die hohen ___.",
+         "loesung": [
+          "Lebenskosten"
+         ]
+        },
+        {
+         "text": "In der Innenstadt von Paris waren Demonstrationen ___.",
+         "loesung": [
+          "verboten"
+         ]
+        },
+        {
+         "text": "Die meisten Proteste sind ___ geblieben.",
+         "loesung": [
+          "friedlich"
+         ]
+        },
+        {
+         "text": "Die Polizei hat 662 Menschen ___.",
+         "loesung": [
+          "festgenommen"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "fehler",
+       "titel": "weil: Verb am Ende",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Die",
+          "Menschen",
+          "protestieren,",
+          "weil",
+          "die",
+          "Preise",
+          "sind",
+          "hoch."
+         ],
+         "fehler": 6,
+         "korrektur": "Die Menschen protestieren, weil die Preise hoch sind.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Viele",
+          "Geschäfte",
+          "sind",
+          "zu,",
+          "weil",
+          "die",
+          "Besitzer",
+          "haben",
+          "Angst."
+         ],
+         "fehler": 7,
+         "korrektur": "Viele Geschäfte sind zu, weil die Besitzer Angst haben.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "deswegen + Verb",
+       "anweisung": "Schreib das Verb in der richtigen Form.",
+       "items": [
+        {
+         "text": "Das Leben ist teuer. Deswegen ___ viele Menschen auf die Straße. (gehen)",
+         "loesung": [
+          "gehen"
+         ]
+        },
+        {
+         "text": "Es gibt viele Proteste. Deswegen ___ die Regierung 70.000 Polizisten. (schicken)",
+         "loesung": [
+          "schickt"
+         ]
+        }
+       ],
+       "regel": "Nach „deswegen“ kommt sofort das Verb, dann das Subjekt."
+      }
+     ],
+     "diskussion": [
+      "Was ist in deinem Land in den letzten Jahren teurer geworden?",
+      "Findest du Demonstrationen sinnvoll? Warum (nicht)?"
+     ]
+    },
+    {
+     "kategorie": "Weltall",
+     "titel": "Starship: Problem beim Tanken",
+     "text": "Die US-Firma SpaceX baut die größte Rakete der Welt, das Starship. Am Sonntag wollte SpaceX den 16. Testflug machen. Aber kurz vor dem Start hat es ein Problem gegeben: Beim Tanken hat ein System am Boden ein großes Leck gehabt. Die Kontrollzentrale hat den Start deshalb abgebrochen. Firmenchef Elon Musk hat geschrieben, dass auch das Wetter nicht gut genug war und Schiffe zu nah an der Flugroute waren. SpaceX will es am Montag oder Dienstag noch einmal versuchen. Im November ist beim letzten Testflug nicht alles gut gegangen.",
+     "vokabeln": [
+      {
+       "de": "die Rakete",
+       "im_text": "Rakete",
+       "erkl": "Damit fliegt man ins Weltall."
+      },
+      {
+       "de": "der Testflug",
+       "im_text": "Testflug",
+       "erkl": "ein Flug, mit dem man etwas ausprobiert"
+      },
+      {
+       "de": "das Leck",
+       "im_text": "Leck",
+       "erkl": "ein Loch, durch das etwas herauskommt"
+      },
+      {
+       "de": "abbrechen",
+       "im_text": "abgebrochen",
+       "erkl": "etwas stoppen, bevor es fertig ist"
+      },
+      {
+       "de": "die Flugroute",
+       "im_text": "Flugroute",
+       "erkl": "der Weg, den etwas in der Luft fliegt"
+      },
+      {
+       "de": "versuchen",
+       "im_text": "versuchen",
+       "erkl": "probieren"
+      },
+      {
+       "de": "die Kontrollzentrale",
+       "im_text": "Kontrollzentrale",
+       "erkl": "der Raum, in dem Menschen den Flug überwachen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Der wievielte Testflug sollte es sein?",
+       "optionen": [
+        "der 6.",
+        "der 16.",
+        "der 60."
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Problem war in der Rakete selbst.",
+       "richtig": false,
+       "erkl": "Das Problem war am Boden, beim Tanken."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Musk hat auch das Wetter als Grund genannt.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wann will SpaceX es noch einmal versuchen?",
+       "loesung": "am Montag oder Dienstag"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Rakete",
+         "Damit fliegt man ins Weltall."
+        ],
+        [
+         "der Testflug",
+         "ein Flug, mit dem man etwas ausprobiert"
+        ],
+        [
+         "das Leck",
+         "ein Loch, durch das etwas herauskommt"
+        ],
+        [
+         "abbrechen",
+         "etwas stoppen, bevor es fertig ist"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Nomen aus Verben",
+       "anweisung": "Schreib das Nomen.",
+       "items": [
+        {
+         "text": "fliegen → der ___",
+         "loesung": [
+          "Flug"
+         ]
+        },
+        {
+         "text": "starten → der ___",
+         "loesung": [
+          "Start"
+         ]
+        },
+        {
+         "text": "testen → der ___",
+         "loesung": [
+          "Test"
+         ]
+        },
+        {
+         "text": "versuchen → der ___",
+         "loesung": [
+          "Versuch"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "werden",
+       "anweisung": "Schreib die richtige Form von „werden“.",
+       "items": [
+        {
+         "text": "SpaceX ___ es bald noch einmal versuchen.",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Die Techniker ___ das Leck reparieren.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "Ich ___ den Start im Internet anschauen.",
+         "loesung": [
+          "werde"
+         ]
+        },
+        {
+         "text": "___ du den Start auch anschauen?",
+         "loesung": [
+          "Wirst"
+         ]
+        }
+       ],
+       "regel": "werden: ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden."
+      }
+     ],
+     "diskussion": [
+      "Sollen private Firmen ins Weltall fliegen? Was denkst du?",
+      "Würdest du mit einer Rakete fliegen? Warum (nicht)?"
+     ]
+    },
+    {
+     "kategorie": "Arbeit",
+     "titel": "Ardo schließt Werk in Niederösterreich",
+     "text": "Die belgische Firma Ardo macht Tiefkühlgemüse. In Groß-Enzersdorf in Niederösterreich hat sie ein Werk. Im September hat Ardo gesagt: Wir schließen das Werk Ende August 2027. Etwa 190 Mitarbeiter und rund 50 Leiharbeiter verlieren dann dort ihre Arbeit. Die Gewerkschaften und die Firma haben lange über einen Sozialplan verhandelt. Der Plan regelt zum Beispiel, wie viel Geld die Mitarbeiter bekommen. Im November haben die Beschäftigten auch vor dem Werk protestiert. Am Montag will die Firma den Plan präsentieren.",
+     "vokabeln": [
+      {
+       "de": "das Tiefkühlgemüse",
+       "im_text": "Tiefkühlgemüse",
+       "erkl": "Gemüse, das man gefroren (sehr kalt) kauft"
+      },
+      {
+       "de": "das Werk",
+       "im_text": "Werk",
+       "erkl": "eine große Fabrik"
+      },
+      {
+       "de": "schließen",
+       "im_text": "schließen",
+       "erkl": "hier: für immer zumachen"
+      },
+      {
+       "de": "der Leiharbeiter",
+       "im_text": "Leiharbeiter",
+       "erkl": "eine Person, die über eine andere Firma für eine bestimmte Zeit kommt"
+      },
+      {
+       "de": "die Gewerkschaft",
+       "im_text": "Gewerkschaften",
+       "erkl": "eine Organisation, die für die Rechte der Arbeiter kämpft"
+      },
+      {
+       "de": "verhandeln",
+       "im_text": "verhandelt",
+       "erkl": "lange miteinander sprechen, bis man eine Lösung findet"
+      },
+      {
+       "de": "präsentieren",
+       "im_text": "präsentieren",
+       "erkl": "zeigen und erklären"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Woher kommt die Firma Ardo?",
+       "optionen": [
+        "aus Österreich",
+        "aus Belgien",
+        "aus Deutschland"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Werk schließt schon im Januar.",
+       "richtig": false,
+       "erkl": "Es schließt Ende August 2027."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Etwa 190 Mitarbeiter verlieren ihre Arbeit.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was regelt ein Sozialplan zum Beispiel?",
+       "loesung": "wie viel Geld die Mitarbeiter bekommen"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Tiefkühlgemüse",
+         "Gemüse, das man gefroren (sehr kalt) kauft"
+        ],
+        [
+         "das Werk",
+         "eine große Fabrik"
+        ],
+        [
+         "schließen",
+         "hier: für immer zumachen"
+        ],
+        [
+         "der Leiharbeiter",
+         "eine Person, die über eine andere Firma für eine bestimmte Zeit kommt"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Lückentext",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Ardo macht ___.",
+         "loesung": [
+          "Tiefkühlgemüse"
+         ]
+        },
+        {
+         "text": "Die Firma will das ___ schließen.",
+         "loesung": [
+          "Werk"
+         ]
+        },
+        {
+         "text": "Die ___ kämpfen für die Mitarbeiter.",
+         "loesung": [
+          "Gewerkschaften"
+         ]
+        },
+        {
+         "text": "Am Montag will die Firma den Plan ___.",
+         "loesung": [
+          "präsentieren"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "fehler",
+       "titel": "weil: Verb am Ende",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Die",
+          "Mitarbeiter",
+          "protestieren,",
+          "weil",
+          "sie",
+          "verlieren",
+          "ihre",
+          "Arbeit."
+         ],
+         "fehler": 5,
+         "korrektur": "Die Mitarbeiter protestieren, weil sie ihre Arbeit verlieren.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (15.11.)",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Die Firma ___ vielen Mitarbeitern. (kündigen)",
+         "loesung": [
+          "kündigt"
+         ]
+        },
+        {
+         "text": "Die Mitarbeiter ___ vielleicht eine Abfindung. (bekommen)",
+         "loesung": [
+          "bekommen"
+         ]
+        },
+        {
+         "text": "Das Werk schließt. Deswegen ___ die Mitarbeiter eine neue Arbeit. (suchen)",
+         "loesung": [
+          "suchen"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (15.11.): kündigen, bekommen, deswegen + Verb auf Position 2."
+      }
+     ],
+     "diskussion": [
+      "Was kann man machen, wenn man seine Arbeit verliert?",
+      "Kaufst du lieber Tiefkühlgemüse oder frisches Gemüse? Warum?"
+     ]
+    },
+    {
+     "kategorie": "Asien",
+     "titel": "Politische Krise in Malaysia",
+     "text": "Malaysia ist ein Land in Südostasien. Dort gibt es jetzt eine politische Krise. Seit 2022 regiert Premierminister Anwar Ibrahim mit mehreren Parteien zusammen. Eine wichtige Partnerin ist die Koalition Barisan Nasional. Jetzt hat sie gesagt: Wir haben kein Vertrauen mehr in Anwar. Inzwischen sind alle ihre Minister und Vizeminister zurückgetreten. Der Grund ist ein Streit über neue Minister. Ohne diese Partner hat Anwar keine Zweidrittelmehrheit mehr im Parlament. Vielleicht gibt es bald eine Neuwahl.",
+     "vokabeln": [
+      {
+       "de": "die Krise",
+       "im_text": "Krise",
+       "erkl": "eine schwierige, gefährliche Situation"
+      },
+      {
+       "de": "regieren",
+       "im_text": "regiert",
+       "erkl": "ein Land führen"
+      },
+      {
+       "de": "das Vertrauen",
+       "im_text": "Vertrauen",
+       "erkl": "Man glaubt, dass jemand ehrlich und gut ist."
+      },
+      {
+       "de": "zurücktreten",
+       "im_text": "zurückgetreten",
+       "erkl": "ein Amt freiwillig verlassen"
+      },
+      {
+       "de": "der Streit",
+       "im_text": "Streit",
+       "erkl": "Menschen sind nicht einer Meinung und diskutieren laut."
+      },
+      {
+       "de": "die Neuwahl",
+       "im_text": "Neuwahl",
+       "erkl": "eine Wahl früher als geplant"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo liegt Malaysia?",
+       "optionen": [
+        "in Südamerika",
+        "in Afrika",
+        "in Südostasien"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Alle Minister von Barisan Nasional sind zurückgetreten.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Anwar hat jetzt eine Zweidrittelmehrheit.",
+       "richtig": false,
+       "erkl": "Ohne die Partner hat er keine Zweidrittelmehrheit mehr."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was gibt es vielleicht bald?",
+       "loesung": "eine Neuwahl"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Krise",
+         "eine schwierige, gefährliche Situation"
+        ],
+        [
+         "regieren",
+         "ein Land führen"
+        ],
+        [
+         "das Vertrauen",
+         "Man glaubt, dass jemand ehrlich und gut ist."
+        ],
+        [
+         "zurücktreten",
+         "ein Amt freiwillig verlassen"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Lückentext",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "In Malaysia gibt es eine politische ___.",
+         "loesung": [
+          "Krise"
+         ]
+        },
+        {
+         "text": "Barisan Nasional hat kein ___ mehr in Anwar.",
+         "loesung": [
+          "Vertrauen"
+         ]
+        },
+        {
+         "text": "Der Grund ist ein ___ über neue Minister.",
+         "loesung": [
+          "Streit"
+         ]
+        },
+        {
+         "text": "Vielleicht gibt es bald eine ___.",
+         "loesung": [
+          "Neuwahl"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "deswegen + Perfekt",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Barisan Nasional hat kein Vertrauen mehr. Deswegen ___ die Minister zurück. (treten)",
+         "loesung": [
+          "treten"
+         ]
+        },
+        {
+         "text": "Es gibt Streit. Deswegen ___ es vielleicht eine Neuwahl. (geben)",
+         "loesung": [
+          "gibt"
+         ]
+        },
+        {
+         "text": "Die Minister sind ___. (zurücktreten)",
+         "loesung": [
+          "zurückgetreten"
+         ]
+        }
+       ],
+       "regel": "Nach „deswegen“ kommt sofort das Verb. Perfekt von zurücktreten: ist zurückgetreten."
+      }
+     ],
+     "diskussion": [
+      "Warst du schon einmal in Asien? Wohin möchtest du gern reisen?",
+      "Was macht eine gute Regierung für dich?"
+     ]
+    },
+    {
+     "kategorie": "Kurioses",
+     "titel": "Die lustigsten Geschichten des Jahres",
+     "text": "Kurz vor Jahresende sammelt die Nachrichtenagentur dpa die lustigsten Geschichten des Jahres aus Deutschland. Eine Geschichte handelt von Harry, einer griechischen Landschildkröte aus Opfenbach in Bayern. Harry ist vor vier Jahren verschwunden. In diesem Jahr hat ein Radfahrer ihn auf einer Straße entdeckt. Die Besitzerin hat in der Nähe gewohnt, und Harry ist wieder zu Hause. In Dortmund hat es in einem Supermarkt stark gestunken. Polizei und Feuerwehr sind gekommen. Der Grund: eine kaputte Dose mit verdorbenem Thunfisch. Verletzt hat sich niemand.",
+     "vokabeln": [
+      {
+       "de": "sammeln",
+       "im_text": "sammelt",
+       "erkl": "viele Dinge an einem Ort zusammenbringen"
+      },
+      {
+       "de": "die Landschildkröte",
+       "im_text": "Landschildkröte",
+       "erkl": "eine Schildkröte, die nicht im Wasser, sondern an Land lebt"
+      },
+      {
+       "de": "verschwinden",
+       "im_text": "verschwunden",
+       "erkl": "plötzlich weg sein"
+      },
+      {
+       "de": "entdecken",
+       "im_text": "entdeckt",
+       "erkl": "etwas sehen oder finden, das man nicht erwartet hat"
+      },
+      {
+       "de": "stinken",
+       "im_text": "gestunken",
+       "erkl": "sehr schlecht riechen"
+      },
+      {
+       "de": "verdorben",
+       "im_text": "verdorbenem",
+       "erkl": "nicht mehr gut; man darf es nicht mehr essen"
+      },
+      {
+       "de": "die Feuerwehr",
+       "im_text": "Feuerwehr",
+       "erkl": "Sie kommt, wenn es brennt oder ein großes Problem gibt."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer hat Harry gefunden?",
+       "optionen": [
+        "ein Polizist",
+        "ein Radfahrer",
+        "seine Besitzerin"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Harry war zwei Jahre weg.",
+       "richtig": false,
+       "erkl": "Er war vier Jahre weg."
+      },
+      {
+       "typ": "rf",
+       "aussage": "In Dortmund hat eine Dose mit Thunfisch gestunken.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wer ist in den Supermarkt gekommen?",
+       "loesung": "Polizei und Feuerwehr"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "sammeln",
+         "viele Dinge an einem Ort zusammenbringen"
+        ],
+        [
+         "die Landschildkröte",
+         "eine Schildkröte, die nicht im Wasser, sondern an Land lebt"
+        ],
+        [
+         "verschwinden",
+         "plötzlich weg sein"
+        ],
+        [
+         "entdecken",
+         "etwas sehen oder finden, das man nicht erwartet hat"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Lückentext",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Harry ist vor vier Jahren ___.",
+         "loesung": [
+          "verschwunden"
+         ]
+        },
+        {
+         "text": "Ein Radfahrer hat ihn auf einer Straße ___.",
+         "loesung": [
+          "entdeckt"
+         ]
+        },
+        {
+         "text": "Im Supermarkt hat es stark ___.",
+         "loesung": [
+          "gestunken"
+         ]
+        },
+        {
+         "text": "Der Thunfisch war ___.",
+         "loesung": [
+          "verdorben"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle das richtige Hilfsverb.",
+       "items": [
+        {
+         "text": "Harry … vor vier Jahren verschwunden.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ein Radfahrer … Harry entdeckt.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Polizei und Feuerwehr … gekommen.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Es … stark gestunken.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Perfekt mit sein: Bewegung oder Veränderung (kommen, verschwinden). Sonst meistens mit haben."
+      }
+     ],
+     "diskussion": [
+      "Was war für dich die lustigste Geschichte in diesem Jahr?",
+      "Hast du schon einmal etwas verloren und später wiedergefunden?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-20",
    "nachrichten": [
     {

@@ -4,6 +4,856 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-21",
+   "nachrichten": [
+    {
+     "kategorie": "Welt",
+     "titel": "Frankreich: Protest gegen hohe Preise",
+     "text": "In Frankreich sind am Samstag wieder viele Menschen auf die Straße gegangen. Sie protestieren gegen die hohen Lebenskosten, also gegen hohe Preise im Alltag. Laut Innenministerium haben etwa 73.000 Menschen demonstriert, 5.500 davon in Paris. Die Regierung hat 70.000 Polizisten geschickt, und in der Innenstadt von Paris waren Demonstrationen verboten. Die meisten Proteste sind friedlich geblieben. Trotzdem hat die Polizei 662 Menschen festgenommen. Im Oktober waren die Proteste noch viel größer. Es war das letzte Wochenende vor Weihnachten.",
+     "vokabeln": [
+      {
+       "de": "die Lebenskosten",
+       "im_text": "Lebenskosten",
+       "erkl": "das Geld, das man für das normale Leben braucht"
+      },
+      {
+       "de": "der Alltag",
+       "im_text": "Alltag",
+       "erkl": "das normale Leben an jedem Tag"
+      },
+      {
+       "de": "demonstrieren",
+       "im_text": "demonstriert",
+       "erkl": "mit vielen Menschen auf die Straße gehen und zeigen, was man will"
+      },
+      {
+       "de": "schicken",
+       "im_text": "geschickt",
+       "erkl": "hier: Menschen an einen Ort gehen lassen"
+      },
+      {
+       "de": "verboten",
+       "im_text": "verboten",
+       "erkl": "nicht erlaubt"
+      },
+      {
+       "de": "friedlich",
+       "im_text": "friedlich",
+       "erkl": "ruhig, ohne Gewalt"
+      },
+      {
+       "de": "festnehmen",
+       "im_text": "festgenommen",
+       "erkl": "Die Polizei nimmt eine Person mit."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele Menschen haben in ganz Frankreich demonstriert?",
+       "optionen": [
+        "etwa 5.500",
+        "etwa 73.000",
+        "etwa 662"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "In der Innenstadt von Paris waren Demonstrationen erlaubt.",
+       "richtig": false,
+       "erkl": "Sie waren verboten."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Im Oktober waren die Proteste größer.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wogegen protestieren die Menschen?",
+       "loesung": "gegen die hohen Lebenskosten / gegen hohe Preise im Alltag"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Lebenskosten",
+         "das Geld, das man für das normale Leben braucht"
+        ],
+        [
+         "der Alltag",
+         "das normale Leben an jedem Tag"
+        ],
+        [
+         "demonstrieren",
+         "mit vielen Menschen auf die Straße gehen und zeigen, was man will"
+        ],
+        [
+         "schicken",
+         "hier: Menschen an einen Ort gehen lassen"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Lückentext",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Die Menschen protestieren gegen die hohen ___.",
+         "loesung": [
+          "Lebenskosten"
+         ]
+        },
+        {
+         "text": "In der Innenstadt von Paris waren Demonstrationen ___.",
+         "loesung": [
+          "verboten"
+         ]
+        },
+        {
+         "text": "Die meisten Proteste sind ___ geblieben.",
+         "loesung": [
+          "friedlich"
+         ]
+        },
+        {
+         "text": "Die Polizei hat 662 Menschen ___.",
+         "loesung": [
+          "festgenommen"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Nomen auf -heit und -keit",
+       "anweisung": "Schreib das Nomen.",
+       "items": [
+        {
+         "text": "sicher → die ___",
+         "loesung": [
+          "Sicherheit"
+         ]
+        },
+        {
+         "text": "möglich → die ___",
+         "loesung": [
+          "Möglichkeit"
+         ]
+        },
+        {
+         "text": "schwierig → die ___",
+         "loesung": [
+          "Schwierigkeit"
+         ]
+        },
+        {
+         "text": "gerecht → die ___",
+         "loesung": [
+          "Gerechtigkeit"
+         ]
+        }
+       ],
+       "regel": "Aus Adjektiven werden Nomen mit -heit oder -keit. Nach -ig, -lich, -bar, -sam steht meistens -keit. Diese Nomen sind immer feminin."
+      }
+     ],
+     "diskussion": [
+      "Was ist in deinem Land in den letzten Jahren teurer geworden?",
+      "Findest du Demonstrationen sinnvoll? Warum (nicht)?"
+     ]
+    },
+    {
+     "kategorie": "Weltall",
+     "titel": "Starship: Problem beim Tanken",
+     "text": "Die US-Firma SpaceX baut die größte Rakete der Welt, das Starship. Am Sonntag wollte SpaceX den 16. Testflug machen. Aber kurz vor dem Start hat es ein Problem gegeben: Beim Tanken hat ein System am Boden ein großes Leck gehabt. Die Kontrollzentrale hat den Start deshalb abgebrochen. Firmenchef Elon Musk hat geschrieben, dass auch das Wetter nicht gut genug war und Schiffe zu nah an der Flugroute waren. SpaceX will es am Montag oder Dienstag noch einmal versuchen. Im November ist beim letzten Testflug nicht alles gut gegangen.",
+     "vokabeln": [
+      {
+       "de": "die Rakete",
+       "im_text": "Rakete",
+       "erkl": "Damit fliegt man ins Weltall."
+      },
+      {
+       "de": "der Testflug",
+       "im_text": "Testflug",
+       "erkl": "ein Flug, mit dem man etwas ausprobiert"
+      },
+      {
+       "de": "das Leck",
+       "im_text": "Leck",
+       "erkl": "ein Loch, durch das etwas herauskommt"
+      },
+      {
+       "de": "abbrechen",
+       "im_text": "abgebrochen",
+       "erkl": "etwas stoppen, bevor es fertig ist"
+      },
+      {
+       "de": "die Flugroute",
+       "im_text": "Flugroute",
+       "erkl": "der Weg, den etwas in der Luft fliegt"
+      },
+      {
+       "de": "versuchen",
+       "im_text": "versuchen",
+       "erkl": "probieren"
+      },
+      {
+       "de": "die Kontrollzentrale",
+       "im_text": "Kontrollzentrale",
+       "erkl": "der Raum, in dem Menschen den Flug überwachen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Der wievielte Testflug sollte es sein?",
+       "optionen": [
+        "der 6.",
+        "der 16.",
+        "der 60."
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Problem war in der Rakete selbst.",
+       "richtig": false,
+       "erkl": "Das Problem war am Boden, beim Tanken."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Musk hat auch das Wetter als Grund genannt.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wann will SpaceX es noch einmal versuchen?",
+       "loesung": "am Montag oder Dienstag"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Rakete",
+         "Damit fliegt man ins Weltall."
+        ],
+        [
+         "der Testflug",
+         "ein Flug, mit dem man etwas ausprobiert"
+        ],
+        [
+         "das Leck",
+         "ein Loch, durch das etwas herauskommt"
+        ],
+        [
+         "abbrechen",
+         "etwas stoppen, bevor es fertig ist"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Nomen aus Verben",
+       "anweisung": "Schreib das Nomen.",
+       "items": [
+        {
+         "text": "fliegen → der ___",
+         "loesung": [
+          "Flug"
+         ]
+        },
+        {
+         "text": "starten → der ___",
+         "loesung": [
+          "Start"
+         ]
+        },
+        {
+         "text": "testen → der ___",
+         "loesung": [
+          "Test"
+         ]
+        },
+        {
+         "text": "versuchen → der ___",
+         "loesung": [
+          "Versuch"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Schreib das Partizip.",
+       "items": [
+        {
+         "text": "Die Kontrollzentrale hat den Start ___. (abbrechen)",
+         "loesung": [
+          "abgebrochen"
+         ]
+        },
+        {
+         "text": "Musk hat einen Post ___. (schreiben)",
+         "loesung": [
+          "geschrieben"
+         ]
+        },
+        {
+         "text": "Beim letzten Flug ist nicht alles gut ___. (gehen)",
+         "loesung": [
+          "gegangen"
+         ]
+        },
+        {
+         "text": "Viele Fans haben lange ___. (warten)",
+         "loesung": [
+          "gewartet"
+         ]
+        }
+       ],
+       "regel": "Perfekt: haben/sein + Partizip II am Satzende."
+      }
+     ],
+     "diskussion": [
+      "Sollen private Firmen ins Weltall fliegen? Was denkst du?",
+      "Würdest du mit einer Rakete fliegen? Warum (nicht)?"
+     ]
+    },
+    {
+     "kategorie": "Kurioses",
+     "titel": "Die lustigsten Geschichten des Jahres",
+     "text": "Kurz vor Jahresende sammelt die Nachrichtenagentur dpa die lustigsten Geschichten des Jahres aus Deutschland. Eine Geschichte handelt von Harry, einer griechischen Landschildkröte aus Opfenbach in Bayern. Harry ist vor vier Jahren verschwunden. In diesem Jahr hat ein Radfahrer ihn auf einer Straße entdeckt. Die Besitzerin hat in der Nähe gewohnt, und Harry ist wieder zu Hause. In Dortmund hat es in einem Supermarkt stark gestunken. Polizei und Feuerwehr sind gekommen. Der Grund: eine kaputte Dose mit verdorbenem Thunfisch. Verletzt hat sich niemand.",
+     "vokabeln": [
+      {
+       "de": "sammeln",
+       "im_text": "sammelt",
+       "erkl": "viele Dinge an einem Ort zusammenbringen"
+      },
+      {
+       "de": "die Landschildkröte",
+       "im_text": "Landschildkröte",
+       "erkl": "eine Schildkröte, die nicht im Wasser, sondern an Land lebt"
+      },
+      {
+       "de": "verschwinden",
+       "im_text": "verschwunden",
+       "erkl": "plötzlich weg sein"
+      },
+      {
+       "de": "entdecken",
+       "im_text": "entdeckt",
+       "erkl": "etwas sehen oder finden, das man nicht erwartet hat"
+      },
+      {
+       "de": "stinken",
+       "im_text": "gestunken",
+       "erkl": "sehr schlecht riechen"
+      },
+      {
+       "de": "verdorben",
+       "im_text": "verdorbenem",
+       "erkl": "nicht mehr gut; man darf es nicht mehr essen"
+      },
+      {
+       "de": "die Feuerwehr",
+       "im_text": "Feuerwehr",
+       "erkl": "Sie kommt, wenn es brennt oder ein großes Problem gibt."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer hat Harry gefunden?",
+       "optionen": [
+        "ein Polizist",
+        "ein Radfahrer",
+        "seine Besitzerin"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Harry war zwei Jahre weg.",
+       "richtig": false,
+       "erkl": "Er war vier Jahre weg."
+      },
+      {
+       "typ": "rf",
+       "aussage": "In Dortmund hat eine Dose mit Thunfisch gestunken.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wer ist in den Supermarkt gekommen?",
+       "loesung": "Polizei und Feuerwehr"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "sammeln",
+         "viele Dinge an einem Ort zusammenbringen"
+        ],
+        [
+         "die Landschildkröte",
+         "eine Schildkröte, die nicht im Wasser, sondern an Land lebt"
+        ],
+        [
+         "verschwinden",
+         "plötzlich weg sein"
+        ],
+        [
+         "entdecken",
+         "etwas sehen oder finden, das man nicht erwartet hat"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Lückentext",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Harry ist vor vier Jahren ___.",
+         "loesung": [
+          "verschwunden"
+         ]
+        },
+        {
+         "text": "Ein Radfahrer hat ihn auf einer Straße ___.",
+         "loesung": [
+          "entdeckt"
+         ]
+        },
+        {
+         "text": "Im Supermarkt hat es stark ___.",
+         "loesung": [
+          "gestunken"
+         ]
+        },
+        {
+         "text": "Der Thunfisch war ___.",
+         "loesung": [
+          "verdorben"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (15.12.)",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Harry ist nach vier Jahren ___. (wiederkommen, Perfekt)",
+         "loesung": [
+          "wiedergekommen"
+         ]
+        },
+        {
+         "text": "Stimmt ___? Eine Schildkröte war vier Jahre weg?",
+         "loesung": [
+          "das"
+         ]
+        },
+        {
+         "text": "Mein ___ für 2027: Ich lerne jeden Tag Deutsch. (Neujahr + Vorsatz)",
+         "loesung": [
+          "Neujahrsvorsatz"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (15.12.): wiederkommen – ist wiedergekommen; Stimmt das?; der Neujahrsvorsatz (mit -s-!)."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle das richtige Hilfsverb.",
+       "items": [
+        {
+         "text": "Harry … verschwunden.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ein Radfahrer … ihn entdeckt.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Feuerwehr … gekommen.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Perfekt mit sein: Bewegung oder Veränderung. Sonst meistens mit haben."
+      }
+     ],
+     "diskussion": [
+      "Was war für dich die lustigste Geschichte in diesem Jahr?",
+      "Hast du schon einmal etwas verloren und später wiedergefunden?"
+     ]
+    },
+    {
+     "kategorie": "Wetter",
+     "titel": "Grüne Weihnachten in den Städten",
+     "text": "Viele Menschen wünschen sich zu Weihnachten Schnee. Dieses Jahr sieht es in Österreichs Städten aber schlecht aus. Laut den Meteorologen von GeoSphere Austria schneit es am 24. Dezember in keiner Landeshauptstadt. In Wien regnet es wahrscheinlich, und es hat etwa sieben Grad. In den Bergen ist die Chance viel besser: Auf der Nordseite der Alpen liegt ab 700 bis 800 Metern mit 80 bis 90 Prozent Wahrscheinlichkeit Schnee. Im Süden ist es dagegen zu warm.",
+     "vokabeln": [
+      {
+       "de": "sich etwas wünschen",
+       "im_text": "wünschen sich",
+       "erkl": "etwas sehr gern haben wollen"
+      },
+      {
+       "de": "aussehen",
+       "im_text": "sieht",
+       "erkl": "hier: wie die Situation wahrscheinlich wird"
+      },
+      {
+       "de": "der Meteorologe",
+       "im_text": "Meteorologen",
+       "erkl": "ein Experte für das Wetter"
+      },
+      {
+       "de": "die Landeshauptstadt",
+       "im_text": "Landeshauptstadt",
+       "erkl": "die wichtigste Stadt in einem Bundesland, zum Beispiel Linz oder Graz"
+      },
+      {
+       "de": "die Chance",
+       "im_text": "Chance",
+       "erkl": "die Möglichkeit, dass etwas passiert"
+      },
+      {
+       "de": "die Wahrscheinlichkeit",
+       "im_text": "Wahrscheinlichkeit",
+       "erkl": "wie sicher es ist, dass etwas passiert (in Prozent)"
+      },
+      {
+       "de": "dagegen",
+       "im_text": "dagegen",
+       "erkl": "hier: im Gegensatz dazu"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie hoch ist die Chance auf Schnee auf der Nordseite der Alpen?",
+       "optionen": [
+        "10 bis 20 Prozent",
+        "etwa 50 Prozent",
+        "80 bis 90 Prozent"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "In Wien schneit es zu Weihnachten sicher.",
+       "richtig": false,
+       "erkl": "In Wien regnet es wahrscheinlich."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Im Süden ist es zu warm für Schnee.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Ab wie vielen Metern liegt im Norden der Alpen wahrscheinlich Schnee?",
+       "loesung": "ab 700 bis 800 Metern"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "sich etwas wünschen",
+         "etwas sehr gern haben wollen"
+        ],
+        [
+         "aussehen",
+         "hier: wie die Situation wahrscheinlich wird"
+        ],
+        [
+         "der Meteorologe",
+         "ein Experte für das Wetter"
+        ],
+        [
+         "die Landeshauptstadt",
+         "die wichtigste Stadt in einem Bundesland, zum Beispiel Linz oder Graz"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Rechnen mit dem Wetter",
+       "anweisung": "Rechne und schreib die Zahl.",
+       "items": [
+        {
+         "text": "Die Chance auf Schnee ist 80 %. Die Chance auf keinen Schnee ist ___ %.",
+         "loesung": [
+          "20"
+         ]
+        },
+        {
+         "text": "Die Chance auf Schnee ist 90 %. Die Chance auf keinen Schnee ist ___ %.",
+         "loesung": [
+          "10"
+         ]
+        },
+        {
+         "text": "In Wien hat es 7 Grad. Auf einem Berg ist es 9 Grad kälter. Dort hat es ___ Grad.",
+         "loesung": [
+          "-2",
+          "minus 2",
+          "minus zwei"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "fehler",
+       "titel": "weil und dass: Verb am Ende",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Viele",
+          "Kinder",
+          "sind",
+          "traurig,",
+          "weil",
+          "es",
+          "schneit",
+          "nicht."
+         ],
+         "fehler": 6,
+         "korrektur": "Viele Kinder sind traurig, weil es nicht schneit.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb ganz am Ende."
+        },
+        {
+         "woerter": [
+          "Die",
+          "Experten",
+          "sagen,",
+          "dass",
+          "es",
+          "ist",
+          "im",
+          "Süden",
+          "zu",
+          "warm."
+         ],
+         "fehler": 5,
+         "korrektur": "Die Experten sagen, dass es im Süden zu warm ist.",
+         "erkl": "Im dass-Satz steht das konjugierte Verb am Ende."
+        }
+       ]
+      }
+     ],
+     "diskussion": [
+      "Wie feierst du Weihnachten oder die Winterferien?",
+      "Schnee oder Sonne: Was ist dir im Winter lieber?"
+     ]
+    },
+    {
+     "kategorie": "Geschichte",
+     "titel": "Streit um ein altes U-Boot",
+     "text": "Im Ersten Weltkrieg hatte Deutschland viele U-Boote. Nach dem Krieg musste Deutschland sie an die Sieger abgeben. Das U-Boot „U 16“ sollte nach Großbritannien fahren, ist aber nie angekommen: Es ist vor der Elbmündung gesunken. 2025 hat man das Wrack aus dem Meer geholt – ohne Erlaubnis. Dabei ist das Boot in zwei Teile zerbrochen. Jetzt gibt es neuen Streit: Ein Museum im Harz möchte den Turm des U-Boots haben. Es sagt auch, dass wichtige Teile fehlen, zum Beispiel das Periskop.",
+     "vokabeln": [
+      {
+       "de": "das U-Boot",
+       "im_text": "U-Boote",
+       "erkl": "ein Schiff, das unter Wasser fahren kann"
+      },
+      {
+       "de": "der Sieger",
+       "im_text": "Sieger",
+       "erkl": "die Person oder das Land, das gewinnt"
+      },
+      {
+       "de": "sinken",
+       "im_text": "gesunken",
+       "erkl": "unter Wasser nach unten gehen"
+      },
+      {
+       "de": "das Wrack",
+       "im_text": "Wrack",
+       "erkl": "ein kaputtes, altes Schiff"
+      },
+      {
+       "de": "die Erlaubnis",
+       "im_text": "Erlaubnis",
+       "erkl": "Man darf etwas machen, weil jemand Ja gesagt hat."
+      },
+      {
+       "de": "zerbrechen",
+       "im_text": "zerbrochen",
+       "erkl": "in Stücke kaputtgehen"
+      },
+      {
+       "de": "fehlen",
+       "im_text": "fehlen",
+       "erkl": "nicht da sein"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wohin sollte U 16 fahren?",
+       "optionen": [
+        "nach Frankreich",
+        "nach Großbritannien",
+        "nach Norwegen"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das U-Boot ist in Großbritannien angekommen.",
+       "richtig": false,
+       "erkl": "Es ist vor der Elbmündung gesunken."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Beim Herausholen ist das Boot zerbrochen.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was möchte das Museum im Harz haben?",
+       "loesung": "den Turm des U-Boots"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das U-Boot",
+         "ein Schiff, das unter Wasser fahren kann"
+        ],
+        [
+         "der Sieger",
+         "die Person oder das Land, das gewinnt"
+        ],
+        [
+         "sinken",
+         "unter Wasser nach unten gehen"
+        ],
+        [
+         "das Wrack",
+         "ein kaputtes, altes Schiff"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Lückentext",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Nach dem Krieg musste Deutschland die U-Boote an die ___ abgeben.",
+         "loesung": [
+          "Sieger"
+         ]
+        },
+        {
+         "text": "U 16 ist vor der Elbmündung ___.",
+         "loesung": [
+          "gesunken"
+         ]
+        },
+        {
+         "text": "2025 hat man das ___ aus dem Meer geholt.",
+         "loesung": [
+          "Wrack"
+         ]
+        },
+        {
+         "text": "Man hatte keine ___.",
+         "loesung": [
+          "Erlaubnis"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "fehler",
+       "titel": "dass und weil: Verb am Ende",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Das",
+          "Museum",
+          "sagt,",
+          "dass",
+          "fehlen",
+          "wichtige",
+          "Teile."
+         ],
+         "fehler": 4,
+         "korrektur": "Das Museum sagt, dass wichtige Teile fehlen.",
+         "erkl": "Im dass-Satz steht das konjugierte Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Es",
+          "gibt",
+          "Streit,",
+          "weil",
+          "das",
+          "Museum",
+          "will",
+          "den",
+          "Turm",
+          "haben."
+         ],
+         "fehler": 6,
+         "korrektur": "Es gibt Streit, weil das Museum den Turm haben will.",
+         "erkl": "Im weil-Satz steht das Modalverb ganz am Ende."
+        }
+       ]
+      }
+     ],
+     "diskussion": [
+      "Sollen alte Wracks im Meer bleiben oder ins Museum kommen?",
+      "Welches Museum hast du zuletzt besucht? Wie war es?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-20",
    "nachrichten": [
     {

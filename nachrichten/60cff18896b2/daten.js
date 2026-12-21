@@ -4,6 +4,844 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-21",
+   "nachrichten": [
+    {
+     "kategorie": "Welt",
+     "titel": "Frankreich: Proteste gegen hohe Lebenskosten gehen weiter",
+     "text": "Am letzten Wochenende vor Weihnachten sind in Frankreich erneut Zehntausende Menschen gegen die hohen Lebenskosten auf die Straße gegangen. Nach Angaben des Innenministeriums demonstrierten am Samstag landesweit rund 73.000 Menschen, davon etwa 5.500 in Paris. Die Regierung hatte vorsorglich 70.000 Polizisten im Einsatz, weil im Oktober Proteste in Gewalt und Plünderungen geendet hatten. In der Pariser Innenstadt und in anderen Städten waren Demonstrationszüge verboten.\n\nDie meisten Kundgebungen, etwa in Marseille und Lyon, blieben friedlich. In einigen Städten setzte die Polizei jedoch Tränengas ein. Insgesamt wurden 662 Menschen festgenommen. Die Teilnehmerzahlen sind allerdings deutlich niedriger als beim Höhepunkt der Proteste im Oktober. Viele Geschäfte hatten ihre Schaufenster zur Sicherheit mit Holzplatten geschützt.",
+     "vokabeln": [
+      {
+       "de": "die Lebenskosten",
+       "im_text": "Lebenskosten",
+       "erkl": "das Geld, das man für das normale Leben braucht"
+      },
+      {
+       "de": "nach Angaben",
+       "im_text": "Angaben",
+       "erkl": "so, wie es jemand offiziell sagt"
+      },
+      {
+       "de": "landesweit",
+       "im_text": "landesweit",
+       "erkl": "im ganzen Land"
+      },
+      {
+       "de": "vorsorglich",
+       "im_text": "vorsorglich",
+       "erkl": "zur Sicherheit, schon bevor etwas passiert"
+      },
+      {
+       "de": "die Kundgebung",
+       "im_text": "Kundgebungen",
+       "erkl": "ein Treffen vieler Menschen auf der Straße, um eine Meinung zu zeigen"
+      },
+      {
+       "de": "das Tränengas",
+       "im_text": "Tränengas",
+       "erkl": "ein Gas, das in den Augen brennt; die Polizei benutzt es gegen Menschenmengen"
+      },
+      {
+       "de": "der Höhepunkt",
+       "im_text": "Höhepunkt",
+       "erkl": "der stärkste oder wichtigste Moment"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele Polizisten waren im Einsatz?",
+       "optionen": [
+        "5.500",
+        "70.000",
+        "73.000"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "In der Pariser Innenstadt durften Demonstrationszüge stattfinden.",
+       "richtig": false,
+       "erkl": "Sie waren verboten."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Im Oktober waren mehr Menschen auf der Straße als jetzt.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum hatte die Regierung so viele Polizisten im Einsatz?",
+       "loesung": "Weil die Proteste im Oktober in Gewalt und Plünderungen geendet hatten."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Lebenskosten",
+         "das Geld, das man für das normale Leben braucht"
+        ],
+        [
+         "nach Angaben",
+         "so, wie es jemand offiziell sagt"
+        ],
+        [
+         "landesweit",
+         "im ganzen Land"
+        ],
+        [
+         "vorsorglich",
+         "zur Sicherheit, schon bevor etwas passiert"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung",
+       "anweisung": "Schreib das passende Nomen.",
+       "items": [
+        {
+         "text": "demonstrieren → die ___",
+         "loesung": [
+          "Demonstration"
+         ]
+        },
+        {
+         "text": "protestieren → der ___",
+         "loesung": [
+          "Protest"
+         ]
+        },
+        {
+         "text": "festnehmen → die ___",
+         "loesung": [
+          "Festnahme"
+         ]
+        },
+        {
+         "text": "teilnehmen → der ___ (Person)",
+         "loesung": [
+          "Teilnehmer"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Reflexive Verben und Partizip II",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Viele Menschen ärgern ___ über die hohen Preise.",
+         "loesung": [
+          "sich"
+         ]
+        },
+        {
+         "text": "Die Demonstranten haben ___ in vielen Städten versammelt.",
+         "loesung": [
+          "sich"
+         ]
+        },
+        {
+         "text": "Das Innenministerium hat die Zahlen ___. (bestätigen)",
+         "loesung": [
+          "bestätigt"
+         ]
+        },
+        {
+         "text": "Die Regierung hat neue Maßnahmen ___. (ankündigen)",
+         "loesung": [
+          "angekündigt"
+         ]
+        }
+       ],
+       "regel": "Reflexive Verben: sich ärgern, sich versammeln. Wiederholung (08.12.): bestätigen – bestätigt, ankündigen – angekündigt."
+      }
+     ],
+     "diskussion": [
+      "Was kann eine Regierung gegen hohe Lebenskosten tun?",
+      "Sind Demonstrationen ein gutes Mittel, um etwas zu ändern?",
+      "Wie hat sich das Leben in deinem Land preislich verändert?"
+     ]
+    },
+    {
+     "kategorie": "Weltall",
+     "titel": "Starship-Testflug in letzter Minute abgesagt",
+     "text": "Der 16. Testflug der Riesenrakete Starship ist am Sonntag kurz vor dem Start abgesagt worden. SpaceX meldete zunächst nur ein „Problem am Boden“. Später erklärte ein Sprecher, dass beim Betanken der Rakete ein großes Leck im Treibstoffsystem am Boden aufgetreten sei. Die Flugkontrolle brach den Countdown daraufhin ab.\n\nFirmenchef Elon Musk nannte auf der Plattform X noch weitere Gründe: unsicheres Wetter, Schiffe zu nahe an der Flugroute und Störungen an der Startrampe. Ein neuer Versuch ist für Montag oder Dienstag geplant.\n\nBeim letzten Testflug im November hatte es Probleme gegeben: Damals gelang es nicht, die untere Raketenstufe bei der Rückkehr mit riesigen Greifarmen am Startturm aufzufangen.",
+     "vokabeln": [
+      {
+       "de": "absagen",
+       "im_text": "abgesagt",
+       "erkl": "sagen, dass etwas nicht stattfindet"
+      },
+      {
+       "de": "zunächst",
+       "im_text": "zunächst",
+       "erkl": "zuerst, am Anfang"
+      },
+      {
+       "de": "das Betanken",
+       "im_text": "Betanken",
+       "erkl": "Treibstoff in ein Fahrzeug füllen"
+      },
+      {
+       "de": "auftreten",
+       "im_text": "aufgetreten",
+       "erkl": "hier: plötzlich passieren, entstehen"
+      },
+      {
+       "de": "abbrechen",
+       "im_text": "brach",
+       "erkl": "etwas stoppen, bevor es fertig ist"
+      },
+      {
+       "de": "die Störung",
+       "im_text": "Störungen",
+       "erkl": "ein Problem, durch das etwas nicht richtig funktioniert"
+      },
+      {
+       "de": "auffangen",
+       "im_text": "aufzufangen",
+       "erkl": "etwas, das fällt, festhalten"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was war laut SpaceX das Problem?",
+       "optionen": [
+        "ein Feuer in der Rakete",
+        "ein Leck im Treibstoffsystem am Boden",
+        "ein Streik"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Musk nannte auch das Wetter als Grund.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Beim 15. Testflug hat das Auffangen der unteren Stufe funktioniert.",
+       "richtig": false,
+       "erkl": "Im November gelang es nicht."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wann ist ein neuer Versuch geplant?",
+       "loesung": "am Montag oder Dienstag"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "absagen",
+         "sagen, dass etwas nicht stattfindet"
+        ],
+        [
+         "zunächst",
+         "zuerst, am Anfang"
+        ],
+        [
+         "das Betanken",
+         "Treibstoff in ein Fahrzeug füllen"
+        ],
+        [
+         "auftreten",
+         "hier: plötzlich passieren, entstehen"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Nomen auf -ung",
+       "anweisung": "Schreib das Nomen.",
+       "items": [
+        {
+         "text": "stören → die ___",
+         "loesung": [
+          "Störung"
+         ]
+        },
+        {
+         "text": "landen → die ___",
+         "loesung": [
+          "Landung"
+         ]
+        },
+        {
+         "text": "planen → die ___",
+         "loesung": [
+          "Planung"
+         ]
+        },
+        {
+         "text": "warnen → die ___",
+         "loesung": [
+          "Warnung"
+         ]
+        }
+       ],
+       "regel": "Viele Verben bilden ein Nomen mit -ung. Diese Nomen sind immer feminin: die …ung."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "wenn-Sätze und Futur",
+       "anweisung": "Schreib das Verb in der richtigen Form.",
+       "items": [
+        {
+         "text": "Wenn das Wetter gut ist, ___ SpaceX am Montag. (starten)",
+         "loesung": [
+          "startet"
+         ]
+        },
+        {
+         "text": "Wenn alles klappt, ___ die Greifarme die Stufe auf. (fangen)",
+         "loesung": [
+          "fangen"
+         ]
+        },
+        {
+         "text": "SpaceX ___ es bald noch einmal versuchen. (werden)",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Die Fans ___ den Start genau verfolgen. (werden)",
+         "loesung": [
+          "werden"
+         ]
+        }
+       ],
+       "regel": "Nach dem wenn-Satz steht im Hauptsatz das Verb an erster Stelle. Futur: werden + Infinitiv am Ende."
+      }
+     ],
+     "diskussion": [
+      "Sollte viel Geld in die Raumfahrt fließen – oder lieber in Probleme auf der Erde?",
+      "Würdest du als Tourist ins All fliegen?"
+     ]
+    },
+    {
+     "kategorie": "Geschichte",
+     "titel": "Neuer Streit um ein U-Boot aus dem Ersten Weltkrieg",
+     "text": "Mehr als hundert Jahre lag das deutsche U-Boot „U 16“ aus dem Ersten Weltkrieg auf dem Meeresgrund. Nach Kriegsende musste das Kaiserreich seine U-Boote an die Siegermächte abgeben. Auch U 16 sollte nach Großbritannien gebracht werden, kam dort aber nie an und sank vor der Elbmündung.\n\n2025 wurde das Wrack in der Nähe der Insel Scharhörn geborgen – allerdings ohne Genehmigung. Dabei brach der Rumpf in zwei Teile. Nun gibt es neuen Streit: Ein Museum in Benneckenstein im Harz beansprucht weiterhin den Turm des Bootes. Außerdem kritisiert der Museumsdirektor, dass die historische Zentrale zerstört wurde und das Periskop verloren gegangen ist. Für Historiker ist das Wrack ein wichtiges Zeugnis der Geschichte.",
+     "vokabeln": [
+      {
+       "de": "der Meeresgrund",
+       "im_text": "Meeresgrund",
+       "erkl": "der Boden ganz unten im Meer"
+      },
+      {
+       "de": "die Siegermacht",
+       "im_text": "Siegermächte",
+       "erkl": "ein Land, das einen Krieg gewonnen hat"
+      },
+      {
+       "de": "bergen",
+       "im_text": "geborgen",
+       "erkl": "etwas aus dem Wasser oder aus einer gefährlichen Lage holen"
+      },
+      {
+       "de": "die Genehmigung",
+       "im_text": "Genehmigung",
+       "erkl": "die offizielle Erlaubnis"
+      },
+      {
+       "de": "der Rumpf",
+       "im_text": "Rumpf",
+       "erkl": "der Hauptteil eines Schiffs"
+      },
+      {
+       "de": "beanspruchen",
+       "im_text": "beansprucht",
+       "erkl": "sagen: Das gehört mir, das will ich haben"
+      },
+      {
+       "de": "das Zeugnis",
+       "im_text": "Zeugnis",
+       "erkl": "hier: etwas, das zeigt, wie es früher war"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo ist U 16 gesunken?",
+       "optionen": [
+        "im Ärmelkanal",
+        "vor der Elbmündung",
+        "vor Norwegen"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Wrack wurde mit offizieller Genehmigung geborgen.",
+       "richtig": false,
+       "erkl": "Es wurde ohne Genehmigung geborgen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Museum im Harz möchte den Turm des Bootes.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was kritisiert der Museumsdirektor?",
+       "loesung": "dass die historische Zentrale zerstört wurde und das Periskop verloren gegangen ist"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Meeresgrund",
+         "der Boden ganz unten im Meer"
+        ],
+        [
+         "die Siegermacht",
+         "ein Land, das einen Krieg gewonnen hat"
+        ],
+        [
+         "bergen",
+         "etwas aus dem Wasser oder aus einer gefährlichen Lage holen"
+        ],
+        [
+         "die Genehmigung",
+         "die offizielle Erlaubnis"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Lückentext",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Das U-Boot lag mehr als hundert Jahre auf dem ___.",
+         "loesung": [
+          "Meeresgrund"
+         ]
+        },
+        {
+         "text": "Das Wrack wurde ohne ___ geborgen.",
+         "loesung": [
+          "Genehmigung"
+         ]
+        },
+        {
+         "text": "Dabei brach der ___ in zwei Teile.",
+         "loesung": [
+          "Rumpf"
+         ]
+        },
+        {
+         "text": "Ein Museum ___ den Turm des Bootes.",
+         "loesung": [
+          "beansprucht"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Partizip II",
+       "anweisung": "Schreib das Partizip.",
+       "items": [
+        {
+         "text": "Das Wrack wurde 2025 ___. (bergen)",
+         "loesung": [
+          "geborgen"
+         ]
+        },
+        {
+         "text": "Die Zentrale wurde ___. (zerstören)",
+         "loesung": [
+          "zerstört"
+         ]
+        },
+        {
+         "text": "Das Periskop ist verloren ___. (gehen)",
+         "loesung": [
+          "gegangen"
+         ]
+        },
+        {
+         "text": "Das U-Boot ist nie in Großbritannien ___. (ankommen)",
+         "loesung": [
+          "angekommen"
+         ]
+        }
+       ],
+       "regel": "Partizip II: ge-…-t (zerstört, ohne ge- bei zer-) oder ge-…-en (geborgen, gegangen). Trennbar: an-ge-kommen."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "sich vorstellen",
+       "anweisung": "Schreib das Reflexivpronomen.",
+       "items": [
+        {
+         "text": "Wir können ___ kaum vorstellen, wie eng es in einem U-Boot war.",
+         "loesung": [
+          "uns"
+         ]
+        },
+        {
+         "text": "Kannst du ___ vorstellen, hundert Jahre unter Wasser zu liegen?",
+         "loesung": [
+          "dir"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (08.12.): sich (Dativ) etwas vorstellen – ich stelle mir vor, du stellst dir vor, wir stellen uns vor."
+      }
+     ],
+     "diskussion": [
+      "Wem sollte ein altes Wrack gehören – dem Staat, einem Museum oder dem Finder?",
+      "Welche historischen Orte oder Museen findest du besonders spannend?",
+      "Was weißt du über den Ersten Weltkrieg in deinem Land?"
+     ]
+    },
+    {
+     "kategorie": "Politik",
+     "titel": "Regierungskrise in Malaysia",
+     "text": "In Malaysia steckt die Regierung von Premierminister Anwar Ibrahim in einer schweren Krise. Anwar regiert seit 2022 mit einer sogenannten Einheitsregierung aus mehreren Parteien. Nun hat ihm die Koalition Barisan Nasional das Vertrauen entzogen. Alle ihre Minister und stellvertretenden Minister sind inzwischen aus dem Kabinett zurückgetreten.\n\nDer Vorsitzende der Koalition, Ahmad Zahid Hamidi, begründete den Schritt mit einem Streit über die Besetzung von Ministerposten. Laut einer Vereinbarung von 2022 müssen die Spitzen aller Partner solche Entscheidungen gemeinsam treffen.\n\nOhne Barisan Nasional verliert Anwar seine Zweidrittelmehrheit im Parlament. Damit kann er geplante Verfassungsreformen, etwa eine Begrenzung der Amtszeit des Premierministers, nicht mehr allein durchsetzen. Beobachter halten sogar eine vorgezogene Neuwahl für möglich.",
+     "vokabeln": [
+      {
+       "de": "das Vertrauen entziehen",
+       "im_text": "entzogen",
+       "erkl": "sagen, dass man jemandem nicht mehr vertraut"
+      },
+      {
+       "de": "zurücktreten",
+       "im_text": "zurückgetreten",
+       "erkl": "ein Amt freiwillig verlassen"
+      },
+      {
+       "de": "begründen",
+       "im_text": "begründete",
+       "erkl": "einen Grund nennen"
+      },
+      {
+       "de": "die Besetzung",
+       "im_text": "Besetzung",
+       "erkl": "hier: die Entscheidung, wer einen Posten bekommt"
+      },
+      {
+       "de": "die Vereinbarung",
+       "im_text": "Vereinbarung",
+       "erkl": "ein Vertrag, eine Abmachung"
+      },
+      {
+       "de": "durchsetzen",
+       "im_text": "durchsetzen",
+       "erkl": "erreichen, dass etwas gemacht wird, auch wenn andere dagegen sind"
+      },
+      {
+       "de": "vorgezogen",
+       "im_text": "vorgezogene",
+       "erkl": "früher als geplant"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer ist der Vorsitzende von Barisan Nasional?",
+       "optionen": [
+        "Anwar Ibrahim",
+        "Ahmad Zahid Hamidi",
+        "Laurent Nuñez"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Anwar hat jetzt eine Zweidrittelmehrheit.",
+       "richtig": false,
+       "erkl": "Ohne Barisan Nasional verliert er sie."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Seit 2022 regiert Anwar mit mehreren Parteien.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum hat Barisan Nasional die Regierung verlassen?",
+       "loesung": "wegen eines Streits über die Besetzung von Ministerposten"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Vertrauen entziehen",
+         "sagen, dass man jemandem nicht mehr vertraut"
+        ],
+        [
+         "zurücktreten",
+         "ein Amt freiwillig verlassen"
+        ],
+        [
+         "begründen",
+         "einen Grund nennen"
+        ],
+        [
+         "die Besetzung",
+         "hier: die Entscheidung, wer einen Posten bekommt"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Lückentext",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Barisan Nasional hat Anwar das Vertrauen ___.",
+         "loesung": [
+          "entzogen"
+         ]
+        },
+        {
+         "text": "Alle Minister sind aus dem Kabinett ___.",
+         "loesung": [
+          "zurückgetreten"
+         ]
+        },
+        {
+         "text": "Es gibt Streit über die ___ von Ministerposten.",
+         "loesung": [
+          "Besetzung"
+         ]
+        },
+        {
+         "text": "Beobachter halten eine ___ Neuwahl für möglich.",
+         "loesung": [
+          "vorgezogene"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Futur und wenn-Sätze",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Anwar ___ wahrscheinlich neue Partner suchen. (werden)",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Die Wähler ___ vielleicht bald neu wählen. (werden)",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "___ es eine Neuwahl geben? (werden)",
+         "loesung": [
+          "Wird"
+         ]
+        },
+        {
+         "text": "Wenn es eine Neuwahl gibt, ___ die Menschen neu. (wählen)",
+         "loesung": [
+          "wählen"
+         ]
+        }
+       ],
+       "regel": "Futur: werden + Infinitiv am Satzende. Nach dem wenn-Satz steht im Hauptsatz das Verb an erster Stelle."
+      }
+     ],
+     "diskussion": [
+      "Sind Regierungen aus vielen Parteien eher stabil oder instabil? Kennst du Beispiele aus Frankreich?",
+      "Sollte die Amtszeit von Regierungschefs begrenzt sein?"
+     ]
+    },
+    {
+     "kategorie": "Kurioses",
+     "titel": "Schildkröte, Thunfisch, Pudding: Die kuriosesten Meldungen 2026",
+     "text": "Kurz vor Jahresende hat die Deutsche Presse-Agentur die kuriosesten Meldungen des Jahres 2026 gesammelt. Eine Hauptrolle spielt dabei Harry, eine griechische Landschildkröte aus Opfenbach in Bayern. Harry war vor vier Jahren spurlos verschwunden. In diesem Jahr entdeckte ihn ein Radfahrer, als die Schildkröte gerade eine Straße überquerte. Die Besitzerin wurde schnell in einer nahe gelegenen Siedlung gefunden, und Harry kam wohlbehalten nach Hause.\n\nFür einen Großeinsatz sorgte dagegen eine kaputte Dose Thunfisch in einem Dortmunder Discounter. Wegen eines starken Geruchs vermuteten die Einsatzkräfte gefährliche Buttersäure und sperrten den Bereich ab. Am Ende stellte sich heraus: Der Fisch war einfach verdorben. Verletzt wurde niemand. Ebenfalls auf der Liste: ein Einbrecher, der während der Tat eine Pause machte und Pudding aß.",
+     "vokabeln": [
+      {
+       "de": "kurios",
+       "im_text": "kuriosesten",
+       "erkl": "seltsam und lustig"
+      },
+      {
+       "de": "spurlos",
+       "im_text": "spurlos",
+       "erkl": "ohne Spuren, sodass man nichts mehr findet"
+      },
+      {
+       "de": "überqueren",
+       "im_text": "überquerte",
+       "erkl": "von einer Seite auf die andere Seite gehen"
+      },
+      {
+       "de": "wohlbehalten",
+       "im_text": "wohlbehalten",
+       "erkl": "gesund, ohne Schaden"
+      },
+      {
+       "de": "der Großeinsatz",
+       "im_text": "Großeinsatz",
+       "erkl": "ein Einsatz mit sehr vielen Helfern"
+      },
+      {
+       "de": "vermuten",
+       "im_text": "vermuteten",
+       "erkl": "glauben, aber nicht sicher wissen"
+      },
+      {
+       "de": "sich herausstellen",
+       "im_text": "stellte sich heraus",
+       "erkl": "sich am Ende zeigen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie lange war Harry verschwunden?",
+       "optionen": [
+        "vier Monate",
+        "vier Jahre",
+        "vierzehn Jahre"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Einsatzkräfte fanden echte Buttersäure.",
+       "richtig": false,
+       "erkl": "Der Geruch kam von verdorbenem Thunfisch."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Ein Radfahrer hat Harry entdeckt.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was war in Dortmund der Grund für den Geruch?",
+       "loesung": "eine kaputte Dose mit verdorbenem Thunfisch"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "kurios",
+         "seltsam und lustig"
+        ],
+        [
+         "spurlos",
+         "ohne Spuren, sodass man nichts mehr findet"
+        ],
+        [
+         "überqueren",
+         "von einer Seite auf die andere Seite gehen"
+        ],
+        [
+         "wohlbehalten",
+         "gesund, ohne Schaden"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Lückentext",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Harry war vier Jahre lang ___ verschwunden.",
+         "loesung": [
+          "spurlos"
+         ]
+        },
+        {
+         "text": "Die Schildkröte ___ gerade eine Straße.",
+         "loesung": [
+          "überquerte"
+         ]
+        },
+        {
+         "text": "Harry kam ___ nach Hause.",
+         "loesung": [
+          "wohlbehalten"
+         ]
+        },
+        {
+         "text": "Die Einsatzkräfte ___ gefährliche Buttersäure.",
+         "loesung": [
+          "vermuteten"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (08.12.)",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Harry hat ___ vier Jahre lang allein zurechtgefunden.",
+         "loesung": [
+          "sich"
+         ]
+        },
+        {
+         "text": "Die Besitzerin brauchte viel ___. (Nomen zu „geduldig“)",
+         "loesung": [
+          "Geduld"
+         ]
+        },
+        {
+         "text": "Es hat ___ gelohnt, die Augen offen zu halten.",
+         "loesung": [
+          "sich"
+         ]
+        },
+        {
+         "text": "Warte doch! Sei nicht so ___! (Gegenteil von „geduldig“)",
+         "loesung": [
+          "ungeduldig"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (08.12.): sich zurechtfinden, sich lohnen; die Geduld – geduldig – ungeduldig."
+      }
+     ],
+     "diskussion": [
+      "Welche kuriose Nachricht aus Frankreich kennst du?",
+      "Warum lesen Menschen gern solche Geschichten?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-20",
    "nachrichten": [
     {
