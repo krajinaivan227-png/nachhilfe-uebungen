@@ -1208,6 +1208,109 @@ window.HEFT = {
           uebers: { fr: "Raconte quels pays tu as visités et si tu aimes la plage. Enregistre-toi." }
         }
       ]
+    },
+    {
+      id: "2026-12-22",
+      titel: "Wahrscheinlich, etwa, ein bisschen, tief, springen",
+      vokabeln: [
+        { de: "wahrscheinlich", en: "probably", fr: "probablement", beispiel: "Heute schneit es wahrscheinlich." },
+        { de: "etwa", en: "about", fr: "environ", beispiel: "Heute hat es etwa 6 Grad." },
+        { de: "ein bisschen", en: "a little bit", fr: "un petit peu", beispiel: "Ich bin ein bisschen müde." },
+        { de: "tief", en: "deep, low", fr: "profond, bas", beispiel: "Das Wasser ist tief." },
+        { de: "springen", en: "to jump", fr: "sauter", beispiel: "Der Frosch springt." },
+        { de: "der Sprung", en: "the jump", fr: "le saut", beispiel: "Das war ein großer Sprung!" }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["wahrscheinlich", "probablement"], ["etwa", "environ"], ["ein bisschen", "un petit peu"], ["tief", "profond"], ["springen", "sauter"]],
+          regel: "Fünf Wörter aus der Stunde.",
+          uebers: { fr: "Relie les mots." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Welches Tier springt gern?",
+          optionen: ["der Fisch", "die Schnecke", "der Frosch"], richtig: 2,
+          regel: "springen = sauter. Der Frosch springt.",
+          uebers: { fr: "Quel animal aime sauter ?" }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Der Frosch ___ ins Wasser. (saute)",
+          antworten: ["springt"],
+          regel: "springen: ich springe, du springst, er springt.",
+          uebers: { fr: "Complète : La grenouille saute dans l'eau." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Der See ist 50 Meter ___.",
+          optionen: ["tief", "müde", "alt"], richtig: 0,
+          regel: "tief = profond.",
+          uebers: { fr: "Le lac est profond de 50 mètres." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Es ist kalt. Heute schneit es ___. (probablement)",
+          antworten: ["wahrscheinlich"],
+          regel: "wahrscheinlich = probablement.",
+          uebers: { fr: "Complète : Aujourd'hui, il va probablement neiger." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Was bedeutet „etwa 6 Grad“?",
+          optionen: ["genau 6 Grad", "ungefähr 6 Grad", "nie 6 Grad"], richtig: 1,
+          regel: "etwa = circa = ungefähr: vielleicht 5, 6 oder 7 Grad.",
+          uebers: { fr: "Que veut dire « environ 6 degrés » ?" }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Ich spreche ein ___ Deutsch. (un petit peu)",
+          antworten: ["bisschen"],
+          regel: "ein bisschen = un petit peu.",
+          uebers: { fr: "Complète : Je parle un petit peu allemand." }
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Heute", "schneit", "es", "wahrscheinlich", "."],
+          loesung: "Heute schneit es wahrscheinlich .",
+          regel: "Das Verb steht auf Platz 2: Heute schneit es …",
+          uebers: { fr: "Forme la phrase : Aujourd'hui, il neige probablement." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wiederholung (20.12.): Womit fliegst du?",
+          optionen: ["mit dem Flugzeug", "mit dem Auto", "mit dem Karussell"], richtig: 0,
+          regel: "Wiederholung (20.12.): fliegen → das Flugzeug = l'avion.",
+          uebers: { fr: "Avec quoi voles-tu ?" }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Wiederholung (20.12.): Am ___ baue ich ein Sandschloss. (plage)",
+          antworten: ["Strand"],
+          regel: "Wiederholung (20.12.): der Strand = la plage.",
+          uebers: { fr: "Complète : À la plage, je construis un château de sable." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wiederholung (07.12.): Das Eis ist glatt. Du musst ___ sein!",
+          optionen: ["violett", "vorsichtig", "riesig"], richtig: 1,
+          regel: "Wiederholung (07.12.): vorsichtig = prudent.",
+          uebers: { fr: "La glace est glissante. Tu dois être prudent !" }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Wiederholung (07.12.): Der ___ ist weiß. (la neige)",
+          antworten: ["Schnee"],
+          regel: "Wiederholung (07.12.): der Schnee = la neige, schneien = neiger.",
+          uebers: { fr: "Complète : La neige est blanche." }
+        },
+        {
+          typ: "sprechen", stufe: 1,
+          auftrag: "Wie ist das Wetter heute? Schneit es wahrscheinlich? Wie viel Grad hat es etwa? Nimm dich auf und höre dich an.",
+          hinweis: "Heute hat es etwa … Grad. Es ist ein bisschen kalt. Morgen schneit es wahrscheinlich.",
+          uebers: { fr: "Quel temps fait-il aujourd'hui ? Enregistre-toi." }
+        }
+      ]
     }
   ]
 };

@@ -1479,6 +1479,161 @@ window.HEFT = {
           uebers: { fr: "Écris 4–6 phrases sur tes résolutions du nouvel an." }
         }
       ]
+    },
+    {
+      id: "2026-12-22",
+      titel: "Wo und wohin, draußen und drinnen, Kleidung",
+      vokabeln: [
+        { de: "wo", en: "where", fr: "où (lieu)", beispiel: "Wo ist deine Schule?" },
+        { de: "wohin", en: "where to", fr: "où (direction)", beispiel: "Wohin gehst du nach der Schule?" },
+        { de: "draußen", en: "outside", fr: "dehors", beispiel: "Der Garten ist draußen." },
+        { de: "drinnen", en: "inside", fr: "à l'intérieur", beispiel: "Vor dem Unterricht warten wir drinnen." },
+        { de: "die Tasche", en: "the bag", fr: "le sac", beispiel: "Ich nehme meine Tasche mit zur Schule." },
+        { de: "niemand", en: "no one", fr: "personne", beispiel: "Niemand in meiner Klasse heißt Ivan." },
+        { de: "die Überraschung", en: "the surprise", fr: "la surprise", beispiel: "Unsere Lehrerin hat eine Überraschung für uns." },
+        { de: "die Kleidung", en: "the clothes", fr: "les vêtements", beispiel: "Meine Kleidung ist in der Garderobe." },
+        { de: "das Hemd", en: "the shirt", fr: "la chemise", beispiel: "Das Hemd ist weiß." },
+        { de: "die Hose", en: "the trousers, the pants", fr: "le pantalon", beispiel: "Ich trage heute eine Hose." },
+        { de: "bequem", en: "comfortable", fr: "confortable", beispiel: "Mein Stuhl ist bequem." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["draußen", "dehors"], ["drinnen", "à l'intérieur"], ["das Hemd", "la chemise"], ["die Hose", "le pantalon"], ["niemand", "personne"]],
+          regel: "Neue Wörter vom 22.12.",
+          uebers: { fr: "Associe les mots." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "___ ist deine Tasche? – Sie ist im Zimmer.",
+          optionen: ["Wohin", "Wo", "Wer"], richtig: 1,
+          regel: "wo = ein Ort, keine Bewegung: Wo ist …? – Im Zimmer.",
+          uebers: { fr: "Où est ton sac ? – Il est dans la chambre." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "___ gehst du nach der Schule? – Nach Hause. (direction)",
+          antworten: ["Wohin"],
+          regel: "wohin = eine Richtung, mit Bewegung: Wohin gehst du? – Nach Hause.",
+          uebers: { fr: "Complète : Où vas-tu après l'école ?" }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Meine Mutter sagt: „Geh ___!“",
+          optionen: ["draußen", "drinnen", "nach draußen"], richtig: 2,
+          regel: "Mit Bewegung: nach draußen gehen. Ohne Bewegung: draußen sein.",
+          uebers: { fr: "Ma mère dit : « Va dehors ! »" }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Es regnet. Wir bleiben ___. (à l'intérieur)",
+          antworten: ["drinnen"],
+          regel: "drinnen = à l'intérieur ↔ draußen = dehors.",
+          uebers: { fr: "Complète : Il pleut. Nous restons à l'intérieur." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Vor dem Unterricht ___ drinnen.",
+          optionen: ["warten wir", "wir warten", "wir wartet"], richtig: 0,
+          regel: "Das Verb steht auf Platz 2: Vor dem Unterricht (1) warten (2) wir.",
+          uebers: { fr: "Avant le cours, nous attendons à l'intérieur." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Er ___ sein Handy mit zur Schule. (nehmen)",
+          antworten: ["nimmt"],
+          regel: "nehmen: ich nehme, du nimmst, er nimmt.",
+          uebers: { fr: "Complète : Il prend son portable à l'école." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "___ in meiner Klasse heißt Ivan. (personne)",
+          antworten: ["Niemand"],
+          regel: "niemand = personne. Das Verb steht in der Einzahl und man braucht kein „nicht“.",
+          uebers: { fr: "Complète : Personne dans ma classe ne s'appelle Ivan." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Die Lehrerin hat ___ für uns.",
+          optionen: ["ein Überraschung", "einen Überraschung", "eine Überraschung"], richtig: 2,
+          regel: "Wörter auf -ung sind feminin: die Überraschung, die Kleidung.",
+          uebers: { fr: "La professeure a une surprise pour nous." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ich will meine Mutter ___. (surprendre)",
+          antworten: ["überraschen"],
+          regel: "jemanden überraschen = surprendre quelqu'un. Nach „will“ steht der Infinitiv am Ende.",
+          uebers: { fr: "Complète : Je veux surprendre ma mère." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Die Jogginghose ist weich und ___.",
+          optionen: ["bequem", "langweilig", "überraschend"], richtig: 0,
+          regel: "bequem = confortable.",
+          uebers: { fr: "Le pantalon de jogging est doux et confortable." }
+        },
+        {
+          typ: "satz", stufe: 1,
+          woerter: ["Ich", "mag", "lieber", "Jeanshosen", "."],
+          loesung: "Ich mag lieber Jeanshosen .",
+          regel: "lieber mögen = préférer: Ich mag lieber Jeanshosen.",
+          uebers: { fr: "Forme la phrase : Je préfère les jeans." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Wiederholung (15.12.): Morgen ist der Test. Ich ___ die Vokabeln. (réviser)",
+          antworten: ["wiederhole"],
+          regel: "Wiederholung (15.12.): wiederholen = réviser, répéter: ich wiederhole.",
+          uebers: { fr: "Complète : Je révise le vocabulaire." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wiederholung (15.12.): Ich mag ___ Spiele.",
+          optionen: ["beides", "beide", "beiden"], richtig: 1,
+          regel: "Wiederholung (15.12.): beide = les deux: beide Spiele, beide Fächer.",
+          uebers: { fr: "J'aime les deux jeux." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Wiederholung (08.12.): Ich bin drinnen, …",
+          optionen: ["weil es draußen kalt ist.", "weil es ist draußen kalt.", "weil ist es draußen kalt."], richtig: 0,
+          regel: "Wiederholung (08.12.): weil → Verb am Ende: …, weil es draußen kalt ist.",
+          uebers: { fr: "Choisis la bonne phrase avec weil." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Wiederholung (08.12.): Morgen bin ich in der Schule ___. (présent)",
+          antworten: ["dabei"],
+          regel: "Wiederholung (08.12.): dabei sein = être présent.",
+          uebers: { fr: "Complète : Demain, je serai présent à l'école." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wiederholung (01.12.): Ich öffne die Tür mit dem ___.",
+          optionen: ["Streik", "Schlüssel", "Apfel"], richtig: 1,
+          regel: "Wiederholung (01.12.): der Schlüssel = la clé.",
+          uebers: { fr: "J'ouvre la porte avec la clé." }
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Erzähle: Wohin gehst du gern nach der Schule? Bist du lieber draußen oder drinnen? Warum? Welche Kleidung ist für dich bequem? Nimm dich auf und höre dich an.",
+          hinweis: "Nach der Schule gehe ich … / Ich bin lieber …, weil … (Verb am Ende!)",
+          uebers: { fr: "Où vas-tu après l'école ? Préfères-tu être dehors ou à l'intérieur ? Enregistre-toi." }
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Schreibe 4–6 Sätze über deinen Schultag im Winter: Was trägst du? Was nimmst du mit? Wo wartest du vor dem Unterricht?",
+          checkliste: [
+            "Ich habe draußen oder drinnen benutzt.",
+            "Ich habe mindestens zwei Wörter für Kleidung benutzt.",
+            "Nach „Im Winter“ oder „Vor dem Unterricht“ steht das Verb auf Platz 2.",
+            "Ich habe einen Satz mit weil (Verb am Ende)."
+          ],
+          muster: "Im Winter trage ich eine Hose und ein Hemd. Ich nehme meine Tasche und mein Handy mit zur Schule. Vor dem Unterricht warten wir drinnen, weil es draußen kalt ist. Nach der Schule gehe ich nach Hause. Dort trage ich lieber eine Jogginghose, weil sie bequem ist.",
+          uebers: { fr: "Écris 4–6 phrases sur ta journée d'école en hiver." }
+        }
+      ]
     }
   ]
 };

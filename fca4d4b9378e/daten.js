@@ -3221,6 +3221,141 @@ window.HEFT = {
           muster: "Am gestrigen Samstag war ich in der Stadt. Zuerst bin ich in der Altstadt gebummelt. Dann habe ich in einer Buchhandlung ein Buch gekauft und eine Quittung bekommen. Im Café hat mich ein Freund angerufen und mein Lesen unterbrochen. Wir haben lange geredet. Am meisten mag ich solche ruhigen Tage."
         }
       ]
+    },
+    {
+      id: "2026-12-22",
+      titel: "trotz + Genitiv, gefallen, eine Rede halten, adelig – Wenn ich … wäre, Unterbrich mich nicht!",
+      vokabeln: [
+        { de: "gefallen (+ Dativ)", en: "to please, to like", fr: "plaire", beispiel: "Der Film hat mir gut gefallen." },
+        { de: "der Ausdruck", en: "the expression", fr: "l'expression", beispiel: "Diesen Ausdruck kenne ich nicht." },
+        { de: "der Eindruck", en: "the impression", fr: "l'impression", beispiel: "Mein erster Eindruck war sehr gut." },
+        { de: "erraten", en: "to guess (correctly)", fr: "deviner", beispiel: "Du hast die Antwort sofort erraten." },
+        { de: "trotz (+ Genitiv)", en: "despite", fr: "malgré", beispiel: "Trotz des Regens gehen wir spazieren." },
+        { de: "die Straßenbahn", en: "the tram", fr: "le tram", beispiel: "Ich fahre mit der Straßenbahn zur Uni." },
+        { de: "die U-Bahn", en: "the underground, the subway", fr: "le métro", beispiel: "In Paris nehme ich oft die U-Bahn." },
+        { de: "eine Rede halten", en: "to give a speech", fr: "faire, prononcer un discours", beispiel: "Sie hält heute eine Rede." },
+        { de: "adelig", en: "noble, aristocratic", fr: "noble", beispiel: "Seine Familie ist adelig." },
+        { de: "der Adel", en: "the nobility", fr: "la noblesse", beispiel: "Der Adel hatte früher viel Macht." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["die Straßenbahn", "le tram"], ["die U-Bahn", "le métro"], ["der Adel", "la noblesse"], ["der Ausdruck", "l'expression"], ["der Eindruck", "l'impression"]],
+          regel: "Fünf Nomen aus der Stunde."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Der Abend hat ___ gut gefallen.",
+          optionen: ["mich", "mein", "mir"], richtig: 2,
+          regel: "gefallen + Dativ (wie „plaire à qn“): Der Abend gefällt mir / hat mir gefallen."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Hat ___ das Konzert gefallen? (à toi)",
+          antworten: ["dir"],
+          regel: "gefallen + Dativ: mir, dir, ihm, ihr, uns, euch, ihnen."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich freue mich trotz ___ mit meinem Computer.",
+          optionen: ["des Problems", "dem Problem", "das Problem"], richtig: 0,
+          regel: "trotz + Genitiv: das Problem → trotz des Problems."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Trotz ___ Regens spielen wir Fußball. (Artikel)",
+          antworten: ["des"],
+          regel: "trotz + Genitiv: der Regen → trotz des Regens."
+        },
+        {
+          typ: "luecke", stufe: 3,
+          text: "Trotz ___ Kälte gehen sie Ski fahren. (die Kälte)",
+          antworten: ["der"],
+          regel: "Genitiv feminin: die Kälte → trotz der Kälte."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Der Präsident ___ heute Abend eine Rede.",
+          optionen: ["macht", "hält", "nimmt"], richtig: 1,
+          regel: "Man sagt „eine Rede halten“: ich halte, du hältst, er hält."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "___ mich nicht! (unterbrechen, du)",
+          antworten: ["Unterbrich"],
+          regel: "Imperativ mit du: du unterbrichst → Unterbrich! (e wird i, ohne -st)."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Du sprichst mit deinem Professor. Was ist richtig?",
+          optionen: ["Unterbrich Sie mich bitte nicht!", "Unterbrecht mich bitte nicht!", "Unterbrechen Sie mich bitte nicht!"], richtig: 2,
+          regel: "Imperativ mit Sie: Infinitiv + Sie: Unterbrechen Sie mich nicht!"
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Wenn ich adelig ___, hätte ich ein Schloss. (sein, Konjunktiv II)",
+          antworten: ["wäre"],
+          regel: "Irreale Bedingung: Wenn ich … wäre, hätte ich … Beide Teile stehen im Konjunktiv II."
+        },
+        {
+          typ: "mc", stufe: 3,
+          frage: "Wenn du adelig wärst, …",
+          optionen: ["dein Name wäre anders.", "wäre dein Name anders.", "ist dein Name anders."], richtig: 1,
+          regel: "Nach dem wenn-Satz kommt sofort das Verb: Wenn du …, wäre dein Name anders."
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Eine", "Schwalbe", "macht", "noch", "keinen", "Sommer", "."],
+          loesung: "Eine Schwalbe macht noch keinen Sommer .",
+          regel: "Sprichwort (= Une hirondelle ne fait pas le printemps). Auf Deutsch sagt man „Sommer“, nicht „Frühling“."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ich habe ___, dass du am Samstag Ski fahren gehst. (erraten, Partizip)",
+          antworten: ["erraten"],
+          regel: "erraten ist untrennbar: kein ge-, das Partizip ist auch „erraten“."
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Wiederholung (20.12.): Nach dem Kauf bekommst du eine ___. (reçu)",
+          antworten: ["Quittung"],
+          regel: "Wiederholung (20.12.): die Quittung = le reçu."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wiederholung (20.12.): Du ___ zu viel!",
+          optionen: ["arbeitst", "arbeitest", "arbeitet"], richtig: 1,
+          regel: "Wiederholung (20.12.): Stamm auf -t oder -d → -e- einfügen: du arbeitest, du redest."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Wiederholung (17.12.): Der Druck war hoch, deshalb ___ nervös.",
+          optionen: ["war ich", "ich war", "ich bin gewesen"], richtig: 0,
+          regel: "Wiederholung (17.12.): deshalb steht auf Position 1, das Verb auf Position 2."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Wiederholung (15.12.): Der Politiker hat mir ___. (widersprechen, Partizip)",
+          antworten: ["widersprochen"],
+          regel: "Wiederholung (15.12.): widersprechen + Dativ, Partizip widersprochen (ohne ge-)."
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Stell dir vor, du wärst adelig: Wo würdest du wohnen? Was wäre anders? Was würde dir gefallen, was nicht? Nimm dich auf und höre dich an.",
+          hinweis: "Wenn ich adelig wäre, … / Mir würde … gefallen. / Trotz des Geldes …"
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Du warst auf einer Veranstaltung und jemand hat eine Rede gehalten. Schreibe 5–7 Sätze: Was hat dir gefallen? Was war dein Eindruck?",
+          checkliste: [
+            "Ich habe gefallen + Dativ benutzt.",
+            "Ich habe eine Rede halten im Perfekt benutzt (hat … gehalten).",
+            "Ich habe trotz + Genitiv benutzt.",
+            "Ich habe das Wort Eindruck benutzt."
+          ],
+          muster: "Am Freitag war ich auf einem Fest an der Uni. Trotz des Regens sind viele Menschen gekommen. Eine Studentin hat eine kurze Rede gehalten. Ein Mann hat sie zweimal unterbrochen, aber sie ist ruhig geblieben. Die Rede hat mir sehr gut gefallen. Mein erster Eindruck war sehr positiv. Danach bin ich mit der Straßenbahn nach Hause gefahren."
+        }
+      ]
     }
   ]
 };

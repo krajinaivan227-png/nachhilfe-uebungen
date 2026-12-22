@@ -719,6 +719,126 @@ window.HEFT = {
           muster: "Sehr geehrte Damen und Herren, ich möchte mich über den Lärm in unserem Haus beschweren. Seit zwei Wochen gibt es im zweiten Stock fast jede Nacht laute Partys. Ich habe schon zweimal mit den Nachbarn gesprochen, aber leider hat sich nichts geändert. Ich weiß nicht genau, was das Gesetz dazu sagt, aber laut Hausordnung ist ab 22 Uhr Nachtruhe. Ich mache mir Sorgen um meine Prüfungen, weil ich kaum schlafen kann. Bitte kümmern Sie sich um meine Beschwerde. Mit freundlichen Grüßen"
         }
       ]
+    },
+    {
+      id: "2026-12-20",
+      titel: "In Kauf nehmen, pi mal Daumen und für die Tonne",
+      vokabeln: [
+        { de: "etwas in Kauf nehmen", en: "to accept sth (a disadvantage or risk)", fr: "accepter (un inconvénient, un risque)", beispiel: "Für die günstige Miete nehme ich den langen Weg in Kauf." },
+        { de: "der Kater", en: "the hangover (also: tomcat)", fr: "la gueule de bois (aussi : le matou)", beispiel: "Nach der Feier hatte er einen Kater." },
+        { de: "vorglühen (ugs.)", en: "to pre-drink, to pregame", fr: "boire un verre avant de sortir", beispiel: "Vor dem Konzert haben sie zu Hause vorgeglüht." },
+        { de: "pi mal Daumen (ugs.)", en: "roughly, as a rule of thumb", fr: "à vue de nez, grosso modo", beispiel: "Das kostet pi mal Daumen 50 Euro." },
+        { de: "die Tonne", en: "the ton; the bin", fr: "la tonne ; la poubelle", beispiel: "Der Müll kommt in die Tonne." },
+        { de: "etwas in die Tonne treten können (ugs.)", en: "to be able to forget about sth (it is useless)", fr: "pouvoir mettre qc à la poubelle (c'est inutile)", beispiel: "Den Plan kannst du in die Tonne treten." },
+        { de: "für die Tonne sein (ugs.)", en: "to be useless, rubbish", fr: "être bon pour la poubelle", beispiel: "Die ganze Arbeit war für die Tonne." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["in Kauf nehmen", "to accept (a disadvantage)"], ["pi mal Daumen", "roughly"], ["für die Tonne sein", "to be useless"], ["vorglühen", "to pre-drink"], ["der Kater", "the hangover"]],
+          regel: "Neue Ausdrücke der Stunde."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Für die günstige Wohnung nimmt sie den langen Weg zur Uni ___.",
+          optionen: ["im Kauf", "in Kauf", "zum Kauf"], richtig: 1,
+          regel: "Feste Verbindung: etwas (Akkusativ) in Kauf nehmen, immer ohne Artikel."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Was kann man in Kauf nehmen?",
+          optionen: ["einen Nachteil oder ein Risiko", "ein schönes Geschenk", "nur Dinge aus dem Supermarkt"], richtig: 0,
+          regel: "in Kauf nehmen = etwas Negatives akzeptieren, weil man etwas anderes erreichen will. Mit „kaufen“ hat es heute nichts mehr zu tun."
+        },
+        {
+          typ: "satz", stufe: 3,
+          woerter: ["Ich", "nehme", "in", "Kauf,", "krank", "zu", "werden."],
+          loesung: "Ich nehme in Kauf, krank zu werden.",
+          regel: "in Kauf nehmen + zu + Infinitiv: Das „zu“ steht direkt vor dem Infinitiv am Ende."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Er hat das Risiko bewusst in Kauf ___. (nehmen, Perfekt)",
+          antworten: ["genommen"],
+          regel: "nehmen – nahm – hat genommen."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Vor der Party haben sie bei einem Freund ___. (vorglühen, Perfekt)",
+          antworten: ["vorgeglüht"],
+          regel: "vorglühen ist trennbar: Sie glühen vor → Sie haben vorgeglüht. Umgangssprache!"
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "„Es waren pi mal Daumen 100 Leute da.“ Wie viele waren es?",
+          optionen: ["genau 100", "ungefähr 100", "weniger als 10"], richtig: 1,
+          regel: "pi mal Daumen = ungefähr, circa, etwa (umgangssprachlich)."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Welcher Ausdruck passt in eine formelle E-Mail?",
+          optionen: ["pi mal Daumen 20 Personen", "20 Personen oder so", "ungefähr 20 Personen"], richtig: 2,
+          regel: "ungefähr, circa und etwa sind neutral. pi mal Daumen ist Umgangssprache."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Der Bus wiegt pi mal Daumen zwölf ___. (die Tonne, Plural)",
+          antworten: ["Tonnen"],
+          regel: "die Tonne → die Tonnen. Eine Tonne = 1000 Kilogramm. Die (Müll-)Tonne ist auch der Behälter für den Müll."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Mein Drucker ist kaputt und die Reparatur ist zu teuer. Den kann ich ___.",
+          optionen: ["in die Tonne treten", "in der Tonne treten", "für die Tonne treten"], richtig: 0,
+          regel: "in + Akkusativ (Richtung): etwas in die Tonne treten = es ist nutzlos, man kann es vergessen."
+        },
+        {
+          typ: "mc", stufe: 3,
+          frage: "„Meine Englischkenntnisse sind für die Tonne.“ Was meint die Person?",
+          optionen: ["Sie spricht sehr gut Englisch.", "Sie spricht sehr schlecht Englisch.", "Sie lernt gerade Englisch."], richtig: 1,
+          regel: "für die Tonne sein = sehr schlecht oder nutzlos sein. „Englischkenntnisse“ schreibt man zusammen."
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Die Nachbarn beschweren sich ___ den Lärm. (Präposition)",
+          antworten: ["über"],
+          regel: "Wiederholung (05.12.): sich über etwas (Akkusativ) beschweren."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich habe mich in der Mensa mit ___ angefreundet.",
+          optionen: ["einen Studenten", "ein Student", "einem Studenten"], richtig: 2,
+          regel: "Wiederholung (05.12.): sich mit jemandem (Dativ) anfreunden → mit einem Studenten."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Die Räuberin hat eine Straftat ___. (begehen, Perfekt)",
+          antworten: ["begangen"],
+          regel: "Wiederholung (29.11.): begehen – beging – hat begangen (ohne ge-, weil be- untrennbar ist)."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Der Arzt hat mir Auskunft ___ meine Gesundheit gegeben.",
+          optionen: ["über", "von", "an"], richtig: 0,
+          regel: "Wiederholung (14.11.): jemandem Auskunft über etwas (Akkusativ) geben."
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Studium, Arbeit, Wohnen: Welche Nachteile nimmst du in Kauf, um ein Ziel zu erreichen? Was würdest du nie in Kauf nehmen? Sprich 1–2 Minuten. Nimm dich auf und höre dich an.",
+          hinweis: "Ich nehme in Kauf, … zu … / Dafür habe ich … / Pi mal Daumen brauche ich … / Nie in Kauf nehmen würde ich …"
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Schreibe einem Freund eine lockere Nachricht über eine Sache, die nicht geklappt hat (6–8 Sätze). Umgangssprache ist hier erlaubt.",
+          checkliste: [
+            "Ich habe in Kauf nehmen richtig benutzt.",
+            "Ich habe pi mal Daumen benutzt.",
+            "Ich habe für die Tonne oder in die Tonne treten benutzt.",
+            "Ich habe mindestens einen Satz mit zu + Infinitiv."
+          ],
+          muster: "Hey Tom, mein Umzug war leider ein Chaos. Ich hatte pi mal Daumen drei Stunden geplant, aber am Ende waren es neun. Der Plan war also für die Tonne. Den alten Schrank kann ich auch in die Tonne treten, denn eine Tür ist gebrochen. Aber die neue Wohnung ist hell und günstig. Dafür nehme ich gern in Kauf, jeden Tag länger mit dem Bus zu fahren. Komm mich bald besuchen!"
+        }
+      ]
     }
   ]
 };
