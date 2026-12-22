@@ -1102,6 +1102,112 @@ window.HEFT = {
           uebers: { fr: "Nomme trois choses gigantesques et enregistre-toi." }
         }
       ]
+    },
+    {
+      id: "2026-12-20",
+      titel: "Flugzeug, Länder, besuchen, Strand",
+      vokabeln: [
+        { de: "das Flugzeug", en: "the plane", fr: "l'avion", beispiel: "Das Flugzeug ist riesig." },
+        { de: "der Flug", en: "the flight", fr: "le vol", beispiel: "Der Flug dauert zwei Stunden." },
+        { de: "der Flughafen", en: "the airport", fr: "l'aéroport", beispiel: "Wir fahren zum Flughafen." },
+        { de: "fliegen", en: "to fly", fr: "voler, prendre l'avion", beispiel: "Ich fliege in ein anderes Land." },
+        { de: "das Land, die Länder", en: "the country, the countries", fr: "le pays, les pays", beispiel: "Ich habe zwölf Länder besucht." },
+        { de: "besuchen", en: "to visit", fr: "visiter", beispiel: "Ich besuche das Schloss." },
+        { de: "der Strand", en: "the beach", fr: "la plage", beispiel: "Ich gehe oft zum Strand." },
+        { de: "das Sandschloss", en: "the sandcastle", fr: "le château de sable", beispiel: "Am Strand baue ich ein Sandschloss." },
+        { de: "das Juwel", en: "the jewel", fr: "le joyau, la pierre précieuse", beispiel: "Das Juwel ist rot." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["das Flugzeug", "l'avion"], ["der Flughafen", "l'aéroport"], ["das Land", "le pays"], ["der Strand", "la plage"], ["das Juwel", "le joyau"]],
+          regel: "Fünf Wörter aus der Stunde.",
+          uebers: { fr: "Relie les mots." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wo landet das Flugzeug?",
+          optionen: ["am Strand", "am Flughafen", "im Schloss"], richtig: 1,
+          regel: "Flugzeug, Flug, Flughafen: alle Wörter kommen von fliegen.",
+          uebers: { fr: "Où atterrit l'avion ?" }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Ich ___ in ein anderes Land. (je prends l'avion)",
+          antworten: ["fliege"],
+          regel: "fliegen: ich fliege, du fliegst, er fliegt.",
+          uebers: { fr: "Complète : Je prends l'avion pour un autre pays." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ein Land, zwei ___.",
+          optionen: ["Lands", "Länder", "Lande"], richtig: 1,
+          regel: "das Land → die Länder (a wird ä, dazu -er).",
+          uebers: { fr: "Un pays, deux pays." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ich habe zwölf ___ besucht. (pays)",
+          antworten: ["Länder"],
+          regel: "Mehrzahl: die Länder.",
+          uebers: { fr: "Complète : J'ai visité douze pays." }
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Ich", "besuche", "das", "Schloss", "."],
+          loesung: "Ich besuche das Schloss .",
+          regel: "Das Verb steht auf Platz 2: Ich besuche …",
+          uebers: { fr: "Forme la phrase : Je visite le château." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Am Strand baue ich ein ___.",
+          optionen: ["Sandschloss", "Flugzeug", "Juwel"], richtig: 0,
+          regel: "der Sand + das Schloss = das Sandschloss.",
+          uebers: { fr: "À la plage, je construis un château de sable." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ein Strand mit Steinen ist ein …",
+          optionen: ["Sandstrand", "Steinstrand", "Steinschloss"], richtig: 1,
+          regel: "der Stein + der Strand = der Steinstrand.",
+          uebers: { fr: "Une plage avec des pierres, c'est …" }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Ich gehe oft zum ___. (plage)",
+          antworten: ["Strand"],
+          regel: "der Strand → zum Strand.",
+          uebers: { fr: "Complète : Je vais souvent à la plage." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wiederholung (15.12.): Ein Flugzeug ist ___.",
+          optionen: ["riesig", "kalt", "klein"], richtig: 0,
+          regel: "Wiederholung (15.12.): riesig = sehr, sehr groß.",
+          uebers: { fr: "Un avion est gigantesque." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Wiederholung (15.12.): Die ___ ist kalt. (le chauffage)",
+          antworten: ["Heizung"],
+          regel: "Wiederholung (15.12.): die Heizung = le chauffage.",
+          uebers: { fr: "Complète : Le chauffage est froid." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wiederholung (07.12.): Ich ___ zum Strand gegangen.",
+          optionen: ["habe", "bin", "ist"], richtig: 1,
+          regel: "Wiederholung (07.12.): gehen → ich bin gegangen.",
+          uebers: { fr: "Je suis allé à la plage." }
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Welche Länder hast du besucht? Gehst du gern zum Strand? Erzähle in drei Sätzen. Nimm dich auf und höre dich an.",
+          hinweis: "Ich habe … besucht. Ich fliege nach … Am Strand baue ich ein Sandschloss.",
+          uebers: { fr: "Raconte quels pays tu as visités et si tu aimes la plage. Enregistre-toi." }
+        }
+      ]
     }
   ]
 };
