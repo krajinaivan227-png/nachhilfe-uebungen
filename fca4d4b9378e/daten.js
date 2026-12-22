@@ -3088,6 +3088,139 @@ window.HEFT = {
           muster: "Hallo Paul, morgen hast du deine Prüfung. Ich kenne dich seit vielen Jahren, deshalb weiß ich: Du schaffst das! Vor zwei Jahren hatte ich auch viel Druck, aber am Ende war alles gut. Schlaf heute gut, damit du morgen fit bist. Ich bitte dich, mir nach der Prüfung eine Nachricht zu schicken. Viel Erfolg!"
         }
       ]
+    },
+    {
+      id: "2026-12-20",
+      titel: "Quittung, bummeln, unterbrechen, lieb haben, am meisten, entwerfen – du arbeitest/redest/badest",
+      vokabeln: [
+        { de: "die Quittung", en: "receipt", fr: "le reçu", beispiel: "Nach dem Einkauf habe ich eine Quittung bekommen." },
+        { de: "bummeln", en: "to stroll", fr: "flâner", beispiel: "Nachdem ich zum Goethe-Institut gegangen war, habe ich gebummelt." },
+        { de: "sich übergeben / erbrechen", en: "to vomit", fr: "vomir", beispiel: "Mein Kater hat sich übergeben." },
+        { de: "jemanden unterbrechen", en: "to interrupt someone", fr: "interrompre qn", beispiel: "Entschuldigung, ich wollte dich nicht unterbrechen." },
+        { de: "jemanden lieb haben", en: "to love, to be fond of someone", fr: "aimer qn", beispiel: "Ich habe meine Familie lieb." },
+        { de: "etwas am meisten mögen", en: "to like something the most", fr: "aimer qc le plus", beispiel: "Ich mag die deutsche Sprache am meisten." },
+        { de: "etwas entwerfen", en: "to design, to draft", fr: "concevoir, élaborer", beispiel: "Am gestrigen Samstag habe ich ein Plakat entworfen." },
+        { de: "sich kennenlernen", en: "to get to know each other", fr: "apprendre à se connaître", beispiel: "Wir haben uns vor acht Monaten kennengelernt." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["die Quittung", "le reçu"], ["bummeln", "flâner"], ["sich übergeben", "vomir"], ["unterbrechen", "interrompre"], ["entwerfen", "concevoir"]],
+          regel: "Fünf Wörter aus der Stunde."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wie spricht man „Quittung“ aus?",
+          optionen: ["Kittung", "Kwittung", "Kuittung"], richtig: 1,
+          regel: "qu spricht man im Deutschen wie „kw“: Quittung, Qualität, Quatsch."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Nach dem Kurs habe ich in der Altstadt ___. (bummeln, Partizip)",
+          antworten: ["gebummelt"],
+          regel: "bummeln ist regelmäßig: ich habe gebummelt."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Mein Kater hat ___ heute zweimal übergeben.",
+          optionen: ["sich", "ihn", "ihm"], richtig: 0,
+          regel: "sich übergeben ist reflexiv (= vomir). erbrechen ist nicht reflexiv: Mein Kater hat erbrochen."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ivan, du hast mich schon wieder ___! (unterbrechen, Partizip)",
+          antworten: ["unterbrochen"],
+          regel: "unterbrechen ist untrennbar: kein ge-, Partizip unterbrochen."
+        },
+        {
+          typ: "mc", stufe: 3,
+          frage: "Welcher Satz ist richtig?",
+          optionen: ["Er bricht mich immer unter.", "Er unterbricht mich immer.", "Er hat mich immer ununterbrochen."], richtig: 1,
+          regel: "unter- ist hier untrennbar: Er unterbricht mich (+ Akkusativ)."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ich habe ___ Familie lieb.",
+          optionen: ["meiner", "meine", "meinem"], richtig: 1,
+          regel: "jemanden lieb haben + Akkusativ: meine Familie, dich, meinen Bruder."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Von allen Sprachen mag ich Deutsch am ___. (le plus)",
+          antworten: ["meisten"],
+          regel: "viel – mehr – am meisten: Ich mag Deutsch am meisten."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Am gestrigen Samstag habe ich ein neues Plakat ___. (entwerfen, Partizip)",
+          antworten: ["entworfen"],
+          regel: "entwerfen ist untrennbar und unregelmäßig: entwerfen – entwarf – hat entworfen."
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Du ___ heute sehr viel. (arbeiten)",
+          antworten: ["arbeitest"],
+          regel: "Endet der Stamm auf -t oder -d, kommt ein -e- dazu: du arbeitest, er arbeitet."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Warum ___ du so schnell? (reden)",
+          antworten: ["redest"],
+          regel: "Stamm auf -d: du redest, er redet."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Er ___ jeden Abend in der Badewanne. (baden)",
+          antworten: ["badet"],
+          regel: "Stamm auf -d: du badest, er badet, ihr badet."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Wir ___ uns vor acht Monaten ___.",
+          optionen: ["haben … kennengelernt", "sind … kennengelernt", "haben … gekennenlernt"], richtig: 0,
+          regel: "sich kennenlernen bildet das Perfekt mit haben: Wir haben uns kennengelernt."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wiederholung (17.12.): Ich lerne viel, ___ ich die Prüfung schaffe.",
+          optionen: ["deshalb", "damit", "weil"], richtig: 1,
+          regel: "Wiederholung (17.12.): damit = pour que, das Verb steht am Ende."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Wiederholung (17.12.): Ich war müde, ___ bin ich früh ins Bett gegangen. (c'est pourquoi)",
+          antworten: ["deshalb", "deswegen"],
+          regel: "Wiederholung (17.12.): deshalb / deswegen + Verb auf Position 2."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Wiederholung (17.12.): Ich kenne dich ___ acht Monaten.",
+          optionen: ["vor", "seit", "für"], richtig: 1,
+          regel: "Wiederholung (17.12.): seit = depuis (bis heute, Präsens), vor = il y a (Perfekt)."
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Wiederholung (15.12.): Vor der Prüfung hatte ich viel ___. (pression)",
+          antworten: ["Druck"],
+          regel: "Wiederholung (15.12.): der Druck = la pression."
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Erzähle: Was hast du am Wochenende gemacht? Bist du gebummelt? Was magst du in deiner Freizeit am meisten? Nimm dich auf und höre dich an.",
+          hinweis: "Am gestrigen … habe ich … / Ich bin … gebummelt. / Am meisten mag ich …"
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Schreibe einen kurzen Text (5–7 Sätze) über einen Tag in der Stadt: Wohin bist du gegangen, was hast du gekauft, wer hat dich unterbrochen?",
+          checkliste: [
+            "Ich habe bummeln im Perfekt benutzt.",
+            "Ich habe das Wort Quittung benutzt.",
+            "Ich habe unterbrechen richtig benutzt (Partizip unterbrochen).",
+            "Ich habe am meisten benutzt."
+          ],
+          muster: "Am gestrigen Samstag war ich in der Stadt. Zuerst bin ich in der Altstadt gebummelt. Dann habe ich in einer Buchhandlung ein Buch gekauft und eine Quittung bekommen. Im Café hat mich ein Freund angerufen und mein Lesen unterbrochen. Wir haben lange geredet. Am meisten mag ich solche ruhigen Tage."
+        }
+      ]
     }
   ]
 };
