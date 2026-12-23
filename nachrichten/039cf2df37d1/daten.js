@@ -4,6 +4,1009 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-23",
+   "nachrichten": [
+    {
+     "kategorie": "Österreich",
+     "titel": "Klimabilanz: 2026 war eines der wärmsten Jahre",
+     "text": "In Österreich geht ein extremes Jahr zu Ende. Laut der vorläufigen Bilanz des Wetterdienstes GeoSphere Austria teilt sich 2026 mit 2018 und 2023 den zweiten Platz der wärmsten Jahre. Gemessen wird seit 260 Jahren.\n\nAnfang August wurde in Bad Deutsch-Altenburg östlich von Wien ein neuer Hitzerekord aufgestellt: 41,2 Grad. In Orten unter 500 Metern gab es durchschnittlich 47 Hitzetage, so viele wie noch nie.\n\nGleichzeitig gehört 2026 zu den drei trockensten Jahren der Messgeschichte. Weil es monatelang zu wenig regnete, trockneten die Böden aus, und der Wasserstand vieler Flüsse sank stark. Der Regen im Dezember hat die Lage nur kurzfristig verbessert. Auch die Natur reagierte: Der erste Kuckuck war schon am 9. April zu hören, zwei Wochen früher als üblich.",
+     "vokabeln": [
+      {
+       "de": "vorläufig",
+       "im_text": "vorläufigen",
+       "erkl": "noch nicht endgültig, es kann sich noch ändern"
+      },
+      {
+       "de": "einen Rekord aufstellen",
+       "im_text": "aufgestellt",
+       "erkl": "einen neuen besten oder höchsten Wert erreichen"
+      },
+      {
+       "de": "durchschnittlich",
+       "im_text": "durchschnittlich",
+       "erkl": "im Mittel, normalerweise gerechnet"
+      },
+      {
+       "de": "austrocknen",
+       "im_text": "trockneten",
+       "erkl": "das ganze Wasser verlieren"
+      },
+      {
+       "de": "der Wasserstand",
+       "im_text": "Wasserstand",
+       "erkl": "wie hoch das Wasser in einem Fluss oder See ist"
+      },
+      {
+       "de": "kurzfristig",
+       "im_text": "kurzfristig",
+       "erkl": "nur für kurze Zeit"
+      },
+      {
+       "de": "üblich",
+       "im_text": "üblich",
+       "erkl": "normal, wie meistens"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele Hitzetage gab es im Durchschnitt unter 500 Metern?",
+       "optionen": [
+        "41",
+        "47",
+        "260"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "2026 war allein das wärmste Jahr der Messgeschichte.",
+       "richtig": false,
+       "erkl": "Es teilt sich den zweiten Platz mit 2018 und 2023."
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum trockneten die Böden aus?",
+       "loesung": "Weil es monatelang zu wenig regnete."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Kuckuck war früher als üblich zu hören.",
+       "richtig": true
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -heit, -keit, -ung",
+       "anweisung": "Schreib das Nomen.",
+       "items": [
+        {
+         "text": "trocken → die ___",
+         "loesung": [
+          "Trockenheit"
+         ]
+        },
+        {
+         "text": "messen → die ___",
+         "loesung": [
+          "Messung"
+         ]
+        },
+        {
+         "text": "feucht → die ___",
+         "loesung": [
+          "Feuchtigkeit"
+         ]
+        },
+        {
+         "text": "verbessern → die ___",
+         "loesung": [
+          "Verbesserung"
+         ]
+        }
+       ],
+       "regel": "Nomen auf -heit, -keit und -ung sind immer feminin."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (22.12.): trotz + Genitiv",
+       "anweisung": "Schreib die richtige Form.",
+       "items": [
+        {
+         "text": "Trotz ___ Regens im Dezember bleibt es zu trocken. (der Regen)",
+         "loesung": [
+          "des"
+         ]
+        },
+        {
+         "text": "Trotz ___ Hitze arbeiteten viele Menschen draußen. (die Hitze)",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "Trotz des ___ gingen wir spazieren. (das Wetter)",
+         "loesung": [
+          "Wetters"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (22.12.): trotz + Genitiv: trotz des Problems, trotz der Hitze."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung im Nebensatz",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Die",
+          "Böden",
+          "sind",
+          "trocken,",
+          "weil",
+          "es",
+          "hat",
+          "wenig",
+          "geregnet."
+         ],
+         "fehler": 6,
+         "korrektur": "Die Böden sind trocken, weil es wenig geregnet hat.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Forscher",
+          "sagen,",
+          "dass",
+          "der",
+          "Sommer",
+          "war",
+          "extrem",
+          "heiß."
+         ],
+         "fehler": 5,
+         "korrektur": "Forscher sagen, dass der Sommer extrem heiß war.",
+         "erkl": "Im dass-Satz steht das konjugierte Verb am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "vorläufig",
+         "noch nicht endgültig, es kann sich noch ändern"
+        ],
+        [
+         "der Wasserstand",
+         "wie hoch das Wasser in einem Fluss oder See ist"
+        ],
+        [
+         "kurzfristig",
+         "nur für kurze Zeit"
+        ],
+        [
+         "üblich",
+         "normal, wie meistens"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Wie hast du den Sommer 2026 erlebt?",
+      "Was können Städte gegen große Hitze tun?",
+      "Merkst du in der Natur, dass sich das Klima verändert?"
+     ]
+    },
+    {
+     "kategorie": "Weltall",
+     "titel": "Starship: Erstmals beide Raketenstufen aufgefangen",
+     "text": "Nach der Absage am Sonntag hat es einen Tag später geklappt: Die Riesenrakete Starship ist am Montag in Texas zu ihrem 16. Testflug gestartet. Rund sechseinhalb Minuten nach dem Start kehrte die untere Stufe zum Startturm zurück, wo sie von zwei riesigen Greifarmen aufgefangen wurde.\n\nDie obere Stufe flog weiter und blieb fast einen Tag im All. Dort setzte sie 24 Starlink-Satelliten aus. Am Dienstag kam auch sie zurück und wurde ebenfalls vom Turm gefangen. Damit hat SpaceX zum ersten Mal beide Stufen bei demselben Flug zurückgeholt.\n\nFirmenchef Elon Musk sprach von einem Meilenstein. Beide Teile seien in gutem Zustand und sollten noch einmal fliegen. Wenn man Raketen wiederverwenden kann, werden Flüge ins All deutlich billiger.",
+     "vokabeln": [
+      {
+       "de": "klappen",
+       "im_text": "geklappt",
+       "erkl": "funktionieren, gelingen"
+      },
+      {
+       "de": "die Stufe",
+       "im_text": "Stufe",
+       "erkl": "hier: ein Teil einer Rakete"
+      },
+      {
+       "de": "der Greifarm",
+       "im_text": "Greifarmen",
+       "erkl": "ein Arm einer Maschine, der etwas festhalten kann"
+      },
+      {
+       "de": "aussetzen",
+       "im_text": "setzte",
+       "erkl": "hier: Satelliten im All loslassen"
+      },
+      {
+       "de": "ebenfalls",
+       "im_text": "ebenfalls",
+       "erkl": "auch"
+      },
+      {
+       "de": "der Meilenstein",
+       "im_text": "Meilenstein",
+       "erkl": "ein sehr wichtiger Schritt in einer Entwicklung"
+      },
+      {
+       "de": "wiederverwenden",
+       "im_text": "wiederverwenden",
+       "erkl": "etwas noch einmal benutzen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was ist bei diesem Flug zum ersten Mal gelungen?",
+       "optionen": [
+        "der Start einer so großen Rakete",
+        "das Auffangen beider Stufen bei einem Flug",
+        "das Aussetzen von Satelliten"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die obere Stufe kam nach sechseinhalb Minuten zurück.",
+       "richtig": false,
+       "erkl": "Das war die untere Stufe. Die obere blieb fast einen Tag im All."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was hat Starship im All gemacht?",
+       "loesung": "Es hat 24 Starlink-Satelliten ausgesetzt."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Beide Stufen sollen noch einmal fliegen.",
+       "richtig": true
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle das richtige Hilfsverb.",
+       "items": [
+        {
+         "text": "Die Rakete … am Montag gestartet.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Der Turm … die Stufe aufgefangen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die obere Stufe … lange im All geblieben.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "SpaceX … 24 Satelliten ausgesetzt.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Perfekt mit sein: Bewegung oder Veränderung (starten, fliegen) – und immer bei bleiben, sein, passieren."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Trennbare Verben",
+       "anweisung": "Schreib das Präfix.",
+       "items": [
+        {
+         "text": "Die Greifarme fangen die Stufe ___.",
+         "loesung": [
+          "auf"
+         ]
+        },
+        {
+         "text": "Die obere Stufe setzt Satelliten ___.",
+         "loesung": [
+          "aus"
+         ]
+        },
+        {
+         "text": "Am Dienstag kam auch die obere Stufe ___.",
+         "loesung": [
+          "zurück"
+         ]
+        }
+       ],
+       "regel": "Im Hauptsatz steht das Präfix am Satzende."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Fälle nach Präpositionen",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Die Stufe kehrt zu … Turm zurück.",
+         "optionen": [
+          "den",
+          "dem",
+          "der"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Nach … Start blieb alles ruhig.",
+         "optionen": [
+          "dem",
+          "den",
+          "des"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Satelliten fliegen um … Erde.",
+         "optionen": [
+          "der",
+          "dem",
+          "die"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "Die Stufe wurde von … Greifarmen gefangen.",
+         "optionen": [
+          "die",
+          "den",
+          "der"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "zu, nach, von + Dativ; um + Akkusativ."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "klappen",
+         "funktionieren, gelingen"
+        ],
+        [
+         "ebenfalls",
+         "auch"
+        ],
+        [
+         "der Meilenstein",
+         "ein sehr wichtiger Schritt in einer Entwicklung"
+        ],
+        [
+         "wiederverwenden",
+         "etwas noch einmal benutzen"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Findest du diesen Erfolg wichtig für die Menschheit?",
+      "Welche Dinge könnte man im Alltag öfter wiederverwenden?"
+     ]
+    },
+    {
+     "kategorie": "Frankreich",
+     "titel": "Macron feiert mit Soldaten im Libanon",
+     "text": "Der französische Präsident Emmanuel Macron ist für zwei Tage in den Libanon gereist. Am Montag besuchte er französische Soldaten im Süden des Landes und nahm an ihrem Weihnachtsessen teil. Die Soldaten gehören zur Friedenstruppe der Vereinten Nationen, die dort seit 1978 im Einsatz ist. Ihr Mandat endet am 31. Dezember, danach sollen die Truppen schrittweise abziehen.\n\nMacron warnte, dass dadurch eine Sicherheitslücke entstehen könnte. Deshalb schlug er eine neue internationale Mission vor, die die libanesische Armee unterstützen soll. Außerdem forderte er Israel auf, sich aus dem Süden des Landes zurückzuziehen. Am Dienstag traf er in der Nähe von Beirut Präsident Joseph Aoun.\n\nFür Macron war es das letzte Weihnachtsessen mit Soldaten als Präsident, denn seine Amtszeit endet im Mai.",
+     "vokabeln": [
+      {
+       "de": "teilnehmen an",
+       "im_text": "nahm",
+       "erkl": "bei etwas dabei sein und mitmachen"
+      },
+      {
+       "de": "die Friedenstruppe",
+       "im_text": "Friedenstruppe",
+       "erkl": "Soldaten, die den Frieden in einem Land schützen sollen"
+      },
+      {
+       "de": "das Mandat",
+       "im_text": "Mandat",
+       "erkl": "der offizielle Auftrag"
+      },
+      {
+       "de": "abziehen",
+       "im_text": "abziehen",
+       "erkl": "hier: ein Gebiet mit den Soldaten verlassen"
+      },
+      {
+       "de": "vorschlagen",
+       "im_text": "schlug",
+       "erkl": "eine Idee nennen"
+      },
+      {
+       "de": "auffordern",
+       "im_text": "forderte",
+       "erkl": "jemandem deutlich sagen, dass er etwas tun soll"
+      },
+      {
+       "de": "die Amtszeit",
+       "im_text": "Amtszeit",
+       "erkl": "die Zeit, in der jemand Präsident oder Minister ist"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wann endet das Mandat der Friedenstruppe?",
+       "optionen": [
+        "am 31. Dezember",
+        "im Mai",
+        "am Dienstag"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Macron möchte eine neue internationale Mission.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wen soll die neue Mission unterstützen?",
+       "loesung": "die libanesische Armee"
+      },
+      {
+       "typ": "rf",
+       "aussage": "Macron bleibt noch mehrere Jahre Präsident.",
+       "richtig": false,
+       "erkl": "Seine Amtszeit endet im Mai."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Trennbare Verben",
+       "anweisung": "Schreib das Präfix.",
+       "items": [
+        {
+         "text": "Macron nahm am Weihnachtsessen ___.",
+         "loesung": [
+          "teil"
+         ]
+        },
+        {
+         "text": "Er schlug eine neue Mission ___.",
+         "loesung": [
+          "vor"
+         ]
+        },
+        {
+         "text": "Er forderte Israel zum Rückzug ___.",
+         "loesung": [
+          "auf"
+         ]
+        }
+       ],
+       "regel": "Im Hauptsatz steht das Präfix am Satzende."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -ung, -heit, -keit",
+       "anweisung": "Schreib das Nomen.",
+       "items": [
+        {
+         "text": "sicher → die ___",
+         "loesung": [
+          "Sicherheit"
+         ]
+        },
+        {
+         "text": "unterstützen → die ___",
+         "loesung": [
+          "Unterstützung"
+         ]
+        },
+        {
+         "text": "frei → die ___",
+         "loesung": [
+          "Freiheit"
+         ]
+        },
+        {
+         "text": "möglich → die ___",
+         "loesung": [
+          "Möglichkeit"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (22.12.)",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Der Präsident hält vor den Soldaten eine ___.",
+         "loesung": [
+          "Rede"
+         ]
+        },
+        {
+         "text": "Bitte ___ mich nicht, wenn ich spreche! (unterbrechen, du)",
+         "loesung": [
+          "unterbrich"
+         ]
+        },
+        {
+         "text": "Der Besuch hat den Soldaten gut ___. (gefallen)",
+         "loesung": [
+          "gefallen"
+         ]
+        },
+        {
+         "text": "Wenn ich Präsident ___, würde ich viel reisen. (sein)",
+         "loesung": [
+          "wäre"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (22.12.): eine Rede halten; Unterbrich mich nicht!; gefallen – hat gefallen; Wenn ich … wäre."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung im Nebensatz",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Macron",
+          "warnt,",
+          "dass",
+          "eine",
+          "Lücke",
+          "könnte",
+          "entstehen."
+         ],
+         "fehler": 5,
+         "korrektur": "Macron warnt, dass eine Lücke entstehen könnte.",
+         "erkl": "Im dass-Satz steht das konjugierte Verb ganz am Ende."
+        }
+       ]
+      }
+     ],
+     "diskussion": [
+      "Wie findest du es, dass ein Präsident mit Soldaten feiert?",
+      "Wie wichtig sind internationale Friedenstruppen?",
+      "Welchen Eindruck hast du von Macrons Amtszeit?"
+     ]
+    },
+    {
+     "kategorie": "Fußball",
+     "titel": "Nach Roter Karte: Drei Spiele Sperre für Anton",
+     "text": "Borussia Dortmund muss nach der Winterpause auf Waldemar Anton verzichten. Das Sportgericht des Deutschen Fußball-Bundes hat den Verteidiger am Dienstag für drei Bundesligaspiele gesperrt.\n\nBeim 0:2 in Leipzig hatte Anton seinen Gegenspieler Christopher Nkunku mit dem Ellbogen getroffen. Schiedsrichter Robert Schröder zeigte ihm in der 36. Minute die Rote Karte. Das Gericht bewertete die Aktion als Tätlichkeit. Es berücksichtigte aber, dass Nkunku sich vorher ebenfalls unsportlich verhalten hatte.\n\nAnton fehlt nun gegen Mainz, Köln und Freiburg. Sein Mitspieler Julian Ryerson, der im selben Spiel Gelb-Rot gesehen hatte, muss dagegen nur einmal zuschauen. Für Dortmund beginnt das neue Jahr also mit Problemen in der Abwehr.",
+     "vokabeln": [
+      {
+       "de": "verzichten auf",
+       "im_text": "verzichten",
+       "erkl": "ohne jemanden oder etwas auskommen"
+      },
+      {
+       "de": "sperren",
+       "im_text": "gesperrt",
+       "erkl": "hier: verbieten, dass jemand spielt"
+      },
+      {
+       "de": "der Gegenspieler",
+       "im_text": "Gegenspieler",
+       "erkl": "ein Spieler der anderen Mannschaft"
+      },
+      {
+       "de": "die Tätlichkeit",
+       "im_text": "Tätlichkeit",
+       "erkl": "ein absichtlicher körperlicher Angriff im Sport"
+      },
+      {
+       "de": "berücksichtigen",
+       "im_text": "berücksichtigte",
+       "erkl": "bei einer Entscheidung an etwas denken"
+      },
+      {
+       "de": "sich verhalten",
+       "im_text": "verhalten",
+       "erkl": "etwas auf eine bestimmte Art tun"
+      },
+      {
+       "de": "die Abwehr",
+       "im_text": "Abwehr",
+       "erkl": "die Spieler, die Tore verhindern sollen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer hat die Rote Karte gezeigt?",
+       "optionen": [
+        "Julian Ryerson",
+        "Robert Schröder",
+        "Christopher Nkunku"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Dortmund hat in Leipzig verloren.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was hat das Gericht bei seiner Entscheidung berücksichtigt?",
+       "loesung": "dass Nkunku sich vorher ebenfalls unsportlich verhalten hatte"
+      },
+      {
+       "typ": "rf",
+       "aussage": "Ryerson fehlt genauso lange wie Anton.",
+       "richtig": false,
+       "erkl": "Ryerson fehlt nur ein Spiel."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Fälle nach Präpositionen",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Dortmund verzichtet auf … Verteidiger.",
+         "optionen": [
+          "dem",
+          "den",
+          "der"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Er traf ihn mit … Ellbogen.",
+         "optionen": [
+          "dem",
+          "den",
+          "der"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Nach … Winterpause geht es weiter.",
+         "optionen": [
+          "die",
+          "den",
+          "der"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "Ohne … Abwehrspieler wird es schwer.",
+         "optionen": [
+          "dem",
+          "den",
+          "der"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "auf (verzichten auf) + Akkusativ; ohne + Akkusativ; mit, nach + Dativ."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung",
+       "anweisung": "Schreib das passende Nomen.",
+       "items": [
+        {
+         "text": "entscheiden → die ___",
+         "loesung": [
+          "Entscheidung"
+         ]
+        },
+        {
+         "text": "sperren → die ___",
+         "loesung": [
+          "Sperre",
+          "Sperrung"
+         ]
+        },
+        {
+         "text": "angreifen → der ___",
+         "loesung": [
+          "Angriff"
+         ]
+        },
+        {
+         "text": "verteidigen → der ___ (Person)",
+         "loesung": [
+          "Verteidiger"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Schreib das Partizip.",
+       "items": [
+        {
+         "text": "Der Schiedsrichter hat die Rote Karte ___. (zeigen)",
+         "loesung": [
+          "gezeigt"
+         ]
+        },
+        {
+         "text": "Anton hat seinen Gegenspieler ___. (treffen)",
+         "loesung": [
+          "getroffen"
+         ]
+        },
+        {
+         "text": "Der Spieler ist vom Platz ___. (gehen)",
+         "loesung": [
+          "gegangen"
+         ]
+        },
+        {
+         "text": "Dortmund hat das Spiel ___. (verlieren)",
+         "loesung": [
+          "verloren"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung im Nebensatz",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Anton",
+          "fehlt,",
+          "weil",
+          "er",
+          "hat",
+          "Rot",
+          "gesehen."
+         ],
+         "fehler": 4,
+         "korrektur": "Anton fehlt, weil er Rot gesehen hat.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Ich",
+          "finde,",
+          "dass",
+          "drei",
+          "Spiele",
+          "sind",
+          "zu",
+          "viel."
+         ],
+         "fehler": 5,
+         "korrektur": "Ich finde, dass drei Spiele zu viel sind.",
+         "erkl": "Im dass-Satz steht das konjugierte Verb am Ende."
+        }
+       ]
+      }
+     ],
+     "diskussion": [
+      "Hättest du als Schiedsrichter auch Rot gezeigt?",
+      "Sollte ein Spieler weniger lange gesperrt werden, wenn er provoziert wurde?",
+      "Was ist für einen Schiedsrichter am schwierigsten?"
+     ]
+    },
+    {
+     "kategorie": "Medizin",
+     "titel": "Studie: Weniger Herzprobleme nach Corona-Impfung",
+     "text": "Wer mehrmals gegen Corona geimpft ist, hat nach einer schweren Erkrankung offenbar seltener Probleme mit dem Herzen. Das zeigt eine internationale Studie, über die deutsche Medien am Montag berichteten.\n\nUntersucht wurden gut 2.500 Erwachsene aus 16 Ländern, die mit Covid-19 im Krankenhaus lagen. Die Forscher befragten sie bis zu einem Jahr nach der Entlassung. Patienten mit mindestens drei Impfungen erlitten seltener einen Herzinfarkt, einen Schlaganfall oder ähnliche Krankheiten als Ungeimpfte. Bei nur einer oder zwei Impfungen war der Unterschied nicht eindeutig.\n\nDie Studie hat aber Grenzen: Sie kann nicht sicher beweisen, dass die Impfung die Ursache ist. Außerdem gelten die Ergebnisse nicht für Menschen, die nur leicht krank waren und zu Hause blieben.",
+     "vokabeln": [
+      {
+       "de": "impfen",
+       "im_text": "geimpft",
+       "erkl": "ein Mittel geben, das vor einer Krankheit schützt"
+      },
+      {
+       "de": "offenbar",
+       "im_text": "offenbar",
+       "erkl": "so sieht es aus, wahrscheinlich"
+      },
+      {
+       "de": "die Entlassung",
+       "im_text": "Entlassung",
+       "erkl": "hier: der Moment, wenn man das Krankenhaus verlassen darf"
+      },
+      {
+       "de": "erleiden",
+       "im_text": "erlitten",
+       "erkl": "etwas Schlimmes bekommen oder erleben"
+      },
+      {
+       "de": "der Herzinfarkt",
+       "im_text": "Herzinfarkt",
+       "erkl": "eine gefährliche Krankheit: Ein Teil des Herzens bekommt kein Blut mehr."
+      },
+      {
+       "de": "eindeutig",
+       "im_text": "eindeutig",
+       "erkl": "ganz klar"
+      },
+      {
+       "de": "die Ursache",
+       "im_text": "Ursache",
+       "erkl": "der Grund, warum etwas passiert"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Bei welchen Patienten war der Unterschied klar?",
+       "optionen": [
+        "bei Patienten mit einer Impfung",
+        "bei Patienten mit zwei Impfungen",
+        "bei Patienten mit mindestens drei Impfungen"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Alle Teilnehmer waren im Krankenhaus.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Studie beweist sicher, dass die Impfung die Ursache ist.",
+       "richtig": false,
+       "erkl": "Das kann sie nicht sicher beweisen."
+      },
+      {
+       "typ": "offen",
+       "frage": "Für wen gelten die Ergebnisse nicht?",
+       "loesung": "für Menschen, die nur leicht krank waren und zu Hause blieben"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -ung, -heit, -keit",
+       "anweisung": "Schreib das Nomen.",
+       "items": [
+        {
+         "text": "impfen → die ___",
+         "loesung": [
+          "Impfung"
+         ]
+        },
+        {
+         "text": "krank → die ___",
+         "loesung": [
+          "Krankheit"
+         ]
+        },
+        {
+         "text": "untersuchen → die ___",
+         "loesung": [
+          "Untersuchung"
+         ]
+        },
+        {
+         "text": "müde → die ___",
+         "loesung": [
+          "Müdigkeit"
+         ]
+        }
+       ],
+       "regel": "Nomen auf -ung, -heit und -keit sind immer feminin."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Organe",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Herz",
+         "pumpt das Blut durch den Körper"
+        ],
+        [
+         "die Lunge",
+         "brauchen wir zum Atmen"
+        ],
+        [
+         "der Magen",
+         "verdaut das Essen"
+        ],
+        [
+         "das Gehirn",
+         "brauchen wir zum Denken"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Fälle nach Präpositionen",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Er ist gegen … Grippe geimpft.",
+         "optionen": [
+          "der",
+          "die",
+          "dem"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Sie hat Probleme mit … Herzen.",
+         "optionen": [
+          "das",
+          "den",
+          "dem"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "Nach … Entlassung ging es ihm besser.",
+         "optionen": [
+          "der",
+          "die",
+          "den"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "gegen + Akkusativ; mit, nach + Dativ."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (22.12.)",
+       "anweisung": "Schreib das Partizip.",
+       "items": [
+        {
+         "text": "Dem Patienten war schlecht. Er hat sich ___. (sich übergeben)",
+         "loesung": [
+          "übergeben"
+         ]
+        },
+        {
+         "text": "Das Kind hat in der Nacht ___. (erbrechen)",
+         "loesung": [
+          "erbrochen"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (22.12.): sich übergeben – hat sich übergeben; erbrechen – hat erbrochen. Beide Partizipien haben kein ge-."
+      }
+     ],
+     "diskussion": [
+      "Was tust du für deine Gesundheit?",
+      "Wie entscheidest du, ob du einer Studie glaubst?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-21",
    "nachrichten": [
     {
@@ -2941,995 +3944,6 @@ window.NACHRICHTEN = {
      "diskussion": [
       "Würdest du deinen Führerschein lieber auf dem Handy haben? Warum (nicht)?",
       "Welche Dokumente sollte man digital haben – und welche lieber auf Papier?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-14",
-   "nachrichten": [
-    {
-     "kategorie": "Europa",
-     "titel": "Neue Euro-Banknoten: Die EZB zeigt das Design",
-     "text": "Am Montagabend stellt die Europäische Zentralbank (EZB) in Frankfurt vor, wie die neuen Euro-Banknoten aussehen werden. EZB-Präsidentin Christine Lagarde präsentiert das Design persönlich. Man kann die Vorstellung auch live im Internet verfolgen.\n\nZur Auswahl standen jeweils fünf Vorschläge zu zwei Themen: „Europäische Kultur“ sowie „Flüsse und Vögel“. Bei einer Online-Umfrage haben fast zehn Millionen Bürgerinnen und Bürger ihre Meinung abgegeben. Die neuen Scheine sollen zusätzliche Sicherheitsmerkmale bekommen, damit Fälschungen noch schwieriger werden. Außerdem sollen sie länger halten, was die Umwelt schont.\n\nIn Umlauf kommen die Scheine allerdings erst Anfang der 2030er-Jahre, und zwar schrittweise. Wer heute Euro-Scheine besitzt, muss sie nicht umtauschen: Das alte Geld bleibt gültig.",
-     "vokabeln": [
-      {
-       "de": "aussehen",
-       "im_text": "aussehen",
-       "erkl": "eine bestimmte Form und Farbe haben"
-      },
-      {
-       "de": "verfolgen",
-       "im_text": "verfolgen",
-       "erkl": "hier: etwas ansehen, während es passiert"
-      },
-      {
-       "de": "der Vorschlag",
-       "im_text": "Vorschläge",
-       "erkl": "eine Idee, die man anderen anbietet"
-      },
-      {
-       "de": "das Sicherheitsmerkmal",
-       "im_text": "Sicherheitsmerkmale",
-       "erkl": "ein Detail, an dem man echtes Geld erkennt"
-      },
-      {
-       "de": "die Fälschung",
-       "im_text": "Fälschungen",
-       "erkl": "eine Kopie, die echt aussehen soll"
-      },
-      {
-       "de": "schonen",
-       "im_text": "schont",
-       "erkl": "gut behandeln, nicht belasten"
-      },
-      {
-       "de": "in Umlauf kommen",
-       "im_text": "Umlauf",
-       "erkl": "anfangen, im Alltag benutzt zu werden"
-      },
-      {
-       "de": "schrittweise",
-       "im_text": "schrittweise",
-       "erkl": "langsam, Stück für Stück"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Vorschläge gab es pro Thema?",
-       "optionen": [
-        "drei",
-        "fünf",
-        "zehn"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die neuen Scheine sollen schneller kaputtgehen.",
-       "richtig": false,
-       "erkl": "Sie sollen länger halten."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das alte Geld bleibt gültig.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum bekommen die neuen Scheine zusätzliche Sicherheitsmerkmale?",
-       "loesung": "Damit Fälschungen noch schwieriger werden."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann kommen die Scheine in Umlauf?",
-         "Anfang der 2030er-Jahre"
-        ],
-        [
-         "Wie viele Menschen haben abgestimmt?",
-         "fast zehn Millionen"
-        ],
-        [
-         "Wo kann man die Vorstellung sehen?",
-         "live im Internet"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: -ung, -heit, -keit",
-       "anweisung": "Bilde das Nomen mit Artikel.",
-       "items": [
-        {
-         "text": "fälschen → die ___",
-         "loesung": [
-          "Fälschung"
-         ]
-        },
-        {
-         "text": "sicher → die ___",
-         "loesung": [
-          "Sicherheit"
-         ]
-        },
-        {
-         "text": "gültig → die ___",
-         "loesung": [
-          "Gültigkeit"
-         ]
-        },
-        {
-         "text": "vorstellen → die ___",
-         "loesung": [
-          "Vorstellung"
-         ]
-        },
-        {
-         "text": "schwierig → die ___",
-         "loesung": [
-          "Schwierigkeit"
-         ]
-        }
-       ],
-       "regel": "Verb + -ung = Nomen (untersuchen → die Untersuchung). Adjektiv + -heit/-keit = Nomen (sicher → die Sicherheit, möglich → die Möglichkeit). Alle sind feminin."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gleiche Bedeutung",
-       "anweisung": "Was bedeutet ungefähr dasselbe?",
-       "paare": [
-        [
-         "schrittweise",
-         "nach und nach"
-        ],
-        [
-         "allerdings",
-         "aber"
-        ],
-        [
-         "persönlich",
-         "selbst"
-        ],
-        [
-         "zusätzlich",
-         "extra"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen und Fälle",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Man kann die Vorstellung … Internet verfolgen.",
-         "optionen": [
-          "im",
-          "ins"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Scheine kommen erst … Anfang der 2030er-Jahre.",
-         "optionen": [
-          "seit",
-          "ab"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Fast zehn Millionen haben an … Umfrage teilgenommen.",
-         "optionen": [
-          "die",
-          "der"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die EZB sitzt in … Stadt Frankfurt.",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wo? → Dativ (im Internet, in der Stadt). teilnehmen an + Dativ (an der Umfrage). ab + Zeitpunkt (ab Anfang)."
-      }
-     ],
-     "diskussion": [
-      "Welche Person oder welches Motiv würdest du auf einen Euro-Schein drucken? Warum?",
-      "Glaubst du, dass wir in 20 Jahren noch Bargeld benutzen?",
-      "Wie wichtig ist es, dass Bürger bei solchen Entscheidungen mitreden?"
-     ]
-    },
-    {
-     "kategorie": "Welt",
-     "titel": "G20-Gipfel in Miami: Weltpolitik im Golfresort",
-     "text": "Am Montag und Dienstag treffen sich die Staats- und Regierungschefs der G20 in Miami. Zu der Gruppe gehören 19 große Industrie- und Schwellenländer sowie die Europäische Union und die Afrikanische Union. Die USA haben in diesem Jahr den Vorsitz. Deshalb ist Präsident Donald Trump Gastgeber – und das Treffen findet in seinem eigenen Golfresort in Doral statt, westlich von Miami.\n\nEin Land fehlt: Trump hat schon vor gut einem Jahr angekündigt, Südafrika nicht einzuladen. Erwartet wird dagegen Chinas Präsident Xi Jinping; ein Gespräch zwischen ihm und Trump gilt als wahrscheinlich. Für die Menschen in Miami bedeutet der Gipfel vor allem eins: Wegen der Sicherheitsmaßnahmen sind bis Mittwoch zahlreiche Straßen gesperrt.",
-     "vokabeln": [
-      {
-       "de": "der Gipfel",
-       "im_text": "Gipfel",
-       "erkl": "hier: ein Treffen von sehr wichtigen Politikern"
-      },
-      {
-       "de": "das Schwellenland",
-       "im_text": "Schwellenländer",
-       "erkl": "ein Land, dessen Wirtschaft schnell wächst, das aber noch nicht ganz reich ist"
-      },
-      {
-       "de": "der Vorsitz",
-       "im_text": "Vorsitz",
-       "erkl": "die Leitung einer Gruppe"
-      },
-      {
-       "de": "ankündigen",
-       "im_text": "angekündigt",
-       "erkl": "vorher sagen, dass etwas passieren wird"
-      },
-      {
-       "de": "gelten als",
-       "im_text": "gilt als",
-       "erkl": "von vielen so gesehen werden"
-      },
-      {
-       "de": "die Sicherheitsmaßnahme",
-       "im_text": "Sicherheitsmaßnahmen",
-       "erkl": "etwas, das man tut, um Gefahr zu vermeiden"
-      },
-      {
-       "de": "zahlreich",
-       "im_text": "zahlreiche",
-       "erkl": "sehr viele"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Warum ist Trump Gastgeber?",
-       "optionen": [
-        "Weil die USA den Vorsitz haben.",
-        "Weil er die meisten Stimmen bekommen hat.",
-        "Weil Miami die größte Stadt der Welt ist."
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Südafrika wurde nicht eingeladen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Treffen findet im Zentrum von Miami statt.",
-       "richtig": false,
-       "erkl": "Es findet in Trumps Golfresort in Doral statt, westlich von Miami."
-      },
-      {
-       "typ": "offen",
-       "frage": "Was bedeutet der Gipfel für die Menschen in Miami?",
-       "loesung": "Viele Straßen sind wegen der Sicherheitsmaßnahmen bis Mittwoch gesperrt."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gleiche Bedeutung",
-       "anweisung": "Was bedeutet ungefähr dasselbe?",
-       "paare": [
-        [
-         "zahlreich",
-         "sehr viele"
-        ],
-        [
-         "vor allem",
-         "besonders"
-        ],
-        [
-         "ankündigen",
-         "vorher sagen"
-        ],
-        [
-         "wahrscheinlich",
-         "vermutlich"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen und Fälle",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Wegen … Sicherheitsmaßnahmen sind Straßen gesperrt.",
-         "optionen": [
-          "der",
-          "den"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Das Treffen findet in … Golfresort statt.",
-         "optionen": [
-          "sein",
-          "seinem"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Trump spricht mit … Präsidenten aus China.",
-         "optionen": [
-          "den",
-          "dem"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Miami liegt an … Küste von Florida.",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "wegen + Genitiv (wegen der Maßnahmen). in, an + Dativ bei „wo?“. mit + Dativ (mit dem Präsidenten)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung (11.12.)",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Am ___ Montag beginnt der Gipfel. (heute)",
-         "loesung": [
-          "heutigen"
-         ]
-        },
-        {
-         "text": "Am ___ Dienstag endet er. (morgen)",
-         "loesung": [
-          "morgigen"
-         ]
-        },
-        {
-         "text": "Am ___ Sonntag habe ich Fußball geschaut. (gestern)",
-         "loesung": [
-          "gestrigen"
-         ]
-        },
-        {
-         "text": "Was ___ heute in Miami? (geschehen, Präsens)",
-         "loesung": [
-          "geschieht"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (11.12.): am heutigen Freitag, am morgigen Samstag, am gestrigen Donnerstag. geschehen → es geschieht."
-      }
-     ],
-     "diskussion": [
-      "Sind große Gipfeltreffen sinnvoll oder vor allem Show?",
-      "Welche Themen sollten die G20 deiner Meinung nach besprechen?"
-     ]
-    },
-    {
-     "kategorie": "Fußball",
-     "titel": "Bundesliga: Dortmund siegt 4:2 und ist Tabellenführer",
-     "text": "Borussia Dortmund hat am Samstag zu Hause gegen den FC Augsburg mit 4:2 gewonnen. Auffällig war, dass viele Tore nach Standardsituationen fielen, also nach Ecken und Freistößen. Ein Treffer war sogar ein Eigentor des Augsburgers Juma Bah. Die anderen Dortmunder Tore erzielten Fabio Silva, Felix Nmecha und Serhou Guirassy. Für Augsburg waren Anton Kade und Fabian Rieder erfolgreich.\n\nDurch den Heimsieg führt Dortmund die Tabelle an. Vor dem Sonntagsspiel des FC Bayern lag der BVB vier Punkte vor dem Rekordmeister. Für die Dortmunder Fans ist das ein schönes Gefühl kurz vor Weihnachten – die Saison ist allerdings noch lang. Bis zum Saisonende im Mai stehen noch mehr als zwanzig Spieltage auf dem Programm.",
-     "vokabeln": [
-      {
-       "de": "auffällig",
-       "im_text": "Auffällig",
-       "erkl": "so, dass man es sofort bemerkt"
-      },
-      {
-       "de": "die Standardsituation",
-       "im_text": "Standardsituationen",
-       "erkl": "im Fußball: Ecke oder Freistoß"
-      },
-      {
-       "de": "das Eigentor",
-       "im_text": "Eigentor",
-       "erkl": "ein Tor ins eigene Netz – ein Punkt für die anderen"
-      },
-      {
-       "de": "erzielen",
-       "im_text": "erzielten",
-       "erkl": "hier: ein Tor schießen"
-      },
-      {
-       "de": "erfolgreich",
-       "im_text": "erfolgreich",
-       "erkl": "mit Erfolg; hier: Sie haben getroffen."
-      },
-      {
-       "de": "anführen",
-       "im_text": "führt Dortmund die Tabelle an",
-       "erkl": "auf dem ersten Platz stehen"
-      },
-      {
-       "de": "der Rekordmeister",
-       "im_text": "Rekordmeister",
-       "erkl": "die Mannschaft mit den meisten Meistertiteln"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer hat das Eigentor geschossen?",
-       "optionen": [
-        "Anton Kade",
-        "Juma Bah",
-        "Fabio Silva"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Dortmund hat auswärts gewonnen.",
-       "richtig": false,
-       "erkl": "Dortmund hat zu Hause gewonnen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Vor dem Spiel der Bayern hatte Dortmund vier Punkte Vorsprung.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie viele Spieltage gibt es noch bis zum Saisonende?",
-       "loesung": "Mehr als zwanzig."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer war für Augsburg erfolgreich?",
-         "Kade und Rieder"
-        ],
-        [
-         "Wann endet die Saison?",
-         "im Mai"
-        ],
-        [
-         "Wie viele Tore hat Dortmund geschossen?",
-         "vier"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Fußball-Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Heimsieg",
-         "ein Sieg im eigenen Stadion"
-        ],
-        [
-         "der Vorsprung",
-         "so viele Punkte mehr als die anderen"
-        ],
-        [
-         "der Spieltag",
-         "alle Spiele einer Runde"
-        ],
-        [
-         "der Treffer",
-         "ein Tor"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle das Hilfsverb.",
-       "items": [
-        {
-         "text": "Dortmund … gewonnen.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Viele Tore … nach Standards gefallen.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Der Ball … ins eigene Tor gegangen.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Der Schiedsrichter … den Spieler mit Gelb bestraft.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (11.12.): bestrafen + Akkusativ, Perfekt mit „haben“. Perfekt mit „sein“: Bewegung oder Veränderung (gehen, fallen, ausscheiden, aufstehen). Mit „haben“: die meisten anderen Verben (gewinnen, leiten, bestrafen)."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden: Nebensatz",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Auffällig",
-          "war,",
-          "dass",
-          "viele",
-          "Tore",
-          "fielen",
-          "nach",
-          "Standards."
-         ],
-         "fehler": 5,
-         "korrektur": "Auffällig war, dass viele Tore nach Standards fielen.",
-         "erkl": "Im Nebensatz (dass, weil, ob, wie …) steht das konjugierte Verb ganz am Ende."
-        },
-        {
-         "woerter": [
-          "Die",
-          "Fans",
-          "sind",
-          "froh,",
-          "weil",
-          "Dortmund",
-          "ist",
-          "Tabellenführer."
-         ],
-         "fehler": 6,
-         "korrektur": "Die Fans sind froh, weil Dortmund Tabellenführer ist.",
-         "erkl": "Im Nebensatz (dass, weil, ob, wie …) steht das konjugierte Verb ganz am Ende."
-        },
-        {
-         "woerter": [
-          "Ich",
-          "weiß",
-          "nicht,",
-          "ob",
-          "Bayern",
-          "hat",
-          "am",
-          "Sonntag",
-          "gewonnen."
-         ],
-         "fehler": 5,
-         "korrektur": "Ich weiß nicht, ob Bayern am Sonntag gewonnen hat.",
-         "erkl": "Im Nebensatz (dass, weil, ob, wie …) steht das konjugierte Verb ganz am Ende."
-        }
-       ],
-       "regel": "Im Nebensatz (dass, weil, ob, wie …) steht das konjugierte Verb ganz am Ende."
-      }
-     ],
-     "diskussion": [
-      "Wird Dortmund deiner Meinung nach Meister? Warum (nicht)?",
-      "Sind Standardsituationen im modernen Fußball wichtiger geworden?"
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Ski alpin: Brasilianischer Sieg in Val d'Isère",
-     "text": "Beim Slalom der Männer in Val d'Isère hat am Sonntag Lucas Pinheiro Braathen gewonnen. Der Skifahrer, der früher für Norwegen startete, fährt inzwischen für Brasilien, das Heimatland seiner Mutter. Ein Sieg für Brasilien ist im alpinen Skisport immer noch etwas Besonderes.\n\nFür das Publikum in den französischen Alpen gab es trotzdem Grund zum Jubeln: Antoine Azzolin wurde Zweiter, Victor Muffat-Jeandet Dritter – zwei Franzosen auf dem Podest. Der Abstand von Azzolin auf den Sieger betrug 0,8 Sekunden. Bitter verlief der Tag dagegen für den Schweizer Loïc Meillard. Er hatte nach dem ersten Lauf geführt und lag auch im zweiten Durchgang bis zur letzten Zwischenzeit vorne. Kurz vor dem Ziel schied er jedoch aus.",
-     "vokabeln": [
-      {
-       "de": "inzwischen",
-       "im_text": "inzwischen",
-       "erkl": "jetzt, nach einiger Zeit"
-      },
-      {
-       "de": "das Heimatland",
-       "im_text": "Heimatland",
-       "erkl": "das Land, aus dem man kommt"
-      },
-      {
-       "de": "jubeln",
-       "im_text": "Jubeln",
-       "erkl": "laut zeigen, dass man sich freut"
-      },
-      {
-       "de": "das Podest",
-       "im_text": "Podest",
-       "erkl": "die Stufen für die drei Besten"
-      },
-      {
-       "de": "bitter",
-       "im_text": "Bitter",
-       "erkl": "hier: sehr enttäuschend"
-      },
-      {
-       "de": "der Durchgang",
-       "im_text": "Durchgang",
-       "erkl": "hier: ein Lauf im Rennen"
-      },
-      {
-       "de": "die Zwischenzeit",
-       "im_text": "Zwischenzeit",
-       "erkl": "eine Zeitmessung auf dem Weg zum Ziel"
-      },
-      {
-       "de": "ausscheiden",
-       "im_text": "schied er jedoch aus",
-       "erkl": "nicht mehr im Rennen sein, zum Beispiel nach einem Fehler"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Für welches Land fuhr Braathen früher?",
-       "optionen": [
-        "Brasilien",
-        "Norwegen",
-        "Schweden"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Zwei Franzosen standen auf dem Podest.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Meillard hat das Rennen gewonnen.",
-       "richtig": false,
-       "erkl": "Er ist kurz vor dem Ziel ausgeschieden."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie groß war der Abstand von Azzolin auf Braathen?",
-       "loesung": "0,8 Sekunden."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Vom Verb zum Nomen",
-       "anweisung": "Schreib das Nomen mit Artikel.",
-       "items": [
-        {
-         "text": "siegen → der ___",
-         "loesung": [
-          "Sieg"
-         ]
-        },
-        {
-         "text": "jubeln → der ___",
-         "loesung": [
-          "Jubel"
-         ]
-        },
-        {
-         "text": "führen → die ___",
-         "loesung": [
-          "Führung"
-         ]
-        },
-        {
-         "text": "starten → der ___",
-         "loesung": [
-          "Start"
-         ]
-        }
-       ],
-       "regel": "Manche Nomen sind einfach der Verbstamm (der Sieg, der Start). Nomen auf -ung sind feminin (die Führung)."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Im Rennen",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Sieger",
-         "Platz eins"
-        ],
-        [
-         "das Podest",
-         "Platz eins bis drei"
-        ],
-        [
-         "das Ziel",
-         "das Ende der Strecke"
-        ],
-        [
-         "der Start",
-         "der Anfang der Strecke"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen und Fälle",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Braathen fährt für … Heimatland seiner Mutter.",
-         "optionen": [
-          "das",
-          "dem"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Meillard lag bis zu … letzten Zwischenzeit vorne.",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Kurz vor … Ziel schied er aus.",
-         "optionen": [
-          "das",
-          "dem"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Zwei Franzosen standen auf … Podest.",
-         "optionen": [
-          "das",
-          "dem"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "für + Akkusativ (für das Land). zu + Dativ (zur = zu der). vor, auf + Dativ bei „wo?“ (vor dem Ziel, auf dem Podest)."
-      }
-     ],
-     "diskussion": [
-      "Warum wechseln manche Sportler das Land, für das sie starten?",
-      "Fährst du gern Ski? Wo warst du schon in den Bergen?"
-     ]
-    },
-    {
-     "kategorie": "Geschichte",
-     "titel": "Archäologie: 750 Jahre altes Brot im Amazonas",
-     "text": "Im Amazonasgebiet stoßen Menschen seit Langem auf seltsame dunkle Klumpen im Boden. Viele hielten sie für Pilze. Eine neue Studie in der Fachzeitschrift „Science“ zeigt nun: Es handelt sich um Brot, das indigene Gemeinschaften hergestellt haben.\n\nEin Team unter der Leitung der Archäologin Laura Furquim von der Universität São Paulo hat 44 dieser Funde untersucht. Mit der Radiokarbonmethode bestimmten die Forschenden ihr Alter: Die ältesten Brote sind rund 750 Jahre alt, stammen also etwa aus der Zeit um 1200. Die jüngsten sind dagegen erst im 20. Jahrhundert entstanden. Eine Analyse der Stärke zeigte, woraus die Brote bestehen: unter anderem aus Maniok, Mais und Palmfrüchten. Die Funde zeigen, wie vielfältig die Ernährung im Amazonas schon vor Jahrhunderten war.",
-     "vokabeln": [
-      {
-       "de": "stoßen auf",
-       "im_text": "stoßen",
-       "erkl": "etwas zufällig finden"
-      },
-      {
-       "de": "halten für",
-       "im_text": "hielten",
-       "erkl": "glauben, dass etwas so ist"
-      },
-      {
-       "de": "sich handeln um",
-       "im_text": "handelt sich um",
-       "erkl": "etwas ist …"
-      },
-      {
-       "de": "herstellen",
-       "im_text": "hergestellt",
-       "erkl": "produzieren, machen"
-      },
-      {
-       "de": "der Fund",
-       "im_text": "Funde",
-       "erkl": "etwas, das man gefunden hat"
-      },
-      {
-       "de": "bestimmen",
-       "im_text": "bestimmten",
-       "erkl": "hier: genau feststellen"
-      },
-      {
-       "de": "die Stärke",
-       "im_text": "Stärke",
-       "erkl": "hier: ein Stoff in Pflanzen, zum Beispiel in Kartoffeln und Mais"
-      },
-      {
-       "de": "vielfältig",
-       "im_text": "vielfältig",
-       "erkl": "mit vielen verschiedenen Arten"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wofür hielten viele die Klumpen?",
-       "optionen": [
-        "für Steine",
-        "für Pilze",
-        "für Knochen"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Alle Brote sind etwa 750 Jahre alt.",
-       "richtig": false,
-       "erkl": "Die jüngsten sind erst im 20. Jahrhundert entstanden."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Team hat 44 Funde untersucht.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie haben die Forschenden das Alter bestimmt?",
-       "loesung": "Mit der Radiokarbonmethode."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer leitete das Team?",
-         "Laura Furquim"
-        ],
-        [
-         "Wo ist die Studie erschienen?",
-         "in „Science“"
-        ],
-        [
-         "Woraus bestehen die Brote?",
-         "u. a. aus Maniok, Mais und Palmfrüchten"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präposition",
-       "anweisung": "Schreib die Präposition.",
-       "items": [
-        {
-         "text": "Menschen stoßen ___ seltsame Klumpen.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Viele hielten sie ___ Pilze.",
-         "loesung": [
-          "für"
-         ]
-        },
-        {
-         "text": "Es handelt sich ___ Brot.",
-         "loesung": [
-          "um"
-         ]
-        },
-        {
-         "text": "Die Brote bestehen ___ Maniok und Mais.",
-         "loesung": [
-          "aus"
-         ]
-        }
-       ],
-       "regel": "stoßen auf + Akk., halten für + Akk., sich handeln um + Akk., bestehen aus + Dativ."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: -ung, -heit, -keit",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "untersuchen → die ___",
-         "loesung": [
-          "Untersuchung"
-         ]
-        },
-        {
-         "text": "leiten → die ___",
-         "loesung": [
-          "Leitung"
-         ]
-        },
-        {
-         "text": "ernähren → die ___",
-         "loesung": [
-          "Ernährung"
-         ]
-        },
-        {
-         "text": "selten → die ___",
-         "loesung": [
-          "Seltenheit"
-         ]
-        },
-        {
-         "text": "möglich → die ___",
-         "loesung": [
-          "Möglichkeit"
-         ]
-        }
-       ],
-       "regel": "Verb + -ung = Nomen (untersuchen → die Untersuchung). Adjektiv + -heit/-keit = Nomen (sicher → die Sicherheit, möglich → die Möglichkeit). Alle sind feminin."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden: Nebensatz",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Es",
-          "ist",
-          "klar,",
-          "dass",
-          "die",
-          "Klumpen",
-          "sind",
-          "Brot."
-         ],
-         "fehler": 6,
-         "korrektur": "Es ist klar, dass die Klumpen Brot sind.",
-         "erkl": "Im Nebensatz (dass, weil, ob, wie …) steht das konjugierte Verb ganz am Ende."
-        },
-        {
-         "woerter": [
-          "Ich",
-          "wusste",
-          "nicht,",
-          "dass",
-          "man",
-          "kann",
-          "Brot",
-          "aus",
-          "Maniok",
-          "machen."
-         ],
-         "fehler": 5,
-         "korrektur": "Ich wusste nicht, dass man Brot aus Maniok machen kann.",
-         "erkl": "Im Nebensatz (dass, weil, ob, wie …) steht das konjugierte Verb ganz am Ende."
-        },
-        {
-         "woerter": [
-          "Die",
-          "Forscher",
-          "wollten",
-          "wissen,",
-          "wie",
-          "alt",
-          "sind",
-          "die",
-          "Brote."
-         ],
-         "fehler": 6,
-         "korrektur": "Die Forscher wollten wissen, wie alt die Brote sind.",
-         "erkl": "Im Nebensatz (dass, weil, ob, wie …) steht das konjugierte Verb ganz am Ende."
-        }
-       ],
-       "regel": "Im Nebensatz (dass, weil, ob, wie …) steht das konjugierte Verb ganz am Ende."
-      }
-     ],
-     "diskussion": [
-      "Welche traditionellen Lebensmittel gibt es in deiner Region?",
-      "Warum hat man die Brote wohl so lange für Pilze gehalten?"
      ]
     }
    ]
