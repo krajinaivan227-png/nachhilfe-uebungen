@@ -2301,6 +2301,161 @@ window.HEFT = {
           uebers: { fr: "Donne des conseils pour un premier stage (5–6 phrases)." }
         }
       ]
+    },
+    {
+      id: "2026-12-20",
+      titel: "Abenteuer, Erfolg, Verantwortung und Mut",
+      vokabeln: [
+        { de: "trauern um (+ Akk.)", en: "to mourn", fr: "pleurer qn, être en deuil de qn", beispiel: "Viele Menschen trauern um den Künstler." },
+        { de: "das Abenteuer", en: "the adventure", fr: "l'aventure", beispiel: "Die Reise war ein Abenteuer." },
+        { de: "erleben", en: "to experience", fr: "vivre (une expérience)", beispiel: "Ich habe im Urlaub viel erlebt." },
+        { de: "erfinden", en: "to invent", fr: "inventer", beispiel: "Wer hat das Telefon erfunden?" },
+        { de: "der Erfolg", en: "the success", fr: "le succès", beispiel: "Der Film war ein großer Erfolg." },
+        { de: "bildlich", en: "figurative", fr: "imagé, figuré", beispiel: "Das ist ein bildlicher Ausdruck." },
+        { de: "verantwortlich", en: "responsible", fr: "responsable", beispiel: "Die Eltern sind für das Kind verantwortlich." },
+        { de: "unabhängig", en: "independent", fr: "indépendant", beispiel: "Ich möchte unabhängig sein." },
+        { de: "abhängig", en: "dependent", fr: "dépendant", beispiel: "Er ist von seinen Eltern abhängig." },
+        { de: "mutig", en: "brave", fr: "courageux", beispiel: "Die Taucherin ist sehr mutig." },
+        { de: "der Mut", en: "the courage", fr: "le courage", beispiel: "Für diesen Sprung braucht man Mut." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["das Abenteuer", "l'aventure"], ["der Erfolg", "le succès"], ["der Mut", "le courage"], ["die Verantwortung", "la responsabilité"], ["unabhängig", "indépendant"]],
+          regel: "Neue Wörter der Stunde.",
+          uebers: { fr: "Associe les mots." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ich ___ in Belgien.",
+          optionen: ["erlebe", "lebe", "erfinde"], richtig: 1,
+          regel: "leben = vivre (être en vie, habiter). erleben = vivre une expérience.",
+          uebers: { fr: "Je vis en Belgique." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Im Urlaub habe ich viele Abenteuer ___. (erleben, Partizip)",
+          antworten: ["erlebt"],
+          regel: "erleben → erlebt (kein ge-, weil er- untrennbar ist).",
+          uebers: { fr: "Complète : En vacances, j'ai vécu beaucoup d'aventures." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Viele Menschen trauern ___ den Künstler.",
+          optionen: ["für", "von", "um"], richtig: 2,
+          regel: "trauern um + Akkusativ: um den Künstler.",
+          uebers: { fr: "Beaucoup de gens pleurent l'artiste." }
+        },
+        {
+          typ: "mc", stufe: 3,
+          frage: "Steve Jobs hat die Firma Apple ___.",
+          optionen: ["gegründet", "erfunden", "erlebt"], richtig: 0,
+          regel: "eine Firma gründen = fonder. etwas Neues erfinden = inventer (ein Gerät, eine Maschine).",
+          uebers: { fr: "Steve Jobs a fondé l'entreprise Apple." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Wer hat das Telefon ___? (erfinden, Partizip)",
+          antworten: ["erfunden"],
+          regel: "erfinden → erfunden (wie finden → gefunden, aber ohne ge-).",
+          uebers: { fr: "Complète : Qui a inventé le téléphone ?" }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Was bedeutet „Man muss das Rad nicht neu erfinden“?",
+          optionen: ["Man muss ein Fahrrad kaufen.", "Man kann etwas benutzen, was es schon gibt.", "Man muss schneller fahren."], richtig: 1,
+          regel: "Das ist ein bildlicher Ausdruck: réinventer la roue.",
+          uebers: { fr: "Que veut dire « Il ne faut pas réinventer la roue » ?" }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Der Film hatte viel Erfolg. Er war sehr ___. (Adjektiv)",
+          antworten: ["erfolgreich"],
+          regel: "der Erfolg + reich → erfolgreich = qui a du succès.",
+          uebers: { fr: "Complète avec l'adjectif de « Erfolg »." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Die Eltern sind ___ ihre Kinder verantwortlich.",
+          optionen: ["für", "von", "über"], richtig: 0,
+          regel: "verantwortlich für + Akkusativ = responsable de.",
+          uebers: { fr: "Les parents sont responsables de leurs enfants." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Er ist ___ seinen Eltern abhängig.",
+          optionen: ["an", "für", "von"], richtig: 2,
+          regel: "abhängig von + Dativ = dépendant de.",
+          uebers: { fr: "Il est dépendant de ses parents." }
+        },
+        {
+          typ: "luecke", stufe: 3,
+          text: "unabhängig → die ___ (Nomen mit -keit)",
+          antworten: ["Unabhängigkeit"],
+          regel: "Adjektiv auf -ig + -keit = feminines Nomen: die Unabhängigkeit, die Abhängigkeit.",
+          uebers: { fr: "Forme le nom : l'indépendance." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Sie hat keine Angst. Sie ist sehr ___. (courageuse)",
+          antworten: ["mutig"],
+          regel: "der Mut (Nomen) → mutig (Adjektiv).",
+          uebers: { fr: "Complète : Elle est très courageuse." }
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Ich", "habe", "im", "Urlaub", "viel", "erlebt", "."],
+          loesung: "Ich habe im Urlaub viel erlebt .",
+          regel: "Perfekt: habe auf Platz 2, Partizip am Ende.",
+          uebers: { fr: "Forme la phrase : J'ai vécu beaucoup de choses en vacances." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Wiederholung (15.12.): Mein ___ ist, mutig zu sein. (conseil)",
+          antworten: ["Ratschlag"],
+          regel: "Wiederholung (15.12.): der Ratschlag = le conseil.",
+          uebers: { fr: "Complète : Mon conseil est d'être courageux." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wiederholung (13.12.): Kasinos machen ___.",
+          optionen: ["feucht", "süchtig", "öffentlich"], richtig: 1,
+          regel: "Wiederholung (13.12.): süchtig machen = rendre dépendant. die Sucht = l'addiction.",
+          uebers: { fr: "Les casinos rendent dépendant." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Wiederholung (13.12.): Ich ___ jeden Tag eine Stunde fern. (fernsehen)",
+          antworten: ["sehe"],
+          regel: "Wiederholung (13.12.): fernsehen ist trennbar: ich sehe … fern.",
+          uebers: { fr: "Complète : Je regarde la télévision une heure par jour." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Wiederholung (10.12.): Ich bin ___ nach Japan geflogen. (jamais jusqu'ici)",
+          optionen: ["noch nicht ein", "nicht nie", "noch nie"], richtig: 2,
+          regel: "Wiederholung (10.12.): noch nie = jamais jusqu'ici.",
+          uebers: { fr: "Je ne suis encore jamais allé au Japon." }
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Erzähle von einem Abenteuer: Wo warst du? Was hast du erlebt? Warst du mutig? Nimm dich auf und höre dich an.",
+          hinweis: "Ich habe … erlebt. / Ich war mutig, weil … / Das war ein Abenteuer.",
+          uebers: { fr: "Raconte une aventure et enregistre-toi." }
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Was ist für dich Erfolg? Schreibe 5–6 Sätze.",
+          checkliste: [
+            "Ich habe Erfolg oder erfolgreich benutzt.",
+            "Ich habe verantwortlich für oder abhängig von benutzt.",
+            "Ich habe einen Satz mit weil (Verb am Ende).",
+            "Ich habe jeden Satz mit Großbuchstabe und Punkt geschrieben."
+          ],
+          muster: "Für mich ist Erfolg nicht nur Geld. Ein erfolgreicher Mensch ist zufrieden. Ich möchte unabhängig sein, weil ich gern selbst entscheide. Ich bin für mein Leben verantwortlich. Manchmal braucht man auch Mut. Mein größter Erfolg ist mein Diplom.",
+          uebers: { fr: "Qu'est-ce que le succès pour toi ? Écris 5–6 phrases." }
+        }
+      ]
     }
   ]
 };
