@@ -4,6 +4,1031 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-24",
+   "nachrichten": [
+    {
+     "kategorie": "Österreich",
+     "titel": "Ö3-Weihnachtswunder endet mit Spendenrekord",
+     "text": "Das „Ö3-Weihnachtswunder“ ist mit einem Rekord zu Ende gegangen. Seit dem 19. Dezember hatten Tina Ritschl, Philipp Hansa und Andi Knoll auf dem Stadtplatz in Steyr 120 Stunden lang live gesendet. Am Heiligen Abend um 10 Uhr wurde das Ergebnis bekannt gegeben: 7.086.873 Euro. So viel Geld ist bei dieser Aktion noch nie zusammengekommen.\n\nDie Spenden gehen an den Soforthilfefonds von „Licht ins Dunkel“. Damit werden Familien in Österreich unterstützt, die plötzlich in Not geraten sind.\n\nTrotz des langen Programms war die Stimmung gut: Am zweiten Tag sang ein Chor mit mehr als 1.000 Menschen. Das beliebteste Wunschlied war „Driving Home for Christmas“ von Chris Rea. Im nächsten Jahr findet die Aktion in Leoben statt.",
+     "vokabeln": [
+      {
+       "de": "die Spende",
+       "im_text": "Spenden",
+       "erkl": "Geld, das man freiwillig für einen guten Zweck gibt"
+      },
+      {
+       "de": "bekannt geben",
+       "im_text": "bekannt gegeben",
+       "erkl": "etwas öffentlich mitteilen"
+      },
+      {
+       "de": "zusammenkommen",
+       "im_text": "zusammengekommen",
+       "erkl": "hier: nach und nach gesammelt werden"
+      },
+      {
+       "de": "jemanden unterstützen",
+       "im_text": "unterstützt",
+       "erkl": "jemandem helfen"
+      },
+      {
+       "de": "in Not geraten",
+       "im_text": "in Not geraten",
+       "erkl": "in eine sehr schwierige Lage kommen"
+      },
+      {
+       "de": "die Stimmung",
+       "im_text": "Stimmung",
+       "erkl": "das Gefühl, das in einer Gruppe herrscht"
+      },
+      {
+       "de": "stattfinden",
+       "im_text": "findet",
+       "erkl": "passieren, veranstaltet werden"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wofür wird das Geld verwendet?",
+       "optionen": [
+        "für den Stadtplatz in Steyr",
+        "für Familien in Not",
+        "für junge Musiker"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Aktion dauerte 120 Stunden.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Im nächsten Jahr sendet Ö3 wieder aus Steyr.",
+       "richtig": false,
+       "erkl": "Die Aktion findet dann in Leoben statt."
+      },
+      {
+       "typ": "offen",
+       "frage": "Welches Lied wurde am häufigsten gewünscht?",
+       "loesung": "„Driving Home for Christmas“ von Chris Rea."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Trennbare Verben",
+       "anweisung": "Schreib das Präfix.",
+       "items": [
+        {
+         "text": "Die Aktion findet nächstes Jahr in Leoben ___.",
+         "loesung": [
+          "statt"
+         ]
+        },
+        {
+         "text": "Es kommt sehr viel Geld ___.",
+         "loesung": [
+          "zusammen"
+         ]
+        },
+        {
+         "text": "Viele Menschen rufen im Studio ___.",
+         "loesung": [
+          "an"
+         ]
+        }
+       ],
+       "regel": "Im Hauptsatz steht das Präfix am Satzende."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (22.12.): trotz + Genitiv",
+       "anweisung": "Schreib den richtigen Artikel.",
+       "items": [
+        {
+         "text": "Trotz ___ Kälte kamen viele Besucher. (die Kälte)",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "Trotz ___ Regens sang der Chor weiter. (der Regen)",
+         "loesung": [
+          "des"
+         ]
+        },
+        {
+         "text": "Trotz ___ langen Programms war die Stimmung gut. (das Programm)",
+         "loesung": [
+          "des"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (22.12.): trotz + Genitiv: der/das → des, die → der."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wiederholung (17.12.): damit oder deshalb?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Viele Leute spenden, … Familien schnell Hilfe bekommen.",
+         "optionen": [
+          "damit",
+          "deshalb"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Familien brauchen Hilfe, … spenden viele Leute.",
+         "optionen": [
+          "damit",
+          "deshalb"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ich rufe an, … mein Lied gespielt wird.",
+         "optionen": [
+          "deshalb",
+          "damit"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Wiederholung (17.12.): damit = Ziel, Verb am Ende; deshalb = Folge, Verb auf Position 2."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Spende",
+         "Geld, das man freiwillig für einen guten Zweck gibt"
+        ],
+        [
+         "jemanden unterstützen",
+         "jemandem helfen"
+        ],
+        [
+         "in Not geraten",
+         "in eine sehr schwierige Lage kommen"
+        ],
+        [
+         "die Stimmung",
+         "das Gefühl, das in einer Gruppe herrscht"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Für welchen Zweck würdest du Geld spenden?",
+      "Gibt es in Frankreich ähnliche Spendenaktionen?",
+      "Welches Weihnachtslied gefällt dir am besten?"
+     ]
+    },
+    {
+     "kategorie": "Film",
+     "titel": "Clint Eastwood mit 96 Jahren gestorben",
+     "text": "Hollywood trauert: Clint Eastwood ist tot. Der Schauspieler und Regisseur starb im Alter von 96 Jahren friedlich in Carmel in Kalifornien, wie seine Sprecherin mitteilte.\n\nEastwood wurde 1930 in San Francisco geboren. Nachdem er in einer Fernsehserie als Cowboy aufgetreten war, gelang ihm in den 60er-Jahren der Durchbruch: Der italienische Regisseur Sergio Leone machte ihn mit seinen Western weltberühmt. In den 70er-Jahren folgte die Rolle des Polizisten „Dirty Harry“.\n\nSpäter wurde Eastwood auch als Regisseur gefeiert. „Erbarmungslos“ und „Million Dollar Baby“ gewannen jeweils den Oscar für den besten Film und die beste Regie. In den 80er-Jahren war er außerdem Bürgermeister von Carmel. Selbst mit über 90 Jahren drehte er noch Filme, zuletzt den Justizthriller „Juror No. 2“.",
+     "vokabeln": [
+      {
+       "de": "trauern",
+       "im_text": "trauert",
+       "erkl": "sehr traurig sein, weil jemand gestorben ist"
+      },
+      {
+       "de": "mitteilen",
+       "im_text": "mitteilte",
+       "erkl": "eine Information weitergeben"
+      },
+      {
+       "de": "auftreten",
+       "im_text": "aufgetreten",
+       "erkl": "auf der Bühne oder im Film zu sehen sein"
+      },
+      {
+       "de": "der Durchbruch",
+       "im_text": "Durchbruch",
+       "erkl": "der erste große Erfolg"
+      },
+      {
+       "de": "die Rolle",
+       "im_text": "Rolle",
+       "erkl": "die Figur, die ein Schauspieler spielt"
+      },
+      {
+       "de": "jeweils",
+       "im_text": "jeweils",
+       "erkl": "jeder oder jedes für sich"
+      },
+      {
+       "de": "einen Film drehen",
+       "im_text": "drehte",
+       "erkl": "einen Film machen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer machte Eastwood mit Western weltberühmt?",
+       "optionen": [
+        "ein amerikanischer Bürgermeister",
+        "Sergio Leone",
+        "seine Sprecherin"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Eastwood hatte auch ein politisches Amt.",
+       "richtig": true,
+       "erkl": "Er war Bürgermeister von Carmel."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wann wurde er geboren?",
+         "1930"
+        ],
+        [
+         "Wo starb er?",
+         "in Carmel"
+        ],
+        [
+         "Wie heißt sein Justizthriller?",
+         "„Juror No. 2“"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Welche Oscars gewannen die beiden genannten Filme?",
+       "loesung": "Den Oscar für den besten Film und den für die beste Regie."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle das richtige Hilfsverb.",
+       "items": [
+        {
+         "text": "Eastwood … mit 96 Jahren gestorben.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Er … viele Filme gedreht.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Er … in einer Serie aufgetreten.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ihm … der Durchbruch gelungen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Perfekt mit sein: sterben, auftreten, gelingen. Mit haben: drehen, spielen."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Nachdem + Plusquamperfekt",
+       "anweisung": "Schreib „hatte“ oder „war“.",
+       "items": [
+        {
+         "text": "Nachdem er in einer Serie aufgetreten ___, wurde er berühmt.",
+         "loesung": [
+          "war"
+         ]
+        },
+        {
+         "text": "Nachdem er viele Western gedreht ___, spielte er einen Polizisten.",
+         "loesung": [
+          "hatte"
+         ]
+        },
+        {
+         "text": "Nachdem er Bürgermeister geworden ___, machte er weiter Filme.",
+         "loesung": [
+          "war"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (20.12.): Nachdem ich zum Institut gegangen war, habe ich gebummelt."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung im Nebensatz",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Viele",
+          "sind",
+          "traurig,",
+          "weil",
+          "Eastwood",
+          "ist",
+          "gestorben."
+         ],
+         "fehler": 5,
+         "korrektur": "Viele sind traurig, weil Eastwood gestorben ist.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Ich",
+          "wusste",
+          "nicht,",
+          "dass",
+          "er",
+          "war",
+          "Bürgermeister."
+         ],
+         "fehler": 5,
+         "korrektur": "Ich wusste nicht, dass er Bürgermeister war.",
+         "erkl": "Im dass-Satz steht das konjugierte Verb am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "mitteilen",
+         "eine Information weitergeben"
+        ],
+        [
+         "der Durchbruch",
+         "der erste große Erfolg"
+        ],
+        [
+         "die Rolle",
+         "die Figur, die ein Schauspieler spielt"
+        ],
+        [
+         "einen Film drehen",
+         "einen Film machen"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welcher Film hat dir in letzter Zeit gut gefallen?",
+      "Schaust du gern Western? Warum (nicht)?",
+      "Sollten Schauspieler in die Politik gehen?"
+     ]
+    },
+    {
+     "kategorie": "Medizin",
+     "titel": "Forscher untersuchen rätselhaften „Winterschlaf“ einer Frau",
+     "text": "Eine Frau aus den Niederlanden fiel mehr als 30 Jahre lang jeden Winter in einen seltsamen Zustand. Ihre Körpertemperatur sank bis auf 31 Grad, normal sind etwa 37 Grad. Sie bewegte sich langsamer, dachte langsamer und reagierte manchmal kaum noch. Im Sommer ging es ihr wieder besser.\n\nNach ihrem Tod mit 57 Jahren untersuchte ein Team aus Amsterdam ihr Gehirn. Auffällig war der Hypothalamus, der unter anderem die Temperatur des Körpers steuert: Einige Hormone waren dort kaum nachweisbar.\n\nEin echter Winterschlaf wie bei Tieren war es aber wahrscheinlich nicht, meint die Forscherin Chun-Xia Yi. Offen bleibt auch, ob die Veränderungen im Gehirn die Ursache oder eine Folge der Krankheit waren. Nur wenige ähnliche Fälle sind bekannt.",
+     "vokabeln": [
+      {
+       "de": "seltsam",
+       "im_text": "seltsamen",
+       "erkl": "schwer zu erklären"
+      },
+      {
+       "de": "der Winterschlaf",
+       "im_text": "Winterschlaf",
+       "erkl": "der lange Schlaf mancher Tiere in der kalten Jahreszeit"
+      },
+      {
+       "de": "der Zustand",
+       "im_text": "Zustand",
+       "erkl": "wie es jemandem oder einer Sache gerade geht"
+      },
+      {
+       "de": "sinken",
+       "im_text": "sank",
+       "erkl": "niedriger werden"
+      },
+      {
+       "de": "steuern",
+       "im_text": "steuert",
+       "erkl": "kontrollieren, lenken"
+      },
+      {
+       "de": "nachweisbar",
+       "im_text": "nachweisbar",
+       "erkl": "Man kann zeigen, dass es da ist."
+      },
+      {
+       "de": "die Ursache",
+       "im_text": "Ursache",
+       "erkl": "der Grund, warum etwas passiert"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie tief sank die Körpertemperatur der Frau?",
+       "optionen": [
+        "bis auf 35 Grad",
+        "bis auf 31 Grad",
+        "bis auf 27 Grad"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Beschwerden traten vor allem im Sommer auf.",
+       "richtig": false,
+       "erkl": "Sie traten im Winter auf. Im Sommer ging es ihr besser."
+      },
+      {
+       "typ": "offen",
+       "frage": "Welche Aufgabe hat der Hypothalamus laut Text?",
+       "loesung": "Er steuert unter anderem die Temperatur des Körpers."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Ursache der Krankheit ist noch nicht geklärt.",
+       "richtig": true
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -ung, -heit, -keit",
+       "anweisung": "Schreib das Nomen.",
+       "items": [
+        {
+         "text": "untersuchen → die ___",
+         "loesung": [
+          "Untersuchung"
+         ]
+        },
+        {
+         "text": "krank → die ___",
+         "loesung": [
+          "Krankheit"
+         ]
+        },
+        {
+         "text": "verändern → die ___",
+         "loesung": [
+          "Veränderung"
+         ]
+        },
+        {
+         "text": "müde → die ___",
+         "loesung": [
+          "Müdigkeit"
+         ]
+        }
+       ],
+       "regel": "Nomen auf -heit, -keit und -ung sind immer feminin."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Fälle nach Präpositionen",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Nach … Tod wurde das Gehirn untersucht.",
+         "optionen": [
+          "ihren",
+          "ihrem",
+          "ihrer"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Frau kam aus … Niederlanden.",
+         "optionen": [
+          "den",
+          "die",
+          "der"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Bei … Tieren ist Winterschlaf normal.",
+         "optionen": [
+          "viele",
+          "vieler",
+          "vielen"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "Ohne … Untersuchung wüsste man nichts.",
+         "optionen": [
+          "diese",
+          "dieser",
+          "diesem"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "nach, aus, bei + Dativ; ohne + Akkusativ."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung im Nebensatz",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Niemand",
+          "weiß,",
+          "warum",
+          "die",
+          "Temperatur",
+          "ist",
+          "gesunken."
+         ],
+         "fehler": 5,
+         "korrektur": "Niemand weiß, warum die Temperatur gesunken ist.",
+         "erkl": "Im Nebensatz steht das konjugierte Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Die",
+          "Forscherin",
+          "glaubt,",
+          "dass",
+          "es",
+          "war",
+          "kein",
+          "Winterschlaf."
+         ],
+         "fehler": 5,
+         "korrektur": "Die Forscherin glaubt, dass es kein Winterschlaf war.",
+         "erkl": "Im dass-Satz steht das konjugierte Verb am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Winterschlaf",
+         "der lange Schlaf mancher Tiere in der kalten Jahreszeit"
+        ],
+        [
+         "sinken",
+         "niedriger werden"
+        ],
+        [
+         "steuern",
+         "kontrollieren, lenken"
+        ],
+        [
+         "die Ursache",
+         "der Grund, warum etwas passiert"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Fühlst du dich im Winter anders als im Sommer?",
+      "Würdest du dein Gehirn der Forschung spenden?",
+      "Welches Organ findest du am interessantesten?"
+     ]
+    },
+    {
+     "kategorie": "Fußball",
+     "titel": "Arsenal feiert Weihnachten an der Tabellenspitze",
+     "text": "Der FC Arsenal geht als Tabellenführer der Premier League in die Weihnachtstage. Nach 16 Spielen haben die Londoner sechs Punkte Vorsprung auf Manchester City. Am Sonntag besiegten sie Manchester United mit 3:2. United steht nun auf dem letzten Platz.\n\nTrotzdem gibt es Kritik. Der frühere Arsenal-Stürmer Theo Walcott findet, dass die Mannschaft schlechter dasteht als in der letzten Saison. Unter anderem vermisst er die Angreifer Leandro Trossard und Gabriel Martinelli, die den Verein verlassen haben.\n\nAuch die Abwehr macht Sorgen: Seit acht Spielen hat Arsenal immer mindestens ein Gegentor kassiert. Immerhin soll Bukayo Saka bald wieder trainieren. Am 27. Dezember tritt Arsenal bei Crystal Palace an, denn in England wird auch rund um die Feiertage gespielt.",
+     "vokabeln": [
+      {
+       "de": "der Tabellenführer",
+       "im_text": "Tabellenführer",
+       "erkl": "die Mannschaft auf Platz eins"
+      },
+      {
+       "de": "der Vorsprung",
+       "im_text": "Vorsprung",
+       "erkl": "der Abstand zu denen, die hinter einem sind"
+      },
+      {
+       "de": "besiegen",
+       "im_text": "besiegten",
+       "erkl": "gegen jemanden gewinnen"
+      },
+      {
+       "de": "vermissen",
+       "im_text": "vermisst",
+       "erkl": "traurig sein, dass jemand nicht mehr da ist"
+      },
+      {
+       "de": "das Gegentor",
+       "im_text": "Gegentor",
+       "erkl": "ein Tor, das der Gegner schießt"
+      },
+      {
+       "de": "kassieren",
+       "im_text": "kassiert",
+       "erkl": "hier: ein Tor bekommen"
+      },
+      {
+       "de": "antreten",
+       "im_text": "tritt",
+       "erkl": "zu einem Wettkampf kommen und spielen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer ist der erste Verfolger von Arsenal?",
+       "optionen": [
+        "Crystal Palace",
+        "Manchester United",
+        "Manchester City"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Theo Walcott ist mit der Mannschaft sehr zufrieden.",
+       "richtig": false,
+       "erkl": "Er findet, dass sie schlechter dasteht als in der letzten Saison."
+      },
+      {
+       "typ": "offen",
+       "frage": "Welches Problem hat Arsenal in der Abwehr?",
+       "loesung": "Die Mannschaft hat seit acht Spielen immer mindestens ein Gegentor kassiert."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Arsenal spielt noch im Dezember wieder.",
+       "richtig": true
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Trennbare Verben",
+       "anweisung": "Schreib das Präfix.",
+       "items": [
+        {
+         "text": "Arsenal tritt am 27. Dezember bei Crystal Palace ___.",
+         "loesung": [
+          "an"
+         ]
+        },
+        {
+         "text": "Der Schiedsrichter pfeift das Spiel um 16 Uhr ___. (= Er beginnt es.)",
+         "loesung": [
+          "an"
+         ]
+        },
+        {
+         "text": "Der Schiedsrichter pfeift das Spiel nach 90 Minuten ___. (= Er beendet es.)",
+         "loesung": [
+          "ab"
+         ]
+        }
+       ],
+       "regel": "Im Hauptsatz steht das Präfix am Satzende."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Wähle das richtige Hilfsverb.",
+       "items": [
+        {
+         "text": "Arsenal … gegen Manchester United gewonnen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Zwei Angreifer … den Verein verlassen.",
+         "optionen": [
+          "sind",
+          "haben"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Viele Fans … nach London gefahren.",
+         "optionen": [
+          "sind",
+          "haben"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Das Team … auf Platz eins geblieben.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Perfekt mit sein: Bewegung von A nach B (fahren) und bleiben. Achtung: verlassen → haben."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung im Nebensatz",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Walcott",
+          "findet,",
+          "dass",
+          "die",
+          "Mannschaft",
+          "ist",
+          "schlechter."
+         ],
+         "fehler": 5,
+         "korrektur": "Walcott findet, dass die Mannschaft schlechter ist.",
+         "erkl": "Im dass-Satz steht das konjugierte Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Der",
+          "Trainer",
+          "freut",
+          "sich,",
+          "weil",
+          "Saka",
+          "kann",
+          "bald",
+          "trainieren."
+         ],
+         "fehler": 6,
+         "korrektur": "Der Trainer freut sich, weil Saka bald trainieren kann.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Tabellenführer",
+         "die Mannschaft auf Platz eins"
+        ],
+        [
+         "der Vorsprung",
+         "der Abstand zu denen, die hinter einem sind"
+        ],
+        [
+         "das Gegentor",
+         "ein Tor, das der Gegner schießt"
+        ],
+        [
+         "kassieren",
+         "hier: ein Tor bekommen"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Sollte man an den Feiertagen Fußball spielen?",
+      "Was ist für einen Schiedsrichter in einem engen Spiel besonders schwierig?",
+      "Welche Mannschaft hat dich in dieser Saison überrascht?"
+     ]
+    },
+    {
+     "kategorie": "Natur",
+     "titel": "Schnee und Wind: Lawinengefahr in den Alpen steigt",
+     "text": "Wer über Weihnachten in den österreichischen Alpen Schi fahren möchte, sollte vorsichtig sein. Am Heiligen Abend regnet es in vielen Tälern, oberhalb von etwa 1.000 bis 1.400 Metern schneit es. Dazu weht ein kräftiger Wind aus Westen und Nordwesten.\n\nDeshalb steigt laut einem Bericht vom Mittwoch die Lawinengefahr abseits der Pisten in fast allen Bergregionen. Wie viel Schnee genau fällt, war lange unsicher, weil die Wettermodelle verschiedene Ergebnisse zeigten.\n\nGefährlich wird es vor allem, wenn frischer Schnee auf einer schwachen alten Schneedecke liegt. Dann kann schon ein einzelner Schifahrer eine Lawine auslösen. Fachleute empfehlen, auf den geöffneten Pisten zu bleiben und jeden Morgen den Lawinenbericht zu lesen.",
+     "vokabeln": [
+      {
+       "de": "die Lawine",
+       "im_text": "Lawine",
+       "erkl": "viel Schnee, der schnell einen Berg hinunterrutscht"
+      },
+      {
+       "de": "das Tal",
+       "im_text": "Tälern",
+       "erkl": "das tiefe Gebiet zwischen zwei Bergen"
+      },
+      {
+       "de": "wehen",
+       "im_text": "weht",
+       "erkl": "Das macht der Wind."
+      },
+      {
+       "de": "abseits",
+       "im_text": "abseits",
+       "erkl": "nicht auf dem normalen Weg, daneben"
+      },
+      {
+       "de": "die Piste",
+       "im_text": "Pisten",
+       "erkl": "der präparierte Hang, auf dem man Schi fährt"
+      },
+      {
+       "de": "die Schneedecke",
+       "im_text": "Schneedecke",
+       "erkl": "der Schnee, der auf dem Boden liegt"
+      },
+      {
+       "de": "auslösen",
+       "im_text": "auslösen",
+       "erkl": "machen, dass etwas beginnt"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo steigt die Lawinengefahr besonders?",
+       "optionen": [
+        "in den Tälern",
+        "abseits der Pisten",
+        "auf den Straßen"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "In vielen Tälern regnet es am Heiligen Abend.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum war die Schneemenge lange unsicher?",
+       "loesung": "Weil die Wettermodelle verschiedene Ergebnisse zeigten."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Eine Lawine kann nur von großen Gruppen ausgelöst werden.",
+       "richtig": false,
+       "erkl": "Schon ein einzelner Schifahrer kann sie auslösen."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was empfehlen Fachleute?",
+       "loesung": "Man soll auf den geöffneten Pisten bleiben und jeden Morgen den Lawinenbericht lesen."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (22.12.): wenn ich … wäre / hätte",
+       "anweisung": "Schreib „wäre“, „hätte“ oder „würde“.",
+       "items": [
+        {
+         "text": "Wenn ich mehr Zeit ___, würde ich jede Woche Schi fahren.",
+         "loesung": [
+          "hätte"
+         ]
+        },
+        {
+         "text": "Wenn das Wetter besser ___, könnten wir in die Berge fahren.",
+         "loesung": [
+          "wäre"
+         ]
+        },
+        {
+         "text": "Wenn die Gefahr groß wäre, ___ ich zu Hause bleiben.",
+         "loesung": [
+          "würde"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (22.12.): Wenn ich adelig wäre, … (nicht real → Konjunktiv II)."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -heit, -keit, -ung",
+       "anweisung": "Schreib das Nomen.",
+       "items": [
+        {
+         "text": "unsicher → die ___",
+         "loesung": [
+          "Unsicherheit"
+         ]
+        },
+        {
+         "text": "warnen → die ___",
+         "loesung": [
+          "Warnung"
+         ]
+        },
+        {
+         "text": "schnell → die ___",
+         "loesung": [
+          "Schnelligkeit"
+         ]
+        },
+        {
+         "text": "empfehlen → die ___",
+         "loesung": [
+          "Empfehlung"
+         ]
+        }
+       ],
+       "regel": "Nomen auf -heit, -keit und -ung sind immer feminin."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Fälle nach Präpositionen",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Wir bleiben auf … Piste. (Wo?)",
+         "optionen": [
+          "die",
+          "der",
+          "den"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Der Schnee fällt auf … Boden. (Wohin?)",
+         "optionen": [
+          "den",
+          "dem",
+          "der"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Wir fahren in … Berge. (Wohin?)",
+         "optionen": [
+          "den",
+          "der",
+          "die"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "In … Alpen schneit es. (Wo?)",
+         "optionen": [
+          "die",
+          "den",
+          "der"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Wechselpräpositionen: Wohin? + Akkusativ; Wo? + Dativ."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Lawine",
+         "viel Schnee, der schnell einen Berg hinunterrutscht"
+        ],
+        [
+         "das Tal",
+         "das tiefe Gebiet zwischen zwei Bergen"
+        ],
+        [
+         "die Piste",
+         "der präparierte Hang, auf dem man Schi fährt"
+        ],
+        [
+         "auslösen",
+         "machen, dass etwas beginnt"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Fährst du lieber auf der Piste oder abseits davon?",
+      "Was nimmst du mit, wenn du in die Berge gehst?",
+      "Weiße Weihnachten: Ist dir das wichtig?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-23",
    "nachrichten": [
     {
@@ -2963,987 +3988,6 @@ window.NACHRICHTEN = {
       "Wie wirkt sich die Dunkelheit im Winter auf deine Stimmung aus?",
       "Welche Traditionen rund um Licht im Winter kennst du?",
       "Würdest du gern in einem Land leben, in dem es im Winter fast immer dunkel ist?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-16",
-   "nachrichten": [
-    {
-     "kategorie": "Europa",
-     "titel": "EU-Parlament: Das Verbrenner-Aus wird gelockert",
-     "text": "Das Europäische Parlament hat am Dienstag in Straßburg über die Zukunft von Benzin- und Dieselautos abgestimmt. Bisher gilt: Ab 2035 dürfen in der EU nur noch neue Autos zugelassen werden, die kein CO₂ ausstoßen. Diese Regel nennt man oft „Verbrenner-Aus“.\n\nNun will das Parlament die Regel lockern. 363 Abgeordnete stimmten dafür, 189 dagegen, 102 enthielten sich. Nach dem Willen des Parlaments sollen neue Benziner, Diesel und Hybridautos auch nach 2035 noch möglich sein. Eine feste Quote für solche Autos ist nicht vorgesehen.\n\nBeschlossen ist die Änderung allerdings noch nicht. Zuerst müssen sich die 27 EU-Staaten auf eine gemeinsame Position einigen. Danach verhandeln Parlament und Regierungen über das endgültige Gesetz.",
-     "vokabeln": [
-      {
-       "de": "abstimmen",
-       "im_text": "abgestimmt",
-       "erkl": "mit Ja oder Nein über etwas entscheiden"
-      },
-      {
-       "de": "zulassen",
-       "im_text": "zugelassen",
-       "erkl": "offiziell erlauben, dass ein Auto auf der Straße fährt"
-      },
-      {
-       "de": "ausstoßen",
-       "im_text": "ausstoßen",
-       "erkl": "Gase in die Luft abgeben"
-      },
-      {
-       "de": "lockern",
-       "im_text": "lockern",
-       "erkl": "eine Regel weniger streng machen"
-      },
-      {
-       "de": "sich enthalten",
-       "im_text": "enthielten sich",
-       "erkl": "weder Ja noch Nein sagen"
-      },
-      {
-       "de": "die Quote",
-       "im_text": "Quote",
-       "erkl": "ein fester Anteil, zum Beispiel 20 von 100"
-      },
-      {
-       "de": "endgültig",
-       "im_text": "endgültige",
-       "erkl": "so, dass man es danach nicht mehr ändert"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Abgeordnete stimmten für die Lockerung?",
-       "optionen": [
-        "189",
-        "363",
-        "102"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Änderung ist schon ein fertiges Gesetz.",
-       "richtig": false,
-       "erkl": "Zuerst müssen sich noch die EU-Staaten einigen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Nach dem Vorschlag sollen auch Hybridautos nach 2035 möglich sein.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was muss als Nächstes passieren?",
-       "loesung": "Die 27 EU-Staaten müssen sich auf eine Position einigen. Danach verhandeln Parlament und Regierungen über das Gesetz."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: -ung",
-       "anweisung": "Bilde das Nomen mit Artikel.",
-       "items": [
-        {
-         "text": "abstimmen → die ___",
-         "loesung": [
-          "Abstimmung"
-         ]
-        },
-        {
-         "text": "ändern → die ___",
-         "loesung": [
-          "Änderung"
-         ]
-        },
-        {
-         "text": "regieren → die ___",
-         "loesung": [
-          "Regierung"
-         ]
-        },
-        {
-         "text": "verhandeln → die ___",
-         "loesung": [
-          "Verhandlung"
-         ]
-        },
-        {
-         "text": "lockern → die ___",
-         "loesung": [
-          "Lockerung"
-         ]
-        }
-       ],
-       "regel": "Verb ohne -en + -ung = Nomen. Alle Nomen auf -ung sind feminin (die)."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden: Nebensatz",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Viele",
-          "finden",
-          "es",
-          "gut,",
-          "dass",
-          "das",
-          "Parlament",
-          "will",
-          "die",
-          "Regel",
-          "lockern."
-         ],
-         "fehler": 7,
-         "korrektur": "Viele finden es gut, dass das Parlament die Regel lockern will.",
-         "erkl": "Im dass-Satz steht das konjugierte Verb ganz am Ende."
-        },
-        {
-         "woerter": [
-          "Die",
-          "Änderung",
-          "gilt",
-          "noch",
-          "nicht,",
-          "weil",
-          "die",
-          "Staaten",
-          "müssen",
-          "sich",
-          "noch",
-          "einigen."
-         ],
-         "fehler": 8,
-         "korrektur": "Die Änderung gilt noch nicht, weil die Staaten sich noch einigen müssen.",
-         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Ich",
-          "weiß",
-          "nicht,",
-          "ob",
-          "ich",
-          "kaufe",
-          "2035",
-          "ein",
-          "Elektroauto."
-         ],
-         "fehler": 5,
-         "korrektur": "Ich weiß nicht, ob ich 2035 ein Elektroauto kaufe.",
-         "erkl": "Auch im ob-Satz steht das Verb am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung (15.12.)",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Bei wichtigen Abstimmungen ist der ___ auf die Abgeordneten oft hoch. (drucken → Nomen)",
-         "loesung": [
-          "Druck"
-         ]
-        },
-        {
-         "text": "Mein erster ___: Die Regel wird schwächer.",
-         "loesung": [
-          "Eindruck"
-         ]
-        },
-        {
-         "text": "„Verbrenner-Aus“ ist ein ___ aus der Politik.",
-         "loesung": [
-          "Ausdruck"
-         ]
-        },
-        {
-         "text": "189 Abgeordnete haben dem Vorschlag ___. (widersprechen, Perfekt)",
-         "loesung": [
-          "widersprochen"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (15.12.): der Druck, der Eindruck, der Ausdruck kommen alle von drucken. widersprechen + Dativ → hat widersprochen."
-      }
-     ],
-     "diskussion": [
-      "Sollte die EU am Verbrenner-Aus festhalten? Warum (nicht)?",
-      "Würdest du dir als nächstes Auto ein Elektroauto kaufen?",
-      "Was ist wichtiger: Klimaschutz oder Arbeitsplätze in der Autoindustrie – oder geht beides?"
-     ]
-    },
-    {
-     "kategorie": "Europa",
-     "titel": "EU-Gipfel in Brüssel: Abendessen mit Modi",
-     "text": "Heute treffen sich die Staats- und Regierungschefs der 27 EU-Länder in Brüssel. Anders als sonst dauert der Gipfel diesmal nur einen Tag. Am Abend gibt es einen besonderen Gast: Indiens Premierminister Narendra Modi kommt zum Abendessen.\n\nAuf der Tagesordnung stehen vor allem zwei Themen. Erstens will die EU ihre Wirtschaft wettbewerbsfähiger machen, damit europäische Firmen weltweit besser mithalten können. Zweitens geht es um die weitere Unterstützung der Ukraine.\n\nDer Besuch von Modi ist auch deshalb interessant, weil Indien erst vor wenigen Tagen ein vorläufiges Handelsabkommen mit den USA geschlossen hat. Für die Menschen in Brüssel bedeutet der Gipfel vor allem eins: Rund um das EU-Viertel müssen Busse Umwege fahren.",
-     "vokabeln": [
-      {
-       "de": "der Gipfel",
-       "im_text": "Gipfel",
-       "erkl": "hier: ein Treffen von sehr wichtigen Politikern"
-      },
-      {
-       "de": "die Tagesordnung",
-       "im_text": "Tagesordnung",
-       "erkl": "die Liste der Themen für ein Treffen"
-      },
-      {
-       "de": "wettbewerbsfähig",
-       "im_text": "wettbewerbsfähiger",
-       "erkl": "so stark, dass man gegen andere gewinnen kann"
-      },
-      {
-       "de": "mithalten",
-       "im_text": "mithalten",
-       "erkl": "genauso gut sein wie die anderen"
-      },
-      {
-       "de": "die Unterstützung",
-       "im_text": "Unterstützung",
-       "erkl": "die Hilfe"
-      },
-      {
-       "de": "vorläufig",
-       "im_text": "vorläufiges",
-       "erkl": "nur für jetzt, später kommt etwas Endgültiges"
-      },
-      {
-       "de": "der Umweg",
-       "im_text": "Umwege",
-       "erkl": "ein Weg, der länger ist als der normale Weg"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie lange dauert der Gipfel diesmal?",
-       "optionen": [
-        "einen Tag",
-        "zwei Tage",
-        "eine Woche"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Modi kommt zum Mittagessen.",
-       "richtig": false,
-       "erkl": "Er kommt zum Abendessen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Indien hat vor Kurzem ein vorläufiges Handelsabkommen mit den USA geschlossen.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Welche zwei Themen stehen auf der Tagesordnung?",
-       "loesung": "Die EU will ihre Wirtschaft wettbewerbsfähiger machen, und es geht um die Unterstützung der Ukraine."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen und Fälle",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Die Chefs treffen sich in … Hauptstadt Belgiens.",
-         "optionen": [
-          "die",
-          "der"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Es geht um … Unterstützung der Ukraine.",
-         "optionen": [
-          "die",
-          "der"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Busse fahren um … EU-Viertel herum.",
-         "optionen": [
-          "dem",
-          "das"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Modi isst mit … Staats- und Regierungschefs.",
-         "optionen": [
-          "den",
-          "die"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "in + Dativ bei „wo?“ (in der Hauptstadt). um + Akkusativ (um die Unterstützung, um das Viertel). mit + Dativ (mit den Chefs)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben im Perfekt",
-       "anweisung": "Schreib das Partizip.",
-       "items": [
-        {
-         "text": "Indien hat ein Abkommen mit den USA ___. (abschließen)",
-         "loesung": [
-          "abgeschlossen"
-         ]
-        },
-        {
-         "text": "Die Politiker sind in Brüssel ___. (ankommen)",
-         "loesung": [
-          "angekommen"
-         ]
-        },
-        {
-         "text": "Modi hat die Einladung ___. (annehmen)",
-         "loesung": [
-          "angenommen"
-         ]
-        },
-        {
-         "text": "Ich habe mir die Nachrichten ___. (anschauen)",
-         "loesung": [
-          "angeschaut"
-         ]
-        }
-       ],
-       "regel": "Trennbare Verben: ge steht zwischen Vorsilbe und Verb (an-ge-kommen). ankommen bildet das Perfekt mit sein."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wiederholung (15.12.)",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "kennenlernen",
-         "jemanden zum ersten Mal treffen"
-        ],
-        [
-         "die Auswahl",
-         "viele Dinge, zwischen denen man wählen kann"
-        ],
-        [
-         "widerlegen",
-         "zeigen, dass etwas falsch ist"
-        ],
-        [
-         "schrecklich",
-         "sehr schlimm"
-        ]
-       ],
-       "regel": "Wiederholung (15.12.): kennenlernen (+ Akkusativ), widerlegen, die Auswahl, schrecklich."
-      }
-     ],
-     "diskussion": [
-      "Warum lädt die EU wohl den indischen Premierminister ein?",
-      "Welche Vorteile und Nachteile haben solche Gipfeltreffen?",
-      "Was sollte die EU tun, damit europäische Firmen stärker werden?"
-     ]
-    },
-    {
-     "kategorie": "Natur",
-     "titel": "Alpen: Viel Neuschnee und große Lawinengefahr",
-     "text": "In den österreichischen Alpen ist in den letzten Tagen sehr viel Schnee gefallen. In den Ybbstaler Alpen in Niederösterreich gab es seit vergangenem Mittwoch etwa einen Meter Neuschnee, auf dem Schneeberg rund einen halben Meter.\n\nWas für Skifahrer schön klingt, ist gefährlich: Am Hochkar und am Ötscher gilt Lawinenwarnstufe 4 – auf einer Skala von 1 bis 5. Weil es wärmer geworden ist, können sich Lawinen auch von selbst lösen. In großen Teilen der Alpen ist die Lage seit Tagen angespannt.\n\nIn der Schweiz sorgt außerdem ein Video für Kritik: Zwei Snowboarder haben in Samnaun abseits der Piste eine Lawine ausgelöst. Bei solchen Verhältnissen gilt: lieber auf den gesicherten Pisten bleiben.",
-     "vokabeln": [
-      {
-       "de": "der Neuschnee",
-       "im_text": "Neuschnee",
-       "erkl": "frischer Schnee, der gerade gefallen ist"
-      },
-      {
-       "de": "die Lawinenwarnstufe",
-       "im_text": "Lawinenwarnstufe",
-       "erkl": "eine Zahl, die zeigt, wie groß die Gefahr von Lawinen ist"
-      },
-      {
-       "de": "sich lösen",
-       "im_text": "lösen",
-       "erkl": "hier: sich plötzlich bewegen und den Berg hinunterrutschen"
-      },
-      {
-       "de": "angespannt",
-       "im_text": "angespannt",
-       "erkl": "schwierig und unsicher"
-      },
-      {
-       "de": "abseits",
-       "im_text": "abseits",
-       "erkl": "weg von, neben"
-      },
-      {
-       "de": "auslösen",
-       "im_text": "ausgelöst",
-       "erkl": "etwas beginnen lassen"
-      },
-      {
-       "de": "gesichert",
-       "im_text": "gesicherten",
-       "erkl": "so, dass jemand kontrolliert, dass es sicher ist"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viel Neuschnee gab es in den Ybbstaler Alpen?",
-       "optionen": [
-        "einen halben Meter",
-        "etwa einen Meter",
-        "zwei Meter"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Am Hochkar gilt die höchste Warnstufe.",
-       "richtig": false,
-       "erkl": "Dort gilt Stufe 4 – die höchste ist Stufe 5."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das wärmere Wetter macht die Lage gefährlicher.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum gibt es in der Schweiz Kritik?",
-       "loesung": "Zwei Snowboarder haben abseits der Piste eine Lawine ausgelöst, und es gibt ein Video davon."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle das richtige Hilfsverb.",
-       "items": [
-        {
-         "text": "Es … sehr viel Schnee gefallen.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Zwei Snowboarder … eine Lawine ausgelöst.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Es … wärmer geworden.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Wir … am Wochenende auf den Berg gestiegen.",
-         "optionen": [
-          "sind",
-          "haben"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich … gestern Ski gefahren.",
-         "optionen": [
-          "habe",
-          "bin"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "sein bei Bewegung (fahren, steigen) und Veränderung (fallen, werden). haben bei Verben mit Akkusativ (eine Lawine auslösen)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: -ung, -heit, -keit",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "sicher → die ___",
-         "loesung": [
-          "Sicherheit"
-         ]
-        },
-        {
-         "text": "warnen → die ___",
-         "loesung": [
-          "Warnung"
-         ]
-        },
-        {
-         "text": "schwierig → die ___",
-         "loesung": [
-          "Schwierigkeit"
-         ]
-        },
-        {
-         "text": "lösen → die ___",
-         "loesung": [
-          "Lösung"
-         ]
-        },
-        {
-         "text": "möglich → die ___",
-         "loesung": [
-          "Möglichkeit"
-         ]
-        }
-       ],
-       "regel": "Verb + -ung (warnen → die Warnung). Adjektiv + -heit/-keit (sicher → die Sicherheit, möglich → die Möglichkeit)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen und Fälle",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Die Snowboarder fuhren abseits … Piste.",
-         "optionen": [
-          "die",
-          "der"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Bleib lieber auf … gesicherten Piste!",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Es schneit seit … Mittwoch.",
-         "optionen": [
-          "letztem",
-          "letzten"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "In … Alpen liegt viel Schnee.",
-         "optionen": [
-          "die",
-          "den"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "abseits + Genitiv (abseits der Piste). auf, in + Dativ bei „wo?“ (auf der Piste, in den Alpen). seit + Dativ (seit letztem Mittwoch)."
-      }
-     ],
-     "diskussion": [
-      "Fährst du Ski oder wanderst du im Winter in den Bergen?",
-      "Sollten Menschen bestraft werden, die abseits der Piste eine Lawine auslösen?",
-      "Warum filmen manche Menschen gefährliche Situationen für das Internet?"
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Darts-WM: 17-Jähriger begeistert im „Ally Pally“",
-     "text": "Bei der Darts-Weltmeisterschaft in London hat am Dienstag ein Teenager für Aufsehen gesorgt. Der 17-jährige Engländer Archie Self stand zum ersten Mal bei einer WM auf der Bühne – und gewann gleich sein Auftaktmatch gegen den Spanier Cristo Reyes mit 3:1 Sätzen.\n\nBesonders beeindruckend: Im vierten Satz beendete Self die ersten beiden Legs mit einem Wurf ins Bullseye, also in die Mitte der Scheibe. Insgesamt schaffte er das dreimal – so oft wie bisher kein anderer Spieler bei dieser WM.\n\nGanz unbekannt ist Self allerdings nicht: Im Dezember 2024 wurde er Jugend-Weltmeister. Gespielt wird im berühmten Alexandra Palace, den die Fans liebevoll „Ally Pally“ nennen.",
-     "vokabeln": [
-      {
-       "de": "für Aufsehen sorgen",
-       "im_text": "Aufsehen",
-       "erkl": "etwas tun, worüber viele Menschen staunen"
-      },
-      {
-       "de": "die Bühne",
-       "im_text": "Bühne",
-       "erkl": "der erhöhte Platz, auf dem man vor Publikum spielt"
-      },
-      {
-       "de": "das Auftaktmatch",
-       "im_text": "Auftaktmatch",
-       "erkl": "das erste Spiel in einem Turnier"
-      },
-      {
-       "de": "beeindruckend",
-       "im_text": "beeindruckend",
-       "erkl": "so gut, dass man staunt"
-      },
-      {
-       "de": "der Wurf",
-       "im_text": "Wurf",
-       "erkl": "das Werfen, hier: eines Pfeils"
-      },
-      {
-       "de": "bisher",
-       "im_text": "bisher",
-       "erkl": "bis jetzt"
-      },
-      {
-       "de": "liebevoll",
-       "im_text": "liebevoll",
-       "erkl": "mit viel Sympathie"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Woher kommt Cristo Reyes?",
-       "optionen": [
-        "aus England",
-        "aus Spanien",
-        "aus Irland"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Archie Self hat schon oft bei einer WM gespielt.",
-       "richtig": false,
-       "erkl": "Er stand zum ersten Mal bei einer WM auf der Bühne."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Self hat das Spiel mit 3:1 Sätzen gewonnen.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was ist das Bullseye?",
-       "loesung": "Die Mitte der Scheibe."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo findet die WM statt?",
-         "im Alexandra Palace in London"
-        ],
-        [
-         "Wann wurde Self Jugend-Weltmeister?",
-         "im Dezember 2024"
-        ],
-        [
-         "Wie oft beendete Self ein Leg mit dem Bullseye?",
-         "dreimal"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden: Nebensatz",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Viele",
-          "staunen,",
-          "weil",
-          "Self",
-          "erst",
-          "ist",
-          "17",
-          "Jahre",
-          "alt."
-         ],
-         "fehler": 5,
-         "korrektur": "Viele staunen, weil Self erst 17 Jahre alt ist.",
-         "erkl": "Im weil-Satz steht das Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Ich",
-          "glaube,",
-          "dass",
-          "Self",
-          "wird",
-          "noch",
-          "viele",
-          "Spiele",
-          "gewinnen."
-         ],
-         "fehler": 4,
-         "korrektur": "Ich glaube, dass Self noch viele Spiele gewinnen wird.",
-         "erkl": "Im dass-Satz steht das konjugierte Verb (wird) ganz am Ende."
-        },
-        {
-         "woerter": [
-          "Weißt",
-          "du,",
-          "wo",
-          "die",
-          "WM",
-          "findet",
-          "statt?"
-         ],
-         "fehler": 5,
-         "korrektur": "Weißt du, wo die WM stattfindet?",
-         "erkl": "Im Nebensatz steht das trennbare Verb zusammen am Ende: stattfindet."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Die WM findet im Alexandra Palace ___. (stattfinden)",
-         "loesung": [
-          "statt"
-         ]
-        },
-        {
-         "text": "Self ist zum ersten Mal bei einer WM ___. (antreten, Partizip)",
-         "loesung": [
-          "angetreten"
-         ]
-        },
-        {
-         "text": "Er hat drei Legs mit dem Bullseye ___. (abschließen, Partizip)",
-         "loesung": [
-          "abgeschlossen"
-         ]
-        },
-        {
-         "text": "Heute Abend schaue ich mir die Spiele ___. (anschauen)",
-         "loesung": [
-          "an"
-         ]
-        }
-       ],
-       "regel": "Im Hauptsatz geht die Vorsilbe ans Ende (Die WM findet … statt.). Im Perfekt: an-ge-treten, ab-ge-schlossen."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung (15.12.)",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Auf der großen Bühne steht Self unter großem ___.",
-         "loesung": [
-          "Druck"
-         ]
-        },
-        {
-         "text": "Sein Spiel hat einen starken ___ gemacht.",
-         "loesung": [
-          "Eindruck"
-         ]
-        },
-        {
-         "text": "Ich würde Self gern einmal ___. (zum ersten Mal treffen)",
-         "loesung": [
-          "kennenlernen",
-          "kennen lernen"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (15.12.): der Druck, der Eindruck, kennenlernen."
-      }
-     ],
-     "diskussion": [
-      "Ist Darts für dich ein echter Sport? Warum (nicht)?",
-      "Wie kann ein so junger Spieler mit dem Druck auf der großen Bühne umgehen?",
-      "Welche Aufgaben hat ein Schiedsrichter beim Darts im Vergleich zum Fußball?"
-     ]
-    },
-    {
-     "kategorie": "Technik",
-     "titel": "Deutschland: Der Führerschein kommt aufs Handy",
-     "text": "In Deutschland soll ab heute der Führerschein aufs Handy kommen. Das hat Bundesverkehrsminister Steffen Bilger angekündigt. Autofahrer können ihn dann in der kostenlosen i-Kfz-App des Kraftfahrt-Bundesamts speichern. Damit soll man zum Beispiel bei einer Verkehrskontrolle zeigen können, dass man fahren darf.\n\nEigentlich sollte der digitale Führerschein schon Ende November starten. Es gab aber technische Probleme, unter anderem beim Abrufen der Fotos von den Pass- und Ausweisbehörden.\n\nEinige Einschränkungen gibt es noch: Der digitale Führerschein gilt zunächst nur in Deutschland. Im Ausland braucht man weiterhin die Karte. Außerdem funktioniert die App nicht auf allen Smartphones. Die Nutzung ist freiwillig – der Führerschein aus Plastik bleibt gültig.",
-     "vokabeln": [
-      {
-       "de": "ankündigen",
-       "im_text": "angekündigt",
-       "erkl": "vorher sagen, dass etwas passieren wird"
-      },
-      {
-       "de": "kostenlos",
-       "im_text": "kostenlosen",
-       "erkl": "so, dass man nichts bezahlen muss"
-      },
-      {
-       "de": "speichern",
-       "im_text": "speichern",
-       "erkl": "Daten auf einem Gerät aufbewahren"
-      },
-      {
-       "de": "die Einschränkung",
-       "im_text": "Einschränkungen",
-       "erkl": "eine Grenze: etwas geht nicht ganz"
-      },
-      {
-       "de": "zunächst",
-       "im_text": "zunächst",
-       "erkl": "am Anfang, zuerst"
-      },
-      {
-       "de": "freiwillig",
-       "im_text": "freiwillig",
-       "erkl": "man muss nicht, man kann selbst entscheiden"
-      },
-      {
-       "de": "gültig",
-       "im_text": "gültig",
-       "erkl": "so, dass es offiziell akzeptiert wird"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo speichert man den digitalen Führerschein?",
-       "optionen": [
-        "im Personalausweis",
-        "in der i-Kfz-App",
-        "auf einer Website"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der digitale Führerschein gilt auch in Frankreich.",
-       "richtig": false,
-       "erkl": "Er gilt zunächst nur in Deutschland."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Start war schon für Ende November geplant.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Muss man den digitalen Führerschein benutzen?",
-       "loesung": "Nein, die Nutzung ist freiwillig. Der Führerschein aus Plastik bleibt gültig."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: -ung, -heit, -keit",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "nutzen → die ___",
-         "loesung": [
-          "Nutzung"
-         ]
-        },
-        {
-         "text": "einschränken → die ___",
-         "loesung": [
-          "Einschränkung"
-         ]
-        },
-        {
-         "text": "gültig → die ___",
-         "loesung": [
-          "Gültigkeit"
-         ]
-        },
-        {
-         "text": "frei → die ___",
-         "loesung": [
-          "Freiheit"
-         ]
-        },
-        {
-         "text": "ankündigen → die ___",
-         "loesung": [
-          "Ankündigung"
-         ]
-        }
-       ],
-       "regel": "Verb + -ung (nutzen → die Nutzung). Adjektiv + -heit/-keit (frei → die Freiheit, gültig → die Gültigkeit)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Der Minister hat den Start ___. (ankündigen, Partizip)",
-         "loesung": [
-          "angekündigt"
-         ]
-        },
-        {
-         "text": "Ich lade mir die App heute ___. (herunterladen)",
-         "loesung": [
-          "herunter"
-         ]
-        },
-        {
-         "text": "Wann fängt der digitale Führerschein ___? (anfangen)",
-         "loesung": [
-          "an"
-         ]
-        },
-        {
-         "text": "Hast du dein Handy ___? (ausschalten, Partizip)",
-         "loesung": [
-          "ausgeschaltet"
-         ]
-        }
-       ],
-       "regel": "Im Hauptsatz steht die Vorsilbe am Ende (Ich lade die App herunter.). Im Perfekt steht ge in der Mitte: an-ge-kündigt."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen und Fälle",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Der Führerschein kommt auf … Handy.",
-         "optionen": [
-          "dem",
-          "das"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Man speichert ihn in … App.",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ohne … Karte geht es im Ausland nicht.",
-         "optionen": [
-          "die",
-          "der"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wegen … Probleme gab es eine Verspätung.",
-         "optionen": [
-          "den",
-          "der"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "auf/in + Akkusativ bei „wohin?“ (aufs Handy), + Dativ bei „wo?“ (in der App). ohne + Akkusativ. wegen + Genitiv (wegen der Probleme)."
-      }
-     ],
-     "diskussion": [
-      "Würdest du deinen Führerschein lieber auf dem Handy haben? Warum (nicht)?",
-      "Welche Dokumente sollte man digital haben – und welche lieber auf Papier?"
      ]
     }
    ]

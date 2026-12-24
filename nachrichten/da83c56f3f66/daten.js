@@ -4,6 +4,1014 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-24",
+   "nachrichten": [
+    {
+     "kategorie": "Österreich",
+     "titel": "Radio-Aktion: Mehr als 7 Millionen Euro für Familien",
+     "text": "Der Radiosender Ö3 hat wieder Geld für Familien in Not gesammelt. Die Aktion heißt „Weihnachtswunder“. Drei Moderatoren haben 120 Stunden lang live aus der Stadt Steyr gesendet, also fünf Tage und fünf Nächte. Heute um 10 Uhr war Schluss.\n\nDas Ergebnis ist ein neuer Rekord: 7.086.873 Euro! Das Geld bekommen Familien in Österreich, die schnell Hilfe brauchen. Viele Hörer haben sich auch ein Lied gewünscht. Am beliebtesten war „Driving Home for Christmas“. Nächstes Jahr kommt die Aktion nach Leoben.",
+     "vokabeln": [
+      {
+       "de": "der Radiosender",
+       "im_text": "Radiosender",
+       "erkl": "Er macht Programme mit Musik und Nachrichten zum Hören."
+      },
+      {
+       "de": "die Not",
+       "im_text": "Not",
+       "erkl": "eine sehr schwierige Situation, zum Beispiel ohne Geld"
+      },
+      {
+       "de": "sammeln",
+       "im_text": "gesammelt",
+       "erkl": "viele Dinge oder viel Geld zusammenbringen"
+      },
+      {
+       "de": "das Ergebnis",
+       "im_text": "Ergebnis",
+       "erkl": "das, was am Ende herauskommt"
+      },
+      {
+       "de": "der Hörer",
+       "im_text": "Hörer",
+       "erkl": "eine Person, die Radio hört"
+      },
+      {
+       "de": "sich etwas wünschen",
+       "im_text": "gewünscht",
+       "erkl": "etwas gern haben wollen"
+      },
+      {
+       "de": "beliebt",
+       "im_text": "beliebtesten",
+       "erkl": "Viele Leute mögen es."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie lange hat die Aktion gedauert?",
+       "optionen": [
+        "24 Stunden",
+        "72 Stunden",
+        "120 Stunden"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Ergebnis ist ein neuer Rekord.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Nächstes Jahr ist die Aktion wieder in Steyr.",
+       "richtig": false,
+       "erkl": "Nächstes Jahr ist sie in Leoben."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wer bekommt das Geld?",
+       "loesung": "Familien in Österreich, die schnell Hilfe brauchen."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Radiosender",
+         "Er macht Programme mit Musik und Nachrichten zum Hören."
+        ],
+        [
+         "die Not",
+         "eine sehr schwierige Situation, zum Beispiel ohne Geld"
+        ],
+        [
+         "das Ergebnis",
+         "das, was am Ende herauskommt"
+        ],
+        [
+         "beliebt",
+         "Viele Leute mögen es."
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Partizip",
+       "anweisung": "Schreib das Partizip.",
+       "items": [
+        {
+         "text": "sammeln → hat ___",
+         "loesung": [
+          "gesammelt"
+         ]
+        },
+        {
+         "text": "senden → hat live ___",
+         "loesung": [
+          "gesendet"
+         ]
+        },
+        {
+         "text": "wünschen → hat ___",
+         "loesung": [
+          "gewünscht"
+         ]
+        },
+        {
+         "text": "bekommen → hat ___",
+         "loesung": [
+          "bekommen"
+         ]
+        }
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "um … zu",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Ö3 sammelt Geld, um Familien …",
+         "optionen": [
+          "helfen",
+          "zu helfen",
+          "geholfen"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Viele Leute rufen an, um ein Lied …",
+         "optionen": [
+          "zu wünschen",
+          "wünschen",
+          "gewünscht"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Sie fahren nach Steyr, um die Moderatoren …",
+         "optionen": [
+          "sehen",
+          "gesehen",
+          "zu sehen"
+         ],
+         "richtig": 2
+        }
+       ],
+       "regel": "um … zu + Infinitiv: Es sagt, warum man etwas macht (das Ziel)."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Inversion",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Nächstes",
+          "Jahr",
+          "die",
+          "Aktion",
+          "kommt",
+          "nach",
+          "Leoben."
+         ],
+         "fehler": 4,
+         "korrektur": "Nächstes Jahr kommt die Aktion nach Leoben.",
+         "erkl": "„Nächstes Jahr“ ist Position 1. Dann kommt das Verb."
+        },
+        {
+         "woerter": [
+          "Hoffentlich",
+          "die",
+          "Familien",
+          "bekommen",
+          "schnell",
+          "Hilfe."
+         ],
+         "fehler": 3,
+         "korrektur": "Hoffentlich bekommen die Familien schnell Hilfe.",
+         "erkl": "Nach „hoffentlich“ steht das Verb auf Position 2."
+        }
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welches Weihnachtslied magst du? Welches nervt dich?",
+      "Hast du schon einmal Geld gespendet? Wofür?",
+      "Hörst du Radio, oder hörst du Musik nur am Handy?"
+     ]
+    },
+    {
+     "kategorie": "Film",
+     "titel": "Clint Eastwood ist mit 96 Jahren gestorben",
+     "text": "Der amerikanische Filmstar Clint Eastwood ist tot. Er ist mit 96 Jahren zu Hause in Kalifornien gestorben. Das hat seine Sprecherin gesagt.\n\nEastwood ist 1930 in San Francisco geboren. Zuerst hat er im Fernsehen einen Cowboy gespielt. Dann ist er mit Western-Filmen auf der ganzen Welt bekannt geworden. Später hat er auch Regie geführt. Für „Erbarmungslos“ und „Million Dollar Baby“ hat er den Oscar als bester Regisseur bekommen. Außerdem war er in den 80er-Jahren Bürgermeister von Carmel. Noch mit über 90 Jahren hat er Filme gemacht.",
+     "vokabeln": [
+      {
+       "de": "sterben",
+       "im_text": "gestorben",
+       "erkl": "nicht mehr leben"
+      },
+      {
+       "de": "die Sprecherin",
+       "im_text": "Sprecherin",
+       "erkl": "Sie spricht für eine andere Person mit der Presse."
+      },
+      {
+       "de": "der Western",
+       "im_text": "Western-Filmen",
+       "erkl": "ein Film mit Cowboys im alten Amerika"
+      },
+      {
+       "de": "bekannt",
+       "im_text": "bekannt",
+       "erkl": "Viele Leute kennen die Person."
+      },
+      {
+       "de": "Regie führen",
+       "im_text": "Regie geführt",
+       "erkl": "einen Film leiten und den Schauspielern sagen, was sie machen sollen"
+      },
+      {
+       "de": "der Regisseur",
+       "im_text": "Regisseur",
+       "erkl": "der Mann, der einen Film leitet"
+      },
+      {
+       "de": "der Bürgermeister",
+       "im_text": "Bürgermeister",
+       "erkl": "der politische Chef einer Stadt"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was hat Eastwood zuerst im Fernsehen gespielt?",
+       "optionen": [
+        "einen Polizisten",
+        "einen Cowboy",
+        "einen Bürgermeister"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Eastwood war nur Schauspieler.",
+       "richtig": false,
+       "erkl": "Er war auch Regisseur und Bürgermeister."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Er ist in San Francisco geboren.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Für welche zwei Filme hat er den Oscar als bester Regisseur bekommen?",
+       "loesung": "Für „Erbarmungslos“ und „Million Dollar Baby“."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Sprecherin",
+         "Sie spricht für eine andere Person mit der Presse."
+        ],
+        [
+         "der Western",
+         "ein Film mit Cowboys im alten Amerika"
+        ],
+        [
+         "bekannt",
+         "Viele Leute kennen die Person."
+        ],
+        [
+         "der Bürgermeister",
+         "der politische Chef einer Stadt"
+        ]
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: hat oder ist?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Eastwood … viele Filme gemacht.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Er … mit 96 Jahren gestorben.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Er … sehr bekannt geworden.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Er … den Oscar bekommen.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Perfekt mit sein: sterben und werden (eine Veränderung). Die meisten anderen Verben bilden das Perfekt mit „haben“."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "dass-Sätze",
+       "anweisung": "Schreib das Verb an das Ende.",
+       "items": [
+        {
+         "text": "Er war Bürgermeister. → Ich wusste nicht, dass er Bürgermeister ___.",
+         "loesung": [
+          "war"
+         ]
+        },
+        {
+         "text": "Er hat einen Oscar. → Ich glaube, dass er einen Oscar ___.",
+         "loesung": [
+          "hat"
+         ]
+        },
+        {
+         "text": "Seine Filme sind gut. → Viele Leute sagen, dass seine Filme gut ___.",
+         "loesung": [
+          "sind"
+         ]
+        }
+       ],
+       "regel": "Im dass-Satz steht das Verb am Ende."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Inversion",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Zuerst",
+          "er",
+          "hat",
+          "einen",
+          "Cowboy",
+          "gespielt."
+         ],
+         "fehler": 2,
+         "korrektur": "Zuerst hat er einen Cowboy gespielt.",
+         "erkl": "Nach „zuerst“ steht das Verb auf Position 2."
+        },
+        {
+         "woerter": [
+          "Dann",
+          "er",
+          "ist",
+          "bekannt",
+          "geworden."
+         ],
+         "fehler": 2,
+         "korrektur": "Dann ist er bekannt geworden.",
+         "erkl": "Nach „dann“ steht das Verb auf Position 2."
+        }
+       ]
+      }
+     ],
+     "diskussion": [
+      "Kennst du einen Film mit Clint Eastwood?",
+      "Welchen Schauspieler oder welche Schauspielerin magst du sehr?",
+      "Möchtest du mit 90 Jahren noch arbeiten? Warum (nicht)?"
+     ]
+    },
+    {
+     "kategorie": "Fußball",
+     "titel": "Arsenal ist zu Weihnachten Erster",
+     "text": "Gute Nachrichten für Fans von Arsenal: Die Mannschaft ist zu Weihnachten auf Platz eins der Premier League. Sie hat sechs Punkte mehr als Manchester City. Am Sonntag hat Arsenal 3:2 gegen Manchester United gewonnen.\n\nAber nicht alle sind zufrieden. Der frühere Spieler Theo Walcott sagt, dass das Team schwächer ist als letztes Jahr. Es gibt auch ein Problem in der Abwehr: In den letzten acht Spielen hat Arsenal immer mindestens ein Tor bekommen. Am 27. Dezember spielt die Mannschaft gegen Crystal Palace.",
+     "vokabeln": [
+      {
+       "de": "die Mannschaft",
+       "im_text": "Mannschaft",
+       "erkl": "das Team"
+      },
+      {
+       "de": "der Punkt",
+       "im_text": "Punkte",
+       "erkl": "Für einen Sieg bekommt man im Fußball drei davon."
+      },
+      {
+       "de": "gewinnen",
+       "im_text": "gewonnen",
+       "erkl": "besser sein als der Gegner, nicht verlieren"
+      },
+      {
+       "de": "zufrieden",
+       "im_text": "zufrieden",
+       "erkl": "Man findet etwas gut, wie es ist."
+      },
+      {
+       "de": "schwach",
+       "im_text": "schwächer",
+       "erkl": "nicht stark"
+      },
+      {
+       "de": "die Abwehr",
+       "im_text": "Abwehr",
+       "erkl": "die Spieler, die hinten stehen und Tore verhindern"
+      },
+      {
+       "de": "mindestens",
+       "im_text": "mindestens",
+       "erkl": "nicht weniger als"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele Punkte hat Arsenal mehr als Manchester City?",
+       "optionen": [
+        "drei",
+        "sechs",
+        "acht"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Arsenal hat gegen Manchester United verloren.",
+       "richtig": false,
+       "erkl": "Arsenal hat 3:2 gewonnen."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was sagt Theo Walcott?",
+       "loesung": "Er sagt, dass das Team schwächer ist als letztes Jahr."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das nächste Spiel ist am 27. Dezember.",
+       "richtig": true
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Mannschaft",
+         "das Team"
+        ],
+        [
+         "zufrieden",
+         "Man findet etwas gut, wie es ist."
+        ],
+        [
+         "schwach",
+         "nicht stark"
+        ],
+        [
+         "mindestens",
+         "nicht weniger als"
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (10.12.)",
+       "anweisung": "Schreib das passende Wort: Mannschaft, Tor, Deshalb, Außerdem.",
+       "items": [
+        {
+         "text": "Arsenal hat viele Punkte. ___ ist das Team auf Platz eins. (= aus diesem Grund)",
+         "loesung": [
+          "Deshalb"
+         ]
+        },
+        {
+         "text": "Der Spieler schießt den Ball in das ___.",
+         "loesung": [
+          "Tor"
+         ]
+        },
+        {
+         "text": "Eine ___ hat elf Spieler auf dem Platz.",
+         "loesung": [
+          "Mannschaft"
+         ]
+        },
+        {
+         "text": "Arsenal hat gewonnen. ___ ist das Team Erster. (= und auch)",
+         "loesung": [
+          "Außerdem"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (10.12.): die Mannschaft = das Team; deshalb = aus diesem Grund; außerdem = und auch."
+      },
+      {
+       "typ": "fehler",
+       "titel": "dass-Sätze",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Walcott",
+          "sagt,",
+          "dass",
+          "das",
+          "Team",
+          "ist",
+          "schwächer."
+         ],
+         "fehler": 5,
+         "korrektur": "Walcott sagt, dass das Team schwächer ist.",
+         "erkl": "Im dass-Satz steht das Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Ich",
+          "hoffe,",
+          "dass",
+          "Arsenal",
+          "gewinnt",
+          "das",
+          "Spiel."
+         ],
+         "fehler": 4,
+         "korrektur": "Ich hoffe, dass Arsenal das Spiel gewinnt.",
+         "erkl": "Im dass-Satz steht das Verb am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Gegenteile",
+       "anweisung": "Schreib das Gegenteil.",
+       "items": [
+        {
+         "text": "gewinnen ↔ ___",
+         "loesung": [
+          "verlieren"
+         ]
+        },
+        {
+         "text": "stark ↔ ___",
+         "loesung": [
+          "schwach"
+         ]
+        },
+        {
+         "text": "der Erste ↔ der ___",
+         "loesung": [
+          "Letzte"
+         ]
+        },
+        {
+         "text": "mehr ↔ ___",
+         "loesung": [
+          "weniger"
+         ]
+        }
+       ]
+      }
+     ],
+     "diskussion": [
+      "Glaubst du, dass Arsenal Meister wird? Warum (nicht)?",
+      "Welche Mannschaft magst du überhaupt nicht?",
+      "Schaust du Fußball lieber allein oder mit Freunden?"
+     ]
+    },
+    {
+     "kategorie": "USA",
+     "titel": "Wo ist der Weihnachtsmann? Das Militär weiß es",
+     "text": "Heute suchen viele Kinder den Weihnachtsmann im Internet. Das Militär der USA und Kanadas hilft ihnen dabei: Die Organisation NORAD zeigt auf einer Karte, wo er gerade fliegt.\n\nDie Geschichte hat 1955 begonnen. Ein Kind wollte den Weihnachtsmann anrufen, aber es hat eine falsche Nummer gewählt. Am Telefon war ein Offizier vom Militär. Er war freundlich und hat mitgemacht. Seitdem gibt es die Aktion jedes Jahr. Freiwillige sitzen am Telefon und antworten den Kindern. Es gibt auch eine App.",
+     "vokabeln": [
+      {
+       "de": "der Weihnachtsmann",
+       "im_text": "Weihnachtsmann",
+       "erkl": "ein Mann mit weißem Bart, der Geschenke bringt"
+      },
+      {
+       "de": "das Militär",
+       "im_text": "Militär",
+       "erkl": "die Soldaten eines Landes"
+      },
+      {
+       "de": "die Karte",
+       "im_text": "Karte",
+       "erkl": "ein Bild von einem Land oder von der Welt"
+      },
+      {
+       "de": "eine Nummer wählen",
+       "im_text": "Nummer gewählt",
+       "erkl": "am Telefon Zahlen drücken"
+      },
+      {
+       "de": "der Offizier",
+       "im_text": "Offizier",
+       "erkl": "ein Chef beim Militär"
+      },
+      {
+       "de": "seitdem",
+       "im_text": "Seitdem",
+       "erkl": "von diesem Moment bis heute"
+      },
+      {
+       "de": "der Freiwillige",
+       "im_text": "Freiwillige",
+       "erkl": "Er arbeitet ohne Geld, weil er helfen will."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wann hat die Geschichte begonnen?",
+       "optionen": [
+        "1945",
+        "1955",
+        "1995"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Kind hat die richtige Nummer gewählt.",
+       "richtig": false,
+       "erkl": "Die Nummer war falsch."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wer war am Telefon?",
+         "ein Offizier"
+        ],
+        [
+         "Wer antwortet heute den Kindern?",
+         "Freiwillige"
+        ],
+        [
+         "Was zeigt NORAD?",
+         "eine Karte"
+        ]
+       ]
+      },
+      {
+       "typ": "rf",
+       "aussage": "Es gibt auch eine App.",
+       "richtig": true
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Militär",
+         "die Soldaten eines Landes"
+        ],
+        [
+         "die Karte",
+         "ein Bild von einem Land oder von der Welt"
+        ],
+        [
+         "seitdem",
+         "von diesem Moment bis heute"
+        ],
+        [
+         "der Freiwillige",
+         "Er arbeitet ohne Geld, weil er helfen will."
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (17.12.): Weihnachts-Wörter",
+       "anweisung": "Schreib das ganze Wort mit „Weihnachts-“.",
+       "items": [
+        {
+         "text": "Er bringt Geschenke: der ___",
+         "loesung": [
+          "Weihnachtsmann"
+         ]
+        },
+        {
+         "text": "Man bekommt es am 24. oder 25. Dezember: das ___",
+         "loesung": [
+          "Weihnachtsgeschenk"
+         ]
+        },
+        {
+         "text": "Dort kann man essen, trinken und einkaufen: der ___",
+         "loesung": [
+          "Weihnachtsmarkt"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (17.12.): Weihnachten + s + Nomen: der Weihnachtsmarkt."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "um … zu",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Das Kind ruft an, um mit dem Weihnachtsmann …",
+         "optionen": [
+          "sprechen",
+          "zu sprechen",
+          "gesprochen"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Viele Kinder öffnen die App, um die Karte …",
+         "optionen": [
+          "zu sehen",
+          "gesehen",
+          "sehen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Freiwillige kommen, um den Kindern …",
+         "optionen": [
+          "geholfen",
+          "helfen",
+          "zu helfen"
+         ],
+         "richtig": 2
+        }
+       ],
+       "regel": "um … zu + Infinitiv: Es sagt, warum man etwas macht (das Ziel)."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Inversion",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Heute",
+          "viele",
+          "Kinder",
+          "suchen",
+          "den",
+          "Weihnachtsmann."
+         ],
+         "fehler": 3,
+         "korrektur": "Heute suchen viele Kinder den Weihnachtsmann.",
+         "erkl": "„Heute“ ist Position 1. Dann kommt das Verb."
+        },
+        {
+         "woerter": [
+          "Seitdem",
+          "es",
+          "gibt",
+          "die",
+          "Aktion",
+          "jedes",
+          "Jahr."
+         ],
+         "fehler": 2,
+         "korrektur": "Seitdem gibt es die Aktion jedes Jahr.",
+         "erkl": "Nach „seitdem“ steht hier das Verb auf Position 2."
+        }
+       ]
+      }
+     ],
+     "diskussion": [
+      "Wie feierst du Weihnachten?",
+      "Hast du als Kind an den Weihnachtsmann geglaubt?",
+      "Was ist dein bestes Geschenk gewesen?"
+     ]
+    },
+    {
+     "kategorie": "Wirtschaft",
+     "titel": "USA und China: Noch sechs Monate Pause im Zollstreit",
+     "text": "Die USA und China streiten seit Langem über Zölle. Ein Zoll ist Geld, das man für Waren aus einem anderen Land bezahlen muss. 2025 waren die neuen Zölle zeitweise höher als 100 Prozent. Dann haben beide Länder eine Pause gemacht.\n\nJetzt dauert diese Pause länger: bis zum 10. Juli 2027. Das hat Präsident Trump in Florida gesagt, und China hat es bestätigt. Für viele Geschäfte ist das wichtig, denn hohe Zölle können Produkte teurer machen. Es gibt aber schon einen neuen Streit über Computerchips.",
+     "vokabeln": [
+      {
+       "de": "streiten",
+       "im_text": "streiten",
+       "erkl": "nicht einer Meinung sein und laut diskutieren"
+      },
+      {
+       "de": "der Zoll",
+       "im_text": "Zölle",
+       "erkl": "Geld, das man für Waren aus dem Ausland bezahlt"
+      },
+      {
+       "de": "die Ware",
+       "im_text": "Waren",
+       "erkl": "ein Produkt, das man kauft oder verkauft"
+      },
+      {
+       "de": "dauern",
+       "im_text": "dauert",
+       "erkl": "eine bestimmte Zeit brauchen"
+      },
+      {
+       "de": "bestätigen",
+       "im_text": "bestätigt",
+       "erkl": "sagen: Ja, das stimmt."
+      },
+      {
+       "de": "das Geschäft",
+       "im_text": "Geschäfte",
+       "erkl": "Dort kann man etwas kaufen."
+      },
+      {
+       "de": "teuer",
+       "im_text": "teurer",
+       "erkl": "Es kostet viel Geld."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Bis wann dauert die Pause jetzt?",
+       "optionen": [
+        "bis zum 10. Januar 2027",
+        "bis zum 10. Juli 2027",
+        "bis Ende 2027"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "offen",
+       "frage": "Was ist ein Zoll?",
+       "loesung": "Geld, das man für Waren aus einem anderen Land bezahlen muss."
+      },
+      {
+       "typ": "rf",
+       "aussage": "China sagt, dass die Information falsch ist.",
+       "richtig": false,
+       "erkl": "China hat die Pause bestätigt."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Es gibt einen neuen Streit über Computerchips.",
+       "richtig": true
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "streiten",
+         "nicht einer Meinung sein und laut diskutieren"
+        ],
+        [
+         "die Ware",
+         "ein Produkt, das man kauft oder verkauft"
+        ],
+        [
+         "bestätigen",
+         "sagen: Ja, das stimmt."
+        ],
+        [
+         "das Geschäft",
+         "Dort kann man etwas kaufen."
+        ]
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Komparativ",
+       "anweisung": "Schreib die richtige Form.",
+       "items": [
+        {
+         "text": "teuer → Die Jacke ist ___ als früher.",
+         "loesung": [
+          "teurer"
+         ]
+        },
+        {
+         "text": "hoch → Die Zölle waren 2025 ___ als heute.",
+         "loesung": [
+          "höher"
+         ]
+        },
+        {
+         "text": "lang → Die Pause dauert ___ als geplant.",
+         "loesung": [
+          "länger"
+         ]
+        },
+        {
+         "text": "billig → Online ist der Pullover oft ___.",
+         "loesung": [
+          "billiger"
+         ]
+        }
+       ],
+       "regel": "Komparativ: Adjektiv + -er (+ als). Achtung: hoch → höher."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Inversion",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Ab",
+          "sofort",
+          "die",
+          "Pause",
+          "dauert",
+          "länger."
+         ],
+         "fehler": 4,
+         "korrektur": "Ab sofort dauert die Pause länger.",
+         "erkl": "„Ab sofort“ ist Position 1. Dann kommt das Verb."
+        },
+        {
+         "woerter": [
+          "Hoffentlich",
+          "die",
+          "Preise",
+          "bleiben",
+          "niedrig."
+         ],
+         "fehler": 3,
+         "korrektur": "Hoffentlich bleiben die Preise niedrig.",
+         "erkl": "Nach „hoffentlich“ steht das Verb auf Position 2."
+        }
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wiederholung (17.12.): Welcher, welches, welche?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "… Produkt kommt aus China? (das Produkt)",
+         "optionen": [
+          "Welcher",
+          "Welches",
+          "Welche"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "… Jacke ist teurer? (die Jacke)",
+         "optionen": [
+          "Welche",
+          "Welches",
+          "Welcher"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "In … Geschäft hast du das gekauft? (das Geschäft)",
+         "optionen": [
+          "welches",
+          "welche",
+          "welchem"
+         ],
+         "richtig": 2
+        }
+       ],
+       "regel": "Wiederholung (17.12.): der → welcher, das → welches, die → welche; in + Dativ: in welchem Geschäft."
+      }
+     ],
+     "diskussion": [
+      "Was ist in letzter Zeit teurer geworden?",
+      "Kaufst du Kleidung lieber online oder im Geschäft? Warum?",
+      "Schaust du, aus welchem Land ein Produkt kommt?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-23",
    "nachrichten": [
     {
@@ -1818,940 +2826,6 @@ window.NACHRICHTEN = {
      "diskussion": [
       "Was kann man machen, wenn man seine Arbeit verliert?",
       "Kaufst du lieber Tiefkühlgemüse oder frisches Gemüse? Warum?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-16",
-   "nachrichten": [
-    {
-     "kategorie": "Europa",
-     "titel": "EU-Parlament: Mehr Zeit für Benzin und Diesel?",
-     "text": "Das Europäische Parlament hat am Dienstag in Straßburg abgestimmt. Das Thema: Autos mit Benzin und Diesel. Bis jetzt ist die Regel so: Ab 2035 darf man in der EU nur noch neue Autos ohne CO₂ verkaufen.\n\nJetzt will das Parlament diese Regel lockern. 363 Abgeordnete haben dafür gestimmt, 189 dagegen. Auch nach 2035 sollen neue Autos mit Benzin oder Diesel und Hybridautos möglich sein.\n\nFertig ist das Gesetz aber noch nicht. Die 27 EU-Länder müssen auch zustimmen. Danach verhandeln alle zusammen über die Details.",
-     "vokabeln": [
-      {
-       "de": "abstimmen",
-       "im_text": "abgestimmt",
-       "erkl": "Ja oder Nein sagen, zum Beispiel im Parlament"
-      },
-      {
-       "de": "die Regel",
-       "im_text": "Regel",
-       "erkl": "das, was man machen muss oder nicht machen darf"
-      },
-      {
-       "de": "lockern",
-       "im_text": "lockern",
-       "erkl": "eine Regel weniger streng machen"
-      },
-      {
-       "de": "der/die Abgeordnete",
-       "im_text": "Abgeordnete",
-       "erkl": "eine Person, die im Parlament sitzt"
-      },
-      {
-       "de": "zustimmen",
-       "im_text": "zustimmen",
-       "erkl": "Ja sagen, einverstanden sein"
-      },
-      {
-       "de": "verhandeln",
-       "im_text": "verhandeln",
-       "erkl": "lange miteinander sprechen, um eine Lösung zu finden"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo hat das Parlament abgestimmt?",
-       "optionen": [
-        "in Brüssel",
-        "in Straßburg",
-        "in Berlin"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "189 Abgeordnete haben gegen die Lockerung gestimmt.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das neue Gesetz gilt schon.",
-       "richtig": false,
-       "erkl": "Die EU-Länder müssen noch zustimmen."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann hat das Parlament abgestimmt?",
-         "am Dienstag"
-        ],
-        [
-         "Wie viele Abgeordnete waren dafür?",
-         "363"
-        ],
-        [
-         "Wer muss auch noch zustimmen?",
-         "die 27 EU-Länder"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Verb auf Platz 2",
-       "anweisung": "Welcher Satz ist richtig?",
-       "items": [
-        {
-         "text": "Satz 1 oder Satz 2?",
-         "optionen": [
-          "Außerdem die EU-Länder müssen zustimmen.",
-          "Außerdem müssen die EU-Länder zustimmen."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Satz 1 oder Satz 2?",
-         "optionen": [
-          "Hoffentlich gibt es bald eine Lösung.",
-          "Hoffentlich es gibt bald eine Lösung."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Satz 1 oder Satz 2?",
-         "optionen": [
-          "Dann alle verhandeln zusammen.",
-          "Dann verhandeln alle zusammen."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Satz 1 oder Satz 2?",
-         "optionen": [
-          "Ab sofort fahre ich nur noch Fahrrad.",
-          "Ab sofort ich fahre nur noch Fahrrad."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Nach Wörtern wie deshalb, außerdem, hoffentlich, dann, ab sofort steht das Verb auf Platz 2, das Subjekt kommt danach. Wiederholung (10.12.): deshalb, außerdem."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden: dass-Sätze",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Ich",
-          "glaube,",
-          "dass",
-          "die",
-          "Regel",
-          "ist",
-          "zu",
-          "streng."
-         ],
-         "fehler": 5,
-         "korrektur": "Ich glaube, dass die Regel zu streng ist.",
-         "erkl": "Im dass-Satz steht das konjugierte Verb ganz am Ende."
-        },
-        {
-         "woerter": [
-          "Viele",
-          "sagen,",
-          "dass",
-          "Elektroautos",
-          "sind",
-          "teuer."
-         ],
-         "fehler": 4,
-         "korrektur": "Viele sagen, dass Elektroautos teuer sind.",
-         "erkl": "Im dass-Satz steht das konjugierte Verb ganz am Ende."
-        },
-        {
-         "woerter": [
-          "Ich",
-          "hoffe,",
-          "dass",
-          "die",
-          "Luft",
-          "wird",
-          "sauberer."
-         ],
-         "fehler": 5,
-         "korrektur": "Ich hoffe, dass die Luft sauberer wird.",
-         "erkl": "Im dass-Satz steht das konjugierte Verb ganz am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "um … zu",
-       "anweisung": "Schreib die Form mit zu.",
-       "items": [
-        {
-         "text": "Die Abgeordneten fahren nach Straßburg, um ___. (abstimmen)",
-         "loesung": [
-          "abzustimmen"
-         ]
-        },
-        {
-         "text": "Viele kaufen ein kleines Auto, um Geld ___. (sparen)",
-         "loesung": [
-          "zu sparen"
-         ]
-        },
-        {
-         "text": "Die EU-Länder treffen sich, um ___. (verhandeln)",
-         "loesung": [
-          "zu verhandeln"
-         ]
-        },
-        {
-         "text": "Um ehrlich ___, finde ich Elektroautos cool.",
-         "loesung": [
-          "zu sein"
-         ]
-        }
-       ],
-       "regel": "um … zu + Infinitiv am Ende: um Geld zu sparen. Bei trennbaren Verben steht zu in der Mitte: abstimmen → abzustimmen. Wiederholung (10.12.): um ehrlich zu sein."
-      }
-     ],
-     "diskussion": [
-      "Möchtest du lieber ein Elektroauto oder ein Auto mit Benzin? Warum?",
-      "In den USA fahren viele Menschen große Autos. Was denkst du darüber?"
-     ]
-    },
-    {
-     "kategorie": "Europa",
-     "titel": "EU-Gipfel: Ein Gast aus Indien",
-     "text": "Heute ist in Brüssel ein EU-Gipfel. Die Chefinnen und Chefs der 27 EU-Länder treffen sich. Diesmal dauert das Treffen nur einen Tag.\n\nAm Abend kommt ein Gast aus Asien: Narendra Modi, der Premierminister von Indien. Er isst mit den EU-Chefs zu Abend.\n\nDie wichtigsten Themen sind die Wirtschaft in Europa und die Hilfe für die Ukraine. Die EU will, dass europäische Firmen stärker werden.\n\nFür die Menschen in Brüssel ändert sich heute auch etwas: Einige Busse müssen andere Wege fahren.",
-     "vokabeln": [
-      {
-       "de": "der Gipfel",
-       "im_text": "Gipfel",
-       "erkl": "hier: ein Treffen von wichtigen Politikern"
-      },
-      {
-       "de": "der Chef / die Chefin",
-       "im_text": "Chefinnen und Chefs",
-       "erkl": "die Person, die bestimmt"
-      },
-      {
-       "de": "dauern",
-       "im_text": "dauert",
-       "erkl": "eine bestimmte Zeit brauchen"
-      },
-      {
-       "de": "der Gast",
-       "im_text": "Gast",
-       "erkl": "eine Person, die man einlädt"
-      },
-      {
-       "de": "der Premierminister",
-       "im_text": "Premierminister",
-       "erkl": "in manchen Ländern der Chef der Regierung"
-      },
-      {
-       "de": "die Wirtschaft",
-       "im_text": "Wirtschaft",
-       "erkl": "alles, was mit Firmen, Arbeit und Geld zu tun hat"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo ist der Gipfel?",
-       "optionen": [
-        "in Paris",
-        "in Brüssel",
-        "in Wien"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Treffen dauert eine Woche.",
-       "richtig": false,
-       "erkl": "Es dauert nur einen Tag."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Gast am Abend kommt aus Indien.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was ändert sich heute für die Menschen in Brüssel?",
-       "loesung": "Einige Busse müssen andere Wege fahren."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "dass-Sätze und Verb auf Platz 2",
-       "anweisung": "Welcher Satz ist richtig?",
-       "items": [
-        {
-         "text": "Satz 1 oder Satz 2?",
-         "optionen": [
-          "Ich weiß, dass der Gipfel nur einen Tag dauert.",
-          "Ich weiß, dass der Gipfel dauert nur einen Tag."
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Satz 1 oder Satz 2?",
-         "optionen": [
-          "Es ist gut, dass helfen die Länder.",
-          "Es ist gut, dass die Länder helfen."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Satz 1 oder Satz 2?",
-         "optionen": [
-          "Viele finden es interessant, dass Modi kommt nach Brüssel.",
-          "Viele finden es interessant, dass Modi nach Brüssel kommt."
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Satz 1 oder Satz 2?",
-         "optionen": [
-          "Hoffentlich finden die Chefs eine Lösung.",
-          "Hoffentlich die Chefs finden eine Lösung."
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Im dass-Satz steht das konjugierte Verb ganz am Ende. Nach Wörtern wie deshalb, außerdem, hoffentlich, dann, ab sofort steht das Verb auf Platz 2, das Subjekt kommt danach."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "um … zu",
-       "anweisung": "Schreib die Form mit zu.",
-       "items": [
-        {
-         "text": "Modi kommt nach Brüssel, um mit den EU-Chefs zu Abend ___. (essen)",
-         "loesung": [
-          "zu essen"
-         ]
-        },
-        {
-         "text": "Die Chefs treffen sich, um über die Wirtschaft ___. (sprechen)",
-         "loesung": [
-          "zu sprechen"
-         ]
-        },
-        {
-         "text": "Die EU gibt Geld, um der Ukraine ___. (helfen)",
-         "loesung": [
-          "zu helfen"
-         ]
-        },
-        {
-         "text": "Ich lese Nachrichten, um Deutsch ___. (lernen)",
-         "loesung": [
-          "zu lernen"
-         ]
-        }
-       ],
-       "regel": "um … zu + Infinitiv am Ende: um Geld zu sparen. Bei trennbaren Verben steht zu in der Mitte: abstimmen → abzustimmen."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wiederholung (10.12.)",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Mannschaft",
-         "das Team"
-        ],
-        [
-         "sicher",
-         "ohne Gefahr"
-        ],
-        [
-         "das Halbfinale",
-         "die Runde vor dem Finale"
-        ],
-        [
-         "deshalb",
-         "aus diesem Grund"
-        ]
-       ],
-       "regel": "Wiederholung (10.12.): die Mannschaft, sicher, das Halbfinale, deshalb."
-      }
-     ],
-     "diskussion": [
-      "Welches Land in Asien möchtest du gern besuchen? Warum?",
-      "Sind solche großen Treffen wichtig oder nur Show?"
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Darts-WM: Ein 17-Jähriger gewinnt",
-     "text": "In London ist gerade die Darts-Weltmeisterschaft. Am Dienstag hat ein sehr junger Spieler gespielt: Archie Self aus England. Er ist erst 17 Jahre alt. Es war sein erstes Spiel bei einer WM.\n\nSelf hat gegen den Spanier Cristo Reyes mit 3:1 gewonnen. Besonders spannend: Dreimal hat er ein Leg mit einem Wurf in die Mitte der Scheibe beendet. Die Mitte heißt „Bullseye“. Das hat bei dieser WM bis jetzt kein anderer Spieler so oft geschafft.\n\nGespielt wird im Alexandra Palace. Die Fans nennen die Halle „Ally Pally“.",
-     "vokabeln": [
-      {
-       "de": "die Weltmeisterschaft",
-       "im_text": "Weltmeisterschaft",
-       "erkl": "ein Turnier, bei dem die besten Spieler der Welt spielen"
-      },
-      {
-       "de": "spannend",
-       "im_text": "spannend",
-       "erkl": "so interessant, dass man wissen will, was passiert"
-      },
-      {
-       "de": "der Wurf",
-       "im_text": "Wurf",
-       "erkl": "das Werfen, hier: eines Pfeils"
-      },
-      {
-       "de": "die Scheibe",
-       "im_text": "Scheibe",
-       "erkl": "beim Darts: das runde Ziel an der Wand"
-      },
-      {
-       "de": "beenden",
-       "im_text": "beendet",
-       "erkl": "fertig machen, zu Ende bringen"
-      },
-      {
-       "de": "schaffen",
-       "im_text": "geschafft",
-       "erkl": "etwas Schwieriges erfolgreich machen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie alt ist Archie Self?",
-       "optionen": [
-        "17",
-        "27",
-        "71"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Self hat sein erstes WM-Spiel verloren.",
-       "richtig": false,
-       "erkl": "Er hat 3:1 gewonnen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Bullseye ist die Mitte der Scheibe.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo ist die WM?",
-         "in London"
-        ],
-        [
-         "Gegen wen hat Self gespielt?",
-         "gegen Cristo Reyes"
-        ],
-        [
-         "Wie nennen die Fans die Halle?",
-         "Ally Pally"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden: Verb auf Platz 2",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Am",
-          "Dienstag",
-          "Self",
-          "hat",
-          "gespielt."
-         ],
-         "fehler": 3,
-         "korrektur": "Am Dienstag hat Self gespielt.",
-         "erkl": "Zeit am Anfang → Verb auf Platz 2."
-        },
-        {
-         "woerter": [
-          "Dann",
-          "er",
-          "hat",
-          "3:1",
-          "gewonnen."
-         ],
-         "fehler": 2,
-         "korrektur": "Dann hat er 3:1 gewonnen.",
-         "erkl": "Nach dann steht das Verb auf Platz 2."
-        },
-        {
-         "woerter": [
-          "Deshalb",
-          "die",
-          "Fans",
-          "sind",
-          "begeistert."
-         ],
-         "fehler": 3,
-         "korrektur": "Deshalb sind die Fans begeistert.",
-         "erkl": "Nach deshalb steht das Verb auf Platz 2."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "dass-Sätze",
-       "anweisung": "Schreib das Verb in der richtigen Form.",
-       "items": [
-        {
-         "text": "Ich finde es toll, dass Self erst 17 Jahre alt ___. (sein)",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Viele wissen nicht, dass es eine Darts-WM ___. (geben)",
-         "loesung": [
-          "gibt"
-         ]
-        },
-        {
-         "text": "Ich hoffe, dass Self noch ein Spiel ___. (gewinnen)",
-         "loesung": [
-          "gewinnt"
-         ]
-        },
-        {
-         "text": "Es ist klar, dass Darts viel Übung ___. (brauchen)",
-         "loesung": [
-          "braucht"
-         ]
-        }
-       ],
-       "regel": "Im dass-Satz steht das konjugierte Verb ganz am Ende."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wiederholung (10.12.)",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "spannend",
-         "sehr interessant"
-        ],
-        [
-         "beenden",
-         "fertig machen"
-        ],
-        [
-         "außerdem",
-         "und auch noch"
-        ],
-        [
-         "überhaupt",
-         "verstärkt eine Frage: Hast du … schon einmal …?"
-        ]
-       ],
-       "regel": "Wiederholung (10.12.): spannend, beenden, außerdem, überhaupt."
-      }
-     ],
-     "diskussion": [
-      "Hast du schon einmal Darts gespielt? Wie war es?",
-      "Welche Sportarten oder Spiele schaust du gern online?"
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Neuseeland: Eine Rakete bringt einen Satelliten ins All",
-     "text": "Am Dienstag ist in Neuseeland eine Rakete ins All geflogen. Der Start war mitten in der Nacht, um 1:34 Uhr Ortszeit. Die Rakete heißt „Electron“ und gehört der Firma Rocket Lab.\n\nSie hat einen Satelliten mitgenommen. Der Satellit fliegt jetzt in etwa 470 Kilometern Höhe um die Erde und beobachtet unseren Planeten. Wer den Satelliten bestellt hat, ist geheim.\n\nFür Rocket Lab war es schon der 23. Start einer Electron-Rakete in diesem Jahr. Laut der Firma waren alle Flüge 2026 erfolgreich.",
-     "vokabeln": [
-      {
-       "de": "die Rakete",
-       "im_text": "Rakete",
-       "erkl": "eine Maschine, die ins All fliegt"
-      },
-      {
-       "de": "das All",
-       "im_text": "All",
-       "erkl": "der Weltraum, dort sind Sterne und Planeten"
-      },
-      {
-       "de": "die Ortszeit",
-       "im_text": "Ortszeit",
-       "erkl": "die Uhrzeit an diesem Ort"
-      },
-      {
-       "de": "der Satellit",
-       "im_text": "Satelliten",
-       "erkl": "eine Maschine, die um die Erde fliegt"
-      },
-      {
-       "de": "beobachten",
-       "im_text": "beobachtet",
-       "erkl": "lange und genau ansehen"
-      },
-      {
-       "de": "geheim",
-       "im_text": "geheim",
-       "erkl": "andere Menschen sollen es nicht wissen"
-      },
-      {
-       "de": "erfolgreich",
-       "im_text": "erfolgreich",
-       "erkl": "so, dass alles gut funktioniert hat"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo war der Start?",
-       "optionen": [
-        "in Belgien",
-        "in Neuseeland",
-        "in den USA"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Start war am Nachmittag.",
-       "richtig": false,
-       "erkl": "Der Start war mitten in der Nacht."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Man weiß nicht, wer den Satelliten bestellt hat.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie heißt die Rakete?",
-         "Electron"
-        ],
-        [
-         "Wie hoch fliegt der Satellit?",
-         "etwa 470 Kilometer"
-        ],
-        [
-         "Der wievielte Start in diesem Jahr war es?",
-         "der 23."
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden: Verb auf Platz 2",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Am",
-          "Dienstag",
-          "eine",
-          "Rakete",
-          "ist",
-          "ins",
-          "All",
-          "geflogen."
-         ],
-         "fehler": 4,
-         "korrektur": "Am Dienstag ist eine Rakete ins All geflogen.",
-         "erkl": "Zeit am Anfang → Verb auf Platz 2."
-        },
-        {
-         "woerter": [
-          "Jetzt",
-          "der",
-          "Satellit",
-          "fliegt",
-          "um",
-          "die",
-          "Erde."
-         ],
-         "fehler": 3,
-         "korrektur": "Jetzt fliegt der Satellit um die Erde.",
-         "erkl": "Nach jetzt steht das Verb auf Platz 2."
-        },
-        {
-         "woerter": [
-          "Außerdem",
-          "der",
-          "Kunde",
-          "ist",
-          "geheim."
-         ],
-         "fehler": 3,
-         "korrektur": "Außerdem ist der Kunde geheim.",
-         "erkl": "Nach außerdem steht das Verb auf Platz 2."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "dass-Sätze",
-       "anweisung": "Schreib das Verb in der richtigen Form.",
-       "items": [
-        {
-         "text": "Es ist geheim, wer den Satelliten bestellt ___. (haben)",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Die Firma sagt, dass alle Flüge erfolgreich ___. (sein, Präteritum)",
-         "loesung": [
-          "waren"
-         ]
-        },
-        {
-         "text": "Ich wusste nicht, dass Raketen in der Nacht ___. (starten)",
-         "loesung": [
-          "starten"
-         ]
-        },
-        {
-         "text": "Ich hoffe, dass ich einmal ins All ___. (fliegen)",
-         "loesung": [
-          "fliege"
-         ]
-        }
-       ],
-       "regel": "Im Nebensatz (dass, wer …) steht das konjugierte Verb am Ende."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde das Gegenteil.",
-       "paare": [
-        [
-         "geheim",
-         "bekannt"
-        ],
-        [
-         "die Nacht",
-         "der Tag"
-        ],
-        [
-         "starten",
-         "landen"
-        ],
-        [
-         "erfolgreich",
-         "erfolglos"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Würdest du gern einmal ins All fliegen? Warum (nicht)?",
-      "Welche Technik aus den USA benutzt du jeden Tag?"
-     ]
-    },
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "Indien und die USA: Ein neues Handelsabkommen",
-     "text": "Indien und die USA haben am Montag ein Handelsabkommen geschlossen. Vorher haben Indiens Premierminister Narendra Modi und US-Präsident Donald Trump miteinander gesprochen.\n\nDas Abkommen ist nur ein erster Schritt. Später wollen beide Länder noch mehr vereinbaren. Ein wichtiger Punkt: Indien will in den nächsten fünf Jahren Produkte aus den USA für 500 Milliarden Dollar kaufen, zum Beispiel Energie und Flugzeuge.\n\nZwischen den beiden Ländern gab es lange Streit über Zölle. Jetzt wird die Beziehung wieder besser.",
-     "vokabeln": [
-      {
-       "de": "das Handelsabkommen",
-       "im_text": "Handelsabkommen",
-       "erkl": "ein Vertrag zwischen Ländern über Kaufen und Verkaufen"
-      },
-      {
-       "de": "der Schritt",
-       "im_text": "Schritt",
-       "erkl": "hier: ein Teil auf dem Weg zu einem Ziel"
-      },
-      {
-       "de": "vereinbaren",
-       "im_text": "vereinbaren",
-       "erkl": "etwas zusammen beschließen"
-      },
-      {
-       "de": "die Milliarde",
-       "im_text": "Milliarden",
-       "erkl": "tausend Millionen"
-      },
-      {
-       "de": "der Streit",
-       "im_text": "Streit",
-       "erkl": "Menschen oder Länder sind nicht einer Meinung und sind böse"
-      },
-      {
-       "de": "der Zoll",
-       "im_text": "Zölle",
-       "erkl": "Geld, das man zahlt, wenn Waren über eine Grenze kommen"
-      },
-      {
-       "de": "die Beziehung",
-       "im_text": "Beziehung",
-       "erkl": "wie Menschen oder Länder miteinander umgehen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann haben die Länder das Abkommen geschlossen?",
-       "optionen": [
-        "am Freitag",
-        "am Sonntag",
-        "am Montag"
-       ],
-       "richtig": 2
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Abkommen ist schon ganz fertig.",
-       "richtig": false,
-       "erkl": "Es ist nur ein erster Schritt."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Indien will Flugzeuge aus den USA kaufen.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Worüber gab es lange Streit?",
-       "loesung": "Über Zölle."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "um … zu",
-       "anweisung": "Schreib die Form mit zu.",
-       "items": [
-        {
-         "text": "Modi spricht mit Trump, um eine Lösung ___. (finden)",
-         "loesung": [
-          "zu finden"
-         ]
-        },
-        {
-         "text": "Die Länder schließen ein Abkommen, um mehr ___. (handeln)",
-         "loesung": [
-          "zu handeln"
-         ]
-        },
-        {
-         "text": "Indien kauft Flugzeuge, um mehr Menschen ___. (transportieren)",
-         "loesung": [
-          "zu transportieren"
-         ]
-        },
-        {
-         "text": "Ich spare Geld, um in die USA ___. (reisen)",
-         "loesung": [
-          "zu reisen"
-         ]
-        }
-       ],
-       "regel": "um … zu + Infinitiv am Ende: um Geld zu sparen. Bei trennbaren Verben steht zu in der Mitte: abstimmen → abzustimmen."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden: dass-Sätze",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Viele",
-          "hoffen,",
-          "dass",
-          "der",
-          "Streit",
-          "ist",
-          "jetzt",
-          "vorbei."
-         ],
-         "fehler": 5,
-         "korrektur": "Viele hoffen, dass der Streit jetzt vorbei ist.",
-         "erkl": "Im dass-Satz steht das konjugierte Verb ganz am Ende."
-        },
-        {
-         "woerter": [
-          "Es",
-          "ist",
-          "gut,",
-          "dass",
-          "die",
-          "Länder",
-          "sprechen",
-          "miteinander."
-         ],
-         "fehler": 6,
-         "korrektur": "Es ist gut, dass die Länder miteinander sprechen.",
-         "erkl": "Im dass-Satz steht das konjugierte Verb ganz am Ende."
-        },
-        {
-         "woerter": [
-          "Ich",
-          "denke,",
-          "dass",
-          "Indien",
-          "wird",
-          "viel",
-          "kaufen."
-         ],
-         "fehler": 4,
-         "korrektur": "Ich denke, dass Indien viel kaufen wird.",
-         "erkl": "Im dass-Satz steht das konjugierte Verb ganz am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Finde das Gegenteil.",
-       "paare": [
-        [
-         "kaufen",
-         "verkaufen"
-        ],
-        [
-         "später",
-         "früher"
-        ],
-        [
-         "viel",
-         "wenig"
-        ],
-        [
-         "besser",
-         "schlechter"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welche Produkte aus den USA kaufst du oft (Kleidung, Spiele …)?",
-      "Ist es gut, wenn Länder viel miteinander handeln? Warum?"
      ]
     }
    ]
