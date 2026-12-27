@@ -4,6 +4,878 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-27",
+   "nachrichten": [
+    {
+     "kategorie": "Politik",
+     "titel": "Präsidentenwahl in Serbien: Machtwechsel mit Hindernissen",
+     "text": "In Serbien sind die Wahlberechtigten heute erneut zu den Urnen gerufen. Nach dem klaren Sieg der Studentenliste bei der Parlamentswahl Ende Oktober gilt es als sehr wahrscheinlich, dass mit dem Chemieprofessor Radomir Saicic auch der nächste Präsident aus ihrem Lager kommt. Die lange regierende Fortschrittspartei von Aleksandar Vučić boykottiert die Wahl.\n\nInhaltlich weiß man über Saicic noch wenig; der Südosteuropa-Experte Dušan Reljić bezeichnet ihn als „unbeschriebenes Blatt“. Das Amt ist zwar vorwiegend repräsentativ, es wird jedoch als einziges direkt vom Volk vergeben. Eine geringe Wahlbeteiligung käme Vučić daher gelegen, weil er so die Legitimität der neuen Kräfte infrage stellen könnte.\n\nAuch sonst bleibt der Übergang schwierig. Erst vor wenigen Tagen einigten sich die Studierenden nach langem Ringen auf den ehemaligen Notenbanker Dejan Šoškić als künftigen Regierungschef. Beobachter kritisierten, dass die Entscheidungen in rund 80 Versammlungen an den Fakultäten nur schwer nachvollziehbar seien. Zudem wirft Reljić der noch amtierenden Regierung vor, den Machtwechsel gezielt zu behindern.",
+     "vokabeln": [
+      {
+       "de": "wahlberechtigt",
+       "im_text": "Wahlberechtigten",
+       "erkl": "so, dass man wählen darf"
+      },
+      {
+       "de": "ein unbeschriebenes Blatt sein",
+       "im_text": "unbeschriebenes Blatt",
+       "erkl": "noch unbekannt sein"
+      },
+      {
+       "de": "vorwiegend",
+       "im_text": "vorwiegend",
+       "erkl": "hauptsächlich"
+      },
+      {
+       "de": "jemandem gelegen kommen",
+       "im_text": "gelegen",
+       "erkl": "für jemanden gerade günstig sein"
+      },
+      {
+       "de": "etwas infrage stellen",
+       "im_text": "infrage stellen",
+       "erkl": "an etwas zweifeln"
+      },
+      {
+       "de": "nachvollziehbar",
+       "im_text": "nachvollziehbar",
+       "erkl": "so, dass man es verstehen kann"
+      },
+      {
+       "de": "jemandem etwas vorwerfen",
+       "im_text": "wirft",
+       "erkl": "sagen, dass jemand etwas Falsches getan hat"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Warum hat die Präsidentenwahl trotz der geringen Macht des Amtes Gewicht?",
+       "optionen": [
+        "Der Präsident ernennt alle Richter.",
+        "Es ist das einzige direkt vom Volk vergebene Amt.",
+        "Das Parlament wird gleichzeitig neu gewählt."
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Saicic ist seit Jahren als Politiker bekannt.",
+       "richtig": false,
+       "erkl": "Er gilt als „unbeschriebenes Blatt“."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Dejan Šoškić soll nach dem Wunsch der Studierenden Regierungschef werden.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was wirft Reljić der amtierenden Regierung vor?",
+       "loesung": "Sie behindere den Machtwechsel gezielt."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was wird an den Versammlungen kritisiert?",
+       "loesung": "Die Entscheidungen seien nur schwer nachvollziehbar."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Verben mit Präpositionen",
+       "anweisung": "Schreib die Präposition.",
+       "items": [
+        {
+         "text": "Die Studierenden einigten sich ___ einen Kandidaten.",
+         "loesung": [
+          "auf"
+         ]
+        },
+        {
+         "text": "Vučić könnte ___ der Legitimität der Wahl zweifeln.",
+         "loesung": [
+          "an"
+         ]
+        },
+        {
+         "text": "Er würde ___ einer geringen Beteiligung profitieren.",
+         "loesung": [
+          "von"
+         ]
+        },
+        {
+         "text": "Viele Menschen hoffen ___ einen Neuanfang.",
+         "loesung": [
+          "auf"
+         ]
+        }
+       ],
+       "regel": "sich einigen auf + Akk., zweifeln an + Dat., profitieren von + Dat., hoffen auf + Akk."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (20.12.): etwas in Kauf nehmen",
+       "anweisung": "Ergänze: Kauf, nimmt oder nehmen.",
+       "items": [
+        {
+         "text": "Die Bewegung ___ lange Diskussionen in Kauf.",
+         "loesung": [
+          "nimmt"
+         ]
+        },
+        {
+         "text": "Wer etwas verändern will, muss auch Kritik in ___ nehmen.",
+         "loesung": [
+          "Kauf"
+         ]
+        },
+        {
+         "text": "Viele ___ Nachteile in Kauf, um frei zu sein.",
+         "loesung": [
+          "nehmen"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (20.12.): etwas in Kauf nehmen = einen Nachteil akzeptieren"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "wahlberechtigt",
+         "so, dass man wählen darf"
+        ],
+        [
+         "ein unbeschriebenes Blatt sein",
+         "noch unbekannt sein"
+        ],
+        [
+         "vorwiegend",
+         "hauptsächlich"
+        ],
+        [
+         "jemandem gelegen kommen",
+         "für jemanden gerade günstig sein"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Kann eine Protestbewegung erfolgreich zur Regierungspartei werden?",
+      "Ist ein Wahlboykott ein legitimes politisches Mittel?",
+      "Welche Rolle spielen Studierende in der Politik deines Landes?"
+     ]
+    },
+    {
+     "kategorie": "Gesellschaft",
+     "titel": "Abschied vom Wiener „Tatort“-Duo",
+     "text": "Mit dem Film „Dann sind wir Helden“ geht heute Abend eine Ära des österreichischen Fernsehens zu Ende. Adele Neuhauser und Harald Krassnitzer stehen als Bibi Fellner und Moritz Eisner zum letzten Mal für den „Tatort“ vor der Kamera. In 15 Jahren lösten sie 39 gemeinsame Fälle; Krassnitzer hatte seine Rolle bereits 1999 übernommen.\n\nUngewöhnlich ist schon der Einstieg: Statt eines Mörders suchen die beiden eine Tasche mit 500.000 Euro Schmiergeld. Gestohlen hat sie eine junge Frau, die einem skrupellosen Immobilienunternehmer eine Lektion erteilen will.\n\nDer Reiz der Filme lag nicht zuletzt in den beiden Figuren. Fellner, die mit ihrer Alkoholkrankheit kämpft, und der kauzige Eisner waren einander anfangs fremd, wurden mit der Zeit aber zu loyalen Partnern. Mit schwarzem Humor und viel Mitgefühl wandten sie sich gegen Korruption und soziale Ungleichheit. Manche Wiener Ausdrücke mussten deutsche und Schweizer Medien ihrem Publikum allerdings erst übersetzen. Ab 2027 ermitteln Miriam Fussenegger und Laurence Rupp.",
+     "vokabeln": [
+      {
+       "de": "die Ära",
+       "im_text": "Ära",
+       "erkl": "ein langer, wichtiger Zeitabschnitt"
+      },
+      {
+       "de": "der Einstieg",
+       "im_text": "Einstieg",
+       "erkl": "hier: der Anfang"
+      },
+      {
+       "de": "das Schmiergeld",
+       "im_text": "Schmiergeld",
+       "erkl": "Geld, mit dem man jemanden besticht"
+      },
+      {
+       "de": "der Reiz",
+       "im_text": "Reiz",
+       "erkl": "das, was etwas interessant macht"
+      },
+      {
+       "de": "kauzig",
+       "im_text": "kauzige",
+       "erkl": "ein wenig seltsam, aber sympathisch"
+      },
+      {
+       "de": "das Mitgefühl",
+       "im_text": "Mitgefühl",
+       "erkl": "Man fühlt mit anderen mit."
+      },
+      {
+       "de": "die Ungleichheit",
+       "im_text": "Ungleichheit",
+       "erkl": "Nicht alle haben die gleichen Chancen."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Worin lag laut Text ein Reiz der Filme?",
+       "optionen": [
+        "in den beiden Figuren",
+        "in den teuren Drehorten",
+        "in der großen Spannung"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Fellner und Eisner verstanden sich von Anfang an sehr gut.",
+       "richtig": false,
+       "erkl": "Sie waren einander anfangs fremd."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Manche Wiener Ausdrücke mussten übersetzt werden.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wogegen wandten sich die beiden Ermittler?",
+       "loesung": "gegen Korruption und soziale Ungleichheit"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Wem …, der …",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "… der schwarze Humor gefällt, der wird das Duo vermissen.",
+         "optionen": [
+          "Wer",
+          "Wem",
+          "Wen"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "… das Geld gehört, der meldet sich nicht.",
+         "optionen": [
+          "Wem",
+          "Wen",
+          "Wer"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "… gern Krimis sieht, der schaltet heute ein.",
+         "optionen": [
+          "Wen",
+          "Wem",
+          "Wer"
+         ],
+         "richtig": 2
+        }
+       ],
+       "regel": "Der Kasus von wer/wen/wem hängt vom Verb im Nebensatz ab: gefallen und gehören + Dativ."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Genitiv-Präpositionen",
+       "anweisung": "Schreib den richtigen Artikel.",
+       "items": [
+        {
+         "text": "Trotz ___ Abschieds gibt es ein neues Team. (der Abschied)",
+         "loesung": [
+          "des"
+         ]
+        },
+        {
+         "text": "Wegen ___ Dialekts brauchten manche eine Übersetzung. (der Dialekt)",
+         "loesung": [
+          "des"
+         ]
+        },
+        {
+         "text": "Während ___ Ermittlungen kamen sie einander näher. (die Ermittlungen, Plural)",
+         "loesung": [
+          "der"
+         ]
+        }
+       ],
+       "regel": "trotz, wegen, während + Genitiv"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Ära",
+         "ein langer, wichtiger Zeitabschnitt"
+        ],
+        [
+         "der Einstieg",
+         "hier: der Anfang"
+        ],
+        [
+         "das Schmiergeld",
+         "Geld, mit dem man jemanden besticht"
+        ],
+        [
+         "der Reiz",
+         "das, was etwas interessant macht"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Können Krimis gesellschaftliche Probleme sichtbar machen?",
+      "Warum schauen so viele Menschen am Sonntagabend dieselbe Serie?",
+      "Sollten Dialekte im Fernsehen öfter zu hören sein?"
+     ]
+    },
+    {
+     "kategorie": "Religion & Gesellschaft",
+     "titel": "Malediven nehmen Verbot von Weihnachtsfeiern zurück",
+     "text": "Die Malediven haben ein erst wenige Tage altes Verbot von Weihnachts- und Neujahrsfeiern wieder aufgehoben. Das Ministerium für Islamische Angelegenheiten hatte per Verordnung untersagt, nicht-islamische religiöse Symbole öffentlich zu zeigen sowie entsprechende Feiern und Versammlungen abzuhalten. Betroffen waren ausdrücklich auch ausländische Gäste.\n\nGestern folgte die Kehrtwende: Die Verordnung sei ohne die erforderlichen Verfahren erlassen worden, erklärte das Ministerium. Kurz zuvor hatte die US-Staatssekretärin Sarah Rogers das Verbot scharf kritisiert. Sie warf dem Inselstaat vor, Reisende zunächst mit teuren Weihnachtsangeboten angelockt und ihnen das Feiern anschließend verboten zu haben. Ob die Kritik aus Washington den Ausschlag gab, geht aus der Erklärung nicht hervor.\n\nDer Fall zeigt ein Spannungsfeld, in dem sich das Land schon lange befindet: Einerseits ist der Islam auf den Malediven Staatsreligion, andererseits ist die Wirtschaft in hohem Maße vom internationalen Tourismus abhängig. Wie weit religiöse Vorschriften auch für Gäste gelten sollen, bleibt deshalb eine heikle Frage, die sich nicht nur dort stellt.",
+     "vokabeln": [
+      {
+       "de": "ein Verbot aufheben",
+       "im_text": "aufgehoben",
+       "erkl": "ein Verbot beenden"
+      },
+      {
+       "de": "die Verordnung",
+       "im_text": "Verordnung",
+       "erkl": "eine Vorschrift von einer Behörde oder einem Ministerium"
+      },
+      {
+       "de": "etwas untersagen",
+       "im_text": "untersagt",
+       "erkl": "etwas offiziell verbieten"
+      },
+      {
+       "de": "die Kehrtwende",
+       "im_text": "Kehrtwende",
+       "erkl": "Man ändert seine Haltung vollständig."
+      },
+      {
+       "de": "erforderlich",
+       "im_text": "erforderlichen",
+       "erkl": "notwendig"
+      },
+      {
+       "de": "den Ausschlag geben",
+       "im_text": "den Ausschlag gab",
+       "erkl": "der entscheidende Grund sein"
+      },
+      {
+       "de": "heikel",
+       "im_text": "heikle",
+       "erkl": "schwierig und empfindlich"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie begründete das Ministerium die Aufhebung?",
+       "optionen": [
+        "mit der Kritik aus den USA",
+        "mit fehlenden Verfahren",
+        "mit einem Gerichtsurteil"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Verbot betraf nur Einheimische.",
+       "richtig": false,
+       "erkl": "Es betraf ausdrücklich auch ausländische Gäste."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Islam ist auf den Malediven Staatsreligion.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was warf Sarah Rogers den Malediven vor?",
+       "loesung": "Sie hätten Reisende zuerst angelockt und ihnen dann das Feiern verboten."
+      },
+      {
+       "typ": "offen",
+       "frage": "Zwischen welchen zwei Polen steht das Land?",
+       "loesung": "zwischen der Staatsreligion und der Abhängigkeit vom Tourismus"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "gegenüber (nachgestellt)",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Den Gästen … war das Verbot unfair.",
+         "optionen": [
+          "gegen",
+          "gegenüber",
+          "gegenteilig"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "… gegenüber sollte man höflich sein.",
+         "optionen": [
+          "Fremden",
+          "Fremde",
+          "Fremder"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Mir … war das Personal immer freundlich.",
+         "optionen": [
+          "entgegen",
+          "gegen",
+          "gegenüber"
+         ],
+         "richtig": 2
+        }
+       ],
+       "regel": "gegenüber + Dativ. Bei Pronomen steht es immer nach dem Wort: mir gegenüber."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Genitiv-Präpositionen",
+       "anweisung": "Schreib den richtigen Artikel.",
+       "items": [
+        {
+         "text": "Aufgrund ___ Kritik wurde viel diskutiert. (die Kritik)",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "Trotz ___ Verbots planten viele Gäste ein Fest. (das Verbot)",
+         "loesung": [
+          "des"
+         ]
+        },
+        {
+         "text": "Innerhalb ___ Landes gibt es viele Meinungen. (das Land)",
+         "loesung": [
+          "des"
+         ]
+        }
+       ],
+       "regel": "aufgrund, trotz, innerhalb + Genitiv"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Verben mit Präpositionen",
+       "anweisung": "Schreib die Präposition.",
+       "items": [
+        {
+         "text": "Das Land ist ___ Tourismus abhängig.",
+         "loesung": [
+          "vom"
+         ]
+        },
+        {
+         "text": "Reisende sollten sich ___ die Regeln halten.",
+         "loesung": [
+          "an"
+         ]
+        },
+        {
+         "text": "Viele freuten sich ___ die Aufhebung des Verbots.",
+         "loesung": [
+          "über"
+         ]
+        }
+       ],
+       "regel": "abhängig von + Dat. (von + dem = vom), sich halten an + Akk., sich freuen über + Akk."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "ein Verbot aufheben",
+         "ein Verbot beenden"
+        ],
+        [
+         "die Verordnung",
+         "eine Vorschrift von einer Behörde oder einem Ministerium"
+        ],
+        [
+         "etwas untersagen",
+         "etwas offiziell verbieten"
+        ],
+        [
+         "die Kehrtwende",
+         "Man ändert seine Haltung vollständig."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Müssen sich Reisende an religiöse Regeln des Gastlandes halten?",
+      "Wo endet Respekt, und wo beginnt Einschränkung?",
+      "Wie geht dein Herkunftsland mit Festen anderer Religionen um?"
+     ]
+    },
+    {
+     "kategorie": "Gesellschaft",
+     "titel": "Nach dem Fest: Schuldenberatung warnt vor Ratenkäufen",
+     "text": "Geschenke, Reisen, Festessen: Weihnachten belastet viele Haushaltskassen. Immer häufiger greifen Menschen deshalb zu Kleinkrediten oder zum Modell „Buy now, pay later“. Die Schuldenberatung des Fonds Soziales Wien beobachtet, dass sich auch kleine Raten rasch zu größeren Belastungen summieren. Gefährlich sei gerade die unkomplizierte Abwicklung, weil sie zu spontanen Käufen verleite.\n\nSeit November fallen solche Angebote unter das Kreditrecht. Auch bei Beträgen unter 200 Euro muss seither ein Warnhinweis stehen, dass eine Kreditaufnahme Geld kostet. Für die Expertin Jennifer Holawatsch ist das ein wichtiger Schritt für den Konsumentenschutz.\n\nErfahrungsgemäß steigt die Zahl der Anfragen nach den Feiertagen, denn im Jänner treffen Kreditkartenabrechnungen, Raten und laufende Rechnungen zusammen. Wer bereits Schulden hat, sollte sich zunächst in Ruhe einen Überblick über sämtliche Ausgaben verschaffen. Davon, alte Schulden mithilfe neuer Kredite zu begleichen, rät Holawatsch eher ab. Vor allem aber solle man den Kopf nicht in den Sand stecken, sondern sich rechtzeitig Hilfe holen.",
+     "vokabeln": [
+      {
+       "de": "die Rate",
+       "im_text": "Raten",
+       "erkl": "ein Teilbetrag, den man regelmäßig zahlt"
+      },
+      {
+       "de": "sich summieren",
+       "im_text": "summieren",
+       "erkl": "zusammen immer mehr werden"
+      },
+      {
+       "de": "die Abwicklung",
+       "im_text": "Abwicklung",
+       "erkl": "der Ablauf eines Geschäfts"
+      },
+      {
+       "de": "jemanden zu etwas verleiten",
+       "im_text": "verleite",
+       "erkl": "jemanden dazu bringen, etwas Unvernünftiges zu tun"
+      },
+      {
+       "de": "der Konsumentenschutz",
+       "im_text": "Konsumentenschutz",
+       "erkl": "Regeln, die Käufer schützen"
+      },
+      {
+       "de": "Schulden begleichen",
+       "im_text": "begleichen",
+       "erkl": "Schulden bezahlen"
+      },
+      {
+       "de": "den Kopf in den Sand stecken",
+       "im_text": "den Kopf nicht in den Sand stecken",
+       "erkl": "ein Problem ignorieren"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was gilt seit November?",
+       "optionen": [
+        "Ratenkäufe sind verboten.",
+        "Kredite unter 200 Euro sind gratis.",
+        "Auch bei kleinen Krediten ist ein Warnhinweis Pflicht."
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Holawatsch empfiehlt, alte Schulden mit neuen Krediten zu bezahlen.",
+       "richtig": false,
+       "erkl": "Sie rät davon eher ab."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Nach den Feiertagen gibt es mehr Anfragen.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum ist die einfache Abwicklung gefährlich?",
+       "loesung": "Sie verleitet zu spontanen Käufen."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Wiederholung (20.12.)",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Wer in Raten zahlt, nimmt höhere Kosten in …",
+         "optionen": [
+          "Tonne",
+          "Kauf",
+          "Daumen"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Pi mal … gebe ich im Dezember doppelt so viel aus.",
+         "optionen": [
+          "Daumen",
+          "Kauf",
+          "Sand"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Mein Sparplan ist gescheitert, der ist für die …",
+         "optionen": [
+          "Rate",
+          "Kasse",
+          "Tonne"
+         ],
+         "richtig": 2
+        }
+       ],
+       "regel": "Wiederholung (20.12.): in Kauf nehmen; pi mal Daumen = ungefähr; für die Tonne = nutzlos (umgangssprachlich)"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Verben mit Präpositionen",
+       "anweisung": "Schreib die Präposition.",
+       "items": [
+        {
+         "text": "Die Beratung warnt ___ Kleinkrediten.",
+         "loesung": [
+          "vor"
+         ]
+        },
+        {
+         "text": "Das einfache System verleitet ___ spontanen Käufen.",
+         "loesung": [
+          "zu"
+         ]
+        },
+        {
+         "text": "Viele greifen ___ einem Kredit.",
+         "loesung": [
+          "zu"
+         ]
+        },
+        {
+         "text": "Expertinnen raten ___ neuen Schulden ab.",
+         "loesung": [
+          "von"
+         ]
+        }
+       ],
+       "regel": "warnen vor, verleiten zu, greifen zu, abraten von: alle + Dativ"
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wem …, der …",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "… das Geld fehlt, der sollte früh Hilfe suchen.",
+         "optionen": [
+          "Wer",
+          "Wen",
+          "Wem"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "… Schulden hat, der braucht einen Überblick.",
+         "optionen": [
+          "Wer",
+          "Wem",
+          "Wen"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "fehlen + Dativ → wem"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Rate",
+         "ein Teilbetrag, den man regelmäßig zahlt"
+        ],
+        [
+         "sich summieren",
+         "zusammen immer mehr werden"
+        ],
+        [
+         "die Abwicklung",
+         "der Ablauf eines Geschäfts"
+        ],
+        [
+         "jemanden zu etwas verleiten",
+         "jemanden dazu bringen, etwas Unvernünftiges zu tun"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Sollte „Buy now, pay later“ strenger geregelt werden?",
+      "Wo sollten junge Menschen den Umgang mit Geld lernen?",
+      "Ist es in deinem Umfeld ein Tabu, über Schulden zu sprechen?"
+     ]
+    },
+    {
+     "kategorie": "Kultur & Politik",
+     "titel": "Neujahrskonzert: Streit um einen russischen Dirigenten",
+     "text": "Wenige Tage vor dem Neujahrskonzert der Wiener Philharmoniker sorgt die Wahl des Dirigenten für Diskussionen. Am 1. Jänner steht der aus Nordossetien stammende Tugan Sokhiev am Pult. Der ukrainische Botschafter in Österreich, Wassyl Chymynez, hält es für berechtigt zu fragen, warum gerade ein von Wladimir Putin mehrfach ausgezeichneter Künstler das Konzert leitet. Medienberichten zufolge verzichtet ein öffentlich-rechtlicher ukrainischer Radiosender deshalb auf die Übertragung.\n\nPhilharmoniker-Vorstand Daniel Froschauer weist die Kritik zurück. Man suche Dirigenten nie nach ihrer Nationalität aus, und das Orchester wolle sich auf die Musik konzentrieren. Die vom Botschafter geforderte Stellungnahme werde es nicht geben.\n\nSokhiev hatte im März 2022 nach acht Jahren seinen Posten als Musikdirektor des Moskauer Bolschoi-Theaters zurückgelegt, und zwar aus Protest gegen den Angriff auf die Ukraine. Damals schrieb er, man verlange von ihm, eine kulturelle Tradition einer anderen vorzuziehen. Mit den Philharmonikern arbeitet er seit 2009 zusammen. Der Fall wirft somit erneut die Frage auf, inwieweit sich Kunst und Politik in Kriegszeiten trennen lassen.",
+     "vokabeln": [
+      {
+       "de": "am Pult stehen",
+       "im_text": "am Pult",
+       "erkl": "ein Orchester dirigieren"
+      },
+      {
+       "de": "berechtigt",
+       "im_text": "berechtigt",
+       "erkl": "mit gutem Grund, richtig"
+      },
+      {
+       "de": "auf etwas verzichten",
+       "im_text": "verzichtet",
+       "erkl": "etwas freiwillig nicht tun oder nehmen"
+      },
+      {
+       "de": "etwas zurückweisen",
+       "im_text": "weist",
+       "erkl": "sagen, dass etwas nicht stimmt"
+      },
+      {
+       "de": "die Stellungnahme",
+       "im_text": "Stellungnahme",
+       "erkl": "die offizielle Meinung zu einem Thema"
+      },
+      {
+       "de": "etwas einer Sache vorziehen",
+       "im_text": "vorzuziehen",
+       "erkl": "etwas lieber mögen oder wichtiger finden"
+      },
+      {
+       "de": "inwieweit",
+       "im_text": "inwieweit",
+       "erkl": "bis zu welchem Punkt"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie reagiert das Orchester auf die Forderung des Botschafters?",
+       "optionen": [
+        "Es ersetzt den Dirigenten.",
+        "Es gibt keine Stellungnahme ab.",
+        "Es sagt das Konzert ab."
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Sokhiev hat seinen Posten in Moskau 2022 zurückgelegt.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Sokhiev dirigiert die Philharmoniker zum ersten Mal.",
+       "richtig": false,
+       "erkl": "Er arbeitet seit 2009 mit ihnen zusammen."
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum verzichtet der ukrainische Sender auf die Übertragung?",
+       "loesung": "wegen der Kritik an dem von Putin ausgezeichneten Dirigenten"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Genitiv-Präpositionen",
+       "anweisung": "Schreib den richtigen Artikel.",
+       "items": [
+        {
+         "text": "Trotz ___ Kritik findet das Konzert statt. (die Kritik)",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "Wegen ___ Krieges gab er seinen Posten auf. (der Krieg)",
+         "loesung": [
+          "des"
+         ]
+        },
+        {
+         "text": "Anlässlich ___ Jahreswechsels spielt das Orchester in Wien. (der Jahreswechsel)",
+         "loesung": [
+          "des"
+         ]
+        }
+       ],
+       "regel": "trotz, wegen, anlässlich + Genitiv"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Verben mit Präpositionen",
+       "anweisung": "Schreib die Präposition.",
+       "items": [
+        {
+         "text": "Der Sender verzichtet ___ die Übertragung.",
+         "loesung": [
+          "auf"
+         ]
+        },
+        {
+         "text": "Das Orchester konzentriert sich ___ die Musik.",
+         "loesung": [
+          "auf"
+         ]
+        },
+        {
+         "text": "Sokhiev protestierte ___ den Angriff.",
+         "loesung": [
+          "gegen"
+         ]
+        },
+        {
+         "text": "Der Botschafter bat ___ eine Stellungnahme.",
+         "loesung": [
+          "um"
+         ]
+        }
+       ],
+       "regel": "verzichten auf, sich konzentrieren auf, protestieren gegen, bitten um: alle + Akkusativ"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "am Pult stehen",
+         "ein Orchester dirigieren"
+        ],
+        [
+         "berechtigt",
+         "mit gutem Grund, richtig"
+        ],
+        [
+         "auf etwas verzichten",
+         "etwas freiwillig nicht tun oder nehmen"
+        ],
+        [
+         "etwas zurückweisen",
+         "sagen, dass etwas nicht stimmt"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Müssen sich Künstlerinnen und Künstler politisch äußern?",
+      "Ist es fair, Menschen nach ihrer Herkunft zu beurteilen?",
+      "Wann sollte ein Sender auf eine Übertragung verzichten?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-21",
    "nachrichten": [
     {
@@ -1808,922 +2680,6 @@ window.NACHRICHTEN = {
       "Welche Winter- oder Lichterfeste kennst du aus deiner Kultur?",
       "Sind religiöse Feste in einer säkularen Gesellschaft noch wichtig? Warum (nicht)?",
       "Wie gehst du mit den dunklen Wintermonaten um?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-14",
-   "nachrichten": [
-    {
-     "kategorie": "Europa",
-     "titel": "Neue Euro-Banknoten: Kultur oder Natur?",
-     "text": "Am Montagabend lüftet die Europäische Zentralbank (EZB) ein lange gehütetes Geheimnis: In Frankfurt präsentiert Präsidentin Christine Lagarde das Design der künftigen Euro-Banknoten. Die Präsentation beginnt um 17:30 Uhr und wird live im Internet übertragen. Welche Motive genau auf den Scheinen zu sehen sein werden, war bis zuletzt offiziell nicht bekannt.\n\nDer Entscheidung ging ein mehrjähriger Prozess voraus. Am Ende standen zwei Themen zur Wahl – „Europäische Kultur“ sowie „Flüsse und Vögel“ –, zu denen es jeweils fünf Entwürfe gab. Fast zehn Millionen Bürgerinnen und Bürger beteiligten sich an einer Online-Umfrage, deren Ergebnis in die Auswahl einfloss.\n\nInhaltlich verfolgt die EZB zwei Ziele: Zusätzliche Sicherheitsmerkmale sollen es Kriminellen noch schwerer machen, Falschgeld herzustellen. Zugleich sollen die Scheine haltbarer werden und damit die Umwelt weniger belasten. Bis die neuen Noten tatsächlich im Portemonnaie landen, vergeht allerdings Zeit: Sie werden erst ab Anfang der 2030er-Jahre schrittweise in Umlauf gebracht. Die bisherigen Scheine behalten ihre Gültigkeit und müssen nicht umgetauscht werden.",
-     "vokabeln": [
-      {
-       "de": "lüften",
-       "im_text": "lüftet",
-       "erkl": "hier: etwas Geheimes bekannt machen"
-      },
-      {
-       "de": "künftig",
-       "im_text": "künftigen",
-       "erkl": "in der Zukunft"
-      },
-      {
-       "de": "vorausgehen",
-       "im_text": "ging ein mehrjähriger Prozess voraus",
-       "erkl": "vorher passieren"
-      },
-      {
-       "de": "der Entwurf",
-       "im_text": "Entwürfe",
-       "erkl": "eine erste Version eines Plans oder Bildes"
-      },
-      {
-       "de": "einfließen",
-       "im_text": "einfloss",
-       "erkl": "ein Teil von etwas werden und es beeinflussen"
-      },
-      {
-       "de": "haltbar",
-       "im_text": "haltbarer",
-       "erkl": "so, dass es lange nicht kaputtgeht"
-      },
-      {
-       "de": "belasten",
-       "im_text": "belasten",
-       "erkl": "Probleme oder Schaden verursachen"
-      },
-      {
-       "de": "die Gültigkeit",
-       "im_text": "Gültigkeit",
-       "erkl": "der Zustand, dass etwas offiziell gilt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Welche Rolle spielte die Online-Umfrage?",
-       "optionen": [
-        "Sie entschied allein über das Design.",
-        "Ihr Ergebnis floss in die Auswahl ein.",
-        "Sie findet erst nach der Präsentation statt."
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die neuen Scheine sollen weniger lange halten als die alten.",
-       "richtig": false,
-       "erkl": "Sie sollen haltbarer werden."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die neuen Scheine kommen ab Anfang der 2030er-Jahre schrittweise in Umlauf.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Welche zwei Ziele verfolgt die EZB mit den neuen Scheinen?",
-       "loesung": "Mehr Schutz vor Falschgeld und eine längere Haltbarkeit, die die Umwelt weniger belastet."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präposition",
-       "anweisung": "Schreib die Präposition.",
-       "items": [
-        {
-         "text": "Fast zehn Millionen beteiligten sich ___ der Umfrage.",
-         "loesung": [
-          "an"
-         ]
-        },
-        {
-         "text": "Die Jury hat sich ___ ein Thema entschieden.",
-         "loesung": [
-          "für"
-         ]
-        },
-        {
-         "text": "Viele Menschen sorgen sich ___ die Zukunft des Bargelds.",
-         "loesung": [
-          "um"
-         ]
-        },
-        {
-         "text": "Manche beschweren sich ___ die lange Wartezeit.",
-         "loesung": [
-          "über"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (05.12.): sich sorgen um, sich beschweren über. Viele Verben haben eine feste Präposition. Lerne sie immer zusammen mit dem Verb und dem Kasus."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen mit Genitiv",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Trotz … Kritik hält die EZB am Bargeld fest.",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Während … Präsentation spricht Lagarde.",
-         "optionen": [
-          "die",
-          "der"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Wegen … neuen Sicherheitsmerkmale ist Fälschen schwerer.",
-         "optionen": [
-          "den",
-          "der"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Innerhalb … nächsten Jahrzehnts kommen die Scheine.",
-         "optionen": [
-          "des",
-          "dem"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "wegen, trotz, während, innerhalb, aufgrund, mithilfe + Genitiv: wegen des Gipfels, trotz der Kritik."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Nominalisierung",
-       "anweisung": "Bilde das Nomen mit Artikel.",
-       "items": [
-        {
-         "text": "gültig → die ___",
-         "loesung": [
-          "Gültigkeit"
-         ]
-        },
-        {
-         "text": "haltbar → die ___",
-         "loesung": [
-          "Haltbarkeit"
-         ]
-        },
-        {
-         "text": "entscheiden → die ___",
-         "loesung": [
-          "Entscheidung"
-         ]
-        },
-        {
-         "text": "sicher → die ___",
-         "loesung": [
-          "Sicherheit"
-         ]
-        }
-       ],
-       "regel": "-heit/-keit/-ung machen aus Adjektiven und Verben feminine Nomen. -keit steht oft nach -bar, -ig, -lich."
-      }
-     ],
-     "diskussion": [
-      "Sollte Europa stärker auf Bargeld oder auf digitale Zahlungen setzen? Begründe deine Meinung.",
-      "Welche europäische Persönlichkeit hätte einen Platz auf einem Geldschein verdient?",
-      "Wie sinnvoll ist es, Bürgerinnen und Bürger an solchen Entscheidungen zu beteiligen?"
-     ]
-    },
-    {
-     "kategorie": "Welt",
-     "titel": "G20-Gipfel in Miami: Bühne für Trump, Test für die Diplomatie",
-     "text": "Am Montag und Dienstag treffen sich in Miami die Staats- und Regierungschefs der G20, eines Zusammenschlusses von 19 großen Industrie- und Schwellenländern sowie der Europäischen Union und der Afrikanischen Union. Da die USA in diesem Jahr den Vorsitz innehaben, fungiert Präsident Donald Trump als Gastgeber – Tagungsort ist ausgerechnet sein eigenes Golfresort in Doral.\n\nFür Diskussionen sorgt auch die Gästeliste: Südafrika, das die G20 im vergangenen Jahr selbst geleitet hatte, ist auf Trumps Entscheidung hin nicht eingeladen. Mit Spannung erwartet wird dagegen ein mögliches Treffen zwischen Trump und Chinas Präsident Xi Jinping. Bundeskanzler Friedrich Merz rief Xi im Vorfeld dazu auf, wegen des Kriegs in der Ukraine Druck auf Russland auszuüben.\n\nAm Ende soll eine gemeinsame Abschlusserklärung stehen, über die die Unterhändler bereits in den vergangenen Tagen in Miami verhandelt haben. Ob alle Staaten sie unterschreiben, ist offen. Die Bewohnerinnen und Bewohner Miamis spüren den Gipfel vor allem im Alltag: Wegen umfangreicher Sicherheitsvorkehrungen sind bis Mittwoch zahlreiche Straßen gesperrt.",
-     "vokabeln": [
-      {
-       "de": "der Zusammenschluss",
-       "im_text": "Zusammenschlusses",
-       "erkl": "eine Gruppe, die sich verbunden hat"
-      },
-      {
-       "de": "den Vorsitz innehaben",
-       "im_text": "innehaben",
-       "erkl": "die Leitung haben"
-      },
-      {
-       "de": "fungieren als",
-       "im_text": "fungiert",
-       "erkl": "eine bestimmte Rolle haben"
-      },
-      {
-       "de": "ausgerechnet",
-       "im_text": "ausgerechnet",
-       "erkl": "überraschenderweise gerade das"
-      },
-      {
-       "de": "im Vorfeld",
-       "im_text": "Vorfeld",
-       "erkl": "vor einem Ereignis"
-      },
-      {
-       "de": "die Abschlusserklärung",
-       "im_text": "Abschlusserklärung",
-       "erkl": "ein gemeinsamer Text am Ende eines Treffens"
-      },
-      {
-       "de": "der Unterhändler",
-       "im_text": "Unterhändler",
-       "erkl": "eine Person, die für ein Land verhandelt"
-      },
-      {
-       "de": "die Sicherheitsvorkehrung",
-       "im_text": "Sicherheitsvorkehrungen",
-       "erkl": "eine Maßnahme zum Schutz"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Warum ist Südafrika nicht dabei?",
-       "optionen": [
-        "Es hat selbst abgesagt.",
-        "Trump hat es nicht eingeladen.",
-        "Es ist kein Mitglied der G20."
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Südafrika hatte im vergangenen Jahr den G20-Vorsitz.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Merz forderte Xi auf, Russland zu unterstützen.",
-       "richtig": false,
-       "erkl": "Er forderte ihn auf, Druck auf Russland auszuüben."
-      },
-      {
-       "typ": "offen",
-       "frage": "Was soll am Ende des Gipfels stehen?",
-       "loesung": "Eine gemeinsame Abschlusserklärung."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen mit Genitiv",
-       "anweisung": "Welche Präposition passt?",
-       "items": [
-        {
-         "text": "… des Gipfels sind viele Straßen gesperrt.",
-         "optionen": [
-          "Wegen",
-          "Trotz"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "… der Kritik findet das Treffen im Golfresort statt.",
-         "optionen": [
-          "Wegen",
-          "Trotz"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "… der zwei Tage verhandeln die Chefs.",
-         "optionen": [
-          "Trotz",
-          "Während"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "… der Stadt gibt es viele Umleitungen.",
-         "optionen": [
-          "Innerhalb",
-          "Wegen"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "wegen, trotz, während, innerhalb, aufgrund, mithilfe + Genitiv: wegen des Gipfels, trotz der Kritik."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "gegenüber",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Merz ist China ___ kritisch.",
-         "loesung": [
-          "gegenüber"
-         ]
-        },
-        {
-         "text": "Trump verhält sich Südafrika ___ ablehnend.",
-         "loesung": [
-          "gegenüber"
-         ]
-        },
-        {
-         "text": "Mir ___ war der Diplomat sehr freundlich.",
-         "loesung": [
-          "gegenüber"
-         ]
-        }
-       ],
-       "regel": "gegenüber + Dativ. Bei Pronomen steht es immer nach dem Pronomen (ihm gegenüber), bei Namen oft auch (China gegenüber)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präposition",
-       "anweisung": "Schreib die Präposition.",
-       "items": [
-        {
-         "text": "Merz rief Xi ___ auf, Druck auszuüben. (aufrufen zu → da + zu)",
-         "loesung": [
-          "dazu"
-         ]
-        },
-        {
-         "text": "Xi soll Druck ___ Russland ausüben.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Die Unterhändler verhandeln ___ eine Erklärung.",
-         "loesung": [
-          "über"
-         ]
-        },
-        {
-         "text": "Die Gästeliste sorgt ___ Diskussionen.",
-         "loesung": [
-          "für"
-         ]
-        }
-       ],
-       "regel": "Viele Verben haben eine feste Präposition. Lerne sie immer zusammen mit dem Verb und dem Kasus."
-      }
-     ],
-     "diskussion": [
-      "Ist es problematisch, wenn ein Gipfel im privaten Hotel des Gastgebers stattfindet?",
-      "Können Treffen wie die G20 Konflikte wirklich lösen oder sind sie vor allem symbolisch?"
-     ]
-    },
-    {
-     "kategorie": "Gesundheit",
-     "titel": "Krankenkassen 2027: Elf Kassen werden günstiger",
-     "text": "Für viele gesetzlich Versicherte gibt es zum Jahreswechsel eine gute Nachricht: Nach einer Recherche der Stiftung Warentest wollen elf gesetzliche Krankenkassen ihren Beitragssatz zum 1. Januar 2027 senken. 32 weitere Kassen planen, ihn stabil zu halten. Auch große Kassen wie die Techniker Krankenkasse, die Barmer und die DAK wollen ihre Beiträge nicht erhöhen; die endgültigen Beschlüsse stehen bei einigen Kassen allerdings noch aus.\n\nMöglich macht das vor allem ein Sparpaket der Bundesregierung, das Ausgaben im Gesundheitswesen begrenzt. Das Gesundheitsministerium hat den durchschnittlichen Zusatzbeitrag für 2027 auf 2,9 Prozent festgelegt.\n\nGanz ohne Mehrbelastung kommen allerdings nicht alle davon: Wer gut verdient, muss sich trotzdem auf höhere Abgaben einstellen, weil die Einkommensgrenze, bis zu der Beiträge fällig werden, steigt. Verbraucherschützer raten deshalb, die Beiträge der Kassen zu vergleichen. Dabei sollte man nicht nur auf den Preis achten, sondern auch auf Zusatzleistungen und Service. Ein Kassenwechsel ist in der Regel unkompliziert. Rentnerinnen und Rentner spüren Änderungen übrigens erst zwei Monate später.",
-     "vokabeln": [
-      {
-       "de": "gesetzlich versichert",
-       "im_text": "gesetzlich Versicherte",
-       "erkl": "Mitglied in einer Krankenkasse, die das Gesetz regelt"
-      },
-      {
-       "de": "der Beitragssatz",
-       "im_text": "Beitragssatz",
-       "erkl": "der Prozentsatz vom Lohn, den man an die Kasse zahlt"
-      },
-      {
-       "de": "ausstehen",
-       "im_text": "stehen bei einigen Kassen allerdings noch aus",
-       "erkl": "hier: noch nicht passiert sein"
-      },
-      {
-       "de": "das Sparpaket",
-       "im_text": "Sparpaket",
-       "erkl": "mehrere Maßnahmen, mit denen man Geld spart"
-      },
-      {
-       "de": "die Mehrbelastung",
-       "im_text": "Mehrbelastung",
-       "erkl": "zusätzliche Kosten"
-      },
-      {
-       "de": "fällig werden",
-       "im_text": "fällig",
-       "erkl": "bezahlt werden müssen"
-      },
-      {
-       "de": "der Verbraucherschützer",
-       "im_text": "Verbraucherschützer",
-       "erkl": "eine Person oder Organisation, die Kunden berät und schützt"
-      },
-      {
-       "de": "die Zusatzleistung",
-       "im_text": "Zusatzleistungen",
-       "erkl": "ein Angebot zusätzlich zum Normalen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Kassen wollen ihren Beitrag senken?",
-       "optionen": [
-        "32",
-        "elf",
-        "alle"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der durchschnittliche Zusatzbeitrag für 2027 liegt bei 2,9 Prozent.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Gutverdienende zahlen 2027 auf jeden Fall weniger.",
-       "richtig": false,
-       "erkl": "Sie müssen sich auf höhere Abgaben einstellen, weil die Einkommensgrenze steigt."
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum müssen Gutverdienende trotzdem mehr zahlen?",
-       "loesung": "Weil die Einkommensgrenze, bis zu der Beiträge fällig werden, steigt."
-      },
-      {
-       "typ": "offen",
-       "frage": "Was raten Verbraucherschützer?",
-       "loesung": "Die Beiträge zu vergleichen und auch auf Zusatzleistungen und Service zu achten."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präposition",
-       "anweisung": "Schreib die Präposition.",
-       "items": [
-        {
-         "text": "Man sollte ___ Zusatzleistungen achten.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Gutverdienende müssen sich ___ höhere Abgaben einstellen.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Verbraucherschützer raten ___ einem Vergleich.",
-         "loesung": [
-          "zu"
-         ]
-        },
-        {
-         "text": "Viele beschweren sich ___ die hohen Beiträge.",
-         "loesung": [
-          "über"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (05.12.): sich beschweren über + Akk. Viele Verben haben eine feste Präposition. Lerne sie immer zusammen mit dem Verb und dem Kasus."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wer, wem oder wen?",
-       "anweisung": "Wähle das richtige Fragewort.",
-       "items": [
-        {
-         "text": "… die Kasse zu teuer ist, der sollte wechseln.",
-         "optionen": [
-          "Wer",
-          "Wem",
-          "Wen"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "… gut verdient, der zahlt mehr.",
-         "optionen": [
-          "Wer",
-          "Wem",
-          "Wen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "… man nicht kennt, den fragt man nicht um Rat.",
-         "optionen": [
-          "Wer",
-          "Wem",
-          "Wen"
-         ],
-         "richtig": 2
-        },
-        {
-         "text": "… man helfen kann, dem sollte man helfen.",
-         "optionen": [
-          "Wer",
-          "Wem",
-          "Wen"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Wer/Wem/Wen richtet sich nach dem Verb im ersten Satzteil: Wer gut verdient (Nominativ) … / Wem die Kasse zu teuer ist (Dativ) … / Wen man nicht kennt (Akkusativ) …"
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Präpositionen mit Genitiv",
-       "anweisung": "Schreib die passende Präposition.",
-       "items": [
-        {
-         "text": "___ des Sparpakets bleiben die Beiträge stabil. (Grund)",
-         "loesung": [
-          "Aufgrund",
-          "Wegen"
-         ]
-        },
-        {
-         "text": "___ der guten Nachricht zahlen manche mehr. (Gegensatz)",
-         "loesung": [
-          "Trotz"
-         ]
-        },
-        {
-         "text": "___ der nächsten Wochen entscheiden die Kassen. (Zeitraum)",
-         "loesung": [
-          "Innerhalb"
-         ]
-        }
-       ],
-       "regel": "wegen, trotz, während, innerhalb, aufgrund, mithilfe + Genitiv: wegen des Gipfels, trotz der Kritik."
-      }
-     ],
-     "diskussion": [
-      "Wie ist das Gesundheitssystem in deinem Herkunftsland im Vergleich zu Deutschland organisiert?",
-      "Ist es gerecht, dass Gutverdienende mehr für die Krankenversicherung zahlen?",
-      "Nach welchen Kriterien würdest du eine Krankenkasse auswählen?"
-     ]
-    },
-    {
-     "kategorie": "Gesellschaft & Wissenschaft",
-     "titel": "Archäologie: Was als Pilz galt, ist 750 Jahre altes Brot",
-     "text": "Seit Jahrzehnten finden Menschen im Amazonasgebiet dunkle, harte Klumpen im Boden. Lange wurden sie für Pilze gehalten – zu Unrecht, wie nun eine Studie in der Fachzeitschrift „Science“ zeigt. Ein Forschungsteam unter der Leitung der Archäologin Laura Furquim von der Universität São Paulo kommt zu dem Schluss, dass es sich um Brote handelt, die indigene Gemeinschaften hergestellt haben. Beteiligt war unter anderem das Max-Planck-Institut für Geoanthropologie.\n\nInsgesamt untersuchte das Team 44 Funde. Mithilfe der Radiokarbonmethode ließ sich ihr Alter bestimmen: Die ältesten Brote stammen aus der Zeit um 1200 und sind damit rund 750 Jahre alt, die jüngsten vermutlich aus der ersten Hälfte des 20. Jahrhunderts. Durch eine Analyse der enthaltenen Stärke konnten die Forschenden zudem die Zutaten rekonstruieren, darunter Maniok, Mais und Palmfrüchte.\n\nMitautor ist der indigene Archäologe Carlos Augusto da Silva. Die Ergebnisse werfen ein neues Licht auf die Ernährung und das Wissen indigener Gemeinschaften im Amazonas.",
-     "vokabeln": [
-      {
-       "de": "zu Unrecht",
-       "im_text": "zu Unrecht",
-       "erkl": "falsch, ohne guten Grund"
-      },
-      {
-       "de": "zu dem Schluss kommen",
-       "im_text": "Schluss",
-       "erkl": "nach dem Überlegen ein Ergebnis haben"
-      },
-      {
-       "de": "beteiligt sein",
-       "im_text": "Beteiligt",
-       "erkl": "mitmachen, dabei sein"
-      },
-      {
-       "de": "die Radiokarbonmethode",
-       "im_text": "Radiokarbonmethode",
-       "erkl": "eine Methode, mit der man das Alter von organischem Material misst"
-      },
-      {
-       "de": "enthalten",
-       "im_text": "enthaltenen",
-       "erkl": "in etwas drin sein"
-      },
-      {
-       "de": "die Zutat",
-       "im_text": "Zutaten",
-       "erkl": "ein Lebensmittel, das man zum Kochen oder Backen braucht"
-      },
-      {
-       "de": "rekonstruieren",
-       "im_text": "rekonstruieren",
-       "erkl": "aus Informationen herausfinden, wie etwas früher war"
-      },
-      {
-       "de": "ein neues Licht werfen auf",
-       "im_text": "Licht",
-       "erkl": "eine Sache neu und anders zeigen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer leitete das Forschungsteam?",
-       "optionen": [
-        "Carlos Augusto da Silva",
-        "Laura Furquim",
-        "das Max-Planck-Institut allein"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Alle Brote stammen aus der Zeit um 1200.",
-       "richtig": false,
-       "erkl": "Die jüngsten stammen vermutlich aus der ersten Hälfte des 20. Jahrhunderts."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Mit einer Analyse der Stärke wurden die Zutaten bestimmt.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Welche Zutaten konnte das Team nachweisen?",
-       "loesung": "Unter anderem Maniok, Mais und Palmfrüchte."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präposition",
-       "anweisung": "Schreib die Präposition.",
-       "items": [
-        {
-         "text": "Lange hielt man die Klumpen ___ Pilze.",
-         "loesung": [
-          "für"
-         ]
-        },
-        {
-         "text": "Das Team kommt ___ dem Schluss, dass es Brot ist.",
-         "loesung": [
-          "zu"
-         ]
-        },
-        {
-         "text": "Es handelt sich ___ Brote.",
-         "loesung": [
-          "um"
-         ]
-        },
-        {
-         "text": "Das Institut war ___ der Studie beteiligt.",
-         "loesung": [
-          "an"
-         ]
-        }
-       ],
-       "regel": "Viele Verben haben eine feste Präposition. Lerne sie immer zusammen mit dem Verb und dem Kasus."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen mit Genitiv",
-       "anweisung": "Welche Präposition passt?",
-       "items": [
-        {
-         "text": "… der Radiokarbonmethode wurde das Alter bestimmt.",
-         "optionen": [
-          "Mithilfe",
-          "Trotz"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "… ihres Aussehens hielt man die Brote für Pilze.",
-         "optionen": [
-          "Innerhalb",
-          "Aufgrund"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "… der Proben fanden sich Spuren von Mais.",
-         "optionen": [
-          "Innerhalb",
-          "Trotz"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "… vieler Funde blieb das Rätsel lange ungelöst.",
-         "optionen": [
-          "Wegen",
-          "Trotz"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "wegen, trotz, während, innerhalb, aufgrund, mithilfe + Genitiv: wegen des Gipfels, trotz der Kritik."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Nominalisierung",
-       "anweisung": "Bilde das Nomen mit Artikel.",
-       "items": [
-        {
-         "text": "untersuchen → die ___",
-         "loesung": [
-          "Untersuchung"
-         ]
-        },
-        {
-         "text": "beteiligen → die ___",
-         "loesung": [
-          "Beteiligung"
-         ]
-        },
-        {
-         "text": "zusammenarbeiten → die ___",
-         "loesung": [
-          "Zusammenarbeit"
-         ]
-        },
-        {
-         "text": "ernähren → die ___",
-         "loesung": [
-          "Ernährung"
-         ]
-        }
-       ],
-       "regel": "Die meisten Nomen auf -ung sind feminin. Ausnahme ohne -ung: zusammenarbeiten → die Zusammenarbeit."
-      }
-     ],
-     "diskussion": [
-      "Warum wurde das Wissen indigener Gemeinschaften lange übersehen?",
-      "Welche Rolle spielt Brot in deiner Kultur oder deiner Familie?"
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Geminiden: Ein Sternschnuppenstrom mit Rätseln",
-     "text": "Wer in diesen Nächten bei klarem Himmel nach oben blickt, hat gute Chancen, zahlreiche Sternschnuppen zu sehen. Der Meteorstrom der Geminiden erreicht jedes Jahr Mitte Dezember seinen Höhepunkt; dieses Jahr fiel das Maximum auf die Nacht von Sonntag auf Montag. Unter idealen Bedingungen – fernab von Lichtverschmutzung und bei geringer Störung durch den Mond – sind bis zu 150 Meteore pro Stunde möglich.\n\nUngewöhnlich ist die Herkunft des Stroms: Während die meisten Meteorströme auf Kometen zurückgehen, stammen die Geminiden vermutlich vom Asteroiden (3200) Phaethon. Ihren Namen verdanken sie dem Sternbild Zwillinge (lateinisch: Gemini), aus dem sie zu kommen scheinen.\n\nWie viel es über die Teilchen noch zu lernen gibt, zeigt eine aktuelle Untersuchung tschechischer Astronomen. Sie werteten die Bahn eines einzelnen Geminiden-Meteors detailliert aus und stellten fest, dass er beim Eintritt in die Erdatmosphäre auffallend stark abgebremst wurde. Die Ergebnisse veröffentlichten sie in der Fachzeitschrift „Astronomy & Astrophysics“.",
-     "vokabeln": [
-      {
-       "de": "blicken",
-       "im_text": "blickt",
-       "erkl": "schauen"
-      },
-      {
-       "de": "fernab von",
-       "im_text": "fernab",
-       "erkl": "weit weg von"
-      },
-      {
-       "de": "die Lichtverschmutzung",
-       "im_text": "Lichtverschmutzung",
-       "erkl": "zu viel künstliches Licht in der Nacht"
-      },
-      {
-       "de": "zurückgehen auf",
-       "im_text": "zurückgehen",
-       "erkl": "seinen Ursprung in etwas haben"
-      },
-      {
-       "de": "verdanken",
-       "im_text": "verdanken",
-       "erkl": "etwas wegen einer Person oder Sache haben"
-      },
-      {
-       "de": "auswerten",
-       "im_text": "werteten",
-       "erkl": "Daten genau analysieren"
-      },
-      {
-       "de": "feststellen",
-       "im_text": "stellten fest",
-       "erkl": "herausfinden, bemerken"
-      },
-      {
-       "de": "auffallend",
-       "im_text": "auffallend",
-       "erkl": "deutlich; so, dass man es bemerkt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Woher stammen die Geminiden vermutlich?",
-       "optionen": [
-        "von einem Kometen",
-        "vom Asteroiden Phaethon",
-        "vom Mond"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die meisten Meteorströme gehen auf Kometen zurück.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Lichtverschmutzung verbessert die Sicht auf Sternschnuppen.",
-       "richtig": false,
-       "erkl": "Ideale Bedingungen gibt es fernab von Lichtverschmutzung."
-      },
-      {
-       "typ": "offen",
-       "frage": "Was haben die tschechischen Astronomen festgestellt?",
-       "loesung": "Dass ein Geminiden-Meteor beim Eintritt in die Atmosphäre auffallend stark abgebremst wurde."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präposition",
-       "anweisung": "Schreib die Präposition.",
-       "items": [
-        {
-         "text": "Die meisten Meteorströme gehen ___ Kometen zurück.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Ich interessiere mich ___ Astronomie.",
-         "loesung": [
-          "für"
-         ]
-        },
-        {
-         "text": "Die Zeitung berichtet ___ die neue Studie.",
-         "loesung": [
-          "über"
-         ]
-        },
-        {
-         "text": "Viele Kinder träumen ___ einer Reise ins All.",
-         "loesung": [
-          "von"
-         ]
-        }
-       ],
-       "regel": "Viele Verben haben eine feste Präposition. Lerne sie immer zusammen mit dem Verb und dem Kasus."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "gegenüber",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Den Sternen ___ wirkt die Erde winzig.",
-         "loesung": [
-          "gegenüber"
-         ]
-        },
-        {
-         "text": "Er ist mir ___ immer sehr offen.",
-         "loesung": [
-          "gegenüber"
-         ]
-        },
-        {
-         "text": "Ihr ___ habe ich nichts gesagt.",
-         "loesung": [
-          "gegenüber"
-         ]
-        }
-       ],
-       "regel": "gegenüber + Dativ. Bei Pronomen steht es immer nach dem Pronomen (ihm gegenüber), bei Namen oft auch (China gegenüber)."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wer oder wem?",
-       "anweisung": "Wähle das richtige Fragewort.",
-       "items": [
-        {
-         "text": "… ein klarer Himmel wichtig ist, der sollte aufs Land fahren.",
-         "optionen": [
-          "Wer",
-          "Wem"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "… früh aufsteht, der sieht mehr.",
-         "optionen": [
-          "Wer",
-          "Wem"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "… die Kälte nichts ausmacht, der bleibt lange draußen.",
-         "optionen": [
-          "Wer",
-          "Wem"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Wer/Wem/Wen richtet sich nach dem Verb im ersten Satzteil: Wer gut verdient (Nominativ) … / Wem die Kasse zu teuer ist (Dativ) … / Wen man nicht kennt (Akkusativ) …"
-      }
-     ],
-     "diskussion": [
-      "Sollten Städte nachts weniger Licht nutzen, um Lichtverschmutzung zu verringern?",
-      "Welche Rolle spielt der Sternenhimmel in Religion und Kultur?"
      ]
     }
    ]

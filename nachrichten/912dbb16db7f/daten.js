@@ -4,6 +4,1666 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-27",
+   "nachrichten": [
+    {
+     "kategorie": "Politik",
+     "titel": "Serbien wählt einen neuen Präsidenten",
+     "text": "Heute wählen die Menschen in Serbien einen neuen Präsidenten. Der Favorit ist Radomir Saicic. Er ist Professor für Chemie und Kandidat der Studentenliste. Diese Liste hat Ende Oktober schon die Parlamentswahl gewonnen. Vorher hat die Partei von Aleksandar Vučić viele Jahre lang regiert. Sie nimmt heute nicht an der Wahl teil.\n\nDer Präsident hat in Serbien nicht sehr viel Macht. Trotzdem ist der Tag wichtig, weil das Volk ihn direkt wählt. Auch eine neue Regierung gibt es noch nicht.",
+     "vokabeln": [
+      {
+       "de": "der Favorit",
+       "im_text": "Favorit",
+       "erkl": "Viele glauben, dass diese Person gewinnt."
+      },
+      {
+       "de": "der Kandidat",
+       "im_text": "Kandidat",
+       "erkl": "Diese Person möchte gewählt werden."
+      },
+      {
+       "de": "regieren",
+       "im_text": "regiert",
+       "erkl": "ein Land leiten"
+      },
+      {
+       "de": "an etwas teilnehmen",
+       "im_text": "nimmt",
+       "erkl": "bei etwas mitmachen"
+      },
+      {
+       "de": "die Macht",
+       "im_text": "Macht",
+       "erkl": "Wer sie hat, kann viel entscheiden."
+      },
+      {
+       "de": "das Volk",
+       "im_text": "Volk",
+       "erkl": "alle Menschen in einem Land"
+      },
+      {
+       "de": "die Regierung",
+       "im_text": "Regierung",
+       "erkl": "die Gruppe von Politikern, die das Land leitet"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was hat die Studentenliste im Oktober gewonnen?",
+       "optionen": [
+        "die Präsidentenwahl",
+        "einen Preis für Chemie",
+        "die Parlamentswahl"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Partei von Vučić nimmt heute an der Wahl teil.",
+       "richtig": false,
+       "erkl": "Sie nimmt nicht teil."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Volk wählt den Präsidenten direkt.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was ist Radomir Saicic von Beruf?",
+       "loesung": "Professor für Chemie"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "werden",
+       "anweisung": "Schreib die richtige Form von „werden“.",
+       "items": [
+        {
+         "text": "Wer ___ heute Präsident?",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Die Studenten hoffen: Wir ___ stärker.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "Ich ___ nervös vor einer Wahl.",
+         "loesung": [
+          "werde"
+         ]
+        },
+        {
+         "text": "Und du? ___ du auch nervös?",
+         "loesung": [
+          "Wirst"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (15.11.): ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "weil oder deswegen?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Der Tag ist wichtig, … das Volk den Präsidenten wählt.",
+         "optionen": [
+          "deswegen",
+          "weil"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Heute ist Wahl, … gehen viele Menschen ins Wahllokal.",
+         "optionen": [
+          "deswegen",
+          "weil"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Viele wählen Saicic, … sie etwas Neues wollen.",
+         "optionen": [
+          "deswegen",
+          "weil"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "weil → Verb am Ende. deswegen → Verb sofort danach."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Favorit",
+         "Viele glauben, dass diese Person gewinnt."
+        ],
+        [
+         "der Kandidat",
+         "Diese Person möchte gewählt werden."
+        ],
+        [
+         "regieren",
+         "ein Land leiten"
+        ],
+        [
+         "an etwas teilnehmen",
+         "bei etwas mitmachen"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was ist für dich bei einem Politiker wichtig?",
+      "Sollen junge Menschen mehr in der Politik machen?"
+     ]
+    },
+    {
+     "kategorie": "Kultur",
+     "titel": "„Tatort“: Bibi und Moritz hören auf",
+     "text": "Der „Tatort“ ist eine sehr bekannte Krimi-Serie. Viele Menschen in Österreich, Deutschland und der Schweiz sehen sie am Sonntag. Heute Abend ermitteln Bibi Fellner und Moritz Eisner zum letzten Mal in Wien. 15 Jahre lang haben sie zusammengearbeitet und 39 Fälle gelöst.\n\nDer letzte Film beginnt ohne Leiche. Die beiden suchen eine Ledertasche mit 500.000 Euro. Jemand hat sie gestohlen. Ab 2027 gibt es in Wien ein neues Team: Miriam Fussenegger und Laurence Rupp.",
+     "vokabeln": [
+      {
+       "de": "ermitteln",
+       "im_text": "ermitteln",
+       "erkl": "Die Polizei sucht Antworten: Wer war es?"
+      },
+      {
+       "de": "der Fall",
+       "im_text": "Fälle",
+       "erkl": "eine Aufgabe für die Polizei"
+      },
+      {
+       "de": "lösen",
+       "im_text": "gelöst",
+       "erkl": "die richtige Antwort finden"
+      },
+      {
+       "de": "die Leiche",
+       "im_text": "Leiche",
+       "erkl": "ein toter Mensch"
+      },
+      {
+       "de": "das Leder",
+       "im_text": "Ledertasche",
+       "erkl": "Material aus Tierhaut, zum Beispiel für Schuhe"
+      },
+      {
+       "de": "stehlen",
+       "im_text": "gestohlen",
+       "erkl": "etwas nehmen, was einem nicht gehört"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie lange haben Bibi und Moritz zusammengearbeitet?",
+       "optionen": [
+        "15 Jahre",
+        "27 Jahre",
+        "39 Jahre"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der letzte Film beginnt mit einer Leiche.",
+       "richtig": false,
+       "erkl": "Er beginnt ohne Leiche."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Ab 2027 ermittelt in Wien ein neues Team.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was ist in der Tasche?",
+       "loesung": "500.000 Euro"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Schreib das Partizip.",
+       "items": [
+        {
+         "text": "Bibi und Moritz haben 39 Fälle ___. (lösen)",
+         "loesung": [
+          "gelöst"
+         ]
+        },
+        {
+         "text": "Jemand hat die Tasche ___. (stehlen)",
+         "loesung": [
+          "gestohlen"
+         ]
+        },
+        {
+         "text": "Sie haben 15 Jahre zusammen ___. (arbeiten)",
+         "loesung": [
+          "gearbeitet"
+         ]
+        },
+        {
+         "text": "Ich habe die Serie gern ___. (sehen)",
+         "loesung": [
+          "gesehen"
+         ]
+        }
+       ],
+       "regel": "Perfekt = haben/sein + Partizip am Satzende."
+      },
+      {
+       "typ": "fehler",
+       "titel": "weil: Verb am Ende",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Viele",
+          "Fans",
+          "sind",
+          "traurig,",
+          "weil",
+          "die",
+          "Serie",
+          "ist",
+          "zu",
+          "Ende."
+         ],
+         "fehler": 7,
+         "korrektur": "Viele Fans sind traurig, weil die Serie zu Ende ist.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Sie",
+          "suchen",
+          "die",
+          "Tasche,",
+          "weil",
+          "dort",
+          "viel",
+          "Geld",
+          "ist",
+          "drin."
+         ],
+         "fehler": 8,
+         "korrektur": "Sie suchen die Tasche, weil dort viel Geld drin ist.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "ermitteln",
+         "Die Polizei sucht Antworten: Wer war es?"
+        ],
+        [
+         "der Fall",
+         "eine Aufgabe für die Polizei"
+        ],
+        [
+         "lösen",
+         "die richtige Antwort finden"
+        ],
+        [
+         "die Leiche",
+         "ein toter Mensch"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Siehst du gern Krimis? Warum (nicht)?",
+      "Welche Serie oder welcher Film hat dir dieses Jahr gefallen?"
+     ]
+    },
+    {
+     "kategorie": "Verkehr",
+     "titel": "Wien: Acht von 100 Zügen sind zu spät",
+     "text": "Wie pünktlich sind die Züge der ÖBB im Wiener Nahverkehr? Heuer waren rund 92 Prozent pünktlich. Das ist ein bisschen weniger als im letzten Jahr. Ein Zug hat laut ÖBB erst nach fünf Minuten und 30 Sekunden Verspätung.\n\nEin wichtiger Grund ist eine große Baustelle: Die ÖBB bauen die Stammstrecke um. Im Jänner hat es auch Probleme mit Eisregen gegeben. Seit September ist es aber besser geworden. Im Dezember waren bis jetzt 93,6 Prozent der Züge pünktlich.",
+     "vokabeln": [
+      {
+       "de": "pünktlich",
+       "im_text": "pünktlich",
+       "erkl": "genau zur richtigen Zeit"
+      },
+      {
+       "de": "der Nahverkehr",
+       "im_text": "Nahverkehr",
+       "erkl": "Züge, Busse und Bahnen in der Stadt und in der Nähe"
+      },
+      {
+       "de": "heuer",
+       "im_text": "Heuer",
+       "erkl": "in diesem Jahr (österreichisch)"
+      },
+      {
+       "de": "die Verspätung",
+       "im_text": "Verspätung",
+       "erkl": "Etwas kommt später als geplant."
+      },
+      {
+       "de": "die Baustelle",
+       "im_text": "Baustelle",
+       "erkl": "Dort baut oder repariert man etwas."
+      },
+      {
+       "de": "der Eisregen",
+       "im_text": "Eisregen",
+       "erkl": "Regen, der auf dem Boden sofort zu Eis wird"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Ab wann hat ein Zug laut ÖBB Verspätung?",
+       "optionen": [
+        "nach einer Minute",
+        "nach 5 Minuten und 30 Sekunden",
+        "nach 15 Minuten"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Heuer waren die Züge pünktlicher als letztes Jahr.",
+       "richtig": false,
+       "erkl": "Sie waren ein bisschen weniger pünktlich."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Seit September ist es besser geworden.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Welches Problem hat es im Jänner gegeben?",
+       "loesung": "Eisregen"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "deswegen + Verb",
+       "anweisung": "Schreib das Verb in der richtigen Form.",
+       "items": [
+        {
+         "text": "Der Zug ist zu spät. Deswegen ___ ich am Bahnsteig. (warten)",
+         "loesung": [
+          "warte"
+         ]
+        },
+        {
+         "text": "Es gibt Eisregen. Deswegen ___ die Züge langsam. (fahren)",
+         "loesung": [
+          "fahren"
+         ]
+        },
+        {
+         "text": "Die Strecke ist eine Baustelle. Deswegen ___ es Verspätungen. (geben)",
+         "loesung": [
+          "gibt"
+         ]
+        }
+       ],
+       "regel": "Nach „deswegen“ kommt sofort das Verb, dann das Subjekt."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Schreib die richtige Form von „haben“ oder „sein“.",
+       "items": [
+        {
+         "text": "Der Zug ___ zu spät gekommen.",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Wir ___ lange gewartet.",
+         "loesung": [
+          "haben"
+         ]
+        },
+        {
+         "text": "Ich ___ mit dem Bus gefahren.",
+         "loesung": [
+          "bin"
+         ]
+        },
+        {
+         "text": "Die Situation ___ besser geworden.",
+         "loesung": [
+          "ist"
+         ]
+        }
+       ],
+       "regel": "sein: kommen, fahren, werden. haben: die meisten anderen Verben."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "pünktlich",
+         "genau zur richtigen Zeit"
+        ],
+        [
+         "der Nahverkehr",
+         "Züge, Busse und Bahnen in der Stadt und in der Nähe"
+        ],
+        [
+         "heuer",
+         "in diesem Jahr (österreichisch)"
+        ],
+        [
+         "die Verspätung",
+         "Etwas kommt später als geplant."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Wie kommst du zur Arbeit oder zur Schule?",
+      "Was machst du, wenn dein Zug zu spät kommt?"
+     ]
+    },
+    {
+     "kategorie": "Geld",
+     "titel": "Jetzt kaufen, später zahlen: Vorsicht!",
+     "text": "Weihnachten ist teuer: Geschenke, Essen, Reisen. Viele Menschen kaufen online ein und zahlen erst später. Das heißt „Buy now, pay later“. Es ist einfach, aber auch gefährlich, weil man schnell zu viel kauft. Davor warnt die Schuldenberatung in Wien.\n\nIm Jänner kommen dann alle Rechnungen zusammen. Deswegen suchen nach den Feiertagen mehr Leute Hilfe. Die Beratung empfiehlt: Machen Sie einen Plan für Ihr Geld! Vergleichen Sie Preise und machen Sie keine neuen Schulden!",
+     "vokabeln": [
+      {
+       "de": "teuer",
+       "im_text": "teuer",
+       "erkl": "Es kostet viel Geld."
+      },
+      {
+       "de": "die Schulden",
+       "im_text": "Schulden",
+       "erkl": "Geld, das man zurückzahlen muss"
+      },
+      {
+       "de": "die Beratung",
+       "im_text": "Beratung",
+       "erkl": "Experten geben Tipps und helfen."
+      },
+      {
+       "de": "vor etwas warnen",
+       "im_text": "warnt",
+       "erkl": "sagen: Achtung, das ist gefährlich!"
+      },
+      {
+       "de": "die Rechnung",
+       "im_text": "Rechnungen",
+       "erkl": "ein Papier: So viel muss man zahlen."
+      },
+      {
+       "de": "vergleichen",
+       "im_text": "Vergleichen",
+       "erkl": "schauen: Was ist gleich, was ist anders?"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was bedeutet „Buy now, pay later“?",
+       "optionen": [
+        "Man zahlt sofort.",
+        "Man bekommt alles gratis.",
+        "Man zahlt erst später."
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Nach den Feiertagen suchen mehr Leute Hilfe.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Beratung empfiehlt neue Schulden.",
+       "richtig": false,
+       "erkl": "Sie sagt: Machen Sie keine neuen Schulden!"
+      },
+      {
+       "typ": "offen",
+       "frage": "Wann kommen alle Rechnungen zusammen?",
+       "loesung": "im Jänner"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (15.11.)",
+       "anweisung": "Schreib das fehlende Wort: Geschäft, beschäftigt, bekommen, ernst.",
+       "items": [
+        {
+         "text": "Im Jänner ___ viele Leute hohe Rechnungen.",
+         "loesung": [
+          "bekommen"
+         ]
+        },
+        {
+         "text": "Ich kaufe nicht online, ich gehe lieber in ein ___.",
+         "loesung": [
+          "Geschäft"
+         ]
+        },
+        {
+         "text": "Die Berater haben viel Arbeit. Sie sind sehr ___.",
+         "loesung": [
+          "beschäftigt"
+         ]
+        },
+        {
+         "text": "Schulden sind ein ___es Problem.",
+         "loesung": [
+          "ernst"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (15.11.): das Geschäft ≠ beschäftigt. bekommen = Jemand gibt mir etwas."
+      },
+      {
+       "typ": "fehler",
+       "titel": "weil: Verb am Ende",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Ich",
+          "spare",
+          "Geld,",
+          "weil",
+          "ich",
+          "möchte",
+          "nach",
+          "Asien",
+          "reisen."
+         ],
+         "fehler": 5,
+         "korrektur": "Ich spare Geld, weil ich nach Asien reisen möchte.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Das",
+          "ist",
+          "gefährlich,",
+          "weil",
+          "man",
+          "kauft",
+          "zu",
+          "viel."
+         ],
+         "fehler": 5,
+         "korrektur": "Das ist gefährlich, weil man zu viel kauft.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "teuer",
+         "Es kostet viel Geld."
+        ],
+        [
+         "die Schulden",
+         "Geld, das man zurückzahlen muss"
+        ],
+        [
+         "die Beratung",
+         "Experten geben Tipps und helfen."
+        ],
+        [
+         "vor etwas warnen",
+         "sagen: Achtung, das ist gefährlich!"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Kaufst du lieber online oder im Geschäft?",
+      "Wie sparst du Geld?"
+     ]
+    },
+    {
+     "kategorie": "Reisen",
+     "titel": "Malediven: Weihnachten ist doch erlaubt",
+     "text": "Die Malediven sind ein Inselstaat im Indischen Ozean. Viele Touristen machen dort Urlaub. Vor ein paar Tagen hat ein Ministerium öffentliche Feiern zu Weihnachten und Neujahr verboten. Das Verbot war auch für Touristen.\n\nEine Politikerin aus den USA hat das kritisiert. Jetzt gibt es das Verbot nicht mehr. Das Ministerium hat gestern erklärt: Bei der Entscheidung hat man nicht alle Regeln beachtet. Die Malediven sind ein muslimisches Land, aber der Tourismus ist dort sehr wichtig.",
+     "vokabeln": [
+      {
+       "de": "die Insel",
+       "im_text": "Inselstaat",
+       "erkl": "Land mit Wasser auf allen Seiten"
+      },
+      {
+       "de": "öffentlich",
+       "im_text": "öffentliche",
+       "erkl": "nicht privat, für alle"
+      },
+      {
+       "de": "verbieten",
+       "im_text": "verboten",
+       "erkl": "sagen: Das darf man nicht."
+      },
+      {
+       "de": "das Verbot",
+       "im_text": "Verbot",
+       "erkl": "eine Regel: Man darf etwas nicht tun."
+      },
+      {
+       "de": "kritisieren",
+       "im_text": "kritisiert",
+       "erkl": "sagen, was man schlecht findet"
+      },
+      {
+       "de": "beachten",
+       "im_text": "beachtet",
+       "erkl": "an eine Regel denken und sie befolgen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was hat das Ministerium zuerst verboten?",
+       "optionen": [
+        "Tauchen",
+        "öffentliche Weihnachts- und Neujahrsfeiern",
+        "Reisen in die USA"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Verbot gilt noch.",
+       "richtig": false,
+       "erkl": "Es gibt das Verbot nicht mehr."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Verbot war auch für Touristen.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wo liegen die Malediven?",
+       "loesung": "im Indischen Ozean"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Schreib das Partizip.",
+       "items": [
+        {
+         "text": "Das Ministerium hat die Feiern ___. (verbieten)",
+         "loesung": [
+          "verboten"
+         ]
+        },
+        {
+         "text": "Eine Politikerin hat das ___. (kritisieren)",
+         "loesung": [
+          "kritisiert"
+         ]
+        },
+        {
+         "text": "Viele Touristen sind auf die Inseln ___. (fliegen)",
+         "loesung": [
+          "geflogen"
+         ]
+        },
+        {
+         "text": "Man hat nicht alle Regeln ___. (beachten)",
+         "loesung": [
+          "beachtet"
+         ]
+        }
+       ],
+       "regel": "Kein ge- bei ver-, be- und -ieren: verboten, beachtet, kritisiert."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "weil oder deswegen?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Der Tourismus ist wichtig, … kommen viele Gäste.",
+         "optionen": [
+          "weil",
+          "deswegen"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Viele fliegen auf die Malediven, … das Meer dort schön ist.",
+         "optionen": [
+          "weil",
+          "deswegen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Es gibt kein Verbot mehr, … können die Gäste feiern.",
+         "optionen": [
+          "weil",
+          "deswegen"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "weil → Verb am Ende. deswegen → Verb sofort danach."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Insel",
+         "Land mit Wasser auf allen Seiten"
+        ],
+        [
+         "öffentlich",
+         "nicht privat, für alle"
+        ],
+        [
+         "verbieten",
+         "sagen: Das darf man nicht."
+        ],
+        [
+         "das Verbot",
+         "eine Regel: Man darf etwas nicht tun."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Möchtest du Weihnachten auf einer Insel feiern?",
+      "Welche Regeln in anderen Ländern hast du auf Reisen kennengelernt?"
+     ]
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-25",
+   "nachrichten": [
+    {
+     "kategorie": "Welt",
+     "titel": "Der Papst wünscht der Welt Frieden",
+     "text": "Papst Leo XIV. hat am Heiligen Abend im Petersdom in Rom eine Messe gefeiert. Es ist sein zweites Weihnachten als Papst. In seiner Predigt hat er über den Frieden gesprochen. Er wünscht sich Frieden für die ganze Welt. Die Zeiten sind schwierig, aber der Papst hat Hoffnung. Er sagt: Jeder Mensch kann etwas Gutes tun.\n\nHeute, am 25. Dezember, gibt es um 10 Uhr noch eine Messe. Danach gibt der Papst vom Balkon den Segen „Urbi et Orbi“.",
+     "vokabeln": [
+      {
+       "de": "die Messe",
+       "im_text": "Messe",
+       "erkl": "eine Feier in der katholischen Kirche"
+      },
+      {
+       "de": "die Predigt",
+       "im_text": "Predigt",
+       "erkl": "die Rede in der Kirche"
+      },
+      {
+       "de": "der Frieden",
+       "im_text": "Frieden",
+       "erkl": "Es gibt keinen Krieg und keinen Streit."
+      },
+      {
+       "de": "sich etwas wünschen",
+       "im_text": "wünscht",
+       "erkl": "etwas gern haben wollen"
+      },
+      {
+       "de": "schwierig",
+       "im_text": "schwierig",
+       "erkl": "nicht leicht"
+      },
+      {
+       "de": "die Hoffnung",
+       "im_text": "Hoffnung",
+       "erkl": "das Gefühl: Es wird gut."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was wünscht sich der Papst?",
+       "optionen": [
+        "mehr Geschenke",
+        "Frieden",
+        "eine Reise"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Es ist sein erstes Weihnachten als Papst.",
+       "richtig": false,
+       "erkl": "Es ist sein zweites Weihnachten als Papst."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Am 25. Dezember gibt es wieder eine Messe.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wo hat der Papst am Heiligen Abend die Messe gefeiert?",
+       "loesung": "im Petersdom in Rom"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Schreib das Partizip.",
+       "items": [
+        {
+         "text": "Der Papst hat eine Messe ___. (feiern)",
+         "loesung": [
+          "gefeiert"
+         ]
+        },
+        {
+         "text": "Er hat über den Frieden ___. (sprechen)",
+         "loesung": [
+          "gesprochen"
+         ]
+        },
+        {
+         "text": "Viele Menschen sind nach Rom ___. (fahren)",
+         "loesung": [
+          "gefahren"
+         ]
+        },
+        {
+         "text": "Was hast du am Heiligen Abend ___? (machen)",
+         "loesung": [
+          "gemacht"
+         ]
+        }
+       ],
+       "regel": "Perfekt = haben/sein + Partizip am Satzende."
+      },
+      {
+       "typ": "fehler",
+       "titel": "weil: Verb am Ende",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Viele",
+          "Menschen",
+          "sind",
+          "froh,",
+          "weil",
+          "heute",
+          "ist",
+          "Weihnachten."
+         ],
+         "fehler": 6,
+         "korrektur": "Viele Menschen sind froh, weil heute Weihnachten ist.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Er",
+          "spricht",
+          "über",
+          "Frieden,",
+          "weil",
+          "die",
+          "Zeiten",
+          "sind",
+          "schwierig."
+         ],
+         "fehler": 7,
+         "korrektur": "Er spricht über Frieden, weil die Zeiten schwierig sind.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Messe",
+         "eine Feier in der katholischen Kirche"
+        ],
+        [
+         "der Frieden",
+         "Es gibt keinen Krieg und keinen Streit."
+        ],
+        [
+         "schwierig",
+         "nicht leicht"
+        ],
+        [
+         "die Hoffnung",
+         "das Gefühl: Es wird gut."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Wie feierst du Weihnachten?",
+      "Was wünschst du dir für das neue Jahr?"
+     ]
+    },
+    {
+     "kategorie": "Politik",
+     "titel": "Ukraine: Eine Pause im Krieg",
+     "text": "In der Ukraine gibt es zu Weihnachten eine Waffenruhe. Sie hat in der Nacht auf Donnerstag begonnen und soll bis Freitagabend dauern. Die USA haben bei den Gesprächen geholfen. Laut Medien hat die Pause am Donnerstag meistens funktioniert. Es hat aber auch Probleme gegeben.\n\nZwei weitere Pausen sind geplant: eine zu Neujahr und eine Anfang Jänner. Präsident Selenskyj möchte eine lange Pause ohne Unterbrechung, weil sie Leben rettet. Russland hat dazu noch nicht Ja gesagt.",
+     "vokabeln": [
+      {
+       "de": "die Waffenruhe",
+       "im_text": "Waffenruhe",
+       "erkl": "eine Pause im Krieg"
+      },
+      {
+       "de": "dauern",
+       "im_text": "dauern",
+       "erkl": "eine bestimmte Zeit brauchen"
+      },
+      {
+       "de": "das Gespräch",
+       "im_text": "Gesprächen",
+       "erkl": "Menschen reden miteinander."
+      },
+      {
+       "de": "funktionieren",
+       "im_text": "funktioniert",
+       "erkl": "gut gehen, klappen"
+      },
+      {
+       "de": "geplant",
+       "im_text": "geplant",
+       "erkl": "Man will es später machen."
+      },
+      {
+       "de": "die Unterbrechung",
+       "im_text": "Unterbrechung",
+       "erkl": "eine Pause mitten in einer Sache"
+      },
+      {
+       "de": "retten",
+       "im_text": "rettet",
+       "erkl": "aus einer Gefahr holen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie lange soll die Waffenruhe dauern?",
+       "optionen": [
+        "bis Freitagabend",
+        "bis Sonntag",
+        "bis Ostern"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die USA haben bei den Gesprächen geholfen.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Russland hat schon Ja zu einer langen Pause gesagt.",
+       "richtig": false,
+       "erkl": "Russland hat noch nicht Ja gesagt."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wann sind die zwei weiteren Pausen?",
+       "loesung": "zu Neujahr und Anfang Jänner"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "werden",
+       "anweisung": "Schreib die richtige Form von „werden“.",
+       "items": [
+        {
+         "text": "Vielleicht ___ die Pause länger.",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Die Menschen hoffen: Die Nächte ___ ruhiger.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "Ich ___ nervös, wenn ich Nachrichten lese.",
+         "loesung": [
+          "werde"
+         ]
+        },
+        {
+         "text": "___ du auch manchmal nervös?",
+         "loesung": [
+          "Wirst"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (15.11.): ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "deswegen oder weil?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Selenskyj will eine lange Pause, … sie Leben rettet.",
+         "optionen": [
+          "deswegen",
+          "weil"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Es ist Weihnachten, … gibt es eine Pause.",
+         "optionen": [
+          "deswegen",
+          "weil"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Viele sind froh, … es ruhiger ist.",
+         "optionen": [
+          "weil",
+          "deswegen"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "weil → Verb am Ende. deswegen → Verb sofort danach."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Waffenruhe",
+         "eine Pause im Krieg"
+        ],
+        [
+         "dauern",
+         "eine bestimmte Zeit brauchen"
+        ],
+        [
+         "funktionieren",
+         "gut gehen, klappen"
+        ],
+        [
+         "retten",
+         "aus einer Gefahr holen"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welche Nachrichten liest du jeden Tag?",
+      "Was hilft, wenn zwei Menschen Streit haben?"
+     ]
+    },
+    {
+     "kategorie": "Einkaufen",
+     "titel": "Feiertage: Wo kann man in Wien einkaufen?",
+     "text": "Heute ist Christtag, und in Österreich sind fast alle Geschäfte geschlossen. Auch morgen, am Stefanitag, ist Feiertag. In Wien haben aber einige Supermärkte offen. Billa hat heute nur eine Filiale geöffnet, nämlich am Westbahnhof. Morgen sind es vier, zum Beispiel am Praterstern. Spar hat an beiden Tagen unter anderem am Hauptbahnhof und in Wien Mitte offen.\n\nAuch für Autofahrer gibt es eine gute Nachricht: Vom 25. bis zum 27. Dezember braucht man in Wien keinen Parkschein.",
+     "vokabeln": [
+      {
+       "de": "das Geschäft",
+       "im_text": "Geschäfte",
+       "erkl": "Dort kann man etwas kaufen."
+      },
+      {
+       "de": "geschlossen",
+       "im_text": "geschlossen",
+       "erkl": "zu, nicht offen"
+      },
+      {
+       "de": "der Feiertag",
+       "im_text": "Feiertag",
+       "erkl": "ein Tag, an dem die meisten Menschen nicht arbeiten"
+      },
+      {
+       "de": "die Filiale",
+       "im_text": "Filiale",
+       "erkl": "ein Geschäft von einer großen Firma"
+      },
+      {
+       "de": "nämlich",
+       "im_text": "nämlich",
+       "erkl": "genauer gesagt"
+      },
+      {
+       "de": "der Parkschein",
+       "im_text": "Parkschein",
+       "erkl": "ein Ticket für das Auto, wenn man parkt"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele Billa-Filialen haben heute in Wien offen?",
+       "optionen": [
+        "eine",
+        "vier",
+        "zehn"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Am Stefanitag haben alle Geschäfte offen.",
+       "richtig": false,
+       "erkl": "Es ist Feiertag. Nur einige Supermärkte haben offen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Am 26. Dezember braucht man in Wien keinen Parkschein.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wo hat Spar an beiden Tagen offen? Nenne einen Ort.",
+       "loesung": "am Hauptbahnhof oder in Wien Mitte"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "deswegen + Verb",
+       "anweisung": "Schreib das Verb in der richtigen Form.",
+       "items": [
+        {
+         "text": "Heute ist Feiertag. Deswegen ___ viele Geschäfte zu. (sein)",
+         "loesung": [
+          "sind"
+         ]
+        },
+        {
+         "text": "Ich habe keine Milch. Deswegen ___ ich zum Bahnhof. (fahren)",
+         "loesung": [
+          "fahre"
+         ]
+        },
+        {
+         "text": "Der Supermarkt ist voll. Deswegen ___ wir lange. (warten)",
+         "loesung": [
+          "warten"
+         ]
+        }
+       ],
+       "regel": "Nach „deswegen“ kommt sofort das Verb, dann das Subjekt."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (15.11.)",
+       "anweisung": "Schreib das fehlende Wort: Geschäft, beschäftigt oder bekommen.",
+       "items": [
+        {
+         "text": "Das ___ ist heute geschlossen.",
+         "loesung": [
+          "Geschäft"
+         ]
+        },
+        {
+         "text": "Die Mitarbeiter haben viel Arbeit. Sie sind sehr ___.",
+         "loesung": [
+          "beschäftigt"
+         ]
+        },
+        {
+         "text": "Zu Weihnachten ___ viele Kinder Geschenke.",
+         "loesung": [
+          "bekommen"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (15.11.): das Geschäft = Dort kauft man ein. beschäftigt sein = viel zu tun haben."
+      },
+      {
+       "typ": "fehler",
+       "titel": "weil: Verb am Ende",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Ich",
+          "gehe",
+          "zum",
+          "Westbahnhof,",
+          "weil",
+          "dort",
+          "ein",
+          "Supermarkt",
+          "hat",
+          "offen."
+         ],
+         "fehler": 8,
+         "korrektur": "Ich gehe zum Westbahnhof, weil dort ein Supermarkt offen hat.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "geschlossen",
+         "zu, nicht offen"
+        ],
+        [
+         "der Feiertag",
+         "ein Tag, an dem die meisten Menschen nicht arbeiten"
+        ],
+        [
+         "die Filiale",
+         "ein Geschäft von einer großen Firma"
+        ],
+        [
+         "der Parkschein",
+         "ein Ticket für das Auto, wenn man parkt"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Sollen Geschäfte an Feiertagen offen haben? Warum (nicht)?",
+      "Wo kaufst du am liebsten ein?",
+      "Was hast du vor Weihnachten gekauft?"
+     ]
+    },
+    {
+     "kategorie": "Arbeit",
+     "titel": "Tirol: Diese Menschen kontrollieren den Schnee",
+     "text": "In Tirol ist die Lawinengefahr groß. Heute gilt Stufe vier von fünf. Deswegen haben die Lawinenkommissionen viel Arbeit. In Tirol arbeiten 1.350 Personen in 245 Kommissionen. Sie prüfen die Lage und beraten die Behörden: Ist eine Straße oder eine Piste noch sicher? Am Freitag hat man zum Beispiel einen Teil der Pitztalstraße gesperrt.\n\nDie Arbeit ist gefährlich, weil die Mitglieder auch selbst ins Gelände gehen müssen. Sie müssen die Berge gut kennen. Einige sind zum Beispiel Bergführer oder Skiführer.",
+     "vokabeln": [
+      {
+       "de": "die Lawine",
+       "im_text": "Lawinenkommissionen",
+       "erkl": "viel Schnee, der schnell vom Berg kommt"
+      },
+      {
+       "de": "prüfen",
+       "im_text": "prüfen",
+       "erkl": "genau kontrollieren"
+      },
+      {
+       "de": "beraten",
+       "im_text": "beraten",
+       "erkl": "Tipps geben und Informationen erklären"
+      },
+      {
+       "de": "die Behörde",
+       "im_text": "Behörden",
+       "erkl": "ein Amt vom Staat"
+      },
+      {
+       "de": "sperren",
+       "im_text": "gesperrt",
+       "erkl": "schließen, sodass niemand hineinkommt"
+      },
+      {
+       "de": "das Gelände",
+       "im_text": "Gelände",
+       "erkl": "das Land draußen in der Natur"
+      },
+      {
+       "de": "das Mitglied",
+       "im_text": "Mitglieder",
+       "erkl": "eine Person, die zu einer Gruppe gehört"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele Personen arbeiten in den Kommissionen?",
+       "optionen": [
+        "245",
+        "1.350",
+        "4.500"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Lawinengefahr in Tirol ist im Moment klein.",
+       "richtig": false,
+       "erkl": "Es gilt Stufe vier von fünf."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Kommissionen beraten die Behörden.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum ist die Arbeit gefährlich?",
+       "loesung": "weil die Mitglieder auch selbst ins Gelände gehen müssen"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "fehler",
+       "titel": "weil: Verb am Ende",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Die",
+          "Straße",
+          "ist",
+          "zu,",
+          "weil",
+          "die",
+          "Gefahr",
+          "ist",
+          "groß."
+         ],
+         "fehler": 7,
+         "korrektur": "Die Straße ist zu, weil die Gefahr groß ist.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Sie",
+          "haben",
+          "viel",
+          "Arbeit,",
+          "weil",
+          "es",
+          "hat",
+          "geschneit."
+         ],
+         "fehler": 6,
+         "korrektur": "Sie haben viel Arbeit, weil es geschneit hat.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Schreib die richtige Form von „haben“ oder „sein“.",
+       "items": [
+        {
+         "text": "Es ___ viel geschneit.",
+         "loesung": [
+          "hat"
+         ]
+        },
+        {
+         "text": "Der Bergführer ___ ins Gelände gegangen.",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Die Experten ___ die Piste kontrolliert.",
+         "loesung": [
+          "haben"
+         ]
+        },
+        {
+         "text": "Wir ___ zu Hause geblieben.",
+         "loesung": [
+          "sind"
+         ]
+        }
+       ],
+       "regel": "sein: gehen, fahren, bleiben. haben: die meisten anderen Verben."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (15.11.)",
+       "anweisung": "Schreib das Gegenteil.",
+       "items": [
+        {
+         "text": "der Norden ↔ der ___",
+         "loesung": [
+          "Süden"
+         ]
+        },
+        {
+         "text": "der Westen ↔ der ___",
+         "loesung": [
+          "Osten"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (15.11.): Norden, Süden, Osten, Westen."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "prüfen",
+         "genau kontrollieren"
+        ],
+        [
+         "beraten",
+         "Tipps geben und Informationen erklären"
+        ],
+        [
+         "die Behörde",
+         "ein Amt vom Staat"
+        ],
+        [
+         "sperren",
+         "schließen, sodass niemand hineinkommt"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Möchtest du diese Arbeit machen? Warum (nicht)?",
+      "Welche Berufe sind auch gefährlich?",
+      "Fährst du gern in die Berge?"
+     ]
+    },
+    {
+     "kategorie": "Reisen",
+     "titel": "Innsbruck: Hauptbahnhof kurz gesperrt",
+     "text": "Am Heiligen Abend hat es am Hauptbahnhof in Innsbruck einen Polizeieinsatz gegeben. Der Grund: ein verdächtiger Gegenstand. Die Menschen haben die Halle und die Bahnsteige verlassen müssen. Auch die Züge sind am Nachmittag eine Zeit lang nicht gefahren. Die ÖBB haben erklärt, dass die Züge auf das Ende der Sperre warten.\n\nKurz nach 15:30 Uhr war der Bahnhof wieder offen. Danach hat man noch mit kleinen Verspätungen gerechnet. Was der Gegenstand war, steht nicht im Bericht.",
+     "vokabeln": [
+      {
+       "de": "der Polizeieinsatz",
+       "im_text": "Polizeieinsatz",
+       "erkl": "Die Polizei kommt und arbeitet an einem Ort."
+      },
+      {
+       "de": "verdächtig",
+       "im_text": "verdächtiger",
+       "erkl": "so, dass man an eine Gefahr denkt"
+      },
+      {
+       "de": "der Gegenstand",
+       "im_text": "Gegenstand",
+       "erkl": "ein Ding, eine Sache"
+      },
+      {
+       "de": "der Bahnsteig",
+       "im_text": "Bahnsteige",
+       "erkl": "Dort wartet man auf den Zug."
+      },
+      {
+       "de": "verlassen",
+       "im_text": "verlassen",
+       "erkl": "von einem Ort weggehen"
+      },
+      {
+       "de": "die Verspätung",
+       "im_text": "Verspätungen",
+       "erkl": "Etwas kommt später als geplant."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Warum war die Polizei am Bahnhof?",
+       "optionen": [
+        "wegen eines Zugunfalls",
+        "wegen eines verdächtigen Gegenstands",
+        "wegen zu viel Schnee"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Bahnhof war den ganzen Abend gesperrt.",
+       "richtig": false,
+       "erkl": "Kurz nach 15:30 Uhr war er wieder offen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Menschen haben die Halle verlassen müssen.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "In welcher Stadt ist das passiert?",
+       "loesung": "in Innsbruck"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Schreib das Partizip.",
+       "items": [
+        {
+         "text": "Die Züge sind nicht ___. (fahren)",
+         "loesung": [
+          "gefahren"
+         ]
+        },
+        {
+         "text": "Viele Leute haben ___. (warten)",
+         "loesung": [
+          "gewartet"
+         ]
+        },
+        {
+         "text": "Die Polizei ist schnell ___. (kommen)",
+         "loesung": [
+          "gekommen"
+         ]
+        },
+        {
+         "text": "Es hat einen Polizeieinsatz ___. (geben)",
+         "loesung": [
+          "gegeben"
+         ]
+        }
+       ],
+       "regel": "Perfekt = haben/sein + Partizip am Satzende."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "weil oder deswegen?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Der Bahnhof ist zu, … fahren keine Züge.",
+         "optionen": [
+          "weil",
+          "deswegen"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Wir warten, … der Zug Verspätung hat.",
+         "optionen": [
+          "weil",
+          "deswegen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Der Zug kommt später, … trinken wir einen Kaffee.",
+         "optionen": [
+          "deswegen",
+          "weil"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "weil → Verb am Ende. deswegen → Verb sofort danach."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Gegenstand",
+         "ein Ding, eine Sache"
+        ],
+        [
+         "der Bahnsteig",
+         "Dort wartet man auf den Zug."
+        ],
+        [
+         "verlassen",
+         "von einem Ort weggehen"
+        ],
+        [
+         "die Verspätung",
+         "Etwas kommt später als geplant."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was machst du, wenn dein Zug Verspätung hat?",
+      "Fährst du lieber mit dem Zug oder mit dem Auto? Warum?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-21",
    "nachrichten": [
     {
@@ -1757,885 +3417,6 @@ window.NACHRICHTEN = {
       "Fährst du in den Ferien lieber mit dem Auto oder mit dem Zug? Warum?",
       "Was machst du auf einer langen Reise gegen Langeweile?",
       "Wo verbringst du die Feiertage?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-14",
-   "nachrichten": [
-    {
-     "kategorie": "Europa",
-     "titel": "Neue Euro-Scheine: Heute kommt das Design",
-     "text": "Am Montagabend zeigt die Europäische Zentralbank (EZB) in Frankfurt die neuen Euro-Scheine. Präsidentin Christine Lagarde stellt das Design selbst vor. Es gibt zwei Themen zur Auswahl: „Europäische Kultur“ und „Flüsse und Vögel“. Fast zehn Millionen Menschen haben in einer Online-Umfrage ihre Meinung gesagt.\n\nDie neuen Scheine sind sicherer. Kriminelle können sie dann schwerer fälschen. Außerdem halten sie länger. Das ist gut für die Umwelt. Die Scheine kommen aber erst Anfang der 2030er-Jahre. Das alte Geld muss man nicht umtauschen.",
-     "vokabeln": [
-      {
-       "de": "vorstellen",
-       "im_text": "stellt das Design selbst vor",
-       "erkl": "etwas Neues zum ersten Mal zeigen"
-      },
-      {
-       "de": "die Auswahl",
-       "im_text": "Auswahl",
-       "erkl": "mehrere Möglichkeiten; man nimmt eine davon"
-      },
-      {
-       "de": "die Umfrage",
-       "im_text": "Umfrage",
-       "erkl": "viele Menschen bekommen Fragen und antworten"
-      },
-      {
-       "de": "der Kriminelle",
-       "im_text": "Kriminelle",
-       "erkl": "eine Person, die gegen das Gesetz handelt"
-      },
-      {
-       "de": "fälschen",
-       "im_text": "fälschen",
-       "erkl": "eine Kopie machen, die echt aussehen soll"
-      },
-      {
-       "de": "die Umwelt",
-       "im_text": "Umwelt",
-       "erkl": "die Natur um uns: Luft, Wasser, Pflanzen und Tiere"
-      },
-      {
-       "de": "umtauschen",
-       "im_text": "umtauschen",
-       "erkl": "etwas zurückgeben und etwas anderes dafür bekommen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer stellt das Design vor?",
-       "optionen": [
-        "eine Künstlerin",
-        "Christine Lagarde",
-        "der deutsche Finanzminister"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die neuen Scheine gibt es ab nächstem Monat.",
-       "richtig": false,
-       "erkl": "Sie kommen erst Anfang der 2030er-Jahre."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Man muss das alte Geld nicht umtauschen.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum sind die neuen Scheine gut für die Umwelt?",
-       "loesung": "Weil sie länger halten."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo zeigt die EZB die Scheine?",
-         "in Frankfurt"
-        ],
-        [
-         "Wie viele Menschen haben mitgemacht?",
-         "fast zehn Millionen"
-        ],
-        [
-         "Wann kommen die Scheine?",
-         "Anfang der 2030er-Jahre"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Nomen auf -ung",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "meinen → die ___",
-         "loesung": [
-          "Meinung"
-         ]
-        },
-        {
-         "text": "fälschen → die ___",
-         "loesung": [
-          "Fälschung"
-         ]
-        },
-        {
-         "text": "zahlen → die ___",
-         "loesung": [
-          "Zahlung"
-         ]
-        },
-        {
-         "text": "entscheiden → die ___",
-         "loesung": [
-          "Entscheidung"
-         ]
-        }
-       ],
-       "regel": "Aus vielen Verben macht man Nomen mit -ung. Sie sind immer feminin: die."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Rund ums Geld",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "das Bargeld",
-         "Münzen und Scheine"
-        ],
-        [
-         "die Karte",
-         "damit bezahlt man ohne Bargeld"
-        ],
-        [
-         "die Münze",
-         "Geld aus Metall"
-        ],
-        [
-         "der Schein",
-         "Geld aus Papier"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "weil oder deswegen?",
-       "anweisung": "Was passt?",
-       "items": [
-        {
-         "text": "Die Scheine halten länger, … sind sie gut für die Umwelt.",
-         "optionen": [
-          "weil",
-          "deswegen"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Scheine sind sicher, … sie neue Merkmale haben.",
-         "optionen": [
-          "weil",
-          "deswegen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich bezahle bar, … ich keine Karte habe.",
-         "optionen": [
-          "weil",
-          "deswegen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Fälschen ist schwer, … gibt es weniger Falschgeld.",
-         "optionen": [
-          "weil",
-          "deswegen"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "weil + Verb am Ende: …, weil es schneller ist. deswegen + Verb direkt danach (Platz 2): Deswegen ist es schneller."
-      }
-     ],
-     "diskussion": [
-      "Was möchtest du auf einem Euro-Schein sehen?",
-      "Bezahlst du lieber bar oder mit Karte? Warum?",
-      "Braucht man in Zukunft noch Bargeld?"
-     ]
-    },
-    {
-     "kategorie": "Welt",
-     "titel": "G20: Ein großes Treffen in Miami",
-     "text": "Heute und morgen treffen sich die Chefs der wichtigsten Wirtschaftsländer in Miami. Die Gruppe heißt G20. Zu ihr gehören 19 Länder, die Europäische Union und die Afrikanische Union. Gastgeber ist US-Präsident Donald Trump. Das Treffen findet in seinem Golfhotel in Doral bei Miami statt.\n\nSüdafrika ist dieses Jahr nicht eingeladen. Trump hat das schon vor einem Jahr entschieden. Auch Chinas Präsident Xi Jinping kommt wahrscheinlich nach Miami. Für die Autofahrer in Miami ist es schwierig: Die Polizei sperrt bis Mittwoch viele Straßen.",
-     "vokabeln": [
-      {
-       "de": "sich treffen",
-       "im_text": "treffen sich",
-       "erkl": "zusammenkommen"
-      },
-      {
-       "de": "gehören zu",
-       "im_text": "gehören",
-       "erkl": "ein Teil von etwas sein"
-      },
-      {
-       "de": "der Gastgeber",
-       "im_text": "Gastgeber",
-       "erkl": "die Person, die Gäste einlädt"
-      },
-      {
-       "de": "einladen",
-       "im_text": "eingeladen",
-       "erkl": "jemanden bitten zu kommen"
-      },
-      {
-       "de": "entscheiden",
-       "im_text": "entschieden",
-       "erkl": "nach dem Überlegen sagen, was man macht"
-      },
-      {
-       "de": "wahrscheinlich",
-       "im_text": "wahrscheinlich",
-       "erkl": "fast sicher, aber nicht ganz"
-      },
-      {
-       "de": "sperren",
-       "im_text": "sperrt",
-       "erkl": "zumachen; man darf nicht durchfahren"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo findet das Treffen statt?",
-       "optionen": [
-        "im Weißen Haus",
-        "in einem Golfhotel",
-        "in einem Stadion"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Südafrika ist dieses Jahr dabei.",
-       "richtig": false,
-       "erkl": "Südafrika ist nicht eingeladen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Europäische Union gehört zur G20.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist es für Autofahrer in Miami schwierig?",
-       "loesung": "Die Polizei sperrt bis Mittwoch viele Straßen."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: das Partizip",
-       "anweisung": "Schreib das Partizip.",
-       "items": [
-        {
-         "text": "entscheiden → Trump hat ___.",
-         "loesung": [
-          "entschieden"
-         ]
-        },
-        {
-         "text": "einladen → Südafrika ist nicht ___.",
-         "loesung": [
-          "eingeladen"
-         ]
-        },
-        {
-         "text": "treffen → Die Chefs haben sich ___.",
-         "loesung": [
-          "getroffen"
-         ]
-        },
-        {
-         "text": "sprechen → Sie haben über Handel ___.",
-         "loesung": [
-          "gesprochen"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wer macht was?",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Gastgeber",
-         "lädt die Gäste ein"
-        ],
-        [
-         "die Polizei",
-         "sperrt die Straßen"
-        ],
-        [
-         "die Chefs",
-         "sprechen über Handel"
-        ],
-        [
-         "die Autofahrer",
-         "stehen im Stau"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "werden",
-       "anweisung": "Schreib die richtige Form von „werden“.",
-       "items": [
-        {
-         "text": "Die Chefs ___ über Handel sprechen.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "Ich ___ nächstes Jahr in die USA fliegen.",
-         "loesung": [
-          "werde"
-         ]
-        },
-        {
-         "text": "___ du die Nachrichten sehen?",
-         "loesung": [
-          "Wirst"
-         ]
-        },
-        {
-         "text": "Es ___ morgen warm in Miami.",
-         "loesung": [
-          "wird"
-         ]
-        }
-       ],
-       "regel": "werden: ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden. Für die Zukunft: werden + Infinitiv am Ende."
-      }
-     ],
-     "diskussion": [
-      "Welches Problem sollen die Länder zusammen lösen?",
-      "Ist es gut, dass sich die Chefs persönlich treffen?"
-     ]
-    },
-    {
-     "kategorie": "Österreich",
-     "titel": "Steuerausgleich: Geld zurück bis Jahresende",
-     "text": "Viele Arbeitnehmer in Österreich zahlen im Jahr zu viel Lohnsteuer. Mit der Arbeitnehmerveranlagung, auch „Steuerausgleich“ genannt, kann man dieses Geld zurückbekommen. Das geht bis zu fünf Jahre rückwirkend. Für das Jahr 2021 endet die Frist aber am 31. Dezember 2026.\n\nLaut Medienberichten bekommt man im Durchschnitt rund 630 Euro zurück. Den Antrag kann man online über FinanzOnline stellen. Wichtig sind zum Beispiel Kosten für Fortbildungen oder Arbeitsmittel. Für 2021 muss man sich also beeilen!",
-     "vokabeln": [
-      {
-       "de": "der Arbeitnehmer",
-       "im_text": "Arbeitnehmer",
-       "erkl": "eine Person, die für eine Firma arbeitet und Lohn bekommt"
-      },
-      {
-       "de": "die Lohnsteuer",
-       "im_text": "Lohnsteuer",
-       "erkl": "Geld vom Lohn, das an den Staat geht"
-      },
-      {
-       "de": "rückwirkend",
-       "im_text": "rückwirkend",
-       "erkl": "auch für die Zeit vorher"
-      },
-      {
-       "de": "die Frist",
-       "im_text": "Frist",
-       "erkl": "die Zeit, bis wann man etwas machen muss"
-      },
-      {
-       "de": "der Durchschnitt",
-       "im_text": "Durchschnitt",
-       "erkl": "der normale Wert in der Mitte"
-      },
-      {
-       "de": "einen Antrag stellen",
-       "im_text": "Antrag",
-       "erkl": "offiziell um etwas bitten"
-      },
-      {
-       "de": "sich beeilen",
-       "im_text": "beeilen",
-       "erkl": "etwas schnell machen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Bis wann kann man den Steuerausgleich für 2021 machen?",
-       "optionen": [
-        "bis 31. Jänner 2027",
-        "bis 31. Dezember 2026",
-        "ohne Frist"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Den Antrag muss man auf Papier schicken.",
-       "richtig": false,
-       "erkl": "Man kann ihn online über FinanzOnline stellen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Man kann bis zu fünf Jahre rückwirkend Geld zurückbekommen.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie viel bekommt man im Durchschnitt zurück?",
-       "loesung": "Rund 630 Euro."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Behörden-Wörter",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Antrag",
-         "ein Formular mit einer offiziellen Bitte"
-        ],
-        [
-         "die Frist",
-         "das letzte Datum"
-        ],
-        [
-         "das Finanzamt",
-         "die Behörde für Steuern"
-        ],
-        [
-         "die Rechnung",
-         "ein Papier: Was hat etwas gekostet?"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "deswegen + Verb",
-       "anweisung": "Schreib das Verb in der richtigen Form.",
-       "items": [
-        {
-         "text": "Ich habe zu viel Steuer gezahlt. Deswegen ___ ich einen Antrag. (stellen)",
-         "loesung": [
-          "stelle"
-         ]
-        },
-        {
-         "text": "Die Frist endet bald. Deswegen ___ ich mich beeilen. (müssen)",
-         "loesung": [
-          "muss"
-         ]
-        },
-        {
-         "text": "Max hat eine Fortbildung gemacht. Deswegen ___ er Geld zurück. (bekommen)",
-         "loesung": [
-          "bekommt"
-         ]
-        }
-       ],
-       "regel": "Nach „deswegen“ steht das Verb direkt danach (Platz 2), dann das Subjekt: Deswegen stelle ich einen Antrag."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden: weil-Sätze",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Ich",
-          "mache",
-          "den",
-          "Antrag,",
-          "weil",
-          "ich",
-          "habe",
-          "zu",
-          "viel",
-          "gezahlt."
-         ],
-         "fehler": 6,
-         "korrektur": "Ich mache den Antrag, weil ich zu viel gezahlt habe.",
-         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Max",
-          "ist",
-          "froh,",
-          "weil",
-          "er",
-          "bekommt",
-          "Geld",
-          "zurück."
-         ],
-         "fehler": 5,
-         "korrektur": "Max ist froh, weil er Geld zurückbekommt.",
-         "erkl": "Im weil-Satz steht das Verb am Ende – trennbare Verben schreibt man dann zusammen."
-        },
-        {
-         "woerter": [
-          "Ich",
-          "beeile",
-          "mich,",
-          "weil",
-          "die",
-          "Frist",
-          "endet",
-          "bald."
-         ],
-         "fehler": 6,
-         "korrektur": "Ich beeile mich, weil die Frist bald endet.",
-         "erkl": "Im weil-Satz steht das Verb am Ende."
-        }
-       ],
-       "regel": "weil + Verb am Ende: …, weil es schneller ist. deswegen + Verb direkt danach (Platz 2): Deswegen ist es schneller."
-      }
-     ],
-     "diskussion": [
-      "Hast du in Österreich schon einmal mit einer Behörde zu tun gehabt? Wie war das?",
-      "Wie funktionieren Steuern in deinem Land?"
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Sternschnuppen: Die Geminiden sind da",
-     "text": "Jedes Jahr im Dezember sieht man am Himmel besonders viele Sternschnuppen. Sie heißen Geminiden. Sie kommen scheinbar aus dem Sternbild Zwillinge – auf Latein „Gemini“. Der Höhepunkt ist genau jetzt: in der Nacht auf Montag und heute Nacht. Bei klarem Himmel sieht man bis zu 150 Sternschnuppen pro Stunde.\n\nEine Sternschnuppe ist kein Stern. Es ist ein kleines Stück Staub. Der Staub kommt wahrscheinlich von einem Asteroiden mit dem Namen Phaethon. Er verbrennt in der Luft und leuchtet hell. Ein Fernrohr braucht man nicht – nur warme Kleidung und Geduld.",
-     "vokabeln": [
-      {
-       "de": "die Sternschnuppe",
-       "im_text": "Sternschnuppen",
-       "erkl": "ein helles Licht, das schnell über den Himmel fliegt"
-      },
-      {
-       "de": "das Sternbild",
-       "im_text": "Sternbild",
-       "erkl": "eine Gruppe von Sternen mit einem Namen"
-      },
-      {
-       "de": "der Höhepunkt",
-       "im_text": "Höhepunkt",
-       "erkl": "die beste, stärkste Zeit"
-      },
-      {
-       "de": "klar",
-       "im_text": "klarem",
-       "erkl": "hier: ohne Wolken"
-      },
-      {
-       "de": "der Staub",
-       "im_text": "Staub",
-       "erkl": "ganz kleine Stücke, wie Sand oder Schmutz"
-      },
-      {
-       "de": "verbrennen",
-       "im_text": "verbrennt",
-       "erkl": "im Feuer kaputtgehen"
-      },
-      {
-       "de": "die Geduld",
-       "im_text": "Geduld",
-       "erkl": "ruhig warten können"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Woher kommt der Name „Geminiden“?",
-       "optionen": [
-        "von einem Forscher",
-        "vom Sternbild Zwillinge",
-        "von einer Stadt"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Eine Sternschnuppe ist ein kleiner Stern.",
-       "richtig": false,
-       "erkl": "Es ist ein kleines Stück Staub."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Man braucht kein Fernrohr.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was braucht man, um die Sternschnuppen zu sehen?",
-       "loesung": "Einen klaren Himmel, warme Kleidung und Geduld."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "klar",
-         "bewölkt"
-        ],
-        [
-         "hell",
-         "dunkel"
-        ],
-        [
-         "warm",
-         "kalt"
-        ],
-        [
-         "viele",
-         "wenige"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "am, im oder um?",
-       "anweisung": "Was passt?",
-       "items": [
-        {
-         "text": "… Dezember gibt es viele Sternschnuppen.",
-         "optionen": [
-          "Im",
-          "Am"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "… Montag ist der Höhepunkt.",
-         "optionen": [
-          "Im",
-          "Am"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "… Mitternacht ist es sehr dunkel.",
-         "optionen": [
-          "Um",
-          "Im"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "… Winter ist es kalt.",
-         "optionen": [
-          "Am",
-          "Im"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "im + Monat/Jahreszeit (im Dezember, im Winter). am + Tag (am Montag). um + Uhrzeit (um Mitternacht, um 8 Uhr)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Schreib die richtige Form.",
-       "items": [
-        {
-         "text": "Gestern Nacht ___ ich lange draußen geblieben.",
-         "loesung": [
-          "bin"
-         ]
-        },
-        {
-         "text": "Ich ___ 20 Sternschnuppen gezählt.",
-         "loesung": [
-          "habe"
-         ]
-        },
-        {
-         "text": "Meine Freundin ___ eingeschlafen.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Wir ___ Tee getrunken.",
-         "loesung": [
-          "haben"
-         ]
-        }
-       ],
-       "regel": "Perfekt = haben/sein + Partizip II. Mit „sein“: Bewegung oder Veränderung (fahren, gehen, bleiben, erscheinen, einschlafen). Sonst meistens „haben“."
-      }
-     ],
-     "diskussion": [
-      "Hast du schon einmal Sternschnuppen gesehen? Wo?",
-      "Interessierst du dich für das Weltall? Warum (nicht)?"
-     ]
-    },
-    {
-     "kategorie": "Geschichte",
-     "titel": "Brot statt Pilz: Ein Rätsel im Amazonas",
-     "text": "Im Amazonasgebiet in Südamerika haben Menschen schon oft dunkle, harte Klumpen in der Erde gefunden. Lange hat man gedacht: Das sind Pilze. Jetzt zeigt eine neue Studie: Es ist Brot! Forscher aus Brasilien und Deutschland haben 44 Klumpen genau untersucht.\n\nDie ältesten Brote sind ungefähr 750 Jahre alt. Indigene Menschen haben sie aus Maniok, Mais und Palmfrüchten gemacht. Die Brote sind sehr lange in der Erde geblieben. Die Studie ist in der Fachzeitschrift „Science“ erschienen.",
-     "vokabeln": [
-      {
-       "de": "der Klumpen",
-       "im_text": "Klumpen",
-       "erkl": "ein Stück ohne klare Form"
-      },
-      {
-       "de": "der Pilz",
-       "im_text": "Pilze",
-       "erkl": "wächst im Wald, hat oft einen Hut, ist keine Pflanze"
-      },
-      {
-       "de": "die Studie",
-       "im_text": "Studie",
-       "erkl": "eine wissenschaftliche Arbeit"
-      },
-      {
-       "de": "untersuchen",
-       "im_text": "untersucht",
-       "erkl": "genau prüfen und ansehen"
-      },
-      {
-       "de": "indigen",
-       "im_text": "Indigene",
-       "erkl": "zu den ersten Menschen eines Gebiets gehörend"
-      },
-      {
-       "de": "die Fachzeitschrift",
-       "im_text": "Fachzeitschrift",
-       "erkl": "eine Zeitschrift für Experten"
-      },
-      {
-       "de": "erscheinen",
-       "im_text": "erschienen",
-       "erkl": "hier: veröffentlicht werden; man kann es lesen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was hat man lange gedacht?",
-       "optionen": [
-        "Die Klumpen sind Steine.",
-        "Die Klumpen sind Pilze.",
-        "Die Klumpen sind Fleisch."
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Forscher haben 44 Klumpen untersucht.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Brote sind ungefähr 75 Jahre alt.",
-       "richtig": false,
-       "erkl": "Die ältesten sind ungefähr 750 Jahre alt."
-      },
-      {
-       "typ": "offen",
-       "frage": "Woraus haben die Menschen das Brot gemacht?",
-       "loesung": "Aus Maniok, Mais und Palmfrüchten."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Nomen auf -ung",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "untersuchen → die ___",
-         "loesung": [
-          "Untersuchung"
-         ]
-        },
-        {
-         "text": "forschen → die ___",
-         "loesung": [
-          "Forschung"
-         ]
-        },
-        {
-         "text": "entdecken → die ___",
-         "loesung": [
-          "Entdeckung"
-         ]
-        },
-        {
-         "text": "erklären → die ___",
-         "loesung": [
-          "Erklärung"
-         ]
-        }
-       ],
-       "regel": "Verb + -ung = Nomen. Immer feminin: die Untersuchung."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Lebensmittel",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Mais",
-         "gelbe Körner"
-        ],
-        [
-         "der Maniok",
-         "eine dicke Wurzel"
-        ],
-        [
-         "die Palmfrucht",
-         "wächst an einer Palme"
-        ],
-        [
-         "das Mehl",
-         "daraus macht man Teig"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "weil oder deswegen?",
-       "anweisung": "Was passt?",
-       "items": [
-        {
-         "text": "Die Klumpen sind dunkel, … hat man gedacht: Das sind Pilze.",
-         "optionen": [
-          "weil",
-          "deswegen"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Studie ist wichtig, … sie ein Rätsel löst.",
-         "optionen": [
-          "weil",
-          "deswegen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich esse gern Brot, … es gut schmeckt.",
-         "optionen": [
-          "weil",
-          "deswegen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich habe Hunger, … gehe ich zum Bäcker.",
-         "optionen": [
-          "weil",
-          "deswegen"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "weil + Verb am Ende: …, weil es schneller ist. deswegen + Verb direkt danach (Platz 2): Deswegen ist es schneller."
-      }
-     ],
-     "diskussion": [
-      "Welches Brot isst du am liebsten?",
-      "Was glaubst du: Warum hat man die Brote so lange für Pilze gehalten?"
      ]
     }
    ]

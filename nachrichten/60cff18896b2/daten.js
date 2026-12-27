@@ -4,6 +4,834 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-27",
+   "nachrichten": [
+    {
+     "kategorie": "Politik",
+     "titel": "Serbien wählt: Favorit ist ein Chemieprofessor",
+     "text": "In Serbien wird heute ein neuer Präsident gewählt. Als Favorit gilt der Chemieprofessor Radomir Saicic. Er tritt für die Studentenliste an, die Ende Oktober die Parlamentswahl deutlich gewonnen hat. Damit endete die lange Regierungszeit der Fortschrittspartei von Aleksandar Vučić. Seine Partei boykottiert die heutige Wahl.\n\nDer Präsident hat in Serbien vor allem repräsentative Aufgaben. Trotzdem ist die Abstimmung wichtig, denn er wird direkt vom Volk gewählt. Der Südosteuropa-Experte Dušan Reljić meint, dass Vučić von einer niedrigen Wahlbeteiligung profitieren würde: Dann könnte er am Ergebnis zweifeln.\n\nAuch die neue Regierung steht noch nicht. Erst vor wenigen Tagen haben sich die Studierenden auf einen Kandidaten für das Amt des Regierungschefs geeinigt.",
+     "vokabeln": [
+      {
+       "de": "für eine Partei antreten",
+       "im_text": "tritt",
+       "erkl": "bei einer Wahl Kandidat sein"
+      },
+      {
+       "de": "deutlich",
+       "im_text": "deutlich",
+       "erkl": "klar, mit großem Abstand"
+      },
+      {
+       "de": "boykottieren",
+       "im_text": "boykottiert",
+       "erkl": "aus Protest nicht mitmachen"
+      },
+      {
+       "de": "die Abstimmung",
+       "im_text": "Abstimmung",
+       "erkl": "Man gibt seine Stimme ab."
+      },
+      {
+       "de": "die Wahlbeteiligung",
+       "im_text": "Wahlbeteiligung",
+       "erkl": "Sie zeigt, wie viele Menschen zur Wahl gehen."
+      },
+      {
+       "de": "von etwas profitieren",
+       "im_text": "profitieren",
+       "erkl": "einen Vorteil haben"
+      },
+      {
+       "de": "sich auf etwas einigen",
+       "im_text": "geeinigt",
+       "erkl": "nach einer Diskussion gemeinsam Ja sagen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Welche Aufgaben hat der Präsident in Serbien vor allem?",
+       "optionen": [
+        "militärische",
+        "repräsentative",
+        "wirtschaftliche"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Partei von Vučić nimmt an der Wahl teil.",
+       "richtig": false,
+       "erkl": "Sie boykottiert die Wahl."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die neue Regierung steht noch nicht.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum wäre eine niedrige Wahlbeteiligung gut für Vučić?",
+       "loesung": "Dann könnte er am Ergebnis zweifeln."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Futur mit „werden“",
+       "anweisung": "Schreib die richtige Form von „werden“.",
+       "items": [
+        {
+         "text": "Saicic ___ die Wahl wahrscheinlich gewinnen.",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Die Studierenden ___ viel Verantwortung haben.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "Wir ___ das Ergebnis bald kennen.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "___ du die Nachrichten sehen?",
+         "loesung": [
+          "Wirst"
+         ]
+        }
+       ],
+       "regel": "Futur I = werden + Infinitiv am Satzende"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (08.12.)",
+       "anweisung": "Schreib das fehlende Wort: bestätigt, angekündigt, Geduld.",
+       "items": [
+        {
+         "text": "Die Partei hat einen Boykott ___.",
+         "loesung": [
+          "angekündigt"
+         ]
+        },
+        {
+         "text": "Das Ergebnis ist noch nicht offiziell ___.",
+         "loesung": [
+          "bestätigt"
+         ]
+        },
+        {
+         "text": "Bis zur neuen Regierung braucht man noch ___.",
+         "loesung": [
+          "Geduld"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (08.12.): bestätigen, ankündigen, die Geduld"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "für eine Partei antreten",
+         "bei einer Wahl Kandidat sein"
+        ],
+        [
+         "deutlich",
+         "klar, mit großem Abstand"
+        ],
+        [
+         "boykottieren",
+         "aus Protest nicht mitmachen"
+        ],
+        [
+         "die Abstimmung",
+         "Man gibt seine Stimme ab."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Warum gehen manche Menschen nicht wählen?",
+      "Können Studierende ein Land gut regieren? Warum (nicht)?",
+      "Soll das Volk den Präsidenten direkt wählen?"
+     ]
+    },
+    {
+     "kategorie": "Kultur",
+     "titel": "Wiener „Tatort“: Ein Kultduo sagt Adieu",
+     "text": "Heute Abend ermitteln Bibi Fellner und Moritz Eisner zum letzten Mal im Wiener „Tatort“. Adele Neuhauser und Harald Krassnitzer haben das Duo 15 Jahre lang gespielt und in dieser Zeit 39 gemeinsame Fälle gelöst. Krassnitzer war sogar schon seit 1999 dabei.\n\nDer Abschiedsfilm heißt „Dann sind wir Helden“ und beginnt ungewöhnlich: Es gibt keine Leiche. Die beiden suchen nämlich eine Ledertasche mit 500.000 Euro Schmiergeld, die eine junge Frau gestohlen hat. Sie will damit einem skrupellosen Immobilienhändler eine Lektion erteilen.\n\nTypisch für das Duo waren der schwarze Humor und der Wiener Dialekt. Ab 2027 übernehmen Miriam Fussenegger und Laurence Rupp die Ermittlungen in Wien.",
+     "vokabeln": [
+      {
+       "de": "ermitteln",
+       "im_text": "ermitteln",
+       "erkl": "als Polizist herausfinden, was passiert ist"
+      },
+      {
+       "de": "der Abschied",
+       "im_text": "Abschiedsfilm",
+       "erkl": "Man geht weg und sagt Auf Wiedersehen."
+      },
+      {
+       "de": "ungewöhnlich",
+       "im_text": "ungewöhnlich",
+       "erkl": "anders als normal"
+      },
+      {
+       "de": "das Schmiergeld",
+       "im_text": "Schmiergeld",
+       "erkl": "Geld, das man jemandem heimlich gibt, damit er etwas Verbotenes tut"
+      },
+      {
+       "de": "skrupellos",
+       "im_text": "skrupellosen",
+       "erkl": "ohne schlechtes Gewissen"
+      },
+      {
+       "de": "jemandem eine Lektion erteilen",
+       "im_text": "eine Lektion erteilen",
+       "erkl": "jemandem zeigen, dass er etwas falsch gemacht hat"
+      },
+      {
+       "de": "übernehmen",
+       "im_text": "übernehmen",
+       "erkl": "eine Aufgabe von jemand anderem weitermachen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was ist am letzten Fall ungewöhnlich?",
+       "optionen": [
+        "Er spielt in Berlin.",
+        "Er dauert drei Stunden.",
+        "Es gibt am Anfang keine Leiche."
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Krassnitzer spielt erst seit 15 Jahren im „Tatort“ mit.",
+       "richtig": false,
+       "erkl": "Er war schon seit 1999 dabei."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Ab 2027 ermittelt ein neues Team in Wien.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was war typisch für das Duo?",
+       "loesung": "der schwarze Humor und der Wiener Dialekt"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Partizip II",
+       "anweisung": "Schreib das Partizip.",
+       "items": [
+        {
+         "text": "Neuhauser hat die Kommissarin ___. (spielen)",
+         "loesung": [
+          "gespielt"
+         ]
+        },
+        {
+         "text": "Sie haben viele Fälle ___. (lösen)",
+         "loesung": [
+          "gelöst"
+         ]
+        },
+        {
+         "text": "Eine Frau hat das Geld ___. (stehlen)",
+         "loesung": [
+          "gestohlen"
+         ]
+        },
+        {
+         "text": "Ein neues Duo hat die Arbeit ___. (übernehmen)",
+         "loesung": [
+          "übernommen"
+         ]
+        }
+       ],
+       "regel": "Verben wie „übernehmen“ (nicht trennbar) haben kein ge-."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "sich etwas vorstellen",
+       "anweisung": "Schreib das Reflexivpronomen.",
+       "items": [
+        {
+         "text": "Ich kann ___ den „Tatort“ ohne die beiden nicht vorstellen.",
+         "loesung": [
+          "mir"
+         ]
+        },
+        {
+         "text": "Kannst du ___ ein neues Team vorstellen?",
+         "loesung": [
+          "dir"
+         ]
+        },
+        {
+         "text": "Viele Fans können ___ das noch nicht vorstellen.",
+         "loesung": [
+          "sich"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (08.12.): sich (Dativ) etwas vorstellen: mir, dir, sich, uns, euch, sich"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "ermitteln",
+         "als Polizist herausfinden, was passiert ist"
+        ],
+        [
+         "der Abschied",
+         "Man geht weg und sagt Auf Wiedersehen."
+        ],
+        [
+         "ungewöhnlich",
+         "anders als normal"
+        ],
+        [
+         "das Schmiergeld",
+         "Geld, das man jemandem heimlich gibt, damit er etwas Verbotenes tut"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Warum sind Krimis so beliebt?",
+      "Welche Krimis sind in Frankreich bekannt?",
+      "War es schon einmal schwer für dich, dass eine Serie zu Ende war?"
+     ]
+    },
+    {
+     "kategorie": "Kultur",
+     "titel": "Neujahrskonzert: Diskussion um den Dirigenten",
+     "text": "Am 1. Jänner findet in Wien wieder das berühmte Neujahrskonzert der Wiener Philharmoniker statt. Diesmal steht der russische Dirigent Tugan Sokhiev am Pult. Der ukrainische Botschafter in Österreich hat das kritisiert, weil Sokhiev früher mehrmals von Präsident Putin ausgezeichnet wurde. Auch ein ukrainischer Radiosender will das Konzert laut Medienberichten nicht übertragen.\n\nDer Vorstand des Orchesters, Daniel Froschauer, verteidigt die Entscheidung. Man wähle Dirigenten nie nach ihrer Nationalität aus, sagte er. Sokhiev sei ein toller Musiker.\n\nDer 49-Jährige war acht Jahre lang Musikdirektor am Moskauer Bolschoi-Theater. Im März 2022 gab er diesen Posten aus Protest gegen den russischen Angriff auf die Ukraine auf. Im Vorjahr leitete er das Sommernachtskonzert in Schönbrunn.",
+     "vokabeln": [
+      {
+       "de": "der Dirigent",
+       "im_text": "Dirigent",
+       "erkl": "die Person, die ein Orchester leitet"
+      },
+      {
+       "de": "der Botschafter",
+       "im_text": "Botschafter",
+       "erkl": "Er vertritt sein Land in einem anderen Land."
+      },
+      {
+       "de": "jemanden auszeichnen",
+       "im_text": "ausgezeichnet",
+       "erkl": "jemandem einen Preis geben"
+      },
+      {
+       "de": "übertragen",
+       "im_text": "übertragen",
+       "erkl": "im Radio oder Fernsehen senden"
+      },
+      {
+       "de": "verteidigen",
+       "im_text": "verteidigt",
+       "erkl": "sagen, warum etwas richtig ist"
+      },
+      {
+       "de": "auswählen",
+       "im_text": "wähle",
+       "erkl": "aus mehreren Möglichkeiten eine nehmen"
+      },
+      {
+       "de": "aufgeben",
+       "im_text": "gab",
+       "erkl": "mit etwas aufhören"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer hat die Wahl des Dirigenten kritisiert?",
+       "optionen": [
+        "der Bürgermeister von Wien",
+        "der Vorstand des Orchesters",
+        "der ukrainische Botschafter"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Sokhiev arbeitet noch am Bolschoi-Theater.",
+       "richtig": false,
+       "erkl": "Er hat den Posten im März 2022 aufgegeben."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Sokhiev hat schon ein Konzert in Schönbrunn geleitet.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie verteidigt Froschauer die Entscheidung?",
+       "loesung": "Man wählt Dirigenten nie nach ihrer Nationalität aus, und Sokhiev ist ein toller Musiker."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "wenn-Sätze",
+       "anweisung": "Schreib das Verb in der richtigen Form.",
+       "items": [
+        {
+         "text": "Wenn das Konzert ___, sehen viele Menschen zu. (beginnen)",
+         "loesung": [
+          "beginnt"
+         ]
+        },
+        {
+         "text": "Wenn du klassische Musik ___, gefällt dir das Konzert. (mögen)",
+         "loesung": [
+          "magst"
+         ]
+        },
+        {
+         "text": "Wenn der Sender das Konzert nicht ___, sind viele enttäuscht. (übertragen)",
+         "loesung": [
+          "überträgt"
+         ]
+        }
+       ],
+       "regel": "Im wenn-Satz steht das Verb am Ende. Danach beginnt der Hauptsatz mit dem Verb."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Partizip II",
+       "anweisung": "Schreib das Partizip.",
+       "items": [
+        {
+         "text": "Putin hat ihn mehrmals ___. (auszeichnen)",
+         "loesung": [
+          "ausgezeichnet"
+         ]
+        },
+        {
+         "text": "Der Botschafter hat die Wahl ___. (kritisieren)",
+         "loesung": [
+          "kritisiert"
+         ]
+        },
+        {
+         "text": "Sokhiev hat seinen Posten ___. (aufgeben)",
+         "loesung": [
+          "aufgegeben"
+         ]
+        }
+       ],
+       "regel": "Trennbare Verben: -ge- in der Mitte. Verben auf -ieren: kein ge-."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wiederholung (08.12.)",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Es gibt … viel Kritik an der Entscheidung.",
+         "optionen": [
+          "offenbar",
+          "geduldig"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Reise nach Wien … sich für Musikfans.",
+         "optionen": [
+          "lohnt",
+          "bestätigt"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Der Vorstand reagiert ruhig und …",
+         "optionen": [
+          "ungeduldig",
+          "geduldig"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Wiederholung (08.12.): offenbar, sich lohnen, (un)geduldig"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Dirigent",
+         "die Person, die ein Orchester leitet"
+        ],
+        [
+         "der Botschafter",
+         "Er vertritt sein Land in einem anderen Land."
+        ],
+        [
+         "jemanden auszeichnen",
+         "jemandem einen Preis geben"
+        ],
+        [
+         "übertragen",
+         "im Radio oder Fernsehen senden"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Sollte man Kunst und Politik trennen?",
+      "Hast du das Neujahrskonzert schon einmal gesehen?",
+      "Welche Musik gehört für dich zu Neujahr?"
+     ]
+    },
+    {
+     "kategorie": "Essen",
+     "titel": "Paris: Touristen stehen für Butter Schlange",
+     "text": "Früher nahm man aus Paris einen kleinen Eiffelturm mit, heute ist es oft ein Stück Butter. Im Sommer hat dort „Le Butter Shop“ eröffnet, ein Geschäft, das nur Butter verkauft. Seitdem bilden sich davor regelmäßig Schlangen. Angeboten werden rund 30 Sorten, darunter Butter mit Schokolade, Algen oder Senf. Im September kam ein zweites Buttergeschäft dazu.\n\nDie Zeitung „Le Monde“ spricht schon von „Buttertourismus“. Bekannt wurde der Trend durch die sozialen Medien.\n\nAuch auf dem Wiener Naschmarkt ist besondere Butter gefragt. Der Händler Christian Pöhl erklärt, dass Butter von Land zu Land anders schmeckt: Die österreichische sei sehr cremig, die französische kräftiger. Der Geschmack hängt unter anderem vom Futter der Tiere und von der Jahreszeit ab.",
+     "vokabeln": [
+      {
+       "de": "eröffnen",
+       "im_text": "eröffnet",
+       "erkl": "zum ersten Mal öffnen"
+      },
+      {
+       "de": "die Schlange",
+       "im_text": "Schlangen",
+       "erkl": "hier: viele Menschen, die hintereinander warten"
+      },
+      {
+       "de": "regelmäßig",
+       "im_text": "regelmäßig",
+       "erkl": "immer wieder, in gleichen Abständen"
+      },
+      {
+       "de": "anbieten",
+       "im_text": "Angeboten",
+       "erkl": "etwas zum Kauf zeigen"
+      },
+      {
+       "de": "gefragt sein",
+       "im_text": "gefragt",
+       "erkl": "Viele wollen es haben."
+      },
+      {
+       "de": "von etwas abhängen",
+       "im_text": "hängt",
+       "erkl": "durch etwas bestimmt werden"
+      },
+      {
+       "de": "das Futter",
+       "im_text": "Futter",
+       "erkl": "das Essen für Tiere"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wodurch wurde der Trend bekannt?",
+       "optionen": [
+        "durch das Fernsehen",
+        "durch die sozialen Medien",
+        "durch ein Kochbuch"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "In Paris gibt es inzwischen zwei Buttergeschäfte.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Butter schmeckt laut dem Händler überall gleich.",
+       "richtig": false,
+       "erkl": "Sie schmeckt von Land zu Land anders."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wovon hängt der Geschmack ab? Nenne zwei Dinge.",
+       "loesung": "vom Futter der Tiere und von der Jahreszeit"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (08.12.): um … zu",
+       "anweisung": "Schreib „um“ oder „zu“.",
+       "items": [
+        {
+         "text": "Viele stehen Schlange, ___ Butter zu kaufen.",
+         "loesung": [
+          "um"
+         ]
+        },
+        {
+         "text": "Er fährt nach Paris, um neue Sorten ___ probieren.",
+         "loesung": [
+          "zu"
+         ]
+        },
+        {
+         "text": "Man braucht Zeit, ___ alle Sorten zu testen.",
+         "loesung": [
+          "um"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (08.12.): um + … + zu + Infinitiv"
+      },
+      {
+       "typ": "fehler",
+       "titel": "wenn-Sätze",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Wenn",
+          "ich",
+          "in",
+          "Paris",
+          "bin,",
+          "ich",
+          "kaufe",
+          "dort",
+          "Butter."
+         ],
+         "fehler": 6,
+         "korrektur": "Wenn ich in Paris bin, kaufe ich dort Butter.",
+         "erkl": "Nach dem wenn-Satz kommt sofort das Verb."
+        },
+        {
+         "woerter": [
+          "Wenn",
+          "man",
+          "hat",
+          "Zeit,",
+          "kann",
+          "man",
+          "verschiedene",
+          "Sorten",
+          "probieren."
+         ],
+         "fehler": 2,
+         "korrektur": "Wenn man Zeit hat, kann man verschiedene Sorten probieren.",
+         "erkl": "Im wenn-Satz steht das konjugierte Verb am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "eröffnen",
+         "zum ersten Mal öffnen"
+        ],
+        [
+         "die Schlange",
+         "hier: viele Menschen, die hintereinander warten"
+        ],
+        [
+         "regelmäßig",
+         "immer wieder, in gleichen Abständen"
+        ],
+        [
+         "anbieten",
+         "etwas zum Kauf zeigen"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welche Butter magst du am liebsten, gesalzen oder ungesalzen?",
+      "Welches Produkt aus deiner Region sollten Touristen mitnehmen?",
+      "Findest du solche Trends sinnvoll?"
+     ]
+    },
+    {
+     "kategorie": "Verkehr",
+     "titel": "Wien: Züge waren 2026 etwas unpünktlicher",
+     "text": "Im Wiener Nahverkehr waren heuer rund acht von 100 ÖBB-Zügen verspätet. Die Pünktlichkeit lag bei etwa 92 Prozent und ist damit im Vergleich zum Vorjahr leicht gesunken. Als verspätet gilt ein Zug erst ab fünf Minuten und 30 Sekunden.\n\nDer Hauptgrund ist laut ÖBB der Umbau der Stammstrecke, der wichtigsten Bahnlinie durch die Stadt. Außerdem sorgten Eisregen im Jänner und ein Kabelbrand für Störungen. Rund 40 Züge pro Tag fielen ganz aus. Sie werden in der Statistik aber nicht mitgezählt. Eine Initiative von Pendlern kritisiert, dass Fahrgäste zu wenig informiert werden.\n\nSeit September hat sich die Lage verbessert: Im Dezember waren bisher 93,6 Prozent der Züge pünktlich.",
+     "vokabeln": [
+      {
+       "de": "sinken",
+       "im_text": "gesunken",
+       "erkl": "weniger werden"
+      },
+      {
+       "de": "der Umbau",
+       "im_text": "Umbau",
+       "erkl": "Man baut etwas um und macht es neu."
+      },
+      {
+       "de": "die Störung",
+       "im_text": "Störungen",
+       "erkl": "Etwas funktioniert nicht richtig."
+      },
+      {
+       "de": "ausfallen",
+       "im_text": "fielen",
+       "erkl": "nicht stattfinden, nicht fahren"
+      },
+      {
+       "de": "der Pendler",
+       "im_text": "Pendlern",
+       "erkl": "Er fährt jeden Tag weit zur Arbeit."
+      },
+      {
+       "de": "der Fahrgast",
+       "im_text": "Fahrgäste",
+       "erkl": "eine Person, die mit Bus oder Bahn fährt"
+      },
+      {
+       "de": "sich verbessern",
+       "im_text": "verbessert",
+       "erkl": "besser werden"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was ist laut ÖBB der Hauptgrund?",
+       "optionen": [
+        "zu viele Fahrgäste",
+        "der Umbau der Stammstrecke",
+        "zu wenig Personal"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Ausgefallene Züge zählen in der Statistik als verspätet.",
+       "richtig": false,
+       "erkl": "Sie werden nicht mitgezählt."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Im Dezember waren mehr Züge pünktlich als im ganzen Jahr.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was kritisieren die Pendler?",
+       "loesung": "Die Fahrgäste werden zu wenig informiert."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Reflexive Verben",
+       "anweisung": "Schreib das Reflexivpronomen.",
+       "items": [
+        {
+         "text": "Die Lage hat ___ verbessert.",
+         "loesung": [
+          "sich"
+         ]
+        },
+        {
+         "text": "Ich ärgere ___ über die Verspätung.",
+         "loesung": [
+          "mich"
+         ]
+        },
+        {
+         "text": "Beeilst du ___, damit du den Zug erreichst?",
+         "loesung": [
+          "dich"
+         ]
+        },
+        {
+         "text": "Wir finden ___ am Bahnhof gut zurecht.",
+         "loesung": [
+          "uns"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (08.12.): sich zurechtfinden: ich finde mich zurecht, wir finden uns zurecht"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Futur mit „werden“",
+       "anweisung": "Schreib die richtige Form von „werden“.",
+       "items": [
+        {
+         "text": "Der Umbau ___ noch dauern.",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Die Züge ___ hoffentlich pünktlicher fahren.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "Ich ___ morgen mit der Bahn fahren.",
+         "loesung": [
+          "werde"
+         ]
+        }
+       ],
+       "regel": "Futur I = werden + Infinitiv am Satzende"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "sinken",
+         "weniger werden"
+        ],
+        [
+         "der Umbau",
+         "Man baut etwas um und macht es neu."
+        ],
+        [
+         "die Störung",
+         "Etwas funktioniert nicht richtig."
+        ],
+        [
+         "ausfallen",
+         "nicht stattfinden, nicht fahren"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Wie pünktlich sind die Züge in Paris?",
+      "Ab wann ist für dich ein Zug zu spät?",
+      "Was könnte Pendlern helfen?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-21",
    "nachrichten": [
     {
@@ -1826,933 +2654,6 @@ window.NACHRICHTEN = {
       "Wie wirkt sich die Dunkelheit im Winter auf deine Stimmung aus?",
       "Welche Traditionen rund um Licht im Winter kennst du?",
       "Würdest du gern in einem Land leben, in dem es im Winter fast immer dunkel ist?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-14",
-   "nachrichten": [
-    {
-     "kategorie": "Europa",
-     "titel": "Neue Euro-Banknoten: Die EZB zeigt das Design",
-     "text": "Am Montagabend stellt die Europäische Zentralbank (EZB) in Frankfurt vor, wie die neuen Euro-Banknoten aussehen werden. EZB-Präsidentin Christine Lagarde präsentiert das Design persönlich. Man kann die Vorstellung auch live im Internet verfolgen.\n\nZur Auswahl standen jeweils fünf Vorschläge zu zwei Themen: „Europäische Kultur“ sowie „Flüsse und Vögel“. Bei einer Online-Umfrage haben fast zehn Millionen Bürgerinnen und Bürger ihre Meinung abgegeben. Die neuen Scheine sollen zusätzliche Sicherheitsmerkmale bekommen, damit Fälschungen noch schwieriger werden. Außerdem sollen sie länger halten, was die Umwelt schont.\n\nIn Umlauf kommen die Scheine allerdings erst Anfang der 2030er-Jahre, und zwar schrittweise. Wer heute Euro-Scheine besitzt, muss sie nicht umtauschen: Das alte Geld bleibt gültig.",
-     "vokabeln": [
-      {
-       "de": "aussehen",
-       "im_text": "aussehen",
-       "erkl": "eine bestimmte Form und Farbe haben"
-      },
-      {
-       "de": "verfolgen",
-       "im_text": "verfolgen",
-       "erkl": "hier: etwas ansehen, während es passiert"
-      },
-      {
-       "de": "der Vorschlag",
-       "im_text": "Vorschläge",
-       "erkl": "eine Idee, die man anderen anbietet"
-      },
-      {
-       "de": "das Sicherheitsmerkmal",
-       "im_text": "Sicherheitsmerkmale",
-       "erkl": "ein Detail, an dem man echtes Geld erkennt"
-      },
-      {
-       "de": "die Fälschung",
-       "im_text": "Fälschungen",
-       "erkl": "eine Kopie, die echt aussehen soll"
-      },
-      {
-       "de": "schonen",
-       "im_text": "schont",
-       "erkl": "gut behandeln, nicht belasten"
-      },
-      {
-       "de": "in Umlauf kommen",
-       "im_text": "Umlauf",
-       "erkl": "anfangen, im Alltag benutzt zu werden"
-      },
-      {
-       "de": "schrittweise",
-       "im_text": "schrittweise",
-       "erkl": "langsam, Stück für Stück"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Vorschläge gab es pro Thema?",
-       "optionen": [
-        "drei",
-        "fünf",
-        "zehn"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die neuen Scheine sollen schneller kaputtgehen.",
-       "richtig": false,
-       "erkl": "Sie sollen länger halten."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das alte Geld bleibt gültig.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum bekommen die neuen Scheine zusätzliche Sicherheitsmerkmale?",
-       "loesung": "Damit Fälschungen noch schwieriger werden."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann kommen die Scheine in Umlauf?",
-         "Anfang der 2030er-Jahre"
-        ],
-        [
-         "Wie viele Menschen haben abgestimmt?",
-         "fast zehn Millionen"
-        ],
-        [
-         "Wo kann man die Vorstellung sehen?",
-         "live im Internet"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: -ung, -heit, -keit",
-       "anweisung": "Bilde das Nomen mit Artikel.",
-       "items": [
-        {
-         "text": "fälschen → die ___",
-         "loesung": [
-          "Fälschung"
-         ]
-        },
-        {
-         "text": "sicher → die ___",
-         "loesung": [
-          "Sicherheit"
-         ]
-        },
-        {
-         "text": "gültig → die ___",
-         "loesung": [
-          "Gültigkeit"
-         ]
-        },
-        {
-         "text": "vorstellen → die ___",
-         "loesung": [
-          "Vorstellung"
-         ]
-        },
-        {
-         "text": "schwierig → die ___",
-         "loesung": [
-          "Schwierigkeit"
-         ]
-        }
-       ],
-       "regel": "Verb + -ung = Nomen (untersuchen → die Untersuchung). Adjektiv + -heit/-keit = Nomen (sicher → die Sicherheit, möglich → die Möglichkeit). Alle sind feminin."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Gleiche Bedeutung",
-       "anweisung": "Was bedeutet ungefähr dasselbe?",
-       "paare": [
-        [
-         "schrittweise",
-         "nach und nach"
-        ],
-        [
-         "allerdings",
-         "aber"
-        ],
-        [
-         "persönlich",
-         "selbst"
-        ],
-        [
-         "zusätzlich",
-         "extra"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Futur mit „werden“",
-       "anweisung": "Schreib die richtige Form von „werden“.",
-       "items": [
-        {
-         "text": "Die neuen Scheine ___ länger halten.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "Lagarde ___ das Design heute vorstellen.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Ich ___ mir die Vorstellung live ansehen.",
-         "loesung": [
-          "werde"
-         ]
-        },
-        {
-         "text": "___ du deine alten Scheine behalten?",
-         "loesung": [
-          "Wirst"
-         ]
-        }
-       ],
-       "regel": "Futur: werden + Infinitiv am Ende. ich werde, du wirst, er/sie wird, wir werden, ihr werdet, sie werden."
-      }
-     ],
-     "diskussion": [
-      "Welche Person oder welches Motiv würdest du auf einen Euro-Schein drucken? Warum?",
-      "Glaubst du, dass wir in 20 Jahren noch Bargeld benutzen?",
-      "Wie wichtig ist es, dass Bürger bei solchen Entscheidungen mitreden?"
-     ]
-    },
-    {
-     "kategorie": "Welt",
-     "titel": "G20-Gipfel in Miami: Weltpolitik im Golfresort",
-     "text": "Am Montag und Dienstag treffen sich die Staats- und Regierungschefs der G20 in Miami. Zu der Gruppe gehören 19 große Industrie- und Schwellenländer sowie die Europäische Union und die Afrikanische Union. Die USA haben in diesem Jahr den Vorsitz. Deshalb ist Präsident Donald Trump Gastgeber – und das Treffen findet in seinem eigenen Golfresort in Doral statt, westlich von Miami.\n\nEin Land fehlt: Trump hat schon vor gut einem Jahr angekündigt, Südafrika nicht einzuladen. Erwartet wird dagegen Chinas Präsident Xi Jinping; ein Gespräch zwischen ihm und Trump gilt als wahrscheinlich. Für die Menschen in Miami bedeutet der Gipfel vor allem eins: Wegen der Sicherheitsmaßnahmen sind bis Mittwoch zahlreiche Straßen gesperrt.",
-     "vokabeln": [
-      {
-       "de": "der Gipfel",
-       "im_text": "Gipfel",
-       "erkl": "hier: ein Treffen von sehr wichtigen Politikern"
-      },
-      {
-       "de": "das Schwellenland",
-       "im_text": "Schwellenländer",
-       "erkl": "ein Land, dessen Wirtschaft schnell wächst, das aber noch nicht ganz reich ist"
-      },
-      {
-       "de": "der Vorsitz",
-       "im_text": "Vorsitz",
-       "erkl": "die Leitung einer Gruppe"
-      },
-      {
-       "de": "ankündigen",
-       "im_text": "angekündigt",
-       "erkl": "vorher sagen, dass etwas passieren wird"
-      },
-      {
-       "de": "gelten als",
-       "im_text": "gilt als",
-       "erkl": "von vielen so gesehen werden"
-      },
-      {
-       "de": "die Sicherheitsmaßnahme",
-       "im_text": "Sicherheitsmaßnahmen",
-       "erkl": "etwas, das man tut, um Gefahr zu vermeiden"
-      },
-      {
-       "de": "zahlreich",
-       "im_text": "zahlreiche",
-       "erkl": "sehr viele"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Warum ist Trump Gastgeber?",
-       "optionen": [
-        "Weil die USA den Vorsitz haben.",
-        "Weil er die meisten Stimmen bekommen hat.",
-        "Weil Miami die größte Stadt der Welt ist."
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Südafrika wurde nicht eingeladen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Treffen findet im Zentrum von Miami statt.",
-       "richtig": false,
-       "erkl": "Es findet in Trumps Golfresort in Doral statt, westlich von Miami."
-      },
-      {
-       "typ": "offen",
-       "frage": "Was bedeutet der Gipfel für die Menschen in Miami?",
-       "loesung": "Viele Straßen sind wegen der Sicherheitsmaßnahmen bis Mittwoch gesperrt."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gleiche Bedeutung",
-       "anweisung": "Was bedeutet ungefähr dasselbe?",
-       "paare": [
-        [
-         "zahlreich",
-         "sehr viele"
-        ],
-        [
-         "vor allem",
-         "besonders"
-        ],
-        [
-         "ankündigen",
-         "vorher sagen"
-        ],
-        [
-         "wahrscheinlich",
-         "vermutlich"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "wenn-Sätze",
-       "anweisung": "Wähle die richtige Reihenfolge.",
-       "items": [
-        {
-         "text": "Wenn die Straßen gesperrt sind, … mit dem Bus.",
-         "optionen": [
-          "fahre ich",
-          "ich fahre"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wenn Xi kommt, … mit ihm sprechen.",
-         "optionen": [
-          "Trump wird",
-          "wird Trump"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Wenn die Länder sich einigen, … das eine gute Nachricht.",
-         "optionen": [
-          "ist",
-          "es ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wenn ich Zeit habe, … die Nachrichten.",
-         "optionen": [
-          "ich lese",
-          "lese ich"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Steht der wenn-Satz vorne, beginnt der Hauptsatz mit dem Verb: Wenn der Himmel klar ist, sieht man viele Sternschnuppen."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Reflexive Verben",
-       "anweisung": "Schreib das Reflexivpronomen.",
-       "items": [
-        {
-         "text": "Die Chefs treffen ___ in Miami.",
-         "loesung": [
-          "sich"
-         ]
-        },
-        {
-         "text": "Ich stelle ___ vor: Ich bin Journalistin.",
-         "loesung": [
-          "mich"
-         ]
-        },
-        {
-         "text": "Wir freuen ___ auf die Ergebnisse.",
-         "loesung": [
-          "uns"
-         ]
-        },
-        {
-         "text": "Trump und Xi unterhalten ___ lange.",
-         "loesung": [
-          "sich"
-         ]
-        }
-       ],
-       "regel": "Reflexivpronomen: ich → mich, du → dich, er/sie → sich, wir → uns, ihr → euch, sie → sich. Zum Beispiel: sich vorstellen, sich treffen."
-      }
-     ],
-     "diskussion": [
-      "Sind große Gipfeltreffen sinnvoll oder vor allem Show?",
-      "Welche Themen sollten die G20 deiner Meinung nach besprechen?"
-     ]
-    },
-    {
-     "kategorie": "Frankreich",
-     "titel": "Frankreich: Lisnard startet in Lyon in den Wahlkampf",
-     "text": "Der Bürgermeister von Cannes, David Lisnard, will 2027 Präsident Frankreichs werden. Lisnard kommt aus dem bürgerlich-konservativen Lager. Am Sonntag hielt er seine erste große Wahlkampfveranstaltung ab – in der Messehalle Eurexpo bei Lyon. Nach Angaben der Organisatoren kamen rund 15.000 Menschen. Für ihn war das Treffen in Lyon ein wichtiger Test.\n\nLisnard präsentiert sich als „bestes Gegenmittel gegen die Extreme“ – also als Alternative sowohl zur extremen Rechten als auch zur radikalen Linken. Ein zentrales Versprechen ist, die öffentlichen Ausgaben deutlich zu senken und den Staat zu modernisieren. Beobachter wollen nun sehen, wie konkret seine Pläne für die öffentlichen Dienste sind. Die Präsidentschaftswahl findet im April 2027 statt.",
-     "vokabeln": [
-      {
-       "de": "der Bürgermeister",
-       "im_text": "Bürgermeister",
-       "erkl": "der Chef einer Stadt"
-      },
-      {
-       "de": "das Lager",
-       "im_text": "Lager",
-       "erkl": "hier: eine politische Gruppe mit ähnlichen Ideen"
-      },
-      {
-       "de": "die Wahlkampfveranstaltung",
-       "im_text": "Wahlkampfveranstaltung",
-       "erkl": "ein Treffen, bei dem ein Politiker für sich wirbt"
-      },
-      {
-       "de": "nach Angaben",
-       "im_text": "Angaben",
-       "erkl": "so, wie jemand es sagt"
-      },
-      {
-       "de": "das Gegenmittel",
-       "im_text": "Gegenmittel",
-       "erkl": "etwas, das gegen ein Problem hilft"
-      },
-      {
-       "de": "das Versprechen",
-       "im_text": "Versprechen",
-       "erkl": "man sagt fest: Ich werde das tun."
-      },
-      {
-       "de": "die Ausgaben",
-       "im_text": "Ausgaben",
-       "erkl": "das Geld, das man bezahlt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo fand die Veranstaltung statt?",
-       "optionen": [
-        "in Cannes",
-        "in Paris",
-        "bei Lyon"
-       ],
-       "richtig": 2
-      },
-      {
-       "typ": "rf",
-       "aussage": "Laut Polizei kamen 15.000 Menschen.",
-       "richtig": false,
-       "erkl": "Die Zahl kommt von den Organisatoren."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Lisnard will die öffentlichen Ausgaben senken.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie beschreibt sich Lisnard selbst?",
-       "loesung": "Als „bestes Gegenmittel gegen die Extreme“."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann ist die Wahl?",
-         "im April 2027"
-        ],
-        [
-         "Wo ist Lisnard Bürgermeister?",
-         "in Cannes"
-        ],
-        [
-         "Wie viele Menschen kamen?",
-         "rund 15.000"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Politik-Wörter",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Kandidat",
-         "eine Person, die gewählt werden will"
-        ],
-        [
-         "die Wahl",
-         "Bürger entscheiden, wer regiert"
-        ],
-        [
-         "die Ausgaben",
-         "Geld, das man ausgibt"
-        ],
-        [
-         "der Staat",
-         "das Land mit seinen Institutionen"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Futur mit „werden“",
-       "anweisung": "Schreib die richtige Form von „werden“.",
-       "items": [
-        {
-         "text": "Lisnard ___ im April kandidieren.",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Die Franzosen ___ im April wählen.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "Ich ___ die Debatten im Fernsehen verfolgen.",
-         "loesung": [
-          "werde"
-         ]
-        },
-        {
-         "text": "___ ihr nach der Wahl in Paris feiern?",
-         "loesung": [
-          "Werdet"
-         ]
-        }
-       ],
-       "regel": "Futur: werden + Infinitiv am Ende. ich werde, du wirst, er/sie wird, wir werden, ihr werdet, sie werden."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "wenn-Sätze",
-       "anweisung": "Wähle die richtige Reihenfolge.",
-       "items": [
-        {
-         "text": "Wenn er Präsident wird, … den Staat modernisieren.",
-         "optionen": [
-          "will er",
-          "er will"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wenn die Wahl vorbei ist, … mehr.",
-         "optionen": [
-          "wir wissen",
-          "wissen wir"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Wenn viele Menschen kommen, … ein gutes Zeichen.",
-         "optionen": [
-          "ist das",
-          "das ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wenn ich in Paris bin, … ins Museum.",
-         "optionen": [
-          "ich gehe",
-          "gehe ich"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Steht der wenn-Satz vorne, beginnt der Hauptsatz mit dem Verb: Wenn der Himmel klar ist, sieht man viele Sternschnuppen."
-      }
-     ],
-     "diskussion": [
-      "Was erwartest du von der Präsidentschaftswahl 2027 in Frankreich?",
-      "Soll ein Staat seine Ausgaben senken, auch wenn das öffentliche Dienste betrifft?"
-     ]
-    },
-    {
-     "kategorie": "Sport",
-     "titel": "Ski alpin: Brasilianischer Sieg in Val d'Isère",
-     "text": "Beim Slalom der Männer in Val d'Isère hat am Sonntag Lucas Pinheiro Braathen gewonnen. Der Skifahrer, der früher für Norwegen startete, fährt inzwischen für Brasilien, das Heimatland seiner Mutter. Ein Sieg für Brasilien ist im alpinen Skisport immer noch etwas Besonderes.\n\nFür das Publikum in den französischen Alpen gab es trotzdem Grund zum Jubeln: Antoine Azzolin wurde Zweiter, Victor Muffat-Jeandet Dritter – zwei Franzosen auf dem Podest. Der Abstand von Azzolin auf den Sieger betrug 0,8 Sekunden. Bitter verlief der Tag dagegen für den Schweizer Loïc Meillard. Er hatte nach dem ersten Lauf geführt und lag auch im zweiten Durchgang bis zur letzten Zwischenzeit vorne. Kurz vor dem Ziel schied er jedoch aus.",
-     "vokabeln": [
-      {
-       "de": "inzwischen",
-       "im_text": "inzwischen",
-       "erkl": "jetzt, nach einiger Zeit"
-      },
-      {
-       "de": "das Heimatland",
-       "im_text": "Heimatland",
-       "erkl": "das Land, aus dem man kommt"
-      },
-      {
-       "de": "jubeln",
-       "im_text": "Jubeln",
-       "erkl": "laut zeigen, dass man sich freut"
-      },
-      {
-       "de": "das Podest",
-       "im_text": "Podest",
-       "erkl": "die Stufen für die drei Besten"
-      },
-      {
-       "de": "bitter",
-       "im_text": "Bitter",
-       "erkl": "hier: sehr enttäuschend"
-      },
-      {
-       "de": "der Durchgang",
-       "im_text": "Durchgang",
-       "erkl": "hier: ein Lauf im Rennen"
-      },
-      {
-       "de": "die Zwischenzeit",
-       "im_text": "Zwischenzeit",
-       "erkl": "eine Zeitmessung auf dem Weg zum Ziel"
-      },
-      {
-       "de": "ausscheiden",
-       "im_text": "schied er jedoch aus",
-       "erkl": "nicht mehr im Rennen sein, zum Beispiel nach einem Fehler"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Für welches Land fuhr Braathen früher?",
-       "optionen": [
-        "Brasilien",
-        "Norwegen",
-        "Schweden"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Zwei Franzosen standen auf dem Podest.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Meillard hat das Rennen gewonnen.",
-       "richtig": false,
-       "erkl": "Er ist kurz vor dem Ziel ausgeschieden."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie groß war der Abstand von Azzolin auf Braathen?",
-       "loesung": "0,8 Sekunden."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Vom Verb zum Nomen",
-       "anweisung": "Schreib das Nomen mit Artikel.",
-       "items": [
-        {
-         "text": "siegen → der ___",
-         "loesung": [
-          "Sieg"
-         ]
-        },
-        {
-         "text": "jubeln → der ___",
-         "loesung": [
-          "Jubel"
-         ]
-        },
-        {
-         "text": "führen → die ___",
-         "loesung": [
-          "Führung"
-         ]
-        },
-        {
-         "text": "starten → der ___",
-         "loesung": [
-          "Start"
-         ]
-        }
-       ],
-       "regel": "Manche Nomen sind einfach der Verbstamm (der Sieg, der Start). Nomen auf -ung sind feminin (die Führung)."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Im Rennen",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Sieger",
-         "Platz eins"
-        ],
-        [
-         "das Podest",
-         "Platz eins bis drei"
-        ],
-        [
-         "das Ziel",
-         "das Ende der Strecke"
-        ],
-        [
-         "der Start",
-         "der Anfang der Strecke"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Schreib das Partizip II.",
-       "items": [
-        {
-         "text": "führen → Meillard hat lange ___.",
-         "loesung": [
-          "geführt"
-         ]
-        },
-        {
-         "text": "gewinnen → Braathen hat ___.",
-         "loesung": [
-          "gewonnen"
-         ]
-        },
-        {
-         "text": "ausscheiden → Meillard ist ___.",
-         "loesung": [
-          "ausgeschieden"
-         ]
-        },
-        {
-         "text": "starten → Braathen ist früher für Norwegen ___.",
-         "loesung": [
-          "gestartet"
-         ]
-        }
-       ],
-       "regel": "Partizip II: regelmäßig ge- + Stamm + -t (geführt). Unregelmäßig oft -en (gewonnen). Trennbar: aus-ge-schieden."
-      }
-     ],
-     "diskussion": [
-      "Warum wechseln manche Sportler das Land, für das sie starten?",
-      "Fährst du gern Ski? Wo warst du schon in den Bergen?"
-     ]
-    },
-    {
-     "kategorie": "Geschichte",
-     "titel": "Archäologie: 750 Jahre altes Brot im Amazonas",
-     "text": "Im Amazonasgebiet stoßen Menschen seit Langem auf seltsame dunkle Klumpen im Boden. Viele hielten sie für Pilze. Eine neue Studie in der Fachzeitschrift „Science“ zeigt nun: Es handelt sich um Brot, das indigene Gemeinschaften hergestellt haben.\n\nEin Team unter der Leitung der Archäologin Laura Furquim von der Universität São Paulo hat 44 dieser Funde untersucht. Mit der Radiokarbonmethode bestimmten die Forschenden ihr Alter: Die ältesten Brote sind rund 750 Jahre alt, stammen also etwa aus der Zeit um 1200. Die jüngsten sind dagegen erst im 20. Jahrhundert entstanden. Eine Analyse der Stärke zeigte, woraus die Brote bestehen: unter anderem aus Maniok, Mais und Palmfrüchten. Die Funde zeigen, wie vielfältig die Ernährung im Amazonas schon vor Jahrhunderten war.",
-     "vokabeln": [
-      {
-       "de": "stoßen auf",
-       "im_text": "stoßen",
-       "erkl": "etwas zufällig finden"
-      },
-      {
-       "de": "halten für",
-       "im_text": "hielten",
-       "erkl": "glauben, dass etwas so ist"
-      },
-      {
-       "de": "sich handeln um",
-       "im_text": "handelt sich um",
-       "erkl": "etwas ist …"
-      },
-      {
-       "de": "herstellen",
-       "im_text": "hergestellt",
-       "erkl": "produzieren, machen"
-      },
-      {
-       "de": "der Fund",
-       "im_text": "Funde",
-       "erkl": "etwas, das man gefunden hat"
-      },
-      {
-       "de": "bestimmen",
-       "im_text": "bestimmten",
-       "erkl": "hier: genau feststellen"
-      },
-      {
-       "de": "die Stärke",
-       "im_text": "Stärke",
-       "erkl": "hier: ein Stoff in Pflanzen, zum Beispiel in Kartoffeln und Mais"
-      },
-      {
-       "de": "vielfältig",
-       "im_text": "vielfältig",
-       "erkl": "mit vielen verschiedenen Arten"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wofür hielten viele die Klumpen?",
-       "optionen": [
-        "für Steine",
-        "für Pilze",
-        "für Knochen"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Alle Brote sind etwa 750 Jahre alt.",
-       "richtig": false,
-       "erkl": "Die jüngsten sind erst im 20. Jahrhundert entstanden."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Team hat 44 Funde untersucht.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie haben die Forschenden das Alter bestimmt?",
-       "loesung": "Mit der Radiokarbonmethode."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer leitete das Team?",
-         "Laura Furquim"
-        ],
-        [
-         "Wo ist die Studie erschienen?",
-         "in „Science“"
-        ],
-        [
-         "Woraus bestehen die Brote?",
-         "u. a. aus Maniok, Mais und Palmfrüchten"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Verben mit Präposition",
-       "anweisung": "Schreib die Präposition.",
-       "items": [
-        {
-         "text": "Menschen stoßen ___ seltsame Klumpen.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Viele hielten sie ___ Pilze.",
-         "loesung": [
-          "für"
-         ]
-        },
-        {
-         "text": "Es handelt sich ___ Brot.",
-         "loesung": [
-          "um"
-         ]
-        },
-        {
-         "text": "Die Brote bestehen ___ Maniok und Mais.",
-         "loesung": [
-          "aus"
-         ]
-        }
-       ],
-       "regel": "stoßen auf + Akk., halten für + Akk., sich handeln um + Akk., bestehen aus + Dativ."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Schreib das Partizip II.",
-       "items": [
-        {
-         "text": "herstellen → Sie haben Brot ___.",
-         "loesung": [
-          "hergestellt"
-         ]
-        },
-        {
-         "text": "entstehen → Die jüngsten Brote sind im 20. Jahrhundert ___.",
-         "loesung": [
-          "entstanden"
-         ]
-        },
-        {
-         "text": "untersuchen → Das Team hat 44 Funde ___.",
-         "loesung": [
-          "untersucht"
-         ]
-        },
-        {
-         "text": "bestimmen → Man hat das Alter ___.",
-         "loesung": [
-          "bestimmt"
-         ]
-        }
-       ],
-       "regel": "Verben auf -stellen sind trennbar: her-ge-stellt. Verben mit be-, ent-, unter- (untrennbar) haben kein ge-: bestimmt, entstanden, untersucht."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: -ung, -heit, -keit",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "untersuchen → die ___",
-         "loesung": [
-          "Untersuchung"
-         ]
-        },
-        {
-         "text": "leiten → die ___",
-         "loesung": [
-          "Leitung"
-         ]
-        },
-        {
-         "text": "ernähren → die ___",
-         "loesung": [
-          "Ernährung"
-         ]
-        },
-        {
-         "text": "selten → die ___",
-         "loesung": [
-          "Seltenheit"
-         ]
-        },
-        {
-         "text": "möglich → die ___",
-         "loesung": [
-          "Möglichkeit"
-         ]
-        }
-       ],
-       "regel": "Verb + -ung = Nomen (untersuchen → die Untersuchung). Adjektiv + -heit/-keit = Nomen (sicher → die Sicherheit, möglich → die Möglichkeit). Alle sind feminin."
-      }
-     ],
-     "diskussion": [
-      "Welche traditionellen Lebensmittel gibt es in deiner Region?",
-      "Warum hat man die Brote wohl so lange für Pilze gehalten?"
      ]
     }
    ]

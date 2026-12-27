@@ -4,6 +4,800 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-27",
+   "nachrichten": [
+    {
+     "kategorie": "Politik",
+     "titel": "Serbien wählt einen neuen Präsidenten",
+     "text": "Heute wählen die Menschen in Serbien einen neuen Präsidenten. Der Favorit ist Radomir Saicic. Er ist Professor für Chemie und Kandidat der Studentenliste. Diese Liste hat Ende Oktober schon die Parlamentswahl gewonnen. Vorher hat die Partei von Aleksandar Vučić viele Jahre lang regiert. Sie nimmt heute nicht an der Wahl teil.\n\nDer Präsident hat in Serbien nicht sehr viel Macht. Trotzdem ist der Tag wichtig, weil das Volk ihn direkt wählt. Auch eine neue Regierung gibt es noch nicht.",
+     "vokabeln": [
+      {
+       "de": "der Favorit",
+       "im_text": "Favorit",
+       "erkl": "Viele glauben, dass diese Person gewinnt."
+      },
+      {
+       "de": "der Kandidat",
+       "im_text": "Kandidat",
+       "erkl": "Diese Person möchte gewählt werden."
+      },
+      {
+       "de": "regieren",
+       "im_text": "regiert",
+       "erkl": "ein Land leiten"
+      },
+      {
+       "de": "an etwas teilnehmen",
+       "im_text": "nimmt",
+       "erkl": "bei etwas mitmachen"
+      },
+      {
+       "de": "die Macht",
+       "im_text": "Macht",
+       "erkl": "Wer sie hat, kann viel entscheiden."
+      },
+      {
+       "de": "das Volk",
+       "im_text": "Volk",
+       "erkl": "alle Menschen in einem Land"
+      },
+      {
+       "de": "die Regierung",
+       "im_text": "Regierung",
+       "erkl": "die Gruppe von Politikern, die das Land leitet"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was hat die Studentenliste im Oktober gewonnen?",
+       "optionen": [
+        "die Präsidentenwahl",
+        "einen Preis für Chemie",
+        "die Parlamentswahl"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Partei von Vučić nimmt heute an der Wahl teil.",
+       "richtig": false,
+       "erkl": "Sie nimmt nicht teil."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Volk wählt den Präsidenten direkt.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was ist Radomir Saicic von Beruf?",
+       "loesung": "Professor für Chemie"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Genitiv",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Der Präsident … Landes",
+         "optionen": [
+          "der",
+          "des",
+          "dem"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Der Kandidat … Liste",
+         "optionen": [
+          "der",
+          "des",
+          "die"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Partei … Politikers",
+         "optionen": [
+          "dem",
+          "der",
+          "des"
+         ],
+         "richtig": 2
+        }
+       ],
+       "regel": "der/das → des (+ -s/-es), die → der"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (20.12.)",
+       "anweisung": "Schreib das fehlende Wort: Erfolg, Verantwortung, mutig.",
+       "items": [
+        {
+         "text": "Die Studenten haben die Wahl gewonnen. Das ist ein großer ___.",
+         "loesung": [
+          "Erfolg"
+         ]
+        },
+        {
+         "text": "Ein Präsident hat viel ___ für sein Land.",
+         "loesung": [
+          "Verantwortung"
+         ]
+        },
+        {
+         "text": "Die Studenten haben keine Angst. Sie sind ___.",
+         "loesung": [
+          "mutig"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (20.12.): der Erfolg → erfolgreich, die Verantwortung → verantwortlich, der Mut → mutig"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Favorit",
+         "Viele glauben, dass diese Person gewinnt."
+        ],
+        [
+         "der Kandidat",
+         "Diese Person möchte gewählt werden."
+        ],
+        [
+         "regieren",
+         "ein Land leiten"
+        ],
+        [
+         "an etwas teilnehmen",
+         "bei etwas mitmachen"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was ist für dich bei einem Politiker wichtig?",
+      "Sollen junge Menschen mehr in der Politik machen?"
+     ]
+    },
+    {
+     "kategorie": "Kultur",
+     "titel": "„Tatort“: Bibi und Moritz hören auf",
+     "text": "Der „Tatort“ ist eine sehr bekannte Krimi-Serie. Viele Menschen in Österreich, Deutschland und der Schweiz sehen sie am Sonntag. Heute Abend ermitteln Bibi Fellner und Moritz Eisner zum letzten Mal in Wien. 15 Jahre lang haben sie zusammengearbeitet und 39 Fälle gelöst.\n\nDer letzte Film beginnt ohne Leiche. Die beiden suchen eine Ledertasche mit 500.000 Euro. Jemand hat sie gestohlen. Ab 2027 gibt es in Wien ein neues Team: Miriam Fussenegger und Laurence Rupp.",
+     "vokabeln": [
+      {
+       "de": "ermitteln",
+       "im_text": "ermitteln",
+       "erkl": "Die Polizei sucht Antworten: Wer war es?"
+      },
+      {
+       "de": "der Fall",
+       "im_text": "Fälle",
+       "erkl": "eine Aufgabe für die Polizei"
+      },
+      {
+       "de": "lösen",
+       "im_text": "gelöst",
+       "erkl": "die richtige Antwort finden"
+      },
+      {
+       "de": "die Leiche",
+       "im_text": "Leiche",
+       "erkl": "ein toter Mensch"
+      },
+      {
+       "de": "das Leder",
+       "im_text": "Ledertasche",
+       "erkl": "Material aus Tierhaut, zum Beispiel für Schuhe"
+      },
+      {
+       "de": "stehlen",
+       "im_text": "gestohlen",
+       "erkl": "etwas nehmen, was einem nicht gehört"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie lange haben Bibi und Moritz zusammengearbeitet?",
+       "optionen": [
+        "15 Jahre",
+        "27 Jahre",
+        "39 Jahre"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der letzte Film beginnt mit einer Leiche.",
+       "richtig": false,
+       "erkl": "Er beginnt ohne Leiche."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Ab 2027 ermittelt in Wien ein neues Team.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was ist in der Tasche?",
+       "loesung": "500.000 Euro"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "gefallen",
+       "anweisung": "Schreib die richtige Form von „gefallen“.",
+       "items": [
+        {
+         "text": "Der Film ___ mir.",
+         "loesung": [
+          "gefällt"
+         ]
+        },
+        {
+         "text": "Die alten Filme ___ meiner Mutter.",
+         "loesung": [
+          "gefallen"
+         ]
+        },
+        {
+         "text": "Hat dir „Der Pate“ ___?",
+         "loesung": [
+          "gefallen"
+         ]
+        }
+       ],
+       "regel": "Etwas gefällt mir. Viele Dinge gefallen mir. Perfekt: hat gefallen."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Genitiv",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Das ist das Ende … Serie.",
+         "optionen": [
+          "des",
+          "der",
+          "dem"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Der Name … Films ist lang.",
+         "optionen": [
+          "des",
+          "der",
+          "den"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Arbeit … Teams ist schwer.",
+         "optionen": [
+          "der",
+          "die",
+          "des"
+         ],
+         "richtig": 2
+        }
+       ],
+       "regel": "der/das → des (+ -s/-es), die → der"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "ermitteln",
+         "Die Polizei sucht Antworten: Wer war es?"
+        ],
+        [
+         "der Fall",
+         "eine Aufgabe für die Polizei"
+        ],
+        [
+         "lösen",
+         "die richtige Antwort finden"
+        ],
+        [
+         "die Leiche",
+         "ein toter Mensch"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Siehst du gern Krimis? Warum (nicht)?",
+      "Welche Serie oder welcher Film hat dir dieses Jahr gefallen?"
+     ]
+    },
+    {
+     "kategorie": "Essen",
+     "titel": "Butter ist jetzt ein Star",
+     "text": "In Paris gibt es seit dem Sommer ein Geschäft, das nur Butter verkauft. Vor der Tür warten oft viele Menschen. Es gibt rund 30 Sorten, zum Beispiel mit Schokolade, Algen oder Senf. Viele Touristen haben Butter in den sozialen Medien gesehen und nehmen sie als Souvenir mit.\n\nAuch auf dem Wiener Naschmarkt kann man besondere Butter kaufen. Ein Händler sagt: Französische Butter schmeckt kräftiger als österreichische. Die österreichische ist sehr cremig und ein bisschen süß.",
+     "vokabeln": [
+      {
+       "de": "verkaufen",
+       "im_text": "verkauft",
+       "erkl": "etwas für Geld geben"
+      },
+      {
+       "de": "die Sorte",
+       "im_text": "Sorten",
+       "erkl": "eine Art von einem Produkt"
+      },
+      {
+       "de": "die Alge",
+       "im_text": "Algen",
+       "erkl": "eine Pflanze aus dem Meer"
+      },
+      {
+       "de": "der Senf",
+       "im_text": "Senf",
+       "erkl": "eine gelbe, scharfe Soße, oft zu Wurst"
+      },
+      {
+       "de": "der Händler",
+       "im_text": "Händler",
+       "erkl": "ein Mann, der Waren verkauft"
+      },
+      {
+       "de": "kräftig",
+       "im_text": "kräftiger",
+       "erkl": "stark"
+      },
+      {
+       "de": "cremig",
+       "im_text": "cremig",
+       "erkl": "weich, wie eine Creme"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie schmeckt österreichische Butter laut dem Händler?",
+       "optionen": [
+        "scharf und salzig",
+        "cremig und ein bisschen süß",
+        "kräftig und sauer"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Geschäft in Paris verkauft auch Käse.",
+       "richtig": false,
+       "erkl": "Es verkauft nur Butter."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Viele Touristen nehmen Butter als Souvenir mit.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Welche Sorten gibt es? Nenne zwei.",
+       "loesung": "zum Beispiel Butter mit Schokolade, mit Algen oder mit Senf"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "mit + Dativ",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Ich esse Brot mit … Butter aus Paris.",
+         "optionen": [
+          "der",
+          "die",
+          "den"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Sie kocht mit … Topf.",
+         "optionen": [
+          "einen",
+          "einem",
+          "einer"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Er spricht mit … Touristen (Plural).",
+         "optionen": [
+          "die",
+          "der",
+          "den"
+         ],
+         "richtig": 2
+        }
+       ],
+       "regel": "mit + Dativ: dem, der, dem, Plural: den"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Komparativ",
+       "anweisung": "Schreib den Komparativ.",
+       "items": [
+        {
+         "text": "Französische Butter schmeckt ___ als österreichische. (kräftig)",
+         "loesung": [
+          "kräftiger"
+         ]
+        },
+        {
+         "text": "Butter ist oft ___ als Margarine. (teuer)",
+         "loesung": [
+          "teurer"
+         ]
+        },
+        {
+         "text": "Ich finde Butter mit Salz ___ als Butter mit Schokolade. (gut)",
+         "loesung": [
+          "besser"
+         ]
+        }
+       ],
+       "regel": "Komparativ: -er + als. Achtung: gut → besser, teuer → teurer."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "verkaufen",
+         "etwas für Geld geben"
+        ],
+        [
+         "die Sorte",
+         "eine Art von einem Produkt"
+        ],
+        [
+         "die Alge",
+         "eine Pflanze aus dem Meer"
+        ],
+        [
+         "der Senf",
+         "eine gelbe, scharfe Soße, oft zu Wurst"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welche Butter möchtest du probieren?",
+      "Welches Essen bringst du aus dem Urlaub mit?"
+     ]
+    },
+    {
+     "kategorie": "Reisen",
+     "titel": "Malediven: Weihnachten ist doch erlaubt",
+     "text": "Die Malediven sind ein Inselstaat im Indischen Ozean. Viele Touristen machen dort Urlaub. Vor ein paar Tagen hat ein Ministerium öffentliche Feiern zu Weihnachten und Neujahr verboten. Das Verbot war auch für Touristen.\n\nEine Politikerin aus den USA hat das kritisiert. Jetzt gibt es das Verbot nicht mehr. Das Ministerium hat gestern erklärt: Bei der Entscheidung hat man nicht alle Regeln beachtet. Die Malediven sind ein muslimisches Land, aber der Tourismus ist dort sehr wichtig.",
+     "vokabeln": [
+      {
+       "de": "die Insel",
+       "im_text": "Inselstaat",
+       "erkl": "Land mit Wasser auf allen Seiten"
+      },
+      {
+       "de": "öffentlich",
+       "im_text": "öffentliche",
+       "erkl": "nicht privat, für alle"
+      },
+      {
+       "de": "verbieten",
+       "im_text": "verboten",
+       "erkl": "sagen: Das darf man nicht."
+      },
+      {
+       "de": "das Verbot",
+       "im_text": "Verbot",
+       "erkl": "eine Regel: Man darf etwas nicht tun."
+      },
+      {
+       "de": "kritisieren",
+       "im_text": "kritisiert",
+       "erkl": "sagen, was man schlecht findet"
+      },
+      {
+       "de": "beachten",
+       "im_text": "beachtet",
+       "erkl": "an eine Regel denken und sie befolgen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was hat das Ministerium zuerst verboten?",
+       "optionen": [
+        "Tauchen",
+        "öffentliche Weihnachts- und Neujahrsfeiern",
+        "Reisen in die USA"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Verbot gilt noch.",
+       "richtig": false,
+       "erkl": "Es gibt das Verbot nicht mehr."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Verbot war auch für Touristen.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wo liegen die Malediven?",
+       "loesung": "im Indischen Ozean"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Komparativ",
+       "anweisung": "Schreib den Komparativ.",
+       "items": [
+        {
+         "text": "Im Dezember ist es dort ___ als in Belgien. (warm)",
+         "loesung": [
+          "wärmer"
+         ]
+        },
+        {
+         "text": "Der Pazifik ist ___ als der Indische Ozean. (groß)",
+         "loesung": [
+          "größer"
+         ]
+        },
+        {
+         "text": "Die Reise dorthin ist ___ als eine Reise nach Frankreich. (lang)",
+         "loesung": [
+          "länger"
+         ]
+        }
+       ],
+       "regel": "Oft mit Umlaut: warm → wärmer, groß → größer, lang → länger."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (20.12.)",
+       "anweisung": "Schreib das fehlende Wort: Abenteuer, erlebt, abhängig.",
+       "items": [
+        {
+         "text": "Tauchen im Meer ist ein großes ___.",
+         "loesung": [
+          "Abenteuer"
+         ]
+        },
+        {
+         "text": "Ich habe im Urlaub viel ___.",
+         "loesung": [
+          "erlebt"
+         ]
+        },
+        {
+         "text": "Das Land braucht die Touristen. Es ist vom Tourismus ___.",
+         "loesung": [
+          "abhängig"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (20.12.): etwas erleben, das Abenteuer, abhängig ↔ unabhängig"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Insel",
+         "Land mit Wasser auf allen Seiten"
+        ],
+        [
+         "öffentlich",
+         "nicht privat, für alle"
+        ],
+        [
+         "verbieten",
+         "sagen: Das darf man nicht."
+        ],
+        [
+         "das Verbot",
+         "eine Regel: Man darf etwas nicht tun."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Möchtest du Weihnachten auf einer Insel feiern?",
+      "Welche Regeln in anderen Ländern hast du auf Reisen kennengelernt?"
+     ]
+    },
+    {
+     "kategorie": "Sport",
+     "titel": "Pogačar ist Europas Sportler des Jahres",
+     "text": "Der Radfahrer Tadej Pogačar aus Slowenien ist Europas Sportler des Jahres. Das hat eine Umfrage der polnischen Nachrichtenagentur PAP gezeigt. 23 Agenturen aus Europa haben mitgemacht. Es war schon die 69. Wahl.\n\nPogačar hat 159 Punkte bekommen. Zweiter ist der Skilangläufer Johannes Kläbo aus Norwegen mit 136 Punkten. Auf Platz drei steht Kimi Antonelli aus Italien, der Weltmeister in der Formel 1. Die beste Frau ist die Skifahrerin Federica Brignone. Sie hat den achten Platz erreicht.",
+     "vokabeln": [
+      {
+       "de": "die Umfrage",
+       "im_text": "Umfrage",
+       "erkl": "Man fragt viele Personen nach ihrer Meinung."
+      },
+      {
+       "de": "die Nachrichtenagentur",
+       "im_text": "Nachrichtenagentur",
+       "erkl": "eine Firma, die Nachrichten sammelt und verkauft"
+      },
+      {
+       "de": "mitmachen",
+       "im_text": "mitgemacht",
+       "erkl": "bei etwas dabei sein"
+      },
+      {
+       "de": "die Wahl",
+       "im_text": "Wahl",
+       "erkl": "Man entscheidet sich für eine Person."
+      },
+      {
+       "de": "der Weltmeister",
+       "im_text": "Weltmeister",
+       "erkl": "der Beste auf der ganzen Welt"
+      },
+      {
+       "de": "erreichen",
+       "im_text": "erreicht",
+       "erkl": "an ein Ziel kommen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "wfragen",
+       "frage": "Wer macht was?",
+       "paare": [
+        [
+         "Pogačar",
+         "Rad fahren"
+        ],
+        [
+         "Kläbo",
+         "Skilanglauf"
+        ],
+        [
+         "Antonelli",
+         "Formel 1"
+        ]
+       ]
+      },
+      {
+       "typ": "mc",
+       "frage": "Wie viele Punkte hat Pogačar bekommen?",
+       "optionen": [
+        "117",
+        "136",
+        "159"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die beste Frau ist auf Platz drei.",
+       "richtig": false,
+       "erkl": "Sie ist auf Platz acht."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Umfrage kommt aus Polen.",
+       "richtig": true
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Komparativ",
+       "anweisung": "Schreib den Komparativ.",
+       "items": [
+        {
+         "text": "Pogačar ist ___ als die anderen. (schnell)",
+         "loesung": [
+          "schneller"
+         ]
+        },
+        {
+         "text": "159 Punkte sind ___ als 136 Punkte. (viel)",
+         "loesung": [
+          "mehr"
+         ]
+        },
+        {
+         "text": "Kläbo hat ___ Punkte als Pogačar. (wenig)",
+         "loesung": [
+          "weniger"
+         ]
+        }
+       ],
+       "regel": "schnell → schneller, viel → mehr, wenig → weniger"
+      },
+      {
+       "typ": "auswahl",
+       "titel": "mit + Dativ",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Er fährt mit … Rad.",
+         "optionen": [
+          "das",
+          "dem",
+          "den"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Er gewinnt mit … Mannschaft.",
+         "optionen": [
+          "seiner",
+          "seine",
+          "seinem"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Kläbo ist mit … Ergebnis zufrieden.",
+         "optionen": [
+          "die",
+          "der",
+          "dem"
+         ],
+         "richtig": 2
+        }
+       ],
+       "regel": "mit + Dativ: der/das → dem, die → der"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Umfrage",
+         "Man fragt viele Personen nach ihrer Meinung."
+        ],
+        [
+         "die Nachrichtenagentur",
+         "eine Firma, die Nachrichten sammelt und verkauft"
+        ],
+        [
+         "mitmachen",
+         "bei etwas dabei sein"
+        ],
+        [
+         "die Wahl",
+         "Man entscheidet sich für eine Person."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Wer ist für dich der beste Sportler oder die beste Sportlerin 2026?",
+      "Kennst du das Radrennen Lüttich–Bastogne–Lüttich? Erzähl!"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-21",
    "nachrichten": [
     {
@@ -1756,1833 +2550,6 @@ window.NACHRICHTEN = {
       "Magst du die dunkle Jahreszeit? Warum (nicht)?",
       "Was machst du gern an langen, dunklen Abenden?",
       "Welche Jahreszeit ist deine Lieblingsjahreszeit?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-16",
-   "nachrichten": [
-    {
-     "kategorie": "Europa",
-     "titel": "EU-Parlament: Mehr Zeit für Benzin und Diesel?",
-     "text": "Das Europäische Parlament hat am Dienstag in Straßburg abgestimmt. Das Thema: Autos mit Benzin und Diesel. Bis jetzt ist die Regel so: Ab 2035 darf man in der EU nur noch neue Autos ohne CO₂ verkaufen.\n\nJetzt will das Parlament diese Regel lockern. 363 Abgeordnete haben dafür gestimmt, 189 dagegen. Auch nach 2035 sollen neue Autos mit Benzin oder Diesel und Hybridautos möglich sein.\n\nFertig ist das Gesetz aber noch nicht. Die 27 EU-Länder müssen auch zustimmen. Danach verhandeln alle zusammen über die Details.",
-     "vokabeln": [
-      {
-       "de": "abstimmen",
-       "im_text": "abgestimmt",
-       "erkl": "Ja oder Nein sagen, zum Beispiel im Parlament"
-      },
-      {
-       "de": "die Regel",
-       "im_text": "Regel",
-       "erkl": "das, was man machen muss oder nicht machen darf"
-      },
-      {
-       "de": "lockern",
-       "im_text": "lockern",
-       "erkl": "eine Regel weniger streng machen"
-      },
-      {
-       "de": "der/die Abgeordnete",
-       "im_text": "Abgeordnete",
-       "erkl": "eine Person, die im Parlament sitzt"
-      },
-      {
-       "de": "zustimmen",
-       "im_text": "zustimmen",
-       "erkl": "Ja sagen, einverstanden sein"
-      },
-      {
-       "de": "verhandeln",
-       "im_text": "verhandeln",
-       "erkl": "lange miteinander sprechen, um eine Lösung zu finden"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo hat das Parlament abgestimmt?",
-       "optionen": [
-        "in Brüssel",
-        "in Straßburg",
-        "in Berlin"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "189 Abgeordnete haben gegen die Lockerung gestimmt.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das neue Gesetz gilt schon.",
-       "richtig": false,
-       "erkl": "Die EU-Länder müssen noch zustimmen."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann hat das Parlament abgestimmt?",
-         "am Dienstag"
-        ],
-        [
-         "Wie viele Abgeordnete waren dafür?",
-         "363"
-        ],
-        [
-         "Wer muss auch noch zustimmen?",
-         "die 27 EU-Länder"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Komparativ",
-       "anweisung": "Schreib den Komparativ.",
-       "items": [
-        {
-         "text": "Elektroautos sind leise. Sie sind ___ als Dieselautos. (leise)",
-         "loesung": [
-          "leiser"
-         ]
-        },
-        {
-         "text": "Die neue Regel ist streng, aber die alte war ___. (streng)",
-         "loesung": [
-          "strenger"
-         ]
-        },
-        {
-         "text": "Ein Fahrrad ist ___ als ein Auto. (billig)",
-         "loesung": [
-          "billiger"
-         ]
-        },
-        {
-         "text": "363 ist ___ als 189. (viel)",
-         "loesung": [
-          "mehr"
-         ]
-        }
-       ],
-       "regel": "Komparativ: Adjektiv + -er (leise → leiser). Besonders: viel → mehr, gut → besser."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Genitiv",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "die Zukunft … Autos",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "die Abgeordneten … Parlaments",
-         "optionen": [
-          "dem",
-          "des"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "die Regierungen … EU-Länder",
-         "optionen": [
-          "der",
-          "den"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "der Sitz … Parlaments in Straßburg",
-         "optionen": [
-          "des",
-          "das"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Genitiv: der/das → des (+ -s beim Nomen: des Parlaments). die und Plural → der."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "mit + Dativ",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Ich fahre mit … Auto zur Arbeit.",
-         "optionen": [
-          "das",
-          "dem"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Wir fahren mit … Bahn.",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Journalistin spricht mit … Abgeordneten.",
-         "optionen": [
-          "den",
-          "dem"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Er kommt mit … Fahrrad.",
-         "optionen": [
-          "dem",
-          "das"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "mit + Dativ: der/das → dem, die → der."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wiederholung (15.12.)",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "sich einig sein",
-         "die gleiche Meinung haben"
-        ],
-        [
-         "das Mitglied",
-         "eine Person, die zu einer Gruppe gehört"
-        ],
-        [
-         "wechseln",
-         "etwas Neues statt des Alten nehmen"
-        ],
-        [
-         "das Trinkgeld",
-         "extra Geld für den Kellner"
-        ]
-       ],
-       "regel": "Wiederholung (15.12.): Ich bin mir mit dir einig."
-      }
-     ],
-     "diskussion": [
-      "Wie fahren die Menschen in Belgien meistens zur Arbeit?",
-      "Gefallen dir Elektroautos? Warum (nicht)?"
-     ]
-    },
-    {
-     "kategorie": "Europa",
-     "titel": "EU-Gipfel: Ein Gast aus Indien",
-     "text": "Heute ist in Brüssel ein EU-Gipfel. Die Chefinnen und Chefs der 27 EU-Länder treffen sich. Diesmal dauert das Treffen nur einen Tag.\n\nAm Abend kommt ein Gast aus Asien: Narendra Modi, der Premierminister von Indien. Er isst mit den EU-Chefs zu Abend.\n\nDie wichtigsten Themen sind die Wirtschaft in Europa und die Hilfe für die Ukraine. Die EU will, dass europäische Firmen stärker werden.\n\nFür die Menschen in Brüssel ändert sich heute auch etwas: Einige Busse müssen andere Wege fahren.",
-     "vokabeln": [
-      {
-       "de": "der Gipfel",
-       "im_text": "Gipfel",
-       "erkl": "hier: ein Treffen von wichtigen Politikern"
-      },
-      {
-       "de": "der Chef / die Chefin",
-       "im_text": "Chefinnen und Chefs",
-       "erkl": "die Person, die bestimmt"
-      },
-      {
-       "de": "dauern",
-       "im_text": "dauert",
-       "erkl": "eine bestimmte Zeit brauchen"
-      },
-      {
-       "de": "der Gast",
-       "im_text": "Gast",
-       "erkl": "eine Person, die man einlädt"
-      },
-      {
-       "de": "der Premierminister",
-       "im_text": "Premierminister",
-       "erkl": "in manchen Ländern der Chef der Regierung"
-      },
-      {
-       "de": "die Wirtschaft",
-       "im_text": "Wirtschaft",
-       "erkl": "alles, was mit Firmen, Arbeit und Geld zu tun hat"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo ist der Gipfel?",
-       "optionen": [
-        "in Paris",
-        "in Brüssel",
-        "in Wien"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Treffen dauert eine Woche.",
-       "richtig": false,
-       "erkl": "Es dauert nur einen Tag."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Gast am Abend kommt aus Indien.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was ändert sich heute für die Menschen in Brüssel?",
-       "loesung": "Einige Busse müssen andere Wege fahren."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Genitiv",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "die Chefs … Länder",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "die Hauptstadt …",
-         "optionen": [
-          "Belgien",
-          "Belgiens"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "die Wirtschaft … Europäischen Union",
-         "optionen": [
-          "die",
-          "der"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "das Ende … Gipfels",
-         "optionen": [
-          "des",
-          "dem"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Genitiv: der/das → des (+ -s: des Gipfels), die/Plural → der. Bei Ländern: Belgiens, Indiens."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "mit + Dativ",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Modi isst mit … EU-Chefs.",
-         "optionen": [
-          "die",
-          "den"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ich fahre mit … Bus.",
-         "optionen": [
-          "dem",
-          "den"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Sie sprechen mit … Premierminister.",
-         "optionen": [
-          "den",
-          "dem"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Er reist mit … Familie.",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "mit + Dativ: dem (der/das), der (die), den + -n (Plural: mit den Chefs)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "gefallen",
-       "anweisung": "Schreib die richtige Form von gefallen.",
-       "items": [
-        {
-         "text": "Brüssel ___ mir sehr gut.",
-         "loesung": [
-          "gefällt"
-         ]
-        },
-        {
-         "text": "Die alten Häuser in Brüssel ___ mir.",
-         "loesung": [
-          "gefallen"
-         ]
-        },
-        {
-         "text": "___ dir solche Treffen?",
-         "loesung": [
-          "Gefallen"
-         ]
-        },
-        {
-         "text": "Der Ausflug hat uns gut ___. (Perfekt)",
-         "loesung": [
-          "gefallen"
-         ]
-        }
-       ],
-       "regel": "gefallen + Dativ: Das gefällt mir. Plural: Die Häuser gefallen mir. Perfekt: hat gefallen."
-      }
-     ],
-     "diskussion": [
-      "Warst du schon einmal im EU-Viertel in Brüssel? Wie hat es dir gefallen?",
-      "Welches Land in Asien möchtest du gern besuchen?"
-     ]
-    },
-    {
-     "kategorie": "Natur",
-     "titel": "Viel Schnee in den Alpen: Achtung, Lawinen!",
-     "text": "In Österreich ist in den letzten Tagen sehr viel Schnee gefallen. In den Bergen in Niederösterreich gab es seit letztem Mittwoch etwa einen Meter Neuschnee.\n\nDas ist schön für Skifahrer, aber auch gefährlich. Die Lawinengefahr ist groß: Am Hochkar und am Ötscher gilt Stufe 4 von 5. Jetzt wird es wärmer, deshalb können Lawinen auch von allein kommen.\n\nAuch in der Schweiz liegt viel Schnee. Dort haben zwei Snowboarder neben der Piste eine Lawine ausgelöst. Ein Video davon gefällt vielen Menschen gar nicht.",
-     "vokabeln": [
-      {
-       "de": "der Neuschnee",
-       "im_text": "Neuschnee",
-       "erkl": "frischer Schnee, der gerade gefallen ist"
-      },
-      {
-       "de": "gefährlich",
-       "im_text": "gefährlich",
-       "erkl": "nicht sicher, man kann sich verletzen"
-      },
-      {
-       "de": "die Lawinengefahr",
-       "im_text": "Lawinengefahr",
-       "erkl": "die Gefahr, dass viel Schnee schnell den Berg hinunterrutscht"
-      },
-      {
-       "de": "die Stufe",
-       "im_text": "Stufe",
-       "erkl": "hier: eine Zahl auf einer Skala"
-      },
-      {
-       "de": "auslösen",
-       "im_text": "ausgelöst",
-       "erkl": "etwas beginnen lassen"
-      },
-      {
-       "de": "die Piste",
-       "im_text": "Piste",
-       "erkl": "der Weg im Schnee, auf dem man Ski fährt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viel Neuschnee gab es in Niederösterreich?",
-       "optionen": [
-        "etwa einen Meter",
-        "zehn Zentimeter",
-        "drei Meter"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Am Hochkar gilt Stufe 4 von 5.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Es wird jetzt kälter.",
-       "richtig": false,
-       "erkl": "Es wird wärmer."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo haben Snowboarder eine Lawine ausgelöst?",
-         "in der Schweiz"
-        ],
-        [
-         "Seit wann schneit es so viel?",
-         "seit letztem Mittwoch"
-        ],
-        [
-         "Für wen ist der Schnee schön?",
-         "für Skifahrer"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Komparativ",
-       "anweisung": "Schreib den Komparativ.",
-       "items": [
-        {
-         "text": "Heute ist es warm, morgen ist es ___. (warm)",
-         "loesung": [
-          "wärmer"
-         ]
-        },
-        {
-         "text": "Der Ötscher ist hoch, aber der Großglockner ist ___. (hoch)",
-         "loesung": [
-          "höher"
-         ]
-        },
-        {
-         "text": "Auf der Piste ist es ___ als neben der Piste. (sicher)",
-         "loesung": [
-          "sicherer"
-         ]
-        },
-        {
-         "text": "Ein Meter Schnee ist ___ als ein halber Meter. (viel)",
-         "loesung": [
-          "mehr"
-         ]
-        }
-       ],
-       "regel": "Komparativ mit Umlaut: warm → wärmer. Besonders: hoch → höher, viel → mehr."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "gefallen",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Das Video … vielen Menschen nicht.",
-         "optionen": [
-          "gefallen",
-          "gefällt"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Berge … mir sehr.",
-         "optionen": [
-          "gefällt",
-          "gefallen"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "… dir Skifahren?",
-         "optionen": [
-          "Gefällt",
-          "Gefallen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der Urlaub in den Alpen hat uns gut …",
-         "optionen": [
-          "gefällt",
-          "gefallen"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "gefallen + Dativ. Singular: Es gefällt mir. Plural: Die Berge gefallen mir. Perfekt: hat gefallen."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Genitiv",
-       "anweisung": "Schreib den Artikel im Genitiv.",
-       "items": [
-        {
-         "text": "die Spitze ___ Berges",
-         "loesung": [
-          "des"
-         ]
-        },
-        {
-         "text": "am Rand ___ Piste",
-         "loesung": [
-          "der"
-         ]
-        },
-        {
-         "text": "die Höhe ___ Schnees",
-         "loesung": [
-          "des"
-         ]
-        },
-        {
-         "text": "die Gefahr ___ Lawinen",
-         "loesung": [
-          "der"
-         ]
-        }
-       ],
-       "regel": "Genitiv: der/das → des (+ -s/-es: des Berges), die/Plural → der."
-      }
-     ],
-     "diskussion": [
-      "Fährst du lieber Ski oder gehst du lieber tauchen? Warum?",
-      "Was gefällt dir am Winter, was nicht?"
-     ]
-    },
-    {
-     "kategorie": "Technik",
-     "titel": "Der Führerschein auf dem Handy",
-     "text": "In Deutschland soll es ab heute den Führerschein auf dem Handy geben. Das hat der Verkehrsminister gesagt. Man speichert ihn in einer kostenlosen App.\n\nEigentlich sollte der Start schon Ende November sein. Aber es gab technische Probleme.\n\nDer digitale Führerschein gilt zuerst nur in Deutschland. Im Ausland braucht man weiter die Karte. Die App funktioniert auch nicht auf allen Handys. Niemand muss den Führerschein auf dem Handy haben – die alte Karte bleibt gültig.",
-     "vokabeln": [
-      {
-       "de": "der Führerschein",
-       "im_text": "Führerschein",
-       "erkl": "ein Dokument: Damit darf man Auto fahren."
-      },
-      {
-       "de": "speichern",
-       "im_text": "speichert",
-       "erkl": "Daten auf dem Handy oder Computer aufbewahren"
-      },
-      {
-       "de": "kostenlos",
-       "im_text": "kostenlosen",
-       "erkl": "man muss nichts bezahlen"
-      },
-      {
-       "de": "gelten",
-       "im_text": "gilt",
-       "erkl": "offiziell richtig und erlaubt sein"
-      },
-      {
-       "de": "das Ausland",
-       "im_text": "Ausland",
-       "erkl": "andere Länder, nicht das eigene Land"
-      },
-      {
-       "de": "gültig",
-       "im_text": "gültig",
-       "erkl": "so, dass es offiziell akzeptiert wird"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo gilt der digitale Führerschein zuerst?",
-       "optionen": [
-        "in Belgien",
-        "überall in Europa",
-        "in Deutschland"
-       ],
-       "richtig": 2
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die App kostet Geld.",
-       "richtig": false,
-       "erkl": "Die App ist kostenlos."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die alte Karte bleibt gültig.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann sollte der Start eigentlich sein?",
-         "Ende November"
-        ],
-        [
-         "Wo speichert man den Führerschein?",
-         "in einer App"
-        ],
-        [
-         "Was braucht man im Ausland?",
-         "die Karte"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "mit + Dativ",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Ich bezahle oft mit … Handy.",
-         "optionen": [
-          "das",
-          "dem"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Er fährt mit … Auto nach Lüttich.",
-         "optionen": [
-          "dem",
-          "den"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wir reisen mit … Zug nach Köln.",
-         "optionen": [
-          "den",
-          "dem"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Sie spricht mit … Polizistin.",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "mit + Dativ: der/das → dem, die → der."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Komparativ",
-       "anweisung": "Schreib den Komparativ.",
-       "items": [
-        {
-         "text": "Das Handy ist ___ als die Karte. (praktisch)",
-         "loesung": [
-          "praktischer"
-         ]
-        },
-        {
-         "text": "Die App ist ___ als ein Besuch beim Amt. (schnell)",
-         "loesung": [
-          "schneller"
-         ]
-        },
-        {
-         "text": "Mein Handy ist ___ als dein Handy. (alt)",
-         "loesung": [
-          "älter"
-         ]
-        },
-        {
-         "text": "Der digitale Führerschein ist ___ als die Karte. (neu)",
-         "loesung": [
-          "neuer"
-         ]
-        }
-       ],
-       "regel": "Komparativ: Adjektiv + -er. Kurze Adjektive oft mit Umlaut: alt → älter."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Genitiv",
-       "anweisung": "Schreib den Artikel im Genitiv.",
-       "items": [
-        {
-         "text": "Das ist die App ___ Kraftfahrt-Bundesamts.",
-         "loesung": [
-          "des"
-         ]
-        },
-        {
-         "text": "Das Foto ___ Fahrers ist in der App.",
-         "loesung": [
-          "des"
-         ]
-        },
-        {
-         "text": "Die Idee ___ Ministers ist nicht neu.",
-         "loesung": [
-          "des"
-         ]
-        },
-        {
-         "text": "Die Handys ___ Kinder sind oft sehr modern.",
-         "loesung": [
-          "der"
-         ]
-        }
-       ],
-       "regel": "Genitiv: der/das → des (+ -s: des Fahrers), Plural → der (der Kinder)."
-      }
-     ],
-     "diskussion": [
-      "Hast du einen Führerschein? Wie alt warst du?",
-      "Ab welchem Alter sollten Kinder ein eigenes Handy haben?"
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Neuseeland: Eine Rakete bringt einen Satelliten ins All",
-     "text": "Am Dienstag ist in Neuseeland eine Rakete ins All geflogen. Der Start war mitten in der Nacht, um 1:34 Uhr Ortszeit. Die Rakete heißt „Electron“ und gehört der Firma Rocket Lab.\n\nSie hat einen Satelliten mitgenommen. Der Satellit fliegt jetzt in etwa 470 Kilometern Höhe um die Erde und beobachtet unseren Planeten. Wer den Satelliten bestellt hat, ist geheim.\n\nFür Rocket Lab war es schon der 23. Start einer Electron-Rakete in diesem Jahr. Laut der Firma waren alle Flüge 2026 erfolgreich.",
-     "vokabeln": [
-      {
-       "de": "die Rakete",
-       "im_text": "Rakete",
-       "erkl": "eine Maschine, die ins All fliegt"
-      },
-      {
-       "de": "das All",
-       "im_text": "All",
-       "erkl": "der Weltraum, dort sind Sterne und Planeten"
-      },
-      {
-       "de": "die Ortszeit",
-       "im_text": "Ortszeit",
-       "erkl": "die Uhrzeit an diesem Ort"
-      },
-      {
-       "de": "der Satellit",
-       "im_text": "Satelliten",
-       "erkl": "eine Maschine, die um die Erde fliegt"
-      },
-      {
-       "de": "beobachten",
-       "im_text": "beobachtet",
-       "erkl": "lange und genau ansehen"
-      },
-      {
-       "de": "geheim",
-       "im_text": "geheim",
-       "erkl": "andere Menschen sollen es nicht wissen"
-      },
-      {
-       "de": "erfolgreich",
-       "im_text": "erfolgreich",
-       "erkl": "so, dass alles gut funktioniert hat"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo war der Start?",
-       "optionen": [
-        "in Belgien",
-        "in Neuseeland",
-        "in den USA"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Start war am Nachmittag.",
-       "richtig": false,
-       "erkl": "Der Start war mitten in der Nacht."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Man weiß nicht, wer den Satelliten bestellt hat.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wie heißt die Rakete?",
-         "Electron"
-        ],
-        [
-         "Wie hoch fliegt der Satellit?",
-         "etwa 470 Kilometer"
-        ],
-        [
-         "Der wievielte Start in diesem Jahr war es?",
-         "der 23."
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Genitiv",
-       "anweisung": "Schreib den Artikel im Genitiv.",
-       "items": [
-        {
-         "text": "der Start ___ Rakete",
-         "loesung": [
-          "der"
-         ]
-        },
-        {
-         "text": "die Bilder ___ Satelliten",
-         "loesung": [
-          "des"
-         ]
-        },
-        {
-         "text": "der Chef ___ Firma",
-         "loesung": [
-          "der"
-         ]
-        },
-        {
-         "text": "die Oberfläche ___ Planeten",
-         "loesung": [
-          "des"
-         ]
-        }
-       ],
-       "regel": "Genitiv: die → der, der → des. Manche Nomen bekommen -en: des Satelliten, des Planeten."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Komparativ",
-       "anweisung": "Schreib den Komparativ.",
-       "items": [
-        {
-         "text": "Eine Rakete ist ___ als ein Flugzeug. (schnell)",
-         "loesung": [
-          "schneller"
-         ]
-        },
-        {
-         "text": "Ein Satellit fliegt ___ als ein Flugzeug. (hoch)",
-         "loesung": [
-          "höher"
-         ]
-        },
-        {
-         "text": "Der Mond ist ___ weg als der Satellit. (weit)",
-         "loesung": [
-          "weiter"
-         ]
-        },
-        {
-         "text": "Neuseeland ist ___ als Belgien. (groß)",
-         "loesung": [
-          "größer"
-         ]
-        }
-       ],
-       "regel": "Komparativ: schnell → schneller. Mit Umlaut: groß → größer. Besonders: hoch → höher."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wiederholung (15.12.)",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "etwa",
-         "ungefähr"
-        ],
-        [
-         "der Unterschied",
-         "das, was anders ist"
-        ],
-        [
-         "der Ratschlag",
-         "ein guter Tipp"
-        ],
-        [
-         "wachsen",
-         "größer werden"
-        ]
-       ],
-       "regel": "Wiederholung (15.12.): etwa = circa, unterschiedlich, es wächst."
-      }
-     ],
-     "diskussion": [
-      "Möchtest du einmal ins All fliegen? Warum (nicht)?",
-      "Würdest du gern einmal nach Neuseeland reisen? Was möchtest du dort machen?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-14",
-   "nachrichten": [
-    {
-     "kategorie": "Europa",
-     "titel": "Neue Euro-Scheine: Heute kommt das Design",
-     "text": "Am Montagabend zeigt die Europäische Zentralbank (EZB) in Frankfurt die neuen Euro-Scheine. Präsidentin Christine Lagarde stellt das Design selbst vor. Es gibt zwei Themen zur Auswahl: „Europäische Kultur“ und „Flüsse und Vögel“. Fast zehn Millionen Menschen haben in einer Online-Umfrage ihre Meinung gesagt.\n\nDie neuen Scheine sind sicherer. Kriminelle können sie dann schwerer fälschen. Außerdem halten sie länger. Das ist gut für die Umwelt. Die Scheine kommen aber erst Anfang der 2030er-Jahre. Das alte Geld muss man nicht umtauschen.",
-     "vokabeln": [
-      {
-       "de": "vorstellen",
-       "im_text": "stellt das Design selbst vor",
-       "erkl": "etwas Neues zum ersten Mal zeigen"
-      },
-      {
-       "de": "die Auswahl",
-       "im_text": "Auswahl",
-       "erkl": "mehrere Möglichkeiten; man nimmt eine davon"
-      },
-      {
-       "de": "die Umfrage",
-       "im_text": "Umfrage",
-       "erkl": "viele Menschen bekommen Fragen und antworten"
-      },
-      {
-       "de": "der Kriminelle",
-       "im_text": "Kriminelle",
-       "erkl": "eine Person, die gegen das Gesetz handelt"
-      },
-      {
-       "de": "fälschen",
-       "im_text": "fälschen",
-       "erkl": "eine Kopie machen, die echt aussehen soll"
-      },
-      {
-       "de": "die Umwelt",
-       "im_text": "Umwelt",
-       "erkl": "die Natur um uns: Luft, Wasser, Pflanzen und Tiere"
-      },
-      {
-       "de": "umtauschen",
-       "im_text": "umtauschen",
-       "erkl": "etwas zurückgeben und etwas anderes dafür bekommen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer stellt das Design vor?",
-       "optionen": [
-        "eine Künstlerin",
-        "Christine Lagarde",
-        "der deutsche Finanzminister"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die neuen Scheine gibt es ab nächstem Monat.",
-       "richtig": false,
-       "erkl": "Sie kommen erst Anfang der 2030er-Jahre."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Man muss das alte Geld nicht umtauschen.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum sind die neuen Scheine gut für die Umwelt?",
-       "loesung": "Weil sie länger halten."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo zeigt die EZB die Scheine?",
-         "in Frankfurt"
-        ],
-        [
-         "Wie viele Menschen haben mitgemacht?",
-         "fast zehn Millionen"
-        ],
-        [
-         "Wann kommen die Scheine?",
-         "Anfang der 2030er-Jahre"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Nomen auf -ung",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "meinen → die ___",
-         "loesung": [
-          "Meinung"
-         ]
-        },
-        {
-         "text": "fälschen → die ___",
-         "loesung": [
-          "Fälschung"
-         ]
-        },
-        {
-         "text": "zahlen → die ___",
-         "loesung": [
-          "Zahlung"
-         ]
-        },
-        {
-         "text": "entscheiden → die ___",
-         "loesung": [
-          "Entscheidung"
-         ]
-        }
-       ],
-       "regel": "Aus vielen Verben macht man Nomen mit -ung. Sie sind immer feminin: die."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Rund ums Geld",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "das Bargeld",
-         "Münzen und Scheine"
-        ],
-        [
-         "die Karte",
-         "damit bezahlt man ohne Bargeld"
-        ],
-        [
-         "die Münze",
-         "Geld aus Metall"
-        ],
-        [
-         "der Schein",
-         "Geld aus Papier"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Komparativ",
-       "anweisung": "Schreib den Komparativ.",
-       "items": [
-        {
-         "text": "sicher → Die neuen Scheine sind ___.",
-         "loesung": [
-          "sicherer"
-         ]
-        },
-        {
-         "text": "lang → Sie halten ___.",
-         "loesung": [
-          "länger"
-         ]
-        },
-        {
-         "text": "schwer → Fälschen ist jetzt ___.",
-         "loesung": [
-          "schwerer"
-         ]
-        },
-        {
-         "text": "gut → Das ist ___ für die Umwelt.",
-         "loesung": [
-          "besser"
-         ]
-        }
-       ],
-       "regel": "Komparativ: Adjektiv + -er (sicher → sicherer). Oft mit Umlaut: lang → länger. Unregelmäßig: gut → besser."
-      }
-     ],
-     "diskussion": [
-      "Was möchtest du auf einem Euro-Schein sehen?",
-      "Bezahlst du lieber bar oder mit Karte? Warum?",
-      "Braucht man in Zukunft noch Bargeld?"
-     ]
-    },
-    {
-     "kategorie": "Welt",
-     "titel": "G20: Ein großes Treffen in Miami",
-     "text": "Heute und morgen treffen sich die Chefs der wichtigsten Wirtschaftsländer in Miami. Die Gruppe heißt G20. Zu ihr gehören 19 Länder, die Europäische Union und die Afrikanische Union. Gastgeber ist US-Präsident Donald Trump. Das Treffen findet in seinem Golfhotel in Doral bei Miami statt.\n\nSüdafrika ist dieses Jahr nicht eingeladen. Trump hat das schon vor einem Jahr entschieden. Auch Chinas Präsident Xi Jinping kommt wahrscheinlich nach Miami. Für die Autofahrer in Miami ist es schwierig: Die Polizei sperrt bis Mittwoch viele Straßen.",
-     "vokabeln": [
-      {
-       "de": "sich treffen",
-       "im_text": "treffen sich",
-       "erkl": "zusammenkommen"
-      },
-      {
-       "de": "gehören zu",
-       "im_text": "gehören",
-       "erkl": "ein Teil von etwas sein"
-      },
-      {
-       "de": "der Gastgeber",
-       "im_text": "Gastgeber",
-       "erkl": "die Person, die Gäste einlädt"
-      },
-      {
-       "de": "einladen",
-       "im_text": "eingeladen",
-       "erkl": "jemanden bitten zu kommen"
-      },
-      {
-       "de": "entscheiden",
-       "im_text": "entschieden",
-       "erkl": "nach dem Überlegen sagen, was man macht"
-      },
-      {
-       "de": "wahrscheinlich",
-       "im_text": "wahrscheinlich",
-       "erkl": "fast sicher, aber nicht ganz"
-      },
-      {
-       "de": "sperren",
-       "im_text": "sperrt",
-       "erkl": "zumachen; man darf nicht durchfahren"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo findet das Treffen statt?",
-       "optionen": [
-        "im Weißen Haus",
-        "in einem Golfhotel",
-        "in einem Stadion"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Südafrika ist dieses Jahr dabei.",
-       "richtig": false,
-       "erkl": "Südafrika ist nicht eingeladen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Europäische Union gehört zur G20.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist es für Autofahrer in Miami schwierig?",
-       "loesung": "Die Polizei sperrt bis Mittwoch viele Straßen."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: das Partizip",
-       "anweisung": "Schreib das Partizip.",
-       "items": [
-        {
-         "text": "entscheiden → Trump hat ___.",
-         "loesung": [
-          "entschieden"
-         ]
-        },
-        {
-         "text": "einladen → Südafrika ist nicht ___.",
-         "loesung": [
-          "eingeladen"
-         ]
-        },
-        {
-         "text": "treffen → Die Chefs haben sich ___.",
-         "loesung": [
-          "getroffen"
-         ]
-        },
-        {
-         "text": "sprechen → Sie haben über Handel ___.",
-         "loesung": [
-          "gesprochen"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wer macht was?",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Gastgeber",
-         "lädt die Gäste ein"
-        ],
-        [
-         "die Polizei",
-         "sperrt die Straßen"
-        ],
-        [
-         "die Chefs",
-         "sprechen über Handel"
-        ],
-        [
-         "die Autofahrer",
-         "stehen im Stau"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "mit + Dativ",
-       "anweisung": "Was passt?",
-       "items": [
-        {
-         "text": "Trump spricht mit … Präsidenten von China.",
-         "optionen": [
-          "den",
-          "dem"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Chefs kommen mit … Flugzeug.",
-         "optionen": [
-          "dem",
-          "das"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Viele fahren mit … U-Bahn.",
-         "optionen": [
-          "die",
-          "der"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ich reise gern mit … Freunden.",
-         "optionen": [
-          "meinen",
-          "meine"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "mit + Dativ: mit dem Mann, mit dem Auto, mit der Frau, mit den Freunden (Plural: -n)."
-      }
-     ],
-     "diskussion": [
-      "Welches Problem sollen die Länder zusammen lösen?",
-      "Ist es gut, dass sich die Chefs persönlich treffen?"
-     ]
-    },
-    {
-     "kategorie": "Geschichte",
-     "titel": "Brot statt Pilz: Ein Rätsel im Amazonas",
-     "text": "Im Amazonasgebiet in Südamerika haben Menschen schon oft dunkle, harte Klumpen in der Erde gefunden. Lange hat man gedacht: Das sind Pilze. Jetzt zeigt eine neue Studie: Es ist Brot! Forscher aus Brasilien und Deutschland haben 44 Klumpen genau untersucht.\n\nDie ältesten Brote sind ungefähr 750 Jahre alt. Indigene Menschen haben sie aus Maniok, Mais und Palmfrüchten gemacht. Die Brote sind sehr lange in der Erde geblieben. Die Studie ist in der Fachzeitschrift „Science“ erschienen.",
-     "vokabeln": [
-      {
-       "de": "der Klumpen",
-       "im_text": "Klumpen",
-       "erkl": "ein Stück ohne klare Form"
-      },
-      {
-       "de": "der Pilz",
-       "im_text": "Pilze",
-       "erkl": "wächst im Wald, hat oft einen Hut, ist keine Pflanze"
-      },
-      {
-       "de": "die Studie",
-       "im_text": "Studie",
-       "erkl": "eine wissenschaftliche Arbeit"
-      },
-      {
-       "de": "untersuchen",
-       "im_text": "untersucht",
-       "erkl": "genau prüfen und ansehen"
-      },
-      {
-       "de": "indigen",
-       "im_text": "Indigene",
-       "erkl": "zu den ersten Menschen eines Gebiets gehörend"
-      },
-      {
-       "de": "die Fachzeitschrift",
-       "im_text": "Fachzeitschrift",
-       "erkl": "eine Zeitschrift für Experten"
-      },
-      {
-       "de": "erscheinen",
-       "im_text": "erschienen",
-       "erkl": "hier: veröffentlicht werden; man kann es lesen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was hat man lange gedacht?",
-       "optionen": [
-        "Die Klumpen sind Steine.",
-        "Die Klumpen sind Pilze.",
-        "Die Klumpen sind Fleisch."
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Forscher haben 44 Klumpen untersucht.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Brote sind ungefähr 75 Jahre alt.",
-       "richtig": false,
-       "erkl": "Die ältesten sind ungefähr 750 Jahre alt."
-      },
-      {
-       "typ": "offen",
-       "frage": "Woraus haben die Menschen das Brot gemacht?",
-       "loesung": "Aus Maniok, Mais und Palmfrüchten."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Nomen auf -ung",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "untersuchen → die ___",
-         "loesung": [
-          "Untersuchung"
-         ]
-        },
-        {
-         "text": "forschen → die ___",
-         "loesung": [
-          "Forschung"
-         ]
-        },
-        {
-         "text": "entdecken → die ___",
-         "loesung": [
-          "Entdeckung"
-         ]
-        },
-        {
-         "text": "erklären → die ___",
-         "loesung": [
-          "Erklärung"
-         ]
-        }
-       ],
-       "regel": "Verb + -ung = Nomen. Immer feminin: die Untersuchung."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Genitiv",
-       "anweisung": "Was passt?",
-       "items": [
-        {
-         "text": "Das Alter … Brote ist überraschend.",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Das Ergebnis … Studie ist klar.",
-         "optionen": [
-          "die",
-          "der"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Menschen … Regenwalds haben Brot gemacht.",
-         "optionen": [
-          "des",
-          "dem"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Farbe … Klumpen ist dunkel.",
-         "optionen": [
-          "den",
-          "der"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Genitiv (wessen?): des Regenwalds (maskulin/neutral, + -s), der Studie (feminin), der Brote (Plural)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung (10.12.)",
-       "anweisung": "Schreib die richtigen Wörter.",
-       "items": [
-        {
-         "text": "Ich habe ___ Brot aus Maniok gegessen. (= bis heute kein einziges Mal)",
-         "loesung": [
-          "noch nie"
-         ]
-        },
-        {
-         "text": "Die Forscher haben ___ alle Brote untersucht. (= bis jetzt nicht, aber vielleicht später)",
-         "loesung": [
-          "noch nicht"
-         ]
-        },
-        {
-         "text": "Die Brote waren in der Erde. Man hat sie ___. (vergraben, Partizip)",
-         "loesung": [
-          "vergraben"
-         ]
-        }
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welches Brot isst du am liebsten?",
-      "Was glaubst du: Warum hat man die Brote so lange für Pilze gehalten?"
-     ]
-    },
-    {
-     "kategorie": "Reisen & Sport",
-     "titel": "Ski-Weltcup: Braathen gewinnt in Val d'Isère",
-     "text": "Am Sonntag sind die besten Slalom-Fahrer der Welt in Val d'Isère gefahren. Der bekannte Skiort liegt in den französischen Alpen, nahe der Grenze zu Italien. Gewonnen hat Lucas Pinheiro Braathen. Er fährt für Brasilien – das ist im Skisport sehr selten.\n\nAuf Platz zwei und drei sind zwei Franzosen gelandet: Antoine Azzolin und Victor Muffat-Jeandet. Für Frankreich ist das ein schöner Erfolg. Pech hat der Schweizer Loïc Meillard gehabt. Er ist nach dem ersten Lauf vorne gewesen, aber im zweiten Lauf ausgeschieden.",
-     "vokabeln": [
-      {
-       "de": "der Skiort",
-       "im_text": "Skiort",
-       "erkl": "ein Ort in den Bergen, wo man Ski fährt"
-      },
-      {
-       "de": "die Grenze",
-       "im_text": "Grenze",
-       "erkl": "die Linie zwischen zwei Ländern"
-      },
-      {
-       "de": "selten",
-       "im_text": "selten",
-       "erkl": "nicht oft"
-      },
-      {
-       "de": "landen",
-       "im_text": "gelandet",
-       "erkl": "hier: am Ende auf einem Platz sein"
-      },
-      {
-       "de": "der Erfolg",
-       "im_text": "Erfolg",
-       "erkl": "ein gutes Ergebnis"
-      },
-      {
-       "de": "das Pech",
-       "im_text": "Pech",
-       "erkl": "das Gegenteil von Glück"
-      },
-      {
-       "de": "ausscheiden",
-       "im_text": "ausgeschieden",
-       "erkl": "nicht mehr mitmachen dürfen, zum Beispiel nach einem Fehler"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo liegt Val d'Isère?",
-       "optionen": [
-        "in der Schweiz",
-        "in den französischen Alpen",
-        "in Italien"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Braathen fährt für Norwegen.",
-       "richtig": false,
-       "erkl": "Er fährt für Brasilien."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Meillard ist nach dem ersten Lauf vorne gewesen.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist der Sieg von Braathen besonders?",
-       "loesung": "Weil er für Brasilien fährt – das ist im Skisport selten."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "das Glück",
-         "das Pech"
-        ],
-        [
-         "selten",
-         "oft"
-        ],
-        [
-         "gewinnen",
-         "verlieren"
-        ],
-        [
-         "vorne",
-         "hinten"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Genitiv",
-       "anweisung": "Was passt?",
-       "items": [
-        {
-         "text": "die besten Fahrer … Welt",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "nahe … Grenze zu Italien",
-         "optionen": [
-          "die",
-          "der"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "der Sieger … Slaloms",
-         "optionen": [
-          "dem",
-          "des"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "die Freude … Franzosen",
-         "optionen": [
-          "der",
-          "den"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Genitiv (wessen?): der Welt, der Grenze (feminin), des Slaloms (maskulin, + -s), der Franzosen (Plural)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Komparativ",
-       "anweisung": "Schreib den Komparativ.",
-       "items": [
-        {
-         "text": "schnell → Braathen ist ___ als Azzolin.",
-         "loesung": [
-          "schneller"
-         ]
-        },
-        {
-         "text": "gut → Er ist heute ___ gefahren als die anderen.",
-         "loesung": [
-          "besser"
-         ]
-        },
-        {
-         "text": "hoch → Die Alpen sind ___ als die Ardennen.",
-         "loesung": [
-          "höher"
-         ]
-        },
-        {
-         "text": "kalt → In Val d'Isère ist es ___ als in Lüttich.",
-         "loesung": [
-          "kälter"
-         ]
-        }
-       ],
-       "regel": "Komparativ: + -er + als. Oft mit Umlaut (kalt → kälter). Unregelmäßig: gut → besser, hoch → höher."
-      }
-     ],
-     "diskussion": [
-      "Warst du schon einmal in den Alpen? Wo möchtest du im Winter Urlaub machen?",
-      "Welchen Sport schaust du gern im Fernsehen?"
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Sternschnuppen: Die Geminiden sind da",
-     "text": "Jedes Jahr im Dezember sieht man am Himmel besonders viele Sternschnuppen. Sie heißen Geminiden. Sie kommen scheinbar aus dem Sternbild Zwillinge – auf Latein „Gemini“. Der Höhepunkt ist genau jetzt: in der Nacht auf Montag und heute Nacht. Bei klarem Himmel sieht man bis zu 150 Sternschnuppen pro Stunde.\n\nEine Sternschnuppe ist kein Stern. Es ist ein kleines Stück Staub. Der Staub kommt wahrscheinlich von einem Asteroiden mit dem Namen Phaethon. Er verbrennt in der Luft und leuchtet hell. Ein Fernrohr braucht man nicht – nur warme Kleidung und Geduld.",
-     "vokabeln": [
-      {
-       "de": "die Sternschnuppe",
-       "im_text": "Sternschnuppen",
-       "erkl": "ein helles Licht, das schnell über den Himmel fliegt"
-      },
-      {
-       "de": "das Sternbild",
-       "im_text": "Sternbild",
-       "erkl": "eine Gruppe von Sternen mit einem Namen"
-      },
-      {
-       "de": "der Höhepunkt",
-       "im_text": "Höhepunkt",
-       "erkl": "die beste, stärkste Zeit"
-      },
-      {
-       "de": "klar",
-       "im_text": "klarem",
-       "erkl": "hier: ohne Wolken"
-      },
-      {
-       "de": "der Staub",
-       "im_text": "Staub",
-       "erkl": "ganz kleine Stücke, wie Sand oder Schmutz"
-      },
-      {
-       "de": "verbrennen",
-       "im_text": "verbrennt",
-       "erkl": "im Feuer kaputtgehen"
-      },
-      {
-       "de": "die Geduld",
-       "im_text": "Geduld",
-       "erkl": "ruhig warten können"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Woher kommt der Name „Geminiden“?",
-       "optionen": [
-        "von einem Forscher",
-        "vom Sternbild Zwillinge",
-        "von einer Stadt"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Eine Sternschnuppe ist ein kleiner Stern.",
-       "richtig": false,
-       "erkl": "Es ist ein kleines Stück Staub."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Man braucht kein Fernrohr.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was braucht man, um die Sternschnuppen zu sehen?",
-       "loesung": "Einen klaren Himmel, warme Kleidung und Geduld."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "klar",
-         "bewölkt"
-        ],
-        [
-         "hell",
-         "dunkel"
-        ],
-        [
-         "warm",
-         "kalt"
-        ],
-        [
-         "viele",
-         "wenige"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Komparativ",
-       "anweisung": "Was passt?",
-       "items": [
-        {
-         "text": "Im Dezember gibt es … Sternschnuppen als im Juni.",
-         "optionen": [
-          "viel",
-          "mehr"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Auf dem Land ist der Himmel … als in der Stadt.",
-         "optionen": [
-          "dunkler",
-          "dunkel"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ein Asteroid ist … als ein Staubkorn.",
-         "optionen": [
-          "groß",
-          "größer"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Bei Nebel sieht man … als bei klarem Himmel.",
-         "optionen": [
-          "schlechter",
-          "schlecht"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Komparativ + als: dunkler als, größer als. Unregelmäßig: viel → mehr, gut → besser."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "gefallen",
-       "anweisung": "Schreib „gefällt“ oder „gefallen“.",
-       "items": [
-        {
-         "text": "Der Himmel ___ mir heute.",
-         "loesung": [
-          "gefällt"
-         ]
-        },
-        {
-         "text": "Die Sternschnuppen ___ mir sehr.",
-         "loesung": [
-          "gefallen"
-         ]
-        },
-        {
-         "text": "___ dir das Foto?",
-         "loesung": [
-          "Gefällt"
-         ]
-        }
-       ],
-       "regel": "gefallen + Dativ: Das Bild gefällt mir. Plural: Die Bilder gefallen mir."
-      }
-     ],
-     "diskussion": [
-      "Hast du schon einmal Sternschnuppen gesehen? Wo?",
-      "Interessierst du dich für das Weltall? Warum (nicht)?"
      ]
     }
    ]

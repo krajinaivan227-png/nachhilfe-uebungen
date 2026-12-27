@@ -4,6 +4,1974 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-27",
+   "nachrichten": [
+    {
+     "kategorie": "Politik",
+     "titel": "Serbien wählt: Favorit ist ein Chemieprofessor",
+     "text": "In Serbien wird heute ein neuer Präsident gewählt. Als Favorit gilt der Chemieprofessor Radomir Saicic. Er tritt für die Studentenliste an, die Ende Oktober die Parlamentswahl deutlich gewonnen hat. Damit endete die lange Regierungszeit der Fortschrittspartei von Aleksandar Vučić. Seine Partei boykottiert die heutige Wahl.\n\nDer Präsident hat in Serbien vor allem repräsentative Aufgaben. Trotzdem ist die Abstimmung wichtig, denn er wird direkt vom Volk gewählt. Der Südosteuropa-Experte Dušan Reljić meint, dass Vučić von einer niedrigen Wahlbeteiligung profitieren würde: Dann könnte er am Ergebnis zweifeln.\n\nAuch die neue Regierung steht noch nicht. Erst vor wenigen Tagen haben sich die Studierenden auf einen Kandidaten für das Amt des Regierungschefs geeinigt.",
+     "vokabeln": [
+      {
+       "de": "für eine Partei antreten",
+       "im_text": "tritt",
+       "erkl": "bei einer Wahl Kandidat sein"
+      },
+      {
+       "de": "deutlich",
+       "im_text": "deutlich",
+       "erkl": "klar, mit großem Abstand"
+      },
+      {
+       "de": "boykottieren",
+       "im_text": "boykottiert",
+       "erkl": "aus Protest nicht mitmachen"
+      },
+      {
+       "de": "die Abstimmung",
+       "im_text": "Abstimmung",
+       "erkl": "Man gibt seine Stimme ab."
+      },
+      {
+       "de": "die Wahlbeteiligung",
+       "im_text": "Wahlbeteiligung",
+       "erkl": "Sie zeigt, wie viele Menschen zur Wahl gehen."
+      },
+      {
+       "de": "von etwas profitieren",
+       "im_text": "profitieren",
+       "erkl": "einen Vorteil haben"
+      },
+      {
+       "de": "sich auf etwas einigen",
+       "im_text": "geeinigt",
+       "erkl": "nach einer Diskussion gemeinsam Ja sagen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Welche Aufgaben hat der Präsident in Serbien vor allem?",
+       "optionen": [
+        "militärische",
+        "repräsentative",
+        "wirtschaftliche"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Partei von Vučić nimmt an der Wahl teil.",
+       "richtig": false,
+       "erkl": "Sie boykottiert die Wahl."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die neue Regierung steht noch nicht.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum wäre eine niedrige Wahlbeteiligung gut für Vučić?",
+       "loesung": "Dann könnte er am Ergebnis zweifeln."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung im Nebensatz",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Viele",
+          "glauben,",
+          "dass",
+          "Saicic",
+          "wird",
+          "die",
+          "Wahl",
+          "gewinnen."
+         ],
+         "fehler": 4,
+         "korrektur": "Viele glauben, dass Saicic die Wahl gewinnen wird.",
+         "erkl": "Im dass-Satz steht das konjugierte Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Die",
+          "Wahl",
+          "ist",
+          "wichtig,",
+          "weil",
+          "das",
+          "Volk",
+          "kann",
+          "direkt",
+          "entscheiden."
+         ],
+         "fehler": 7,
+         "korrektur": "Die Wahl ist wichtig, weil das Volk direkt entscheiden kann.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (25.12.)",
+       "anweisung": "Schreib das fehlende Wort: Bürger, Bürgermeister, trotz.",
+       "items": [
+        {
+         "text": "Alle ___ über 18 Jahre dürfen wählen.",
+         "loesung": [
+          "Bürger"
+         ]
+        },
+        {
+         "text": "Der ___ leitet eine Stadt.",
+         "loesung": [
+          "Bürgermeister"
+         ]
+        },
+        {
+         "text": "Viele gehen ___ des schlechten Wetters zur Wahl.",
+         "loesung": [
+          "trotz"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (25.12.): der Bürger, die Bürger; trotz + Genitiv"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Nomen auf -ung",
+       "anweisung": "Schreib das Nomen.",
+       "items": [
+        {
+         "text": "abstimmen → die ___",
+         "loesung": [
+          "Abstimmung"
+         ]
+        },
+        {
+         "text": "regieren → die ___",
+         "loesung": [
+          "Regierung"
+         ]
+        },
+        {
+         "text": "entscheiden → die ___",
+         "loesung": [
+          "Entscheidung"
+         ]
+        }
+       ],
+       "regel": "Nomen auf -ung sind immer feminin."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "für eine Partei antreten",
+         "bei einer Wahl Kandidat sein"
+        ],
+        [
+         "deutlich",
+         "klar, mit großem Abstand"
+        ],
+        [
+         "boykottieren",
+         "aus Protest nicht mitmachen"
+        ],
+        [
+         "die Abstimmung",
+         "Man gibt seine Stimme ab."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Warum gehen manche Menschen nicht wählen?",
+      "Können Studierende ein Land gut regieren? Warum (nicht)?",
+      "Soll das Volk den Präsidenten direkt wählen?"
+     ]
+    },
+    {
+     "kategorie": "Kultur",
+     "titel": "Wiener „Tatort“: Ein Kultduo sagt Adieu",
+     "text": "Heute Abend ermitteln Bibi Fellner und Moritz Eisner zum letzten Mal im Wiener „Tatort“. Adele Neuhauser und Harald Krassnitzer haben das Duo 15 Jahre lang gespielt und in dieser Zeit 39 gemeinsame Fälle gelöst. Krassnitzer war sogar schon seit 1999 dabei.\n\nDer Abschiedsfilm heißt „Dann sind wir Helden“ und beginnt ungewöhnlich: Es gibt keine Leiche. Die beiden suchen nämlich eine Ledertasche mit 500.000 Euro Schmiergeld, die eine junge Frau gestohlen hat. Sie will damit einem skrupellosen Immobilienhändler eine Lektion erteilen.\n\nTypisch für das Duo waren der schwarze Humor und der Wiener Dialekt. Ab 2027 übernehmen Miriam Fussenegger und Laurence Rupp die Ermittlungen in Wien.",
+     "vokabeln": [
+      {
+       "de": "ermitteln",
+       "im_text": "ermitteln",
+       "erkl": "als Polizist herausfinden, was passiert ist"
+      },
+      {
+       "de": "der Abschied",
+       "im_text": "Abschiedsfilm",
+       "erkl": "Man geht weg und sagt Auf Wiedersehen."
+      },
+      {
+       "de": "ungewöhnlich",
+       "im_text": "ungewöhnlich",
+       "erkl": "anders als normal"
+      },
+      {
+       "de": "das Schmiergeld",
+       "im_text": "Schmiergeld",
+       "erkl": "Geld, das man jemandem heimlich gibt, damit er etwas Verbotenes tut"
+      },
+      {
+       "de": "skrupellos",
+       "im_text": "skrupellosen",
+       "erkl": "ohne schlechtes Gewissen"
+      },
+      {
+       "de": "jemandem eine Lektion erteilen",
+       "im_text": "eine Lektion erteilen",
+       "erkl": "jemandem zeigen, dass er etwas falsch gemacht hat"
+      },
+      {
+       "de": "übernehmen",
+       "im_text": "übernehmen",
+       "erkl": "eine Aufgabe von jemand anderem weitermachen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was ist am letzten Fall ungewöhnlich?",
+       "optionen": [
+        "Er spielt in Berlin.",
+        "Er dauert drei Stunden.",
+        "Es gibt am Anfang keine Leiche."
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Krassnitzer spielt erst seit 15 Jahren im „Tatort“ mit.",
+       "richtig": false,
+       "erkl": "Er war schon seit 1999 dabei."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Ab 2027 ermittelt ein neues Team in Wien.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was war typisch für das Duo?",
+       "loesung": "der schwarze Humor und der Wiener Dialekt"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Die beiden … 39 Fälle gelöst.",
+         "optionen": [
+          "sind",
+          "haben"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Serie … zu Ende gegangen.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Eine junge Frau … die Tasche gestohlen.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Der Dieb … weggelaufen.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Bewegung oder Veränderung → sein"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (25.12.)",
+       "anweisung": "Schreib das fehlende Wort: abgelenkt, sofort, Ohr.",
+       "items": [
+        {
+         "text": "Der Krimi beginnt! Komm ___!",
+         "loesung": [
+          "sofort"
+         ]
+        },
+        {
+         "text": "Ich habe den Film nicht verstanden, weil ich ___ war.",
+         "loesung": [
+          "abgelenkt"
+         ]
+        },
+        {
+         "text": "Erzähl mir alles, ich bin ganz ___.",
+         "loesung": [
+          "Ohr"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (25.12.): Ich bin ganz Ohr = Ich höre dir zu."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "ermitteln",
+         "als Polizist herausfinden, was passiert ist"
+        ],
+        [
+         "der Abschied",
+         "Man geht weg und sagt Auf Wiedersehen."
+        ],
+        [
+         "ungewöhnlich",
+         "anders als normal"
+        ],
+        [
+         "das Schmiergeld",
+         "Geld, das man jemandem heimlich gibt, damit er etwas Verbotenes tut"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Warum sind Krimis so beliebt?",
+      "Welche Krimis sind in Frankreich bekannt?",
+      "War es schon einmal schwer für dich, dass eine Serie zu Ende war?"
+     ]
+    },
+    {
+     "kategorie": "Essen",
+     "titel": "Paris: Touristen stehen für Butter Schlange",
+     "text": "Früher nahm man aus Paris einen kleinen Eiffelturm mit, heute ist es oft ein Stück Butter. Im Sommer hat dort „Le Butter Shop“ eröffnet, ein Geschäft, das nur Butter verkauft. Seitdem bilden sich davor regelmäßig Schlangen. Angeboten werden rund 30 Sorten, darunter Butter mit Schokolade, Algen oder Senf. Im September kam ein zweites Buttergeschäft dazu.\n\nDie Zeitung „Le Monde“ spricht schon von „Buttertourismus“. Bekannt wurde der Trend durch die sozialen Medien.\n\nAuch auf dem Wiener Naschmarkt ist besondere Butter gefragt. Der Händler Christian Pöhl erklärt, dass Butter von Land zu Land anders schmeckt: Die österreichische sei sehr cremig, die französische kräftiger. Der Geschmack hängt unter anderem vom Futter der Tiere und von der Jahreszeit ab.",
+     "vokabeln": [
+      {
+       "de": "eröffnen",
+       "im_text": "eröffnet",
+       "erkl": "zum ersten Mal öffnen"
+      },
+      {
+       "de": "die Schlange",
+       "im_text": "Schlangen",
+       "erkl": "hier: viele Menschen, die hintereinander warten"
+      },
+      {
+       "de": "regelmäßig",
+       "im_text": "regelmäßig",
+       "erkl": "immer wieder, in gleichen Abständen"
+      },
+      {
+       "de": "anbieten",
+       "im_text": "Angeboten",
+       "erkl": "etwas zum Kauf zeigen"
+      },
+      {
+       "de": "gefragt sein",
+       "im_text": "gefragt",
+       "erkl": "Viele wollen es haben."
+      },
+      {
+       "de": "von etwas abhängen",
+       "im_text": "hängt",
+       "erkl": "durch etwas bestimmt werden"
+      },
+      {
+       "de": "das Futter",
+       "im_text": "Futter",
+       "erkl": "das Essen für Tiere"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wodurch wurde der Trend bekannt?",
+       "optionen": [
+        "durch das Fernsehen",
+        "durch die sozialen Medien",
+        "durch ein Kochbuch"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "In Paris gibt es inzwischen zwei Buttergeschäfte.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Butter schmeckt laut dem Händler überall gleich.",
+       "richtig": false,
+       "erkl": "Sie schmeckt von Land zu Land anders."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wovon hängt der Geschmack ab? Nenne zwei Dinge.",
+       "loesung": "vom Futter der Tiere und von der Jahreszeit"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Fälle nach Präpositionen",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Vor … Geschäft warten viele Leute.",
+         "optionen": [
+          "das",
+          "dem",
+          "den"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Sie gehen in … Geschäft hinein.",
+         "optionen": [
+          "das",
+          "dem",
+          "der"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Seit … Sommer gibt es den Laden.",
+         "optionen": [
+          "den",
+          "der",
+          "dem"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "Für … Touristen (Plural) ist Butter ein Souvenir.",
+         "optionen": [
+          "die",
+          "den",
+          "der"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wo? → Dativ. Wohin? → Akkusativ. seit + Dativ, für + Akkusativ."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Trennbare Verben",
+       "anweisung": "Schreib das Präfix.",
+       "items": [
+        {
+         "text": "Das Geschäft bietet 30 Sorten ___.",
+         "loesung": [
+          "an"
+         ]
+        },
+        {
+         "text": "Viele Touristen nehmen Butter nach Hause ___.",
+         "loesung": [
+          "mit"
+         ]
+        },
+        {
+         "text": "Der Geschmack hängt vom Futter ___.",
+         "loesung": [
+          "ab"
+         ]
+        }
+       ],
+       "regel": "anbieten, mitnehmen, abhängen: Im Hauptsatz steht das Präfix am Ende."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (25.12.): zahlen",
+       "anweisung": "Schreib das Verb „zahlen“ in der richtigen Form.",
+       "items": [
+        {
+         "text": "Hast du schon ___?",
+         "loesung": [
+          "gezahlt"
+         ]
+        },
+        {
+         "text": "In Paris ___ man für gute Butter viel.",
+         "loesung": [
+          "zahlt"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (25.12.): Auf WhatsApp zahlt man nicht."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "eröffnen",
+         "zum ersten Mal öffnen"
+        ],
+        [
+         "die Schlange",
+         "hier: viele Menschen, die hintereinander warten"
+        ],
+        [
+         "regelmäßig",
+         "immer wieder, in gleichen Abständen"
+        ],
+        [
+         "anbieten",
+         "etwas zum Kauf zeigen"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welche Butter magst du am liebsten, gesalzen oder ungesalzen?",
+      "Welches Produkt aus deiner Region sollten Touristen mitnehmen?",
+      "Findest du solche Trends sinnvoll?"
+     ]
+    },
+    {
+     "kategorie": "Fußball",
+     "titel": "Boxing Day: Kurioses Eigentor in England",
+     "text": "Am 26. Dezember wird in England traditionell Fußball gespielt. Der „Boxing Day“ begann gestern mit einem kuriosen Eigentor. Ilia Gruev von Leeds United stand im Spiel gegen Aston Villa unter Druck und spielte aus rund 25 Metern einen Rückpass. Sein Torwart stand aber einige Meter neben dem Tor, sodass der Ball ins leere Netz rollte. Leeds verlor mit 0:2.\n\nBesonders bitter: Gruev war zum ersten Mal seit März von Anfang an dabei. Sein deutscher Trainer Daniel Farke nannte die Szene „herzzerreißend“.\n\nBesser lief es für Brighton. Die Mannschaft gewann bei Fulham mit 4:0 und liegt nur noch vier Punkte hinter Tabellenführer Arsenal. Liverpool kam bei Hull City nicht über ein 1:1 hinaus.",
+     "vokabeln": [
+      {
+       "de": "kurios",
+       "im_text": "kuriosen",
+       "erkl": "seltsam und ein bisschen lustig"
+      },
+      {
+       "de": "unter Druck stehen",
+       "im_text": "unter Druck",
+       "erkl": "wenig Zeit haben, Stress haben"
+      },
+      {
+       "de": "der Rückpass",
+       "im_text": "Rückpass",
+       "erkl": "Man spielt den Ball nach hinten zum eigenen Torwart."
+      },
+      {
+       "de": "leer",
+       "im_text": "leere",
+       "erkl": "Es ist nichts und niemand darin."
+      },
+      {
+       "de": "bitter",
+       "im_text": "bitter",
+       "erkl": "hier: sehr traurig, enttäuschend"
+      },
+      {
+       "de": "herzzerreißend",
+       "im_text": "herzzerreißend",
+       "erkl": "so traurig, dass es wehtut"
+      },
+      {
+       "de": "der Tabellenführer",
+       "im_text": "Tabellenführer",
+       "erkl": "die Mannschaft auf Platz eins"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Warum ging der Ball ins Tor?",
+       "optionen": [
+        "Der Torwart war verletzt.",
+        "Der Torwart stand neben dem Tor.",
+        "Ein Gegner hat geschossen."
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Gruev hatte zuletzt immer von Anfang an gespielt.",
+       "richtig": false,
+       "erkl": "Er war zum ersten Mal seit März von Anfang an dabei."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Brighton hat vier Punkte weniger als Arsenal.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie hat Liverpool gespielt?",
+       "loesung": "1:1 (unentschieden) gegen Hull City"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Der Ball … ins Tor gerollt.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Gruev … einen Rückpass gespielt.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Leeds … verloren.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Der Torwart … nicht im Tor geblieben.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "sein: rollen (Bewegung) und bleiben. haben: spielen, verlieren."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung im Nebensatz",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Der",
+          "Ball",
+          "ging",
+          "hinein,",
+          "weil",
+          "der",
+          "Torwart",
+          "stand",
+          "neben",
+          "dem",
+          "Tor."
+         ],
+         "fehler": 7,
+         "korrektur": "Der Ball ging hinein, weil der Torwart neben dem Tor stand.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Der",
+          "Schiedsrichter",
+          "sah,",
+          "dass",
+          "der",
+          "Ball",
+          "war",
+          "im",
+          "Netz."
+         ],
+         "fehler": 6,
+         "korrektur": "Der Schiedsrichter sah, dass der Ball im Netz war.",
+         "erkl": "Im dass-Satz steht das konjugierte Verb am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "kurios",
+         "seltsam und ein bisschen lustig"
+        ],
+        [
+         "unter Druck stehen",
+         "wenig Zeit haben, Stress haben"
+        ],
+        [
+         "der Rückpass",
+         "Man spielt den Ball nach hinten zum eigenen Torwart."
+        ],
+        [
+         "leer",
+         "Es ist nichts und niemand darin."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Wie sollte ein Trainer nach so einem Fehler reagieren?",
+      "Sollte es auch in Frankreich zu Weihnachten Fußball geben?",
+      "Welches kuriose Tor hast du schon einmal gesehen?"
+     ]
+    },
+    {
+     "kategorie": "Berge",
+     "titel": "Steiermark: Skilehrer kommen oft aus dem Ausland",
+     "text": "Wer in der Steiermark Ski fahren lernt, hat immer öfter einen Lehrer aus dem Ausland. In einigen Skigebieten sind es mittlerweile gut 30 Prozent. Viele kommen aus Deutschland oder aus den Niederlanden und haben eine Ausbildung als Skilehrer gemacht. In der Region Schladming-Dachstein stammt rund ein Drittel aus dem Ausland.\n\nWilli Kraml vom steirischen Skilehrerverband sagt, dass es nur mit Einheimischen nicht mehr gehen würde. Besonders in den Ferien ist der Bedarf hoch. Früher kamen rund 90 Prozent aus der Region. Heute studieren viele junge Leute und suchen danach eine Arbeit für das ganze Jahr.\n\nDie ausländischen Lehrer haben aber einen Vorteil: Sie sprechen oft die Sprache der internationalen Gäste.",
+     "vokabeln": [
+      {
+       "de": "mittlerweile",
+       "im_text": "mittlerweile",
+       "erkl": "inzwischen, jetzt"
+      },
+      {
+       "de": "die Ausbildung",
+       "im_text": "Ausbildung",
+       "erkl": "die Zeit, in der man einen Beruf lernt"
+      },
+      {
+       "de": "das Drittel",
+       "im_text": "Drittel",
+       "erkl": "ein Teil von drei gleichen Teilen"
+      },
+      {
+       "de": "aus einem Ort stammen",
+       "im_text": "stammt",
+       "erkl": "von dort kommen"
+      },
+      {
+       "de": "der Einheimische",
+       "im_text": "Einheimischen",
+       "erkl": "ein Mensch, der in dieser Gegend zu Hause ist"
+      },
+      {
+       "de": "der Bedarf",
+       "im_text": "Bedarf",
+       "erkl": "das, was man braucht"
+      },
+      {
+       "de": "der Vorteil",
+       "im_text": "Vorteil",
+       "erkl": "etwas Positives, ein Plus"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele Skilehrer kamen früher aus der Region?",
+       "optionen": [
+        "rund 90 Prozent",
+        "rund 60 Prozent",
+        "rund 30 Prozent"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "In den Ferien braucht man weniger Skilehrer.",
+       "richtig": false,
+       "erkl": "In den Ferien ist der Bedarf besonders hoch."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Viele ausländische Skilehrer kommen aus den Niederlanden.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Welchen Vorteil haben die ausländischen Lehrer?",
+       "loesung": "Sie sprechen oft die Sprache der internationalen Gäste."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (25.12.): trotz + Genitiv",
+       "anweisung": "Schreib den richtigen Artikel.",
+       "items": [
+        {
+         "text": "Trotz ___ schlechten Wetters fahren sie Ski. (das Wetter)",
+         "loesung": [
+          "des"
+         ]
+        },
+        {
+         "text": "Trotz ___ Kälte ist der Kurs voll. (die Kälte)",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "Trotz ___ Probleme lernt er schnell. (die Probleme, Plural)",
+         "loesung": [
+          "der"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (25.12.): trotz + Genitiv: der/das → des, die und Plural → der"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -ung, -heit, -keit",
+       "anweisung": "Schreib das Nomen.",
+       "items": [
+        {
+         "text": "ausbilden → die ___",
+         "loesung": [
+          "Ausbildung"
+         ]
+        },
+        {
+         "text": "schwierig → die ___",
+         "loesung": [
+          "Schwierigkeit"
+         ]
+        },
+        {
+         "text": "sicher → die ___",
+         "loesung": [
+          "Sicherheit"
+         ]
+        },
+        {
+         "text": "erfahren → die ___",
+         "loesung": [
+          "Erfahrung"
+         ]
+        }
+       ],
+       "regel": "Nomen auf -ung, -heit und -keit sind immer feminin."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Fälle nach Präpositionen",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Viele kommen aus … Niederlanden.",
+         "optionen": [
+          "die",
+          "der",
+          "den"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "In … Ferien ist viel los.",
+         "optionen": [
+          "den",
+          "die",
+          "der"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Er fährt mit … Gruppe auf den Berg.",
+         "optionen": [
+          "die",
+          "der",
+          "dem"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "aus + Dativ, mit + Dativ, in + Dativ (wann? wo?)"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "mittlerweile",
+         "inzwischen, jetzt"
+        ],
+        [
+         "die Ausbildung",
+         "die Zeit, in der man einen Beruf lernt"
+        ],
+        [
+         "das Drittel",
+         "ein Teil von drei gleichen Teilen"
+        ],
+        [
+         "aus einem Ort stammen",
+         "von dort kommen"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Fährst du gern Ski? Wie hast du es gelernt?",
+      "Was macht einen guten Lehrer aus?",
+      "Würdest du einen Winter lang in den Bergen arbeiten?"
+     ]
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-25",
+   "nachrichten": [
+    {
+     "kategorie": "Welt",
+     "titel": "Papst Leo ruft zu Weihnachten zum Frieden auf",
+     "text": "Papst Leo XIV. hat am Heiligen Abend im Petersdom die Christmette gefeiert. Es ist sein zweites Weihnachten als Papst. In seiner Predigt rief er zu Frieden und Mitmenschlichkeit auf. Der Friede von Weihnachten solle wachsen und sich in der ganzen Welt ausbreiten, sagte er.\n\nDer Papst sprach auch über die Hirten aus der Weihnachtsgeschichte. Sie sind für ihn ein Vorbild. Obwohl die Zeiten schwierig sind, gibt es nach seinen Worten Hoffnung auf eine bessere Zukunft. Jeder könne mit seinen Taten etwas dazu beitragen.\n\nAm 25. Dezember stehen zwei weitere Termine auf dem Programm: um 10 Uhr eine Messe im Petersdom und danach der Segen „Urbi et Orbi“. Diese lateinischen Worte bedeuten „der Stadt und dem Erdkreis“.",
+     "vokabeln": [
+      {
+       "de": "die Christmette",
+       "im_text": "Christmette",
+       "erkl": "der Gottesdienst in der Nacht vor dem Christtag"
+      },
+      {
+       "de": "die Predigt",
+       "im_text": "Predigt",
+       "erkl": "die Rede in einem Gottesdienst"
+      },
+      {
+       "de": "zu etwas aufrufen",
+       "im_text": "rief",
+       "erkl": "viele Menschen öffentlich um etwas bitten"
+      },
+      {
+       "de": "sich ausbreiten",
+       "im_text": "ausbreiten",
+       "erkl": "immer mehr Platz einnehmen, größer werden"
+      },
+      {
+       "de": "der Hirte",
+       "im_text": "Hirten",
+       "erkl": "eine Person, die auf Schafe aufpasst"
+      },
+      {
+       "de": "das Vorbild",
+       "im_text": "Vorbild",
+       "erkl": "eine Person, von der man etwas lernen möchte"
+      },
+      {
+       "de": "zu etwas beitragen",
+       "im_text": "beitragen",
+       "erkl": "bei etwas mithelfen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo wurde die Christmette gefeiert?",
+       "optionen": [
+        "auf dem Petersplatz",
+        "im Petersdom",
+        "in einer kleinen Kirche in Rom"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Leo feiert zum ersten Mal Weihnachten als Papst.",
+       "richtig": false,
+       "erkl": "Es ist sein zweites Weihnachten als Papst."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was kann laut dem Papst jeder Mensch tun?",
+       "loesung": "Jeder kann mit seinen Taten etwas zu einer besseren Zukunft beitragen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Segen „Urbi et Orbi“ folgt nach der Messe am 25. Dezember.",
+       "richtig": true
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Trennbare Verben",
+       "anweisung": "Schreib das Präfix.",
+       "items": [
+        {
+         "text": "Der Papst ruft die Menschen zum Frieden ___.",
+         "loesung": [
+          "auf"
+         ]
+        },
+        {
+         "text": "Die gute Nachricht breitet sich schnell ___.",
+         "loesung": [
+          "aus"
+         ]
+        },
+        {
+         "text": "Wir alle tragen etwas zu einem schönen Fest ___.",
+         "loesung": [
+          "bei"
+         ]
+        }
+       ],
+       "regel": "Im Hauptsatz steht das Präfix am Satzende."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wiederholung (15.12.): Druck, Ausdruck oder Eindruck?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "„Urbi et Orbi“ ist ein lateinischer …",
+         "optionen": [
+          "Druck",
+          "Ausdruck",
+          "Eindruck"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Messe hat auf mich einen feierlichen … gemacht.",
+         "optionen": [
+          "Eindruck",
+          "Ausdruck",
+          "Druck"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Vor dem Fest stehen viele Menschen unter …",
+         "optionen": [
+          "Ausdruck",
+          "Eindruck",
+          "Druck"
+         ],
+         "richtig": 2
+        }
+       ],
+       "regel": "Wiederholung (15.12.): der Ausdruck = Wort oder Redewendung; der Eindruck = was man von etwas denkt; der Druck = Stress."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung im Nebensatz",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Der",
+          "Papst",
+          "hofft,",
+          "dass",
+          "der",
+          "Friede",
+          "wird",
+          "wachsen."
+         ],
+         "fehler": 6,
+         "korrektur": "Der Papst hofft, dass der Friede wachsen wird.",
+         "erkl": "Im dass-Satz steht das konjugierte Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Viele",
+          "Menschen",
+          "kamen,",
+          "obwohl",
+          "es",
+          "war",
+          "spät."
+         ],
+         "fehler": 5,
+         "korrektur": "Viele Menschen kamen, obwohl es spät war.",
+         "erkl": "Im obwohl-Satz steht das konjugierte Verb am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Predigt",
+         "die Rede in einem Gottesdienst"
+        ],
+        [
+         "sich ausbreiten",
+         "immer mehr Platz einnehmen, größer werden"
+        ],
+        [
+         "der Hirte",
+         "eine Person, die auf Schafe aufpasst"
+        ],
+        [
+         "das Vorbild",
+         "eine Person, von der man etwas lernen möchte"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Wie hast du den Heiligen Abend verbracht?",
+      "Welcher Mensch ist für dich ein Vorbild?",
+      "Welche Rede hat auf dich einen großen Eindruck gemacht?"
+     ]
+    },
+    {
+     "kategorie": "Politik",
+     "titel": "Waffenruhe in der Ukraine zu Weihnachten",
+     "text": "Zu Weihnachten sollen in der Ukraine die Waffen schweigen. In der Nacht auf Donnerstag hat eine Waffenruhe begonnen, die bis Freitagabend dauern soll. Russland und die Ukraine haben sie unter Vermittlung der USA vereinbart. Zwei weitere Pausen sind geplant: zum Jahreswechsel und zum orthodoxen Weihnachtsfest Anfang Jänner.\n\nAm Donnerstag hielt die Waffenruhe laut Medienberichten weitgehend. Beide Seiten warfen einander aber einzelne Verstöße vor.\n\nDer ukrainische Präsident Selenskyj möchte die Pause verlängern, damit sie ohne Unterbrechung bis in den Jänner gilt. Mehrere europäische Staaten sind ebenfalls dafür. Der Kreml reagierte zurückhaltend: Zuerst müssten die vereinbarten Pausen eingehalten werden, sagte Sprecher Peskow. Außerdem wollen beide Länder je 700 weitere Gefangene freilassen.",
+     "vokabeln": [
+      {
+       "de": "die Waffenruhe",
+       "im_text": "Waffenruhe",
+       "erkl": "eine Zeit, in der im Krieg nicht gekämpft wird"
+      },
+      {
+       "de": "die Vermittlung",
+       "im_text": "Vermittlung",
+       "erkl": "die Hilfe einer dritten Seite bei einem Streit"
+      },
+      {
+       "de": "vereinbaren",
+       "im_text": "vereinbart",
+       "erkl": "gemeinsam etwas beschließen"
+      },
+      {
+       "de": "der Verstoß",
+       "im_text": "Verstöße",
+       "erkl": "eine Handlung gegen eine Regel"
+      },
+      {
+       "de": "verlängern",
+       "im_text": "verlängern",
+       "erkl": "länger dauern lassen"
+      },
+      {
+       "de": "zurückhaltend",
+       "im_text": "zurückhaltend",
+       "erkl": "vorsichtig, ohne Begeisterung"
+      },
+      {
+       "de": "freilassen",
+       "im_text": "freilassen",
+       "erkl": "jemandem die Freiheit geben"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele Waffenruhen sind insgesamt vereinbart?",
+       "optionen": [
+        "eine",
+        "zwei",
+        "drei"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die USA haben zwischen den beiden Seiten vermittelt.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Kreml hat der Verlängerung sofort zugestimmt.",
+       "richtig": false,
+       "erkl": "Er reagierte zurückhaltend."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was möchte Präsident Selenskyj?",
+       "loesung": "Er möchte die Pause verlängern, damit sie ohne Unterbrechung bis in den Jänner gilt."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: Nomen auf -ung",
+       "anweisung": "Schreib das Nomen.",
+       "items": [
+        {
+         "text": "vermitteln → die ___",
+         "loesung": [
+          "Vermittlung"
+         ]
+        },
+        {
+         "text": "verlängern → die ___",
+         "loesung": [
+          "Verlängerung"
+         ]
+        },
+        {
+         "text": "vereinbaren → die ___",
+         "loesung": [
+          "Vereinbarung"
+         ]
+        },
+        {
+         "text": "unterbrechen → die ___",
+         "loesung": [
+          "Unterbrechung"
+         ]
+        }
+       ],
+       "regel": "Nomen auf -ung sind immer feminin."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Fälle nach Präpositionen",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Während … Waffenruhe soll niemand schießen.",
+         "optionen": [
+          "die",
+          "der",
+          "den"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Seit … Beginn der Pause ist es ruhiger.",
+         "optionen": [
+          "der",
+          "den",
+          "dem"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "Die Menschen hoffen auf … langen Frieden.",
+         "optionen": [
+          "einen",
+          "einem",
+          "ein"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Selenskyj ist gegen … Unterbrechung.",
+         "optionen": [
+          "einer",
+          "eine",
+          "einem"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "während + Genitiv; seit + Dativ; gegen + Akkusativ; hoffen auf + Akkusativ."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wiederholung (15.12.): widersprechen oder widerlegen?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Peskow hat dem Vorschlag nicht direkt …",
+         "optionen": [
+          "widerlegt",
+          "widersprochen"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Mit Beweisen kann man eine falsche These …",
+         "optionen": [
+          "widerlegen",
+          "widersprechen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich widerspreche …, weil ich anderer Meinung bin.",
+         "optionen": [
+          "dich",
+          "dir"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Wiederholung (15.12.): jemandem (Dativ) widersprechen; etwas (Akkusativ) widerlegen."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Waffenruhe",
+         "eine Zeit, in der im Krieg nicht gekämpft wird"
+        ],
+        [
+         "vereinbaren",
+         "gemeinsam etwas beschließen"
+        ],
+        [
+         "der Verstoß",
+         "eine Handlung gegen eine Regel"
+        ],
+        [
+         "verlängern",
+         "länger dauern lassen"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was kann eine Waffenruhe an Feiertagen bewirken?",
+      "Kennst du aus der Geschichte ähnliche Beispiele, etwa aus dem Ersten Weltkrieg?",
+      "Wer kann bei einem Streit gut vermitteln?"
+     ]
+    },
+    {
+     "kategorie": "Medizin",
+     "titel": "Krebsforschung in Innsbruck: Blick ins Knochenmark",
+     "text": "Wie beeinflusst ein Tumor den Körper? Forscher der Medizinischen Universität Innsbruck haben dafür das Knochenmark genauer betrachtet. Dort entstehen die Blutzellen, darunter auch die Neutrophilen. Diese weißen Blutkörperchen gehören zum Immunsystem.\n\nDie Forscher fanden Hinweise darauf, dass ein Tumor schon die Bildung dieser Zellen im Knochenmark verändert. Das ist wichtig, weil Neutrophile das Wachstum eines Tumors entweder fördern oder hemmen können. Vielleicht lassen sich daraus eines Tages neue Behandlungen entwickeln.\n\nEin Teil der Erkenntnisse stammt aus Versuchen mit Mäusen. Ob sie auch bei der Früherkennung von Krebs helfen, muss noch untersucht werden. Der Krebsforscher Stefan Salcher und seine Kollegen haben ihre Arbeit in der Fachzeitschrift „Cancer Cell“ veröffentlicht.",
+     "vokabeln": [
+      {
+       "de": "das Knochenmark",
+       "im_text": "Knochenmark",
+       "erkl": "das weiche Gewebe im Inneren der Knochen"
+      },
+      {
+       "de": "entstehen",
+       "im_text": "entstehen",
+       "erkl": "neu gebildet werden"
+      },
+      {
+       "de": "der Hinweis",
+       "im_text": "Hinweise",
+       "erkl": "ein Zeichen dafür, dass etwas stimmen könnte"
+      },
+      {
+       "de": "fördern",
+       "im_text": "fördern",
+       "erkl": "dabei helfen, dass etwas stärker wird"
+      },
+      {
+       "de": "hemmen",
+       "im_text": "hemmen",
+       "erkl": "langsamer oder schwächer machen"
+      },
+      {
+       "de": "die Behandlung",
+       "im_text": "Behandlungen",
+       "erkl": "das, was der Arzt gegen eine Krankheit tut"
+      },
+      {
+       "de": "die Früherkennung",
+       "im_text": "Früherkennung",
+       "erkl": "das Entdecken einer Krankheit, bevor sie weit fortgeschritten ist"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo entstehen die Neutrophilen?",
+       "optionen": [
+        "in der Leber",
+        "im Knochenmark",
+        "im Tumor"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Neutrophile können das Wachstum eines Tumors nur hemmen.",
+       "richtig": false,
+       "erkl": "Sie können es fördern oder hemmen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Alle Erkenntnisse stammen von Patienten.",
+       "richtig": false,
+       "erkl": "Ein Teil stammt aus Versuchen mit Mäusen."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was muss noch untersucht werden?",
+       "loesung": "Ob die Erkenntnisse auch bei der Früherkennung von Krebs helfen."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung: -ung, -heit, -keit",
+       "anweisung": "Schreib das Nomen.",
+       "items": [
+        {
+         "text": "behandeln → die ___",
+         "loesung": [
+          "Behandlung"
+         ]
+        },
+        {
+         "text": "gesund → die ___",
+         "loesung": [
+          "Gesundheit"
+         ]
+        },
+        {
+         "text": "bilden → die ___",
+         "loesung": [
+          "Bildung"
+         ]
+        },
+        {
+         "text": "wichtig → die ___",
+         "loesung": [
+          "Wichtigkeit"
+         ]
+        }
+       ],
+       "regel": "Nomen auf -heit, -keit und -ung sind immer feminin."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Die Forscher … das Knochenmark untersucht.",
+         "optionen": [
+          "sind",
+          "haben"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Neue Zellen … entstanden.",
+         "optionen": [
+          "sind",
+          "haben"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Der Tumor … langsam gewachsen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Das Team … seine Arbeit veröffentlicht.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Perfekt mit sein: Veränderung (entstehen, wachsen)."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung im Nebensatz",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Das",
+          "ist",
+          "wichtig,",
+          "weil",
+          "diese",
+          "Zellen",
+          "können",
+          "den",
+          "Tumor",
+          "hemmen."
+         ],
+         "fehler": 6,
+         "korrektur": "Das ist wichtig, weil diese Zellen den Tumor hemmen können.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Man",
+          "weiß",
+          "nicht,",
+          "ob",
+          "die",
+          "Methode",
+          "hilft",
+          "Patienten."
+         ],
+         "fehler": 6,
+         "korrektur": "Man weiß nicht, ob die Methode Patienten hilft.",
+         "erkl": "Im ob-Satz steht das konjugierte Verb am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Knochenmark",
+         "das weiche Gewebe im Inneren der Knochen"
+        ],
+        [
+         "der Hinweis",
+         "ein Zeichen dafür, dass etwas stimmen könnte"
+        ],
+        [
+         "fördern",
+         "dabei helfen, dass etwas stärker wird"
+        ],
+        [
+         "hemmen",
+         "langsamer oder schwächer machen"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welche Entdeckung in der Medizin findest du besonders wichtig?",
+      "Sollte man Versuche mit Tieren machen? Warum (nicht)?",
+      "Gehst du regelmäßig zu Vorsorgeuntersuchungen?"
+     ]
+    },
+    {
+     "kategorie": "Fußball",
+     "titel": "Schiedsrichter: Fit wie die Profis",
+     "text": "Wer ein Bundesliga-Spiel leitet, muss nicht nur die Regeln kennen, sondern auch sehr fit sein. Das zeigt ein Bericht der IG Schiedsrichter, der sich auf das DFB-Journal stützt. Pro Spiel laufen Schiedsrichter im Durchschnitt 10 bis 12 Kilometer. 600 bis 800 Meter davon legen sie mit mehr als 21 km/h zurück.\n\nDeshalb trainieren sie hart: Sie gehen drei- bis viermal pro Woche laufen und machen zusätzlich zweimal Athletiktraining. Zweimal im Jahr müssen sie außerdem einen Leistungstest bestehen. Dabei laufen sie unter anderem 40-mal 75 Meter in jeweils höchstens 15 Sekunden. Zwischen den Läufen haben sie nur 18 Sekunden Pause.\n\nIm Bericht heißt es, dass diese Leistung mehr Anerkennung verdient.",
+     "vokabeln": [
+      {
+       "de": "ein Spiel leiten",
+       "im_text": "leitet",
+       "erkl": "als Schiedsrichter für ein Spiel verantwortlich sein"
+      },
+      {
+       "de": "der Durchschnitt",
+       "im_text": "Durchschnitt",
+       "erkl": "der mittlere Wert von mehreren Zahlen"
+      },
+      {
+       "de": "eine Strecke zurücklegen",
+       "im_text": "zurück",
+       "erkl": "einen Weg gehen, laufen oder fahren"
+      },
+      {
+       "de": "zusätzlich",
+       "im_text": "zusätzlich",
+       "erkl": "außerdem, noch dazu"
+      },
+      {
+       "de": "einen Test bestehen",
+       "im_text": "bestehen",
+       "erkl": "bei einem Test Erfolg haben"
+      },
+      {
+       "de": "höchstens",
+       "im_text": "höchstens",
+       "erkl": "nicht mehr als"
+      },
+      {
+       "de": "die Anerkennung",
+       "im_text": "Anerkennung",
+       "erkl": "Lob und Respekt für eine Leistung"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele Kilometer läuft ein Schiedsrichter im Durchschnitt pro Spiel?",
+       "optionen": [
+        "6 bis 8",
+        "10 bis 12",
+        "14 bis 16"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie oft gehen sie pro Woche laufen?",
+         "drei- bis viermal"
+        ],
+        [
+         "Wie oft gibt es den Leistungstest?",
+         "zweimal im Jahr"
+        ],
+        [
+         "Wie lange ist die Pause zwischen den Läufen?",
+         "18 Sekunden"
+        ]
+       ]
+      },
+      {
+       "typ": "rf",
+       "aussage": "Beim Test dürfen sie für 75 Meter 20 Sekunden brauchen.",
+       "richtig": false,
+       "erkl": "Sie haben höchstens 15 Sekunden."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was verdienen Schiedsrichter laut Bericht?",
+       "loesung": "Mehr Anerkennung für ihre körperliche Leistung."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Der Schiedsrichter … elf Kilometer gelaufen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Er … das Spiel gut geleitet.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Alle … den Test bestanden.",
+         "optionen": [
+          "sind",
+          "haben"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Beim letzten Sprint … er gestürzt.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Perfekt mit sein: Bewegung (laufen, stürzen). Achtung: bestehen → haben."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (22.12.): Wenn ich … wäre",
+       "anweisung": "Schreib die richtige Form von „wäre“.",
+       "items": [
+        {
+         "text": "Wenn ich Schiedsrichter ___, würde ich viel trainieren.",
+         "loesung": [
+          "wäre"
+         ]
+        },
+        {
+         "text": "Wenn du fitter ___, könntest du den Test bestehen.",
+         "loesung": [
+          "wärst",
+          "wärest"
+         ]
+        },
+        {
+         "text": "Wenn die Pausen länger ___, wäre der Test leichter.",
+         "loesung": [
+          "wären"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (22.12.): ich wäre, du wärst, er/sie/es wäre, wir/sie wären."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung im Nebensatz",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Er",
+          "trainiert",
+          "viel,",
+          "weil",
+          "er",
+          "will",
+          "den",
+          "Test",
+          "bestehen."
+         ],
+         "fehler": 5,
+         "korrektur": "Er trainiert viel, weil er den Test bestehen will.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Viele",
+          "wissen",
+          "nicht,",
+          "dass",
+          "Schiedsrichter",
+          "laufen",
+          "so",
+          "viel."
+         ],
+         "fehler": 5,
+         "korrektur": "Viele wissen nicht, dass Schiedsrichter so viel laufen.",
+         "erkl": "Im dass-Satz steht das konjugierte Verb am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "ein Spiel leiten",
+         "als Schiedsrichter für ein Spiel verantwortlich sein"
+        ],
+        [
+         "der Durchschnitt",
+         "der mittlere Wert von mehreren Zahlen"
+        ],
+        [
+         "einen Test bestehen",
+         "bei einem Test Erfolg haben"
+        ],
+        [
+         "die Anerkennung",
+         "Lob und Respekt für eine Leistung"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was ist für einen Schiedsrichter schwieriger: das Laufen oder das Entscheiden?",
+      "Wie hältst du dich fit?",
+      "Bekommen Schiedsrichter genug Respekt?"
+     ]
+    },
+    {
+     "kategorie": "Natur",
+     "titel": "Die Mistel: Ohne Vögel geht es nicht",
+     "text": "Mistelzweige sieht man zu Weihnachten in vielen Wohnungen. In der Natur wächst die Mistel aber nicht auf dem Boden, sondern auf Bäumen. Sie ist ein Halbschmarotzer: Wasser und Nährstoffe holt sie sich aus dem Baum, das Sonnenlicht nutzt sie selbst.\n\nUm sich zu verbreiten, braucht die Mistel Vögel, wie Radio Kärnten berichtet. Besonders wichtig ist die Misteldrossel. Sie frisst die Beeren und bringt die klebrigen Samen auf andere Bäume. Beeren findet man übrigens nur an weiblichen Pflanzen.\n\nFrüher wurde die Mistel häufiger als Heilmittel verwendet. Heute ist man vorsichtiger, denn die Nebenwirkungen sollen fast größer sein als der Nutzen. Ob sie eine Krebstherapie unterstützen kann, ist laut dem Experten Helmut Zwander sehr umstritten.",
+     "vokabeln": [
+      {
+       "de": "der Zweig",
+       "im_text": "Mistelzweige",
+       "erkl": "ein kleiner, dünner Ast"
+      },
+      {
+       "de": "der Nährstoff",
+       "im_text": "Nährstoffe",
+       "erkl": "ein Stoff, den Lebewesen zum Leben und Wachsen brauchen"
+      },
+      {
+       "de": "sich verbreiten",
+       "im_text": "verbreiten",
+       "erkl": "an immer mehr Orte kommen"
+      },
+      {
+       "de": "klebrig",
+       "im_text": "klebrigen",
+       "erkl": "so, dass es an den Fingern hängen bleibt"
+      },
+      {
+       "de": "der Samen",
+       "im_text": "Samen",
+       "erkl": "der kleine Teil, aus dem eine neue Pflanze wächst"
+      },
+      {
+       "de": "die Nebenwirkung",
+       "im_text": "Nebenwirkungen",
+       "erkl": "eine unerwünschte Wirkung eines Medikaments"
+      },
+      {
+       "de": "umstritten",
+       "im_text": "umstritten",
+       "erkl": "so, dass Experten verschiedene Meinungen haben"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Woher bekommt die Mistel ihr Wasser?",
+       "optionen": [
+        "aus dem Boden",
+        "aus dem Baum",
+        "aus den Beeren"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Jede Mistel hat Beeren.",
+       "richtig": false,
+       "erkl": "Beeren gibt es nur an weiblichen Pflanzen."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie helfen die Vögel der Mistel?",
+       "loesung": "Sie fressen die Beeren und bringen die Samen auf andere Bäume."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Heute ist man bei der Mistel als Heilmittel vorsichtiger als früher.",
+       "richtig": true
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Fälle nach Präpositionen",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Die Mistel wächst auf … Baum.",
+         "optionen": [
+          "einen",
+          "einem",
+          "einer"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Der Vogel fliegt auf … nächsten Baum.",
+         "optionen": [
+          "den",
+          "dem",
+          "der"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ohne … Vögel könnte sie sich kaum verbreiten.",
+         "optionen": [
+          "den",
+          "der",
+          "die"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "Sie holt Wasser aus … Baum.",
+         "optionen": [
+          "den",
+          "dem",
+          "der"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "auf + Dativ (wo?) oder Akkusativ (wohin?); ohne + Akkusativ; aus + Dativ."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (22.12.): trotz + Genitiv",
+       "anweisung": "Schreib den richtigen Artikel.",
+       "items": [
+        {
+         "text": "Trotz ___ Nebenwirkungen wurde die Mistel verwendet. (die Nebenwirkungen, Plural)",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "Trotz ___ Winters ist die Mistel grün. (der Winter)",
+         "loesung": [
+          "des"
+         ]
+        },
+        {
+         "text": "Trotz ___ schlechten Wetters suchen wir Mistelzweige. (das Wetter)",
+         "loesung": [
+          "des"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (22.12.): trotz + Genitiv: der/das → des, die → der, Plural → der."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung",
+       "anweisung": "Schreib das Nomen.",
+       "items": [
+        {
+         "text": "verbreiten → die ___",
+         "loesung": [
+          "Verbreitung"
+         ]
+        },
+        {
+         "text": "wirken → die ___",
+         "loesung": [
+          "Wirkung"
+         ]
+        },
+        {
+         "text": "krank → die ___",
+         "loesung": [
+          "Krankheit"
+         ]
+        },
+        {
+         "text": "vorsichtig → die ___",
+         "loesung": [
+          "Vorsicht"
+         ]
+        }
+       ],
+       "regel": "Achtung: Nicht jedes Nomen endet auf -ung, -heit oder -keit (die Vorsicht)."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Nährstoff",
+         "ein Stoff, den Lebewesen zum Leben und Wachsen brauchen"
+        ],
+        [
+         "klebrig",
+         "so, dass es an den Fingern hängen bleibt"
+        ],
+        [
+         "der Samen",
+         "der kleine Teil, aus dem eine neue Pflanze wächst"
+        ],
+        [
+         "die Nebenwirkung",
+         "eine unerwünschte Wirkung eines Medikaments"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welche Pflanzen gehören für dich zu Weihnachten?",
+      "Was macht man in Frankreich mit Mistelzweigen?",
+      "Verwendest du manchmal Heilpflanzen?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-24",
    "nachrichten": [
     {

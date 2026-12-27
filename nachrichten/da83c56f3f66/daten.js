@@ -4,6 +4,791 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-27",
+   "nachrichten": [
+    {
+     "kategorie": "Politik",
+     "titel": "Serbien wählt einen neuen Präsidenten",
+     "text": "Heute wählen die Menschen in Serbien einen neuen Präsidenten. Der Favorit ist Radomir Saicic. Er ist Professor für Chemie und Kandidat der Studentenliste. Diese Liste hat Ende Oktober schon die Parlamentswahl gewonnen. Vorher hat die Partei von Aleksandar Vučić viele Jahre lang regiert. Sie nimmt heute nicht an der Wahl teil.\n\nDer Präsident hat in Serbien nicht sehr viel Macht. Trotzdem ist der Tag wichtig, weil das Volk ihn direkt wählt. Auch eine neue Regierung gibt es noch nicht.",
+     "vokabeln": [
+      {
+       "de": "der Favorit",
+       "im_text": "Favorit",
+       "erkl": "Viele glauben, dass diese Person gewinnt."
+      },
+      {
+       "de": "der Kandidat",
+       "im_text": "Kandidat",
+       "erkl": "Diese Person möchte gewählt werden."
+      },
+      {
+       "de": "regieren",
+       "im_text": "regiert",
+       "erkl": "ein Land leiten"
+      },
+      {
+       "de": "an etwas teilnehmen",
+       "im_text": "nimmt",
+       "erkl": "bei etwas mitmachen"
+      },
+      {
+       "de": "die Macht",
+       "im_text": "Macht",
+       "erkl": "Wer sie hat, kann viel entscheiden."
+      },
+      {
+       "de": "das Volk",
+       "im_text": "Volk",
+       "erkl": "alle Menschen in einem Land"
+      },
+      {
+       "de": "die Regierung",
+       "im_text": "Regierung",
+       "erkl": "die Gruppe von Politikern, die das Land leitet"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was hat die Studentenliste im Oktober gewonnen?",
+       "optionen": [
+        "die Präsidentenwahl",
+        "einen Preis für Chemie",
+        "die Parlamentswahl"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Partei von Vučić nimmt heute an der Wahl teil.",
+       "richtig": false,
+       "erkl": "Sie nimmt nicht teil."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Volk wählt den Präsidenten direkt.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was ist Radomir Saicic von Beruf?",
+       "loesung": "Professor für Chemie"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "dass-Sätze",
+       "anweisung": "Schreib das Verb in der richtigen Form.",
+       "items": [
+        {
+         "text": "Viele glauben, dass Saicic ___. (gewinnen)",
+         "loesung": [
+          "gewinnt"
+         ]
+        },
+        {
+         "text": "Ich finde, dass die Wahl wichtig ___. (sein)",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Er sagt, dass viele Studenten ihn ___. (mögen)",
+         "loesung": [
+          "mögen"
+         ]
+        }
+       ],
+       "regel": "Im dass-Satz steht das Verb am Ende."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Heute",
+          "die",
+          "Menschen",
+          "wählen",
+          "einen",
+          "Präsidenten."
+         ],
+         "fehler": 3,
+         "korrektur": "Heute wählen die Menschen einen Präsidenten.",
+         "erkl": "Nach „heute“ kommt sofort das Verb."
+        },
+        {
+         "woerter": [
+          "Hoffentlich",
+          "viele",
+          "Leute",
+          "gehen",
+          "zur",
+          "Wahl."
+         ],
+         "fehler": 3,
+         "korrektur": "Hoffentlich gehen viele Leute zur Wahl.",
+         "erkl": "Nach „hoffentlich“ kommt sofort das Verb."
+        }
+       ]
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Favorit",
+         "Viele glauben, dass diese Person gewinnt."
+        ],
+        [
+         "der Kandidat",
+         "Diese Person möchte gewählt werden."
+        ],
+        [
+         "regieren",
+         "ein Land leiten"
+        ],
+        [
+         "an etwas teilnehmen",
+         "bei etwas mitmachen"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was ist für dich bei einem Politiker wichtig?",
+      "Sollen junge Menschen mehr in der Politik machen?"
+     ]
+    },
+    {
+     "kategorie": "Kultur",
+     "titel": "„Tatort“: Bibi und Moritz hören auf",
+     "text": "Der „Tatort“ ist eine sehr bekannte Krimi-Serie. Viele Menschen in Österreich, Deutschland und der Schweiz sehen sie am Sonntag. Heute Abend ermitteln Bibi Fellner und Moritz Eisner zum letzten Mal in Wien. 15 Jahre lang haben sie zusammengearbeitet und 39 Fälle gelöst.\n\nDer letzte Film beginnt ohne Leiche. Die beiden suchen eine Ledertasche mit 500.000 Euro. Jemand hat sie gestohlen. Ab 2027 gibt es in Wien ein neues Team: Miriam Fussenegger und Laurence Rupp.",
+     "vokabeln": [
+      {
+       "de": "ermitteln",
+       "im_text": "ermitteln",
+       "erkl": "Die Polizei sucht Antworten: Wer war es?"
+      },
+      {
+       "de": "der Fall",
+       "im_text": "Fälle",
+       "erkl": "eine Aufgabe für die Polizei"
+      },
+      {
+       "de": "lösen",
+       "im_text": "gelöst",
+       "erkl": "die richtige Antwort finden"
+      },
+      {
+       "de": "die Leiche",
+       "im_text": "Leiche",
+       "erkl": "ein toter Mensch"
+      },
+      {
+       "de": "das Leder",
+       "im_text": "Ledertasche",
+       "erkl": "Material aus Tierhaut, zum Beispiel für Schuhe"
+      },
+      {
+       "de": "stehlen",
+       "im_text": "gestohlen",
+       "erkl": "etwas nehmen, was einem nicht gehört"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie lange haben Bibi und Moritz zusammengearbeitet?",
+       "optionen": [
+        "15 Jahre",
+        "27 Jahre",
+        "39 Jahre"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der letzte Film beginnt mit einer Leiche.",
+       "richtig": false,
+       "erkl": "Er beginnt ohne Leiche."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Ab 2027 ermittelt in Wien ein neues Team.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was ist in der Tasche?",
+       "loesung": "500.000 Euro"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (17.12.): welcher, welches, welche",
+       "anweisung": "Schreib die richtige Form.",
+       "items": [
+        {
+         "text": "___ Serie siehst du am liebsten?",
+         "loesung": [
+          "Welche"
+         ]
+        },
+        {
+         "text": "___ Film beginnt heute Abend?",
+         "loesung": [
+          "Welcher"
+         ]
+        },
+        {
+         "text": "___ Team kommt 2027?",
+         "loesung": [
+          "Welches"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (17.12.): der → welcher, das → welches, die → welche."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "um … zu",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Sie arbeiten viel, … den Fall zu lösen.",
+         "optionen": [
+          "dass",
+          "um",
+          "weil"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Viele bleiben zu Hause, um den „Tatort“ …",
+         "optionen": [
+          "sehen",
+          "zu sehen",
+          "gesehen"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Polizei kommt, um die Tasche … suchen.",
+         "optionen": [
+          "zu",
+          "um",
+          "dass"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "um + … + zu + Infinitiv = das Ziel"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "ermitteln",
+         "Die Polizei sucht Antworten: Wer war es?"
+        ],
+        [
+         "der Fall",
+         "eine Aufgabe für die Polizei"
+        ],
+        [
+         "lösen",
+         "die richtige Antwort finden"
+        ],
+        [
+         "die Leiche",
+         "ein toter Mensch"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Siehst du gern Krimis? Warum (nicht)?",
+      "Welche Serie oder welcher Film hat dir dieses Jahr gefallen?"
+     ]
+    },
+    {
+     "kategorie": "Fußball",
+     "titel": "England: Ein Eigentor aus 25 Metern",
+     "text": "In England spielt man am 26. Dezember Fußball. Das ist Tradition. Der Tag heißt „Boxing Day“. Gestern hat Ilia Gruev von Leeds viel Pech gehabt. Er hat den Ball zu seinem Torwart gespielt, aber der Torwart war nicht im Tor. So ist der Ball aus 25 Metern ins eigene Tor gerollt. Aston Villa hat 2:0 gewonnen.\n\nBrighton hat gegen Fulham mit 4:0 gewonnen. Arsenal ist weiter Erster, aber Brighton hat nur vier Punkte weniger. Liverpool hat in Hull 1:1 gespielt.",
+     "vokabeln": [
+      {
+       "de": "das Pech",
+       "im_text": "Pech",
+       "erkl": "kein Glück"
+      },
+      {
+       "de": "der Torwart",
+       "im_text": "Torwart",
+       "erkl": "der Spieler, der im Tor steht"
+      },
+      {
+       "de": "das Eigentor",
+       "im_text": "eigene Tor",
+       "erkl": "ein Tor gegen die eigene Mannschaft"
+      },
+      {
+       "de": "rollen",
+       "im_text": "gerollt",
+       "erkl": "sich wie ein Ball auf dem Boden bewegen"
+      },
+      {
+       "de": "der Punkt",
+       "im_text": "Punkte",
+       "erkl": "Für einen Sieg bekommt man drei davon."
+      },
+      {
+       "de": "weiter",
+       "im_text": "weiter",
+       "erkl": "hier: immer noch"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "wfragen",
+       "frage": "Welches Ergebnis passt?",
+       "paare": [
+        [
+         "Aston Villa – Leeds",
+         "2:0"
+        ],
+        [
+         "Fulham – Brighton",
+         "0:4"
+        ],
+        [
+         "Hull – Liverpool",
+         "1:1"
+        ]
+       ]
+      },
+      {
+       "typ": "mc",
+       "frage": "Wer ist Erster?",
+       "optionen": [
+        "Liverpool",
+        "Brighton",
+        "Arsenal"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Gruev hat ein Tor für seine Mannschaft geschossen.",
+       "richtig": false,
+       "erkl": "Es war ein Eigentor."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie heißt der 26. Dezember in England?",
+       "loesung": "Boxing Day"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Dann",
+          "der",
+          "Ball",
+          "ist",
+          "ins",
+          "eigene",
+          "Tor",
+          "gerollt."
+         ],
+         "fehler": 3,
+         "korrektur": "Dann ist der Ball ins eigene Tor gerollt.",
+         "erkl": "Nach „dann“ kommt sofort das Verb."
+        },
+        {
+         "woerter": [
+          "Gestern",
+          "Brighton",
+          "hat",
+          "4:0",
+          "gewonnen."
+         ],
+         "fehler": 2,
+         "korrektur": "Gestern hat Brighton 4:0 gewonnen.",
+         "erkl": "Nach „gestern“ kommt sofort das Verb."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (10.12.)",
+       "anweisung": "Schreib das fehlende Wort: Mannschaft, Tor, deshalb.",
+       "items": [
+        {
+         "text": "Arsenal ist eine gute ___.",
+         "loesung": [
+          "Mannschaft"
+         ]
+        },
+        {
+         "text": "Der Torwart steht im ___.",
+         "loesung": [
+          "Tor"
+         ]
+        },
+        {
+         "text": "Gruev hat Pech gehabt. ___ ist er traurig.",
+         "loesung": [
+          "Deshalb"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (10.12.): deshalb + Verb + Subjekt"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Pech",
+         "kein Glück"
+        ],
+        [
+         "der Torwart",
+         "der Spieler, der im Tor steht"
+        ],
+        [
+         "das Eigentor",
+         "ein Tor gegen die eigene Mannschaft"
+        ],
+        [
+         "rollen",
+         "sich wie ein Ball auf dem Boden bewegen"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was sagst du zu einem Spieler, wenn er einen Fehler gemacht hat?",
+      "Welche Mannschaft magst du?"
+     ]
+    },
+    {
+     "kategorie": "Essen",
+     "titel": "Butter ist jetzt ein Star",
+     "text": "In Paris gibt es seit dem Sommer ein Geschäft, das nur Butter verkauft. Vor der Tür warten oft viele Menschen. Es gibt rund 30 Sorten, zum Beispiel mit Schokolade, Algen oder Senf. Viele Touristen haben Butter in den sozialen Medien gesehen und nehmen sie als Souvenir mit.\n\nAuch auf dem Wiener Naschmarkt kann man besondere Butter kaufen. Ein Händler sagt: Französische Butter schmeckt kräftiger als österreichische. Die österreichische ist sehr cremig und ein bisschen süß.",
+     "vokabeln": [
+      {
+       "de": "verkaufen",
+       "im_text": "verkauft",
+       "erkl": "etwas für Geld geben"
+      },
+      {
+       "de": "die Sorte",
+       "im_text": "Sorten",
+       "erkl": "eine Art von einem Produkt"
+      },
+      {
+       "de": "die Alge",
+       "im_text": "Algen",
+       "erkl": "eine Pflanze aus dem Meer"
+      },
+      {
+       "de": "der Senf",
+       "im_text": "Senf",
+       "erkl": "eine gelbe, scharfe Soße, oft zu Wurst"
+      },
+      {
+       "de": "der Händler",
+       "im_text": "Händler",
+       "erkl": "ein Mann, der Waren verkauft"
+      },
+      {
+       "de": "kräftig",
+       "im_text": "kräftiger",
+       "erkl": "stark"
+      },
+      {
+       "de": "cremig",
+       "im_text": "cremig",
+       "erkl": "weich, wie eine Creme"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie schmeckt österreichische Butter laut dem Händler?",
+       "optionen": [
+        "scharf und salzig",
+        "cremig und ein bisschen süß",
+        "kräftig und sauer"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Geschäft in Paris verkauft auch Käse.",
+       "richtig": false,
+       "erkl": "Es verkauft nur Butter."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Viele Touristen nehmen Butter als Souvenir mit.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Welche Sorten gibt es? Nenne zwei.",
+       "loesung": "zum Beispiel Butter mit Schokolade, mit Algen oder mit Senf"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "um … zu",
+       "anweisung": "Schreib „um“ oder „zu“.",
+       "items": [
+        {
+         "text": "Viele fahren nach Paris, ___ Butter zu kaufen.",
+         "loesung": [
+          "um"
+         ]
+        },
+        {
+         "text": "Man braucht Mehl und Butter, um Kekse ___ backen.",
+         "loesung": [
+          "zu"
+         ]
+        },
+        {
+         "text": "Ich gehe zum Naschmarkt, ___ etwas zu essen.",
+         "loesung": [
+          "um"
+         ]
+        }
+       ],
+       "regel": "um + … + zu + Infinitiv"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (17.12.): noch nicht",
+       "anweisung": "Antworte mit „noch nicht“. Schreib die zwei Wörter.",
+       "items": [
+        {
+         "text": "Hast du Butter mit Senf gegessen? – Nein, ich habe sie ___ gegessen.",
+         "loesung": [
+          "noch nicht"
+         ]
+        },
+        {
+         "text": "Bist du nach Paris gefahren? – Nein, ich bin ___ nach Paris gefahren.",
+         "loesung": [
+          "noch nicht"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (17.12.): Ich habe Momo noch nicht gegessen."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "verkaufen",
+         "etwas für Geld geben"
+        ],
+        [
+         "die Sorte",
+         "eine Art von einem Produkt"
+        ],
+        [
+         "die Alge",
+         "eine Pflanze aus dem Meer"
+        ],
+        [
+         "der Senf",
+         "eine gelbe, scharfe Soße, oft zu Wurst"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welche Butter möchtest du probieren?",
+      "Welches Essen bringst du aus dem Urlaub mit?"
+     ]
+    },
+    {
+     "kategorie": "Geld",
+     "titel": "Jetzt kaufen, später zahlen: Vorsicht!",
+     "text": "Weihnachten ist teuer: Geschenke, Essen, Reisen. Viele Menschen kaufen online ein und zahlen erst später. Das heißt „Buy now, pay later“. Es ist einfach, aber auch gefährlich, weil man schnell zu viel kauft. Davor warnt die Schuldenberatung in Wien.\n\nIm Jänner kommen dann alle Rechnungen zusammen. Deswegen suchen nach den Feiertagen mehr Leute Hilfe. Die Beratung empfiehlt: Machen Sie einen Plan für Ihr Geld! Vergleichen Sie Preise und machen Sie keine neuen Schulden!",
+     "vokabeln": [
+      {
+       "de": "teuer",
+       "im_text": "teuer",
+       "erkl": "Es kostet viel Geld."
+      },
+      {
+       "de": "die Schulden",
+       "im_text": "Schulden",
+       "erkl": "Geld, das man zurückzahlen muss"
+      },
+      {
+       "de": "die Beratung",
+       "im_text": "Beratung",
+       "erkl": "Experten geben Tipps und helfen."
+      },
+      {
+       "de": "vor etwas warnen",
+       "im_text": "warnt",
+       "erkl": "sagen: Achtung, das ist gefährlich!"
+      },
+      {
+       "de": "die Rechnung",
+       "im_text": "Rechnungen",
+       "erkl": "ein Papier: So viel muss man zahlen."
+      },
+      {
+       "de": "vergleichen",
+       "im_text": "Vergleichen",
+       "erkl": "schauen: Was ist gleich, was ist anders?"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was bedeutet „Buy now, pay later“?",
+       "optionen": [
+        "Man zahlt sofort.",
+        "Man bekommt alles gratis.",
+        "Man zahlt erst später."
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Nach den Feiertagen suchen mehr Leute Hilfe.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Beratung empfiehlt neue Schulden.",
+       "richtig": false,
+       "erkl": "Sie sagt: Machen Sie keine neuen Schulden!"
+      },
+      {
+       "typ": "offen",
+       "frage": "Wann kommen alle Rechnungen zusammen?",
+       "loesung": "im Jänner"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Ab",
+          "sofort",
+          "ich",
+          "mache",
+          "einen",
+          "Plan",
+          "für",
+          "mein",
+          "Geld."
+         ],
+         "fehler": 3,
+         "korrektur": "Ab sofort mache ich einen Plan für mein Geld.",
+         "erkl": "Nach „ab sofort“ kommt sofort das Verb."
+        },
+        {
+         "woerter": [
+          "Dann",
+          "alle",
+          "Rechnungen",
+          "kommen",
+          "zusammen."
+         ],
+         "fehler": 3,
+         "korrektur": "Dann kommen alle Rechnungen zusammen.",
+         "erkl": "Nach „dann“ kommt sofort das Verb."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (17.12.): einkaufen",
+       "anweisung": "Schreib das fehlende Wort: bestellt, Geschäft, Welchen.",
+       "items": [
+        {
+         "text": "Ich habe die Jacke online ___.",
+         "loesung": [
+          "bestellt"
+         ]
+        },
+        {
+         "text": "In welchem ___ hast du die Schuhe gekauft?",
+         "loesung": [
+          "Geschäft"
+         ]
+        },
+        {
+         "text": "___ Pullover hast du gekauft?",
+         "loesung": [
+          "Welchen"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (17.12.): Ich habe ihn online bestellt. Bei „der“ im Akkusativ: welchen."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "teuer",
+         "Es kostet viel Geld."
+        ],
+        [
+         "die Schulden",
+         "Geld, das man zurückzahlen muss"
+        ],
+        [
+         "die Beratung",
+         "Experten geben Tipps und helfen."
+        ],
+        [
+         "vor etwas warnen",
+         "sagen: Achtung, das ist gefährlich!"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Kaufst du lieber online oder im Geschäft?",
+      "Wie sparst du Geld?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-24",
    "nachrichten": [
     {

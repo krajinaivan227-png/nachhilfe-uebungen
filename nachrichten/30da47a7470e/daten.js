@@ -4,6 +4,822 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-27",
+   "nachrichten": [
+    {
+     "kategorie": "Politik",
+     "titel": "Serbien wählt einen neuen Präsidenten",
+     "text": "Heute wählen die Menschen in Serbien einen neuen Präsidenten. Der Favorit ist Radomir Saicic. Er ist Professor für Chemie und Kandidat der Studentenliste. Diese Liste hat Ende Oktober schon die Parlamentswahl gewonnen. Vorher hat die Partei von Aleksandar Vučić viele Jahre lang regiert. Sie nimmt heute nicht an der Wahl teil.\n\nDer Präsident hat in Serbien nicht sehr viel Macht. Trotzdem ist der Tag wichtig, weil das Volk ihn direkt wählt. Auch eine neue Regierung gibt es noch nicht.",
+     "vokabeln": [
+      {
+       "de": "der Favorit",
+       "im_text": "Favorit",
+       "erkl": "Viele glauben, dass diese Person gewinnt."
+      },
+      {
+       "de": "der Kandidat",
+       "im_text": "Kandidat",
+       "erkl": "Diese Person möchte gewählt werden."
+      },
+      {
+       "de": "regieren",
+       "im_text": "regiert",
+       "erkl": "ein Land leiten"
+      },
+      {
+       "de": "an etwas teilnehmen",
+       "im_text": "nimmt",
+       "erkl": "bei etwas mitmachen"
+      },
+      {
+       "de": "die Macht",
+       "im_text": "Macht",
+       "erkl": "Wer sie hat, kann viel entscheiden."
+      },
+      {
+       "de": "das Volk",
+       "im_text": "Volk",
+       "erkl": "alle Menschen in einem Land"
+      },
+      {
+       "de": "die Regierung",
+       "im_text": "Regierung",
+       "erkl": "die Gruppe von Politikern, die das Land leitet"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was hat die Studentenliste im Oktober gewonnen?",
+       "optionen": [
+        "die Präsidentenwahl",
+        "einen Preis für Chemie",
+        "die Parlamentswahl"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Partei von Vučić nimmt heute an der Wahl teil.",
+       "richtig": false,
+       "erkl": "Sie nimmt nicht teil."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Volk wählt den Präsidenten direkt.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was ist Radomir Saicic von Beruf?",
+       "loesung": "Professor für Chemie"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Nomen auf -heit und -keit",
+       "anweisung": "Schreib das Nomen.",
+       "items": [
+        {
+         "text": "frei → die ___",
+         "loesung": [
+          "Freiheit"
+         ]
+        },
+        {
+         "text": "wichtig → die ___",
+         "loesung": [
+          "Wichtigkeit"
+         ]
+        },
+        {
+         "text": "schwierig → die ___",
+         "loesung": [
+          "Schwierigkeit"
+         ]
+        },
+        {
+         "text": "gesund → die ___",
+         "loesung": [
+          "Gesundheit"
+         ]
+        }
+       ],
+       "regel": "Nach -ig kommt immer -keit. Diese Nomen sind immer feminin."
+      },
+      {
+       "typ": "fehler",
+       "titel": "dass und weil: Verb am Ende",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Viele",
+          "glauben,",
+          "dass",
+          "Saicic",
+          "gewinnt",
+          "die",
+          "Wahl."
+         ],
+         "fehler": 4,
+         "korrektur": "Viele glauben, dass Saicic die Wahl gewinnt.",
+         "erkl": "Im dass-Satz steht das konjugierte Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Der",
+          "Tag",
+          "ist",
+          "wichtig,",
+          "weil",
+          "das",
+          "Volk",
+          "wählt",
+          "den",
+          "Präsidenten."
+         ],
+         "fehler": 7,
+         "korrektur": "Der Tag ist wichtig, weil das Volk den Präsidenten wählt.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Favorit",
+         "Viele glauben, dass diese Person gewinnt."
+        ],
+        [
+         "der Kandidat",
+         "Diese Person möchte gewählt werden."
+        ],
+        [
+         "regieren",
+         "ein Land leiten"
+        ],
+        [
+         "an etwas teilnehmen",
+         "bei etwas mitmachen"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was ist für dich bei einem Politiker wichtig?",
+      "Sollen junge Menschen mehr in der Politik machen?"
+     ]
+    },
+    {
+     "kategorie": "Kultur",
+     "titel": "„Tatort“: Bibi und Moritz hören auf",
+     "text": "Der „Tatort“ ist eine sehr bekannte Krimi-Serie. Viele Menschen in Österreich, Deutschland und der Schweiz sehen sie am Sonntag. Heute Abend ermitteln Bibi Fellner und Moritz Eisner zum letzten Mal in Wien. 15 Jahre lang haben sie zusammengearbeitet und 39 Fälle gelöst.\n\nDer letzte Film beginnt ohne Leiche. Die beiden suchen eine Ledertasche mit 500.000 Euro. Jemand hat sie gestohlen. Ab 2027 gibt es in Wien ein neues Team: Miriam Fussenegger und Laurence Rupp.",
+     "vokabeln": [
+      {
+       "de": "ermitteln",
+       "im_text": "ermitteln",
+       "erkl": "Die Polizei sucht Antworten: Wer war es?"
+      },
+      {
+       "de": "der Fall",
+       "im_text": "Fälle",
+       "erkl": "eine Aufgabe für die Polizei"
+      },
+      {
+       "de": "lösen",
+       "im_text": "gelöst",
+       "erkl": "die richtige Antwort finden"
+      },
+      {
+       "de": "die Leiche",
+       "im_text": "Leiche",
+       "erkl": "ein toter Mensch"
+      },
+      {
+       "de": "das Leder",
+       "im_text": "Ledertasche",
+       "erkl": "Material aus Tierhaut, zum Beispiel für Schuhe"
+      },
+      {
+       "de": "stehlen",
+       "im_text": "gestohlen",
+       "erkl": "etwas nehmen, was einem nicht gehört"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie lange haben Bibi und Moritz zusammengearbeitet?",
+       "optionen": [
+        "15 Jahre",
+        "27 Jahre",
+        "39 Jahre"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der letzte Film beginnt mit einer Leiche.",
+       "richtig": false,
+       "erkl": "Er beginnt ohne Leiche."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Ab 2027 ermittelt in Wien ein neues Team.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was ist in der Tasche?",
+       "loesung": "500.000 Euro"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Schreib das Partizip.",
+       "items": [
+        {
+         "text": "Sie haben viele Fälle ___. (lösen)",
+         "loesung": [
+          "gelöst"
+         ]
+        },
+        {
+         "text": "Jemand hat die Tasche ___. (nehmen)",
+         "loesung": [
+          "genommen"
+         ]
+        },
+        {
+         "text": "Niemand hat den Dieb ___. (sehen)",
+         "loesung": [
+          "gesehen"
+         ]
+        }
+       ],
+       "regel": "Perfekt = haben/sein + Partizip am Satzende."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (22.12.)",
+       "anweisung": "Schreib das fehlende Wort: Tasche, Niemand, Überraschung.",
+       "items": [
+        {
+         "text": "In der ___ sind 500.000 Euro.",
+         "loesung": [
+          "Tasche"
+         ]
+        },
+        {
+         "text": "Die Tasche ist weg. ___ weiß, wo sie ist.",
+         "loesung": [
+          "Niemand"
+         ]
+        },
+        {
+         "text": "So viel Geld! Das ist eine große ___.",
+         "loesung": [
+          "Überraschung"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (22.12.): die Tasche, niemand, die Überraschung"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "ermitteln",
+         "Die Polizei sucht Antworten: Wer war es?"
+        ],
+        [
+         "der Fall",
+         "eine Aufgabe für die Polizei"
+        ],
+        [
+         "lösen",
+         "die richtige Antwort finden"
+        ],
+        [
+         "die Leiche",
+         "ein toter Mensch"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Siehst du gern Krimis? Warum (nicht)?",
+      "Welche Serie oder welcher Film hat dir dieses Jahr gefallen?"
+     ]
+    },
+    {
+     "kategorie": "Verkehr",
+     "titel": "Wien: Acht von 100 Zügen sind zu spät",
+     "text": "Wie pünktlich sind die Züge der ÖBB im Wiener Nahverkehr? Heuer waren rund 92 Prozent pünktlich. Das ist ein bisschen weniger als im letzten Jahr. Ein Zug hat laut ÖBB erst nach fünf Minuten und 30 Sekunden Verspätung.\n\nEin wichtiger Grund ist eine große Baustelle: Die ÖBB bauen die Stammstrecke um. Im Jänner hat es auch Probleme mit Eisregen gegeben. Seit September ist es aber besser geworden. Im Dezember waren bis jetzt 93,6 Prozent der Züge pünktlich.",
+     "vokabeln": [
+      {
+       "de": "pünktlich",
+       "im_text": "pünktlich",
+       "erkl": "genau zur richtigen Zeit"
+      },
+      {
+       "de": "der Nahverkehr",
+       "im_text": "Nahverkehr",
+       "erkl": "Züge, Busse und Bahnen in der Stadt und in der Nähe"
+      },
+      {
+       "de": "heuer",
+       "im_text": "Heuer",
+       "erkl": "in diesem Jahr (österreichisch)"
+      },
+      {
+       "de": "die Verspätung",
+       "im_text": "Verspätung",
+       "erkl": "Etwas kommt später als geplant."
+      },
+      {
+       "de": "die Baustelle",
+       "im_text": "Baustelle",
+       "erkl": "Dort baut oder repariert man etwas."
+      },
+      {
+       "de": "der Eisregen",
+       "im_text": "Eisregen",
+       "erkl": "Regen, der auf dem Boden sofort zu Eis wird"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Ab wann hat ein Zug laut ÖBB Verspätung?",
+       "optionen": [
+        "nach einer Minute",
+        "nach 5 Minuten und 30 Sekunden",
+        "nach 15 Minuten"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Heuer waren die Züge pünktlicher als letztes Jahr.",
+       "richtig": false,
+       "erkl": "Sie waren ein bisschen weniger pünktlich."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Seit September ist es besser geworden.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Welches Problem hat es im Jänner gegeben?",
+       "loesung": "Eisregen"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Rechnen mit Prozent",
+       "anweisung": "Schreib die Zahl als Ziffer.",
+       "items": [
+        {
+         "text": "Von 100 Zügen sind 92 pünktlich. ___ Züge sind zu spät.",
+         "loesung": [
+          "8",
+          "acht"
+         ]
+        },
+        {
+         "text": "Von 1.000 Zügen sind 92 Prozent pünktlich. Das sind ___ Züge.",
+         "loesung": [
+          "920"
+         ]
+        },
+        {
+         "text": "Dein Zug ist 5 Minuten und 30 Sekunden zu spät. Das sind ___ Sekunden.",
+         "loesung": [
+          "330"
+         ]
+        }
+       ],
+       "regel": "Prozent = von hundert"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Nomen auf -heit und -keit",
+       "anweisung": "Schreib das Nomen.",
+       "items": [
+        {
+         "text": "pünktlich → die ___",
+         "loesung": [
+          "Pünktlichkeit"
+         ]
+        },
+        {
+         "text": "sicher → die ___",
+         "loesung": [
+          "Sicherheit"
+         ]
+        },
+        {
+         "text": "möglich → die ___",
+         "loesung": [
+          "Möglichkeit"
+         ]
+        }
+       ],
+       "regel": "Nach -lich kommt immer -keit."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wiederholung (22.12.): wo oder wohin?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "… fährt dieser Zug?",
+         "optionen": [
+          "Wo",
+          "Wohin"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "… ist der Bahnhof?",
+         "optionen": [
+          "Wo",
+          "Wohin"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "… gehst du nach der Schule?",
+         "optionen": [
+          "Wohin",
+          "Wo"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (22.12.): Wo? = Ort. Wohin? = Bewegung zu einem Ort."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "pünktlich",
+         "genau zur richtigen Zeit"
+        ],
+        [
+         "der Nahverkehr",
+         "Züge, Busse und Bahnen in der Stadt und in der Nähe"
+        ],
+        [
+         "heuer",
+         "in diesem Jahr (österreichisch)"
+        ],
+        [
+         "die Verspätung",
+         "Etwas kommt später als geplant."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Wie kommst du zur Arbeit oder zur Schule?",
+      "Was machst du, wenn dein Zug zu spät kommt?"
+     ]
+    },
+    {
+     "kategorie": "Tiere",
+     "titel": "Zoo in den USA: Ein kleines Flusspferd",
+     "text": "Ein Zoo in Virginia in den USA hat kurz vor Weihnachten ein besonderes Geschenk bekommen. Am 21. Dezember ist dort ein Zwergflusspferd auf die Welt gekommen. Es ist ein Männchen und wiegt etwa sechs Kilo. Später kann es rund 270 Kilo schwer werden.\n\nSeine Eltern heißen Iris und Corwin. Es ist schon ihr viertes Baby. Die Schwester Poppy ist zwei Jahre alt. Einen Namen hat das Kleine noch nicht. Im Moment ist es mit seiner Mutter allein, damit beide Ruhe haben.",
+     "vokabeln": [
+      {
+       "de": "der Zwerg",
+       "im_text": "Zwergflusspferd",
+       "erkl": "eine sehr kleine Person im Märchen; hier: sehr klein"
+      },
+      {
+       "de": "das Männchen",
+       "im_text": "Männchen",
+       "erkl": "ein männliches Tier"
+      },
+      {
+       "de": "wiegen",
+       "im_text": "wiegt",
+       "erkl": "ein bestimmtes Gewicht haben"
+      },
+      {
+       "de": "die Eltern",
+       "im_text": "Eltern",
+       "erkl": "Mutter und Vater"
+      },
+      {
+       "de": "im Moment",
+       "im_text": "Im Moment",
+       "erkl": "jetzt"
+      },
+      {
+       "de": "die Ruhe",
+       "im_text": "Ruhe",
+       "erkl": "Es ist still, niemand stört."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie schwer kann das Tier später werden?",
+       "optionen": [
+        "etwa 60 Kilo",
+        "etwa 270 Kilo",
+        "etwa 2.000 Kilo"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Es ist das erste Baby von Iris und Corwin.",
+       "richtig": false,
+       "erkl": "Es ist ihr viertes Baby."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Kleine hat noch keinen Namen.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum ist das Baby mit seiner Mutter allein?",
+       "loesung": "damit beide Ruhe haben"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Schreib die richtige Form von „haben“ oder „sein“.",
+       "items": [
+        {
+         "text": "Das Baby ___ am 21. Dezember auf die Welt gekommen.",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Der Zoo ___ ein Geschenk bekommen.",
+         "loesung": [
+          "hat"
+         ]
+        },
+        {
+         "text": "Die Eltern ___ zusammen geschwommen.",
+         "loesung": [
+          "sind"
+         ]
+        }
+       ],
+       "regel": "sein: kommen, schwimmen (Bewegung). haben: die meisten anderen Verben."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wiederholung (22.12.): drinnen oder draußen?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Es regnet. Das Baby bleibt …",
+         "optionen": [
+          "draußen",
+          "drinnen"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Sonne scheint. Die Tiere sind … im Garten.",
+         "optionen": [
+          "draußen",
+          "drinnen"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (22.12.): drinnen = im Haus. draußen = nicht im Haus."
+      },
+      {
+       "typ": "fehler",
+       "titel": "dass: Verb am Ende",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Ich",
+          "finde,",
+          "dass",
+          "das",
+          "Baby",
+          "ist",
+          "süß."
+         ],
+         "fehler": 5,
+         "korrektur": "Ich finde, dass das Baby süß ist.",
+         "erkl": "Im dass-Satz steht das konjugierte Verb am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Zwerg",
+         "eine sehr kleine Person im Märchen; hier: sehr klein"
+        ],
+        [
+         "das Männchen",
+         "ein männliches Tier"
+        ],
+        [
+         "wiegen",
+         "ein bestimmtes Gewicht haben"
+        ],
+        [
+         "die Eltern",
+         "Mutter und Vater"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welchen Namen findest du gut für das Flusspferd?",
+      "Hast du ein Haustier oder möchtest du eines?"
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "2026: Wohl das heißeste Jahr der Welt",
+     "text": "2026 war fast sicher das heißeste Jahr seit dem Beginn der Messungen. Das sagen Experten vom EU-Klimadienst Copernicus. Auf der Welt war es im Durchschnitt mehr als 1,5 Grad wärmer als früher, also vor der Zeit der großen Industrie. Im November waren es sogar mehr als zwei Grad.\n\nEin Grund ist der Klimawandel. Ein anderer Grund heißt „El Niño“: Dabei wird das Wasser im Pazifik wärmer. In Europa war es außerdem sehr trocken, weil im Winter wenig Schnee gefallen ist.",
+     "vokabeln": [
+      {
+       "de": "die Messung",
+       "im_text": "Messungen",
+       "erkl": "Man stellt fest, wie warm, groß oder schwer etwas ist."
+      },
+      {
+       "de": "der Durchschnitt",
+       "im_text": "Durchschnitt",
+       "erkl": "der mittlere Wert von vielen Zahlen"
+      },
+      {
+       "de": "die Industrie",
+       "im_text": "Industrie",
+       "erkl": "Fabriken und große Firmen"
+      },
+      {
+       "de": "der Klimawandel",
+       "im_text": "Klimawandel",
+       "erkl": "Auf der Erde wird es langsam wärmer."
+      },
+      {
+       "de": "der Pazifik",
+       "im_text": "Pazifik",
+       "erkl": "das größte Meer der Welt"
+      },
+      {
+       "de": "trocken",
+       "im_text": "trocken",
+       "erkl": "ohne Regen, nicht nass"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was passiert bei „El Niño“?",
+       "optionen": [
+        "Es schneit in Europa.",
+        "Das Wasser im Pazifik wird wärmer.",
+        "Die Industrie macht Pause."
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Im November war es mehr als zwei Grad wärmer als früher.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "In Europa ist im Winter viel Schnee gefallen.",
+       "richtig": false,
+       "erkl": "Es ist wenig Schnee gefallen."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie heißt der Klimadienst der EU?",
+       "loesung": "Copernicus"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "fehler",
+       "titel": "dass und weil: Verb am Ende",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Experten",
+          "sagen,",
+          "dass",
+          "2026",
+          "war",
+          "sehr",
+          "heiß."
+         ],
+         "fehler": 4,
+         "korrektur": "Experten sagen, dass 2026 sehr heiß war.",
+         "erkl": "Im dass-Satz steht das konjugierte Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Es",
+          "war",
+          "trocken,",
+          "weil",
+          "wenig",
+          "Schnee",
+          "ist",
+          "gefallen."
+         ],
+         "fehler": 6,
+         "korrektur": "Es war trocken, weil wenig Schnee gefallen ist.",
+         "erkl": "Im weil-Satz steht „ist“ ganz am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Durchschnitt rechnen",
+       "anweisung": "Rechne den Durchschnitt aus. Schreib die Zahl.",
+       "items": [
+        {
+         "text": "Montag 2 Grad, Dienstag 4 Grad, Mittwoch 6 Grad: Der Durchschnitt ist ___ Grad.",
+         "loesung": [
+          "4",
+          "vier"
+         ]
+        },
+        {
+         "text": "10 Grad und 15 Grad: Der Durchschnitt ist ___ Grad.",
+         "loesung": [
+          "12,5",
+          "12.5"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (15.12.): Durchschnitt = alles zusammenzählen und durch die Anzahl teilen."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Messung",
+         "Man stellt fest, wie warm, groß oder schwer etwas ist."
+        ],
+        [
+         "der Durchschnitt",
+         "der mittlere Wert von vielen Zahlen"
+        ],
+        [
+         "die Industrie",
+         "Fabriken und große Firmen"
+        ],
+        [
+         "der Klimawandel",
+         "Auf der Erde wird es langsam wärmer."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Wie war der Sommer bei dir?",
+      "Was kann man gegen den Klimawandel tun?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-21",
    "nachrichten": [
     {
@@ -1785,900 +2601,6 @@ window.NACHRICHTEN = {
       "Fährst du in den Ferien lieber mit dem Auto oder mit dem Zug? Warum?",
       "Was machst du auf einer langen Reise gegen Langeweile?",
       "Wo verbringst du die Feiertage?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-14",
-   "nachrichten": [
-    {
-     "kategorie": "Europa",
-     "titel": "Neue Euro-Scheine: Heute kommt das Design",
-     "text": "Am Montagabend zeigt die Europäische Zentralbank (EZB) in Frankfurt die neuen Euro-Scheine. Präsidentin Christine Lagarde stellt das Design selbst vor. Es gibt zwei Themen zur Auswahl: „Europäische Kultur“ und „Flüsse und Vögel“. Fast zehn Millionen Menschen haben in einer Online-Umfrage ihre Meinung gesagt.\n\nDie neuen Scheine sind sicherer. Kriminelle können sie dann schwerer fälschen. Außerdem halten sie länger. Das ist gut für die Umwelt. Die Scheine kommen aber erst Anfang der 2030er-Jahre. Das alte Geld muss man nicht umtauschen.",
-     "vokabeln": [
-      {
-       "de": "vorstellen",
-       "im_text": "stellt das Design selbst vor",
-       "erkl": "etwas Neues zum ersten Mal zeigen"
-      },
-      {
-       "de": "die Auswahl",
-       "im_text": "Auswahl",
-       "erkl": "mehrere Möglichkeiten; man nimmt eine davon"
-      },
-      {
-       "de": "die Umfrage",
-       "im_text": "Umfrage",
-       "erkl": "viele Menschen bekommen Fragen und antworten"
-      },
-      {
-       "de": "der Kriminelle",
-       "im_text": "Kriminelle",
-       "erkl": "eine Person, die gegen das Gesetz handelt"
-      },
-      {
-       "de": "fälschen",
-       "im_text": "fälschen",
-       "erkl": "eine Kopie machen, die echt aussehen soll"
-      },
-      {
-       "de": "die Umwelt",
-       "im_text": "Umwelt",
-       "erkl": "die Natur um uns: Luft, Wasser, Pflanzen und Tiere"
-      },
-      {
-       "de": "umtauschen",
-       "im_text": "umtauschen",
-       "erkl": "etwas zurückgeben und etwas anderes dafür bekommen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer stellt das Design vor?",
-       "optionen": [
-        "eine Künstlerin",
-        "Christine Lagarde",
-        "der deutsche Finanzminister"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die neuen Scheine gibt es ab nächstem Monat.",
-       "richtig": false,
-       "erkl": "Sie kommen erst Anfang der 2030er-Jahre."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Man muss das alte Geld nicht umtauschen.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum sind die neuen Scheine gut für die Umwelt?",
-       "loesung": "Weil sie länger halten."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo zeigt die EZB die Scheine?",
-         "in Frankfurt"
-        ],
-        [
-         "Wie viele Menschen haben mitgemacht?",
-         "fast zehn Millionen"
-        ],
-        [
-         "Wann kommen die Scheine?",
-         "Anfang der 2030er-Jahre"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Nomen auf -ung",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "meinen → die ___",
-         "loesung": [
-          "Meinung"
-         ]
-        },
-        {
-         "text": "fälschen → die ___",
-         "loesung": [
-          "Fälschung"
-         ]
-        },
-        {
-         "text": "zahlen → die ___",
-         "loesung": [
-          "Zahlung"
-         ]
-        },
-        {
-         "text": "entscheiden → die ___",
-         "loesung": [
-          "Entscheidung"
-         ]
-        }
-       ],
-       "regel": "Aus vielen Verben macht man Nomen mit -ung. Sie sind immer feminin: die."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Rund ums Geld",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "das Bargeld",
-         "Münzen und Scheine"
-        ],
-        [
-         "die Karte",
-         "damit bezahlt man ohne Bargeld"
-        ],
-        [
-         "die Münze",
-         "Geld aus Metall"
-        ],
-        [
-         "der Schein",
-         "Geld aus Papier"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Nomen auf -heit und -keit",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "sicher → die ___",
-         "loesung": [
-          "Sicherheit"
-         ]
-        },
-        {
-         "text": "möglich → die ___",
-         "loesung": [
-          "Möglichkeit"
-         ]
-        },
-        {
-         "text": "schön → die ___",
-         "loesung": [
-          "Schönheit"
-         ]
-        },
-        {
-         "text": "ehrlich → die ___",
-         "loesung": [
-          "Ehrlichkeit"
-         ]
-        }
-       ],
-       "regel": "Aus Adjektiven werden Nomen mit -heit oder -keit (-keit oft nach -lich, -ig, -bar). Immer feminin: die."
-      }
-     ],
-     "diskussion": [
-      "Was möchtest du auf einem Euro-Schein sehen?",
-      "Bezahlst du lieber bar oder mit Karte? Warum?",
-      "Braucht man in Zukunft noch Bargeld?"
-     ]
-    },
-    {
-     "kategorie": "Welt",
-     "titel": "G20: Ein großes Treffen in Miami",
-     "text": "Heute und morgen treffen sich die Chefs der wichtigsten Wirtschaftsländer in Miami. Die Gruppe heißt G20. Zu ihr gehören 19 Länder, die Europäische Union und die Afrikanische Union. Gastgeber ist US-Präsident Donald Trump. Das Treffen findet in seinem Golfhotel in Doral bei Miami statt.\n\nSüdafrika ist dieses Jahr nicht eingeladen. Trump hat das schon vor einem Jahr entschieden. Auch Chinas Präsident Xi Jinping kommt wahrscheinlich nach Miami. Für die Autofahrer in Miami ist es schwierig: Die Polizei sperrt bis Mittwoch viele Straßen.",
-     "vokabeln": [
-      {
-       "de": "sich treffen",
-       "im_text": "treffen sich",
-       "erkl": "zusammenkommen"
-      },
-      {
-       "de": "gehören zu",
-       "im_text": "gehören",
-       "erkl": "ein Teil von etwas sein"
-      },
-      {
-       "de": "der Gastgeber",
-       "im_text": "Gastgeber",
-       "erkl": "die Person, die Gäste einlädt"
-      },
-      {
-       "de": "einladen",
-       "im_text": "eingeladen",
-       "erkl": "jemanden bitten zu kommen"
-      },
-      {
-       "de": "entscheiden",
-       "im_text": "entschieden",
-       "erkl": "nach dem Überlegen sagen, was man macht"
-      },
-      {
-       "de": "wahrscheinlich",
-       "im_text": "wahrscheinlich",
-       "erkl": "fast sicher, aber nicht ganz"
-      },
-      {
-       "de": "sperren",
-       "im_text": "sperrt",
-       "erkl": "zumachen; man darf nicht durchfahren"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo findet das Treffen statt?",
-       "optionen": [
-        "im Weißen Haus",
-        "in einem Golfhotel",
-        "in einem Stadion"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Südafrika ist dieses Jahr dabei.",
-       "richtig": false,
-       "erkl": "Südafrika ist nicht eingeladen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Europäische Union gehört zur G20.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum ist es für Autofahrer in Miami schwierig?",
-       "loesung": "Die Polizei sperrt bis Mittwoch viele Straßen."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: das Partizip",
-       "anweisung": "Schreib das Partizip.",
-       "items": [
-        {
-         "text": "entscheiden → Trump hat ___.",
-         "loesung": [
-          "entschieden"
-         ]
-        },
-        {
-         "text": "einladen → Südafrika ist nicht ___.",
-         "loesung": [
-          "eingeladen"
-         ]
-        },
-        {
-         "text": "treffen → Die Chefs haben sich ___.",
-         "loesung": [
-          "getroffen"
-         ]
-        },
-        {
-         "text": "sprechen → Sie haben über Handel ___.",
-         "loesung": [
-          "gesprochen"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wer macht was?",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Gastgeber",
-         "lädt die Gäste ein"
-        ],
-        [
-         "die Polizei",
-         "sperrt die Straßen"
-        ],
-        [
-         "die Chefs",
-         "sprechen über Handel"
-        ],
-        [
-         "die Autofahrer",
-         "stehen im Stau"
-        ]
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden: weil und dass",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Die",
-          "Straßen",
-          "sind",
-          "zu,",
-          "weil",
-          "die",
-          "Polizei",
-          "sperrt",
-          "sie."
-         ],
-         "fehler": 7,
-         "korrektur": "Die Straßen sind zu, weil die Polizei sie sperrt.",
-         "erkl": "Im weil-Satz steht das Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Xi",
-          "kommt,",
-          "weil",
-          "er",
-          "will",
-          "Trump",
-          "treffen."
-         ],
-         "fehler": 4,
-         "korrektur": "Xi kommt, weil er Trump treffen will.",
-         "erkl": "Im weil-Satz steht das konjugierte Verb ganz am Ende."
-        },
-        {
-         "woerter": [
-          "Ich",
-          "finde",
-          "gut,",
-          "dass",
-          "die",
-          "Länder",
-          "sprechen",
-          "miteinander."
-         ],
-         "fehler": 6,
-         "korrektur": "Ich finde gut, dass die Länder miteinander sprechen.",
-         "erkl": "Im dass-Satz steht das Verb am Ende."
-        }
-       ],
-       "regel": "Wiederholung (08.12.): Im dass-Satz und im weil-Satz steht das konjugierte Verb ganz am Ende: Ich glaube, dass er kommt."
-      }
-     ],
-     "diskussion": [
-      "Welches Problem sollen die Länder zusammen lösen?",
-      "Ist es gut, dass sich die Chefs persönlich treffen?"
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Sternschnuppen: Die Geminiden sind da",
-     "text": "Jedes Jahr im Dezember sieht man am Himmel besonders viele Sternschnuppen. Sie heißen Geminiden. Sie kommen scheinbar aus dem Sternbild Zwillinge – auf Latein „Gemini“. Der Höhepunkt ist genau jetzt: in der Nacht auf Montag und heute Nacht. Bei klarem Himmel sieht man bis zu 150 Sternschnuppen pro Stunde.\n\nEine Sternschnuppe ist kein Stern. Es ist ein kleines Stück Staub. Der Staub kommt wahrscheinlich von einem Asteroiden mit dem Namen Phaethon. Er verbrennt in der Luft und leuchtet hell. Ein Fernrohr braucht man nicht – nur warme Kleidung und Geduld.",
-     "vokabeln": [
-      {
-       "de": "die Sternschnuppe",
-       "im_text": "Sternschnuppen",
-       "erkl": "ein helles Licht, das schnell über den Himmel fliegt"
-      },
-      {
-       "de": "das Sternbild",
-       "im_text": "Sternbild",
-       "erkl": "eine Gruppe von Sternen mit einem Namen"
-      },
-      {
-       "de": "der Höhepunkt",
-       "im_text": "Höhepunkt",
-       "erkl": "die beste, stärkste Zeit"
-      },
-      {
-       "de": "klar",
-       "im_text": "klarem",
-       "erkl": "hier: ohne Wolken"
-      },
-      {
-       "de": "der Staub",
-       "im_text": "Staub",
-       "erkl": "ganz kleine Stücke, wie Sand oder Schmutz"
-      },
-      {
-       "de": "verbrennen",
-       "im_text": "verbrennt",
-       "erkl": "im Feuer kaputtgehen"
-      },
-      {
-       "de": "die Geduld",
-       "im_text": "Geduld",
-       "erkl": "ruhig warten können"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Woher kommt der Name „Geminiden“?",
-       "optionen": [
-        "von einem Forscher",
-        "vom Sternbild Zwillinge",
-        "von einer Stadt"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Eine Sternschnuppe ist ein kleiner Stern.",
-       "richtig": false,
-       "erkl": "Es ist ein kleines Stück Staub."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Man braucht kein Fernrohr.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was braucht man, um die Sternschnuppen zu sehen?",
-       "loesung": "Einen klaren Himmel, warme Kleidung und Geduld."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Gegenteile",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "klar",
-         "bewölkt"
-        ],
-        [
-         "hell",
-         "dunkel"
-        ],
-        [
-         "warm",
-         "kalt"
-        ],
-        [
-         "viele",
-         "wenige"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Nomen auf -heit und -keit",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "dunkel → die ___",
-         "loesung": [
-          "Dunkelheit"
-         ]
-        },
-        {
-         "text": "hell → die ___",
-         "loesung": [
-          "Helligkeit"
-         ]
-        },
-        {
-         "text": "möglich → die ___",
-         "loesung": [
-          "Möglichkeit"
-         ]
-        },
-        {
-         "text": "schön → die ___",
-         "loesung": [
-          "Schönheit"
-         ]
-        }
-       ],
-       "regel": "Aus Adjektiven werden Nomen mit -heit oder -keit (-keit oft nach -ig, -lich, -bar). Ausnahme: hell → die Helligkeit."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung (08.12.): es gibt / es gab",
-       "anweisung": "Schreib die richtige Form.",
-       "items": [
-        {
-         "text": "Heute ___ es viele Sternschnuppen. (Präsens)",
-         "loesung": [
-          "gibt"
-         ]
-        },
-        {
-         "text": "Gestern ___ es auch viele. (Vergangenheit)",
-         "loesung": [
-          "gab"
-         ]
-        },
-        {
-         "text": "Ich ___ gestern lange zum Himmel geschaut. (Perfekt)",
-         "loesung": [
-          "habe"
-         ]
-        }
-       ],
-       "regel": "es gibt = Präsens, es gab = Vergangenheit."
-      }
-     ],
-     "diskussion": [
-      "Hast du schon einmal Sternschnuppen gesehen? Wo?",
-      "Interessierst du dich für das Weltall? Warum (nicht)?"
-     ]
-    },
-    {
-     "kategorie": "Geschichte",
-     "titel": "Brot statt Pilz: Ein Rätsel im Amazonas",
-     "text": "Im Amazonasgebiet in Südamerika haben Menschen schon oft dunkle, harte Klumpen in der Erde gefunden. Lange hat man gedacht: Das sind Pilze. Jetzt zeigt eine neue Studie: Es ist Brot! Forscher aus Brasilien und Deutschland haben 44 Klumpen genau untersucht.\n\nDie ältesten Brote sind ungefähr 750 Jahre alt. Indigene Menschen haben sie aus Maniok, Mais und Palmfrüchten gemacht. Die Brote sind sehr lange in der Erde geblieben. Die Studie ist in der Fachzeitschrift „Science“ erschienen.",
-     "vokabeln": [
-      {
-       "de": "der Klumpen",
-       "im_text": "Klumpen",
-       "erkl": "ein Stück ohne klare Form"
-      },
-      {
-       "de": "der Pilz",
-       "im_text": "Pilze",
-       "erkl": "wächst im Wald, hat oft einen Hut, ist keine Pflanze"
-      },
-      {
-       "de": "die Studie",
-       "im_text": "Studie",
-       "erkl": "eine wissenschaftliche Arbeit"
-      },
-      {
-       "de": "untersuchen",
-       "im_text": "untersucht",
-       "erkl": "genau prüfen und ansehen"
-      },
-      {
-       "de": "indigen",
-       "im_text": "Indigene",
-       "erkl": "zu den ersten Menschen eines Gebiets gehörend"
-      },
-      {
-       "de": "die Fachzeitschrift",
-       "im_text": "Fachzeitschrift",
-       "erkl": "eine Zeitschrift für Experten"
-      },
-      {
-       "de": "erscheinen",
-       "im_text": "erschienen",
-       "erkl": "hier: veröffentlicht werden; man kann es lesen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was hat man lange gedacht?",
-       "optionen": [
-        "Die Klumpen sind Steine.",
-        "Die Klumpen sind Pilze.",
-        "Die Klumpen sind Fleisch."
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Forscher haben 44 Klumpen untersucht.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Brote sind ungefähr 75 Jahre alt.",
-       "richtig": false,
-       "erkl": "Die ältesten sind ungefähr 750 Jahre alt."
-      },
-      {
-       "typ": "offen",
-       "frage": "Woraus haben die Menschen das Brot gemacht?",
-       "loesung": "Aus Maniok, Mais und Palmfrüchten."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Nomen auf -ung",
-       "anweisung": "Bilde das Nomen.",
-       "items": [
-        {
-         "text": "untersuchen → die ___",
-         "loesung": [
-          "Untersuchung"
-         ]
-        },
-        {
-         "text": "forschen → die ___",
-         "loesung": [
-          "Forschung"
-         ]
-        },
-        {
-         "text": "entdecken → die ___",
-         "loesung": [
-          "Entdeckung"
-         ]
-        },
-        {
-         "text": "erklären → die ___",
-         "loesung": [
-          "Erklärung"
-         ]
-        }
-       ],
-       "regel": "Verb + -ung = Nomen. Immer feminin: die Untersuchung."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Lebensmittel",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Mais",
-         "gelbe Körner"
-        ],
-        [
-         "der Maniok",
-         "eine dicke Wurzel"
-        ],
-        [
-         "die Palmfrucht",
-         "wächst an einer Palme"
-        ],
-        [
-         "das Mehl",
-         "daraus macht man Teig"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Was passt?",
-       "items": [
-        {
-         "text": "Die Brote … lange in der Erde geblieben.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Forscher … 44 Klumpen untersucht.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Studie … in „Science“ erschienen.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ich … gestern Pizza gegessen.",
-         "optionen": [
-          "habe",
-          "bin"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Perfekt = haben/sein + Partizip II. Mit „sein“: Bewegung oder Veränderung (fahren, gehen, bleiben, erscheinen, einschlafen). Sonst meistens „haben“."
-      }
-     ],
-     "diskussion": [
-      "Welches Brot isst du am liebsten?",
-      "Was glaubst du: Warum hat man die Brote so lange für Pilze gehalten?"
-     ]
-    },
-    {
-     "kategorie": "Fußball",
-     "titel": "Bundesliga: Dortmund gewinnt 4:2 gegen Augsburg",
-     "text": "Am Samstag hat Borussia Dortmund zu Hause gegen den FC Augsburg 4:2 gewonnen. Das Besondere: Viele Tore sind nach Standards gefallen, also nach Ecken oder Freistößen. Ein Tor ist sogar ein Eigentor von Augsburgs Spieler Juma Bah gewesen. Für Dortmund haben außerdem Fabio Silva, Felix Nmecha und Serhou Guirassy getroffen. Für Augsburg haben Anton Kade und Fabian Rieder getroffen.\n\nMit dem Sieg ist Dortmund Tabellenführer. Vor dem Spiel der Bayern am Sonntag hat Dortmund vier Punkte mehr gehabt. Die Fans hoffen jetzt auf die Meisterschaft.",
-     "vokabeln": [
-      {
-       "de": "zu Hause",
-       "im_text": "zu Hause",
-       "erkl": "hier: im eigenen Stadion"
-      },
-      {
-       "de": "der Standard",
-       "im_text": "Standards",
-       "erkl": "im Fußball: Ecke oder Freistoß"
-      },
-      {
-       "de": "das Eigentor",
-       "im_text": "Eigentor",
-       "erkl": "ein Tor ins eigene Netz – ein Punkt für die anderen"
-      },
-      {
-       "de": "treffen",
-       "im_text": "getroffen",
-       "erkl": "hier: ein Tor schießen"
-      },
-      {
-       "de": "der Sieg",
-       "im_text": "Sieg",
-       "erkl": "das Gewinnen"
-      },
-      {
-       "de": "der Tabellenführer",
-       "im_text": "Tabellenführer",
-       "erkl": "die Mannschaft auf Platz eins"
-      },
-      {
-       "de": "die Meisterschaft",
-       "im_text": "Meisterschaft",
-       "erkl": "der Titel für die beste Mannschaft der Saison"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer hat das Eigentor geschossen?",
-       "optionen": [
-        "Serhou Guirassy",
-        "Juma Bah",
-        "Felix Nmecha"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Dortmund hat auswärts gespielt.",
-       "richtig": false,
-       "erkl": "Dortmund hat zu Hause gespielt."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Dortmund ist jetzt Tabellenführer.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was sind Standards?",
-       "loesung": "Ecken oder Freistöße."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann war das Spiel?",
-         "am Samstag"
-        ],
-        [
-         "Wie viele Punkte mehr hat Dortmund vor Sonntag gehabt?",
-         "vier"
-        ],
-        [
-         "Wer hat für Augsburg getroffen?",
-         "Kade und Rieder"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wiederholung (10.12.): Runden im Turnier",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "das Achtelfinale",
-         "die Runde mit 16 Mannschaften"
-        ],
-        [
-         "das Viertelfinale",
-         "die Runde mit 8 Mannschaften"
-        ],
-        [
-         "das Halbfinale",
-         "die Runde mit 4 Mannschaften"
-        ],
-        [
-         "das Finale",
-         "das letzte Spiel"
-        ]
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "Fehler finden: weil-Sätze",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Dortmund",
-          "ist",
-          "froh,",
-          "weil",
-          "die",
-          "Mannschaft",
-          "hat",
-          "gewonnen."
-         ],
-         "fehler": 6,
-         "korrektur": "Dortmund ist froh, weil die Mannschaft gewonnen hat.",
-         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Augsburg",
-          "hat",
-          "verloren,",
-          "weil",
-          "viele",
-          "Tore",
-          "sind",
-          "nach",
-          "Standards",
-          "gefallen."
-         ],
-         "fehler": 6,
-         "korrektur": "Augsburg hat verloren, weil viele Tore nach Standards gefallen sind.",
-         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Ich",
-          "spiele",
-          "Counter-Strike,",
-          "weil",
-          "es",
-          "macht",
-          "Spaß."
-         ],
-         "fehler": 5,
-         "korrektur": "Ich spiele Counter-Strike, weil es Spaß macht.",
-         "erkl": "Im weil-Satz steht das Verb am Ende."
-        }
-       ],
-       "regel": "Wiederholung (08.12.): Ich habe eine gute Note in Mathe, weil ich intelligent bin. Im weil-Satz steht das Verb am Ende."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung (08.12.)",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Im Turnier sind viele Teams ___. (ausscheiden, Partizip)",
-         "loesung": [
-          "ausgeschieden"
-         ]
-        },
-        {
-         "text": "___ hat Augsburg ein Tor geschossen, danach Dortmund. (= am Anfang, als Erstes)",
-         "loesung": [
-          "Zuerst"
-         ]
-        },
-        {
-         "text": "Das Spiel dauert von 15:30 ___ 17:20 Uhr.",
-         "loesung": [
-          "bis"
-         ]
-        }
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welche Mannschaft wird deiner Meinung nach Meister?",
-      "Schaust du Fußball lieber im Stadion oder zu Hause?"
      ]
     }
    ]
