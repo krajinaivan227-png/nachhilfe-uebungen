@@ -3356,6 +3356,141 @@ window.HEFT = {
           muster: "Am Freitag war ich auf einem Fest an der Uni. Trotz des Regens sind viele Menschen gekommen. Eine Studentin hat eine kurze Rede gehalten. Ein Mann hat sie zweimal unterbrochen, aber sie ist ruhig geblieben. Die Rede hat mir sehr gut gefallen. Mein erster Eindruck war sehr positiv. Danach bin ich mit der Straßenbahn nach Hause gefahren."
         }
       ]
+    },
+    {
+      id: "2026-12-25",
+      titel: "Weihnachten, Tierarzt und Pflege – aufwachen oder wecken? trotz, ablenken, der Bürger",
+      vokabeln: [
+        { de: "der Tierarzt", en: "the vet", fr: "le vétérinaire", beispiel: "Ich bin mit meiner Katze zum Tierarzt gefahren." },
+        { de: "die Kathedrale", en: "the cathedral", fr: "la cathédrale", beispiel: "Wir haben die Kathedrale besichtigt." },
+        { de: "pflegen (+ Akkusativ)", en: "to care for, to nurse", fr: "soigner, s'occuper de", beispiel: "Sie pflegt ihren kranken Vater." },
+        { de: "der Pfleger", en: "the (male) nurse, the carer", fr: "l'infirmier, le soignant", beispiel: "Der Pfleger hilft dem Patienten." },
+        { de: "tröpfeln", en: "to drizzle, to spit (rain)", fr: "pleuvoir quelques gouttes", beispiel: "Es tröpfelt nur, wir brauchen keinen Schirm." },
+        { de: "aufwachen", en: "to wake up", fr: "se réveiller", beispiel: "Am Sonntag wache ich spät auf." },
+        { de: "wecken (+ Akkusativ)", en: "to wake (somebody)", fr: "réveiller", beispiel: "Weck mich bitte um sieben Uhr!" },
+        { de: "sofort", en: "immediately", fr: "immédiatement", beispiel: "Ich komme sofort." },
+        { de: "ablenken", en: "to distract", fr: "distraire", beispiel: "Das Handy lenkt mich beim Lernen ab." },
+        { de: "der Bürgermeister", en: "the mayor", fr: "le maire", beispiel: "Der Bürgermeister hält eine Rede." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["der Tierarzt", "le vétérinaire"], ["der Bürger", "le citoyen"], ["der Bürgermeister", "le maire"], ["die Krankenschwester", "l'infirmière"], ["die Abkürzung", "l'abréviation"]],
+          regel: "Fünf Nomen aus der Stunde."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Meine Katze ist krank. Ich fahre mit ihr ___ Tierarzt.",
+          optionen: ["zur", "zum", "nach"], richtig: 1,
+          regel: "zu + Dativ: der Tierarzt → zum Tierarzt (zu dem)."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Wir sind mit der U-Bahn ___ Kathedrale gefahren. (zu + Artikel)",
+          antworten: ["zur"],
+          regel: "zu + Dativ: die Kathedrale → zur Kathedrale (zu der)."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Der Wecker hat mich heute nicht ___.",
+          optionen: ["aufgewacht", "gewacht", "geweckt"], richtig: 2,
+          regel: "jemanden wecken = réveiller qn: Der Wecker weckt mich. aufwachen = se réveiller: Ich wache auf."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ich ___ jeden Tag um 6:30 Uhr auf. (aufwachen)",
+          antworten: ["wache"],
+          regel: "aufwachen ist trennbar: ich wache … auf. Kein „mich“, anders als im Französischen (se réveiller)."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Heute ___ ich erst um neun Uhr aufgewacht.",
+          optionen: ["bin", "habe", "werde"], richtig: 0,
+          regel: "aufwachen ist ein Zustandswechsel → Perfekt mit sein: Ich bin aufgewacht. Aber: Er hat mich geweckt."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Mein Kater war krank, deshalb habe ich ihn ___. (pflegen, Partizip)",
+          antworten: ["gepflegt"],
+          regel: "pflegen + Akkusativ, regelmäßig: pflegen → hat gepflegt."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Es regnet sehr stark. Man sagt auch: Es ___.",
+          optionen: ["tröpfelt", "schüttet", "schneit"], richtig: 1,
+          regel: "Es schüttet = es regnet sehr stark. Es tröpfelt = es regnet nur ein wenig."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Trotz des ___ Wetters gehst du Ski fahren. (schlecht)",
+          antworten: ["schlechten"],
+          regel: "trotz + Genitiv: das schlechte Wetter → trotz des schlechten Wetters."
+        },
+        {
+          typ: "luecke", stufe: 3,
+          text: "Trotz ___ Probleme haben wir heute Unterricht. (die Probleme, Plural)",
+          antworten: ["der"],
+          regel: "Genitiv Plural: die Probleme → trotz der Probleme."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Entschuldigung, ich habe nicht zugehört. Ich war ___. (distrait)",
+          antworten: ["abgelenkt"],
+          regel: "ablenken ist trennbar, das ge- steht in der Mitte: ab-ge-lenkt."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "„Ich bin ganz Ohr.“ Was bedeutet das?",
+          optionen: ["Ich höre dir genau zu.", "Ich habe Ohrenschmerzen.", "Ich habe dich nicht verstanden."], richtig: 0,
+          regel: "Ich bin ganz Ohr = Ich höre dir aufmerksam zu (= Je suis tout ouïe)."
+        },
+        {
+          typ: "satz", stufe: 3,
+          woerter: ["Wenn", "du", "adelig", "wärst,", "wäre", "dein", "Name", "länger", "."],
+          loesung: "Wenn du adelig wärst, wäre dein Name länger .",
+          regel: "Nach dem wenn-Satz kommt sofort das Verb: …, wäre dein Name länger."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Wiederholung (22.12.): Die Musik hat ___ sehr gut gefallen. (à moi)",
+          antworten: ["mir"],
+          regel: "Wiederholung (22.12.): gefallen + Dativ: Die Musik gefällt mir."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Wiederholung (20.12.): Du hast mich schon wieder ___! (unterbrechen, Partizip)",
+          antworten: ["unterbrochen"],
+          regel: "Wiederholung (20.12.): unterbrechen ist untrennbar, also ohne ge-: unterbrochen."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Wiederholung (17.12.): Ich kenne dich ___ acht Monaten.",
+          optionen: ["vor", "seit", "für"], richtig: 1,
+          regel: "Wiederholung (17.12.): seit = depuis (es dauert noch an), vor = il y a (Zeitpunkt in der Vergangenheit)."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Wiederholung (17.12.): Ich lerne viel, ___ ich beim Test erfolgreich bin. (pour que)",
+          antworten: ["damit"],
+          regel: "Wiederholung (17.12.): damit = pour que. Das Verb steht am Ende."
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Erzähl von deinen Weihnachtstagen: Wann bist du aufgewacht? Wie war das Wetter? Was hast du gemacht? Nimm dich auf und höre dich an.",
+          hinweis: "Ich bin um … aufgewacht. / Es hat getröpfelt … / Trotz des Wetters … / Wir sind zur/zum … gefahren."
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Ein Tier oder ein Mensch war krank und jemand hat geholfen. Schreibe 5–7 Sätze. Die Geschichte darf erfunden sein.",
+          checkliste: [
+            "Ich habe pflegen + Akkusativ benutzt.",
+            "Ich habe zum oder zur benutzt.",
+            "Ich habe trotz + Genitiv benutzt.",
+            "Ich habe aufwachen oder wecken im Perfekt benutzt."
+          ],
+          muster: "Am Mittwoch hat mich mein Hund sehr früh geweckt. Er war krank und wollte nichts fressen. Trotz des schlechten Wetters bin ich sofort mit ihm zum Tierarzt gefahren. Die Tierärztin hat ihm ein Medikament gegeben. Zu Hause habe ich ihn den ganzen Tag gepflegt. Am nächsten Morgen bin ich aufgewacht und es ging ihm viel besser."
+        }
+      ]
     }
   ]
 };
