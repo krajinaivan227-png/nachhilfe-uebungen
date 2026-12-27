@@ -3491,6 +3491,135 @@ window.HEFT = {
           muster: "Am Mittwoch hat mich mein Hund sehr früh geweckt. Er war krank und wollte nichts fressen. Trotz des schlechten Wetters bin ich sofort mit ihm zum Tierarzt gefahren. Die Tierärztin hat ihm ein Medikament gegeben. Zu Hause habe ich ihn den ganzen Tag gepflegt. Am nächsten Morgen bin ich aufgewacht und es ging ihm viel besser."
         }
       ]
+    },
+    {
+      id: "2026-12-27",
+      titel: "auffallen, klingeln, zeigen – im Jahr …, die Kleidung, um dir die Wahrheit zu sagen",
+      vokabeln: [
+        { de: "im Jahr 1998", en: "in 1998", fr: "en 1998", beispiel: "Im Jahr 1998 hat Frankreich die Weltmeisterschaft gewonnen." },
+        { de: "auffallen (+ Dativ)", en: "to catch somebody's eye, to be noticeable", fr: "se faire remarquer, attirer l'attention", beispiel: "Dein neuer Mantel fällt mir auf." },
+        { de: "die Dekoration", en: "the decoration", fr: "la décoration", beispiel: "Die Dekoration im Fenster ist sehr schön." },
+        { de: "die Kleidung (nur Singular)", en: "the clothes, the clothing", fr: "les vêtements", beispiel: "Seine Kleidung ist immer elegant." },
+        { de: "klingeln", en: "to ring (the bell)", fr: "sonner", beispiel: "Jemand klingelt an der Tür." },
+        { de: "(sich) zeigen", en: "to show (oneself)", fr: "(se) montrer", beispiel: "Die Katze zeigt sich heute nicht." },
+        { de: "schwimmen", en: "to swim", fr: "nager", beispiel: "Im Sommer schwimme ich oft im See." },
+        { de: "das Schwimmbad", en: "the swimming pool", fr: "la piscine", beispiel: "Am Samstag gehen wir ins Schwimmbad." },
+        { de: "um dir die Wahrheit zu sagen", en: "to tell you the truth", fr: "pour te dire la vérité", beispiel: "Um dir die Wahrheit zu sagen, bin ich sehr müde." },
+        { de: "üblicherweise", en: "usually", fr: "d'habitude", beispiel: "Üblicherweise frühstücke ich um acht Uhr." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["die Kleidung", "les vêtements"], ["das Schwimmbad", "la piscine"], ["die Wahrheit", "la vérité"], ["klingeln", "sonner"], ["zeigen", "montrer"]],
+          regel: "Fünf Wörter aus der Stunde."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Mein Bruder ist ___ 1998 geboren.",
+          optionen: ["in", "im Jahr", "am"], richtig: 1,
+          regel: "en 1998 = im Jahr 1998 oder nur 1998: Er ist (im Jahr) 1998 geboren. Nicht „in 1998“."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Diese Dekoration fällt ___ sofort auf.",
+          optionen: ["mich", "ich", "mir"], richtig: 2,
+          regel: "auffallen + Dativ: Etwas fällt mir auf (= je remarque quelque chose)."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Der rote Mantel fällt mir ___. (auffallen)",
+          antworten: ["auf"],
+          regel: "auffallen ist trennbar: auf steht am Satzende."
+        },
+        {
+          typ: "luecke", stufe: 3,
+          text: "Dein Fehler ist mir gar nicht ___. (auffallen, Partizip)",
+          antworten: ["aufgefallen"],
+          regel: "auffallen → ist aufgefallen: Perfekt mit sein, das ge- steht in der Mitte (auf-ge-fallen)."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Die Kleidung ___ ihm nicht gut.",
+          optionen: ["gefallen", "gefällst", "gefällt"], richtig: 2,
+          regel: "die Kleidung steht immer im Singular (anders als les vêtements): Die Kleidung gefällt ihm."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Es klingelt an ___ Tür. (Artikel)",
+          antworten: ["der"],
+          regel: "an + Dativ (wo?): die Tür → an der Tür."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Der Kater hat Angst. Er will ___ nicht zeigen.",
+          optionen: ["sich", "ihm", "er"], richtig: 0,
+          regel: "sich zeigen = se montrer: Er will sich nicht zeigen."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Wir gehen heute ins ___. Ich möchte schwimmen. (la piscine)",
+          antworten: ["Schwimmbad"],
+          regel: "schwimmen + das Bad → das Schwimmbad. ins = in das (wohin? → Akkusativ)."
+        },
+        {
+          typ: "satz", stufe: 3,
+          woerter: ["Um", "dir", "die", "Wahrheit", "zu", "sagen,", "habe", "ich", "nur", "zwei", "Stunden", "geschlafen", "."],
+          loesung: "Um dir die Wahrheit zu sagen, habe ich nur zwei Stunden geschlafen .",
+          regel: "um … zu + Infinitiv steht auf Position 1, danach kommt sofort das Verb: …, habe ich …"
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Jeden Morgen um sechs Uhr ___ mich mein Kater. Er hat Hunger.",
+          optionen: ["wacht", "weckt", "schläft"], richtig: 1,
+          regel: "jemanden wecken (+ Akkusativ) = réveiller qn: Der Kater weckt mich."
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Üblicherweise", "wache", "ich", "um", "7", "Uhr", "auf", "."],
+          loesung: "Üblicherweise wache ich um 7 Uhr auf .",
+          regel: "Nach Üblicherweise kommt sofort das Verb. aufwachen ist trennbar: auf steht am Ende."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ein Politiker leitet die Stadt. Er ist der ___.",
+          optionen: ["Bürgermeister", "Tierarzt", "Pfleger"], richtig: 0,
+          regel: "Wiederholung (25.12.): der Bürgermeister = le maire."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Wir gehen trotz ___ Regens spazieren. (der Regen)",
+          antworten: ["des"],
+          regel: "Wiederholung (25.12.): trotz + Genitiv: der Regen → trotz des Regens."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Der Direktor hat eine lange Rede ___. (halten, Partizip)",
+          antworten: ["gehalten"],
+          regel: "Wiederholung (22.12.): eine Rede halten → hat eine Rede gehalten."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Wir haben ___ vor acht Monaten kennengelernt.",
+          optionen: ["sich", "uns", "wir"], richtig: 1,
+          regel: "Wiederholung (20.12.): sich kennenlernen: wir lernen uns kennen, wir haben uns kennengelernt."
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Beschreibe eine Straße, ein Geschäft oder eine Wohnung in der Weihnachtszeit: Was fällt dir auf? Was gefällt dir, was nicht? Nimm dich auf und höre dich an.",
+          hinweis: "Mir fällt … auf. / Mir ist … aufgefallen. / Die Dekoration gefällt mir … / Um dir die Wahrheit zu sagen, …"
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Es klingelt früh am Morgen an der Tür. Was passiert? Schreibe 5–7 Sätze. Die Geschichte darf erfunden sein.",
+          checkliste: [
+            "Ich habe klingeln und an der Tür benutzt.",
+            "Ich habe wecken oder aufwachen benutzt.",
+            "Ich habe auffallen + Dativ benutzt.",
+            "Ich habe einen Satz mit „Um … die Wahrheit zu sagen, …“ geschrieben."
+          ],
+          muster: "Am Sonntag hat es um sechs Uhr an der Tür geklingelt. Das Geräusch hat mich geweckt. Üblicherweise wache ich erst um neun Uhr auf. Vor der Tür stand mein Nachbar. Mir ist sofort seine Kleidung aufgefallen: Er trug einen Pyjama und einen Hut. Er hatte seinen Schlüssel verloren. Um dir die Wahrheit zu sagen, war ich ein bisschen böse, aber ich habe ihm geholfen."
+        }
+      ]
     }
   ]
 };

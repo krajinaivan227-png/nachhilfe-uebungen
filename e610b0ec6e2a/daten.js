@@ -1187,6 +1187,153 @@ window.HEFT = {
           uebers: { en: "Write 4–5 sentences about your neighbourhood and your favourite food." }
         }
       ]
+    },
+    {
+      id: "2026-12-24",
+      titel: "Geschenke zeigen, Geräusche, Reifen kaputt – nur, kochen, speichern",
+      vokabeln: [
+        { de: "zeigen", en: "to show", fr: "montrer", beispiel: "Ich zeige dir mein Geschenk." },
+        { de: "recherchieren", en: "to research", fr: "faire des recherches", beispiel: "Ich recherchiere im Internet." },
+        { de: "die Waffe, die Waffen", en: "the weapon, the gun", fr: "l'arme", beispiel: "Im Spiel gibt es viele Waffen." },
+        { de: "das Geräusch, die Geräusche", en: "the sound, the noise", fr: "le bruit", beispiel: "Das Auto macht ein komisches Geräusch." },
+        { de: "nur", en: "only", fr: "seulement", beispiel: "Ich habe nur fünf Euro." },
+        { de: "der Reifen, die Reifen", en: "the tyre / tire", fr: "le pneu", beispiel: "Ich brauche neue Reifen." },
+        { de: "kaputt", en: "broken", fr: "cassé", beispiel: "Mein Handy ist kaputt." },
+        { de: "das Ei, die Eier", en: "the egg, the eggs", fr: "l'œuf, les œufs", beispiel: "Zum Frühstück esse ich zwei Eier." },
+        { de: "der Koch / die Köchin", en: "the cook, the chef (man / woman)", fr: "le cuisinier / la cuisinière", beispiel: "Die Köchin arbeitet in einem Restaurant." },
+        { de: "speichern", en: "to save (a file, a picture)", fr: "enregistrer", beispiel: "Ich habe das Bild gespeichert." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["das Geräusch", "the sound"], ["der Reifen", "the tyre / tire"], ["das Ei", "the egg"], ["das Geschenk", "the present"], ["der Rollkragen", "the turtleneck"]],
+          regel: "Fünf Nomen aus der Stunde. Lerne sie immer mit Artikel.",
+          uebers: { en: "Match the German words with the English words." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ich habe ein Geschenk für dich. Ich ___ es dir.",
+          optionen: ["koche", "speichere", "zeige"], richtig: 2,
+          regel: "zeigen = to show: Ich zeige dir das Geschenk.",
+          uebers: { en: "Choose the correct verb (\"show\")." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Die Autos im Spiel haben realistische ___. (sounds)",
+          antworten: ["Geräusche"],
+          regel: "das Geräusch → die Geräusche (Plural mit -e).",
+          uebers: { en: "Fill in the plural (\"sounds\")." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Mein Auto fährt nicht. Es ist ___.",
+          optionen: ["kaputt", "scharf", "spannend"], richtig: 0,
+          regel: "kaputt = broken.",
+          uebers: { en: "Choose the correct word (\"broken\")." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Meine Reifen sind alt. Ich habe neue Reifen ___. (kaufen)",
+          antworten: ["gekauft"],
+          regel: "kaufen → ich habe gekauft (ge- … -t).",
+          uebers: { en: "Fill in the past participle (\"bought\")." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Zum Frühstück esse ich zwei ___.",
+          optionen: ["Ei", "Eier", "Eis"], richtig: 1,
+          regel: "das Ei → die Eier. Achtung: das Eis = ice, ice cream.",
+          uebers: { en: "Choose the correct plural (\"eggs\")." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Sie arbeitet in einem Restaurant und kocht sehr gut. Sie ist ___.",
+          optionen: ["Koch", "Köchin", "Küche"], richtig: 1,
+          regel: "der Koch = Mann, die Köchin = Frau. die Küche = the kitchen.",
+          uebers: { en: "Choose the correct word (a woman who cooks)." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Das Bild ist super. Ich habe es auf meinem Handy ___. (speichern)",
+          antworten: ["gespeichert"],
+          regel: "speichern → ich habe gespeichert.",
+          uebers: { en: "Fill in the past participle (\"saved\")." }
+        },
+        {
+          typ: "mc", stufe: 3,
+          frage: "Ich trinke Kaffee, aber nur ___ Kaffee.",
+          optionen: ["billiger", "billiges", "billigen"], richtig: 2,
+          regel: "der Kaffee, Akkusativ ohne Artikel → billigen Kaffee (wie: den Kaffee).",
+          uebers: { en: "Choose the correct ending (\"only cheap coffee\")." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich mag ___ Rollkragen.",
+          optionen: ["deinen", "deine", "dein"], richtig: 0,
+          regel: "der Rollkragen, Akkusativ (wen oder was mag ich?) → deinen Rollkragen.",
+          uebers: { en: "Choose the correct form of \"your\"." }
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Ich", "habe", "das", "Bild", "gespeichert"],
+          loesung: "Ich habe das Bild gespeichert",
+          regel: "Perfekt: habe auf Position 2, das Partizip am Ende.",
+          uebers: { en: "Put the words in the correct order (\"I saved the picture\")." }
+        },
+        {
+          typ: "satz", stufe: 3,
+          woerter: ["Ich", "muss", "dir", "mein", "Geschenk", "zeigen"],
+          loesung: "Ich muss dir mein Geschenk zeigen",
+          regel: "müssen auf Position 2, das zweite Verb (zeigen) steht im Infinitiv am Ende.",
+          uebers: { en: "Put the words in the correct order (\"I have to show you my present\"). Start with \"Ich\"." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "In ___ Restaurant arbeitet der Koch?",
+          optionen: ["welchem", "welcher", "welches"], richtig: 0,
+          regel: "Wiederholung (17.12.): in + Dativ (wo?): das Restaurant → in welchem Restaurant.",
+          uebers: { en: "Choose the correct form (\"in which restaurant\")." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Ich habe die Reifen online ___. (bestellen)",
+          antworten: ["bestellt"],
+          regel: "Wiederholung (17.12.): bestellen → bestellt (kein ge-, weil das Verb mit be- beginnt).",
+          uebers: { en: "Fill in the past participle (\"ordered\")." }
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Deshalb", "kaufe", "ich", "neue", "Reifen"],
+          loesung: "Deshalb kaufe ich neue Reifen",
+          regel: "Wiederholung (10.12.): Nach deshalb kommt sofort das Verb, dann ich.",
+          uebers: { en: "Put the words in the correct order. Start with \"Deshalb\" (therefore)." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Zu Thanksgiving essen viele Familien einen ___.",
+          optionen: ["Reifen", "Truthahn", "Strand"], richtig: 1,
+          regel: "Wiederholung (27.11.): der Truthahn = the turkey.",
+          uebers: { en: "Choose the correct word (\"turkey\")." }
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Erzähle 4 Sätze über ein Videospiel oder ein Auto: Wie sind die Geräusche? Was ist gut? Was ist kaputt oder schlecht?",
+          hinweis: "Die Geräusche sind … / Ich mag … / Ich habe … gekauft. / Deshalb …",
+          uebers: { en: "Say 4 sentences about a video game or a car. Record yourself and listen." }
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Schreibe 4–5 Sätze: Was hast du verschenkt oder bekommen? Was hast du gekocht oder gegessen?",
+          checkliste: [
+            "Ich habe das Wort Geschenk benutzt.",
+            "Ich habe zwei Sätze im Perfekt geschrieben (ich habe … gekauft / gekocht).",
+            "Ich habe das Wort nur benutzt.",
+            "Ich habe einen Satz mit deshalb geschrieben (deshalb + Verb)."
+          ],
+          muster: "Ich habe ein Geschenk für meinen Bruder gekauft. Sein Rucksack war kaputt, deshalb habe ich einen neuen Rucksack gekauft. Am Abend habe ich gekocht. Es gab Reis und Eier. Ich habe nur wenig gegessen, aber es war lecker.",
+          uebers: { en: "Write 4–5 sentences: What presents did you give or get? What did you cook or eat?" }
+        }
+      ]
     }
   ]
 };
