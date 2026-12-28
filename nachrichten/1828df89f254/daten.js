@@ -4,6 +4,872 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-28",
+   "nachrichten": [
+    {
+     "kategorie": "Sport",
+     "titel": "Skispringen: Jetzt sind die Frauen dabei",
+     "text": "Heute ist ein großer Tag für die Skispringerinnen. In Oberstdorf in Deutschland beginnt die Vierschanzentournee. Das ist ein berühmter Wettbewerb. Früher sind dort nur Männer gesprungen. Jetzt sind auch die Frauen dabei.\n\nDas erste Springen der Frauen beginnt um 15:15 Uhr. Viele glauben: Nika Prevc aus Slowenien gewinnt. Sie ist im Moment sehr stark.",
+     "vokabeln": [
+      {
+       "de": "beginnen",
+       "im_text": "beginnt",
+       "erkl": "starten, anfangen"
+      },
+      {
+       "de": "berühmt",
+       "im_text": "berühmter",
+       "erkl": "Sehr viele Menschen kennen das."
+      },
+      {
+       "de": "der Wettbewerb",
+       "im_text": "Wettbewerb",
+       "erkl": "Viele machen mit und eine Person gewinnt."
+      },
+      {
+       "de": "früher",
+       "im_text": "Früher",
+       "erkl": "nicht heute, vor langer Zeit"
+      },
+      {
+       "de": "dabei sein",
+       "im_text": "dabei",
+       "erkl": "mitmachen"
+      },
+      {
+       "de": "stark",
+       "im_text": "stark",
+       "erkl": "sehr gut, mit viel Kraft"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer ist zum ersten Mal dabei?",
+       "optionen": [
+        "die Kinder",
+        "die Frauen",
+        "die Männer"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Springen ist heute in Deutschland.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Nika Prevc kommt aus Österreich.",
+       "richtig": false,
+       "erkl": "Sie kommt aus Slowenien."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wann beginnt das erste Springen der Frauen?",
+       "loesung": "um 15:15 Uhr"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Uhrzeit",
+       "anweisung": "Schreib die Uhrzeit mit Zahlen, zum Beispiel 8:15.",
+       "items": [
+        {
+         "text": "Viertel nach drei am Nachmittag = ___ Uhr",
+         "loesung": [
+          "15:15",
+          "15.15"
+         ]
+        },
+        {
+         "text": "halb zwei am Nachmittag = ___ Uhr",
+         "loesung": [
+          "13:30",
+          "13.30"
+         ]
+        },
+        {
+         "text": "Viertel nach acht am Morgen = ___ Uhr",
+         "loesung": [
+          "8:15",
+          "8.15",
+          "08:15",
+          "08.15"
+         ]
+        }
+       ],
+       "regel": "Viertel nach drei am Nachmittag = 15:15. halb zwei am Nachmittag = 13:30."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Heute",
+          "die",
+          "Frauen",
+          "springen",
+          "in",
+          "Oberstdorf."
+         ],
+         "fehler": 3,
+         "korrektur": "Heute springen die Frauen in Oberstdorf.",
+         "erkl": "Nach „heute“ kommt sofort das Verb."
+        },
+        {
+         "woerter": [
+          "Um",
+          "15:15",
+          "Uhr",
+          "das",
+          "Springen",
+          "beginnt."
+         ],
+         "fehler": 5,
+         "korrektur": "Um 15:15 Uhr beginnt das Springen.",
+         "erkl": "Nach der Uhrzeit kommt sofort das Verb."
+        }
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wiederholung (05.12.): Uhr oder Stunde?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Das Springen beginnt um 15 …",
+         "optionen": [
+          "Stunden",
+          "Uhr"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Das Springen dauert zwei …",
+         "optionen": [
+          "Stunden",
+          "Uhr"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich stehe um 8 … auf.",
+         "optionen": [
+          "Uhr",
+          "Stunden"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (05.12.): die Uhr = Wann? die Stunde = Wie lange?"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "beginnen",
+         "starten, anfangen"
+        ],
+        [
+         "berühmt",
+         "Sehr viele Menschen kennen das."
+        ],
+        [
+         "der Wettbewerb",
+         "Viele machen mit und eine Person gewinnt."
+        ],
+        [
+         "früher",
+         "nicht heute, vor langer Zeit"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welchen Sport siehst du gern im Fernsehen?",
+      "Möchtest du Skispringen probieren? Warum (nicht)?"
+     ]
+    },
+    {
+     "kategorie": "Alltag",
+     "titel": "Das Geschenk passt nicht. Was jetzt?",
+     "text": "Weihnachten ist vorbei und heute sind die Geschäfte wieder offen. Viele Menschen haben Geschenke bekommen. Aber nicht jedes Geschenk passt. Der Pullover ist zu klein oder man hat das Buch schon.\n\nKann man das Geschenk umtauschen? Im Geschäft geht das nicht immer. Man muss fragen. Im Internet ist es leichter: Dort hat man meistens 14 Tage Zeit.",
+     "vokabeln": [
+      {
+       "de": "vorbei",
+       "im_text": "vorbei",
+       "erkl": "zu Ende"
+      },
+      {
+       "de": "das Geschäft",
+       "im_text": "Geschäfte",
+       "erkl": "Dort kann man etwas kaufen."
+      },
+      {
+       "de": "das Geschenk",
+       "im_text": "Geschenke",
+       "erkl": "Das bekommt man zum Beispiel zu Weihnachten."
+      },
+      {
+       "de": "passen",
+       "im_text": "passt",
+       "erkl": "nicht zu groß und nicht zu klein sein"
+      },
+      {
+       "de": "umtauschen",
+       "im_text": "umtauschen",
+       "erkl": "etwas zurückgeben und etwas anderes bekommen"
+      },
+      {
+       "de": "meistens",
+       "im_text": "meistens",
+       "erkl": "sehr oft, aber nicht immer"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viel Zeit hat man im Internet meistens?",
+       "optionen": [
+        "4 Tage",
+        "40 Tage",
+        "14 Tage"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Geschäfte sind heute geschlossen.",
+       "richtig": false,
+       "erkl": "Sie sind heute wieder offen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Im Geschäft kann man Geschenke nicht immer umtauschen.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was ist das Problem mit dem Pullover?",
+       "loesung": "Er ist zu klein."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: hat oder ist?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Er … einen Pullover bekommen.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Sie … in das Geschäft gegangen.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Er … ein neues Spiel gekauft.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "gehen, fahren, kommen → ist. bekommen, kaufen, geben → hat."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (12.12.)",
+       "anweisung": "Schreib das Wort: mehr, Geschäfte, Scheinen, früh.",
+       "items": [
+        {
+         "text": "Heute sind die ___ wieder offen.",
+         "loesung": [
+          "Geschäfte"
+         ]
+        },
+        {
+         "text": "Sie bezahlt mit Münzen und ___.",
+         "loesung": [
+          "Scheinen"
+         ]
+        },
+        {
+         "text": "Er möchte nicht nur ein Spiel. Er möchte ___ Spiele.",
+         "loesung": [
+          "mehr"
+         ]
+        },
+        {
+         "text": "6 Uhr am Morgen ist sehr ___.",
+         "loesung": [
+          "früh"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (12.12.): mehr, das Geschäft – die Geschäfte, der Schein – die Scheine (mit Scheinen), früh"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "vorbei",
+         "zu Ende"
+        ],
+        [
+         "das Geschäft",
+         "Dort kann man etwas kaufen."
+        ],
+        [
+         "das Geschenk",
+         "Das bekommt man zum Beispiel zu Weihnachten."
+        ],
+        [
+         "passen",
+         "nicht zu groß und nicht zu klein sein"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was hast du zuletzt als Geschenk bekommen?",
+      "Kaufst du lieber im Geschäft oder im Internet?"
+     ]
+    },
+    {
+     "kategorie": "Fußball",
+     "titel": "Manchester United gewinnt endlich wieder",
+     "text": "Manchester United hat am Sonntag zu Hause gegen Nottingham Forest gespielt und 2:0 gewonnen. Vor dem Spiel war das Team auf dem letzten Platz. Jetzt ist es auf Platz 17.\n\nIn der ersten Halbzeit ist kein Tor gefallen. Nach der Pause hat zuerst Youri Tielemans getroffen. Fünf Minuten später hat auch Marcus Rashford ein Tor gemacht.",
+     "vokabeln": [
+      {
+       "de": "zu Hause",
+       "im_text": "zu Hause",
+       "erkl": "hier: im eigenen Stadion"
+      },
+      {
+       "de": "gewinnen",
+       "im_text": "gewonnen",
+       "erkl": "besser als die anderen sein"
+      },
+      {
+       "de": "der Platz",
+       "im_text": "Platz",
+       "erkl": "hier: die Nummer in der Tabelle"
+      },
+      {
+       "de": "die Halbzeit",
+       "im_text": "Halbzeit",
+       "erkl": "45 Minuten im Fußball"
+      },
+      {
+       "de": "treffen",
+       "im_text": "getroffen",
+       "erkl": "hier: ein Tor machen"
+      },
+      {
+       "de": "später",
+       "im_text": "später",
+       "erkl": "nicht jetzt, danach"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie ist das Spiel ausgegangen?",
+       "optionen": [
+        "2:0",
+        "0:2",
+        "2:2"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Vor dem Spiel war Manchester United auf Platz eins.",
+       "richtig": false,
+       "erkl": "Das Team war auf dem letzten Platz."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Beide Tore sind nach der Pause gefallen.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wer hat das zweite Tor gemacht?",
+       "loesung": "Marcus Rashford"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: hat oder ist?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Rashford … ein Tor gemacht.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Nach der Pause … das erste Tor gefallen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Das Team … gut gespielt.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Der Trainer … nach Hause gefahren.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "gehen, fahren, fallen → ist. spielen, machen, gewinnen → hat."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Am",
+          "Sonntag",
+          "das",
+          "Team",
+          "hat",
+          "gewonnen."
+         ],
+         "fehler": 4,
+         "korrektur": "Am Sonntag hat das Team gewonnen.",
+         "erkl": "Nach „am Sonntag“ kommt sofort „hat“."
+        },
+        {
+         "woerter": [
+          "Nach",
+          "der",
+          "Pause",
+          "der",
+          "Spieler",
+          "hat",
+          "getroffen."
+         ],
+         "fehler": 5,
+         "korrektur": "Nach der Pause hat der Spieler getroffen.",
+         "erkl": "Nach „nach der Pause“ kommt sofort „hat“."
+        }
+       ]
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "zu Hause",
+         "hier: im eigenen Stadion"
+        ],
+        [
+         "gewinnen",
+         "besser als die anderen sein"
+        ],
+        [
+         "der Platz",
+         "hier: die Nummer in der Tabelle"
+        ],
+        [
+         "die Halbzeit",
+         "45 Minuten im Fußball"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welches Team findest du am besten?",
+      "Mit welchem Team spielst du gern FIFA?"
+     ]
+    },
+    {
+     "kategorie": "Reise & Tiere",
+     "titel": "Silvester im Hotel am Flughafen",
+     "text": "Zu Silvester ist es in der Stadt sehr laut. Viele Hunde haben Angst vor dem Feuerwerk. Darum schlafen manche Familien mit ihrem Hund am Flughafen. Dort ist Feuerwerk verboten und die Hotels haben gute Fenster.\n\nZwei Hotels am Flughafen Zürich erwarten rund 200 Hunde. Im Zimmer gibt es ein Hundebett. Ein Hund kostet 35 Franken.",
+     "vokabeln": [
+      {
+       "de": "Silvester",
+       "im_text": "Silvester",
+       "erkl": "der letzte Abend im Jahr, der 31. Dezember"
+      },
+      {
+       "de": "laut",
+       "im_text": "laut",
+       "erkl": "nicht leise"
+      },
+      {
+       "de": "das Feuerwerk",
+       "im_text": "Feuerwerk",
+       "erkl": "bunte Lichter am Himmel, sie machen „Bumm“"
+      },
+      {
+       "de": "der Flughafen",
+       "im_text": "Flughafen",
+       "erkl": "Dort starten und landen Flugzeuge."
+      },
+      {
+       "de": "verboten",
+       "im_text": "verboten",
+       "erkl": "Das darf man nicht."
+      },
+      {
+       "de": "erwarten",
+       "im_text": "erwarten",
+       "erkl": "wissen: Jemand kommt bald"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Warum haben viele Hunde zu Silvester Angst?",
+       "optionen": [
+        "Es ist sehr kalt.",
+        "Es ist sehr laut.",
+        "Sie sind allein im Flugzeug."
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Am Flughafen ist Feuerwerk erlaubt.",
+       "richtig": false,
+       "erkl": "Dort ist Feuerwerk verboten."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Im Zimmer gibt es ein Bett für den Hund.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie viel kostet ein Hund im Hotel?",
+       "loesung": "35 Franken"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Zuerst, dann, danach",
+       "anweisung": "Schreib das Verb in der richtigen Form.",
+       "items": [
+        {
+         "text": "Als Erstes ___ wir zum Flughafen. (fahren)",
+         "loesung": [
+          "fahren"
+         ]
+        },
+        {
+         "text": "Dann ___ der Hund sein Bett. (sehen)",
+         "loesung": [
+          "sieht"
+         ]
+        },
+        {
+         "text": "Danach ___ wir ins Restaurant. (gehen)",
+         "loesung": [
+          "gehen"
+         ]
+        },
+        {
+         "text": "Um 23 Uhr ___ der Hund. (schlafen)",
+         "loesung": [
+          "schläft"
+         ]
+        }
+       ],
+       "regel": "Nach „als Erstes“, „dann“ und „danach“ kommt sofort das Verb."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (05.12.): um … zu",
+       "anweisung": "Schreib das Wort: um oder zu.",
+       "items": [
+        {
+         "text": "Er lernt viel, ___ Pilot zu werden.",
+         "loesung": [
+          "um"
+         ]
+        },
+        {
+         "text": "Sie fahren zum Flughafen, um dort ___ schlafen.",
+         "loesung": [
+          "zu"
+         ]
+        },
+        {
+         "text": "Wir gehen ins Restaurant, ___ etwas zu essen.",
+         "loesung": [
+          "um"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (05.12.): Ich lerne, um Pilot zu werden."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "Silvester",
+         "der letzte Abend im Jahr, der 31. Dezember"
+        ],
+        [
+         "laut",
+         "nicht leise"
+        ],
+        [
+         "das Feuerwerk",
+         "bunte Lichter am Himmel, sie machen „Bumm“"
+        ],
+        [
+         "der Flughafen",
+         "Dort starten und landen Flugzeuge."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was machst du zu Silvester?",
+      "Bist du gern am Flughafen? Was siehst du dort?",
+      "Hast du ein Tier oder möchtest du eines haben?"
+     ]
+    },
+    {
+     "kategorie": "Essen & Gesundheit",
+     "titel": "Zu viel gegessen? Das hilft!",
+     "text": "Zu Weihnachten essen viele Menschen sehr viel. Danach ist der Bauch voll. Was hilft? Eine Expertin aus Österreich sagt: Man soll 10 bis 20 Minuten spazieren gehen. Auch ein warmer Tee ist gut.\n\nSchnaps hilft nicht, denn mit Alkohol arbeitet der Magen langsamer. Aber keine Angst: Einmal zu viel essen ist für gesunde Menschen kein Problem.",
+     "vokabeln": [
+      {
+       "de": "der Bauch",
+       "im_text": "Bauch",
+       "erkl": "Er ist in der Mitte vom Körper. Dort ist auch der Magen."
+      },
+      {
+       "de": "voll",
+       "im_text": "voll",
+       "erkl": "nicht leer"
+      },
+      {
+       "de": "helfen",
+       "im_text": "hilft",
+       "erkl": "Danach ist es besser."
+      },
+      {
+       "de": "spazieren gehen",
+       "im_text": "spazieren gehen",
+       "erkl": "langsam zu Fuß gehen, zum Beispiel im Park"
+      },
+      {
+       "de": "der Magen",
+       "im_text": "Magen",
+       "erkl": "Dorthin kommt das Essen im Körper."
+      },
+      {
+       "de": "gesund",
+       "im_text": "gesunde",
+       "erkl": "nicht krank"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was soll man nach dem Essen machen?",
+       "optionen": [
+        "schlafen",
+        "Schnaps trinken",
+        "spazieren gehen"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Ein warmer Tee ist gut.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Mit Alkohol arbeitet der Magen schneller.",
+       "richtig": false,
+       "erkl": "Er arbeitet langsamer."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie lange soll man spazieren gehen?",
+       "loesung": "10 bis 20 Minuten"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Nach",
+          "dem",
+          "Essen",
+          "mein",
+          "Bruder",
+          "geht",
+          "spazieren."
+         ],
+         "fehler": 5,
+         "korrektur": "Nach dem Essen geht mein Bruder spazieren.",
+         "erkl": "Nach „nach dem Essen“ kommt sofort das Verb."
+        },
+        {
+         "woerter": [
+          "Danach",
+          "meine",
+          "Eltern",
+          "trinken",
+          "einen",
+          "Tee."
+         ],
+         "fehler": 3,
+         "korrektur": "Danach trinken meine Eltern einen Tee.",
+         "erkl": "Nach „danach“ kommt sofort das Verb."
+        }
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: hat oder ist?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Er … viel Sushi gegessen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Danach … er spazieren gegangen.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Sie … einen Tee getrunken.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "gehen → ist. essen, trinken → hat."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Gegenteile",
+       "anweisung": "Schreib das Gegenteil.",
+       "items": [
+        {
+         "text": "voll ↔ ___",
+         "loesung": [
+          "leer"
+         ]
+        },
+        {
+         "text": "langsam ↔ ___",
+         "loesung": [
+          "schnell"
+         ]
+        },
+        {
+         "text": "warm ↔ ___",
+         "loesung": [
+          "kalt"
+         ]
+        },
+        {
+         "text": "gesund ↔ ___",
+         "loesung": [
+          "krank"
+         ]
+        }
+       ],
+       "regel": "groß ↔ klein"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Bauch",
+         "Er ist in der Mitte vom Körper. Dort ist auch der Magen."
+        ],
+        [
+         "voll",
+         "nicht leer"
+        ],
+        [
+         "helfen",
+         "Danach ist es besser."
+        ],
+        [
+         "spazieren gehen",
+         "langsam zu Fuß gehen, zum Beispiel im Park"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was isst du am liebsten?",
+      "Was machst du nach einem großen Essen?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-27",
    "nachrichten": [
     {

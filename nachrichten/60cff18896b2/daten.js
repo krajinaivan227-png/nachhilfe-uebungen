@@ -4,6 +4,900 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-28",
+   "nachrichten": [
+    {
+     "kategorie": "Sport",
+     "titel": "Vierschanzentournee: Endlich springen auch die Frauen",
+     "text": "Heute beginnt in Oberstdorf eine besondere Vierschanzentournee: Zum ersten Mal dürfen auch die Skispringerinnen mitmachen. Bisher war der berühmte Wettbewerb, der in diesem Winter zum 75. Mal stattfindet, nur für Männer reserviert.\n\nDie Frauen haben jahrelang für diesen Schritt gekämpft. Die Deutsche Agnes Reisch sagt, dass sie nicht nur für sich selbst springt, sondern für alle, die sich dafür eingesetzt haben. Als große Favoritin gilt die Slowenin Nika Prevc, die im Gesamtweltcup deutlich führt.\n\nFür Österreich starten unter anderem Lisa Fettner und Hannah Wiegele. Julia Mühlbacher ist krank und verpasst deshalb den Auftakt. Von echter Gleichberechtigung kann man laut Medien noch nicht sprechen. Trotzdem ist die Vorfreude riesig.",
+     "vokabeln": [
+      {
+       "de": "der Wettbewerb",
+       "im_text": "Wettbewerb",
+       "erkl": "Viele machen mit, und die oder der Beste gewinnt."
+      },
+      {
+       "de": "stattfinden",
+       "im_text": "stattfindet",
+       "erkl": "zu einer bestimmten Zeit passieren (eine Veranstaltung)"
+      },
+      {
+       "de": "sich für etwas einsetzen",
+       "im_text": "eingesetzt",
+       "erkl": "viel tun, damit ein Ziel erreicht wird"
+      },
+      {
+       "de": "als Favoritin gelten",
+       "im_text": "gilt",
+       "erkl": "Viele glauben, dass diese Person gewinnt."
+      },
+      {
+       "de": "der Auftakt",
+       "im_text": "Auftakt",
+       "erkl": "der Beginn einer Veranstaltung"
+      },
+      {
+       "de": "die Gleichberechtigung",
+       "im_text": "Gleichberechtigung",
+       "erkl": "Alle haben die gleichen Rechte."
+      },
+      {
+       "de": "die Vorfreude",
+       "im_text": "Vorfreude",
+       "erkl": "Man freut sich schon vorher auf etwas."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was ist in diesem Jahr neu?",
+       "optionen": [
+        "Die Tournee findet im Sommer statt.",
+        "Die Frauen dürfen mitmachen.",
+        "Es gibt nur noch ein Springen."
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Nika Prevc kommt aus Slowenien.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Julia Mühlbacher springt heute in Oberstdorf mit.",
+       "richtig": false,
+       "erkl": "Sie ist krank und verpasst den Auftakt."
+      },
+      {
+       "typ": "offen",
+       "frage": "Für wen springt Agnes Reisch?",
+       "loesung": "für sich selbst und für alle, die sich dafür eingesetzt haben"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Futur mit „werden“",
+       "anweisung": "Schreib die richtige Form von „werden“.",
+       "items": [
+        {
+         "text": "Nika Prevc ___ wahrscheinlich weit springen.",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Viele Fans ___ das Springen im Fernsehen sehen.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "Ich ___ mir das Ergebnis am Abend ansehen.",
+         "loesung": [
+          "werde"
+         ]
+        },
+        {
+         "text": "___ ihr heute auch zuschauen?",
+         "loesung": [
+          "Werdet"
+         ]
+        }
+       ],
+       "regel": "Futur I = werden + Infinitiv am Satzende"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Reflexive Verben",
+       "anweisung": "Schreib das Reflexivpronomen.",
+       "items": [
+        {
+         "text": "Die Springerinnen freuen ___ auf den Auftakt.",
+         "loesung": [
+          "sich"
+         ]
+        },
+        {
+         "text": "Ich interessiere ___ für Wintersport.",
+         "loesung": [
+          "mich"
+         ]
+        },
+        {
+         "text": "Wir setzen ___ für Gleichberechtigung ein.",
+         "loesung": [
+          "uns"
+         ]
+        },
+        {
+         "text": "Freust du ___ auf das neue Jahr?",
+         "loesung": [
+          "dich"
+         ]
+        }
+       ],
+       "regel": "Akkusativ: mich, dich, sich, uns, euch, sich"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Wettbewerb",
+         "Viele machen mit, und die oder der Beste gewinnt."
+        ],
+        [
+         "stattfinden",
+         "zu einer bestimmten Zeit passieren (eine Veranstaltung)"
+        ],
+        [
+         "sich für etwas einsetzen",
+         "viel tun, damit ein Ziel erreicht wird"
+        ],
+        [
+         "als Favoritin gelten",
+         "Viele glauben, dass diese Person gewinnt."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Warum hat es wohl so lange gedauert, bis auch die Frauen mitmachen durften?",
+      "In welchen Bereichen fehlt die Gleichberechtigung noch?",
+      "Schaust du gern Sport im Fernsehen? Warum (nicht)?"
+     ]
+    },
+    {
+     "kategorie": "Alltag",
+     "titel": "Geschenk passt nicht? Diese Regeln gelten beim Umtausch",
+     "text": "Der Pullover ist zu groß, und das Buch steht schon im Regal: Nicht jedes Weihnachtsgeschenk ist ein Erfolg. Seit heute haben die Geschäfte wieder geöffnet, und viele Menschen in Österreich wollen ihre Geschenke umtauschen.\n\nWas viele nicht wissen: Wenn man etwas in einem Geschäft gekauft hat, gibt es kein gesetzliches Recht auf Umtausch. Viele Händler bieten ihn trotzdem freiwillig an. Oft bekommt man dann aber kein Geld, sondern nur einen Gutschein. Eine Expertin empfiehlt, schon vor dem Kauf zu fragen und sich die Antwort auf dem Kassenbon bestätigen zu lassen.\n\nBeim Einkauf im Internet ist es einfacher, denn dort hat man meistens 14 Tage Zeit. Für persönlich gestaltete Waren, zum Beispiel eine Tasse mit Namen, gilt das allerdings nicht.",
+     "vokabeln": [
+      {
+       "de": "umtauschen",
+       "im_text": "umtauschen",
+       "erkl": "etwas zurückgeben und dafür etwas anderes bekommen"
+      },
+      {
+       "de": "gesetzlich",
+       "im_text": "gesetzliches",
+       "erkl": "Es steht so im Gesetz."
+      },
+      {
+       "de": "der Händler",
+       "im_text": "Händler",
+       "erkl": "eine Person, die Waren verkauft"
+      },
+      {
+       "de": "freiwillig",
+       "im_text": "freiwillig",
+       "erkl": "Man tut es, obwohl man es nicht muss."
+      },
+      {
+       "de": "der Gutschein",
+       "im_text": "Gutschein",
+       "erkl": "ein Papier, mit dem man in einem Geschäft bezahlen kann"
+      },
+      {
+       "de": "der Kassenbon",
+       "im_text": "Kassenbon",
+       "erkl": "der Zettel, den man nach dem Bezahlen bekommt"
+      },
+      {
+       "de": "allerdings",
+       "im_text": "allerdings",
+       "erkl": "aber, jedoch"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was bekommt man beim Umtausch im Geschäft oft statt Geld?",
+       "optionen": [
+        "einen Gutschein",
+        "ein zweites Geschenk",
+        "einen Brief"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Jedes Geschäft muss Geschenke umtauschen.",
+       "richtig": false,
+       "erkl": "Es gibt im Geschäft kein gesetzliches Recht auf Umtausch."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Eine Tasse mit Namen kann man meistens nicht zurückgeben.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie viel Zeit hat man meistens beim Einkauf im Internet?",
+       "loesung": "14 Tage"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "wenn-Sätze",
+       "anweisung": "Schreib das Verb in der richtigen Form.",
+       "items": [
+        {
+         "text": "Wenn der Pullover zu groß ___, tausche ich ihn um. (sein)",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Wenn du den Kassenbon noch ___, ist der Umtausch leichter. (haben)",
+         "loesung": [
+          "hast"
+         ]
+        },
+        {
+         "text": "Wenn man online kauft, ___ man meistens 14 Tage Zeit. (haben)",
+         "loesung": [
+          "hat"
+         ]
+        },
+        {
+         "text": "Wenn mir ein Geschenk nicht gefällt, ___ ich es weiter. (schenken)",
+         "loesung": [
+          "schenke"
+         ]
+        }
+       ],
+       "regel": "Im wenn-Satz steht das Verb am Ende. Danach beginnt der Hauptsatz mit dem Verb."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (04.12. und 08.12.)",
+       "anweisung": "Schreib das Nomen mit -ung.",
+       "items": [
+        {
+         "text": "bestätigen → die ___",
+         "loesung": [
+          "Bestätigung"
+         ]
+        },
+        {
+         "text": "ankündigen → die ___",
+         "loesung": [
+          "Ankündigung"
+         ]
+        },
+        {
+         "text": "empfehlen → die ___",
+         "loesung": [
+          "Empfehlung"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (04.12. und 08.12.): Verb → Nomen auf -ung (immer „die“)"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "umtauschen",
+         "etwas zurückgeben und dafür etwas anderes bekommen"
+        ],
+        [
+         "gesetzlich",
+         "Es steht so im Gesetz."
+        ],
+        [
+         "der Händler",
+         "eine Person, die Waren verkauft"
+        ],
+        [
+         "freiwillig",
+         "Man tut es, obwohl man es nicht muss."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was machst du mit einem Geschenk, das dir nicht gefällt?",
+      "Soll man ehrlich sagen, dass ein Geschenk nicht passt?",
+      "Kaufst du lieber im Geschäft oder im Internet ein? Warum?"
+     ]
+    },
+    {
+     "kategorie": "Frankreich",
+     "titel": "Goldman bleibt der Liebling der Franzosen",
+     "text": "Seit mehr als 20 Jahren steht Jean-Jacques Goldman kaum noch auf der Bühne, und trotzdem lieben ihn die Franzosen. Im neuen Ranking der beliebtesten Persönlichkeiten, das eine Sonntagszeitung am Wochenende veröffentlicht hat, liegt der Sänger wieder auf Platz eins. Das ist ein Rekord: In 13 verschiedenen Jahren hat er die Liste schon angeführt.\n\nAuf dem zweiten Platz folgt Zinédine Zidane. Der Schwimmer Léon Marchand hat sich um neun Plätze verbessert und ist jetzt Dritter. Überhaupt sind Sportler sehr beliebt, denn auch Kylian Mbappé und Antoine Dupont gehören zu den ersten zehn.\n\nUnter den Politikern liegt Marine Le Pen auf Platz fünf am weitesten vorne. Für die Umfrage hat ein Institut im Dezember rund 1.000 Menschen befragt.",
+     "vokabeln": [
+      {
+       "de": "die Bühne",
+       "im_text": "Bühne",
+       "erkl": "Dort stehen Sänger oder Schauspieler vor dem Publikum."
+      },
+      {
+       "de": "beliebt",
+       "im_text": "beliebtesten",
+       "erkl": "Viele Menschen mögen diese Person."
+      },
+      {
+       "de": "die Persönlichkeit",
+       "im_text": "Persönlichkeiten",
+       "erkl": "hier: ein bekannter Mensch"
+      },
+      {
+       "de": "veröffentlichen",
+       "im_text": "veröffentlicht",
+       "erkl": "etwas in einer Zeitung oder im Internet zeigen, sodass alle es lesen können"
+      },
+      {
+       "de": "eine Liste anführen",
+       "im_text": "angeführt",
+       "erkl": "auf Platz eins stehen"
+      },
+      {
+       "de": "sich verbessern",
+       "im_text": "verbessert",
+       "erkl": "besser werden"
+      },
+      {
+       "de": "die Umfrage",
+       "im_text": "Umfrage",
+       "erkl": "Man stellt vielen Menschen die gleichen Fragen."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Auf welchem Platz liegt Léon Marchand?",
+       "optionen": [
+        "auf dem zweiten",
+        "auf dem neunten",
+        "auf dem dritten"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Goldman gibt noch jedes Jahr viele Konzerte.",
+       "richtig": false,
+       "erkl": "Er steht seit mehr als 20 Jahren kaum noch auf der Bühne."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Auch Sportler sind in Frankreich sehr beliebt.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Wer hat welchen Beruf?",
+       "paare": [
+        [
+         "Jean-Jacques Goldman",
+         "Sänger"
+        ],
+        [
+         "Léon Marchand",
+         "Schwimmer"
+        ],
+        [
+         "Marine Le Pen",
+         "Politikerin"
+        ]
+       ]
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie viele Menschen hat das Institut befragt?",
+       "loesung": "rund 1.000"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Partizip II",
+       "anweisung": "Schreib das Partizip.",
+       "items": [
+        {
+         "text": "Eine Zeitung hat die Liste ___. (veröffentlichen)",
+         "loesung": [
+          "veröffentlicht"
+         ]
+        },
+        {
+         "text": "Marchand hat sich stark ___. (verbessern)",
+         "loesung": [
+          "verbessert"
+         ]
+        },
+        {
+         "text": "Goldman hat die Liste oft ___. (anführen)",
+         "loesung": [
+          "angeführt"
+         ]
+        },
+        {
+         "text": "Das Institut hat viele Menschen ___. (befragen)",
+         "loesung": [
+          "befragt"
+         ]
+        }
+       ],
+       "regel": "Verben mit ver- oder be- haben kein ge-. Bei trennbaren Verben steht -ge- in der Mitte."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (08.12.): sich etwas vorstellen",
+       "anweisung": "Schreib das Reflexivpronomen im Dativ.",
+       "items": [
+        {
+         "text": "Ich kann ___ einen anderen Sieger kaum vorstellen.",
+         "loesung": [
+          "mir"
+         ]
+        },
+        {
+         "text": "Kannst du ___ ein Konzert mit Goldman vorstellen?",
+         "loesung": [
+          "dir"
+         ]
+        },
+        {
+         "text": "Wir können ___ Marchand gut auf Platz eins vorstellen.",
+         "loesung": [
+          "uns"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (08.12.): sich (Dativ) etwas vorstellen: mir, dir, sich, uns, euch, sich"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Bühne",
+         "Dort stehen Sänger oder Schauspieler vor dem Publikum."
+        ],
+        [
+         "beliebt",
+         "Viele Menschen mögen diese Person."
+        ],
+        [
+         "die Persönlichkeit",
+         "hier: ein bekannter Mensch"
+        ],
+        [
+         "veröffentlichen",
+         "etwas in einer Zeitung oder im Internet zeigen, sodass alle es lesen können"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welche bekannte Person bewunderst du? Warum?",
+      "Warum ist jemand beliebt, der fast nie im Fernsehen ist?",
+      "Was sagt so eine Liste über ein Land aus?"
+     ]
+    },
+    {
+     "kategorie": "Verkehr",
+     "titel": "Paris: Ein Teil der Linie RER B bleibt gesperrt",
+     "text": "Wer in Paris mit dem RER B in den Süden fahren will, braucht weiter Geduld. Zwischen den Stationen Antony und Le Guichet sind am Wochenende noch immer keine Züge gefahren. Der Grund ist ein Brand vom 19. Dezember in Massy-Palaiseau. Das Feuer hat viele Kabel zerstört, die für die Signale wichtig sind.\n\nEigentlich sollte die Strecke heute wieder öffnen. Am Samstag hat die Verkehrsgesellschaft RATP jedoch erklärt, dass der Schaden dafür zu groß ist. Einen neuen Termin hat sie noch nicht genannt.\n\nMehr als hundert Personen arbeiten Tag und Nacht an der Reparatur und müssen etwa 3.500 Leitungen prüfen. Wenn die Strecke wieder offen ist, werden die Züge zuerst seltener und langsamer fahren.",
+     "vokabeln": [
+      {
+       "de": "die Geduld",
+       "im_text": "Geduld",
+       "erkl": "Man kann ruhig warten."
+      },
+      {
+       "de": "der Brand",
+       "im_text": "Brand",
+       "erkl": "ein Feuer, das etwas kaputt macht"
+      },
+      {
+       "de": "zerstören",
+       "im_text": "zerstört",
+       "erkl": "etwas ganz kaputt machen"
+      },
+      {
+       "de": "die Strecke",
+       "im_text": "Strecke",
+       "erkl": "der Weg von einem Ort zum anderen, zum Beispiel für Züge"
+      },
+      {
+       "de": "der Schaden",
+       "im_text": "Schaden",
+       "erkl": "etwas ist kaputt, zum Beispiel nach einem Unfall"
+      },
+      {
+       "de": "die Leitung",
+       "im_text": "Leitungen",
+       "erkl": "ein Kabel, durch das zum Beispiel Strom fließt"
+      },
+      {
+       "de": "prüfen",
+       "im_text": "prüfen",
+       "erkl": "kontrollieren, ob etwas funktioniert"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Warum fahren auf einem Teil der Linie keine Züge?",
+       "optionen": [
+        "wegen eines Streiks",
+        "wegen eines Brandes",
+        "wegen des Schnees"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Es gibt schon einen neuen Termin für die Öffnung.",
+       "richtig": false,
+       "erkl": "Die RATP hat noch keinen Termin genannt."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Arbeiter reparieren auch in der Nacht.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie werden die Züge am Anfang fahren?",
+       "loesung": "seltener und langsamer"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Futur mit „werden“",
+       "anweisung": "Schreib die richtige Form von „werden“.",
+       "items": [
+        {
+         "text": "Die Züge ___ am Anfang langsamer fahren.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "Die Reparatur ___ noch dauern.",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Du ___ einen anderen Weg finden müssen.",
+         "loesung": [
+          "wirst"
+         ]
+        }
+       ],
+       "regel": "Futur I = werden + Infinitiv am Satzende"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (08.12.)",
+       "anweisung": "Schreib das fehlende Wort: ungeduldig, zurecht, selten, lohnt.",
+       "items": [
+        {
+         "text": "Viele Fahrgäste wollen nicht mehr warten. Sie sind ___.",
+         "loesung": [
+          "ungeduldig"
+         ]
+        },
+        {
+         "text": "Ich kenne die Stadt gut und finde mich ohne Plan ___.",
+         "loesung": [
+          "zurecht"
+         ]
+        },
+        {
+         "text": "So ein großer Schaden kommt nicht oft vor. Er ist ___.",
+         "loesung": [
+          "selten"
+         ]
+        },
+        {
+         "text": "Das Auto ist teurer, aber schneller. Vielleicht ___ es sich.",
+         "loesung": [
+          "lohnt"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (08.12.): ungeduldig, sich zurechtfinden, selten, sich lohnen"
+      },
+      {
+       "typ": "fehler",
+       "titel": "wenn-Sätze",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Wenn",
+          "der",
+          "Zug",
+          "kommt",
+          "zu",
+          "spät,",
+          "nehme",
+          "ich",
+          "den",
+          "Bus."
+         ],
+         "fehler": 3,
+         "korrektur": "Wenn der Zug zu spät kommt, nehme ich den Bus.",
+         "erkl": "Im wenn-Satz steht das Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Wenn",
+          "die",
+          "Strecke",
+          "offen",
+          "ist,",
+          "die",
+          "Fahrgäste",
+          "haben",
+          "Glück."
+         ],
+         "fehler": 7,
+         "korrektur": "Wenn die Strecke offen ist, haben die Fahrgäste Glück.",
+         "erkl": "Nach dem wenn-Satz kommt sofort das Verb."
+        }
+       ]
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Geduld",
+         "Man kann ruhig warten."
+        ],
+        [
+         "der Brand",
+         "ein Feuer, das etwas kaputt macht"
+        ],
+        [
+         "zerstören",
+         "etwas ganz kaputt machen"
+        ],
+        [
+         "die Strecke",
+         "der Weg von einem Ort zum anderen, zum Beispiel für Züge"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was machst du, wenn dein Zug nicht fährt?",
+      "Wie kommt man in deiner Stadt am besten von A nach B?",
+      "Soll man bei großen Problemen das Geld für das Ticket zurückbekommen?"
+     ]
+    },
+    {
+     "kategorie": "Justiz & Technik",
+     "titel": "Künstliche Intelligenz macht den Gerichten viel Arbeit",
+     "text": "Österreichs Gerichte haben ein neues Problem: Immer mehr Menschen lassen ihre Briefe an die Justiz von künstlicher Intelligenz schreiben. Mit einem Klick entstehen so Hunderte Seiten. Die Texte klingen zwar professionell, enthalten aber manchmal Fehler oder sogar erfundene Urteile. Deshalb müssen Menschen alles genau prüfen, und das kostet viel Zeit. Dabei fehlen schon jetzt rund 250 Richterinnen und Richter.\n\nIm September hat ein Gericht zum ersten Mal einen Mann bestraft, der in wenigen Monaten Hunderte Seiten mit KI-Texten geschickt hatte. Er muss 200 Euro zahlen.\n\nDie Technik kann der Justiz aber auch helfen, zum Beispiel beim Übersetzen. Das Ministerium hat eine eigene KI für die Gerichte angekündigt. Wann sie kommt, ist noch offen. Entscheiden werden weiterhin Menschen.",
+     "vokabeln": [
+      {
+       "de": "das Gericht",
+       "im_text": "Gerichte",
+       "erkl": "Dort entscheidet man, wer recht hat."
+      },
+      {
+       "de": "die Justiz",
+       "im_text": "Justiz",
+       "erkl": "alle Gerichte und Staatsanwälte eines Landes"
+      },
+      {
+       "de": "entstehen",
+       "im_text": "entstehen",
+       "erkl": "neu gemacht werden, beginnen zu existieren"
+      },
+      {
+       "de": "erfunden",
+       "im_text": "erfundene",
+       "erkl": "nicht wahr, nur ausgedacht"
+      },
+      {
+       "de": "das Urteil",
+       "im_text": "Urteile",
+       "erkl": "die Entscheidung eines Richters"
+      },
+      {
+       "de": "bestrafen",
+       "im_text": "bestraft",
+       "erkl": "jemand hat etwas Falsches getan und muss deshalb zum Beispiel zahlen"
+      },
+      {
+       "de": "ankündigen",
+       "im_text": "angekündigt",
+       "erkl": "vorher sagen, dass etwas kommt"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was ist das Problem mit vielen KI-Texten?",
+       "optionen": [
+        "Sie sind zu kurz.",
+        "Niemand kann sie lesen.",
+        "Sie enthalten manchmal erfundene Urteile."
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Mann muss 200 Euro zahlen.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "In Zukunft entscheidet nur noch die KI.",
+       "richtig": false,
+       "erkl": "Entscheiden werden weiterhin Menschen."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wobei kann die KI der Justiz helfen?",
+       "loesung": "zum Beispiel beim Übersetzen"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Partizip II",
+       "anweisung": "Schreib das Partizip.",
+       "items": [
+        {
+         "text": "Die KI hat ein Urteil ___. (erfinden)",
+         "loesung": [
+          "erfunden"
+         ]
+        },
+        {
+         "text": "Das Gericht hat einen Mann ___. (bestrafen)",
+         "loesung": [
+          "bestraft"
+         ]
+        },
+        {
+         "text": "Das Ministerium hat eine eigene KI ___. (ankündigen)",
+         "loesung": [
+          "angekündigt"
+         ]
+        },
+        {
+         "text": "Eine Richterin hat den Fall ___. (entscheiden)",
+         "loesung": [
+          "entschieden"
+         ]
+        }
+       ],
+       "regel": "Verben mit be-, ent- oder er- haben kein ge-. Bei „ankündigen“ steht -ge- in der Mitte."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wiederholung (04.12.)",
+       "anweisung": "Welches Wort passt?",
+       "items": [
+        {
+         "text": "Die KI wird viele Berufe verändern, aber sie kann nicht alle Menschen …",
+         "optionen": [
+          "ersetzen",
+          "bestätigen",
+          "vorstellen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Viele sehen in der neuen Technik einen großen …",
+         "optionen": [
+          "Vorsitzenden",
+          "Fortschritt",
+          "Gutschein"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Das Gegenteil von „stark“ ist …",
+         "optionen": [
+          "selten",
+          "offenbar",
+          "schwach"
+         ],
+         "richtig": 2
+        }
+       ],
+       "regel": "Wiederholung (04.12.): der Fortschritt, ersetzen, schwach"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Futur mit „werden“",
+       "anweisung": "Schreib die richtige Form von „werden“.",
+       "items": [
+        {
+         "text": "Die Gerichte ___ mehr Texte prüfen müssen.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "Die KI ___ beim Übersetzen helfen.",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Ich ___ meine Briefe weiter selbst schreiben.",
+         "loesung": [
+          "werde"
+         ]
+        }
+       ],
+       "regel": "Futur I = werden + Infinitiv am Satzende"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Gericht",
+         "Dort entscheidet man, wer recht hat."
+        ],
+        [
+         "die Justiz",
+         "alle Gerichte und Staatsanwälte eines Landes"
+        ],
+        [
+         "entstehen",
+         "neu gemacht werden, beginnen zu existieren"
+        ],
+        [
+         "erfunden",
+         "nicht wahr, nur ausgedacht"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Wofür benutzt du künstliche Intelligenz?",
+      "Soll man sagen müssen, dass ein Text von einer KI kommt?",
+      "Welche Berufe kann eine KI nie ersetzen? Warum?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-27",
    "nachrichten": [
     {
@@ -1665,995 +2559,6 @@ window.NACHRICHTEN = {
      "diskussion": [
       "Welche kuriose Nachricht aus Frankreich kennst du?",
       "Warum lesen Menschen gern solche Geschichten?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-20",
-   "nachrichten": [
-    {
-     "kategorie": "Welt",
-     "titel": "UNO ohne Chef? Die Suche nach Guterres' Nachfolge stockt",
-     "text": "Die Amtszeit von UN-Generalsekretär António Guterres endet am 31. Dezember. Eine Nachfolgerin oder ein Nachfolger ist aber noch nicht gefunden. Der Sicherheitsrat hat bereits elf Probeabstimmungen durchgeführt – ohne Ergebnis.\n\nDie meiste Unterstützung bekam bisher Rebeca Grynspan aus Costa Rica. Zwei der fünf ständigen Mitglieder, die ein Vetorecht haben, sind jedoch gegen sie.\n\nGuterres selbst hält nun eine Übergangslösung für wahrscheinlich. Nach Angaben von Diplomaten könnte eine erfahrene UN-Managerin aus Guyana, Catherine Pollard, die Organisation zunächst für etwa zwei Monate kommissarisch leiten. Entschieden ist das aber noch nicht: Auch die Generalversammlung müsste zustimmen. Die Zeit drängt, denn bis zum Jahresende bleiben nur noch wenige Tage.",
-     "vokabeln": [
-      {
-       "de": "die Amtszeit",
-       "im_text": "Amtszeit",
-       "erkl": "die Zeit, in der jemand ein offizielles Amt hat"
-      },
-      {
-       "de": "der Nachfolger / die Nachfolgerin",
-       "im_text": "Nachfolgerin",
-       "erkl": "die Person, die nach jemandem die Aufgabe übernimmt"
-      },
-      {
-       "de": "durchführen",
-       "im_text": "durchgeführt",
-       "erkl": "etwas machen, organisieren und zu Ende bringen"
-      },
-      {
-       "de": "ständig",
-       "im_text": "ständigen",
-       "erkl": "hier: immer dabei, nicht nur für eine bestimmte Zeit"
-      },
-      {
-       "de": "das Vetorecht",
-       "im_text": "Vetorecht",
-       "erkl": "das Recht, mit einem „Nein“ eine Entscheidung zu stoppen"
-      },
-      {
-       "de": "kommissarisch",
-       "im_text": "kommissarisch",
-       "erkl": "nur vorübergehend, bis es eine feste Lösung gibt"
-      },
-      {
-       "de": "zustimmen",
-       "im_text": "zustimmen",
-       "erkl": "Ja zu etwas sagen, einverstanden sein"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Probeabstimmungen gab es bisher?",
-       "optionen": [
-        "fünf",
-        "elf",
-        "zwei"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Rebeca Grynspan hat bisher die meiste Unterstützung bekommen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Catherine Pollard ist schon offiziell gewählt.",
-       "richtig": false,
-       "erkl": "Das ist noch nicht entschieden; sie wird nur von Diplomaten genannt."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wer müsste einer Übergangslösung außer dem Sicherheitsrat noch zustimmen?",
-       "loesung": "die Generalversammlung der UNO"
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Amtszeit",
-         "die Zeit, in der jemand ein offizielles Amt hat"
-        ],
-        [
-         "der Nachfolger / die Nachfolgerin",
-         "die Person, die nach jemandem die Aufgabe übernimmt"
-        ],
-        [
-         "durchführen",
-         "etwas machen, organisieren und zu Ende bringen"
-        ],
-        [
-         "ständig",
-         "hier: immer dabei, nicht nur für eine bestimmte Zeit"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Futur mit werden",
-       "anweisung": "Schreib „werden“ in der richtigen Form.",
-       "items": [
-        {
-         "text": "Wer ___ die UNO im Januar leiten?",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Ich glaube, die Länder ___ sich bald einigen.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "___ du die Nachrichten weiter verfolgen?",
-         "loesung": [
-          "Wirst"
-         ]
-        },
-        {
-         "text": "Wir ___ es im neuen Jahr erfahren.",
-         "loesung": [
-          "werden"
-         ]
-        }
-       ],
-       "regel": "Futur I: werden (konjugiert) + Infinitiv am Satzende: Wer wird die UNO leiten?"
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Schreib das Partizip II.",
-       "items": [
-        {
-         "text": "Eine Nachfolgerin ist noch nicht ___. (finden)",
-         "loesung": [
-          "gefunden"
-         ]
-        },
-        {
-         "text": "Entschieden ist noch nichts. – Der Rat hat noch nicht ___. (entscheiden)",
-         "loesung": [
-          "entschieden"
-         ]
-        },
-        {
-         "text": "Der Rat hat elf Abstimmungen ___. (durchführen)",
-         "loesung": [
-          "durchgeführt"
-         ]
-        },
-        {
-         "text": "Grynspan hat die meiste Unterstützung ___. (bekommen)",
-         "loesung": [
-          "bekommen"
-         ]
-        }
-       ],
-       "regel": "Partizip II: ge-…-t (regelmäßig), ge-…-en (unregelmäßig). Ohne ge- bei be-, er-, ver-, ent- und bei -ieren. Trennbar: an-ge-kündigt."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung (08.12.)",
-       "anweisung": "Schreib das passende Wort.",
-       "items": [
-        {
-         "text": "Die Lösung mit Pollard ist noch nicht offiziell ___. (bestätigen)",
-         "loesung": [
-          "bestätigt"
-         ]
-        },
-        {
-         "text": "Die UNO hat noch keine Entscheidung ___. (ankündigen)",
-         "loesung": [
-          "angekündigt"
-         ]
-        },
-        {
-         "text": "Die Länder können sich ___ nicht einigen. (anscheinend)",
-         "loesung": [
-          "offenbar"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (08.12.): bestätigen → bestätigt; ankündigen → angekündigt; offenbar = anscheinend."
-      }
-     ],
-     "diskussion": [
-      "Sollte das Vetorecht der fünf ständigen Mitglieder abgeschafft werden? Warum (nicht)?",
-      "Wäre es Zeit für die erste Frau an der Spitze der UNO?",
-      "Welche Rolle spielt die UNO heute noch?"
-     ]
-    },
-    {
-     "kategorie": "Europa",
-     "titel": "EU-Beitritt: Ukraine und Moldau verhandeln jetzt über alle Bereiche",
-     "text": "Die Ukraine und die Republik Moldau sind dem EU-Beitritt einen wichtigen Schritt nähergekommen. In dieser Woche hat die EU mit beiden Ländern die letzten noch fehlenden Verhandlungsbereiche eröffnet. Damit wird nun über alle Themen verhandelt, von der Justiz bis zur Landwirtschaft. Für beide Länder ist das ein wichtiges politisches Signal.\n\nMöglich wurde das, weil Ungarn sein Veto aufgegeben hat. Budapest hatte verlangt, dass die Rechte der ungarischen Minderheit in der Westukraine besser geschützt werden. Das ukrainische Parlament hat dazu inzwischen ein Gesetz beschlossen.\n\nMitglieder sind die beiden Länder damit aber noch nicht. Bis zum Beitritt müssen sie viele Reformen umsetzen, und am Ende müssen alle EU-Staaten zustimmen.",
-     "vokabeln": [
-      {
-       "de": "der Beitritt",
-       "im_text": "Beitritt",
-       "erkl": "der Moment, in dem man Mitglied einer Gruppe wird"
-      },
-      {
-       "de": "eröffnen",
-       "im_text": "eröffnet",
-       "erkl": "offiziell beginnen lassen"
-      },
-      {
-       "de": "verlangen",
-       "im_text": "verlangt",
-       "erkl": "deutlich sagen, dass man etwas haben will"
-      },
-      {
-       "de": "die Minderheit",
-       "im_text": "Minderheit",
-       "erkl": "eine kleine Gruppe in einem Land, zum Beispiel mit einer anderen Sprache"
-      },
-      {
-       "de": "schützen",
-       "im_text": "geschützt",
-       "erkl": "dafür sorgen, dass jemandem nichts passiert"
-      },
-      {
-       "de": "inzwischen",
-       "im_text": "inzwischen",
-       "erkl": "in der Zeit bis jetzt"
-      },
-      {
-       "de": "umsetzen",
-       "im_text": "umsetzen",
-       "erkl": "einen Plan in die Praxis bringen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Welches Land hat sein Veto aufgegeben?",
-       "optionen": [
-        "Österreich",
-        "Polen",
-        "Ungarn"
-       ],
-       "richtig": 2
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Ukraine und Moldau sind jetzt EU-Mitglieder.",
-       "richtig": false,
-       "erkl": "Sie verhandeln weiter; Mitglieder sind sie noch nicht."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Ungarn wollte mehr Schutz für die ungarische Minderheit in der Westukraine.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was muss passieren, bevor die beiden Länder Mitglied werden?",
-       "loesung": "Sie müssen viele Reformen umsetzen, und am Ende müssen alle EU-Staaten zustimmen."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Beitritt",
-         "der Moment, in dem man Mitglied einer Gruppe wird"
-        ],
-        [
-         "eröffnen",
-         "offiziell beginnen lassen"
-        ],
-        [
-         "verlangen",
-         "deutlich sagen, dass man etwas haben will"
-        ],
-        [
-         "die Minderheit",
-         "eine kleine Gruppe in einem Land, zum Beispiel mit einer anderen Sprache"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Reflexive Verben",
-       "anweisung": "Wähle das richtige Pronomen.",
-       "items": [
-        {
-         "text": "Die Länder haben … auf einen Weg geeinigt.",
-         "optionen": [
-          "sich",
-          "ihnen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich kann … gut vorstellen, dass die Ukraine bald Mitglied wird.",
-         "optionen": [
-          "mich",
-          "mir"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Freust du … über die Nachricht?",
-         "optionen": [
-          "dir",
-          "dich"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Wir interessieren … für Europa.",
-         "optionen": [
-          "uns",
-          "euch"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "sich (Dat.) etwas vorstellen = sich etwas denken → mir/dir. Sonst meistens Akkusativ: mich/dich/sich/uns/euch."
-      },
-      {
-       "typ": "fehler",
-       "titel": "wenn-Sätze",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Ungarn",
-          "sagt",
-          "Ja,",
-          "wenn",
-          "die",
-          "Minderheit",
-          "hat",
-          "mehr",
-          "Rechte."
-         ],
-         "fehler": 6,
-         "korrektur": "Ungarn sagt Ja, wenn die Minderheit mehr Rechte hat.",
-         "erkl": "Im wenn-Satz steht das konjugierte Verb am Ende. Steht der wenn-Satz vorne, kommt im Hauptsatz zuerst das Verb."
-        },
-        {
-         "woerter": [
-          "Die",
-          "Länder",
-          "werden",
-          "Mitglieder,",
-          "wenn",
-          "alle",
-          "Staaten",
-          "das",
-          "wollen",
-          "akzeptieren."
-         ],
-         "fehler": 8,
-         "korrektur": "Die Länder werden Mitglieder, wenn alle Staaten das akzeptieren wollen.",
-         "erkl": "Im wenn-Satz steht das Modalverb (wollen) ganz am Ende, nach dem Infinitiv."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung (08.12.)",
-       "anweisung": "Schreib das passende Wort.",
-       "items": [
-        {
-         "text": "Für einen EU-Beitritt braucht man viel ___. (man kann lange warten)",
-         "loesung": [
-          "Geduld"
-         ]
-        },
-        {
-         "text": "Viele Menschen in der Ukraine sind ___. Sie wollen schnell Mitglied werden. (Gegenteil von „geduldig“)",
-         "loesung": [
-          "ungeduldig"
-         ]
-        },
-        {
-         "text": "Die Reformen ___ sich langfristig. (sich lohnen)",
-         "loesung": [
-          "lohnen"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (08.12.): die Geduld – geduldig – ungeduldig; sich lohnen."
-      }
-     ],
-     "diskussion": [
-      "Sollte die EU weiter wachsen? Welche Chancen und Risiken siehst du?",
-      "Wie wichtig ist der Schutz von Minderheiten in einem Staat?",
-      "Was weißt du über Moldau?"
-     ]
-    },
-    {
-     "kategorie": "Kunst",
-     "titel": "Belgien trauert um den Comic-Zeichner François Walthéry",
-     "text": "Der belgische Comic-Zeichner François Walthéry ist am Samstag im Alter von 80 Jahren in Lüttich gestorben. Das teilten seine Familie und sein Verlag Dupuis mit. Eine Todesursache wurde nicht genannt.\n\nBerühmt wurde Walthéry vor allem mit der Serie „Natacha“, die er gemeinsam mit dem Autor Gos erfunden hat. Die Heldin ist eine selbstbewusste Stewardess, die um die Welt reist und gefährliche Abenteuer erlebt. Das erste Album erschien 1971, der 24. Band kam 2025 zum 55. Geburtstag der Figur heraus.\n\nWalthéry gilt als wichtiger Vertreter der sogenannten Schule von Marcinelle, eines typisch belgischen Comic-Stils. Sein Verlag würdigte ihn als einen seiner treuesten Zeichner.",
-     "vokabeln": [
-      {
-       "de": "der Verlag",
-       "im_text": "Verlag",
-       "erkl": "eine Firma, die Bücher oder Comics herausgibt"
-      },
-      {
-       "de": "die Todesursache",
-       "im_text": "Todesursache",
-       "erkl": "der Grund, warum jemand gestorben ist"
-      },
-      {
-       "de": "die Heldin",
-       "im_text": "Heldin",
-       "erkl": "die wichtigste, mutige Figur in einer Geschichte"
-      },
-      {
-       "de": "selbstbewusst",
-       "im_text": "selbstbewusste",
-       "erkl": "sicher, mit Vertrauen in sich selbst"
-      },
-      {
-       "de": "der Vertreter",
-       "im_text": "Vertreter",
-       "erkl": "hier: eine typische Person für eine Gruppe oder einen Stil"
-      },
-      {
-       "de": "würdigen",
-       "im_text": "würdigte",
-       "erkl": "öffentlich sagen, wie wichtig jemand oder etwas war"
-      },
-      {
-       "de": "treu",
-       "im_text": "treuesten",
-       "erkl": "immer dabei, zuverlässig"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Welchen Beruf hat die Comic-Figur Natacha?",
-       "optionen": [
-        "Pilotin",
-        "Stewardess",
-        "Journalistin"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Verlag hat die Todesursache genannt.",
-       "richtig": false,
-       "erkl": "Eine Todesursache wurde nicht genannt."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der 24. Band von „Natacha“ ist 2025 erschienen.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was ist die „Schule von Marcinelle“?",
-       "loesung": "ein typisch belgischer Comic-Stil"
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Verlag",
-         "eine Firma, die Bücher oder Comics herausgibt"
-        ],
-        [
-         "die Todesursache",
-         "der Grund, warum jemand gestorben ist"
-        ],
-        [
-         "die Heldin",
-         "die wichtigste, mutige Figur in einer Geschichte"
-        ],
-        [
-         "selbstbewusst",
-         "sicher, mit Vertrauen in sich selbst"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Schreib das Partizip II.",
-       "items": [
-        {
-         "text": "Walthéry ist am Samstag ___. (sterben)",
-         "loesung": [
-          "gestorben"
-         ]
-        },
-        {
-         "text": "Er hat Natacha zusammen mit Gos ___. (erfinden)",
-         "loesung": [
-          "erfunden"
-         ]
-        },
-        {
-         "text": "Das erste Album ist 1971 ___. (erscheinen)",
-         "loesung": [
-          "erschienen"
-         ]
-        },
-        {
-         "text": "Der Verlag hat keine Todesursache ___. (nennen)",
-         "loesung": [
-          "genannt"
-         ]
-        },
-        {
-         "text": "Die Familie hat den Tod ___. (mitteilen)",
-         "loesung": [
-          "mitgeteilt"
-         ]
-        }
-       ],
-       "regel": "Partizip II: ge-…-t (regelmäßig), ge-…-en (unregelmäßig). Ohne ge- bei be-, er-, ver-, ent- und bei -ieren. Trennbar: an-ge-kündigt."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wiederholung (08.12.): sich vorstellen",
-       "anweisung": "Wähle das richtige Pronomen.",
-       "items": [
-        {
-         "text": "Ich kann … gut vorstellen, wie Natacha um die Welt fliegt.",
-         "optionen": [
-          "mich",
-          "mir"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Kannst du … ein Leben ohne Comics vorstellen?",
-         "optionen": [
-          "dir",
-          "dich"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Darf ich … vorstellen? Ich heiße Eugenie.",
-         "optionen": [
-          "mich",
-          "mir"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (08.12.): sich (Dat.) etwas vorstellen = sich etwas denken (mir/dir). sich (Akk.) vorstellen = seinen Namen sagen (mich/dich)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Futur mit werden",
-       "anweisung": "Schreib „werden“ in der richtigen Form.",
-       "items": [
-        {
-         "text": "Die Fans ___ ihn nie vergessen.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "___ du jetzt ein Natacha-Album lesen?",
-         "loesung": [
-          "Wirst"
-         ]
-        },
-        {
-         "text": "Ich ___ mir die Bilder in einer Ausstellung ansehen.",
-         "loesung": [
-          "werde"
-         ]
-        }
-       ],
-       "regel": "Futur I: werden (konjugiert) + Infinitiv am Satzende: Wer wird die UNO leiten?"
-      }
-     ],
-     "diskussion": [
-      "Sind Comics für dich Kunst? Warum (nicht)?",
-      "Welche Comics oder Zeichner aus Frankreich oder Belgien kennst du?",
-      "Sollte es mehr Museen für Comics geben?"
-     ]
-    },
-    {
-     "kategorie": "Verkehr",
-     "titel": "Weihnachtsreisewelle: Staus auf der Autobahn, volle Züge",
-     "text": "In Deutschland hat die große Reisewelle vor Weihnachten begonnen. In Hamburg, Mecklenburg-Vorpommern, dem Saarland, Sachsen-Anhalt und Schleswig-Holstein war am Freitag der letzte Schultag; die übrigen Bundesländer folgen am Mittwoch.\n\nDer ADAC hatte für Freitag und Samstag die größte Staugefahr vorhergesagt, am Sonntag sollte es deutlich ruhiger werden. Auch auf den Routen in den Süden ist Geduld gefragt: Auf der Brenner-, der Tauern- und der Gotthardroute kommt es immer wieder zu Staus, auf der Brennerautobahn unter anderem wegen einer Baustelle an der Luegbrücke in Tirol.\n\nDie Deutsche Bahn rechnet mit den meisten Fahrgästen am 22. und 23. Dezember. Besonders gefragt sind Verbindungen zwischen den großen Städten.",
-     "vokabeln": [
-      {
-       "de": "die Reisewelle",
-       "im_text": "Reisewelle",
-       "erkl": "eine Zeit, in der sehr viele Menschen gleichzeitig verreisen"
-      },
-      {
-       "de": "übrig",
-       "im_text": "übrigen",
-       "erkl": "die anderen, die noch bleiben"
-      },
-      {
-       "de": "die Staugefahr",
-       "im_text": "Staugefahr",
-       "erkl": "die Möglichkeit, dass es viele Staus gibt"
-      },
-      {
-       "de": "vorhersagen",
-       "im_text": "vorhergesagt",
-       "erkl": "sagen, was in der Zukunft passieren wird"
-      },
-      {
-       "de": "die Baustelle",
-       "im_text": "Baustelle",
-       "erkl": "ein Ort, an dem gebaut oder repariert wird"
-      },
-      {
-       "de": "rechnen mit",
-       "im_text": "rechnet mit",
-       "erkl": "erwarten"
-      },
-      {
-       "de": "die Verbindung",
-       "im_text": "Verbindungen",
-       "erkl": "hier: eine Zugfahrt von einem Ort zu einem anderen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Für welche Tage hatte der ADAC die größte Staugefahr vorhergesagt?",
-       "optionen": [
-        "Freitag und Samstag",
-        "Sonntag und Montag",
-        "22. und 23. Dezember"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "In allen Bundesländern beginnen die Ferien am Mittwoch.",
-       "richtig": false,
-       "erkl": "In fünf Bundesländern war schon am Freitag der letzte Schultag."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Auf der Brennerautobahn gibt es eine Baustelle an der Luegbrücke.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Welche Zugverbindungen sind besonders gefragt?",
-       "loesung": "Verbindungen zwischen den großen Städten"
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Reisewelle",
-         "eine Zeit, in der sehr viele Menschen gleichzeitig verreisen"
-        ],
-        [
-         "übrig",
-         "die anderen, die noch bleiben"
-        ],
-        [
-         "die Staugefahr",
-         "die Möglichkeit, dass es viele Staus gibt"
-        ],
-        [
-         "vorhersagen",
-         "sagen, was in der Zukunft passieren wird"
-        ]
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "wenn-Sätze",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Ich",
-          "nehme",
-          "den",
-          "Zug,",
-          "wenn",
-          "die",
-          "Autobahn",
-          "ist",
-          "voll."
-         ],
-         "fehler": 7,
-         "korrektur": "Ich nehme den Zug, wenn die Autobahn voll ist.",
-         "erkl": "Im wenn-Satz steht das konjugierte Verb am Ende. Steht der wenn-Satz vorne, kommt im Hauptsatz zuerst das Verb."
-        },
-        {
-         "woerter": [
-          "Wenn",
-          "ich",
-          "fahre",
-          "nach",
-          "Tirol,",
-          "nehme",
-          "ich",
-          "den",
-          "Zug."
-         ],
-         "fehler": 2,
-         "korrektur": "Wenn ich nach Tirol fahre, nehme ich den Zug.",
-         "erkl": "Im wenn-Satz steht das konjugierte Verb am Ende. Steht der wenn-Satz vorne, kommt im Hauptsatz zuerst das Verb."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Schreib das Partizip II.",
-       "items": [
-        {
-         "text": "Die Reisewelle hat ___. (beginnen)",
-         "loesung": [
-          "begonnen"
-         ]
-        },
-        {
-         "text": "Der ADAC hat viele Staus ___. (vorhersagen)",
-         "loesung": [
-          "vorhergesagt"
-         ]
-        },
-        {
-         "text": "Viele Familien sind zu Verwandten ___. (fahren)",
-         "loesung": [
-          "gefahren"
-         ]
-        },
-        {
-         "text": "Ich habe meinen Sitzplatz ___. (reservieren)",
-         "loesung": [
-          "reserviert"
-         ]
-        }
-       ],
-       "regel": "Partizip II: ge-…-t (regelmäßig), ge-…-en (unregelmäßig). Ohne ge- bei be-, er-, ver-, ent- und bei -ieren. Trennbar: an-ge-kündigt."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung (08.12.)",
-       "anweisung": "Schreib das passende Wort.",
-       "items": [
-        {
-         "text": "In einer fremden Stadt ___ ich mich schnell zurecht. (sich zurechtfinden)",
-         "loesung": [
-          "finde"
-         ]
-        },
-        {
-         "text": "Im Stau braucht man viel ___.",
-         "loesung": [
-          "Geduld"
-         ]
-        },
-        {
-         "text": "Ich fahre früh los, ___ den Stau zu vermeiden.",
-         "loesung": [
-          "um"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (08.12.): sich zurechtfinden (ich finde mich zurecht); die Geduld; um … zu (Ziel)."
-      }
-     ],
-     "diskussion": [
-      "Reist du in der Weihnachtszeit? Wie vermeidest du Stress?",
-      "Sollten Schulferien in allen Regionen gleichzeitig beginnen? Warum (nicht)?",
-      "Wie könnten Städte den Verkehr in der Weihnachtszeit besser organisieren?"
-     ]
-    },
-    {
-     "kategorie": "Natur",
-     "titel": "Wintersonnenwende: Ab Dienstag wird es wieder heller",
-     "text": "Morgen, am Montag, ist der kürzeste Tag des Jahres. Um 21:50 Uhr mitteleuropäischer Zeit erreicht die Sonne ihren südlichsten Punkt – damit beginnt der astronomische Winter. Auf der Nordhalbkugel steht die Sonne mittags so tief wie an keinem anderen Tag.\n\nIn Wien geht die Sonne morgen gegen 7:42 Uhr auf und schon um 16:02 Uhr unter. Das ergibt nur etwa acht Stunden und zwanzig Minuten Tageslicht; im Juni ist es fast doppelt so viel.\n\nInteressant ist: Abends wird es schon seit einigen Tagen wieder etwas später dunkel. Die frühesten Sonnenuntergänge gibt es nämlich schon Mitte Dezember. Ab Dienstag werden die Tage insgesamt wieder länger, zunächst nur um Sekunden, im Januar dann um mehrere Minuten pro Tag.",
-     "vokabeln": [
-      {
-       "de": "erreichen",
-       "im_text": "erreicht",
-       "erkl": "an einen Punkt oder ein Ziel kommen"
-      },
-      {
-       "de": "tief",
-       "im_text": "tief",
-       "erkl": "weit unten"
-      },
-      {
-       "de": "ergeben",
-       "im_text": "ergibt",
-       "erkl": "als Resultat haben"
-      },
-      {
-       "de": "das Tageslicht",
-       "im_text": "Tageslicht",
-       "erkl": "das Licht der Sonne am Tag"
-      },
-      {
-       "de": "der Sonnenuntergang",
-       "im_text": "Sonnenuntergänge",
-       "erkl": "der Moment, in dem die Sonne verschwindet"
-      },
-      {
-       "de": "insgesamt",
-       "im_text": "insgesamt",
-       "erkl": "alles zusammen betrachtet"
-      },
-      {
-       "de": "zunächst",
-       "im_text": "zunächst",
-       "erkl": "zuerst, am Anfang"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann beginnt der astronomische Winter?",
-       "optionen": [
-        "am Sonntag um 16:02 Uhr",
-        "am Montag um 21:50 Uhr",
-        "am Dienstag um 7:42 Uhr"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im Juni gibt es in Wien fast doppelt so viel Tageslicht wie morgen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Abende werden erst ab Januar wieder heller.",
-       "richtig": false,
-       "erkl": "Die frühesten Sonnenuntergänge gibt es schon Mitte Dezember; seitdem wird es abends etwas später dunkel."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie verändern sich die Tage ab Dienstag?",
-       "loesung": "Sie werden wieder länger, zuerst nur um Sekunden, im Januar um mehrere Minuten pro Tag."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "erreichen",
-         "an einen Punkt oder ein Ziel kommen"
-        ],
-        [
-         "tief",
-         "weit unten"
-        ],
-        [
-         "ergeben",
-         "als Resultat haben"
-        ],
-        [
-         "das Tageslicht",
-         "das Licht der Sonne am Tag"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Futur mit werden",
-       "anweisung": "Schreib „werden“ in der richtigen Form.",
-       "items": [
-        {
-         "text": "Im Januar ___ die Tage um mehrere Minuten länger werden.",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "Ich ___ morgen den kürzesten Tag genießen.",
-         "loesung": [
-          "werde"
-         ]
-        },
-        {
-         "text": "Wann ___ die Sonne morgen untergehen?",
-         "loesung": [
-          "wird"
-         ]
-        }
-       ],
-       "regel": "Futur I: werden (konjugiert) + Infinitiv am Satzende: Wer wird die UNO leiten?"
-      },
-      {
-       "typ": "fehler",
-       "titel": "wenn-Sätze",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Wenn",
-          "es",
-          "ist",
-          "dunkel,",
-          "zünde",
-          "ich",
-          "Kerzen",
-          "an."
-         ],
-         "fehler": 2,
-         "korrektur": "Wenn es dunkel ist, zünde ich Kerzen an.",
-         "erkl": "Im wenn-Satz steht das konjugierte Verb am Ende. Steht der wenn-Satz vorne, kommt im Hauptsatz zuerst das Verb."
-        },
-        {
-         "woerter": [
-          "Ich",
-          "gehe",
-          "spazieren,",
-          "wenn",
-          "die",
-          "Sonne",
-          "scheint",
-          "mittags."
-         ],
-         "fehler": 6,
-         "korrektur": "Ich gehe spazieren, wenn die Sonne mittags scheint.",
-         "erkl": "Im wenn-Satz steht das konjugierte Verb am Ende. Steht der wenn-Satz vorne, kommt im Hauptsatz zuerst das Verb."
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Reflexive Verben",
-       "anweisung": "Wähle das richtige Pronomen.",
-       "items": [
-        {
-         "text": "Im Winter fühle ich … oft müde.",
-         "optionen": [
-          "mich",
-          "mir"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wir freuen … auf längere Tage.",
-         "optionen": [
-          "euch",
-          "uns"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Kannst du … einen Winter ohne Licht vorstellen?",
-         "optionen": [
-          "dir",
-          "dich"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "sich (Dat.) etwas vorstellen = sich etwas denken → mir/dir. Sonst meistens Akkusativ: mich/dich/sich/uns/euch."
-      }
-     ],
-     "diskussion": [
-      "Wie wirkt sich die Dunkelheit im Winter auf deine Stimmung aus?",
-      "Welche Traditionen rund um Licht im Winter kennst du?",
-      "Würdest du gern in einem Land leben, in dem es im Winter fast immer dunkel ist?"
      ]
     }
    ]

@@ -4,6 +4,754 @@ window.NACHRICHTEN = {
  "spiel": true,
  "tage": [
   {
+   "datum": "2026-12-28",
+   "nachrichten": [
+    {
+     "kategorie": "Tiere",
+     "titel": "Hunde schlafen am Flughafen",
+     "text": "Bald ist Silvester! Dann gibt es viel Feuerwerk. Das ist sehr laut und viele Hunde haben Angst.\n\nAber am Flughafen ist es ruhig, denn dort ist Feuerwerk verboten. Darum schlafen viele Hunde dort im Hotel. In Zürich kommen etwa 200 Hunde in zwei Hotels! Im Zimmer gibt es ein Bett für den Hund. Die Familie ist auch da.",
+     "vokabeln": [
+      {
+       "de": "Silvester",
+       "im_text": "Silvester",
+       "erkl": "der letzte Tag im Jahr"
+      },
+      {
+       "de": "das Feuerwerk",
+       "im_text": "Feuerwerk",
+       "erkl": "bunte Lichter am Himmel, sie machen „Bumm“"
+      },
+      {
+       "de": "der Hund",
+       "im_text": "Hunde",
+       "erkl": "ein Tier, es macht „Wau, wau“"
+      },
+      {
+       "de": "der Flughafen",
+       "im_text": "Flughafen",
+       "erkl": "Dort sind viele Flugzeuge."
+      },
+      {
+       "de": "ruhig",
+       "im_text": "ruhig",
+       "erkl": "nicht laut"
+      },
+      {
+       "de": "verboten",
+       "im_text": "verboten",
+       "erkl": "Das darf man nicht."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo schlafen die Hunde?",
+       "optionen": [
+        "in der Schule",
+        "im Hotel am Flughafen",
+        "im Flugzeug"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Feuerwerk ist sehr laut.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Am Flughafen ist Feuerwerk erlaubt.",
+       "richtig": false,
+       "erkl": "Dort ist Feuerwerk verboten."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie viele Hunde kommen in Zürich?",
+       "loesung": "etwa 200"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Verboten oder erlaubt?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Feuerwerk am Flughafen: Das ist …",
+         "optionen": [
+          "verboten",
+          "erlaubt"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Mit dem Hund im Hotel schlafen: Das ist dort …",
+         "optionen": [
+          "verboten",
+          "erlaubt"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Bei Rot über die Straße gehen: Das ist …",
+         "optionen": [
+          "erlaubt",
+          "verboten"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "verbieten → verboten = Das darf man nicht."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (20.12.)",
+       "anweisung": "Schreib das Wort: Flugzeug, Flughafen, fliege.",
+       "items": [
+        {
+         "text": "Das ___ ist am Himmel.",
+         "loesung": [
+          "Flugzeug"
+         ]
+        },
+        {
+         "text": "Ich ___ in ein anderes Land.",
+         "loesung": [
+          "fliege"
+         ]
+        },
+        {
+         "text": "Am ___ gibt es viele Flugzeuge.",
+         "loesung": [
+          "Flughafen"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (20.12.): das Flugzeug, der Flughafen, fliegen"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "Silvester",
+         "der letzte Tag im Jahr"
+        ],
+        [
+         "das Feuerwerk",
+         "bunte Lichter am Himmel, sie machen „Bumm“"
+        ],
+        [
+         "der Hund",
+         "ein Tier, es macht „Wau, wau“"
+        ],
+        [
+         "der Flughafen",
+         "Dort sind viele Flugzeuge."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Magst du Feuerwerk?",
+      "Was machst du zu Silvester?"
+     ]
+    },
+    {
+     "kategorie": "Tiere",
+     "titel": "Ein Geschenk für die Nasenbären",
+     "text": "Im Zoo von Debrecen in Ungarn gibt es Geschenke für die Tiere. Am Sonntag haben die Nasenbären eine Box bekommen. Sie möchten die Box öffnen. Das ist nicht leicht!\n\nNasenbären kommen aus Südamerika. Sie haben eine lange Nase. Damit suchen sie im Wald ihr Essen. Die Besucher im Zoo finden das lustig.",
+     "vokabeln": [
+      {
+       "de": "der Zoo",
+       "im_text": "Zoo",
+       "erkl": "Dort kann man viele Tiere sehen."
+      },
+      {
+       "de": "das Geschenk",
+       "im_text": "Geschenke",
+       "erkl": "Das bekommst du zum Geburtstag."
+      },
+      {
+       "de": "öffnen",
+       "im_text": "öffnen",
+       "erkl": "aufmachen"
+      },
+      {
+       "de": "die Nase",
+       "im_text": "Nase",
+       "erkl": "Sie ist im Gesicht. Man riecht damit."
+      },
+      {
+       "de": "der Wald",
+       "im_text": "Wald",
+       "erkl": "Dort stehen viele Bäume."
+      },
+      {
+       "de": "lustig",
+       "im_text": "lustig",
+       "erkl": "Man muss lachen."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was haben die Nasenbären bekommen?",
+       "optionen": [
+        "eine Box",
+        "einen Ball",
+        "ein Bett"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Nasenbären haben eine lange Nase.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Zoo ist in Wien.",
+       "richtig": false,
+       "erkl": "Der Zoo ist in Ungarn."
+      },
+      {
+       "typ": "offen",
+       "frage": "Woher kommen Nasenbären?",
+       "loesung": "aus Südamerika"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wochentage",
+       "anweisung": "Schreib den Tag.",
+       "items": [
+        {
+         "text": "Gestern war Sonntag. Heute ist ___.",
+         "loesung": [
+          "Montag"
+         ]
+        },
+        {
+         "text": "Vor Mittwoch kommt ___.",
+         "loesung": [
+          "Dienstag"
+         ]
+        },
+        {
+         "text": "Nach Mittwoch kommt ___.",
+         "loesung": [
+          "Donnerstag"
+         ]
+        }
+       ],
+       "regel": "Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (20.12.): besuchen",
+       "anweisung": "Schreib das Wort: besuche, Besuch, besucht.",
+       "items": [
+        {
+         "text": "Ich ___ den Zoo.",
+         "loesung": [
+          "besuche"
+         ]
+        },
+        {
+         "text": "Der ___ im Zoo war toll.",
+         "loesung": [
+          "Besuch"
+         ]
+        },
+        {
+         "text": "Ich habe den Zoo oft ___.",
+         "loesung": [
+          "besucht"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (20.12.): besuchen → der Besuch"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Zoo",
+         "Dort kann man viele Tiere sehen."
+        ],
+        [
+         "das Geschenk",
+         "Das bekommst du zum Geburtstag."
+        ],
+        [
+         "öffnen",
+         "aufmachen"
+        ],
+        [
+         "die Nase",
+         "Sie ist im Gesicht. Man riecht damit."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was ist wohl in der Box?",
+      "Welches Tier möchtest du im Zoo besuchen?"
+     ]
+    },
+    {
+     "kategorie": "Berge & Schnee",
+     "titel": "Ein Dorf nur aus Schnee",
+     "text": "In den Bergen in Vorarlberg gibt es jetzt ein Dorf aus Schnee! Künstler haben Häuser, eine Kirche und eine Bühne gebaut. Alles ist aus Schnee.\n\nSeit heute ist das Dorf offen. Kinder können dort klettern und rutschen. Im Frühling ist es warm. Dann ist das Dorf wieder weg. Also schnell hin!",
+     "vokabeln": [
+      {
+       "de": "der Berg",
+       "im_text": "Bergen",
+       "erkl": "Er ist sehr hoch. Oben liegt oft Schnee."
+      },
+      {
+       "de": "das Dorf",
+       "im_text": "Dorf",
+       "erkl": "Es ist kleiner als eine Stadt."
+      },
+      {
+       "de": "bauen",
+       "im_text": "gebaut",
+       "erkl": "zum Beispiel ein Haus machen"
+      },
+      {
+       "de": "klettern",
+       "im_text": "klettern",
+       "erkl": "mit Händen und Füßen nach oben gehen"
+      },
+      {
+       "de": "rutschen",
+       "im_text": "rutschen",
+       "erkl": "schnell nach unten gleiten, zum Beispiel am Spielplatz"
+      },
+      {
+       "de": "der Frühling",
+       "im_text": "Frühling",
+       "erkl": "Er kommt nach dem Winter."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Woraus ist das Dorf?",
+       "optionen": [
+        "aus Holz",
+        "aus Lego",
+        "aus Schnee"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Kinder können dort rutschen.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Dorf ist auch im Sommer da.",
+       "richtig": false,
+       "erkl": "Im Frühling ist es warm. Dann ist das Dorf weg."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was haben die Künstler gebaut?",
+       "loesung": "Häuser, eine Kirche und eine Bühne"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "nah oder weit?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Die Rutsche ist neben mir. Sie ist …",
+         "optionen": [
+          "nah",
+          "weit"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich fahre fünf Stunden zum Dorf. Das Dorf ist …",
+         "optionen": [
+          "nah",
+          "weit"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Meine Nase ist in meinem Gesicht. Sie ist …",
+         "optionen": [
+          "weit",
+          "nah"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "nah ↔ weit"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (22.12. und 15.12.)",
+       "anweisung": "Schreib das Wort: wahrscheinlich, riesig, tief.",
+       "items": [
+        {
+         "text": "Ein Berg ist nicht klein. Er ist ___.",
+         "loesung": [
+          "riesig"
+         ]
+        },
+        {
+         "text": "Es ist kalt und grau. Morgen schneit es ___.",
+         "loesung": [
+          "wahrscheinlich"
+         ]
+        },
+        {
+         "text": "Meine Füße sind ganz im Schnee. Der Schnee ist ___.",
+         "loesung": [
+          "tief"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (22.12. und 15.12.): wahrscheinlich, tief, riesig"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Berg",
+         "Er ist sehr hoch. Oben liegt oft Schnee."
+        ],
+        [
+         "das Dorf",
+         "Es ist kleiner als eine Stadt."
+        ],
+        [
+         "bauen",
+         "zum Beispiel ein Haus machen"
+        ],
+        [
+         "klettern",
+         "mit Händen und Füßen nach oben gehen"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was möchtest du aus Schnee bauen?",
+      "Was machst du gern in den Bergen?"
+     ]
+    },
+    {
+     "kategorie": "Wien",
+     "titel": "Tschüss, Christbaum!",
+     "text": "Weihnachten ist vorbei. Was macht man in Wien mit dem Christbaum? Ab heute kann man ihn wegbringen. Es gibt fast 600 Plätze in der Stadt.\n\nEin großes Auto holt die Bäume. Dann verbrennt man sie. Das macht Strom und Wärme für viele Wohnungen in Wien. Aber zuerst muss der Schmuck weg: Kugeln, Sterne und Lichter!",
+     "vokabeln": [
+      {
+       "de": "der Christbaum",
+       "im_text": "Christbaum",
+       "erkl": "Er steht zu Weihnachten im Zimmer."
+      },
+      {
+       "de": "wegbringen",
+       "im_text": "wegbringen",
+       "erkl": "etwas nehmen und an einen anderen Ort bringen"
+      },
+      {
+       "de": "die Stadt",
+       "im_text": "Stadt",
+       "erkl": "zum Beispiel Wien oder Paris"
+      },
+      {
+       "de": "der Strom",
+       "im_text": "Strom",
+       "erkl": "Die Lampe und der Computer brauchen ihn."
+      },
+      {
+       "de": "die Wärme",
+       "im_text": "Wärme",
+       "erkl": "Es ist nicht kalt."
+      },
+      {
+       "de": "die Kugel",
+       "im_text": "Kugeln",
+       "erkl": "Sie ist rund und hängt am Christbaum."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele Plätze gibt es in Wien?",
+       "optionen": [
+        "fast 60",
+        "fast 600",
+        "fast 6.000"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Schmuck darf am Baum bleiben.",
+       "richtig": false,
+       "erkl": "Zuerst muss der Schmuck weg."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Aus den Bäumen macht man Strom.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wer holt die Bäume?",
+       "loesung": "ein großes Auto"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "sich entspannen",
+       "anweisung": "Schreib das Wort: mich, dich oder sich.",
+       "items": [
+        {
+         "text": "Nach Weihnachten entspanne ich ___.",
+         "loesung": [
+          "mich"
+         ]
+        },
+        {
+         "text": "Entspannst du ___ auch?",
+         "loesung": [
+          "dich"
+         ]
+        },
+        {
+         "text": "Mama entspannt ___ auf dem Sofa.",
+         "loesung": [
+          "sich"
+         ]
+        }
+       ],
+       "regel": "ich entspanne mich, du entspannst dich, er/sie entspannt sich"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (15.12.)",
+       "anweisung": "Schreib das Wort: Heizung, riesig, kalt.",
+       "items": [
+        {
+         "text": "Die ___ macht das Zimmer warm.",
+         "loesung": [
+          "Heizung"
+         ]
+        },
+        {
+         "text": "Wien ist nicht klein. Wien ist ___.",
+         "loesung": [
+          "riesig"
+         ]
+        },
+        {
+         "text": "Die Heizung ist aus. Im Zimmer ist es ___.",
+         "loesung": [
+          "kalt"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (15.12.): die Heizung, riesig"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Christbaum",
+         "Er steht zu Weihnachten im Zimmer."
+        ],
+        [
+         "wegbringen",
+         "etwas nehmen und an einen anderen Ort bringen"
+        ],
+        [
+         "die Stadt",
+         "zum Beispiel Wien oder Paris"
+        ],
+        [
+         "der Strom",
+         "Die Lampe und der Computer brauchen ihn."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Hast du zu Hause einen Christbaum? Wie sieht er aus?",
+      "Welche Farbe haben eure Kugeln?"
+     ]
+    },
+    {
+     "kategorie": "Alltag",
+     "titel": "Oje, das Geschenk passt nicht!",
+     "text": "Viele Kinder haben zu Weihnachten Geschenke bekommen. Aber manchmal passt ein Geschenk nicht. Der Pullover ist zu klein. Oder du hast das Buch schon!\n\nHeute sind die Geschäfte wieder offen. Manchmal kann man das Geschenk umtauschen: Du gibst den kleinen Pullover zurück und bekommst einen großen. Aber du musst zuerst fragen.",
+     "vokabeln": [
+      {
+       "de": "das Geschenk",
+       "im_text": "Geschenke",
+       "erkl": "Das bekommst du zum Geburtstag."
+      },
+      {
+       "de": "passen",
+       "im_text": "passt",
+       "erkl": "nicht zu groß und nicht zu klein sein"
+      },
+      {
+       "de": "der Pullover",
+       "im_text": "Pullover",
+       "erkl": "Du ziehst ihn an. Er ist warm."
+      },
+      {
+       "de": "das Buch",
+       "im_text": "Buch",
+       "erkl": "Man kann es lesen."
+      },
+      {
+       "de": "das Geschäft",
+       "im_text": "Geschäfte",
+       "erkl": "Dort kann man etwas kaufen."
+      },
+      {
+       "de": "umtauschen",
+       "im_text": "umtauschen",
+       "erkl": "etwas zurückgeben und etwas anderes bekommen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was ist das Problem mit dem Pullover?",
+       "optionen": [
+        "Er ist zu klein.",
+        "Er ist zu bunt.",
+        "Er ist zu alt."
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Geschäfte sind heute offen.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Man kann immer alles umtauschen.",
+       "richtig": false,
+       "erkl": "Nur manchmal. Du musst zuerst fragen."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was musst du zuerst machen?",
+       "loesung": "fragen"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "empfehlen",
+       "anweisung": "Schreib das Verb „empfehlen“ in der richtigen Form.",
+       "items": [
+        {
+         "text": "Ich ___ dir dieses Buch.",
+         "loesung": [
+          "empfehle"
+         ]
+        },
+        {
+         "text": "Was ___ du mir?",
+         "loesung": [
+          "empfiehlst"
+         ]
+        },
+        {
+         "text": "Mama ___ den roten Pullover.",
+         "loesung": [
+          "empfiehlt"
+         ]
+        }
+       ],
+       "regel": "ich empfehle, du empfiehlst, er/sie empfiehlt"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Gegenteile",
+       "anweisung": "Schreib das Gegenteil.",
+       "items": [
+        {
+         "text": "klein ↔ ___",
+         "loesung": [
+          "groß"
+         ]
+        },
+        {
+         "text": "neu ↔ ___",
+         "loesung": [
+          "alt"
+         ]
+        },
+        {
+         "text": "offen ↔ ___",
+         "loesung": [
+          "zu",
+          "geschlossen"
+         ]
+        }
+       ],
+       "regel": "warm ↔ kalt"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Geschenk",
+         "Das bekommst du zum Geburtstag."
+        ],
+        [
+         "passen",
+         "nicht zu groß und nicht zu klein sein"
+        ],
+        [
+         "der Pullover",
+         "Du ziehst ihn an. Er ist warm."
+        ],
+        [
+         "das Buch",
+         "Man kann es lesen."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was war dein bestes Geschenk?",
+      "Welches Geschenk möchtest du Mama geben?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-27",
    "nachrichten": [
     {
@@ -1615,816 +2363,6 @@ window.NACHRICHTEN = {
      "diskussion": [
       "Wie ist das Wetter bei dir zu Weihnachten?",
       "Magst du Schnee? Warum (nicht)?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-20",
-   "nachrichten": [
-    {
-     "kategorie": "Welt",
-     "titel": "Die UNO sucht einen neuen Chef",
-     "text": "Die UNO ist eine große Gruppe. Fast alle Länder der Welt sind Mitglied. Der Chef heißt António Guterres. Am 31. Dezember hört er auf.\n\nWer kommt dann? Das ist noch nicht klar. Die Länder finden keine Lösung. Vielleicht gibt es zuerst eine Chefin nur für zwei Monate.",
-     "vokabeln": [
-      {
-       "de": "das Land",
-       "im_text": "Länder",
-       "erkl": "zum Beispiel Österreich, Frankreich oder Italien"
-      },
-      {
-       "de": "das Mitglied",
-       "im_text": "Mitglied",
-       "erkl": "jemand, der zu einer Gruppe gehört"
-      },
-      {
-       "de": "der Chef",
-       "im_text": "Chef",
-       "erkl": "die wichtigste Person, sie bestimmt"
-      },
-      {
-       "de": "aufhören",
-       "im_text": "hört",
-       "erkl": "nicht mehr weitermachen"
-      },
-      {
-       "de": "klar",
-       "im_text": "klar",
-       "erkl": "so, dass man es sicher weiß"
-      },
-      {
-       "de": "die Lösung",
-       "im_text": "Lösung",
-       "erkl": "die Antwort auf ein Problem"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie heißt der Chef der UNO?",
-       "optionen": [
-        "António Guterres",
-        "Brawl Stars",
-        "Evan"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Am 31. Dezember hört der Chef auf.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die neue Chefin ist schon da.",
-       "richtig": false,
-       "erkl": "Das ist noch nicht klar."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie lange bleibt die Chefin vielleicht?",
-       "loesung": "zwei Monate"
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wochentage",
-       "anweisung": "Welcher Tag kommt?",
-       "items": [
-        {
-         "text": "Heute ist Sonntag. Morgen ist ___.",
-         "loesung": [
-          "Montag"
-         ]
-        },
-        {
-         "text": "Nach Dienstag kommt ___.",
-         "loesung": [
-          "Mittwoch"
-         ]
-        },
-        {
-         "text": "Vor Samstag kommt ___.",
-         "loesung": [
-          "Freitag"
-         ]
-        },
-        {
-         "text": "Der 24. Dezember ist ein ___. (Tipp: heute ist Sonntag, der 20.)",
-         "loesung": [
-          "Donnerstag"
-         ]
-        }
-       ],
-       "regel": "Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wörter",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Chef",
-         "die wichtigste Person"
-        ],
-        [
-         "das Land",
-         "zum Beispiel Österreich"
-        ],
-        [
-         "aufhören",
-         "nicht mehr weitermachen"
-        ],
-        [
-         "die Lösung",
-         "die Antwort auf ein Problem"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wiederholung (15.12.)",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Die UNO ist … groß. Fast alle Länder sind dabei.",
-         "optionen": [
-          "riesig",
-          "winzig"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der Chef wohnt bald woanders. Er … um.",
-         "optionen": [
-          "zieht",
-          "geht"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Im Winter ist es kalt. Wir machen die … an.",
-         "optionen": [
-          "Heizung",
-          "Rutsche"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (15.12.): riesig = sehr, sehr groß; umziehen (Ich ziehe um.); die Heizung."
-      }
-     ],
-     "diskussion": [
-      "Möchtest du einmal Chef oder Chefin sein? Von was?",
-      "Welche Länder kennst du schon?"
-     ]
-    },
-    {
-     "kategorie": "Natur",
-     "titel": "Viel Schnee in den Bergen",
-     "text": "In den Bergen in Österreich liegt jetzt sehr viel Schnee. An vielen Orten ist er mehr als einen Meter hoch! Das ist riesig viel.\n\nKinder können Ski fahren, rodeln und einen Schneemann bauen. Gibt es auch in Wien Schnee zu Weihnachten? Das wissen wir noch nicht.",
-     "vokabeln": [
-      {
-       "de": "der Berg",
-       "im_text": "Bergen",
-       "erkl": "sehr hohe Erde und Steine, zum Beispiel die Alpen"
-      },
-      {
-       "de": "der Schnee",
-       "im_text": "Schnee",
-       "erkl": "weißes, kaltes Wasser, es fällt im Winter vom Himmel"
-      },
-      {
-       "de": "hoch",
-       "im_text": "hoch",
-       "erkl": "weit nach oben"
-      },
-      {
-       "de": "rodeln",
-       "im_text": "rodeln",
-       "erkl": "mit einem Schlitten den Berg hinunterfahren"
-      },
-      {
-       "de": "der Schneemann",
-       "im_text": "Schneemann",
-       "erkl": "eine Figur aus Schnee, oft mit Karotte als Nase"
-      },
-      {
-       "de": "Weihnachten",
-       "im_text": "Weihnachten",
-       "erkl": "das Fest am 24. und 25. Dezember"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie hoch ist der Schnee an vielen Orten?",
-       "optionen": [
-        "mehr als einen Meter",
-        "zwei Zentimeter",
-        "zehn Meter"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Wir wissen schon: In Wien gibt es Schnee zu Weihnachten.",
-       "richtig": false,
-       "erkl": "Das wissen wir noch nicht."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Kinder können im Schnee rodeln.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo liegt viel Schnee?",
-         "in den Bergen"
-        ],
-        [
-         "Was können Kinder bauen?",
-         "einen Schneemann"
-        ],
-        [
-         "Wann ist Weihnachten?",
-         "am 24. und 25. Dezember"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "sich entspannen",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Nach dem Skifahren entspanne … mich.",
-         "optionen": [
-          "ich",
-          "du"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Evan, entspannst du … am Abend?",
-         "optionen": [
-          "mich",
-          "dich"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Wir entspannen … in der warmen Hütte.",
-         "optionen": [
-          "uns",
-          "euch"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Mama entspannt … mit einem Tee.",
-         "optionen": [
-          "sich",
-          "mich"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "ich entspanne mich, du entspannst dich, er/sie entspannt sich, wir entspannen uns."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "empfehlen",
-       "anweisung": "Schreib das Verb „empfehlen“ in der richtigen Form.",
-       "items": [
-        {
-         "text": "Ich ___ dir das Rodeln.",
-         "loesung": [
-          "empfehle"
-         ]
-        },
-        {
-         "text": "Was ___ du mir? Ski oder Schlitten?",
-         "loesung": [
-          "empfiehlst"
-         ]
-        },
-        {
-         "text": "Papa ___ warme Handschuhe.",
-         "loesung": [
-          "empfiehlt"
-         ]
-        }
-       ],
-       "regel": "ich empfehle, du empfiehlst, er/sie empfiehlt (e → ie)."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wörter",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "rodeln",
-         "mit dem Schlitten fahren"
-        ],
-        [
-         "der Schneemann",
-         "eine Figur aus Schnee"
-        ],
-        [
-         "der Berg",
-         "zum Beispiel die Alpen"
-        ],
-        [
-         "hoch",
-         "weit nach oben"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Was machst du am liebsten im Schnee?",
-      "Wünschst du dir Schnee zu Weihnachten? Warum?"
-     ]
-    },
-    {
-     "kategorie": "Wissenschaft",
-     "titel": "Morgen ist der kürzeste Tag",
-     "text": "Morgen ist Montag. Morgen ist der kürzeste Tag im Jahr. In Wien ist es nur etwa acht Stunden hell.\n\nDie Sonne geht kurz nach 16 Uhr unter. Dann ist es schon dunkel! Im Sommer ist es fast 16 Stunden hell. Ab Dienstag werden die Tage wieder länger.",
-     "vokabeln": [
-      {
-       "de": "kurz",
-       "im_text": "kürzeste",
-       "erkl": "nicht lang"
-      },
-      {
-       "de": "hell",
-       "im_text": "hell",
-       "erkl": "mit viel Licht"
-      },
-      {
-       "de": "die Sonne",
-       "im_text": "Sonne",
-       "erkl": "der große, heiße Stern am Himmel"
-      },
-      {
-       "de": "untergehen",
-       "im_text": "unter",
-       "erkl": "am Abend verschwindet die Sonne"
-      },
-      {
-       "de": "dunkel",
-       "im_text": "dunkel",
-       "erkl": "ohne Licht"
-      },
-      {
-       "de": "der Sommer",
-       "im_text": "Sommer",
-       "erkl": "die warme Jahreszeit, zum Beispiel Juli"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie lange ist es morgen in Wien hell?",
-       "optionen": [
-        "etwa acht Stunden",
-        "etwa zwei Stunden",
-        "etwa zwanzig Stunden"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im Sommer ist es viel länger hell.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Ab Dienstag werden die Tage kürzer.",
-       "richtig": false,
-       "erkl": "Ab Dienstag werden die Tage wieder länger."
-      },
-      {
-       "typ": "offen",
-       "frage": "Welcher Tag ist morgen?",
-       "loesung": "Montag"
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Gegenteile",
-       "anweisung": "Schreib das Gegenteil.",
-       "items": [
-        {
-         "text": "hell ↔ ___",
-         "loesung": [
-          "dunkel"
-         ]
-        },
-        {
-         "text": "kurz ↔ ___",
-         "loesung": [
-          "lang"
-         ]
-        },
-        {
-         "text": "der Tag ↔ die ___",
-         "loesung": [
-          "Nacht"
-         ]
-        },
-        {
-         "text": "der Sommer ↔ der ___",
-         "loesung": [
-          "Winter"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wochentage",
-       "anweisung": "Wähle den richtigen Tag.",
-       "items": [
-        {
-         "text": "Morgen ist der kürzeste Tag. Morgen ist …",
-         "optionen": [
-          "Montag",
-          "Freitag"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Tage werden ab … länger.",
-         "optionen": [
-          "Samstag",
-          "Dienstag"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Heute ist …",
-         "optionen": [
-          "Mittwoch",
-          "Sonntag"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Heute ist Sonntag, morgen ist Montag, übermorgen ist Dienstag."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wörter",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Sonne",
-         "der heiße Stern am Himmel"
-        ],
-        [
-         "hell",
-         "mit viel Licht"
-        ],
-        [
-         "dunkel",
-         "ohne Licht"
-        ],
-        [
-         "der Sommer",
-         "die warme Jahreszeit"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Was machst du, wenn es draußen schon dunkel ist?",
-      "Magst du den Sommer oder den Winter lieber?"
-     ]
-    },
-    {
-     "kategorie": "Tiere",
-     "titel": "Ein winziges Tier: die neue Spitzmaus",
-     "text": "Forscher in Amerika haben ein neues Tier entdeckt: eine Spitzmaus. Sie ist winzig und wiegt nur zwei Gramm. Ein Euro ist viel schwerer!\n\nDie Spitzmaus lebt in den Bergen in Colorado. Die Forscher haben sehr lange gesucht. Der Name von der Spitzmaus bedeutet „winzig“.",
-     "vokabeln": [
-      {
-       "de": "der Forscher",
-       "im_text": "Forscher",
-       "erkl": "eine Person, die Neues herausfinden will"
-      },
-      {
-       "de": "entdecken",
-       "im_text": "entdeckt",
-       "erkl": "etwas Neues zum ersten Mal finden"
-      },
-      {
-       "de": "winzig",
-       "im_text": "winzig",
-       "erkl": "sehr, sehr klein"
-      },
-      {
-       "de": "wiegen",
-       "im_text": "wiegt",
-       "erkl": "so schwer sein"
-      },
-      {
-       "de": "schwer",
-       "im_text": "schwerer",
-       "erkl": "mit viel Gewicht"
-      },
-      {
-       "de": "suchen",
-       "im_text": "gesucht",
-       "erkl": "etwas finden wollen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viel wiegt die Spitzmaus?",
-       "optionen": [
-        "zwei Gramm",
-        "zwei Kilo",
-        "zwanzig Kilo"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Spitzmaus lebt in Wien.",
-       "richtig": false,
-       "erkl": "Sie lebt in den Bergen in Colorado, in Amerika."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Ein Euro ist schwerer als die Spitzmaus.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was bedeutet der Name von der Spitzmaus?",
-       "loesung": "winzig"
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "nah oder weit?",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Amerika ist … weg von Wien.",
-         "optionen": [
-          "weit",
-          "nah"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Der Park ist nur fünf Minuten von zu Hause. Er ist …",
-         "optionen": [
-          "weit",
-          "nah"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Colorado ist … weit weg.",
-         "optionen": [
-          "sehr",
-          "nicht"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "nah = nicht weit, nur ein paar Minuten. weit = man braucht lange, zum Beispiel mit dem Flugzeug."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Gegenteile",
-       "anweisung": "Schreib das Gegenteil.",
-       "items": [
-        {
-         "text": "winzig ↔ ___ (sehr, sehr groß)",
-         "loesung": [
-          "riesig"
-         ]
-        },
-        {
-         "text": "schwer ↔ ___",
-         "loesung": [
-          "leicht"
-         ]
-        },
-        {
-         "text": "neu ↔ ___",
-         "loesung": [
-          "alt"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (15.12.): riesig ist das Gegenteil von winzig."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wörter",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Forscher",
-         "will Neues herausfinden"
-        ],
-        [
-         "entdecken",
-         "zum ersten Mal finden"
-        ],
-        [
-         "winzig",
-         "sehr, sehr klein"
-        ],
-        [
-         "wiegen",
-         "so schwer sein"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welches Tier ist für dich das schönste? Warum?",
-      "Möchtest du auch ein neues Tier entdecken? Wo würdest du suchen?"
-     ]
-    },
-    {
-     "kategorie": "Wien",
-     "titel": "Heute im Zoo: Tiere aus der Weihnachtsgeschichte",
-     "text": "Heute ist Sonntag. Im Tiergarten Schönbrunn in Wien gibt es heute eine Führung für Kinder. Das Thema sind die Krippentiere.\n\nIn der Weihnachtsgeschichte gibt es zum Beispiel einen Esel, einen Ochsen und Schafe. Der Zoo ist im Dezember jeden Tag offen, auch an Weihnachten.",
-     "vokabeln": [
-      {
-       "de": "der Tiergarten",
-       "im_text": "Tiergarten",
-       "erkl": "ein anderes Wort für Zoo"
-      },
-      {
-       "de": "die Führung",
-       "im_text": "Führung",
-       "erkl": "jemand zeigt einer Gruppe einen Ort und erklärt viel"
-      },
-      {
-       "de": "die Krippentiere",
-       "im_text": "Krippentiere",
-       "erkl": "Tiere aus der Weihnachtsgeschichte; sie stehen bei der Krippe mit dem Baby Jesus"
-      },
-      {
-       "de": "der Esel",
-       "im_text": "Esel",
-       "erkl": "ein graues Tier mit langen Ohren, ein bisschen wie ein kleines Pferd"
-      },
-      {
-       "de": "das Schaf",
-       "im_text": "Schafe",
-       "erkl": "ein Tier mit weicher Wolle, es sagt „mäh“"
-      },
-      {
-       "de": "offen",
-       "im_text": "offen",
-       "erkl": "man kann hineingehen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo ist heute die Führung?",
-       "optionen": [
-        "im Tiergarten Schönbrunn",
-        "in den Bergen",
-        "in Amerika"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Zoo ist an Weihnachten geschlossen.",
-       "richtig": false,
-       "erkl": "Der Zoo ist im Dezember jeden Tag offen, auch an Weihnachten."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Ein Esel gehört zu den Krippentieren.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Welcher Tag ist heute?",
-         "Sonntag"
-        ],
-        [
-         "Für wen ist die Führung?",
-         "für Kinder"
-        ],
-        [
-         "Was ist das Thema?",
-         "die Krippentiere"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "verbieten – verboten",
-       "anweisung": "Wähle das richtige Wort.",
-       "items": [
-        {
-         "text": "Im Zoo ist Füttern …",
-         "optionen": [
-          "verboten",
-          "verbieten"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Tierpfleger … das Klopfen an die Scheibe.",
-         "optionen": [
-          "verboten",
-          "verbieten"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Hier ist Rauchen …",
-         "optionen": [
-          "verboten",
-          "verbietet"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "verbieten = sagen: Das darfst du nicht. Etwas ist verboten = man darf es nicht machen."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "empfehlen",
-       "anweisung": "Schreib „empfehlen“ in der richtigen Form.",
-       "items": [
-        {
-         "text": "Ich ___ euch den Zoo in Schönbrunn.",
-         "loesung": [
-          "empfehle"
-         ]
-        },
-        {
-         "text": "Evan ___ die Pinguine.",
-         "loesung": [
-          "empfiehlt"
-         ]
-        },
-        {
-         "text": "Welches Tier ___ du mir?",
-         "loesung": [
-          "empfiehlst"
-         ]
-        }
-       ],
-       "regel": "ich empfehle, du empfiehlst, er/sie empfiehlt."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wörter",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Tiergarten",
-         "der Zoo"
-        ],
-        [
-         "der Esel",
-         "hat lange Ohren"
-        ],
-        [
-         "das Schaf",
-         "hat weiche Wolle"
-        ],
-        [
-         "offen",
-         "man kann hineingehen"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welches Tier möchtest du im Zoo sehen?",
-      "Was ist in deiner Weihnachtsgeschichte oder an Weihnachten wichtig?"
      ]
     }
    ]
