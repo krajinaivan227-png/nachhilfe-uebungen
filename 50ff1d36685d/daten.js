@@ -654,6 +654,135 @@ window.HEFT = {
           muster: "Ich kann mir gut vorstellen, in Wien zu leben. Am Anfang werde ich mich vielleicht nicht gut zurechtfinden. Ich werde viel zu Fuß gehen, um die Stadt kennenzulernen. Man braucht Geduld, aber es lohnt sich. Die Museen sind offenbar wunderbar."
         }
       ]
+    },
+    {
+      id: "2026-12-29",
+      titel: "sich verstehen, Verantwortung und Freiheit, Angst vor, bewundern, heutzutage",
+      vokabeln: [
+        { de: "sich (gut) verstehen", fr: "bien s'entendre", en: "to get along (well)", beispiel: "Mein Bruder und meine Schwester verstehen sich gut." },
+        { de: "die Verantwortung / verantwortlich", fr: "la responsabilité / responsable", en: "the responsibility / responsible", beispiel: "Sie trägt viel Verantwortung." },
+        { de: "heutzutage", fr: "de nos jours", en: "nowadays", beispiel: "Heutzutage hat fast jeder ein Handy." },
+        { de: "die Freiheit / frei", fr: "la liberté / libre", en: "the freedom / free", beispiel: "Freiheit ist mir wichtig." },
+        { de: "der Wille", fr: "la volonté", en: "the will", beispiel: "Sie hat einen starken Willen." },
+        { de: "die Angst vor (+ Dat.) / ängstlich", fr: "la peur de / anxieux, craintif", en: "the fear of / anxious", beispiel: "Viele Menschen haben Angst vor der Verantwortung." },
+        { de: "hassen", fr: "détester", en: "to hate", beispiel: "Ich hasse laute Werbung." },
+        { de: "jemanden anziehen", fr: "attirer qn", en: "to attract sb", beispiel: "Das Museum zieht viele Besucher an." },
+        { de: "bewundern / die Bewunderung", fr: "admirer / l'admiration", en: "to admire / the admiration", beispiel: "Ich bewundere diese Künstlerin." },
+        { de: "zeitgenössisch", fr: "contemporain", en: "contemporary", beispiel: "Ich mag zeitgenössische Kunst." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["die Verantwortung", "la responsabilité"], ["die Freiheit", "la liberté"], ["der Wille", "la volonté"], ["die Bewunderung", "l'admiration"], ["die Angst", "la peur"]],
+          regel: "Nomen auf -ung und -heit sind immer feminin: die Verantwortung, die Bewunderung, die Freiheit."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Mein Bruder und meine Schwester verstehen ___ gut.",
+          optionen: ["ihnen", "sich", "uns"], richtig: 1,
+          regel: "sich verstehen ist reflexiv: wir verstehen uns, sie verstehen sich."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Meine Kollegin und ich verstehen ___ sehr gut. (sich)",
+          antworten: ["uns"],
+          regel: "Meine Kollegin und ich = wir: Wir verstehen uns."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Viele Menschen haben Angst ___ der Verantwortung.",
+          optionen: ["von", "für", "vor"], richtig: 2,
+          regel: "Angst haben vor + Dativ = avoir peur de: vor der Verantwortung."
+        },
+        {
+          typ: "luecke", stufe: 3,
+          text: "Das Kind hat Angst vor ___ Hund. (der)",
+          antworten: ["dem"],
+          regel: "Angst vor + Dativ: der Hund → vor dem Hund."
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Wer ist für das Projekt ___? (die Verantwortung → Adjektiv)",
+          antworten: ["verantwortlich"],
+          regel: "die Verantwortung → verantwortlich. Man ist verantwortlich für + Akkusativ."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Früher schrieb man Briefe. ___ schreibt man E-Mails.",
+          optionen: ["Heutzutage", "Gestern", "Selten"], richtig: 0,
+          regel: "heutzutage = de nos jours. heute = aujourd'hui (auch: de nos jours)."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Die Ausstellung ___ viele Touristen an.",
+          optionen: ["ziehen", "gezogen", "zieht"], richtig: 2,
+          regel: "anziehen ist trennbar: Die Ausstellung zieht viele Touristen an."
+        },
+        {
+          typ: "luecke", stufe: 3,
+          text: "Negative Nachrichten haben schon immer viele Leser ___. (anziehen, Partizip II)",
+          antworten: ["angezogen"],
+          regel: "anziehen: an + ge + zogen = angezogen."
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Ich ___ diese Künstlerin. Ihre Bilder sind fantastisch. (admirer)",
+          antworten: ["bewundere"],
+          regel: "bewundern + Akkusativ: ich bewundere, du bewunderst, er/sie bewundert."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Im Museum sehen wir ___ Kunst.",
+          optionen: ["zeitgenössischen", "zeitgenössische", "zeitgenössisches"], richtig: 1,
+          regel: "die Kunst (feminin, Akkusativ, ohne Artikel): zeitgenössische Kunst."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Es ist der 30. Dezember. Was wünschst du deinen Freunden?",
+          optionen: ["Gute Besserung!", "Guten Rutsch!", "Guten Appetit!"], richtig: 1,
+          regel: "„Guten Rutsch ins neue Jahr!“ sagt man vor Silvester. Ab dem 1. Januar: „Frohes neues Jahr!“"
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Wiederholung (08.12.): Die Reise war teuer, aber sie hat ___ gelohnt.",
+          antworten: ["sich"],
+          regel: "Wiederholung (08.12.): sich lohnen = valoir la peine: Es hat sich gelohnt."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wer ruhig warten kann, ist ___.",
+          optionen: ["ängstlich", "selten", "geduldig"], richtig: 2,
+          regel: "Wiederholung (08.12.): die Geduld → geduldig = patient."
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Die", "Regierung", "hat", "eine", "Reform", "angekündigt"],
+          loesung: "Die Regierung hat eine Reform angekündigt",
+          regel: "Wiederholung (04.12.): Im Perfekt steht das Partizip am Ende: hat … angekündigt."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Viele Wähler sind ___ der Regierung enttäuscht.",
+          optionen: ["von", "an", "auf"], richtig: 0,
+          regel: "Wiederholung (20.11.): enttäuscht von + Dativ = déçu par."
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Warum ziehen negative Nachrichten viele Menschen an? Was denkst du? Sprich etwa eine Minute. Nimm dich auf und höre dich an.",
+          hinweis: "Heutzutage … / Negative Nachrichten ziehen viele Leute an, weil … / Viele haben Angst vor … / Ich hasse …"
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Freiheit und Verantwortung: Was ist dir wichtig? Schreibe 5 Sätze.",
+          checkliste: [
+            "Ich habe Freiheit und Verantwortung benutzt.",
+            "Ich habe Angst vor + Dativ benutzt.",
+            "Ich habe heutzutage benutzt (danach kommt das Verb).",
+            "Ich habe bewundern oder sich verstehen benutzt."
+          ],
+          muster: "Freiheit ist mir sehr wichtig. Heutzutage können viele Menschen frei wählen, wie sie leben. Aber Freiheit bedeutet auch Verantwortung. Manche Leute haben Angst vor der Verantwortung. Ich bewundere Menschen, die mutig sind und anderen helfen."
+        }
+      ]
     }
   ]
 };

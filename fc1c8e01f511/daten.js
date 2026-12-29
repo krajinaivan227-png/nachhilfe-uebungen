@@ -1311,6 +1311,118 @@ window.HEFT = {
           uebers: { fr: "Quel temps fait-il aujourd'hui ? Enregistre-toi." }
         }
       ]
+    },
+    {
+      id: "2026-12-29",
+      titel: "Winter und das neue Jahr: Hexe, Ofen, Mütze, schmelzen, im Vergleich zu",
+      vokabeln: [
+        { de: "der Ofen", en: "the oven", fr: "le four", beispiel: "Die Pizza ist im Ofen." },
+        { de: "die Hexe", en: "the witch", fr: "la sorcière", beispiel: "Die Hexe hat einen großen Hut." },
+        { de: "das neue Jahr", en: "the new year", fr: "la nouvelle année", beispiel: "Ich feiere das neue Jahr." },
+        { de: "schmelzen", en: "to melt", fr: "fondre", beispiel: "Das Eis schmilzt." },
+        { de: "der Gletscher", en: "the glacier", fr: "le glacier", beispiel: "Der Gletscher schmilzt." },
+        { de: "im Vergleich zu", en: "compared to", fr: "par rapport à", beispiel: "Ich bin groß im Vergleich zu meinem Bruder." },
+        { de: "die Mütze", en: "the woolly hat", fr: "le bonnet", beispiel: "Ich habe meine Mütze im Zug vergessen." },
+        { de: "vergessen", en: "to forget", fr: "oublier", beispiel: "Ich habe mein Buch vergessen." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["der Ofen", "le four"], ["die Hexe", "la sorcière"], ["die Mütze", "le bonnet"], ["schmelzen", "fondre"], ["das neue Jahr", "la nouvelle année"]],
+          regel: "Fünf Wörter aus der Stunde.",
+          uebers: { fr: "Relie les mots." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Es ist kalt. Was trägst du auf dem Kopf?",
+          optionen: ["die Schuhe", "die Mütze", "die Handschuhe"], richtig: 1,
+          regel: "die Mütze = le bonnet.",
+          uebers: { fr: "Il fait froid. Que portes-tu sur la tête ?" }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Die Pizza ist im ___. (four)",
+          antworten: ["Ofen"],
+          regel: "der Ofen = le four. Im Ofen ist es heiß.",
+          uebers: { fr: "Complète : La pizza est dans le four." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wer fliegt im Märchen auf einem Besen?",
+          optionen: ["die Hexe", "der Frosch", "der Gletscher"], richtig: 0,
+          regel: "die Hexe = la sorcière. der Besen = le balai.",
+          uebers: { fr: "Dans les contes, qui vole sur un balai ?" }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Die Sonne scheint. Der Schnee ___.",
+          optionen: ["schmelzt", "schmelzen", "schmilzt"], richtig: 2,
+          regel: "schmelzen: Aus e wird i: der Schnee schmilzt.",
+          uebers: { fr: "Le soleil brille. La neige fond." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Ich feiere das neue ___. (année)",
+          antworten: ["Jahr"],
+          regel: "das Jahr = l'année. Man sagt: „Frohes neues Jahr!“",
+          uebers: { fr: "Complète : Je fête la nouvelle année." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ich bin groß im ___ zu meinem Bruder. (par rapport à)",
+          antworten: ["Vergleich"],
+          regel: "im Vergleich zu = par rapport à.",
+          uebers: { fr: "Complète : Je suis grand par rapport à mon frère." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich habe meine Mütze im Zug ___.",
+          optionen: ["vergisst", "vergessen", "gevergessen"], richtig: 1,
+          regel: "vergessen: ich habe … vergessen. Ohne ge- am Anfang!",
+          uebers: { fr: "J'ai oublié mon bonnet dans le train." }
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Ich", "esse", "ein", "bisschen", "Eis", "."],
+          loesung: "Ich esse ein bisschen Eis .",
+          regel: "Das Verb steht auf Platz 2: Ich esse …",
+          uebers: { fr: "Forme la phrase : Je mange un petit peu de glace." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wiederholung (22.12.): Er ist ___ 14 Jahre alt. (environ)",
+          optionen: ["tief", "etwa", "nie"], richtig: 1,
+          regel: "Wiederholung (22.12.): etwa = environ.",
+          uebers: { fr: "Il a environ 14 ans." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Wiederholung (22.12.): Das Meer ist sehr ___. (profond)",
+          antworten: ["tief"],
+          regel: "Wiederholung (22.12.): tief = profond.",
+          uebers: { fr: "Complète : La mer est très profonde." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wiederholung (20.12.): Das Flugzeug landet am ___.",
+          optionen: ["Sandschloss", "Juwel", "Flughafen"], richtig: 2,
+          regel: "Wiederholung (20.12.): der Flughafen = l'aéroport.",
+          uebers: { fr: "L'avion atterrit à l'aéroport." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Wiederholung (15.12.): Ein Gletscher ist ___. (gigantesque)",
+          antworten: ["riesig"],
+          regel: "Wiederholung (15.12.): riesig = sehr, sehr groß.",
+          uebers: { fr: "Complète : Un glacier est gigantesque." }
+        },
+        {
+          typ: "sprechen", stufe: 1,
+          auftrag: "Wie feierst du das neue Jahr? Was isst du? Ist es kalt? Erzähle in drei Sätzen. Nimm dich auf und höre dich an.",
+          hinweis: "Ich feiere das neue Jahr mit … Ich esse ein bisschen … Es ist kalt, ich trage eine Mütze.",
+          uebers: { fr: "Comment fêtes-tu la nouvelle année ? Enregistre-toi." }
+        }
+      ]
     }
   ]
 };
