@@ -4,6 +4,802 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-29",
+   "nachrichten": [
+    {
+     "kategorie": "Gesellschaft",
+     "titel": "Silvester: Sollen Böller verboten werden?",
+     "text": "Bald ist Silvester. Viele Menschen in Österreich kaufen jetzt Böller. Eine Gruppe möchte das ändern: Die „Allianz gegen Böller“ will den Verkauf verbieten. Sie sagt, dass Böller laut und gefährlich sind. Viele Tiere haben Angst, und die Luft wird schlecht.\n\nIn Städten und Dörfern darf man Böller schon jetzt nicht benutzen. Aber man darf sie dort kaufen. Viele Leute kennen diese Regel nicht. In einer Umfrage sind 73 Prozent für ein Verbot. Der Bundeskanzler ist im Moment dagegen.",
+     "vokabeln": [
+      {
+       "de": "der Böller",
+       "im_text": "Böller",
+       "erkl": "Er macht zu Silvester einen lauten Knall."
+      },
+      {
+       "de": "verbieten",
+       "im_text": "verbieten",
+       "erkl": "sagen: Das darf man nicht!"
+      },
+      {
+       "de": "gefährlich",
+       "im_text": "gefährlich",
+       "erkl": "nicht sicher"
+      },
+      {
+       "de": "benutzen",
+       "im_text": "benutzen",
+       "erkl": "etwas verwenden"
+      },
+      {
+       "de": "die Umfrage",
+       "im_text": "Umfrage",
+       "erkl": "Man fragt viele Menschen nach ihrer Meinung."
+      },
+      {
+       "de": "dagegen sein",
+       "im_text": "dagegen",
+       "erkl": "etwas nicht wollen, Nein sagen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was will die Gruppe?",
+       "optionen": [
+        "mehr Feuerwerk",
+        "keinen Verkauf von Böllern",
+        "billige Böller"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "In der Stadt darf man Böller benutzen.",
+       "richtig": false,
+       "erkl": "Man darf sie dort kaufen, aber nicht benutzen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "In der Umfrage sind die meisten Menschen für ein Verbot.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wer ist im Moment gegen das Verbot?",
+       "loesung": "der Bundeskanzler"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "dass-Sätze",
+       "anweisung": "Schreib das Verb in der richtigen Form.",
+       "items": [
+        {
+         "text": "Die Gruppe sagt, dass Böller gefährlich ___. (sein)",
+         "loesung": [
+          "sind"
+         ]
+        },
+        {
+         "text": "Ich glaube, dass mein Hund Angst ___. (haben)",
+         "loesung": [
+          "hat"
+         ]
+        },
+        {
+         "text": "Viele finden, dass Silvester Spaß ___. (machen)",
+         "loesung": [
+          "macht"
+         ]
+        }
+       ],
+       "regel": "Im dass-Satz steht das Verb am Ende."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (24.12.): laute Wörter",
+       "anweisung": "Schreib das passende Wort: Geräusch, Geräusche, nur, kaputt.",
+       "items": [
+        {
+         "text": "Böller machen laute ___.",
+         "loesung": [
+          "Geräusche"
+         ]
+        },
+        {
+         "text": "Dieses ___ ist sehr laut.",
+         "loesung": [
+          "Geräusch"
+         ]
+        },
+        {
+         "text": "Der Böller war im Briefkasten. Jetzt ist der Briefkasten ___.",
+         "loesung": [
+          "kaputt"
+         ]
+        },
+        {
+         "text": "Ich habe keine Böller, ich habe ___ Musik.",
+         "loesung": [
+          "nur"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (24.12.): das Geräusch, die Geräusche, kaputt, nur"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Böller",
+         "Er macht zu Silvester einen lauten Knall."
+        ],
+        [
+         "verbieten",
+         "sagen: Das darf man nicht!"
+        ],
+        [
+         "gefährlich",
+         "nicht sicher"
+        ],
+        [
+         "benutzen",
+         "etwas verwenden"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Magst du Feuerwerk? Warum (nicht)?",
+      "Was darf man in deiner Stadt zu Silvester nicht machen?"
+     ]
+    },
+    {
+     "kategorie": "Alltag",
+     "titel": "Rekord: 33.500 Sachen im Zug vergessen",
+     "text": "So viele Sachen haben die Leute noch nie im Zug vergessen! Die Bahn in Österreich (ÖBB) hat 2026 fast 33.500 Fundstücke bekommen. Das sind 92 Stück pro Tag.\n\nAuf Platz eins sind Koffer, Rucksäcke und Taschen. Danach kommen Handys und Kameras. Auf Platz drei sind Geldbörsen und Geld. Manche Leute haben auch eine Gitarre oder ein Fahrrad vergessen. Sogar falsche Zähne waren dabei!\n\nNur 38 von 100 Sachen holen die Besitzer wieder ab. Der Rest kommt nach zwei Wochen zum Beispiel ins Fundbüro der Stadt.",
+     "vokabeln": [
+      {
+       "de": "vergessen",
+       "im_text": "vergessen",
+       "erkl": "nicht an etwas denken und es liegen lassen"
+      },
+      {
+       "de": "das Fundstück",
+       "im_text": "Fundstücke",
+       "erkl": "Jemand hat es verloren, ein anderer hat es gefunden."
+      },
+      {
+       "de": "der Koffer",
+       "im_text": "Koffer",
+       "erkl": "Darin sind die Kleider für eine Reise."
+      },
+      {
+       "de": "die Geldbörse",
+       "im_text": "Geldbörsen",
+       "erkl": "Darin sind Geld und Karten."
+      },
+      {
+       "de": "der Besitzer",
+       "im_text": "Besitzer",
+       "erkl": "Die Sache gehört dieser Person."
+      },
+      {
+       "de": "das Fundbüro",
+       "im_text": "Fundbüro",
+       "erkl": "Dort kann man nach verlorenen Sachen fragen."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was ist auf Platz zwei?",
+       "optionen": [
+        "Koffer und Taschen",
+        "Geldbörsen",
+        "Handys und Kameras"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Leute haben pro Tag 92 Sachen vergessen.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Alle Leute holen ihre Sachen wieder ab.",
+       "richtig": false,
+       "erkl": "Nur 38 von 100 Sachen werden abgeholt."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wohin kommen die Sachen nach zwei Wochen?",
+       "loesung": "zum Beispiel ins Fundbüro der Stadt"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Danach",
+          "die",
+          "Leute",
+          "suchen",
+          "ihre",
+          "Handys."
+         ],
+         "fehler": 3,
+         "korrektur": "Danach suchen die Leute ihre Handys.",
+         "erkl": "Nach „danach“ kommt sofort das Verb."
+        },
+        {
+         "woerter": [
+          "Hoffentlich",
+          "ich",
+          "finde",
+          "meine",
+          "Tasche."
+         ],
+         "fehler": 2,
+         "korrektur": "Hoffentlich finde ich meine Tasche.",
+         "erkl": "Nach „hoffentlich“ kommt sofort das Verb."
+        },
+        {
+         "woerter": [
+          "Gestern",
+          "ich",
+          "habe",
+          "mein",
+          "Handy",
+          "verloren."
+         ],
+         "fehler": 2,
+         "korrektur": "Gestern habe ich mein Handy verloren.",
+         "erkl": "Nach „gestern“ kommt sofort das Verb."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "um … zu",
+       "anweisung": "Schreib den Infinitiv mit „zu“, zum Beispiel: zu kaufen.",
+       "items": [
+        {
+         "text": "Ich gehe ins Fundbüro, um mein Handy ___. (suchen)",
+         "loesung": [
+          "zu suchen"
+         ]
+        },
+        {
+         "text": "Er fährt nach Wien, um seinen Cousin ___. (besuchen)",
+         "loesung": [
+          "zu besuchen"
+         ]
+        },
+        {
+         "text": "Ich brauche Geld, um neue Reifen ___. (kaufen)",
+         "loesung": [
+          "zu kaufen"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (24.12.): die Reifen. um … zu + Infinitiv = das Ziel"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "vergessen",
+         "nicht an etwas denken und es liegen lassen"
+        ],
+        [
+         "das Fundstück",
+         "Jemand hat es verloren, ein anderer hat es gefunden."
+        ],
+        [
+         "der Koffer",
+         "Darin sind die Kleider für eine Reise."
+        ],
+        [
+         "die Geldbörse",
+         "Darin sind Geld und Karten."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Hast du schon einmal dein Handy verloren? Was hast du gemacht?",
+      "Du findest 100 Dollar im Zug. Was machst du?"
+     ]
+    },
+    {
+     "kategorie": "Gaming",
+     "titel": "GTA 6: Geheime Einstellung gefunden",
+     "text": "Viele Spieler lieben GTA 6, aber etwas stört sie: Der Rand vom Bildschirm ist immer ein bisschen dunkel. Das soll aussehen wie im Kino. Manche Spieler finden das nicht gut.\n\nJetzt hat ein Fan etwas Neues in den Dateien vom Spiel gefunden. Dort gibt es eine versteckte Einstellung. Damit kann man den dunklen Rand vielleicht schwächer machen. Aber im Menü sieht man sie noch nicht. Die Firma Rockstar hat das auch noch nicht bestätigt. Hoffentlich kommt die Einstellung bald, sagen viele Fans.",
+     "vokabeln": [
+      {
+       "de": "der Rand",
+       "im_text": "Rand",
+       "erkl": "der äußere Teil, nicht die Mitte"
+      },
+      {
+       "de": "der Bildschirm",
+       "im_text": "Bildschirm",
+       "erkl": "Darauf sieht man das Bild vom Computer oder Handy."
+      },
+      {
+       "de": "stören",
+       "im_text": "stört",
+       "erkl": "nerven, nicht gefallen"
+      },
+      {
+       "de": "die Datei",
+       "im_text": "Dateien",
+       "erkl": "Sie ist auf dem Computer gespeichert, zum Beispiel ein Foto."
+      },
+      {
+       "de": "versteckt",
+       "im_text": "versteckte",
+       "erkl": "Man kann es nicht sehen."
+      },
+      {
+       "de": "die Einstellung",
+       "im_text": "Einstellung",
+       "erkl": "Damit kann man etwas ändern, zum Beispiel die Lautstärke."
+      },
+      {
+       "de": "bestätigen",
+       "im_text": "bestätigt",
+       "erkl": "sagen: Ja, das stimmt."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was stört manche Spieler?",
+       "optionen": [
+        "Der Rand vom Bildschirm ist dunkel.",
+        "Die Musik ist zu laut.",
+        "Die Autos sind langsam."
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Man sieht die Einstellung schon im Menü.",
+       "richtig": false,
+       "erkl": "Sie ist noch versteckt."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Rockstar hat die Einstellung noch nicht bestätigt.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wo hat der Fan die Einstellung gefunden?",
+       "loesung": "in den Dateien vom Spiel"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Hoffentlich",
+          "Rockstar",
+          "ändert",
+          "das",
+          "bald."
+         ],
+         "fehler": 2,
+         "korrektur": "Hoffentlich ändert Rockstar das bald.",
+         "erkl": "Nach „hoffentlich“ kommt sofort das Verb."
+        },
+        {
+         "woerter": [
+          "Dann",
+          "das",
+          "Bild",
+          "ist",
+          "besser."
+         ],
+         "fehler": 3,
+         "korrektur": "Dann ist das Bild besser.",
+         "erkl": "Nach „dann“ kommt sofort das Verb."
+        },
+        {
+         "woerter": [
+          "Heute",
+          "ich",
+          "spiele",
+          "GTA",
+          "mit",
+          "meinem",
+          "Cousin."
+         ],
+         "fehler": 2,
+         "korrektur": "Heute spiele ich GTA mit meinem Cousin.",
+         "erkl": "Nach „heute“ kommt sofort das Verb."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (24.12.): Gaming",
+       "anweisung": "Schreib das passende Wort: gespeichert, Waffen, realistische, zeigen.",
+       "items": [
+        {
+         "text": "Ich habe das Spiel ___. Morgen spiele ich weiter.",
+         "loesung": [
+          "gespeichert"
+         ]
+        },
+        {
+         "text": "Die Autos machen ___ Geräusche.",
+         "loesung": [
+          "realistische"
+         ]
+        },
+        {
+         "text": "Kannst du mir dein neues Auto im Spiel ___?",
+         "loesung": [
+          "zeigen"
+         ]
+        },
+        {
+         "text": "Die Polizisten im Spiel haben ___.",
+         "loesung": [
+          "Waffen"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (24.12.): speichern → gespeichert, die Waffe → die Waffen"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Rand",
+         "der äußere Teil, nicht die Mitte"
+        ],
+        [
+         "der Bildschirm",
+         "Darauf sieht man das Bild vom Computer oder Handy."
+        ],
+        [
+         "stören",
+         "nerven, nicht gefallen"
+        ],
+        [
+         "die Datei",
+         "Sie ist auf dem Computer gespeichert, zum Beispiel ein Foto."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was gefällt dir an GTA 6? Was stört dich?",
+      "Welche Einstellungen änderst du in einem Spiel immer?"
+     ]
+    },
+    {
+     "kategorie": "USA",
+     "titel": "New York: Der Silvesterball ist fertig",
+     "text": "In New York ist alles bereit für Silvester. Am Sonntag hat ein Team neue Kristalle an den berühmten Ball am Times Square montiert. Der Ball ist fast vier Meter breit und mehr als 5.000 Kilo schwer.\n\nAm Donnerstag um 23:59 Uhr geht der Ball langsam nach unten. Um Mitternacht beginnt das neue Jahr. Rund eine Million Menschen kommen, um den Ball zu sehen.\n\nDie Tradition gibt es seit 1907. Damals war Feuerwerk in der Stadt verboten. Deshalb hatte jemand die Idee mit dem Ball.",
+     "vokabeln": [
+      {
+       "de": "bereit",
+       "im_text": "bereit",
+       "erkl": "fertig, man kann anfangen"
+      },
+      {
+       "de": "berühmt",
+       "im_text": "berühmten",
+       "erkl": "Sehr viele Menschen kennen das."
+      },
+      {
+       "de": "montieren",
+       "im_text": "montiert",
+       "erkl": "etwas festmachen, zum Beispiel mit Schrauben"
+      },
+      {
+       "de": "breit",
+       "im_text": "breit",
+       "erkl": "die Größe von links nach rechts"
+      },
+      {
+       "de": "die Mitternacht",
+       "im_text": "Mitternacht",
+       "erkl": "0 Uhr, der neue Tag beginnt"
+      },
+      {
+       "de": "die Tradition",
+       "im_text": "Tradition",
+       "erkl": "Das macht man jedes Jahr so, seit langer Zeit."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was hat das Team am Sonntag gemacht?",
+       "optionen": [
+        "ein Feuerwerk gekauft",
+        "neue Kristalle montiert",
+        "den Times Square geputzt"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Ball geht um 23:59 Uhr nach unten.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Tradition gibt es seit 2007.",
+       "richtig": false,
+       "erkl": "Es gibt sie seit 1907."
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum hatte man die Idee mit dem Ball?",
+       "loesung": "Feuerwerk war in der Stadt verboten."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "um … zu",
+       "anweisung": "Schreib den Infinitiv mit „zu“, zum Beispiel: zu sehen.",
+       "items": [
+        {
+         "text": "Viele fahren nach New York, um Silvester ___. (feiern)",
+         "loesung": [
+          "zu feiern"
+         ]
+        },
+        {
+         "text": "Wir kommen früh, um einen guten Platz ___. (finden)",
+         "loesung": [
+          "zu finden"
+         ]
+        },
+        {
+         "text": "Ich nehme mein Handy, um ein Foto ___. (machen)",
+         "loesung": [
+          "zu machen"
+         ]
+        }
+       ],
+       "regel": "um … zu + Infinitiv = das Ziel"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (10.12.): deshalb",
+       "anweisung": "Schreib das Verb in der richtigen Form.",
+       "items": [
+        {
+         "text": "Es ist sehr kalt. Deshalb ___ ich einen Rollkragen. (tragen)",
+         "loesung": [
+          "trage"
+         ]
+        },
+        {
+         "text": "Der Ball ist berühmt. Deshalb ___ viele Leute. (kommen)",
+         "loesung": [
+          "kommen"
+         ]
+        },
+        {
+         "text": "Mein Cousin wohnt in New York. Deshalb ___ er zum Times Square. (gehen)",
+         "loesung": [
+          "geht"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (10.12.): Nach „deshalb“ kommt sofort das Verb."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "bereit",
+         "fertig, man kann anfangen"
+        ],
+        [
+         "berühmt",
+         "Sehr viele Menschen kennen das."
+        ],
+        [
+         "montieren",
+         "etwas festmachen, zum Beispiel mit Schrauben"
+        ],
+        [
+         "breit",
+         "die Größe von links nach rechts"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Möchtest du zu Silvester am Times Square sein? Warum (nicht)?",
+      "Was machst du am Donnerstag?"
+     ]
+    },
+    {
+     "kategorie": "Fußball",
+     "titel": "Liverpool: Ein Tor wegen einer Regel",
+     "text": "Am Samstag haben Hull City und Liverpool 1:1 gespielt. Danach war Liverpool sehr wütend. Warum?\n\nDer Spieler Joe Gomez ist gefallen und kurz liegen geblieben. Er hat keinen Arzt gebraucht. Trotzdem hat der Schiedsrichter gesagt, dass er das Feld verlassen muss. Die neue Regel ist: Der Spieler muss eine Minute draußen warten.\n\nLiverpool hatte kurz nur zehn Spieler. Nach 47 Sekunden hat Hull ein Tor geschossen! Der Trainer von Liverpool findet, dass der Schiedsrichter viele Fehler gemacht hat.",
+     "vokabeln": [
+      {
+       "de": "wütend",
+       "im_text": "wütend",
+       "erkl": "sehr böse"
+      },
+      {
+       "de": "fallen",
+       "im_text": "gefallen",
+       "erkl": "plötzlich auf dem Boden sein"
+      },
+      {
+       "de": "trotzdem",
+       "im_text": "Trotzdem",
+       "erkl": "Man macht es, auch wenn etwas dagegen spricht."
+      },
+      {
+       "de": "der Schiedsrichter",
+       "im_text": "Schiedsrichter",
+       "erkl": "Er pfeift beim Spiel und achtet auf die Regeln."
+      },
+      {
+       "de": "das Feld verlassen",
+       "im_text": "verlassen",
+       "erkl": "vom Platz gehen"
+      },
+      {
+       "de": "draußen",
+       "im_text": "draußen",
+       "erkl": "nicht drinnen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie lange muss Gomez draußen warten?",
+       "optionen": [
+        "30 Minuten",
+        "47 Sekunden",
+        "eine Minute"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Gomez hat einen Arzt gebraucht.",
+       "richtig": false,
+       "erkl": "Er hat keinen Arzt gebraucht."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Hull hat ein Tor gegen zehn Spieler gemacht.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was findet der Trainer von Liverpool?",
+       "loesung": "dass der Schiedsrichter viele Fehler gemacht hat"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "dass-Sätze",
+       "anweisung": "Schreib das Verb in der richtigen Form.",
+       "items": [
+        {
+         "text": "Ich glaube, dass Arsenal am Ende ___. (gewinnen)",
+         "loesung": [
+          "gewinnt"
+         ]
+        },
+        {
+         "text": "Der Trainer sagt, dass die Regel nicht fair ___. (sein)",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Ich hoffe, dass wir morgen Fußball ___. (spielen)",
+         "loesung": [
+          "spielen"
+         ]
+        }
+       ],
+       "regel": "Im dass-Satz steht das Verb am Ende."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (10.12.): Fußball",
+       "anweisung": "Schreib das passende Wort: Mannschaft, Tor, Finale, sicher.",
+       "items": [
+        {
+         "text": "Eine ___ hat elf Spieler.",
+         "loesung": [
+          "Mannschaft"
+         ]
+        },
+        {
+         "text": "Er hat das ___ getroffen: 1:0!",
+         "loesung": [
+          "Tor"
+         ]
+        },
+        {
+         "text": "Nach dem Halbfinale kommt das ___.",
+         "loesung": [
+          "Finale"
+         ]
+        },
+        {
+         "text": "Bist du ___? – Ja, zu 100 Prozent!",
+         "loesung": [
+          "sicher"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (10.12.): die Mannschaft, das Tor, das Finale, sicher"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "wütend",
+         "sehr böse"
+        ],
+        [
+         "fallen",
+         "plötzlich auf dem Boden sein"
+        ],
+        [
+         "trotzdem",
+         "Man macht es, auch wenn etwas dagegen spricht."
+        ],
+        [
+         "der Schiedsrichter",
+         "Er pfeift beim Spiel und achtet auf die Regeln."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Findest du die neue Regel gut?",
+      "Welche Mannschaft magst du? Wie spielt sie im Moment?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-27",
    "nachrichten": [
     {
@@ -2731,886 +3527,6 @@ window.NACHRICHTEN = {
      "diskussion": [
       "Findest du drei Spiele Pause fair? Warum (nicht)?",
       "Welche Mannschaft magst du? Wie spielt sie im Moment?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-21",
-   "nachrichten": [
-    {
-     "kategorie": "Welt",
-     "titel": "Frankreich: Protest gegen hohe Preise",
-     "text": "In Frankreich sind am Samstag wieder viele Menschen auf die Straße gegangen. Sie protestieren gegen die hohen Lebenskosten, also gegen hohe Preise im Alltag. Laut Innenministerium haben etwa 73.000 Menschen demonstriert, 5.500 davon in Paris. Die Regierung hat 70.000 Polizisten geschickt, und in der Innenstadt von Paris waren Demonstrationen verboten. Die meisten Proteste sind friedlich geblieben. Trotzdem hat die Polizei 662 Menschen festgenommen. Im Oktober waren die Proteste noch viel größer. Es war das letzte Wochenende vor Weihnachten.",
-     "vokabeln": [
-      {
-       "de": "die Lebenskosten",
-       "im_text": "Lebenskosten",
-       "erkl": "das Geld, das man für das normale Leben braucht"
-      },
-      {
-       "de": "der Alltag",
-       "im_text": "Alltag",
-       "erkl": "das normale Leben an jedem Tag"
-      },
-      {
-       "de": "demonstrieren",
-       "im_text": "demonstriert",
-       "erkl": "mit vielen Menschen auf die Straße gehen und zeigen, was man will"
-      },
-      {
-       "de": "schicken",
-       "im_text": "geschickt",
-       "erkl": "hier: Menschen an einen Ort gehen lassen"
-      },
-      {
-       "de": "verboten",
-       "im_text": "verboten",
-       "erkl": "nicht erlaubt"
-      },
-      {
-       "de": "friedlich",
-       "im_text": "friedlich",
-       "erkl": "ruhig, ohne Gewalt"
-      },
-      {
-       "de": "festnehmen",
-       "im_text": "festgenommen",
-       "erkl": "Die Polizei nimmt eine Person mit."
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Menschen haben in ganz Frankreich demonstriert?",
-       "optionen": [
-        "etwa 5.500",
-        "etwa 73.000",
-        "etwa 662"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "In der Innenstadt von Paris waren Demonstrationen erlaubt.",
-       "richtig": false,
-       "erkl": "Sie waren verboten."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im Oktober waren die Proteste größer.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wogegen protestieren die Menschen?",
-       "loesung": "gegen die hohen Lebenskosten / gegen hohe Preise im Alltag"
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Lebenskosten",
-         "das Geld, das man für das normale Leben braucht"
-        ],
-        [
-         "der Alltag",
-         "das normale Leben an jedem Tag"
-        ],
-        [
-         "demonstrieren",
-         "mit vielen Menschen auf die Straße gehen und zeigen, was man will"
-        ],
-        [
-         "schicken",
-         "hier: Menschen an einen Ort gehen lassen"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Lückentext",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Die Menschen protestieren gegen die hohen ___.",
-         "loesung": [
-          "Lebenskosten"
-         ]
-        },
-        {
-         "text": "In der Innenstadt von Paris waren Demonstrationen ___.",
-         "loesung": [
-          "verboten"
-         ]
-        },
-        {
-         "text": "Die meisten Proteste sind ___ geblieben.",
-         "loesung": [
-          "friedlich"
-         ]
-        },
-        {
-         "text": "Die Polizei hat 662 Menschen ___.",
-         "loesung": [
-          "festgenommen"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "dass und Inversion",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Die",
-          "Menschen",
-          "sagen,",
-          "dass",
-          "das",
-          "Leben",
-          "ist",
-          "zu",
-          "teuer."
-         ],
-         "fehler": 6,
-         "korrektur": "Die Menschen sagen, dass das Leben zu teuer ist.",
-         "erkl": "Im dass-Satz steht das konjugierte Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Hoffentlich",
-          "die",
-          "Proteste",
-          "bleiben",
-          "friedlich."
-         ],
-         "fehler": 3,
-         "korrektur": "Hoffentlich bleiben die Proteste friedlich.",
-         "erkl": "Nach „hoffentlich“ steht das Verb auf Position 2."
-        }
-       ]
-      }
-     ],
-     "diskussion": [
-      "Was ist in deinem Land in den letzten Jahren teurer geworden?",
-      "Findest du Demonstrationen sinnvoll? Warum (nicht)?"
-     ]
-    },
-    {
-     "kategorie": "Weltall",
-     "titel": "Starship: Problem beim Tanken",
-     "text": "Die US-Firma SpaceX baut die größte Rakete der Welt, das Starship. Am Sonntag wollte SpaceX den 16. Testflug machen. Aber kurz vor dem Start hat es ein Problem gegeben: Beim Tanken hat ein System am Boden ein großes Leck gehabt. Die Kontrollzentrale hat den Start deshalb abgebrochen. Firmenchef Elon Musk hat geschrieben, dass auch das Wetter nicht gut genug war und Schiffe zu nah an der Flugroute waren. SpaceX will es am Montag oder Dienstag noch einmal versuchen. Im November ist beim letzten Testflug nicht alles gut gegangen.",
-     "vokabeln": [
-      {
-       "de": "die Rakete",
-       "im_text": "Rakete",
-       "erkl": "Damit fliegt man ins Weltall."
-      },
-      {
-       "de": "der Testflug",
-       "im_text": "Testflug",
-       "erkl": "ein Flug, mit dem man etwas ausprobiert"
-      },
-      {
-       "de": "das Leck",
-       "im_text": "Leck",
-       "erkl": "ein Loch, durch das etwas herauskommt"
-      },
-      {
-       "de": "abbrechen",
-       "im_text": "abgebrochen",
-       "erkl": "etwas stoppen, bevor es fertig ist"
-      },
-      {
-       "de": "die Flugroute",
-       "im_text": "Flugroute",
-       "erkl": "der Weg, den etwas in der Luft fliegt"
-      },
-      {
-       "de": "versuchen",
-       "im_text": "versuchen",
-       "erkl": "probieren"
-      },
-      {
-       "de": "die Kontrollzentrale",
-       "im_text": "Kontrollzentrale",
-       "erkl": "der Raum, in dem Menschen den Flug überwachen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Der wievielte Testflug sollte es sein?",
-       "optionen": [
-        "der 6.",
-        "der 16.",
-        "der 60."
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Problem war in der Rakete selbst.",
-       "richtig": false,
-       "erkl": "Das Problem war am Boden, beim Tanken."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Musk hat auch das Wetter als Grund genannt.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wann will SpaceX es noch einmal versuchen?",
-       "loesung": "am Montag oder Dienstag"
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Rakete",
-         "Damit fliegt man ins Weltall."
-        ],
-        [
-         "der Testflug",
-         "ein Flug, mit dem man etwas ausprobiert"
-        ],
-        [
-         "das Leck",
-         "ein Loch, durch das etwas herauskommt"
-        ],
-        [
-         "abbrechen",
-         "etwas stoppen, bevor es fertig ist"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Nomen aus Verben",
-       "anweisung": "Schreib das Nomen.",
-       "items": [
-        {
-         "text": "fliegen → der ___",
-         "loesung": [
-          "Flug"
-         ]
-        },
-        {
-         "text": "starten → der ___",
-         "loesung": [
-          "Start"
-         ]
-        },
-        {
-         "text": "testen → der ___",
-         "loesung": [
-          "Test"
-         ]
-        },
-        {
-         "text": "versuchen → der ___",
-         "loesung": [
-          "Versuch"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "um … zu",
-       "anweisung": "Schreib „um“ oder „zu“.",
-       "items": [
-        {
-         "text": "SpaceX macht Testflüge, ___ die Rakete zu verbessern.",
-         "loesung": [
-          "um"
-         ]
-        },
-        {
-         "text": "Die Kontrollzentrale stoppt den Start, um Probleme ___ vermeiden.",
-         "loesung": [
-          "zu"
-         ]
-        },
-        {
-         "text": "Musk schreibt auf X, um die Fans ___ informieren.",
-         "loesung": [
-          "zu"
-         ]
-        }
-       ],
-       "regel": "um … zu + Infinitiv: Ziel. „um“ steht am Anfang, „zu“ direkt vor dem Verb am Ende."
-      }
-     ],
-     "diskussion": [
-      "Sollen private Firmen ins Weltall fliegen? Was denkst du?",
-      "Würdest du mit einer Rakete fliegen? Warum (nicht)?"
-     ]
-    },
-    {
-     "kategorie": "Fußball",
-     "titel": "Last-Minute-Sieg: Freiburg auf Platz zwei",
-     "text": "Am Sonntag hat der SC Freiburg in der Fußball-Bundesliga gegen den VfB Stuttgart gespielt. Das Spiel war ein Derby, denn beide Vereine kommen aus Baden-Württemberg. Freiburg ist eine Stadt im Südwesten von Deutschland, nicht weit von Frankreich und der Schweiz. Erst ganz am Ende hat Freiburg das Tor zum 2:1 geschossen. Mit diesem Sieg ist Freiburg jetzt auf Platz zwei der Tabelle. Für die Bundesliga beginnt nun die Winterpause. Die Mannschaften spielen erst im neuen Jahr wieder.",
-     "vokabeln": [
-      {
-       "de": "das Derby",
-       "im_text": "Derby",
-       "erkl": "ein Spiel zwischen zwei Mannschaften aus derselben Region"
-      },
-      {
-       "de": "der Verein",
-       "im_text": "Vereine",
-       "erkl": "eine Gruppe mit einem gemeinsamen Hobby, zum Beispiel ein Fußballklub"
-      },
-      {
-       "de": "das Tor",
-       "im_text": "Tor",
-       "erkl": "Der Ball geht ins Netz – ein Punkt im Fußball."
-      },
-      {
-       "de": "der Sieg",
-       "im_text": "Sieg",
-       "erkl": "das Gewinnen"
-      },
-      {
-       "de": "die Tabelle",
-       "im_text": "Tabelle",
-       "erkl": "eine Liste: Wer ist Erster, wer ist Zweiter …?"
-      },
-      {
-       "de": "die Winterpause",
-       "im_text": "Winterpause",
-       "erkl": "eine Zeit im Winter ohne Spiele"
-      },
-      {
-       "de": "die Mannschaft",
-       "im_text": "Mannschaften",
-       "erkl": "die Spieler, die zusammen spielen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Auf welchem Platz ist Freiburg jetzt?",
-       "optionen": [
-        "Platz eins",
-        "Platz zwei",
-        "Platz drei"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Freiburg und Stuttgart kommen aus Bayern.",
-       "richtig": false,
-       "erkl": "Beide kommen aus Baden-Württemberg."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Siegtor ist ganz am Ende gefallen.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wann spielen die Mannschaften wieder?",
-       "loesung": "erst im neuen Jahr"
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "das Derby",
-         "ein Spiel zwischen zwei Mannschaften aus derselben Region"
-        ],
-        [
-         "der Verein",
-         "eine Gruppe mit einem gemeinsamen Hobby, zum Beispiel ein Fußballklub"
-        ],
-        [
-         "das Tor",
-         "Der Ball geht ins Netz – ein Punkt im Fußball."
-        ],
-        [
-         "der Sieg",
-         "das Gewinnen"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Lückentext",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Ein Spiel zwischen zwei Vereinen aus derselben Region ist ein ___.",
-         "loesung": [
-          "Derby"
-         ]
-        },
-        {
-         "text": "Mit diesem ___ ist Freiburg auf Platz zwei.",
-         "loesung": [
-          "Sieg"
-         ]
-        },
-        {
-         "text": "Freiburg ist auf Platz zwei der ___.",
-         "loesung": [
-          "Tabelle"
-         ]
-        },
-        {
-         "text": "Für die Bundesliga beginnt nun die ___.",
-         "loesung": [
-          "Winterpause"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Verb auf Position 2",
-       "anweisung": "Schreib das Verb in der richtigen Form.",
-       "items": [
-        {
-         "text": "Erst ganz am Ende ___ Freiburg das Tor geschossen. (haben)",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Jetzt ___ die Winterpause. (beginnen)",
-         "loesung": [
-          "beginnt"
-         ]
-        },
-        {
-         "text": "Hoffentlich ___ Freiburg auch im neuen Jahr gut. (spielen)",
-         "loesung": [
-          "spielt"
-         ]
-        },
-        {
-         "text": "Ab sofort ___ die Spieler frei. (haben)",
-         "loesung": [
-          "haben"
-         ]
-        }
-       ],
-       "regel": "Nach einer Zeitangabe oder einem Adverb am Satzanfang steht das Verb auf Position 2, dann kommt das Subjekt."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "um … zu",
-       "anweisung": "Schreib „um“ oder „zu“.",
-       "items": [
-        {
-         "text": "Die Spieler trainieren viel, um besser ___ werden.",
-         "loesung": [
-          "zu"
-         ]
-        },
-        {
-         "text": "Viele Fans fahren ins Stadion, ___ das Derby zu sehen.",
-         "loesung": [
-          "um"
-         ]
-        }
-       ],
-       "regel": "um … zu + Infinitiv: Ziel."
-      }
-     ],
-     "diskussion": [
-      "Welche Mannschaft ist dein Favorit? Warum?",
-      "Gibt es in deiner Stadt oder in deinem Land auch ein großes Derby?"
-     ]
-    },
-    {
-     "kategorie": "Kurioses",
-     "titel": "Die lustigsten Geschichten des Jahres",
-     "text": "Kurz vor Jahresende sammelt die Nachrichtenagentur dpa die lustigsten Geschichten des Jahres aus Deutschland. Eine Geschichte handelt von Harry, einer griechischen Landschildkröte aus Opfenbach in Bayern. Harry ist vor vier Jahren verschwunden. In diesem Jahr hat ein Radfahrer ihn auf einer Straße entdeckt. Die Besitzerin hat in der Nähe gewohnt, und Harry ist wieder zu Hause. In Dortmund hat es in einem Supermarkt stark gestunken. Polizei und Feuerwehr sind gekommen. Der Grund: eine kaputte Dose mit verdorbenem Thunfisch. Verletzt hat sich niemand.",
-     "vokabeln": [
-      {
-       "de": "sammeln",
-       "im_text": "sammelt",
-       "erkl": "viele Dinge an einem Ort zusammenbringen"
-      },
-      {
-       "de": "die Landschildkröte",
-       "im_text": "Landschildkröte",
-       "erkl": "eine Schildkröte, die nicht im Wasser, sondern an Land lebt"
-      },
-      {
-       "de": "verschwinden",
-       "im_text": "verschwunden",
-       "erkl": "plötzlich weg sein"
-      },
-      {
-       "de": "entdecken",
-       "im_text": "entdeckt",
-       "erkl": "etwas sehen oder finden, das man nicht erwartet hat"
-      },
-      {
-       "de": "stinken",
-       "im_text": "gestunken",
-       "erkl": "sehr schlecht riechen"
-      },
-      {
-       "de": "verdorben",
-       "im_text": "verdorbenem",
-       "erkl": "nicht mehr gut; man darf es nicht mehr essen"
-      },
-      {
-       "de": "die Feuerwehr",
-       "im_text": "Feuerwehr",
-       "erkl": "Sie kommt, wenn es brennt oder ein großes Problem gibt."
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer hat Harry gefunden?",
-       "optionen": [
-        "ein Polizist",
-        "ein Radfahrer",
-        "seine Besitzerin"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Harry war zwei Jahre weg.",
-       "richtig": false,
-       "erkl": "Er war vier Jahre weg."
-      },
-      {
-       "typ": "rf",
-       "aussage": "In Dortmund hat eine Dose mit Thunfisch gestunken.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wer ist in den Supermarkt gekommen?",
-       "loesung": "Polizei und Feuerwehr"
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "sammeln",
-         "viele Dinge an einem Ort zusammenbringen"
-        ],
-        [
-         "die Landschildkröte",
-         "eine Schildkröte, die nicht im Wasser, sondern an Land lebt"
-        ],
-        [
-         "verschwinden",
-         "plötzlich weg sein"
-        ],
-        [
-         "entdecken",
-         "etwas sehen oder finden, das man nicht erwartet hat"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Lückentext",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Harry ist vor vier Jahren ___.",
-         "loesung": [
-          "verschwunden"
-         ]
-        },
-        {
-         "text": "Ein Radfahrer hat ihn auf einer Straße ___.",
-         "loesung": [
-          "entdeckt"
-         ]
-        },
-        {
-         "text": "Im Supermarkt hat es stark ___.",
-         "loesung": [
-          "gestunken"
-         ]
-        },
-        {
-         "text": "Der Thunfisch war ___.",
-         "loesung": [
-          "verdorben"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "Verb auf Position 2",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Dann",
-          "die",
-          "Feuerwehr",
-          "ist",
-          "gekommen."
-         ],
-         "fehler": 3,
-         "korrektur": "Dann ist die Feuerwehr gekommen.",
-         "erkl": "Nach „dann“ steht das Verb auf Position 2."
-        },
-        {
-         "woerter": [
-          "Zum",
-          "Glück",
-          "niemand",
-          "hat",
-          "sich",
-          "verletzt."
-         ],
-         "fehler": 3,
-         "korrektur": "Zum Glück hat sich niemand verletzt.",
-         "erkl": "Nach „zum Glück“ steht das Verb auf Position 2."
-        },
-        {
-         "woerter": [
-          "Hoffentlich",
-          "Harry",
-          "bleibt",
-          "jetzt",
-          "zu",
-          "Hause."
-         ],
-         "fehler": 2,
-         "korrektur": "Hoffentlich bleibt Harry jetzt zu Hause.",
-         "erkl": "Nach „hoffentlich“ steht das Verb auf Position 2."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung (17.12.)",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Die Besitzerin hat in der ___ gewohnt. (Nachbar → ?)",
-         "loesung": [
-          "Nachbarschaft"
-         ]
-        },
-        {
-         "text": "___ Tier ist Harry? – Eine Schildkröte. (welch-)",
-         "loesung": [
-          "Welches"
-         ]
-        },
-        {
-         "text": "Hast du schon Thunfisch aus der Dose gegessen? – Nein, ich habe noch ___ Thunfisch aus der Dose gegessen.",
-         "loesung": [
-          "keinen"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (17.12.): die Nachbarschaft; welcher/welches/welche; noch nicht / noch kein-."
-      }
-     ],
-     "diskussion": [
-      "Was war für dich die lustigste Geschichte in diesem Jahr?",
-      "Hast du schon einmal etwas verloren und später wiedergefunden?"
-     ]
-    },
-    {
-     "kategorie": "Arbeit",
-     "titel": "Ardo schließt Werk in Niederösterreich",
-     "text": "Die belgische Firma Ardo macht Tiefkühlgemüse. In Groß-Enzersdorf in Niederösterreich hat sie ein Werk. Im September hat Ardo gesagt: Wir schließen das Werk Ende August 2027. Etwa 190 Mitarbeiter und rund 50 Leiharbeiter verlieren dann dort ihre Arbeit. Die Gewerkschaften und die Firma haben lange über einen Sozialplan verhandelt. Der Plan regelt zum Beispiel, wie viel Geld die Mitarbeiter bekommen. Im November haben die Beschäftigten auch vor dem Werk protestiert. Am Montag will die Firma den Plan präsentieren.",
-     "vokabeln": [
-      {
-       "de": "das Tiefkühlgemüse",
-       "im_text": "Tiefkühlgemüse",
-       "erkl": "Gemüse, das man gefroren (sehr kalt) kauft"
-      },
-      {
-       "de": "das Werk",
-       "im_text": "Werk",
-       "erkl": "eine große Fabrik"
-      },
-      {
-       "de": "schließen",
-       "im_text": "schließen",
-       "erkl": "hier: für immer zumachen"
-      },
-      {
-       "de": "der Leiharbeiter",
-       "im_text": "Leiharbeiter",
-       "erkl": "eine Person, die über eine andere Firma für eine bestimmte Zeit kommt"
-      },
-      {
-       "de": "die Gewerkschaft",
-       "im_text": "Gewerkschaften",
-       "erkl": "eine Organisation, die für die Rechte der Arbeiter kämpft"
-      },
-      {
-       "de": "verhandeln",
-       "im_text": "verhandelt",
-       "erkl": "lange miteinander sprechen, bis man eine Lösung findet"
-      },
-      {
-       "de": "präsentieren",
-       "im_text": "präsentieren",
-       "erkl": "zeigen und erklären"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Woher kommt die Firma Ardo?",
-       "optionen": [
-        "aus Österreich",
-        "aus Belgien",
-        "aus Deutschland"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Werk schließt schon im Januar.",
-       "richtig": false,
-       "erkl": "Es schließt Ende August 2027."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Etwa 190 Mitarbeiter verlieren ihre Arbeit.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was regelt ein Sozialplan zum Beispiel?",
-       "loesung": "wie viel Geld die Mitarbeiter bekommen"
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "das Tiefkühlgemüse",
-         "Gemüse, das man gefroren (sehr kalt) kauft"
-        ],
-        [
-         "das Werk",
-         "eine große Fabrik"
-        ],
-        [
-         "schließen",
-         "hier: für immer zumachen"
-        ],
-        [
-         "der Leiharbeiter",
-         "eine Person, die über eine andere Firma für eine bestimmte Zeit kommt"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Lückentext",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Ardo macht ___.",
-         "loesung": [
-          "Tiefkühlgemüse"
-         ]
-        },
-        {
-         "text": "Die Firma will das ___ schließen.",
-         "loesung": [
-          "Werk"
-         ]
-        },
-        {
-         "text": "Die ___ kämpfen für die Mitarbeiter.",
-         "loesung": [
-          "Gewerkschaften"
-         ]
-        },
-        {
-         "text": "Am Montag will die Firma den Plan ___.",
-         "loesung": [
-          "präsentieren"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "dass-Sätze",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Ardo hat gesagt, ___ das Werk schließt.",
-         "loesung": [
-          "dass"
-         ]
-        },
-        {
-         "text": "Die Gewerkschaft sagt, dass die Mitarbeiter mehr Geld ___. (brauchen)",
-         "loesung": [
-          "brauchen"
-         ]
-        }
-       ],
-       "regel": "Im dass-Satz steht das konjugierte Verb am Ende."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Verb auf Position 2",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Am",
-          "Montag",
-          "die",
-          "Firma",
-          "präsentiert",
-          "den",
-          "Plan."
-         ],
-         "fehler": 4,
-         "korrektur": "Am Montag präsentiert die Firma den Plan.",
-         "erkl": "Nach einer Zeitangabe steht das Verb auf Position 2."
-        }
-       ]
-      }
-     ],
-     "diskussion": [
-      "Was kann man machen, wenn man seine Arbeit verliert?",
-      "Kaufst du lieber Tiefkühlgemüse oder frisches Gemüse? Warum?"
      ]
     }
    ]

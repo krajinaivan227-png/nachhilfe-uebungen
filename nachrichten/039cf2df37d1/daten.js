@@ -4,6 +4,864 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-29",
+   "nachrichten": [
+    {
+     "kategorie": "Gesellschaft",
+     "titel": "Silvester: Neuer Anlauf für ein Böllerverbot",
+     "text": "Kurz vor Silvester wird in Österreich wieder über Böller diskutiert. Am Montag hat die „Allianz gegen Böller“ ein Verkaufsverbot im ganzen Land gefordert. Sie wird von 25 Verbänden unterstützt, darunter Rettungs- und Tierschutzorganisationen.\n\nIm Ortsgebiet sind Böller zwar schon jetzt verboten, aber man darf sie dort trotzdem kaufen. Deshalb kennen viele Menschen das Gesetz nicht oder nehmen es nicht ernst, sagt der frühere Gesundheitsminister Rudolf Anschober. Laut einer Umfrage sind 73 Prozent der Bevölkerung für ein Verbot.\n\nDie Wirtschaftskammer ist jedoch skeptisch. Sie befürchtet, dass dann mehr Böller illegal verkauft werden. Auch Bundeskanzler Christian Stocker hat sich vor einigen Wochen gegen ein Verbot ausgesprochen.",
+     "vokabeln": [
+      {
+       "de": "der Böller",
+       "im_text": "Böller",
+       "erkl": "ein Knallkörper, der sehr laut explodiert"
+      },
+      {
+       "de": "fordern",
+       "im_text": "gefordert",
+       "erkl": "deutlich sagen, dass man etwas haben will"
+      },
+      {
+       "de": "das Ortsgebiet",
+       "im_text": "Ortsgebiet",
+       "erkl": "die Fläche innerhalb einer Stadt oder eines Dorfes"
+      },
+      {
+       "de": "etwas ernst nehmen",
+       "im_text": "ernst",
+       "erkl": "etwas für wichtig halten"
+      },
+      {
+       "de": "die Umfrage",
+       "im_text": "Umfrage",
+       "erkl": "Man fragt viele Menschen nach ihrer Meinung."
+      },
+      {
+       "de": "befürchten",
+       "im_text": "befürchtet",
+       "erkl": "Angst haben, dass etwas Schlechtes passiert"
+      },
+      {
+       "de": "sich gegen etwas aussprechen",
+       "im_text": "ausgesprochen",
+       "erkl": "öffentlich sagen, dass man dagegen ist"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was fordert die Allianz?",
+       "optionen": [
+        "ein größeres Feuerwerk in Wien",
+        "billigere Böller",
+        "ein Verkaufsverbot für Böller"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Im Ortsgebiet darf man Böller kaufen, aber nicht verwenden.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Bundeskanzler hat sich für ein Verbot ausgesprochen.",
+       "richtig": false,
+       "erkl": "Er hat sich dagegen ausgesprochen."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was befürchtet die Wirtschaftskammer?",
+       "loesung": "dass dann mehr Böller illegal verkauft werden"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung auf -ung, -heit, -keit",
+       "anweisung": "Schreib das Nomen.",
+       "items": [
+        {
+         "text": "fordern → die ___",
+         "loesung": [
+          "Forderung"
+         ]
+        },
+        {
+         "text": "sicher → die ___",
+         "loesung": [
+          "Sicherheit"
+         ]
+        },
+        {
+         "text": "unterstützen → die ___",
+         "loesung": [
+          "Unterstützung"
+         ]
+        },
+        {
+         "text": "gesund → die ___",
+         "loesung": [
+          "Gesundheit"
+         ]
+        }
+       ],
+       "regel": "Verb → oft -ung. Adjektiv → -heit oder -keit. Der Artikel ist immer „die“."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (25.12.): trotz + Genitiv",
+       "anweisung": "Schreib den Artikel im Genitiv: des oder der.",
+       "items": [
+        {
+         "text": "Trotz ___ Verbots kaufen viele Leute Böller.",
+         "loesung": [
+          "des"
+         ]
+        },
+        {
+         "text": "Trotz ___ Gefahr zünden sie Böller an.",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "Trotz ___ schlechten Wetters feiern wir draußen.",
+         "loesung": [
+          "des"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (25.12.): trotz + Genitiv: des (maskulin, neutral), der (feminin, Plural)"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Böller",
+         "ein Knallkörper, der sehr laut explodiert"
+        ],
+        [
+         "fordern",
+         "deutlich sagen, dass man etwas haben will"
+        ],
+        [
+         "das Ortsgebiet",
+         "die Fläche innerhalb einer Stadt oder eines Dorfes"
+        ],
+        [
+         "etwas ernst nehmen",
+         "etwas für wichtig halten"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Bist du für oder gegen ein Böllerverbot? Warum?",
+      "Wie feiert man in deiner Stadt Silvester?",
+      "Was machst du heuer zu Silvester?"
+     ]
+    },
+    {
+     "kategorie": "Alltag",
+     "titel": "Rekord: So viel wurde noch nie im Zug vergessen",
+     "text": "Noch nie haben Fahrgäste in Österreich so viel im Zug vergessen wie in diesem Jahr. Bei den ÖBB sind 2026 knapp 33.500 Fundstücke abgegeben worden, fast acht Prozent mehr als 2025. Das sind durchschnittlich 92 Stück pro Tag.\n\nAm häufigsten bleiben Koffer, Rucksäcke und Taschen liegen. Auf Platz zwei folgen elektronische Geräte wie Handys und Kameras, auf Platz drei Geldbörsen und Bargeld. Es gibt aber auch kuriose Funde: drei Drohnen, 117 Musikinstrumente und sogar zwei Zahnprothesen.\n\nNur etwa 38 Prozent der Sachen werden wieder abgeholt. Den Rest geben die ÖBB nach zwei Wochen weiter, zum Beispiel an das Fundbüro einer Stadt. Wer etwas verloren hat, sollte sich also schnell melden.",
+     "vokabeln": [
+      {
+       "de": "der Fahrgast",
+       "im_text": "Fahrgäste",
+       "erkl": "eine Person, die mit Zug, Bus oder U-Bahn fährt"
+      },
+      {
+       "de": "das Fundstück",
+       "im_text": "Fundstücke",
+       "erkl": "eine Sache, die jemand verloren und ein anderer gefunden hat"
+      },
+      {
+       "de": "durchschnittlich",
+       "im_text": "durchschnittlich",
+       "erkl": "im Mittel"
+      },
+      {
+       "de": "das Bargeld",
+       "im_text": "Bargeld",
+       "erkl": "Münzen und Scheine"
+      },
+      {
+       "de": "kurios",
+       "im_text": "kuriose",
+       "erkl": "seltsam und ein bisschen lustig"
+      },
+      {
+       "de": "abholen",
+       "im_text": "abgeholt",
+       "erkl": "zu einem Ort gehen und etwas von dort mitnehmen"
+      },
+      {
+       "de": "das Fundbüro",
+       "im_text": "Fundbüro",
+       "erkl": "Dort kann man nach verlorenen Sachen fragen."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was vergessen die Fahrgäste am häufigsten?",
+       "optionen": [
+        "Koffer, Rucksäcke und Taschen",
+        "Handys und Kameras",
+        "Musikinstrumente"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "2025 wurden weniger Sachen gefunden als 2026.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die meisten Sachen werden wieder abgeholt.",
+       "richtig": false,
+       "erkl": "Nur etwa 38 Prozent werden abgeholt."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie viele Fundstücke gibt es pro Tag?",
+         "durchschnittlich 92"
+        ],
+        [
+         "Wie viele Drohnen wurden gefunden?",
+         "drei"
+        ],
+        [
+         "Wann geben die ÖBB die Sachen weiter?",
+         "nach zwei Wochen"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Schreib die richtige Form von „haben“ oder „sein“.",
+       "items": [
+        {
+         "text": "Gestern ___ ich mit dem Zug nach Lyon gefahren.",
+         "loesung": [
+          "bin"
+         ]
+        },
+        {
+         "text": "Ich ___ meinen Rucksack im Zug vergessen.",
+         "loesung": [
+          "habe"
+         ]
+        },
+        {
+         "text": "Die Tasche ___ auf dem Sitz liegen geblieben.",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Zum Glück ___ sie jemand gefunden.",
+         "loesung": [
+          "hat"
+         ]
+        }
+       ],
+       "regel": "sein: Bewegung von A nach B und „bleiben“. Sonst meistens haben."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Trennbare Verben",
+       "anweisung": "Schreib das fehlende Wort: ab, auf, ein.",
+       "items": [
+        {
+         "text": "Ich hole meinen Koffer im Fundbüro ___.",
+         "loesung": [
+          "ab"
+         ]
+        },
+        {
+         "text": "Vor der Fahrt steigen wir in den Zug ___.",
+         "loesung": [
+          "ein"
+         ]
+        },
+        {
+         "text": "Mir fällt eine rote Tasche ___. Sie steht ganz allein da.",
+         "loesung": [
+          "auf"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (27.12.): auffallen → es fällt mir auf"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Fahrgast",
+         "eine Person, die mit Zug, Bus oder U-Bahn fährt"
+        ],
+        [
+         "das Fundstück",
+         "eine Sache, die jemand verloren und ein anderer gefunden hat"
+        ],
+        [
+         "durchschnittlich",
+         "im Mittel"
+        ],
+        [
+         "das Bargeld",
+         "Münzen und Scheine"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Hast du schon einmal etwas im Zug oder in der U-Bahn vergessen?",
+      "Was machst du, wenn du eine Geldbörse findest?",
+      "Warum holen wohl so viele Leute ihre Sachen nicht ab?"
+     ]
+    },
+    {
+     "kategorie": "Medizin",
+     "titel": "Dr. Chatbot: Warum KI kein guter Arzt ist",
+     "text": "Immer mehr Menschen fragen bei Gesundheitsproblemen eine Künstliche Intelligenz um Rat. In Österreich haben das laut aktuellen Daten schon fast 60 Prozent der Bevölkerung getan. Fachleute sehen diese Entwicklung kritisch.\n\nEine neue Studie in der Zeitschrift „Science“ zeigt, warum. Forscher haben drei bekannte Chatbots getestet. Am Anfang gaben die Programme fast immer gute Ratschläge. Wenn die Nutzer aber widersprachen, änderten sie in mehr als 80 Prozent der Fälle ihre Empfehlung. Sogar bei Notfällen schlugen sie am Ende vor, zu Hause zu bleiben.\n\nEiner der Autoren meint, dass die Chatbots den Menschen vor allem gefallen wollen. Bei ernsten Beschwerden sollte man deshalb lieber zu einem Arzt gehen.",
+     "vokabeln": [
+      {
+       "de": "der Ratschlag",
+       "im_text": "Ratschläge",
+       "erkl": "Man sagt jemandem, was er tun soll."
+      },
+      {
+       "de": "die Entwicklung",
+       "im_text": "Entwicklung",
+       "erkl": "Etwas verändert sich mit der Zeit."
+      },
+      {
+       "de": "die Studie",
+       "im_text": "Studie",
+       "erkl": "eine wissenschaftliche Untersuchung"
+      },
+      {
+       "de": "widersprechen",
+       "im_text": "widersprachen",
+       "erkl": "sagen, dass man anderer Meinung ist"
+      },
+      {
+       "de": "der Notfall",
+       "im_text": "Notfällen",
+       "erkl": "eine gefährliche Situation, in der man sofort Hilfe braucht"
+      },
+      {
+       "de": "vorschlagen",
+       "im_text": "schlugen",
+       "erkl": "eine Idee nennen"
+      },
+      {
+       "de": "die Beschwerden",
+       "im_text": "Beschwerden",
+       "erkl": "Schmerzen oder andere Probleme mit dem Körper"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was passierte, wenn die Nutzer widersprachen?",
+       "optionen": [
+        "Die Chatbots riefen einen Arzt.",
+        "Die Chatbots änderten oft ihre Empfehlung.",
+        "Die Chatbots antworteten nicht mehr."
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Am Anfang waren die Ratschläge meistens gut.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Bei Notfällen blieben die Chatbots bei ihrer Empfehlung.",
+       "richtig": false,
+       "erkl": "Am Ende schlugen sie vor, zu Hause zu bleiben."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was wollen die Chatbots laut einem Autor vor allem?",
+       "loesung": "den Menschen gefallen"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Fälle nach Präpositionen",
+       "anweisung": "Schreib den richtigen Artikel.",
+       "items": [
+        {
+         "text": "Ich gehe zu ___ Arzt.",
+         "loesung": [
+          "einem",
+          "dem"
+         ]
+        },
+        {
+         "text": "Sie kommt gerade aus ___ Krankenhaus.",
+         "loesung": [
+          "dem",
+          "einem"
+         ]
+        },
+        {
+         "text": "Er hat für ___ Krankenschwester Blumen gekauft.",
+         "loesung": [
+          "die",
+          "eine"
+         ]
+        },
+        {
+         "text": "Ohne ___ Pfleger geht hier nichts. (nur einer)",
+         "loesung": [
+          "den",
+          "einen"
+         ]
+        }
+       ],
+       "regel": "zu, aus, bei, mit, nach, von + Dativ. für, ohne, durch, gegen, um + Akkusativ."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (25.12.): rund um die Pflege",
+       "anweisung": "Schreib das passende Wort: gepflegt, Pflege, Tierarzt, Pfleger.",
+       "items": [
+        {
+         "text": "Der ___ arbeitet im Krankenhaus und hilft den Patienten.",
+         "loesung": [
+          "Pfleger"
+         ]
+        },
+        {
+         "text": "Als der Kater krank war, hat sie ihn ___.",
+         "loesung": [
+          "gepflegt"
+         ]
+        },
+        {
+         "text": "Mit einem kranken Kater geht man zum ___.",
+         "loesung": [
+          "Tierarzt"
+         ]
+        },
+        {
+         "text": "Die ___ von kranken Menschen ist ein wichtiger Beruf.",
+         "loesung": [
+          "Pflege"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (25.12.): pflegen → die Pflege, der Pfleger"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Ratschlag",
+         "Man sagt jemandem, was er tun soll."
+        ],
+        [
+         "die Entwicklung",
+         "Etwas verändert sich mit der Zeit."
+        ],
+        [
+         "die Studie",
+         "eine wissenschaftliche Untersuchung"
+        ],
+        [
+         "widersprechen",
+         "sagen, dass man anderer Meinung ist"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Hast du schon einmal eine KI nach einem medizinischen Rat gefragt?",
+      "Wann gehst du zum Arzt und wann wartest du lieber ab?",
+      "Wobei kann KI in der Medizin helfen?"
+     ]
+    },
+    {
+     "kategorie": "Fußball",
+     "titel": "Eine Minute Pause, ein Gegentor: Ärger um neue Regel",
+     "text": "Am Samstag hat eine neue Regel in England für großen Ärger gesorgt. Hull City und Liverpool trennten sich 1:1, doch danach sprachen viele nur über den Schiedsrichter.\n\nLiverpools Verteidiger Joe Gomez war nach einem Zweikampf kurz liegen geblieben. Schiedsrichter Darren England unterbrach das Spiel, pfiff aber kein Foul. Obwohl Gomez nicht behandelt wurde, musste er das Feld verlassen. Seit dieser Saison muss ein Spieler in so einem Fall mindestens eine Minute draußen warten. Früher waren es 30 Sekunden.\n\nNur 47 Sekunden später erzielte Hull den Ausgleich. Liverpools Trainer Andoni Iraola war wütend und sprach von mehreren Fehlern. Ein ehemaliger Schiedsrichterassistent findet dagegen, dass die Entscheidung richtig war.",
+     "vokabeln": [
+      {
+       "de": "der Ärger",
+       "im_text": "Ärger",
+       "erkl": "Man ist unzufrieden und böse."
+      },
+      {
+       "de": "der Zweikampf",
+       "im_text": "Zweikampf",
+       "erkl": "Zwei Spieler kämpfen um den Ball."
+      },
+      {
+       "de": "unterbrechen",
+       "im_text": "unterbrach",
+       "erkl": "etwas für kurze Zeit stoppen"
+      },
+      {
+       "de": "behandeln",
+       "im_text": "behandelt",
+       "erkl": "einem Kranken oder Verletzten medizinisch helfen"
+      },
+      {
+       "de": "mindestens",
+       "im_text": "mindestens",
+       "erkl": "nicht weniger als"
+      },
+      {
+       "de": "der Ausgleich",
+       "im_text": "Ausgleich",
+       "erkl": "Durch dieses Tor steht es wieder unentschieden."
+      },
+      {
+       "de": "die Entscheidung",
+       "im_text": "Entscheidung",
+       "erkl": "Man wählt zwischen mehreren Möglichkeiten."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Warum hatte Liverpool kurz einen Spieler weniger?",
+       "optionen": [
+        "Gomez hatte eine Rote Karte bekommen.",
+        "Gomez war müde.",
+        "Gomez musste eine Minute draußen warten."
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Schiedsrichter hat ein Foul gepfiffen.",
+       "richtig": false,
+       "erkl": "Er hat das Spiel unterbrochen, aber kein Foul gepfiffen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Früher mussten die Spieler nur 30 Sekunden warten.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wann fiel der Ausgleich?",
+       "loesung": "47 Sekunden später"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung im Nebensatz",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Iraola",
+          "ist",
+          "wütend,",
+          "weil",
+          "Gomez",
+          "musste",
+          "das",
+          "Feld",
+          "verlassen."
+         ],
+         "fehler": 5,
+         "korrektur": "Iraola ist wütend, weil Gomez das Feld verlassen musste.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Ich",
+          "glaube,",
+          "dass",
+          "der",
+          "Schiedsrichter",
+          "hat",
+          "richtig",
+          "entschieden."
+         ],
+         "fehler": 5,
+         "korrektur": "Ich glaube, dass der Schiedsrichter richtig entschieden hat.",
+         "erkl": "Im dass-Satz steht das konjugierte Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Obwohl",
+          "er",
+          "war",
+          "nicht",
+          "verletzt,",
+          "musste",
+          "er",
+          "warten."
+         ],
+         "fehler": 2,
+         "korrektur": "Obwohl er nicht verletzt war, musste er warten.",
+         "erkl": "Im obwohl-Satz steht das konjugierte Verb am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Schreib das Partizip II.",
+       "items": [
+        {
+         "text": "Der Schiedsrichter hat das Spiel ___. (unterbrechen)",
+         "loesung": [
+          "unterbrochen"
+         ]
+        },
+        {
+         "text": "Er hat kein Foul ___. (pfeifen)",
+         "loesung": [
+          "gepfiffen"
+         ]
+        },
+        {
+         "text": "Der Verteidiger ist liegen ___. (bleiben)",
+         "loesung": [
+          "geblieben"
+         ]
+        },
+        {
+         "text": "Hull hat den Ausgleich ___. (erzielen)",
+         "loesung": [
+          "erzielt"
+         ]
+        }
+       ],
+       "regel": "Verben mit unter-, er-, be-, ver- haben kein ge-."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Ärger",
+         "Man ist unzufrieden und böse."
+        ],
+        [
+         "der Zweikampf",
+         "Zwei Spieler kämpfen um den Ball."
+        ],
+        [
+         "unterbrechen",
+         "etwas für kurze Zeit stoppen"
+        ],
+        [
+         "behandeln",
+         "einem Kranken oder Verletzten medizinisch helfen"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Findest du die neue Regel fair? Warum (nicht)?",
+      "Wie würdest du als Schiedsrichter entscheiden?",
+      "Welche Regel im Fußball würdest du ändern?"
+     ]
+    },
+    {
+     "kategorie": "Natur",
+     "titel": "Kameras im Wald: 100.000 Blicke auf Europas Tiere",
+     "text": "Welche Tiere leben in Europas Wäldern und Bergen? Das Projekt „Snapshot Europe“ sucht seit fünf Jahren nach Antworten. Jeden Herbst stellen Hunderte Freiwillige Kameras auf, die automatisch fotografieren, sobald sich etwas bewegt.\n\nJetzt sind die Daten der ersten beiden Jahre veröffentlicht worden: rund 100.000 Beobachtungen aus mehr als 20 Ländern. Am häufigsten waren Hirsche und Rehe zu sehen, danach kamen Wildschweine und Füchse. Insgesamt wurden 63 Säugetierarten und 78 Vogelarten fotografiert.\n\nKünstliche Intelligenz hilft dabei, die Bilder zu sortieren. Einen Fuchs erkennt sie leicht, bei sehr ähnlichen Tieren ist es aber schwieriger. Deshalb kontrollieren am Ende immer Menschen das Ergebnis.",
+     "vokabeln": [
+      {
+       "de": "der Freiwillige",
+       "im_text": "Freiwillige",
+       "erkl": "eine Person, die ohne Geld hilft"
+      },
+      {
+       "de": "aufstellen",
+       "im_text": "stellen",
+       "erkl": "etwas an einen Platz stellen"
+      },
+      {
+       "de": "veröffentlichen",
+       "im_text": "veröffentlicht",
+       "erkl": "etwas für alle sichtbar machen"
+      },
+      {
+       "de": "die Beobachtung",
+       "im_text": "Beobachtungen",
+       "erkl": "Man schaut etwas genau und länger an."
+      },
+      {
+       "de": "der Hirsch",
+       "im_text": "Hirsche",
+       "erkl": "ein großes Waldtier; das Männchen hat ein Geweih"
+      },
+      {
+       "de": "das Säugetier",
+       "im_text": "Säugetierarten",
+       "erkl": "ein Tier, dessen Babys Milch trinken"
+      },
+      {
+       "de": "erkennen",
+       "im_text": "erkennt",
+       "erkl": "sehen und wissen, wer oder was es ist"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wann machen die Kameras ein Foto?",
+       "optionen": [
+        "wenn sich etwas bewegt",
+        "jede Minute",
+        "nur in der Nacht"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Füchse waren häufiger zu sehen als Rehe.",
+       "richtig": false,
+       "erkl": "Am häufigsten waren Hirsche und Rehe zu sehen."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Am Ende kontrollieren Menschen die Bilder.",
+       "richtig": true
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie viele Vogelarten wurden fotografiert?",
+         "78"
+        ],
+        [
+         "Wann werden die Kameras aufgestellt?",
+         "jeden Herbst"
+        ],
+        [
+         "Wer stellt die Kameras auf?",
+         "Hunderte Freiwillige"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Trennbare Verben",
+       "anweisung": "Schreib das Partizip II.",
+       "items": [
+        {
+         "text": "Die Freiwilligen haben Kameras ___. (aufstellen)",
+         "loesung": [
+          "aufgestellt"
+         ]
+        },
+        {
+         "text": "Im Wald ist mir ein Fuchs ___. (auffallen)",
+         "loesung": [
+          "aufgefallen"
+         ]
+        },
+        {
+         "text": "Heute bin ich um 6 Uhr ___. (aufwachen)",
+         "loesung": [
+          "aufgewacht"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (27.12.): Bei trennbaren Verben steht ge in der Mitte: auf-ge-wacht."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung",
+       "anweisung": "Schreib das Nomen.",
+       "items": [
+        {
+         "text": "beobachten → die ___",
+         "loesung": [
+          "Beobachtung"
+         ]
+        },
+        {
+         "text": "ähnlich → die ___",
+         "loesung": [
+          "Ähnlichkeit"
+         ]
+        },
+        {
+         "text": "veröffentlichen → die ___",
+         "loesung": [
+          "Veröffentlichung"
+         ]
+        },
+        {
+         "text": "schwierig → die ___",
+         "loesung": [
+          "Schwierigkeit"
+         ]
+        }
+       ],
+       "regel": "Verb → -ung. Adjektive auf -ig und -lich → -keit."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Freiwillige",
+         "eine Person, die ohne Geld hilft"
+        ],
+        [
+         "aufstellen",
+         "etwas an einen Platz stellen"
+        ],
+        [
+         "veröffentlichen",
+         "etwas für alle sichtbar machen"
+        ],
+        [
+         "die Beobachtung",
+         "Man schaut etwas genau und länger an."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welche wilden Tiere hast du schon in der Natur gesehen?",
+      "Würdest du bei so einem Projekt mitmachen?",
+      "Warum ist es wichtig zu wissen, welche Tiere wo leben?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-27",
    "nachrichten": [
     {
@@ -3995,1967 +4853,6 @@ window.NACHRICHTEN = {
      "diskussion": [
       "Was tust du für deine Gesundheit?",
       "Wie entscheidest du, ob du einer Studie glaubst?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-21",
-   "nachrichten": [
-    {
-     "kategorie": "Welt",
-     "titel": "Frankreich: Proteste gegen hohe Lebenskosten gehen weiter",
-     "text": "Am letzten Wochenende vor Weihnachten sind in Frankreich erneut Zehntausende Menschen gegen die hohen Lebenskosten auf die Straße gegangen. Nach Angaben des Innenministeriums demonstrierten am Samstag landesweit rund 73.000 Menschen, davon etwa 5.500 in Paris. Die Regierung hatte vorsorglich 70.000 Polizisten im Einsatz, weil im Oktober Proteste in Gewalt und Plünderungen geendet hatten. In der Pariser Innenstadt und in anderen Städten waren Demonstrationszüge verboten.\n\nDie meisten Kundgebungen, etwa in Marseille und Lyon, blieben friedlich. In einigen Städten setzte die Polizei jedoch Tränengas ein. Insgesamt wurden 662 Menschen festgenommen. Die Teilnehmerzahlen sind allerdings deutlich niedriger als beim Höhepunkt der Proteste im Oktober. Viele Geschäfte hatten ihre Schaufenster zur Sicherheit mit Holzplatten geschützt.",
-     "vokabeln": [
-      {
-       "de": "die Lebenskosten",
-       "im_text": "Lebenskosten",
-       "erkl": "das Geld, das man für das normale Leben braucht"
-      },
-      {
-       "de": "nach Angaben",
-       "im_text": "Angaben",
-       "erkl": "so, wie es jemand offiziell sagt"
-      },
-      {
-       "de": "landesweit",
-       "im_text": "landesweit",
-       "erkl": "im ganzen Land"
-      },
-      {
-       "de": "vorsorglich",
-       "im_text": "vorsorglich",
-       "erkl": "zur Sicherheit, schon bevor etwas passiert"
-      },
-      {
-       "de": "die Kundgebung",
-       "im_text": "Kundgebungen",
-       "erkl": "ein Treffen vieler Menschen auf der Straße, um eine Meinung zu zeigen"
-      },
-      {
-       "de": "das Tränengas",
-       "im_text": "Tränengas",
-       "erkl": "ein Gas, das in den Augen brennt; die Polizei benutzt es gegen Menschenmengen"
-      },
-      {
-       "de": "der Höhepunkt",
-       "im_text": "Höhepunkt",
-       "erkl": "der stärkste oder wichtigste Moment"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Polizisten waren im Einsatz?",
-       "optionen": [
-        "5.500",
-        "70.000",
-        "73.000"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "In der Pariser Innenstadt durften Demonstrationszüge stattfinden.",
-       "richtig": false,
-       "erkl": "Sie waren verboten."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im Oktober waren mehr Menschen auf der Straße als jetzt.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum hatte die Regierung so viele Polizisten im Einsatz?",
-       "loesung": "Weil die Proteste im Oktober in Gewalt und Plünderungen geendet hatten."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Lebenskosten",
-         "das Geld, das man für das normale Leben braucht"
-        ],
-        [
-         "nach Angaben",
-         "so, wie es jemand offiziell sagt"
-        ],
-        [
-         "landesweit",
-         "im ganzen Land"
-        ],
-        [
-         "vorsorglich",
-         "zur Sicherheit, schon bevor etwas passiert"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung",
-       "anweisung": "Schreib das passende Nomen.",
-       "items": [
-        {
-         "text": "demonstrieren → die ___",
-         "loesung": [
-          "Demonstration"
-         ]
-        },
-        {
-         "text": "protestieren → der ___",
-         "loesung": [
-          "Protest"
-         ]
-        },
-        {
-         "text": "festnehmen → die ___",
-         "loesung": [
-          "Festnahme"
-         ]
-        },
-        {
-         "text": "teilnehmen → der ___ (Person)",
-         "loesung": [
-          "Teilnehmer"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Die",
-          "Regierung",
-          "schickte",
-          "viele",
-          "Polizisten,",
-          "weil",
-          "es",
-          "gab",
-          "im",
-          "Oktober",
-          "Gewalt."
-         ],
-         "fehler": 7,
-         "korrektur": "Die Regierung schickte viele Polizisten, weil es im Oktober Gewalt gab.",
-         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung (20.12.)",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Vor Weihnachten möchten viele Menschen gemütlich durch die Stadt ___.",
-         "loesung": [
-          "bummeln"
-         ]
-        },
-        {
-         "text": "Wer im Geschäft etwas kauft, bekommt eine ___. (der Zettel mit dem Preis)",
-         "loesung": [
-          "Quittung"
-         ]
-        },
-        {
-         "text": "Der Minister wurde bei seiner Rede oft ___. (unterbrechen)",
-         "loesung": [
-          "unterbrochen"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (20.12.): bummeln; die Quittung (Aussprache: „Kwittung“); unterbrechen – unterbrochen."
-      }
-     ],
-     "diskussion": [
-      "Was kann eine Regierung gegen hohe Lebenskosten tun?",
-      "Sind Demonstrationen ein gutes Mittel, um etwas zu ändern?",
-      "Wie hat sich das Leben in deinem Land preislich verändert?"
-     ]
-    },
-    {
-     "kategorie": "Weltall",
-     "titel": "Starship-Testflug in letzter Minute abgesagt",
-     "text": "Der 16. Testflug der Riesenrakete Starship ist am Sonntag kurz vor dem Start abgesagt worden. SpaceX meldete zunächst nur ein „Problem am Boden“. Später erklärte ein Sprecher, dass beim Betanken der Rakete ein großes Leck im Treibstoffsystem am Boden aufgetreten sei. Die Flugkontrolle brach den Countdown daraufhin ab.\n\nFirmenchef Elon Musk nannte auf der Plattform X noch weitere Gründe: unsicheres Wetter, Schiffe zu nahe an der Flugroute und Störungen an der Startrampe. Ein neuer Versuch ist für Montag oder Dienstag geplant.\n\nBeim letzten Testflug im November hatte es Probleme gegeben: Damals gelang es nicht, die untere Raketenstufe bei der Rückkehr mit riesigen Greifarmen am Startturm aufzufangen.",
-     "vokabeln": [
-      {
-       "de": "absagen",
-       "im_text": "abgesagt",
-       "erkl": "sagen, dass etwas nicht stattfindet"
-      },
-      {
-       "de": "zunächst",
-       "im_text": "zunächst",
-       "erkl": "zuerst, am Anfang"
-      },
-      {
-       "de": "das Betanken",
-       "im_text": "Betanken",
-       "erkl": "Treibstoff in ein Fahrzeug füllen"
-      },
-      {
-       "de": "auftreten",
-       "im_text": "aufgetreten",
-       "erkl": "hier: plötzlich passieren, entstehen"
-      },
-      {
-       "de": "abbrechen",
-       "im_text": "brach",
-       "erkl": "etwas stoppen, bevor es fertig ist"
-      },
-      {
-       "de": "die Störung",
-       "im_text": "Störungen",
-       "erkl": "ein Problem, durch das etwas nicht richtig funktioniert"
-      },
-      {
-       "de": "auffangen",
-       "im_text": "aufzufangen",
-       "erkl": "etwas, das fällt, festhalten"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was war laut SpaceX das Problem?",
-       "optionen": [
-        "ein Feuer in der Rakete",
-        "ein Leck im Treibstoffsystem am Boden",
-        "ein Streik"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Musk nannte auch das Wetter als Grund.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Beim 15. Testflug hat das Auffangen der unteren Stufe funktioniert.",
-       "richtig": false,
-       "erkl": "Im November gelang es nicht."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wann ist ein neuer Versuch geplant?",
-       "loesung": "am Montag oder Dienstag"
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "absagen",
-         "sagen, dass etwas nicht stattfindet"
-        ],
-        [
-         "zunächst",
-         "zuerst, am Anfang"
-        ],
-        [
-         "das Betanken",
-         "Treibstoff in ein Fahrzeug füllen"
-        ],
-        [
-         "auftreten",
-         "hier: plötzlich passieren, entstehen"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Nomen auf -ung",
-       "anweisung": "Schreib das Nomen.",
-       "items": [
-        {
-         "text": "stören → die ___",
-         "loesung": [
-          "Störung"
-         ]
-        },
-        {
-         "text": "landen → die ___",
-         "loesung": [
-          "Landung"
-         ]
-        },
-        {
-         "text": "planen → die ___",
-         "loesung": [
-          "Planung"
-         ]
-        },
-        {
-         "text": "warnen → die ___",
-         "loesung": [
-          "Warnung"
-         ]
-        }
-       ],
-       "regel": "Viele Verben bilden ein Nomen mit -ung. Diese Nomen sind immer feminin: die …ung."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben",
-       "anweisung": "Schreib das Präfix.",
-       "items": [
-        {
-         "text": "SpaceX sagte den Flug kurz vor dem Start ___.",
-         "loesung": [
-          "ab"
-         ]
-        },
-        {
-         "text": "Beim Betanken trat ein Leck ___.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Die Greifarme fangen die Raketenstufe ___.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Musk kündigte einen neuen Versuch ___.",
-         "loesung": [
-          "an"
-         ]
-        }
-       ],
-       "regel": "Trennbare Verben: Im Hauptsatz steht das Präfix (ab, auf, an …) am Satzende."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle das richtige Hilfsverb.",
-       "items": [
-        {
-         "text": "Ein Leck … aufgetreten.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "SpaceX … den Flug abgesagt.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Rakete … nicht gestartet.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Musk … auf X geschrieben.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Perfekt mit sein: Bewegung oder Veränderung (starten, auftreten, passieren). Sonst mit haben."
-      }
-     ],
-     "diskussion": [
-      "Sollte viel Geld in die Raumfahrt fließen – oder lieber in Probleme auf der Erde?",
-      "Würdest du als Tourist ins All fliegen?"
-     ]
-    },
-    {
-     "kategorie": "Geschichte",
-     "titel": "Neuer Streit um ein U-Boot aus dem Ersten Weltkrieg",
-     "text": "Mehr als hundert Jahre lag das deutsche U-Boot „U 16“ aus dem Ersten Weltkrieg auf dem Meeresgrund. Nach Kriegsende musste das Kaiserreich seine U-Boote an die Siegermächte abgeben. Auch U 16 sollte nach Großbritannien gebracht werden, kam dort aber nie an und sank vor der Elbmündung.\n\n2025 wurde das Wrack in der Nähe der Insel Scharhörn geborgen – allerdings ohne Genehmigung. Dabei brach der Rumpf in zwei Teile. Nun gibt es neuen Streit: Ein Museum in Benneckenstein im Harz beansprucht weiterhin den Turm des Bootes. Außerdem kritisiert der Museumsdirektor, dass die historische Zentrale zerstört wurde und das Periskop verloren gegangen ist. Für Historiker ist das Wrack ein wichtiges Zeugnis der Geschichte.",
-     "vokabeln": [
-      {
-       "de": "der Meeresgrund",
-       "im_text": "Meeresgrund",
-       "erkl": "der Boden ganz unten im Meer"
-      },
-      {
-       "de": "die Siegermacht",
-       "im_text": "Siegermächte",
-       "erkl": "ein Land, das einen Krieg gewonnen hat"
-      },
-      {
-       "de": "bergen",
-       "im_text": "geborgen",
-       "erkl": "etwas aus dem Wasser oder aus einer gefährlichen Lage holen"
-      },
-      {
-       "de": "die Genehmigung",
-       "im_text": "Genehmigung",
-       "erkl": "die offizielle Erlaubnis"
-      },
-      {
-       "de": "der Rumpf",
-       "im_text": "Rumpf",
-       "erkl": "der Hauptteil eines Schiffs"
-      },
-      {
-       "de": "beanspruchen",
-       "im_text": "beansprucht",
-       "erkl": "sagen: Das gehört mir, das will ich haben"
-      },
-      {
-       "de": "das Zeugnis",
-       "im_text": "Zeugnis",
-       "erkl": "hier: etwas, das zeigt, wie es früher war"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo ist U 16 gesunken?",
-       "optionen": [
-        "im Ärmelkanal",
-        "vor der Elbmündung",
-        "vor Norwegen"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Wrack wurde mit offizieller Genehmigung geborgen.",
-       "richtig": false,
-       "erkl": "Es wurde ohne Genehmigung geborgen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Museum im Harz möchte den Turm des Bootes.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was kritisiert der Museumsdirektor?",
-       "loesung": "dass die historische Zentrale zerstört wurde und das Periskop verloren gegangen ist"
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Meeresgrund",
-         "der Boden ganz unten im Meer"
-        ],
-        [
-         "die Siegermacht",
-         "ein Land, das einen Krieg gewonnen hat"
-        ],
-        [
-         "bergen",
-         "etwas aus dem Wasser oder aus einer gefährlichen Lage holen"
-        ],
-        [
-         "die Genehmigung",
-         "die offizielle Erlaubnis"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Lückentext",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Das U-Boot lag mehr als hundert Jahre auf dem ___.",
-         "loesung": [
-          "Meeresgrund"
-         ]
-        },
-        {
-         "text": "Das Wrack wurde ohne ___ geborgen.",
-         "loesung": [
-          "Genehmigung"
-         ]
-        },
-        {
-         "text": "Dabei brach der ___ in zwei Teile.",
-         "loesung": [
-          "Rumpf"
-         ]
-        },
-        {
-         "text": "Ein Museum ___ den Turm des Bootes.",
-         "loesung": [
-          "beansprucht"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Präpositionen und Fälle",
-       "anweisung": "Schreib den Artikel.",
-       "items": [
-        {
-         "text": "Das Boot lag auf ___ Meeresgrund. (der)",
-         "loesung": [
-          "dem"
-         ]
-        },
-        {
-         "text": "Es sank vor ___ Elbmündung. (die)",
-         "loesung": [
-          "der"
-         ]
-        },
-        {
-         "text": "Der Streit geht um ___ Turm. (der)",
-         "loesung": [
-          "den"
-         ]
-        },
-        {
-         "text": "Nach ___ Krieg mussten die U-Boote weg. (der)",
-         "loesung": [
-          "dem"
-         ]
-        }
-       ],
-       "regel": "Wo? → Dativ (auf dem Meeresgrund, vor der Elbmündung). um → immer Akkusativ. nach → immer Dativ."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung (20.12.)",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Ingenieure haben das U-Boot vor über hundert Jahren ___. (entwerfen)",
-         "loesung": [
-          "entworfen"
-         ]
-        },
-        {
-         "text": "Kann ich dein Buch über U-Boote ___? (leihen und später zurückgeben)",
-         "loesung": [
-          "ausleihen"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (20.12.): entwerfen – hat entworfen; etwas ausleihen – ausleihbar."
-      }
-     ],
-     "diskussion": [
-      "Wem sollte ein altes Wrack gehören – dem Staat, einem Museum oder dem Finder?",
-      "Welche historischen Orte oder Museen findest du besonders spannend?",
-      "Was weißt du über den Ersten Weltkrieg in deinem Land?"
-     ]
-    },
-    {
-     "kategorie": "Fußball",
-     "titel": "Freiburg überwintert auf Platz zwei",
-     "text": "Der SC Freiburg geht als Tabellenzweiter in die Winterpause der Fußball-Bundesliga. Im baden-württembergischen Derby gegen den VfB Stuttgart erzielten die Freiburger am Sonntag in letzter Minute den Treffer zum 2:1-Sieg. Damit belohnte sich die Mannschaft für starke Wochen.\n\nFür den Verein aus dem Breisgau ist das ein großer Erfolg. Stuttgart dagegen muss mit einer bitteren Niederlage in die Pause gehen. Für Spieler und Schiedsrichter war es das letzte Bundesligaspiel des Jahres.\n\nDie Spieler haben jetzt einige Tage frei, bevor das Training für das neue Jahr beginnt. Im neuen Jahr geht es dann weiter – und die Fans fragen sich schon, ob Freiburg den zweiten Platz halten kann.",
-     "vokabeln": [
-      {
-       "de": "der Tabellenzweite",
-       "im_text": "Tabellenzweiter",
-       "erkl": "die Mannschaft auf Platz zwei"
-      },
-      {
-       "de": "erzielen",
-       "im_text": "erzielten",
-       "erkl": "hier: ein Tor schießen"
-      },
-      {
-       "de": "der Treffer",
-       "im_text": "Treffer",
-       "erkl": "das Tor"
-      },
-      {
-       "de": "sich belohnen",
-       "im_text": "belohnte sich",
-       "erkl": "nach harter Arbeit etwas Gutes bekommen"
-      },
-      {
-       "de": "die Niederlage",
-       "im_text": "Niederlage",
-       "erkl": "das Verlieren eines Spiels"
-      },
-      {
-       "de": "bitter",
-       "im_text": "bitteren",
-       "erkl": "hier: sehr enttäuschend, schmerzhaft"
-      },
-      {
-       "de": "halten",
-       "im_text": "halten",
-       "erkl": "hier: behalten, nicht verlieren"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann fiel das Siegtor?",
-       "optionen": [
-        "in der ersten Minute",
-        "kurz vor der Halbzeit",
-        "in der letzten Minute"
-       ],
-       "richtig": 2
-      },
-      {
-       "typ": "rf",
-       "aussage": "Stuttgart geht als Tabellenzweiter in die Pause.",
-       "richtig": false,
-       "erkl": "Freiburg ist Tabellenzweiter."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Freiburg liegt im Breisgau.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was fragen sich die Fans?",
-       "loesung": "ob Freiburg den zweiten Platz halten kann"
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Tabellenzweite",
-         "die Mannschaft auf Platz zwei"
-        ],
-        [
-         "erzielen",
-         "hier: ein Tor schießen"
-        ],
-        [
-         "der Treffer",
-         "das Tor"
-        ],
-        [
-         "sich belohnen",
-         "nach harter Arbeit etwas Gutes bekommen"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Gegenteile",
-       "anweisung": "Schreib das Gegenteil.",
-       "items": [
-        {
-         "text": "der Sieg – die ___",
-         "loesung": [
-          "Niederlage"
-         ]
-        },
-        {
-         "text": "gewinnen – ___",
-         "loesung": [
-          "verlieren"
-         ]
-        },
-        {
-         "text": "die erste Minute – die ___ Minute",
-         "loesung": [
-          "letzte"
-         ]
-        },
-        {
-         "text": "stark – ___",
-         "loesung": [
-          "schwach"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Die",
-          "Fans",
-          "fragen",
-          "sich,",
-          "ob",
-          "Freiburg",
-          "kann",
-          "den",
-          "Platz",
-          "halten."
-         ],
-         "fehler": 6,
-         "korrektur": "Die Fans fragen sich, ob Freiburg den Platz halten kann.",
-         "erkl": "Im ob-Satz steht das konjugierte Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Der",
-          "Schiedsrichter",
-          "pfiff",
-          "ab,",
-          "nachdem",
-          "Freiburg",
-          "hatte",
-          "getroffen."
-         ],
-         "fehler": 6,
-         "korrektur": "Der Schiedsrichter pfiff ab, nachdem Freiburg getroffen hatte.",
-         "erkl": "Im nachdem-Satz steht das konjugierte Verb am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung (20.12.)",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Von allen Sportarten mag ich Fußball am ___.",
-         "loesung": [
-          "meisten"
-         ]
-        },
-        {
-         "text": "Die Fans haben ihren Verein sehr ___. (sehr gern haben)",
-         "loesung": [
-          "lieb"
-         ]
-        },
-        {
-         "text": "Du ___ zu viel über Fußball! (reden)",
-         "loesung": [
-          "redest"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (20.12.): am meisten mögen; jemanden lieb haben; du redest, du arbeitest (mit -e-)."
-      }
-     ],
-     "diskussion": [
-      "Wie wichtig ist ein Derby im Vergleich zu einem normalen Spiel?",
-      "Was muss ein guter Schiedsrichter in einem so wichtigen Spiel beachten?",
-      "Wer wird am Ende der Saison Meister? Warum?"
-     ]
-    },
-    {
-     "kategorie": "Wetter",
-     "titel": "Weiße Weihnachten? Nur in den Bergen",
-     "text": "Wer sich weiße Weihnachten wünscht, muss in Österreich dieses Jahr in die Berge fahren. Nach der aktuellen Prognose von GeoSphere Austria wird es am 24. Dezember in keiner Landeshauptstadt schneien. In Wien rechnen Meteorologen eher mit Regen und Temperaturen um sieben Grad.\n\nGanz anders sieht es entlang der Alpennordseite aus: Dort liegt die Schneefallgrenze bei etwa 700 bis 800 Metern, und die Wahrscheinlichkeit für Schnee beträgt laut dem Meteorologen Christian Csekits beachtliche 80 bis 90 Prozent. In den höchsten Lagen, etwa am Arlberg, gelten weiße Weihnachten als so gut wie sicher. Im Süden des Landes ist es dagegen zu warm.\n\nAuch andere Wetterdienste erwarten grüne Feiertage im Flachland.",
-     "vokabeln": [
-      {
-       "de": "die Prognose",
-       "im_text": "Prognose",
-       "erkl": "eine Vorhersage, was passieren wird"
-      },
-      {
-       "de": "rechnen mit",
-       "im_text": "rechnen",
-       "erkl": "erwarten, dass etwas passiert"
-      },
-      {
-       "de": "die Schneefallgrenze",
-       "im_text": "Schneefallgrenze",
-       "erkl": "die Höhe, ab der es schneit und nicht regnet"
-      },
-      {
-       "de": "betragen",
-       "im_text": "beträgt",
-       "erkl": "eine bestimmte Zahl oder Menge sein"
-      },
-      {
-       "de": "beachtlich",
-       "im_text": "beachtliche",
-       "erkl": "ziemlich groß, bemerkenswert"
-      },
-      {
-       "de": "gelten als",
-       "im_text": "gelten",
-       "erkl": "von vielen so gesehen werden"
-      },
-      {
-       "de": "das Flachland",
-       "im_text": "Flachland",
-       "erkl": "ein Gebiet ohne Berge"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo sind weiße Weihnachten so gut wie sicher?",
-       "optionen": [
-        "in Wien",
-        "am Arlberg",
-        "im Süden"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "In mindestens einer Landeshauptstadt soll es schneien.",
-       "richtig": false,
-       "erkl": "Es schneit in keiner Landeshauptstadt."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im Süden ist es zu warm für Schnee.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wo liegt die Schneefallgrenze an der Alpennordseite?",
-       "loesung": "bei etwa 700 bis 800 Metern"
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Prognose",
-         "eine Vorhersage, was passieren wird"
-        ],
-        [
-         "rechnen mit",
-         "erwarten, dass etwas passiert"
-        ],
-        [
-         "die Schneefallgrenze",
-         "die Höhe, ab der es schneit und nicht regnet"
-        ],
-        [
-         "betragen",
-         "eine bestimmte Zahl oder Menge sein"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Lückentext",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Die ___ von GeoSphere Austria sagt: kein Schnee in den Landeshauptstädten.",
-         "loesung": [
-          "Prognose"
-         ]
-        },
-        {
-         "text": "In Wien ___ die Meteorologen eher mit Regen.",
-         "loesung": [
-          "rechnen"
-         ]
-        },
-        {
-         "text": "Die ___ liegt bei etwa 700 bis 800 Metern.",
-         "loesung": [
-          "Schneefallgrenze"
-         ]
-        },
-        {
-         "text": "Im ___ gibt es wahrscheinlich grüne Feiertage.",
-         "loesung": [
-          "Flachland"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Nomen auf -ung, -heit, -keit",
-       "anweisung": "Schreib das Nomen.",
-       "items": [
-        {
-         "text": "wahrscheinlich → die ___",
-         "loesung": [
-          "Wahrscheinlichkeit"
-         ]
-        },
-        {
-         "text": "warnen → die ___",
-         "loesung": [
-          "Warnung"
-         ]
-        },
-        {
-         "text": "sicher → die ___",
-         "loesung": [
-          "Sicherheit"
-         ]
-        },
-        {
-         "text": "erwärmen → die ___",
-         "loesung": [
-          "Erwärmung"
-         ]
-        }
-       ],
-       "regel": "Verb → -ung (warnen → die Warnung). Adjektiv → -heit/-keit (sicher → die Sicherheit). Alle diese Nomen sind feminin."
-      }
-     ],
-     "diskussion": [
-      "Gehören Schnee und Weihnachten für dich zusammen?",
-      "Was machst du im Winter gern in der Natur?",
-      "Merkst du in deiner Heimat, dass sich das Klima verändert?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-20",
-   "nachrichten": [
-    {
-     "kategorie": "Welt",
-     "titel": "UNO ohne Chef? Die Suche nach Guterres' Nachfolge stockt",
-     "text": "Die Amtszeit von UN-Generalsekretär António Guterres endet am 31. Dezember. Eine Nachfolgerin oder ein Nachfolger ist aber noch nicht gefunden. Der Sicherheitsrat hat bereits elf Probeabstimmungen durchgeführt – ohne Ergebnis.\n\nDie meiste Unterstützung bekam bisher Rebeca Grynspan aus Costa Rica. Zwei der fünf ständigen Mitglieder, die ein Vetorecht haben, sind jedoch gegen sie.\n\nGuterres selbst hält nun eine Übergangslösung für wahrscheinlich. Nach Angaben von Diplomaten könnte eine erfahrene UN-Managerin aus Guyana, Catherine Pollard, die Organisation zunächst für etwa zwei Monate kommissarisch leiten. Entschieden ist das aber noch nicht: Auch die Generalversammlung müsste zustimmen. Die Zeit drängt, denn bis zum Jahresende bleiben nur noch wenige Tage.",
-     "vokabeln": [
-      {
-       "de": "die Amtszeit",
-       "im_text": "Amtszeit",
-       "erkl": "die Zeit, in der jemand ein offizielles Amt hat"
-      },
-      {
-       "de": "der Nachfolger / die Nachfolgerin",
-       "im_text": "Nachfolgerin",
-       "erkl": "die Person, die nach jemandem die Aufgabe übernimmt"
-      },
-      {
-       "de": "durchführen",
-       "im_text": "durchgeführt",
-       "erkl": "etwas machen, organisieren und zu Ende bringen"
-      },
-      {
-       "de": "ständig",
-       "im_text": "ständigen",
-       "erkl": "hier: immer dabei, nicht nur für eine bestimmte Zeit"
-      },
-      {
-       "de": "das Vetorecht",
-       "im_text": "Vetorecht",
-       "erkl": "das Recht, mit einem „Nein“ eine Entscheidung zu stoppen"
-      },
-      {
-       "de": "kommissarisch",
-       "im_text": "kommissarisch",
-       "erkl": "nur vorübergehend, bis es eine feste Lösung gibt"
-      },
-      {
-       "de": "zustimmen",
-       "im_text": "zustimmen",
-       "erkl": "Ja zu etwas sagen, einverstanden sein"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Probeabstimmungen gab es bisher?",
-       "optionen": [
-        "fünf",
-        "elf",
-        "zwei"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Rebeca Grynspan hat bisher die meiste Unterstützung bekommen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Catherine Pollard ist schon offiziell gewählt.",
-       "richtig": false,
-       "erkl": "Das ist noch nicht entschieden; sie wird nur von Diplomaten genannt."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wer müsste einer Übergangslösung außer dem Sicherheitsrat noch zustimmen?",
-       "loesung": "die Generalversammlung der UNO"
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Amtszeit",
-         "die Zeit, in der jemand ein offizielles Amt hat"
-        ],
-        [
-         "der Nachfolger / die Nachfolgerin",
-         "die Person, die nach jemandem die Aufgabe übernimmt"
-        ],
-        [
-         "durchführen",
-         "etwas machen, organisieren und zu Ende bringen"
-        ],
-        [
-         "ständig",
-         "hier: immer dabei, nicht nur für eine bestimmte Zeit"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben",
-       "anweisung": "Schreib das Präfix.",
-       "items": [
-        {
-         "text": "Guterres hört am 31. Dezember ___.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Der Rat führt vielleicht weitere Abstimmungen ___.",
-         "loesung": [
-          "durch"
-         ]
-        },
-        {
-         "text": "Diplomaten schlagen Catherine Pollard als Übergangslösung ___.",
-         "loesung": [
-          "vor"
-         ]
-        },
-        {
-         "text": "Die Generalversammlung stimmt der Lösung vielleicht ___.",
-         "loesung": [
-          "zu"
-         ]
-        }
-       ],
-       "regel": "Trennbare Verben: Das Präfix (auf, zu, durch, vor …) steht im Hauptsatz am Satzende."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung (17.12.)",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Guterres ist ___ 2017 Generalsekretär.",
-         "loesung": [
-          "seit"
-         ]
-        },
-        {
-         "text": "Er wurde ___ zehn Jahren zum ersten Mal gewählt.",
-         "loesung": [
-          "vor"
-         ]
-        },
-        {
-         "text": "Die Länder suchen eine Übergangslösung, ___ die UNO nicht ohne Chef ist.",
-         "loesung": [
-          "damit"
-         ]
-        },
-        {
-         "text": "Guterres bittet die Länder, sich schnell ___ einigen.",
-         "loesung": [
-          "zu"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (17.12.): seit (bis heute) – vor (Zeitpunkt in der Vergangenheit); damit (Ziel); jemanden bitten, etwas zu tun."
-      }
-     ],
-     "diskussion": [
-      "Sollte das Vetorecht der fünf ständigen Mitglieder abgeschafft werden? Warum (nicht)?",
-      "Wäre es Zeit für die erste Frau an der Spitze der UNO?",
-      "Welche Rolle spielt die UNO heute noch?"
-     ]
-    },
-    {
-     "kategorie": "Europa",
-     "titel": "EU-Beitritt: Ukraine und Moldau verhandeln jetzt über alle Bereiche",
-     "text": "Die Ukraine und die Republik Moldau sind dem EU-Beitritt einen wichtigen Schritt nähergekommen. In dieser Woche hat die EU mit beiden Ländern die letzten noch fehlenden Verhandlungsbereiche eröffnet. Damit wird nun über alle Themen verhandelt, von der Justiz bis zur Landwirtschaft. Für beide Länder ist das ein wichtiges politisches Signal.\n\nMöglich wurde das, weil Ungarn sein Veto aufgegeben hat. Budapest hatte verlangt, dass die Rechte der ungarischen Minderheit in der Westukraine besser geschützt werden. Das ukrainische Parlament hat dazu inzwischen ein Gesetz beschlossen.\n\nMitglieder sind die beiden Länder damit aber noch nicht. Bis zum Beitritt müssen sie viele Reformen umsetzen, und am Ende müssen alle EU-Staaten zustimmen.",
-     "vokabeln": [
-      {
-       "de": "der Beitritt",
-       "im_text": "Beitritt",
-       "erkl": "der Moment, in dem man Mitglied einer Gruppe wird"
-      },
-      {
-       "de": "eröffnen",
-       "im_text": "eröffnet",
-       "erkl": "offiziell beginnen lassen"
-      },
-      {
-       "de": "verlangen",
-       "im_text": "verlangt",
-       "erkl": "deutlich sagen, dass man etwas haben will"
-      },
-      {
-       "de": "die Minderheit",
-       "im_text": "Minderheit",
-       "erkl": "eine kleine Gruppe in einem Land, zum Beispiel mit einer anderen Sprache"
-      },
-      {
-       "de": "schützen",
-       "im_text": "geschützt",
-       "erkl": "dafür sorgen, dass jemandem nichts passiert"
-      },
-      {
-       "de": "inzwischen",
-       "im_text": "inzwischen",
-       "erkl": "in der Zeit bis jetzt"
-      },
-      {
-       "de": "umsetzen",
-       "im_text": "umsetzen",
-       "erkl": "einen Plan in die Praxis bringen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Welches Land hat sein Veto aufgegeben?",
-       "optionen": [
-        "Österreich",
-        "Polen",
-        "Ungarn"
-       ],
-       "richtig": 2
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Ukraine und Moldau sind jetzt EU-Mitglieder.",
-       "richtig": false,
-       "erkl": "Sie verhandeln weiter; Mitglieder sind sie noch nicht."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Ungarn wollte mehr Schutz für die ungarische Minderheit in der Westukraine.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was muss passieren, bevor die beiden Länder Mitglied werden?",
-       "loesung": "Sie müssen viele Reformen umsetzen, und am Ende müssen alle EU-Staaten zustimmen."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Beitritt",
-         "der Moment, in dem man Mitglied einer Gruppe wird"
-        ],
-        [
-         "eröffnen",
-         "offiziell beginnen lassen"
-        ],
-        [
-         "verlangen",
-         "deutlich sagen, dass man etwas haben will"
-        ],
-        [
-         "die Minderheit",
-         "eine kleine Gruppe in einem Land, zum Beispiel mit einer anderen Sprache"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle das richtige Hilfsverb.",
-       "items": [
-        {
-         "text": "Die Länder … der EU nähergekommen.",
-         "optionen": [
-          "sind",
-          "haben"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ungarn … sein Veto aufgegeben.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Verhandlungen … begonnen.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Ministerin … nach Brüssel gereist.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Das Parlament … ein Gesetz beschlossen.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Perfekt mit sein: Bewegung oder Veränderung (kommen, reisen, untergehen, aufstehen, bleiben, erscheinen). Sonst mit haben."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: -heit/-keit",
-       "anweisung": "Bilde das Nomen mit „die“.",
-       "items": [
-        {
-         "text": "frei → die ___",
-         "loesung": [
-          "Freiheit"
-         ]
-        },
-        {
-         "text": "sicher → die ___",
-         "loesung": [
-          "Sicherheit"
-         ]
-        },
-        {
-         "text": "möglich → die ___",
-         "loesung": [
-          "Möglichkeit"
-         ]
-        },
-        {
-         "text": "gerecht → die ___",
-         "loesung": [
-          "Gerechtigkeit"
-         ]
-        },
-        {
-         "text": "einig → die ___",
-         "loesung": [
-          "Einigkeit"
-         ]
-        }
-       ],
-       "regel": "Adjektiv + -heit/-keit = Nomen, immer feminin. Nach -ig, -lich, -bar und oft nach -er/-el steht -keit."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Ungarn",
-          "gab",
-          "nach,",
-          "nachdem",
-          "das",
-          "Parlament",
-          "hatte",
-          "ein",
-          "Gesetz",
-          "beschlossen."
-         ],
-         "fehler": 6,
-         "korrektur": "Ungarn gab nach, nachdem das Parlament ein Gesetz beschlossen hatte.",
-         "erkl": "Im nachdem-Satz steht das konjugierte Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Die",
-          "Ukraine",
-          "muss",
-          "Reformen",
-          "umsetzen,",
-          "damit",
-          "sie",
-          "kann",
-          "Mitglied",
-          "werden."
-         ],
-         "fehler": 7,
-         "korrektur": "Die Ukraine muss Reformen umsetzen, damit sie Mitglied werden kann.",
-         "erkl": "Im damit-Satz steht das konjugierte Verb (kann) ganz am Ende."
-        }
-       ]
-      }
-     ],
-     "diskussion": [
-      "Sollte die EU weiter wachsen? Welche Chancen und Risiken siehst du?",
-      "Wie wichtig ist der Schutz von Minderheiten in einem Staat?",
-      "Was weißt du über Moldau?"
-     ]
-    },
-    {
-     "kategorie": "Natur",
-     "titel": "Rocky Mountains: Forscher beschreiben eine neue, winzige Spitzmaus",
-     "text": "Ein Forschungsteam der University of Colorado Boulder hat eine bisher unbekannte Säugetierart beschrieben: eine Spitzmaus aus den San Juan Mountains im Südwesten Colorados. Das Tier wiegt im Durchschnitt nur etwa zwei Gramm. Die Studie ist in einer Fachzeitschrift für Säugetierforschung erschienen.\n\nDie Suche war mühsam. Erst nach mehr als 125.000 sogenannten Fallennächten konnten die Forscher sicher nachweisen, dass es sich um eine eigene Art handelt. Bisher sind nur neun Exemplare bekannt.\n\nDer wissenschaftliche Name, Sorex miipuvuchi, stammt aus der Sprache der Ute, eines indigenen Volkes, und bedeutet „winzig“. Laut den Forschern ist es die erste neue Landsäugetierart in den USA seit Jahrzehnten.",
-     "vokabeln": [
-      {
-       "de": "die Säugetierart",
-       "im_text": "Säugetierart",
-       "erkl": "eine Art von Tieren, deren Junge Milch von der Mutter trinken"
-      },
-      {
-       "de": "der Durchschnitt",
-       "im_text": "Durchschnitt",
-       "erkl": "der mittlere Wert, wenn man alles zusammenrechnet und teilt"
-      },
-      {
-       "de": "mühsam",
-       "im_text": "mühsam",
-       "erkl": "anstrengend, braucht viel Kraft und Zeit"
-      },
-      {
-       "de": "nachweisen",
-       "im_text": "nachweisen",
-       "erkl": "mit Fakten zeigen, dass etwas stimmt"
-      },
-      {
-       "de": "das Exemplar",
-       "im_text": "Exemplare",
-       "erkl": "ein einzelnes Tier oder Stück von einer Art"
-      },
-      {
-       "de": "stammen aus",
-       "im_text": "stammt aus",
-       "erkl": "herkommen aus"
-      },
-      {
-       "de": "indigen",
-       "im_text": "indigenen",
-       "erkl": "zu den ersten Bewohnern eines Landes gehörend"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Exemplare der neuen Art kennt man bisher?",
-       "optionen": [
-        "neun",
-        "neunzig",
-        "125.000"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Forscher haben die Art sehr schnell gefunden.",
-       "richtig": false,
-       "erkl": "Die Suche war mühsam: mehr als 125.000 Fallennächte."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Name bedeutet in der Sprache der Ute „winzig“.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wo lebt die Spitzmaus?",
-         "in den San Juan Mountains"
-        ],
-        [
-         "Wie viel wiegt sie?",
-         "etwa zwei Gramm"
-        ],
-        [
-         "Wer hat sie beschrieben?",
-         "ein Team der University of Colorado Boulder"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Säugetierart",
-         "eine Art von Tieren, deren Junge Milch von der Mutter trinken"
-        ],
-        [
-         "der Durchschnitt",
-         "der mittlere Wert, wenn man alles zusammenrechnet und teilt"
-        ],
-        [
-         "mühsam",
-         "anstrengend, braucht viel Kraft und Zeit"
-        ],
-        [
-         "nachweisen",
-         "mit Fakten zeigen, dass etwas stimmt"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Präpositionen und Fälle",
-       "anweisung": "Wähle die richtige Form.",
-       "items": [
-        {
-         "text": "Die Spitzmaus lebt in … Bergen Colorados.",
-         "optionen": [
-          "die",
-          "den"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Der Name stammt aus … Sprache der Ute.",
-         "optionen": [
-          "der",
-          "die"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Forscher suchten lange nach … Tier.",
-         "optionen": [
-          "das",
-          "dem"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Studie erschien in … Fachzeitschrift.",
-         "optionen": [
-          "einer",
-          "eine"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "in + Dativ bei „wo?“ (in den Bergen, in einer Zeitschrift); aus und nach + immer Dativ."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wiederholung (17.12.): deshalb",
-       "anweisung": "Wähle die richtige Wortstellung.",
-       "items": [
-        {
-         "text": "Die Suche war mühsam, deshalb … sehr lange gedauert.",
-         "optionen": [
-          "sie hat",
-          "hat sie"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Man kennt nur neun Exemplare, deshalb … die Art sehr selten.",
-         "optionen": [
-          "ist",
-          "sie ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ich liebe die Natur, deshalb … gern in den Bergen.",
-         "optionen": [
-          "wandere ich",
-          "ich wandere"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Wiederholung (17.12.): Nach „deshalb/deswegen“ steht das Verb an Position 2."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Schreib „hat/haben“ oder „ist/sind“.",
-       "items": [
-        {
-         "text": "Die Forscher ___ in die Berge gefahren.",
-         "loesung": [
-          "sind"
-         ]
-        },
-        {
-         "text": "Sie ___ mehr als 125.000 Fallennächte gebraucht.",
-         "loesung": [
-          "haben"
-         ]
-        },
-        {
-         "text": "Die Studie ___ in einer Fachzeitschrift erschienen.",
-         "loesung": [
-          "ist"
-         ]
-        },
-        {
-         "text": "Das Team ___ die Art genau beschrieben.",
-         "loesung": [
-          "hat"
-         ]
-        }
-       ],
-       "regel": "Perfekt mit sein: Bewegung oder Veränderung (kommen, reisen, untergehen, aufstehen, bleiben, erscheinen). Sonst mit haben."
-      }
-     ],
-     "diskussion": [
-      "Warum ist es auch heute noch wichtig, neue Tierarten zu suchen?",
-      "Warst du schon einmal in einem großen Gebirge? Was hast du dort erlebt?",
-      "Sollten Tiere aus der Sprache der indigenen Völker benannt werden? Warum (nicht)?"
-     ]
-    },
-    {
-     "kategorie": "Gesundheit",
-     "titel": "Deutschland: Bundesrat billigt Pflegereform",
-     "text": "Der Bundesrat hat am Freitag eine Reform der Pflegeversicherung gebilligt. Damit kann das Gesetz in Kraft treten; die meisten Regeln gelten ab dem 1. Januar 2027.\n\nDie Pflegeversicherung hilft Menschen, die wegen ihres Alters oder einer Krankheit Unterstützung im Alltag brauchen. Sie hat aber zu wenig Geld. Mit der Reform will die Regierung eine Finanzlücke schließen, damit der Beitrag 2027 stabil bleibt. Dafür wird es unter anderem schwieriger, neu in einen Pflegegrad eingestuft zu werden.\n\nDie Reaktionen aus den Bundesländern waren gemischt. Bayerns Gesundheitsministerin sprach von einem ersten Schritt; die eigentliche Pflegereform stehe noch aus. Kritiker nennen das Gesetz dagegen eher ein Sparpaket.",
-     "vokabeln": [
-      {
-       "de": "billigen",
-       "im_text": "gebilligt",
-       "erkl": "offiziell akzeptieren, einverstanden sein"
-      },
-      {
-       "de": "in Kraft treten",
-       "im_text": "in Kraft treten",
-       "erkl": "gültig werden"
-      },
-      {
-       "de": "die Pflegeversicherung",
-       "im_text": "Pflegeversicherung",
-       "erkl": "eine Versicherung, die zahlt, wenn jemand im Alltag Hilfe braucht"
-      },
-      {
-       "de": "die Finanzlücke",
-       "im_text": "Finanzlücke",
-       "erkl": "Geld, das fehlt"
-      },
-      {
-       "de": "der Beitrag",
-       "im_text": "Beitrag",
-       "erkl": "Geld, das man regelmäßig für eine Versicherung zahlt"
-      },
-      {
-       "de": "einstufen",
-       "im_text": "eingestuft",
-       "erkl": "in eine Gruppe oder Stufe einordnen"
-      },
-      {
-       "de": "gemischt",
-       "im_text": "gemischt",
-       "erkl": "teils positiv, teils negativ"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Ab wann gelten die meisten neuen Regeln?",
-       "optionen": [
-        "ab sofort",
-        "ab dem 1. Januar 2027",
-        "ab 2030"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Mit der Reform soll der Beitrag 2027 stabil bleiben.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Alle Bundesländer finden die Reform perfekt.",
-       "richtig": false,
-       "erkl": "Die Reaktionen waren gemischt; Kritiker sprechen von einem Sparpaket."
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum braucht die Pflegeversicherung eine Reform?",
-       "loesung": "Sie hat zu wenig Geld; es gibt eine Finanzlücke."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "billigen",
-         "offiziell akzeptieren, einverstanden sein"
-        ],
-        [
-         "in Kraft treten",
-         "gültig werden"
-        ],
-        [
-         "die Pflegeversicherung",
-         "eine Versicherung, die zahlt, wenn jemand im Alltag Hilfe braucht"
-        ],
-        [
-         "die Finanzlücke",
-         "Geld, das fehlt"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: -ung/-heit/-keit",
-       "anweisung": "Bilde das Nomen mit „die“.",
-       "items": [
-        {
-         "text": "versichern → die ___",
-         "loesung": [
-          "Versicherung"
-         ]
-        },
-        {
-         "text": "einstufen → die ___",
-         "loesung": [
-          "Einstufung"
-         ]
-        },
-        {
-         "text": "unterstützen → die ___",
-         "loesung": [
-          "Unterstützung"
-         ]
-        },
-        {
-         "text": "krank → die ___",
-         "loesung": [
-          "Krankheit"
-         ]
-        },
-        {
-         "text": "schwierig → die ___",
-         "loesung": [
-          "Schwierigkeit"
-         ]
-        }
-       ],
-       "regel": "Verb + -ung, Adjektiv + -heit/-keit: alle Nomen sind feminin (die)."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Die",
-          "Regierung",
-          "spart,",
-          "damit",
-          "der",
-          "Beitrag",
-          "bleibt",
-          "stabil."
-         ],
-         "fehler": 6,
-         "korrektur": "Die Regierung spart, damit der Beitrag stabil bleibt.",
-         "erkl": "Wiederholung (17.12.): Im damit-Satz steht das Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Viele",
-          "Menschen",
-          "brauchen",
-          "Hilfe,",
-          "weil",
-          "sie",
-          "sind",
-          "alt",
-          "oder",
-          "krank."
-         ],
-         "fehler": 6,
-         "korrektur": "Viele Menschen brauchen Hilfe, weil sie alt oder krank sind.",
-         "erkl": "Im weil-Satz steht das Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Kritiker",
-          "sagen,",
-          "dass",
-          "das",
-          "Gesetz",
-          "ist",
-          "ein",
-          "Sparpaket."
-         ],
-         "fehler": 5,
-         "korrektur": "Kritiker sagen, dass das Gesetz ein Sparpaket ist.",
-         "erkl": "Im dass-Satz steht das Verb am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben",
-       "anweisung": "Schreib das Präfix.",
-       "items": [
-        {
-         "text": "Die eigentliche Reform steht noch ___. (ausstehen)",
-         "loesung": [
-          "aus"
-         ]
-        },
-        {
-         "text": "Man stuft weniger Menschen neu in einen Pflegegrad ___. (einstufen)",
-         "loesung": [
-          "ein"
-         ]
-        },
-        {
-         "text": "Die Pflegekasse zahlt das Geld jeden Monat ___. (auszahlen)",
-         "loesung": [
-          "aus"
-         ]
-        }
-       ],
-       "regel": "Trennbare Verben: Das Präfix (auf, zu, durch, vor …) steht im Hauptsatz am Satzende."
-      }
-     ],
-     "diskussion": [
-      "Wer sollte sich um alte Menschen kümmern: die Familie oder der Staat?",
-      "Wie ist die Pflege alter Menschen in deinem Land organisiert?",
-      "Könntest du dir vorstellen, in einem Pflegeberuf zu arbeiten?"
-     ]
-    },
-    {
-     "kategorie": "Natur",
-     "titel": "Wintersonnenwende: Ab Dienstag wird es wieder heller",
-     "text": "Morgen, am Montag, ist der kürzeste Tag des Jahres. Um 21:50 Uhr mitteleuropäischer Zeit erreicht die Sonne ihren südlichsten Punkt – damit beginnt der astronomische Winter. Auf der Nordhalbkugel steht die Sonne mittags so tief wie an keinem anderen Tag.\n\nIn Wien geht die Sonne morgen gegen 7:42 Uhr auf und schon um 16:02 Uhr unter. Das ergibt nur etwa acht Stunden und zwanzig Minuten Tageslicht; im Juni ist es fast doppelt so viel.\n\nInteressant ist: Abends wird es schon seit einigen Tagen wieder etwas später dunkel. Die frühesten Sonnenuntergänge gibt es nämlich schon Mitte Dezember. Ab Dienstag werden die Tage insgesamt wieder länger, zunächst nur um Sekunden, im Januar dann um mehrere Minuten pro Tag.",
-     "vokabeln": [
-      {
-       "de": "erreichen",
-       "im_text": "erreicht",
-       "erkl": "an einen Punkt oder ein Ziel kommen"
-      },
-      {
-       "de": "tief",
-       "im_text": "tief",
-       "erkl": "weit unten"
-      },
-      {
-       "de": "ergeben",
-       "im_text": "ergibt",
-       "erkl": "als Resultat haben"
-      },
-      {
-       "de": "das Tageslicht",
-       "im_text": "Tageslicht",
-       "erkl": "das Licht der Sonne am Tag"
-      },
-      {
-       "de": "der Sonnenuntergang",
-       "im_text": "Sonnenuntergänge",
-       "erkl": "der Moment, in dem die Sonne verschwindet"
-      },
-      {
-       "de": "insgesamt",
-       "im_text": "insgesamt",
-       "erkl": "alles zusammen betrachtet"
-      },
-      {
-       "de": "zunächst",
-       "im_text": "zunächst",
-       "erkl": "zuerst, am Anfang"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann beginnt der astronomische Winter?",
-       "optionen": [
-        "am Sonntag um 16:02 Uhr",
-        "am Montag um 21:50 Uhr",
-        "am Dienstag um 7:42 Uhr"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im Juni gibt es in Wien fast doppelt so viel Tageslicht wie morgen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Abende werden erst ab Januar wieder heller.",
-       "richtig": false,
-       "erkl": "Die frühesten Sonnenuntergänge gibt es schon Mitte Dezember; seitdem wird es abends etwas später dunkel."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie verändern sich die Tage ab Dienstag?",
-       "loesung": "Sie werden wieder länger, zuerst nur um Sekunden, im Januar um mehrere Minuten pro Tag."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "erreichen",
-         "an einen Punkt oder ein Ziel kommen"
-        ],
-        [
-         "tief",
-         "weit unten"
-        ],
-        [
-         "ergeben",
-         "als Resultat haben"
-        ],
-        [
-         "das Tageslicht",
-         "das Licht der Sonne am Tag"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Die Sonne ___ morgen um 7:42 Uhr auf. (aufgehen)",
-         "loesung": [
-          "geht"
-         ]
-        },
-        {
-         "text": "Sie geht schon um 16:02 Uhr ___. (untergehen)",
-         "loesung": [
-          "unter"
-         ]
-        },
-        {
-         "text": "Im Januar nimmt das Tageslicht deutlich ___. (zunehmen)",
-         "loesung": [
-          "zu"
-         ]
-        },
-        {
-         "text": "Im Winter stehen viele Menschen im Dunkeln ___. (aufstehen)",
-         "loesung": [
-          "auf"
-         ]
-        }
-       ],
-       "regel": "Trennbare Verben: Das Präfix (auf, zu, durch, vor …) steht im Hauptsatz am Satzende."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle das richtige Hilfsverb.",
-       "items": [
-        {
-         "text": "Die Sonne … schon untergegangen.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wir … den ganzen Tag drinnen geblieben.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ich … heute früh aufgestanden.",
-         "optionen": [
-          "bin",
-          "habe"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wir … Kerzen angezündet.",
-         "optionen": [
-          "sind",
-          "haben"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Perfekt mit sein: Bewegung oder Veränderung (kommen, reisen, untergehen, aufstehen, bleiben, erscheinen). Sonst mit haben."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung (17.12.)",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "An langen Winterabenden ___ ich mich nie. (sich langweilen)",
-         "loesung": [
-          "langweile"
-         ]
-        },
-        {
-         "text": "Im Skiurlaub habe ich neue Freunde ___. (kennenlernen)",
-         "loesung": [
-          "kennengelernt"
-         ]
-        },
-        {
-         "text": "Ich wohne ___ drei Jahren in dieser Stadt. (seit oder vor?)",
-         "loesung": [
-          "seit"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (17.12.): sich langweilen; kennenlernen → kennengelernt; seit (bis heute) – vor (Vergangenheit)."
-      }
-     ],
-     "diskussion": [
-      "Wie wirkt sich die Dunkelheit im Winter auf deine Stimmung aus?",
-      "Welche Traditionen rund um Licht im Winter kennst du?",
-      "Würdest du gern in einem Land leben, in dem es im Winter fast immer dunkel ist?"
      ]
     }
    ]

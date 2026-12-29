@@ -4,6 +4,765 @@ window.NACHRICHTEN = {
  "spiel": true,
  "tage": [
   {
+   "datum": "2026-12-29",
+   "nachrichten": [
+    {
+     "kategorie": "Tiere",
+     "titel": "Max, der Hund vom Papst",
+     "text": "Der Papst wohnt im Vatikan in Rom. Jetzt hat er einen neuen Freund: Max! Max ist ein Baby-Hund. Er ist weiß und sieht aus wie ein kleiner Bär.\n\nMax war ein Geschenk. Der Papst hat auch schon Pferde, Kühe und einen Esel bekommen. Sie wohnen auf einem Bauernhof. Dort ist viel Platz.",
+     "vokabeln": [
+      {
+       "de": "der Freund",
+       "im_text": "Freund",
+       "erkl": "Du spielst gern mit ihm."
+      },
+      {
+       "de": "weiß",
+       "im_text": "weiß",
+       "erkl": "die Farbe vom Schnee"
+      },
+      {
+       "de": "der Bär",
+       "im_text": "Bär",
+       "erkl": "ein großes Tier, es mag Honig"
+      },
+      {
+       "de": "das Geschenk",
+       "im_text": "Geschenk",
+       "erkl": "Das bekommst du zum Geburtstag."
+      },
+      {
+       "de": "der Esel",
+       "im_text": "Esel",
+       "erkl": "ein Tier mit langen Ohren, es macht „I-ah“"
+      },
+      {
+       "de": "der Bauernhof",
+       "im_text": "Bauernhof",
+       "erkl": "Dort leben Kühe und Hühner."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie sieht Max aus?",
+       "optionen": [
+        "wie eine Kuh",
+        "wie ein kleiner Bär",
+        "wie ein Esel"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Max ist weiß.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Max wohnt in Wien.",
+       "richtig": false,
+       "erkl": "Er wohnt beim Papst in Rom."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wo wohnen die Pferde und die Kühe?",
+       "loesung": "auf einem Bauernhof"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wochentage",
+       "anweisung": "Schreib den Tag.",
+       "items": [
+        {
+         "text": "Heute ist Dienstag. Morgen ist ___.",
+         "loesung": [
+          "Mittwoch"
+         ]
+        },
+        {
+         "text": "Nach Donnerstag kommt ___.",
+         "loesung": [
+          "Freitag"
+         ]
+        },
+        {
+         "text": "Vor Sonntag kommt ___.",
+         "loesung": [
+          "Samstag"
+         ]
+        }
+       ],
+       "regel": "Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "sich entspannen",
+       "anweisung": "Schreib: mich, dich, sich.",
+       "items": [
+        {
+         "text": "Ich entspanne ___ auf dem Sofa.",
+         "loesung": [
+          "mich"
+         ]
+        },
+        {
+         "text": "Max entspannt ___ im Garten.",
+         "loesung": [
+          "sich"
+         ]
+        },
+        {
+         "text": "Entspannst du ___ am Sonntag?",
+         "loesung": [
+          "dich"
+         ]
+        }
+       ],
+       "regel": "ich → mich, du → dich, er/sie/es → sich"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Freund",
+         "Du spielst gern mit ihm."
+        ],
+        [
+         "weiß",
+         "die Farbe vom Schnee"
+        ],
+        [
+         "der Bär",
+         "ein großes Tier, es mag Honig"
+        ],
+        [
+         "das Geschenk",
+         "Das bekommst du zum Geburtstag."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welches Tier möchtest du haben?",
+      "Welcher Name ist gut für einen Hund?"
+     ]
+    },
+    {
+     "kategorie": "Tiere",
+     "titel": "Klick! Ein Foto vom Fuchs",
+     "text": "Im Wald stehen Kameras. Kommt ein Tier? Klick! Die Kamera macht ein Foto. Das gibt es in mehr als 20 Ländern.\n\nAuf den Fotos sind Hirsche, Rehe, Wildschweine und Füchse. In Polen war sogar ein Wolf da! Forscher schauen die Bilder an. So lernen sie: Welche Tiere leben wo?",
+     "vokabeln": [
+      {
+       "de": "der Wald",
+       "im_text": "Wald",
+       "erkl": "Dort stehen viele Bäume."
+      },
+      {
+       "de": "die Kamera",
+       "im_text": "Kameras",
+       "erkl": "Damit macht man Fotos."
+      },
+      {
+       "de": "das Wildschwein",
+       "im_text": "Wildschweine",
+       "erkl": "Es sieht aus wie ein Schwein, aber es lebt im Wald."
+      },
+      {
+       "de": "der Fuchs",
+       "im_text": "Füchse",
+       "erkl": "ein rotes Tier, es ist sehr schlau"
+      },
+      {
+       "de": "der Wolf",
+       "im_text": "Wolf",
+       "erkl": "ein Tier, es macht „Auuu!“"
+      },
+      {
+       "de": "das Land",
+       "im_text": "Ländern",
+       "erkl": "zum Beispiel Österreich oder Frankreich"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was macht die Kamera?",
+       "optionen": [
+        "Sie macht ein Foto.",
+        "Sie macht Musik.",
+        "Sie gibt den Tieren Essen."
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "In Polen war ein Wolf auf dem Foto.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Kameras stehen in der Schule.",
+       "richtig": false,
+       "erkl": "Sie stehen im Wald."
+      },
+      {
+       "typ": "offen",
+       "frage": "Welche Tiere sind auf den Fotos?",
+       "loesung": "Hirsche, Rehe, Wildschweine, Füchse und ein Wolf"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "nah oder weit?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Der Fuchs ist direkt vor der Kamera. Er ist …",
+         "optionen": [
+          "weit weg",
+          "nah"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Der Wolf ist in Polen, ich bin in Wien. Er ist …",
+         "optionen": [
+          "weit weg",
+          "nah"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Mein Bett ist in meinem Zimmer. Es ist …",
+         "optionen": [
+          "nah",
+          "weit weg"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "nah = hier, nicht weit. weit weg = nicht hier."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (20.12. und 22.12.)",
+       "anweisung": "Schreib das Wort: Länder, etwa, wahrscheinlich.",
+       "items": [
+        {
+         "text": "Ich habe zwölf ___ besucht.",
+         "loesung": [
+          "Länder"
+         ]
+        },
+        {
+         "text": "Der Himmel ist grau. Heute schneit es ___.",
+         "loesung": [
+          "wahrscheinlich"
+         ]
+        },
+        {
+         "text": "Es sind ___ 6 Grad, nicht genau 6 Grad.",
+         "loesung": [
+          "etwa"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (20.12. und 22.12.): das Land → die Länder, etwa, wahrscheinlich"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Wald",
+         "Dort stehen viele Bäume."
+        ],
+        [
+         "die Kamera",
+         "Damit macht man Fotos."
+        ],
+        [
+         "das Wildschwein",
+         "Es sieht aus wie ein Schwein, aber es lebt im Wald."
+        ],
+        [
+         "der Fuchs",
+         "ein rotes Tier, es ist sehr schlau"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welches Tier möchtest du im Wald sehen?",
+      "Welche Tiere gibt es bei dir?"
+     ]
+    },
+    {
+     "kategorie": "Alltag",
+     "titel": "Oje, wo ist mein Rucksack?",
+     "text": "Viele Menschen haben 2026 etwas im Zug vergessen. Die Bahn in Österreich hat fast 33.500 Sachen gefunden. So viele waren es noch nie!\n\nOft vergessen die Leute Koffer, Rucksäcke und Taschen. Auch Handys, Gitarren und Fahrräder waren im Zug. Und was war noch da? Falsche Zähne!",
+     "vokabeln": [
+      {
+       "de": "vergessen",
+       "im_text": "vergessen",
+       "erkl": "nicht an etwas denken"
+      },
+      {
+       "de": "der Zug",
+       "im_text": "Zug",
+       "erkl": "Er fährt zum Bahnhof."
+      },
+      {
+       "de": "der Koffer",
+       "im_text": "Koffer",
+       "erkl": "Den nimmst du auf eine Reise mit."
+      },
+      {
+       "de": "der Rucksack",
+       "im_text": "Rucksäcke",
+       "erkl": "Damit gehst du in die Schule. Er ist auf dem Rücken."
+      },
+      {
+       "de": "die Gitarre",
+       "im_text": "Gitarren",
+       "erkl": "Damit macht man Musik. Sie hat sechs Saiten."
+      },
+      {
+       "de": "der Zahn",
+       "im_text": "Zähne",
+       "erkl": "Er ist im Mund. Du putzt ihn am Abend."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo haben die Leute ihre Sachen vergessen?",
+       "optionen": [
+        "im Kino",
+        "in der Schule",
+        "im Zug"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Auch Fahrräder waren im Zug.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Es waren nur 100 Sachen.",
+       "richtig": false,
+       "erkl": "Es waren fast 33.500 Sachen."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was war sehr lustig?",
+       "loesung": "Falsche Zähne waren im Zug."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "empfehlen",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Ich … dir: Schau noch einmal auf den Sitz!",
+         "optionen": [
+          "empfehle",
+          "empfiehlt"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Mama … mir einen kleinen Rucksack.",
+         "optionen": [
+          "empfehle",
+          "empfiehlt"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Was … du mir?",
+         "optionen": [
+          "empfiehlst",
+          "empfehlen"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "ich empfehle, du empfiehlst, er/sie empfiehlt"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (20.12.): Zug und Flugzeug",
+       "anweisung": "Schreib das Wort: Flugzeug, Zug, fliege.",
+       "items": [
+        {
+         "text": "Der ___ fährt zum Bahnhof.",
+         "loesung": [
+          "Zug"
+         ]
+        },
+        {
+         "text": "Das ___ ist am Himmel.",
+         "loesung": [
+          "Flugzeug"
+         ]
+        },
+        {
+         "text": "Ich ___ in ein anderes Land.",
+         "loesung": [
+          "fliege"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (20.12.): das Flugzeug, der Flug, fliegen"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "vergessen",
+         "nicht an etwas denken"
+        ],
+        [
+         "der Zug",
+         "Er fährt zum Bahnhof."
+        ],
+        [
+         "der Koffer",
+         "Den nimmst du auf eine Reise mit."
+        ],
+        [
+         "der Rucksack",
+         "Damit gehst du in die Schule. Er ist auf dem Rücken."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was vergisst du oft?",
+      "Was ist in deinem Rucksack?"
+     ]
+    },
+    {
+     "kategorie": "Wien",
+     "titel": "Stopp! Kein E-Scooter im Park",
+     "text": "In Wien gibt es viele Parks. Dort spielen Kinder. E-Scooter fahren ist im Park verboten. Aber viele Leute sind trotzdem gefahren.\n\nJetzt gibt es einen Trick: In 479 Parks bremsen die Leih-Scooter von allein. Der Scooter fährt in den Park und stopp! Er steht. Man darf ihn dann nur schieben.",
+     "vokabeln": [
+      {
+       "de": "der Park",
+       "im_text": "Parks",
+       "erkl": "Dort sind Bäume, Wiesen und Spielplätze."
+      },
+      {
+       "de": "verboten",
+       "im_text": "verboten",
+       "erkl": "Das darf man nicht."
+      },
+      {
+       "de": "der Trick",
+       "im_text": "Trick",
+       "erkl": "eine schlaue Idee"
+      },
+      {
+       "de": "bremsen",
+       "im_text": "bremsen",
+       "erkl": "langsam werden und stoppen"
+      },
+      {
+       "de": "von allein",
+       "im_text": "allein",
+       "erkl": "Niemand hilft."
+      },
+      {
+       "de": "schieben",
+       "im_text": "schieben",
+       "erkl": "zu Fuß gehen und den Scooter mit den Händen bewegen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was macht der Leih-Scooter im Park?",
+       "optionen": [
+        "Er springt.",
+        "Er bremst.",
+        "Er schläft."
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Im Park darf man mit dem E-Scooter fahren.",
+       "richtig": false,
+       "erkl": "Das ist verboten."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Man darf den E-Scooter schieben.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "In wie vielen Parks gibt es den Trick?",
+       "loesung": "in 479 Parks"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "verbieten und verboten",
+       "anweisung": "Schreib: verboten, verbietet, erlaubt.",
+       "items": [
+        {
+         "text": "Laut schreien ist in der Bibliothek ___.",
+         "loesung": [
+          "verboten"
+         ]
+        },
+        {
+         "text": "Papa ___ mir das Handy in der Nacht.",
+         "loesung": [
+          "verbietet"
+         ]
+        },
+        {
+         "text": "Spielen ist im Park ___. Das darf man!",
+         "loesung": [
+          "erlaubt"
+         ]
+        }
+       ],
+       "regel": "verbieten: Papa verbietet es. Es ist verboten. Das Gegenteil ist erlaubt."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (22.12.): springen",
+       "anweisung": "Schreib das Wort: springe, springt, Sprung.",
+       "items": [
+        {
+         "text": "Ich ___ auf dem Trampolin.",
+         "loesung": [
+          "springe"
+         ]
+        },
+        {
+         "text": "Der Hund ___ über den Ball.",
+         "loesung": [
+          "springt"
+         ]
+        },
+        {
+         "text": "Das war ein hoher ___!",
+         "loesung": [
+          "Sprung"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (22.12.): springen → der Sprung"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Park",
+         "Dort sind Bäume, Wiesen und Spielplätze."
+        ],
+        [
+         "verboten",
+         "Das darf man nicht."
+        ],
+        [
+         "der Trick",
+         "eine schlaue Idee"
+        ],
+        [
+         "bremsen",
+         "langsam werden und stoppen"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was machst du gern im Park?",
+      "Was ist in deiner Schule verboten?"
+     ]
+    },
+    {
+     "kategorie": "Tiere",
+     "titel": "Gute Nachrichten für die Tiger",
+     "text": "In Nepal leben jetzt etwa 430 wilde Tiger. Im Jahr 2010 waren es nur 120. Super!\n\nAuch in Österreich gibt es gute Nachrichten. Hier leben jetzt 123 Paare von Seeadlern. Der Seeadler ist ein riesiger Vogel. Er frisst gern Fisch. Viele Menschen haben den Tieren geholfen. Darum gibt es jetzt mehr Tiger und mehr Adler.",
+     "vokabeln": [
+      {
+       "de": "der Tiger",
+       "im_text": "Tiger",
+       "erkl": "eine große Katze mit Streifen"
+      },
+      {
+       "de": "wild",
+       "im_text": "wilde",
+       "erkl": "Das Tier lebt frei in der Natur, nicht im Zoo."
+      },
+      {
+       "de": "das Paar",
+       "im_text": "Paare",
+       "erkl": "zwei zusammen, zum Beispiel Mama und Papa"
+      },
+      {
+       "de": "riesig",
+       "im_text": "riesiger",
+       "erkl": "sehr, sehr groß"
+      },
+      {
+       "de": "der Vogel",
+       "im_text": "Vogel",
+       "erkl": "ein Tier, es kann fliegen"
+      },
+      {
+       "de": "helfen",
+       "im_text": "geholfen",
+       "erkl": "etwas Gutes für andere tun"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo leben jetzt mehr wilde Tiger?",
+       "optionen": [
+        "in Wien",
+        "in Nepal",
+        "in Paris"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Seeadler ist klein.",
+       "richtig": false,
+       "erkl": "Er ist riesig."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Seeadler frisst gern Fisch.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie viele Tiger leben jetzt in Nepal?",
+       "loesung": "etwa 430"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Wiederholung (15.12.): Was ist riesig?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Ein Flugzeug ist …",
+         "optionen": [
+          "riesig",
+          "klein"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Eine Maus ist …",
+         "optionen": [
+          "riesig",
+          "klein"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Wien ist eine … Stadt.",
+         "optionen": [
+          "winzige",
+          "riesige"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Wiederholung (15.12.): riesig = sehr, sehr groß"
+      },
+      {
+       "typ": "auswahl",
+       "titel": "nah oder weit?",
+       "anweisung": "Du bist in Österreich. Was passt?",
+       "items": [
+        {
+         "text": "Nepal ist …",
+         "optionen": [
+          "nah",
+          "weit weg"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Dein Stuhl ist …",
+         "optionen": [
+          "nah",
+          "weit weg"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Der Mond ist …",
+         "optionen": [
+          "sehr weit weg",
+          "sehr nah"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "nah = nicht weit. weit weg = nicht nah."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Tiger",
+         "eine große Katze mit Streifen"
+        ],
+        [
+         "wild",
+         "Das Tier lebt frei in der Natur, nicht im Zoo."
+        ],
+        [
+         "das Paar",
+         "zwei zusammen, zum Beispiel Mama und Papa"
+        ],
+        [
+         "riesig",
+         "sehr, sehr groß"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Magst du Tiger oder Adler lieber?",
+      "Welches Tier ist noch riesig?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-28",
    "nachrichten": [
     {
@@ -1558,811 +2317,6 @@ window.NACHRICHTEN = {
      "diskussion": [
       "Welchen Sport machst du gern?",
       "Wer ist für dich der Sportler oder die Sportlerin des Jahres?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-21",
-   "nachrichten": [
-    {
-     "kategorie": "Weltall",
-     "titel": "Starship: Der Start fällt aus",
-     "text": "Die Firma SpaceX hat eine sehr große Rakete. Sie heißt Starship. Am Sonntag wollte SpaceX in den USA wieder einen Testflug machen. Aber kurz vor dem Start gab es ein Problem: Ein Teil am Boden für das Tanken hatte ein Leck. Der Start ist deshalb ausgefallen. Firmenchef Elon Musk will es bald wieder versuchen.",
-     "vokabeln": [
-      {
-       "de": "die Rakete",
-       "im_text": "Rakete",
-       "erkl": "Damit fliegt man ins Weltall."
-      },
-      {
-       "de": "der Testflug",
-       "im_text": "Testflug",
-       "erkl": "ein Flug zum Probieren"
-      },
-      {
-       "de": "der Start",
-       "im_text": "Start",
-       "erkl": "der Moment, wenn die Rakete losfliegt"
-      },
-      {
-       "de": "der Boden",
-       "im_text": "Boden",
-       "erkl": "unten, die Erde unter unseren Füßen"
-      },
-      {
-       "de": "das Leck",
-       "im_text": "Leck",
-       "erkl": "ein kleines Loch; da kommt etwas heraus"
-      },
-      {
-       "de": "ausfallen",
-       "im_text": "ausgefallen",
-       "erkl": "nicht stattfinden"
-      },
-      {
-       "de": "versuchen",
-       "im_text": "versuchen",
-       "erkl": "probieren"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie heißt die Rakete?",
-       "optionen": [
-        "SpaceX",
-        "Starship",
-        "Musk"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Rakete ist am Sonntag geflogen.",
-       "richtig": false,
-       "erkl": "Der Start ist ausgefallen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Problem war am Boden.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer ist der Firmenchef?",
-         "Elon Musk"
-        ],
-        [
-         "Wann wollte SpaceX fliegen?",
-         "am Sonntag"
-        ],
-        [
-         "Was hatte ein Leck?",
-         "ein Teil für das Tanken"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Rakete",
-         "Damit fliegt man ins Weltall."
-        ],
-        [
-         "der Testflug",
-         "ein Flug zum Probieren"
-        ],
-        [
-         "der Start",
-         "der Moment, wenn die Rakete losfliegt"
-        ],
-        [
-         "der Boden",
-         "unten, die Erde unter unseren Füßen"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Gegenteile",
-       "anweisung": "Schreib das Gegenteil.",
-       "items": [
-        {
-         "text": "groß – ___",
-         "loesung": [
-          "klein"
-         ]
-        },
-        {
-         "text": "kurz – ___",
-         "loesung": [
-          "lang"
-         ]
-        },
-        {
-         "text": "vor dem Start – ___ dem Start",
-         "loesung": [
-          "nach"
-         ]
-        },
-        {
-         "text": "oben – ___",
-         "loesung": [
-          "unten"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wochentage und weit",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Der Testflug war am ___ geplant. (der Tag nach Samstag)",
-         "loesung": [
-          "Sonntag"
-         ]
-        },
-        {
-         "text": "Vielleicht fliegt die Rakete am ___. (der Tag nach Sonntag)",
-         "loesung": [
-          "Montag"
-         ]
-        },
-        {
-         "text": "Das Weltall ist sehr ___. (Gegenteil von nah)",
-         "loesung": [
-          "weit"
-         ]
-        }
-       ]
-      }
-     ],
-     "diskussion": [
-      "Möchtest du einmal ins Weltall fliegen? Warum (nicht)?",
-      "Was möchtest du im Weltall sehen?"
-     ]
-    },
-    {
-     "kategorie": "Tiere",
-     "titel": "Harry ist wieder da!",
-     "text": "Harry ist eine Schildkröte aus Opfenbach in Bayern. Vor vier Jahren ist Harry plötzlich verschwunden. In diesem Jahr hat ein Radfahrer eine Schildkröte auf einer Straße gesehen. Es war Harry! Die Besitzerin hat ganz in der Nähe gewohnt. Jetzt ist Harry wieder zu Hause. Die Geschichte ist eine von vielen lustigen Meldungen aus dem Jahr 2026.",
-     "vokabeln": [
-      {
-       "de": "die Schildkröte",
-       "im_text": "Schildkröte",
-       "erkl": "ein Tier mit einem harten Panzer auf dem Rücken; es ist sehr langsam"
-      },
-      {
-       "de": "verschwinden",
-       "im_text": "verschwunden",
-       "erkl": "plötzlich weg sein"
-      },
-      {
-       "de": "der Radfahrer",
-       "im_text": "Radfahrer",
-       "erkl": "ein Mann, der mit dem Fahrrad fährt"
-      },
-      {
-       "de": "die Besitzerin",
-       "im_text": "Besitzerin",
-       "erkl": "die Frau, der etwas oder ein Tier gehört"
-      },
-      {
-       "de": "in der Nähe",
-       "im_text": "Nähe",
-       "erkl": "nicht weit weg"
-      },
-      {
-       "de": "zu Hause",
-       "im_text": "zu Hause",
-       "erkl": "in der eigenen Wohnung oder im eigenen Haus"
-      },
-      {
-       "de": "lustig",
-       "im_text": "lustigen",
-       "erkl": "so, dass man lachen muss"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie lange war Harry weg?",
-       "optionen": [
-        "ein Jahr",
-        "vier Jahre",
-        "zehn Jahre"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Ein Radfahrer hat Harry gesehen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Besitzerin hat sehr weit weg gewohnt.",
-       "richtig": false,
-       "erkl": "Sie hat ganz in der Nähe gewohnt."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wo ist Harry jetzt?",
-       "loesung": "wieder zu Hause"
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Schildkröte",
-         "ein Tier mit einem harten Panzer auf dem Rücken; es ist sehr langsam"
-        ],
-        [
-         "verschwinden",
-         "plötzlich weg sein"
-        ],
-        [
-         "der Radfahrer",
-         "ein Mann, der mit dem Fahrrad fährt"
-        ],
-        [
-         "die Besitzerin",
-         "die Frau, der etwas oder ein Tier gehört"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Lückentext",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Harry ist eine ___.",
-         "loesung": [
-          "Schildkröte"
-         ]
-        },
-        {
-         "text": "Vor vier Jahren ist Harry ___.",
-         "loesung": [
-          "verschwunden"
-         ]
-        },
-        {
-         "text": "Ein ___ hat Harry gesehen.",
-         "loesung": [
-          "Radfahrer"
-         ]
-        },
-        {
-         "text": "Jetzt ist Harry wieder zu ___.",
-         "loesung": [
-          "Hause"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "nah und empfehlen",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Die Besitzerin wohnt ganz ___. (nicht weit)",
-         "loesung": [
-          "nah"
-         ]
-        },
-        {
-         "text": "Ich ___ dir: Pass gut auf dein Haustier auf! (empfehlen)",
-         "loesung": [
-          "empfehle"
-         ]
-        },
-        {
-         "text": "Was ___ du mir? (empfehlen)",
-         "loesung": [
-          "empfiehlst"
-         ]
-        }
-       ],
-       "regel": "empfehlen: ich empfehle, du empfiehlst, er/sie empfiehlt."
-      }
-     ],
-     "diskussion": [
-      "Hast du ein Haustier? Erzähl!",
-      "Was machst du, wenn du ein Tier auf der Straße siehst?"
-     ]
-    },
-    {
-     "kategorie": "Kurioses",
-     "titel": "Was stinkt denn da?",
-     "text": "In einem Supermarkt in Dortmund hat es plötzlich sehr schlimm gestunken. Die Menschen haben gedacht: Das ist vielleicht gefährlich! Die Feuerwehr und die Polizei sind gekommen. Dann haben sie gesehen: Eine kaputte Dose mit altem Thunfisch hat so gestunken. Niemand ist verletzt. Die Geschichte gehört zu den lustigsten Meldungen aus dem Jahr 2026.",
-     "vokabeln": [
-      {
-       "de": "stinken",
-       "im_text": "gestunken",
-       "erkl": "sehr schlecht riechen"
-      },
-      {
-       "de": "gefährlich",
-       "im_text": "gefährlich",
-       "erkl": "so, dass etwas Schlimmes passieren kann"
-      },
-      {
-       "de": "die Feuerwehr",
-       "im_text": "Feuerwehr",
-       "erkl": "Sie kommt, wenn es brennt oder ein großes Problem gibt."
-      },
-      {
-       "de": "kaputt",
-       "im_text": "kaputte",
-       "erkl": "nicht mehr in Ordnung"
-      },
-      {
-       "de": "die Dose",
-       "im_text": "Dose",
-       "erkl": "ein kleiner Behälter aus Metall, zum Beispiel für Fisch"
-      },
-      {
-       "de": "verletzt",
-       "im_text": "verletzt",
-       "erkl": "Man hat sich bei einem Unfall wehgetan."
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "In welcher Stadt war das?",
-       "optionen": [
-        "in Wien",
-        "in Dortmund",
-        "in Berlin"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Eine Dose mit Thunfisch hat gestunken.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Viele Menschen sind verletzt.",
-       "richtig": false,
-       "erkl": "Niemand ist verletzt."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer ist gekommen?",
-         "die Feuerwehr und die Polizei"
-        ],
-        [
-         "Wo hat es gestunken?",
-         "in einem Supermarkt"
-        ],
-        [
-         "Was war kaputt?",
-         "eine Dose"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "stinken",
-         "sehr schlecht riechen"
-        ],
-        [
-         "gefährlich",
-         "so, dass etwas Schlimmes passieren kann"
-        ],
-        [
-         "die Feuerwehr",
-         "Sie kommt, wenn es brennt oder ein großes Problem gibt."
-        ],
-        [
-         "kaputt",
-         "nicht mehr in Ordnung"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Lückentext",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Im Supermarkt hat es sehr schlimm ___.",
-         "loesung": [
-          "gestunken"
-         ]
-        },
-        {
-         "text": "Die ___ und die Polizei sind gekommen.",
-         "loesung": [
-          "Feuerwehr"
-         ]
-        },
-        {
-         "text": "Eine ___ Dose hat gestunken.",
-         "loesung": [
-          "kaputte"
-         ]
-        },
-        {
-         "text": "Niemand ist ___.",
-         "loesung": [
-          "verletzt"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "verboten",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Der Polizist sagt: Hier hinein? Das ist ___! (verbieten)",
-         "loesung": [
-          "verboten"
-         ]
-        },
-        {
-         "text": "Im Supermarkt ist Rauchen ___. (verbieten)",
-         "loesung": [
-          "verboten"
-         ]
-        },
-        {
-         "text": "Mama ___ uns Süßigkeiten vor dem Essen. (verbieten)",
-         "loesung": [
-          "verbietet"
-         ]
-        }
-       ],
-       "regel": "verbieten: ich verbiete, du verbietest, er/sie verbietet – Partizip: verboten."
-      }
-     ],
-     "diskussion": [
-      "Welches Essen magst du gar nicht? Wie riecht es?",
-      "Was macht die Feuerwehr noch alles?"
-     ]
-    },
-    {
-     "kategorie": "Fußball",
-     "titel": "Freiburg gewinnt in letzter Minute",
-     "text": "Am Sonntag hat der SC Freiburg in der Bundesliga gegen den VfB Stuttgart gespielt. Das Spiel war sehr spannend. Ganz am Ende hat Freiburg noch ein Tor geschossen und 2:1 gewonnen. Jetzt hat die Bundesliga Winterpause. Freiburg ist in der Tabelle auf Platz zwei. Das ist ein sehr gutes Ergebnis für Freiburg.",
-     "vokabeln": [
-      {
-       "de": "spannend",
-       "im_text": "spannend",
-       "erkl": "so interessant, dass man immer weiter zuschauen will"
-      },
-      {
-       "de": "das Tor",
-       "im_text": "Tor",
-       "erkl": "hier: Der Ball geht ins Netz. Das ist ein Punkt im Fußball."
-      },
-      {
-       "de": "schießen",
-       "im_text": "geschossen",
-       "erkl": "den Ball fest mit dem Fuß treten"
-      },
-      {
-       "de": "gewinnen",
-       "im_text": "gewonnen",
-       "erkl": "am Ende besser sein als die anderen"
-      },
-      {
-       "de": "die Winterpause",
-       "im_text": "Winterpause",
-       "erkl": "eine Zeit im Winter ohne Spiele"
-      },
-      {
-       "de": "die Tabelle",
-       "im_text": "Tabelle",
-       "erkl": "eine Liste: Wer ist Erster, wer ist Zweiter …?"
-      },
-      {
-       "de": "das Ergebnis",
-       "im_text": "Ergebnis",
-       "erkl": "wie ein Spiel am Ende steht, zum Beispiel 2:1"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie ist das Spiel ausgegangen?",
-       "optionen": [
-        "1:1",
-        "2:1 für Freiburg",
-        "2:1 für Stuttgart"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Freiburg hat das Tor ganz am Anfang geschossen.",
-       "richtig": false,
-       "erkl": "Das Tor war ganz am Ende."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Freiburg ist jetzt auf Platz zwei.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was hat die Bundesliga jetzt?",
-       "loesung": "Winterpause"
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "spannend",
-         "so interessant, dass man immer weiter zuschauen will"
-        ],
-        [
-         "das Tor",
-         "hier: Der Ball geht ins Netz. Das ist ein Punkt im Fußball."
-        ],
-        [
-         "schießen",
-         "den Ball fest mit dem Fuß treten"
-        ],
-        [
-         "gewinnen",
-         "am Ende besser sein als die anderen"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Lückentext",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Das Spiel war sehr ___.",
-         "loesung": [
-          "spannend"
-         ]
-        },
-        {
-         "text": "Ganz am Ende hat Freiburg ein ___ geschossen.",
-         "loesung": [
-          "Tor"
-         ]
-        },
-        {
-         "text": "Freiburg ist in der ___ auf Platz zwei.",
-         "loesung": [
-          "Tabelle"
-         ]
-        },
-        {
-         "text": "Jetzt hat die Bundesliga ___.",
-         "loesung": [
-          "Winterpause"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wochentage und sich entspannen",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Das Spiel war am ___. (der Tag nach Samstag)",
-         "loesung": [
-          "Sonntag"
-         ]
-        },
-        {
-         "text": "Der Tag vor Sonntag ist der ___.",
-         "loesung": [
-          "Samstag"
-         ]
-        },
-        {
-         "text": "Nach dem Spiel ___ sich die Spieler. (entspannen)",
-         "loesung": [
-          "entspannen"
-         ]
-        }
-       ],
-       "regel": "sich entspannen: ich entspanne mich, du entspannst dich, sie entspannen sich."
-      }
-     ],
-     "diskussion": [
-      "Spielst du gern Fußball oder schaust du lieber zu?",
-      "Welche Mannschaft magst du? Warum?"
-     ]
-    },
-    {
-     "kategorie": "Wetter",
-     "titel": "Weihnachten: Schnee nur in den Bergen",
-     "text": "Viele Menschen wünschen sich weiße Weihnachten. Das heißt: Am 24. Dezember liegt Schnee. Dieses Jahr gibt es in den großen Städten in Österreich wahrscheinlich keinen Schnee. In Wien regnet es vielleicht, und es hat etwa sieben Grad. In den Bergen ist es anders: Auf der Nordseite der Alpen gibt es ab etwa 800 Metern sehr wahrscheinlich Schnee.",
-     "vokabeln": [
-      {
-       "de": "sich etwas wünschen",
-       "im_text": "wünschen sich",
-       "erkl": "etwas sehr gern haben wollen"
-      },
-      {
-       "de": "weiß",
-       "im_text": "weiße",
-       "erkl": "die Farbe von Schnee"
-      },
-      {
-       "de": "der Schnee",
-       "im_text": "Schnee",
-       "erkl": "kleine weiße Flocken aus Eis; sie fallen im Winter vom Himmel"
-      },
-      {
-       "de": "wahrscheinlich",
-       "im_text": "wahrscheinlich",
-       "erkl": "fast sicher, aber nicht ganz sicher"
-      },
-      {
-       "de": "regnen",
-       "im_text": "regnet",
-       "erkl": "Wasser fällt vom Himmel."
-      },
-      {
-       "de": "der Berg",
-       "im_text": "Bergen",
-       "erkl": "Er ist sehr hoch. Oben ist es oft kalt."
-      },
-      {
-       "de": "anders",
-       "im_text": "anders",
-       "erkl": "nicht gleich"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie warm ist es an Weihnachten vielleicht in Wien?",
-       "optionen": [
-        "minus 10 Grad",
-        "etwa 7 Grad",
-        "etwa 20 Grad"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "In Wien gibt es wahrscheinlich viel Schnee.",
-       "richtig": false,
-       "erkl": "In Wien regnet es vielleicht."
-      },
-      {
-       "typ": "rf",
-       "aussage": "In den Bergen gibt es sehr wahrscheinlich Schnee.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was heißt „weiße Weihnachten“?",
-       "loesung": "Am 24. Dezember liegt Schnee."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "sich etwas wünschen",
-         "etwas sehr gern haben wollen"
-        ],
-        [
-         "weiß",
-         "die Farbe von Schnee"
-        ],
-        [
-         "der Schnee",
-         "kleine weiße Flocken aus Eis; sie fallen im Winter vom Himmel"
-        ],
-        [
-         "wahrscheinlich",
-         "fast sicher, aber nicht ganz sicher"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Gegenteile",
-       "anweisung": "Schreib das Gegenteil.",
-       "items": [
-        {
-         "text": "warm – ___",
-         "loesung": [
-          "kalt"
-         ]
-        },
-        {
-         "text": "viel – ___",
-         "loesung": [
-          "wenig"
-         ]
-        },
-        {
-         "text": "weiß – ___",
-         "loesung": [
-          "schwarz"
-         ]
-        },
-        {
-         "text": "hoch – ___",
-         "loesung": [
-          "tief",
-          "niedrig"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "empfehlen und sich entspannen",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Ich ___ dir warme Handschuhe. (empfehlen)",
-         "loesung": [
-          "empfehle"
-         ]
-        },
-        {
-         "text": "Nach dem Rodeln ___ wir uns zu Hause. (entspannen)",
-         "loesung": [
-          "entspannen"
-         ]
-        },
-        {
-         "text": "Wohnst du nah an den Bergen oder ___ weg? (Gegenteil von nah)",
-         "loesung": [
-          "weit"
-         ]
-        }
-       ]
-      }
-     ],
-     "diskussion": [
-      "Wie ist das Wetter bei dir zu Weihnachten?",
-      "Magst du Schnee? Warum (nicht)?"
      ]
     }
    ]

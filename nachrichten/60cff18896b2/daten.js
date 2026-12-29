@@ -4,6 +4,833 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-29",
+   "nachrichten": [
+    {
+     "kategorie": "Gesellschaft",
+     "titel": "Silvester: Neuer Anlauf für ein Böllerverbot",
+     "text": "Kurz vor Silvester wird in Österreich wieder über Böller diskutiert. Am Montag hat die „Allianz gegen Böller“ ein Verkaufsverbot im ganzen Land gefordert. Sie wird von 25 Verbänden unterstützt, darunter Rettungs- und Tierschutzorganisationen.\n\nIm Ortsgebiet sind Böller zwar schon jetzt verboten, aber man darf sie dort trotzdem kaufen. Deshalb kennen viele Menschen das Gesetz nicht oder nehmen es nicht ernst, sagt der frühere Gesundheitsminister Rudolf Anschober. Laut einer Umfrage sind 73 Prozent der Bevölkerung für ein Verbot.\n\nDie Wirtschaftskammer ist jedoch skeptisch. Sie befürchtet, dass dann mehr Böller illegal verkauft werden. Auch Bundeskanzler Christian Stocker hat sich vor einigen Wochen gegen ein Verbot ausgesprochen.",
+     "vokabeln": [
+      {
+       "de": "der Böller",
+       "im_text": "Böller",
+       "erkl": "ein Knallkörper, der sehr laut explodiert"
+      },
+      {
+       "de": "fordern",
+       "im_text": "gefordert",
+       "erkl": "deutlich sagen, dass man etwas haben will"
+      },
+      {
+       "de": "das Ortsgebiet",
+       "im_text": "Ortsgebiet",
+       "erkl": "die Fläche innerhalb einer Stadt oder eines Dorfes"
+      },
+      {
+       "de": "etwas ernst nehmen",
+       "im_text": "ernst",
+       "erkl": "etwas für wichtig halten"
+      },
+      {
+       "de": "die Umfrage",
+       "im_text": "Umfrage",
+       "erkl": "Man fragt viele Menschen nach ihrer Meinung."
+      },
+      {
+       "de": "befürchten",
+       "im_text": "befürchtet",
+       "erkl": "Angst haben, dass etwas Schlechtes passiert"
+      },
+      {
+       "de": "sich gegen etwas aussprechen",
+       "im_text": "ausgesprochen",
+       "erkl": "öffentlich sagen, dass man dagegen ist"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was fordert die Allianz?",
+       "optionen": [
+        "ein größeres Feuerwerk in Wien",
+        "billigere Böller",
+        "ein Verkaufsverbot für Böller"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Im Ortsgebiet darf man Böller kaufen, aber nicht verwenden.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Bundeskanzler hat sich für ein Verbot ausgesprochen.",
+       "richtig": false,
+       "erkl": "Er hat sich dagegen ausgesprochen."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was befürchtet die Wirtschaftskammer?",
+       "loesung": "dass dann mehr Böller illegal verkauft werden"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Partizip II",
+       "anweisung": "Schreib das Partizip II.",
+       "items": [
+        {
+         "text": "Die Allianz hat ein Verbot ___. (fordern)",
+         "loesung": [
+          "gefordert"
+         ]
+        },
+        {
+         "text": "Viele Verbände haben die Idee ___. (unterstützen)",
+         "loesung": [
+          "unterstützt"
+         ]
+        },
+        {
+         "text": "Der Kanzler hat sich dagegen ___. (aussprechen)",
+         "loesung": [
+          "ausgesprochen"
+         ]
+        },
+        {
+         "text": "Früher habe ich zu Silvester Böller ___. (kaufen)",
+         "loesung": [
+          "gekauft"
+         ]
+        }
+       ],
+       "regel": "Verben mit unter-, be-, ver- haben kein ge-: unterstützt. Bei trennbaren Verben steht ge in der Mitte: ausgesprochen."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (04.12.): ankündigen und bestätigen",
+       "anweisung": "Schreib das passende Wort: angekündigt, Ankündigung, bestätigt, Bestätigung.",
+       "items": [
+        {
+         "text": "Die Regierung hat ein neues Gesetz ___.",
+         "loesung": [
+          "angekündigt"
+         ]
+        },
+        {
+         "text": "Die ___ des neuen Gesetzes kam am Montag.",
+         "loesung": [
+          "Ankündigung"
+         ]
+        },
+        {
+         "text": "Das Hotel hat meine Buchung per E-Mail ___.",
+         "loesung": [
+          "bestätigt"
+         ]
+        },
+        {
+         "text": "Ich habe vom Hotel eine ___ bekommen.",
+         "loesung": [
+          "Bestätigung"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (04.12.): ankündigen → die Ankündigung, bestätigen → die Bestätigung"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Böller",
+         "ein Knallkörper, der sehr laut explodiert"
+        ],
+        [
+         "fordern",
+         "deutlich sagen, dass man etwas haben will"
+        ],
+        [
+         "das Ortsgebiet",
+         "die Fläche innerhalb einer Stadt oder eines Dorfes"
+        ],
+        [
+         "etwas ernst nehmen",
+         "etwas für wichtig halten"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Bist du für oder gegen ein Böllerverbot? Warum?",
+      "Wie feiert man in deiner Stadt Silvester?",
+      "Was machst du heuer zu Silvester?"
+     ]
+    },
+    {
+     "kategorie": "Alltag",
+     "titel": "Rekord: So viel wurde noch nie im Zug vergessen",
+     "text": "Noch nie haben Fahrgäste in Österreich so viel im Zug vergessen wie in diesem Jahr. Bei den ÖBB sind 2026 knapp 33.500 Fundstücke abgegeben worden, fast acht Prozent mehr als 2025. Das sind durchschnittlich 92 Stück pro Tag.\n\nAm häufigsten bleiben Koffer, Rucksäcke und Taschen liegen. Auf Platz zwei folgen elektronische Geräte wie Handys und Kameras, auf Platz drei Geldbörsen und Bargeld. Es gibt aber auch kuriose Funde: drei Drohnen, 117 Musikinstrumente und sogar zwei Zahnprothesen.\n\nNur etwa 38 Prozent der Sachen werden wieder abgeholt. Den Rest geben die ÖBB nach zwei Wochen weiter, zum Beispiel an das Fundbüro einer Stadt. Wer etwas verloren hat, sollte sich also schnell melden.",
+     "vokabeln": [
+      {
+       "de": "der Fahrgast",
+       "im_text": "Fahrgäste",
+       "erkl": "eine Person, die mit Zug, Bus oder U-Bahn fährt"
+      },
+      {
+       "de": "das Fundstück",
+       "im_text": "Fundstücke",
+       "erkl": "eine Sache, die jemand verloren und ein anderer gefunden hat"
+      },
+      {
+       "de": "durchschnittlich",
+       "im_text": "durchschnittlich",
+       "erkl": "im Mittel"
+      },
+      {
+       "de": "das Bargeld",
+       "im_text": "Bargeld",
+       "erkl": "Münzen und Scheine"
+      },
+      {
+       "de": "kurios",
+       "im_text": "kuriose",
+       "erkl": "seltsam und ein bisschen lustig"
+      },
+      {
+       "de": "abholen",
+       "im_text": "abgeholt",
+       "erkl": "zu einem Ort gehen und etwas von dort mitnehmen"
+      },
+      {
+       "de": "das Fundbüro",
+       "im_text": "Fundbüro",
+       "erkl": "Dort kann man nach verlorenen Sachen fragen."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was vergessen die Fahrgäste am häufigsten?",
+       "optionen": [
+        "Koffer, Rucksäcke und Taschen",
+        "Handys und Kameras",
+        "Musikinstrumente"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "2025 wurden weniger Sachen gefunden als 2026.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die meisten Sachen werden wieder abgeholt.",
+       "richtig": false,
+       "erkl": "Nur etwa 38 Prozent werden abgeholt."
+      },
+      {
+       "typ": "wfragen",
+       "frage": "Ordne die Fragen den Antworten zu.",
+       "paare": [
+        [
+         "Wie viele Fundstücke gibt es pro Tag?",
+         "durchschnittlich 92"
+        ],
+        [
+         "Wie viele Drohnen wurden gefunden?",
+         "drei"
+        ],
+        [
+         "Wann geben die ÖBB die Sachen weiter?",
+         "nach zwei Wochen"
+        ]
+       ]
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "wenn-Sätze",
+       "anweisung": "Schreib das Verb in der richtigen Form.",
+       "items": [
+        {
+         "text": "Wenn ich etwas im Zug ___, rufe ich beim Fundbüro an. (vergessen)",
+         "loesung": [
+          "vergesse"
+         ]
+        },
+        {
+         "text": "Wenn du dein Handy verlierst, ___ du dich schnell melden. (müssen)",
+         "loesung": [
+          "musst"
+         ]
+        },
+        {
+         "text": "Wenn niemand den Koffer ___, kommt er ins Fundbüro. (abholen)",
+         "loesung": [
+          "abholt"
+         ]
+        },
+        {
+         "text": "Wenn wir aussteigen, ___ wir immer auf den Sitz. (schauen)",
+         "loesung": [
+          "schauen"
+         ]
+        }
+       ],
+       "regel": "Im wenn-Satz steht das Verb am Ende. Danach beginnt der Hauptsatz mit dem Verb."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wiederholung (08.12.): Uhr oder Stunde?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Der Zug kommt um acht … an.",
+         "optionen": [
+          "Stunden",
+          "Uhr"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Fahrt dauert drei …",
+         "optionen": [
+          "Stunden",
+          "Uhr"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich habe eine halbe … im Fundbüro gewartet.",
+         "optionen": [
+          "Uhr",
+          "Stunde"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Wiederholung (08.12.): die Uhr = Wann genau? die Stunde = Wie lange?"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Fahrgast",
+         "eine Person, die mit Zug, Bus oder U-Bahn fährt"
+        ],
+        [
+         "das Fundstück",
+         "eine Sache, die jemand verloren und ein anderer gefunden hat"
+        ],
+        [
+         "durchschnittlich",
+         "im Mittel"
+        ],
+        [
+         "das Bargeld",
+         "Münzen und Scheine"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Hast du schon einmal etwas im Zug oder in der U-Bahn vergessen?",
+      "Was machst du, wenn du eine Geldbörse findest?",
+      "Warum holen wohl so viele Leute ihre Sachen nicht ab?"
+     ]
+    },
+    {
+     "kategorie": "Religion",
+     "titel": "Łódź: Tausende junge Menschen beim Taizé-Treffen",
+     "text": "In der polnischen Stadt Łódź hat am Montag das Europäische Treffen von Taizé begonnen. Rund 9.000 Jugendliche und junge Erwachsene aus vielen Ländern werden dort erwartet. Bis zum 1. Jänner feiern sie gemeinsam Gottesdienste, besuchen Workshops und lernen einander kennen.\n\nDas Motto lautet „Wer bist du?“. Etwa 60 Kirchengemeinden nehmen die Gäste auf, und viele wohnen bei Familien. Ein wichtiges Thema ist in diesem Jahr der Frieden. Papst Leo XIV. hat die Gläubigen aufgerufen, für das Treffen zu beten.\n\nDie Gemeinschaft kommt aus dem kleinen Ort Taizé in Burgund. Gegründet hat sie der Schweizer Frère Roger. Heute gehören ihr rund 90 Männer aus etwa 30 Ländern an.",
+     "vokabeln": [
+      {
+       "de": "der Gottesdienst",
+       "im_text": "Gottesdienste",
+       "erkl": "eine religiöse Feier in der Kirche"
+      },
+      {
+       "de": "das Motto",
+       "im_text": "Motto",
+       "erkl": "ein kurzer Satz, der das Thema einer Veranstaltung nennt"
+      },
+      {
+       "de": "die Kirchengemeinde",
+       "im_text": "Kirchengemeinden",
+       "erkl": "alle Menschen, die zu einer Kirche an einem Ort gehören"
+      },
+      {
+       "de": "aufnehmen",
+       "im_text": "nehmen",
+       "erkl": "jemandem einen Platz zum Wohnen geben"
+      },
+      {
+       "de": "die Gläubigen",
+       "im_text": "Gläubigen",
+       "erkl": "Menschen, die an Gott glauben"
+      },
+      {
+       "de": "beten",
+       "im_text": "beten",
+       "erkl": "mit Gott sprechen"
+      },
+      {
+       "de": "gründen",
+       "im_text": "Gegründet",
+       "erkl": "etwas Neues beginnen, zum Beispiel eine Gruppe oder Firma"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo findet das Treffen statt?",
+       "optionen": [
+        "in Burgund",
+        "in Polen",
+        "in der Schweiz"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Viele Gäste wohnen bei Familien.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Treffen dauert bis zum 6. Jänner.",
+       "richtig": false,
+       "erkl": "Es dauert bis zum 1. Jänner."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie lautet das Motto?",
+       "loesung": "„Wer bist du?“"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Reflexive Verben: sich vorstellen",
+       "anweisung": "Schreib „mich“, „mir“, „dich“ oder „dir“.",
+       "items": [
+        {
+         "text": "Guten Tag, ich möchte ___ kurz vorstellen: Ich heiße Eva.",
+         "loesung": [
+          "mich"
+         ]
+        },
+        {
+         "text": "Ich kann ___ so ein großes Treffen gut vorstellen.",
+         "loesung": [
+          "mir"
+         ]
+        },
+        {
+         "text": "Kannst du ___ ein Leben ohne Handy vorstellen?",
+         "loesung": [
+          "dir"
+         ]
+        },
+        {
+         "text": "Stell ___ bitte der Gruppe vor!",
+         "loesung": [
+          "dich"
+         ]
+        }
+       ],
+       "regel": "sich vorstellen (seinen Namen sagen) = mich/dich. sich etwas vorstellen (im Kopf sehen) = mir/dir."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (04.12.): eine Messe leiten",
+       "anweisung": "Schreib das passende Wort: leiten, Leitung, gestalten, Vorsitzende.",
+       "items": [
+        {
+         "text": "Am Sonntag will ich eine Messe ___ und die Gebete sprechen.",
+         "loesung": [
+          "leiten",
+          "gestalten"
+         ]
+        },
+        {
+         "text": "Unter der ___ von Frère Matthew lebt die Gemeinschaft in Taizé.",
+         "loesung": [
+          "Leitung"
+         ]
+        },
+        {
+         "text": "Frau Berger ist die ___ des Vereins.",
+         "loesung": [
+          "Vorsitzende"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (04.12.): leiten → die Leitung, der/die Vorsitzende"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Gottesdienst",
+         "eine religiöse Feier in der Kirche"
+        ],
+        [
+         "das Motto",
+         "ein kurzer Satz, der das Thema einer Veranstaltung nennt"
+        ],
+        [
+         "die Kirchengemeinde",
+         "alle Menschen, die zu einer Kirche an einem Ort gehören"
+        ],
+        [
+         "aufnehmen",
+         "jemandem einen Platz zum Wohnen geben"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Würdest du Gäste aus einem anderen Land bei dir aufnehmen?",
+      "Was macht für dich eine schöne Messe aus?",
+      "Wie würdest du die Frage „Wer bist du?“ beantworten?"
+     ]
+    },
+    {
+     "kategorie": "Kunst",
+     "titel": "Wien: Das Belvedere bekommt eine neue Chefin",
+     "text": "Im Wiener Belvedere geht eine Ära zu Ende. Nach zehn Jahren verabschiedet sich Generaldirektorin Stella Rollig von dem berühmten Museum. Mitte Jänner übernimmt die Kunsthistorikerin Nina Zimmer die Leitung.\n\nNun hat Rollig Bilanz gezogen. In ihrer Zeit gab es mehrere Besucherrekorde. Besonders wichtig waren ihr Künstlerinnen, die früher oft übersehen wurden. Außerdem hat sie die Sammlung neu geordnet und viel zeitgenössische Kunst gezeigt.\n\nViele Touristen kommen allerdings vor allem wegen Gustav Klimt, dessen Bild „Der Kuss“ im Belvedere hängt. Rollig findet aber, dass ein Museum nicht nur seine berühmtesten Werke zeigen soll. Bevor sie an das Belvedere kam, hatte sie zwölf Jahre lang ein Museum in Linz geleitet.",
+     "vokabeln": [
+      {
+       "de": "die Ära",
+       "im_text": "Ära",
+       "erkl": "ein längerer, wichtiger Zeitraum"
+      },
+      {
+       "de": "sich verabschieden",
+       "im_text": "verabschiedet",
+       "erkl": "Auf Wiedersehen sagen"
+      },
+      {
+       "de": "Bilanz ziehen",
+       "im_text": "Bilanz",
+       "erkl": "am Ende überlegen, was gut und was schlecht war"
+      },
+      {
+       "de": "übersehen",
+       "im_text": "übersehen",
+       "erkl": "etwas nicht bemerken"
+      },
+      {
+       "de": "die Sammlung",
+       "im_text": "Sammlung",
+       "erkl": "alle Kunstwerke, die einem Museum gehören"
+      },
+      {
+       "de": "zeitgenössisch",
+       "im_text": "zeitgenössische",
+       "erkl": "aus der heutigen Zeit"
+      },
+      {
+       "de": "das Werk",
+       "im_text": "Werke",
+       "erkl": "zum Beispiel ein Bild, ein Buch oder ein Musikstück"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was passiert Mitte Jänner?",
+       "optionen": [
+        "Das Museum schließt.",
+        "„Der Kuss“ wird verkauft.",
+        "Nina Zimmer übernimmt die Leitung."
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Stella Rollig hat das Belvedere zehn Jahre lang geleitet.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Rollig hat nur bekannte Maler gezeigt.",
+       "richtig": false,
+       "erkl": "Ihr waren Künstlerinnen wichtig, die früher oft übersehen wurden."
+      },
+      {
+       "typ": "offen",
+       "frage": "Welches berühmte Bild hängt im Belvedere?",
+       "loesung": "„Der Kuss“ von Gustav Klimt"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Futur mit „werden“",
+       "anweisung": "Schreib die richtige Form von „werden“.",
+       "items": [
+        {
+         "text": "Nina Zimmer ___ das Museum ab Jänner leiten.",
+         "loesung": [
+          "wird"
+         ]
+        },
+        {
+         "text": "Die Touristen ___ weiterhin „Der Kuss“ sehen wollen.",
+         "loesung": [
+          "werden"
+         ]
+        },
+        {
+         "text": "Ich ___ das Belvedere im Sommer besuchen.",
+         "loesung": [
+          "werde"
+         ]
+        },
+        {
+         "text": "___ du auch mitkommen?",
+         "loesung": [
+          "Wirst"
+         ]
+        }
+       ],
+       "regel": "Futur I = werden + Infinitiv am Satzende"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Reflexive Verben",
+       "anweisung": "Schreib das Reflexivpronomen.",
+       "items": [
+        {
+         "text": "Die Direktorin verabschiedet ___ vom Museum.",
+         "loesung": [
+          "sich"
+         ]
+        },
+        {
+         "text": "Ich interessiere ___ für moderne Kunst.",
+         "loesung": [
+          "mich"
+         ]
+        },
+        {
+         "text": "Wir treffen ___ vor dem Museum.",
+         "loesung": [
+          "uns"
+         ]
+        },
+        {
+         "text": "Der Besuch lohnt ___ immer.",
+         "loesung": [
+          "sich"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (08.12.): sich lohnen. Akkusativ: mich, dich, sich, uns, euch, sich"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Ära",
+         "ein längerer, wichtiger Zeitraum"
+        ],
+        [
+         "sich verabschieden",
+         "Auf Wiedersehen sagen"
+        ],
+        [
+         "Bilanz ziehen",
+         "am Ende überlegen, was gut und was schlecht war"
+        ],
+        [
+         "übersehen",
+         "etwas nicht bemerken"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welches Museum in Paris gefällt dir am besten? Warum?",
+      "Kennst du Künstlerinnen, die mehr Aufmerksamkeit verdienen?",
+      "Soll ein Museum eher berühmte oder unbekannte Werke zeigen?"
+     ]
+    },
+    {
+     "kategorie": "Stadt & Verkehr",
+     "titel": "Wien: E-Scooter bremsen im Park von selbst",
+     "text": "Wer in Wien mit einem Leih-E-Scooter durch einen Park fahren will, kommt nicht mehr weit. Die Stadt hat 460 weitere Parks digital gesperrt. Mit den 19 Parks, in denen es diese Technik schon gab, sind es jetzt 479.\n\nSobald ein Scooter in eine Sperrzone fährt, bremst er automatisch ab und bleibt stehen. Das Fahren war in den Wiener Parks schon bisher verboten, aber viele haben sich nicht daran gehalten. Die Stadt möchte, dass die Besucher sicherer sind und sich im Park wohlfühlen.\n\nBei privaten E-Scootern funktioniert die Technik allerdings nicht. Trotzdem gilt das Verbot auch für sie, genauso wie für Fahrräder. Schieben ist weiterhin erlaubt.",
+     "vokabeln": [
+      {
+       "de": "leihen",
+       "im_text": "Leih-E-Scooter",
+       "erkl": "etwas für kurze Zeit benutzen und dann zurückgeben"
+      },
+      {
+       "de": "sperren",
+       "im_text": "gesperrt",
+       "erkl": "dafür sorgen, dass man irgendwo nicht fahren oder gehen kann"
+      },
+      {
+       "de": "sobald",
+       "im_text": "Sobald",
+       "erkl": "in dem Moment, in dem etwas passiert"
+      },
+      {
+       "de": "abbremsen",
+       "im_text": "bremst",
+       "erkl": "langsamer werden"
+      },
+      {
+       "de": "sich an etwas halten",
+       "im_text": "gehalten",
+       "erkl": "eine Regel beachten"
+      },
+      {
+       "de": "gelten",
+       "im_text": "gilt",
+       "erkl": "gültig sein"
+      },
+      {
+       "de": "schieben",
+       "im_text": "Schieben",
+       "erkl": "etwas mit den Händen nach vorne bewegen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was macht ein Leih-Scooter in der Sperrzone?",
+       "optionen": [
+        "Er bremst und bleibt stehen.",
+        "Er fährt schneller.",
+        "Er ruft die Polizei."
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Früher durfte man in Wiener Parks mit dem Scooter fahren.",
+       "richtig": false,
+       "erkl": "Es war schon bisher verboten."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Private E-Scooter bremsen nicht automatisch.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was ist im Park weiterhin erlaubt?",
+       "loesung": "das Schieben von Scootern und Fahrrädern"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Partizip II",
+       "anweisung": "Schreib das Partizip II.",
+       "items": [
+        {
+         "text": "Die Stadt hat viele Parks ___. (sperren)",
+         "loesung": [
+          "gesperrt"
+         ]
+        },
+        {
+         "text": "Der Scooter ist plötzlich stehen ___. (bleiben)",
+         "loesung": [
+          "geblieben"
+         ]
+        },
+        {
+         "text": "Im Park haben sich alle an die Regel ___. (halten)",
+         "loesung": [
+          "gehalten"
+         ]
+        },
+        {
+         "text": "Ich habe mein Fahrrad nach Hause ___. (schieben)",
+         "loesung": [
+          "geschoben"
+         ]
+        }
+       ],
+       "regel": "Perfekt = haben oder sein + Partizip II am Satzende"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (08.12.): um … zu",
+       "anweisung": "Schreib den Infinitiv mit „zu“, zum Beispiel: zu fahren.",
+       "items": [
+        {
+         "text": "Die Stadt sperrt die Parks, um Unfälle ___. (vermeiden)",
+         "loesung": [
+          "zu vermeiden"
+         ]
+        },
+        {
+         "text": "Viele gehen in den Park, um sich ___. (erholen)",
+         "loesung": [
+          "zu erholen"
+         ]
+        },
+        {
+         "text": "Ich nehme das Fahrrad, um schneller ___. (sein)",
+         "loesung": [
+          "zu sein"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (08.12.): um … zu + Infinitiv = das Ziel"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "leihen",
+         "etwas für kurze Zeit benutzen und dann zurückgeben"
+        ],
+        [
+         "sperren",
+         "dafür sorgen, dass man irgendwo nicht fahren oder gehen kann"
+        ],
+        [
+         "sobald",
+         "in dem Moment, in dem etwas passiert"
+        ],
+        [
+         "abbremsen",
+         "langsamer werden"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "In Paris gibt es seit 2023 keine Leih-E-Scooter mehr. War das eine gute Entscheidung?",
+      "Wie bewegst du dich am liebsten durch die Stadt?",
+      "Welche Regel würdest du im Stadtverkehr einführen?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-28",
    "nachrichten": [
     {
@@ -1721,844 +2548,6 @@ window.NACHRICHTEN = {
       "Wie pünktlich sind die Züge in Paris?",
       "Ab wann ist für dich ein Zug zu spät?",
       "Was könnte Pendlern helfen?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-21",
-   "nachrichten": [
-    {
-     "kategorie": "Welt",
-     "titel": "Frankreich: Proteste gegen hohe Lebenskosten gehen weiter",
-     "text": "Am letzten Wochenende vor Weihnachten sind in Frankreich erneut Zehntausende Menschen gegen die hohen Lebenskosten auf die Straße gegangen. Nach Angaben des Innenministeriums demonstrierten am Samstag landesweit rund 73.000 Menschen, davon etwa 5.500 in Paris. Die Regierung hatte vorsorglich 70.000 Polizisten im Einsatz, weil im Oktober Proteste in Gewalt und Plünderungen geendet hatten. In der Pariser Innenstadt und in anderen Städten waren Demonstrationszüge verboten.\n\nDie meisten Kundgebungen, etwa in Marseille und Lyon, blieben friedlich. In einigen Städten setzte die Polizei jedoch Tränengas ein. Insgesamt wurden 662 Menschen festgenommen. Die Teilnehmerzahlen sind allerdings deutlich niedriger als beim Höhepunkt der Proteste im Oktober. Viele Geschäfte hatten ihre Schaufenster zur Sicherheit mit Holzplatten geschützt.",
-     "vokabeln": [
-      {
-       "de": "die Lebenskosten",
-       "im_text": "Lebenskosten",
-       "erkl": "das Geld, das man für das normale Leben braucht"
-      },
-      {
-       "de": "nach Angaben",
-       "im_text": "Angaben",
-       "erkl": "so, wie es jemand offiziell sagt"
-      },
-      {
-       "de": "landesweit",
-       "im_text": "landesweit",
-       "erkl": "im ganzen Land"
-      },
-      {
-       "de": "vorsorglich",
-       "im_text": "vorsorglich",
-       "erkl": "zur Sicherheit, schon bevor etwas passiert"
-      },
-      {
-       "de": "die Kundgebung",
-       "im_text": "Kundgebungen",
-       "erkl": "ein Treffen vieler Menschen auf der Straße, um eine Meinung zu zeigen"
-      },
-      {
-       "de": "das Tränengas",
-       "im_text": "Tränengas",
-       "erkl": "ein Gas, das in den Augen brennt; die Polizei benutzt es gegen Menschenmengen"
-      },
-      {
-       "de": "der Höhepunkt",
-       "im_text": "Höhepunkt",
-       "erkl": "der stärkste oder wichtigste Moment"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Polizisten waren im Einsatz?",
-       "optionen": [
-        "5.500",
-        "70.000",
-        "73.000"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "In der Pariser Innenstadt durften Demonstrationszüge stattfinden.",
-       "richtig": false,
-       "erkl": "Sie waren verboten."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im Oktober waren mehr Menschen auf der Straße als jetzt.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum hatte die Regierung so viele Polizisten im Einsatz?",
-       "loesung": "Weil die Proteste im Oktober in Gewalt und Plünderungen geendet hatten."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Lebenskosten",
-         "das Geld, das man für das normale Leben braucht"
-        ],
-        [
-         "nach Angaben",
-         "so, wie es jemand offiziell sagt"
-        ],
-        [
-         "landesweit",
-         "im ganzen Land"
-        ],
-        [
-         "vorsorglich",
-         "zur Sicherheit, schon bevor etwas passiert"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung",
-       "anweisung": "Schreib das passende Nomen.",
-       "items": [
-        {
-         "text": "demonstrieren → die ___",
-         "loesung": [
-          "Demonstration"
-         ]
-        },
-        {
-         "text": "protestieren → der ___",
-         "loesung": [
-          "Protest"
-         ]
-        },
-        {
-         "text": "festnehmen → die ___",
-         "loesung": [
-          "Festnahme"
-         ]
-        },
-        {
-         "text": "teilnehmen → der ___ (Person)",
-         "loesung": [
-          "Teilnehmer"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Reflexive Verben und Partizip II",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Viele Menschen ärgern ___ über die hohen Preise.",
-         "loesung": [
-          "sich"
-         ]
-        },
-        {
-         "text": "Die Demonstranten haben ___ in vielen Städten versammelt.",
-         "loesung": [
-          "sich"
-         ]
-        },
-        {
-         "text": "Das Innenministerium hat die Zahlen ___. (bestätigen)",
-         "loesung": [
-          "bestätigt"
-         ]
-        },
-        {
-         "text": "Die Regierung hat neue Maßnahmen ___. (ankündigen)",
-         "loesung": [
-          "angekündigt"
-         ]
-        }
-       ],
-       "regel": "Reflexive Verben: sich ärgern, sich versammeln. Wiederholung (08.12.): bestätigen – bestätigt, ankündigen – angekündigt."
-      }
-     ],
-     "diskussion": [
-      "Was kann eine Regierung gegen hohe Lebenskosten tun?",
-      "Sind Demonstrationen ein gutes Mittel, um etwas zu ändern?",
-      "Wie hat sich das Leben in deinem Land preislich verändert?"
-     ]
-    },
-    {
-     "kategorie": "Weltall",
-     "titel": "Starship-Testflug in letzter Minute abgesagt",
-     "text": "Der 16. Testflug der Riesenrakete Starship ist am Sonntag kurz vor dem Start abgesagt worden. SpaceX meldete zunächst nur ein „Problem am Boden“. Später erklärte ein Sprecher, dass beim Betanken der Rakete ein großes Leck im Treibstoffsystem am Boden aufgetreten sei. Die Flugkontrolle brach den Countdown daraufhin ab.\n\nFirmenchef Elon Musk nannte auf der Plattform X noch weitere Gründe: unsicheres Wetter, Schiffe zu nahe an der Flugroute und Störungen an der Startrampe. Ein neuer Versuch ist für Montag oder Dienstag geplant.\n\nBeim letzten Testflug im November hatte es Probleme gegeben: Damals gelang es nicht, die untere Raketenstufe bei der Rückkehr mit riesigen Greifarmen am Startturm aufzufangen.",
-     "vokabeln": [
-      {
-       "de": "absagen",
-       "im_text": "abgesagt",
-       "erkl": "sagen, dass etwas nicht stattfindet"
-      },
-      {
-       "de": "zunächst",
-       "im_text": "zunächst",
-       "erkl": "zuerst, am Anfang"
-      },
-      {
-       "de": "das Betanken",
-       "im_text": "Betanken",
-       "erkl": "Treibstoff in ein Fahrzeug füllen"
-      },
-      {
-       "de": "auftreten",
-       "im_text": "aufgetreten",
-       "erkl": "hier: plötzlich passieren, entstehen"
-      },
-      {
-       "de": "abbrechen",
-       "im_text": "brach",
-       "erkl": "etwas stoppen, bevor es fertig ist"
-      },
-      {
-       "de": "die Störung",
-       "im_text": "Störungen",
-       "erkl": "ein Problem, durch das etwas nicht richtig funktioniert"
-      },
-      {
-       "de": "auffangen",
-       "im_text": "aufzufangen",
-       "erkl": "etwas, das fällt, festhalten"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was war laut SpaceX das Problem?",
-       "optionen": [
-        "ein Feuer in der Rakete",
-        "ein Leck im Treibstoffsystem am Boden",
-        "ein Streik"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Musk nannte auch das Wetter als Grund.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Beim 15. Testflug hat das Auffangen der unteren Stufe funktioniert.",
-       "richtig": false,
-       "erkl": "Im November gelang es nicht."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wann ist ein neuer Versuch geplant?",
-       "loesung": "am Montag oder Dienstag"
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "absagen",
-         "sagen, dass etwas nicht stattfindet"
-        ],
-        [
-         "zunächst",
-         "zuerst, am Anfang"
-        ],
-        [
-         "das Betanken",
-         "Treibstoff in ein Fahrzeug füllen"
-        ],
-        [
-         "auftreten",
-         "hier: plötzlich passieren, entstehen"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Nomen auf -ung",
-       "anweisung": "Schreib das Nomen.",
-       "items": [
-        {
-         "text": "stören → die ___",
-         "loesung": [
-          "Störung"
-         ]
-        },
-        {
-         "text": "landen → die ___",
-         "loesung": [
-          "Landung"
-         ]
-        },
-        {
-         "text": "planen → die ___",
-         "loesung": [
-          "Planung"
-         ]
-        },
-        {
-         "text": "warnen → die ___",
-         "loesung": [
-          "Warnung"
-         ]
-        }
-       ],
-       "regel": "Viele Verben bilden ein Nomen mit -ung. Diese Nomen sind immer feminin: die …ung."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "wenn-Sätze und Futur",
-       "anweisung": "Schreib das Verb in der richtigen Form.",
-       "items": [
-        {
-         "text": "Wenn das Wetter gut ist, ___ SpaceX am Montag. (starten)",
-         "loesung": [
-          "startet"
-         ]
-        },
-        {
-         "text": "Wenn alles klappt, ___ die Greifarme die Stufe auf. (fangen)",
-         "loesung": [
-          "fangen"
-         ]
-        },
-        {
-         "text": "SpaceX ___ es bald noch einmal versuchen. (werden)",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Die Fans ___ den Start genau verfolgen. (werden)",
-         "loesung": [
-          "werden"
-         ]
-        }
-       ],
-       "regel": "Nach dem wenn-Satz steht im Hauptsatz das Verb an erster Stelle. Futur: werden + Infinitiv am Ende."
-      }
-     ],
-     "diskussion": [
-      "Sollte viel Geld in die Raumfahrt fließen – oder lieber in Probleme auf der Erde?",
-      "Würdest du als Tourist ins All fliegen?"
-     ]
-    },
-    {
-     "kategorie": "Geschichte",
-     "titel": "Neuer Streit um ein U-Boot aus dem Ersten Weltkrieg",
-     "text": "Mehr als hundert Jahre lag das deutsche U-Boot „U 16“ aus dem Ersten Weltkrieg auf dem Meeresgrund. Nach Kriegsende musste das Kaiserreich seine U-Boote an die Siegermächte abgeben. Auch U 16 sollte nach Großbritannien gebracht werden, kam dort aber nie an und sank vor der Elbmündung.\n\n2025 wurde das Wrack in der Nähe der Insel Scharhörn geborgen – allerdings ohne Genehmigung. Dabei brach der Rumpf in zwei Teile. Nun gibt es neuen Streit: Ein Museum in Benneckenstein im Harz beansprucht weiterhin den Turm des Bootes. Außerdem kritisiert der Museumsdirektor, dass die historische Zentrale zerstört wurde und das Periskop verloren gegangen ist. Für Historiker ist das Wrack ein wichtiges Zeugnis der Geschichte.",
-     "vokabeln": [
-      {
-       "de": "der Meeresgrund",
-       "im_text": "Meeresgrund",
-       "erkl": "der Boden ganz unten im Meer"
-      },
-      {
-       "de": "die Siegermacht",
-       "im_text": "Siegermächte",
-       "erkl": "ein Land, das einen Krieg gewonnen hat"
-      },
-      {
-       "de": "bergen",
-       "im_text": "geborgen",
-       "erkl": "etwas aus dem Wasser oder aus einer gefährlichen Lage holen"
-      },
-      {
-       "de": "die Genehmigung",
-       "im_text": "Genehmigung",
-       "erkl": "die offizielle Erlaubnis"
-      },
-      {
-       "de": "der Rumpf",
-       "im_text": "Rumpf",
-       "erkl": "der Hauptteil eines Schiffs"
-      },
-      {
-       "de": "beanspruchen",
-       "im_text": "beansprucht",
-       "erkl": "sagen: Das gehört mir, das will ich haben"
-      },
-      {
-       "de": "das Zeugnis",
-       "im_text": "Zeugnis",
-       "erkl": "hier: etwas, das zeigt, wie es früher war"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo ist U 16 gesunken?",
-       "optionen": [
-        "im Ärmelkanal",
-        "vor der Elbmündung",
-        "vor Norwegen"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Wrack wurde mit offizieller Genehmigung geborgen.",
-       "richtig": false,
-       "erkl": "Es wurde ohne Genehmigung geborgen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Museum im Harz möchte den Turm des Bootes.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was kritisiert der Museumsdirektor?",
-       "loesung": "dass die historische Zentrale zerstört wurde und das Periskop verloren gegangen ist"
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Meeresgrund",
-         "der Boden ganz unten im Meer"
-        ],
-        [
-         "die Siegermacht",
-         "ein Land, das einen Krieg gewonnen hat"
-        ],
-        [
-         "bergen",
-         "etwas aus dem Wasser oder aus einer gefährlichen Lage holen"
-        ],
-        [
-         "die Genehmigung",
-         "die offizielle Erlaubnis"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Lückentext",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Das U-Boot lag mehr als hundert Jahre auf dem ___.",
-         "loesung": [
-          "Meeresgrund"
-         ]
-        },
-        {
-         "text": "Das Wrack wurde ohne ___ geborgen.",
-         "loesung": [
-          "Genehmigung"
-         ]
-        },
-        {
-         "text": "Dabei brach der ___ in zwei Teile.",
-         "loesung": [
-          "Rumpf"
-         ]
-        },
-        {
-         "text": "Ein Museum ___ den Turm des Bootes.",
-         "loesung": [
-          "beansprucht"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Partizip II",
-       "anweisung": "Schreib das Partizip.",
-       "items": [
-        {
-         "text": "Das Wrack wurde 2025 ___. (bergen)",
-         "loesung": [
-          "geborgen"
-         ]
-        },
-        {
-         "text": "Die Zentrale wurde ___. (zerstören)",
-         "loesung": [
-          "zerstört"
-         ]
-        },
-        {
-         "text": "Das Periskop ist verloren ___. (gehen)",
-         "loesung": [
-          "gegangen"
-         ]
-        },
-        {
-         "text": "Das U-Boot ist nie in Großbritannien ___. (ankommen)",
-         "loesung": [
-          "angekommen"
-         ]
-        }
-       ],
-       "regel": "Partizip II: ge-…-t (zerstört, ohne ge- bei zer-) oder ge-…-en (geborgen, gegangen). Trennbar: an-ge-kommen."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "sich vorstellen",
-       "anweisung": "Schreib das Reflexivpronomen.",
-       "items": [
-        {
-         "text": "Wir können ___ kaum vorstellen, wie eng es in einem U-Boot war.",
-         "loesung": [
-          "uns"
-         ]
-        },
-        {
-         "text": "Kannst du ___ vorstellen, hundert Jahre unter Wasser zu liegen?",
-         "loesung": [
-          "dir"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (08.12.): sich (Dativ) etwas vorstellen – ich stelle mir vor, du stellst dir vor, wir stellen uns vor."
-      }
-     ],
-     "diskussion": [
-      "Wem sollte ein altes Wrack gehören – dem Staat, einem Museum oder dem Finder?",
-      "Welche historischen Orte oder Museen findest du besonders spannend?",
-      "Was weißt du über den Ersten Weltkrieg in deinem Land?"
-     ]
-    },
-    {
-     "kategorie": "Politik",
-     "titel": "Regierungskrise in Malaysia",
-     "text": "In Malaysia steckt die Regierung von Premierminister Anwar Ibrahim in einer schweren Krise. Anwar regiert seit 2022 mit einer sogenannten Einheitsregierung aus mehreren Parteien. Nun hat ihm die Koalition Barisan Nasional das Vertrauen entzogen. Alle ihre Minister und stellvertretenden Minister sind inzwischen aus dem Kabinett zurückgetreten.\n\nDer Vorsitzende der Koalition, Ahmad Zahid Hamidi, begründete den Schritt mit einem Streit über die Besetzung von Ministerposten. Laut einer Vereinbarung von 2022 müssen die Spitzen aller Partner solche Entscheidungen gemeinsam treffen.\n\nOhne Barisan Nasional verliert Anwar seine Zweidrittelmehrheit im Parlament. Damit kann er geplante Verfassungsreformen, etwa eine Begrenzung der Amtszeit des Premierministers, nicht mehr allein durchsetzen. Beobachter halten sogar eine vorgezogene Neuwahl für möglich.",
-     "vokabeln": [
-      {
-       "de": "das Vertrauen entziehen",
-       "im_text": "entzogen",
-       "erkl": "sagen, dass man jemandem nicht mehr vertraut"
-      },
-      {
-       "de": "zurücktreten",
-       "im_text": "zurückgetreten",
-       "erkl": "ein Amt freiwillig verlassen"
-      },
-      {
-       "de": "begründen",
-       "im_text": "begründete",
-       "erkl": "einen Grund nennen"
-      },
-      {
-       "de": "die Besetzung",
-       "im_text": "Besetzung",
-       "erkl": "hier: die Entscheidung, wer einen Posten bekommt"
-      },
-      {
-       "de": "die Vereinbarung",
-       "im_text": "Vereinbarung",
-       "erkl": "ein Vertrag, eine Abmachung"
-      },
-      {
-       "de": "durchsetzen",
-       "im_text": "durchsetzen",
-       "erkl": "erreichen, dass etwas gemacht wird, auch wenn andere dagegen sind"
-      },
-      {
-       "de": "vorgezogen",
-       "im_text": "vorgezogene",
-       "erkl": "früher als geplant"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer ist der Vorsitzende von Barisan Nasional?",
-       "optionen": [
-        "Anwar Ibrahim",
-        "Ahmad Zahid Hamidi",
-        "Laurent Nuñez"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Anwar hat jetzt eine Zweidrittelmehrheit.",
-       "richtig": false,
-       "erkl": "Ohne Barisan Nasional verliert er sie."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Seit 2022 regiert Anwar mit mehreren Parteien.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum hat Barisan Nasional die Regierung verlassen?",
-       "loesung": "wegen eines Streits über die Besetzung von Ministerposten"
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "das Vertrauen entziehen",
-         "sagen, dass man jemandem nicht mehr vertraut"
-        ],
-        [
-         "zurücktreten",
-         "ein Amt freiwillig verlassen"
-        ],
-        [
-         "begründen",
-         "einen Grund nennen"
-        ],
-        [
-         "die Besetzung",
-         "hier: die Entscheidung, wer einen Posten bekommt"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Lückentext",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Barisan Nasional hat Anwar das Vertrauen ___.",
-         "loesung": [
-          "entzogen"
-         ]
-        },
-        {
-         "text": "Alle Minister sind aus dem Kabinett ___.",
-         "loesung": [
-          "zurückgetreten"
-         ]
-        },
-        {
-         "text": "Es gibt Streit über die ___ von Ministerposten.",
-         "loesung": [
-          "Besetzung"
-         ]
-        },
-        {
-         "text": "Beobachter halten eine ___ Neuwahl für möglich.",
-         "loesung": [
-          "vorgezogene"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Futur und wenn-Sätze",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Anwar ___ wahrscheinlich neue Partner suchen. (werden)",
-         "loesung": [
-          "wird"
-         ]
-        },
-        {
-         "text": "Die Wähler ___ vielleicht bald neu wählen. (werden)",
-         "loesung": [
-          "werden"
-         ]
-        },
-        {
-         "text": "___ es eine Neuwahl geben? (werden)",
-         "loesung": [
-          "Wird"
-         ]
-        },
-        {
-         "text": "Wenn es eine Neuwahl gibt, ___ die Menschen neu. (wählen)",
-         "loesung": [
-          "wählen"
-         ]
-        }
-       ],
-       "regel": "Futur: werden + Infinitiv am Satzende. Nach dem wenn-Satz steht im Hauptsatz das Verb an erster Stelle."
-      }
-     ],
-     "diskussion": [
-      "Sind Regierungen aus vielen Parteien eher stabil oder instabil? Kennst du Beispiele aus Frankreich?",
-      "Sollte die Amtszeit von Regierungschefs begrenzt sein?"
-     ]
-    },
-    {
-     "kategorie": "Kurioses",
-     "titel": "Schildkröte, Thunfisch, Pudding: Die kuriosesten Meldungen 2026",
-     "text": "Kurz vor Jahresende hat die Deutsche Presse-Agentur die kuriosesten Meldungen des Jahres 2026 gesammelt. Eine Hauptrolle spielt dabei Harry, eine griechische Landschildkröte aus Opfenbach in Bayern. Harry war vor vier Jahren spurlos verschwunden. In diesem Jahr entdeckte ihn ein Radfahrer, als die Schildkröte gerade eine Straße überquerte. Die Besitzerin wurde schnell in einer nahe gelegenen Siedlung gefunden, und Harry kam wohlbehalten nach Hause.\n\nFür einen Großeinsatz sorgte dagegen eine kaputte Dose Thunfisch in einem Dortmunder Discounter. Wegen eines starken Geruchs vermuteten die Einsatzkräfte gefährliche Buttersäure und sperrten den Bereich ab. Am Ende stellte sich heraus: Der Fisch war einfach verdorben. Verletzt wurde niemand. Ebenfalls auf der Liste: ein Einbrecher, der während der Tat eine Pause machte und Pudding aß.",
-     "vokabeln": [
-      {
-       "de": "kurios",
-       "im_text": "kuriosesten",
-       "erkl": "seltsam und lustig"
-      },
-      {
-       "de": "spurlos",
-       "im_text": "spurlos",
-       "erkl": "ohne Spuren, sodass man nichts mehr findet"
-      },
-      {
-       "de": "überqueren",
-       "im_text": "überquerte",
-       "erkl": "von einer Seite auf die andere Seite gehen"
-      },
-      {
-       "de": "wohlbehalten",
-       "im_text": "wohlbehalten",
-       "erkl": "gesund, ohne Schaden"
-      },
-      {
-       "de": "der Großeinsatz",
-       "im_text": "Großeinsatz",
-       "erkl": "ein Einsatz mit sehr vielen Helfern"
-      },
-      {
-       "de": "vermuten",
-       "im_text": "vermuteten",
-       "erkl": "glauben, aber nicht sicher wissen"
-      },
-      {
-       "de": "sich herausstellen",
-       "im_text": "stellte sich heraus",
-       "erkl": "sich am Ende zeigen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie lange war Harry verschwunden?",
-       "optionen": [
-        "vier Monate",
-        "vier Jahre",
-        "vierzehn Jahre"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Einsatzkräfte fanden echte Buttersäure.",
-       "richtig": false,
-       "erkl": "Der Geruch kam von verdorbenem Thunfisch."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Ein Radfahrer hat Harry entdeckt.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was war in Dortmund der Grund für den Geruch?",
-       "loesung": "eine kaputte Dose mit verdorbenem Thunfisch"
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "kurios",
-         "seltsam und lustig"
-        ],
-        [
-         "spurlos",
-         "ohne Spuren, sodass man nichts mehr findet"
-        ],
-        [
-         "überqueren",
-         "von einer Seite auf die andere Seite gehen"
-        ],
-        [
-         "wohlbehalten",
-         "gesund, ohne Schaden"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Lückentext",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Harry war vier Jahre lang ___ verschwunden.",
-         "loesung": [
-          "spurlos"
-         ]
-        },
-        {
-         "text": "Die Schildkröte ___ gerade eine Straße.",
-         "loesung": [
-          "überquerte"
-         ]
-        },
-        {
-         "text": "Harry kam ___ nach Hause.",
-         "loesung": [
-          "wohlbehalten"
-         ]
-        },
-        {
-         "text": "Die Einsatzkräfte ___ gefährliche Buttersäure.",
-         "loesung": [
-          "vermuteten"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung (08.12.)",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Harry hat ___ vier Jahre lang allein zurechtgefunden.",
-         "loesung": [
-          "sich"
-         ]
-        },
-        {
-         "text": "Die Besitzerin brauchte viel ___. (Nomen zu „geduldig“)",
-         "loesung": [
-          "Geduld"
-         ]
-        },
-        {
-         "text": "Es hat ___ gelohnt, die Augen offen zu halten.",
-         "loesung": [
-          "sich"
-         ]
-        },
-        {
-         "text": "Warte doch! Sei nicht so ___! (Gegenteil von „geduldig“)",
-         "loesung": [
-          "ungeduldig"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (08.12.): sich zurechtfinden, sich lohnen; die Geduld – geduldig – ungeduldig."
-      }
-     ],
-     "diskussion": [
-      "Welche kuriose Nachricht aus Frankreich kennst du?",
-      "Warum lesen Menschen gern solche Geschichten?"
      ]
     }
    ]

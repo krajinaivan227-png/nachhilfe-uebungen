@@ -4,6 +4,791 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-29",
+   "nachrichten": [
+    {
+     "kategorie": "Silvester",
+     "titel": "Böller: Ja oder nein?",
+     "text": "Am Donnerstag ist Silvester. Viele Menschen in Österreich kaufen Böller. Böller sind sehr laut. Viele Tiere haben Angst.\n\nEine Gruppe sagt: Geschäfte dürfen keine Böller mehr verkaufen! In einer Umfrage sind 73 Prozent für ein Verbot. Der Bundeskanzler ist im Moment dagegen. Heute kann man Böller noch kaufen.",
+     "vokabeln": [
+      {
+       "de": "Silvester",
+       "im_text": "Silvester",
+       "erkl": "der letzte Tag im Jahr"
+      },
+      {
+       "de": "der Böller",
+       "im_text": "Böller",
+       "erkl": "Er macht zu Silvester „Bumm“."
+      },
+      {
+       "de": "die Angst",
+       "im_text": "Angst",
+       "erkl": "Man hat sie zum Beispiel vor einem Löwen."
+      },
+      {
+       "de": "verkaufen",
+       "im_text": "verkaufen",
+       "erkl": "etwas geben und Geld bekommen"
+      },
+      {
+       "de": "das Verbot",
+       "im_text": "Verbot",
+       "erkl": "Das darf man nicht machen."
+      },
+      {
+       "de": "dagegen sein",
+       "im_text": "dagegen",
+       "erkl": "Nein sagen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was haben viele Tiere?",
+       "optionen": [
+        "Hunger",
+        "Angst",
+        "Spaß"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Böller sind laut.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Silvester ist am Mittwoch.",
+       "richtig": false,
+       "erkl": "Silvester ist am Donnerstag."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wer ist gegen das Verbot?",
+       "loesung": "der Bundeskanzler"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Am",
+          "Donnerstag",
+          "ich",
+          "feiere",
+          "Silvester."
+         ],
+         "fehler": 3,
+         "korrektur": "Am Donnerstag feiere ich Silvester.",
+         "erkl": "Nach „am Donnerstag“ kommt sofort das Verb."
+        },
+        {
+         "woerter": [
+          "Um",
+          "Mitternacht",
+          "wir",
+          "trinken",
+          "Saft."
+         ],
+         "fehler": 3,
+         "korrektur": "Um Mitternacht trinken wir Saft.",
+         "erkl": "Nach „um Mitternacht“ kommt sofort das Verb."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (12.12.): Einkaufen",
+       "anweisung": "Schreib das Wort: Geschäft, Münzen, Regel, mehr.",
+       "items": [
+        {
+         "text": "Ich kaufe Brot im ___.",
+         "loesung": [
+          "Geschäft"
+         ]
+        },
+        {
+         "text": "Ich bezahle mit Scheinen und ___.",
+         "loesung": [
+          "Münzen"
+         ]
+        },
+        {
+         "text": "Die ___ ist: Hier darf man nicht laut sein.",
+         "loesung": [
+          "Regel"
+         ]
+        },
+        {
+         "text": "Ich habe Hunger. Ich möchte ___ Sushi!",
+         "loesung": [
+          "mehr"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (12.12.): das Geschäft, die Münzen, die Regel, mehr"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "Silvester",
+         "der letzte Tag im Jahr"
+        ],
+        [
+         "der Böller",
+         "Er macht zu Silvester „Bumm“."
+        ],
+        [
+         "die Angst",
+         "Man hat sie zum Beispiel vor einem Löwen."
+        ],
+        [
+         "verkaufen",
+         "etwas geben und Geld bekommen"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was machst du am Donnerstag?",
+      "Magst du Böller?"
+     ]
+    },
+    {
+     "kategorie": "Alltag",
+     "titel": "Im Zug vergessen!",
+     "text": "Oje, wo ist mein Handy? Viele Menschen haben 2026 etwas im Zug vergessen. Die Bahn in Österreich hat fast 33.500 Sachen gefunden. Das ist ein Rekord!\n\nAuf Platz 1 sind Koffer, Rucksäcke und Taschen. Dann kommen Handys und Kameras. Auch Fahrräder und Gitarren waren im Zug. Viele Leute holen ihre Sachen nicht ab.",
+     "vokabeln": [
+      {
+       "de": "vergessen",
+       "im_text": "vergessen",
+       "erkl": "nicht an etwas denken"
+      },
+      {
+       "de": "der Zug",
+       "im_text": "Zug",
+       "erkl": "Er fährt von Bahnhof zu Bahnhof."
+      },
+      {
+       "de": "der Rekord",
+       "im_text": "Rekord",
+       "erkl": "So viel gab es noch nie."
+      },
+      {
+       "de": "der Koffer",
+       "im_text": "Koffer",
+       "erkl": "Den nimmt man auf eine Reise mit."
+      },
+      {
+       "de": "der Rucksack",
+       "im_text": "Rucksäcke",
+       "erkl": "eine Tasche für den Rücken"
+      },
+      {
+       "de": "abholen",
+       "im_text": "holen",
+       "erkl": "kommen und etwas mitnehmen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was ist auf Platz 1?",
+       "optionen": [
+        "Koffer, Rucksäcke und Taschen",
+        "Fahrräder",
+        "Gitarren"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Alle Leute holen ihre Sachen ab.",
+       "richtig": false,
+       "erkl": "Viele Leute holen ihre Sachen nicht ab."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Auch Gitarren waren im Zug.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie viele Sachen hat die Bahn gefunden?",
+       "loesung": "fast 33.500"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Schreib: habe, bin, hat, ist.",
+       "items": [
+        {
+         "text": "Ich ___ mit dem Zug gefahren.",
+         "loesung": [
+          "bin"
+         ]
+        },
+        {
+         "text": "Ich ___ mein Handy vergessen.",
+         "loesung": [
+          "habe"
+         ]
+        },
+        {
+         "text": "Mein Bruder ___ das Handy gefunden.",
+         "loesung": [
+          "hat"
+         ]
+        },
+        {
+         "text": "Er ___ schnell nach Hause gegangen.",
+         "loesung": [
+          "ist"
+         ]
+        }
+       ],
+       "regel": "fahren, gehen, kommen → sein. vergessen, finden → haben."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Uhrzeit",
+       "anweisung": "Schreib die Uhrzeit mit Zahlen, zum Beispiel 8:15.",
+       "items": [
+        {
+         "text": "Der Zug fährt um Viertel nach neun am Morgen: ___ Uhr",
+         "loesung": [
+          "9:15",
+          "9.15",
+          "09:15",
+          "09.15"
+         ]
+        },
+        {
+         "text": "Er kommt um halb elf am Vormittag an: ___ Uhr",
+         "loesung": [
+          "10:30",
+          "10.30"
+         ]
+        },
+        {
+         "text": "Ich bin um Viertel vor zwölf am Vormittag zu Hause: ___ Uhr",
+         "loesung": [
+          "11:45",
+          "11.45"
+         ]
+        }
+       ],
+       "regel": "Viertel nach neun = 9:15. halb elf = 10:30. Viertel vor zwölf = 11:45."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "vergessen",
+         "nicht an etwas denken"
+        ],
+        [
+         "der Zug",
+         "Er fährt von Bahnhof zu Bahnhof."
+        ],
+        [
+         "der Rekord",
+         "So viel gab es noch nie."
+        ],
+        [
+         "der Koffer",
+         "Den nimmt man auf eine Reise mit."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was vergisst du oft?",
+      "Was ist heute in deiner Tasche?"
+     ]
+    },
+    {
+     "kategorie": "Fußball",
+     "titel": "Pech für Liverpool",
+     "text": "Am Samstag haben Hull City und Liverpool 1:1 gespielt. Joe Gomez von Liverpool ist gefallen. Dann ist er wieder aufgestanden. Aber er muss eine Minute draußen warten. Das ist eine neue Regel.\n\nLiverpool hat jetzt nur zehn Spieler. Nach 47 Sekunden macht Hull ein Tor. So ein Pech! Der Trainer von Liverpool ist sehr wütend.",
+     "vokabeln": [
+      {
+       "de": "das Pech",
+       "im_text": "Pech",
+       "erkl": "kein Glück"
+      },
+      {
+       "de": "fallen",
+       "im_text": "gefallen",
+       "erkl": "plötzlich auf dem Boden sein"
+      },
+      {
+       "de": "aufstehen",
+       "im_text": "aufgestanden",
+       "erkl": "zuerst liegen, dann stehen"
+      },
+      {
+       "de": "draußen",
+       "im_text": "draußen",
+       "erkl": "nicht drinnen"
+      },
+      {
+       "de": "die Regel",
+       "im_text": "Regel",
+       "erkl": "Sie sagt: Das darf man, das darf man nicht."
+      },
+      {
+       "de": "wütend",
+       "im_text": "wütend",
+       "erkl": "sehr böse"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie lange muss Joe Gomez warten?",
+       "optionen": [
+        "zehn Minuten",
+        "eine Stunde",
+        "eine Minute"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Spiel war 1:1.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Trainer von Liverpool ist glücklich.",
+       "richtig": false,
+       "erkl": "Er ist sehr wütend."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wann macht Hull das Tor?",
+       "loesung": "nach 47 Sekunden"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Schreib: gespielt, gefallen, gemacht, aufgestanden.",
+       "items": [
+        {
+         "text": "Wir haben am Samstag FIFA ___.",
+         "loesung": [
+          "gespielt"
+         ]
+        },
+        {
+         "text": "Der Spieler ist auf den Boden ___.",
+         "loesung": [
+          "gefallen"
+         ]
+        },
+        {
+         "text": "Er ist schnell wieder ___.",
+         "loesung": [
+          "aufgestanden"
+         ]
+        },
+        {
+         "text": "Hull hat ein Tor ___.",
+         "loesung": [
+          "gemacht"
+         ]
+        }
+       ],
+       "regel": "haben + gespielt, gemacht. sein + gefallen, aufgestanden."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Als",
+          "Erstes",
+          "ich",
+          "stehe",
+          "auf."
+         ],
+         "fehler": 3,
+         "korrektur": "Als Erstes stehe ich auf.",
+         "erkl": "Nach „als Erstes“ kommt sofort das Verb."
+        },
+        {
+         "woerter": [
+          "Dann",
+          "ich",
+          "spiele",
+          "FIFA."
+         ],
+         "fehler": 2,
+         "korrektur": "Dann spiele ich FIFA.",
+         "erkl": "Nach „dann“ kommt sofort das Verb."
+        }
+       ]
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Pech",
+         "kein Glück"
+        ],
+        [
+         "fallen",
+         "plötzlich auf dem Boden sein"
+        ],
+        [
+         "aufstehen",
+         "zuerst liegen, dann stehen"
+        ],
+        [
+         "draußen",
+         "nicht drinnen"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Ist die Regel gut oder nicht gut?",
+      "Wer ist dein bester Spieler in FIFA?"
+     ]
+    },
+    {
+     "kategorie": "Tiere",
+     "titel": "Der Papst hat jetzt einen Hund",
+     "text": "Papst Leo wohnt im Vatikan in Rom. Jetzt hat er einen kleinen Hund! Der Hund heißt Max. Er ist weiß und sieht aus wie ein kleiner Bär. Max war ein Geschenk.\n\nDer Papst mag Tiere sehr gern. Er hat auch Pferde, Kühe und einen Esel bekommen. Sie wohnen auf einem Bauernhof in der Nähe von Rom.",
+     "vokabeln": [
+      {
+       "de": "der Papst",
+       "im_text": "Papst",
+       "erkl": "der Chef der katholischen Kirche"
+      },
+      {
+       "de": "aussehen wie",
+       "im_text": "sieht",
+       "erkl": "ähnlich sein"
+      },
+      {
+       "de": "der Bär",
+       "im_text": "Bär",
+       "erkl": "ein großes, starkes Tier mit viel Fell"
+      },
+      {
+       "de": "das Geschenk",
+       "im_text": "Geschenk",
+       "erkl": "Das bekommt man zum Geburtstag."
+      },
+      {
+       "de": "der Esel",
+       "im_text": "Esel",
+       "erkl": "ein Tier mit langen Ohren, es macht „I-ah“"
+      },
+      {
+       "de": "der Bauernhof",
+       "im_text": "Bauernhof",
+       "erkl": "Dort leben zum Beispiel Kühe und Hühner."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie sieht Max aus?",
+       "optionen": [
+        "wie ein Esel",
+        "wie ein kleiner Bär",
+        "wie eine Katze"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Max ist schwarz.",
+       "richtig": false,
+       "erkl": "Er ist weiß."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Papst mag Tiere.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wo wohnen die Pferde und Kühe?",
+       "loesung": "auf einem Bauernhof in der Nähe von Rom"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Mein Tag mit Hund",
+       "anweisung": "Schreib das Verb in der richtigen Form.",
+       "items": [
+        {
+         "text": "Am Morgen ___ ich mit dem Hund in den Park. (gehen)",
+         "loesung": [
+          "gehe"
+         ]
+        },
+        {
+         "text": "Nach dem Essen ___ der Hund. (schlafen)",
+         "loesung": [
+          "schläft"
+         ]
+        },
+        {
+         "text": "Um 18 Uhr ___ wir zusammen Ball. (spielen)",
+         "loesung": [
+          "spielen"
+         ]
+        }
+       ],
+       "regel": "Die Zeit steht zuerst, dann kommt sofort das Verb."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (12.12.): Plural",
+       "anweisung": "Schreib den Plural.",
+       "items": [
+        {
+         "text": "das Land → die ___",
+         "loesung": [
+          "Länder"
+         ]
+        },
+        {
+         "text": "das Geschäft → die ___",
+         "loesung": [
+          "Geschäfte"
+         ]
+        },
+        {
+         "text": "die Regel → die ___",
+         "loesung": [
+          "Regeln"
+         ]
+        },
+        {
+         "text": "der Hund → die ___",
+         "loesung": [
+          "Hunde"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (12.12.): die Länder, die Geschäfte, die Regeln"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Papst",
+         "der Chef der katholischen Kirche"
+        ],
+        [
+         "aussehen wie",
+         "ähnlich sein"
+        ],
+        [
+         "der Bär",
+         "ein großes, starkes Tier mit viel Fell"
+        ],
+        [
+         "das Geschenk",
+         "Das bekommt man zum Geburtstag."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Hast du ein Tier? Möchtest du eins?",
+      "Welcher Name ist gut für einen Hund?"
+     ]
+    },
+    {
+     "kategorie": "Verkehr",
+     "titel": "Wien: Stopp für E-Scooter im Park",
+     "text": "In Wien darf man im Park nicht mit dem E-Scooter fahren. Viele Leute sind trotzdem gefahren. Jetzt gibt es neue Technik: In 479 Parks bremsen die Leih-Scooter automatisch. Dann bleiben sie stehen.\n\nUnd private E-Scooter? Sie bremsen nicht automatisch. Aber das Fahren im Park ist auch verboten. Man darf sie nur schieben.",
+     "vokabeln": [
+      {
+       "de": "trotzdem",
+       "im_text": "trotzdem",
+       "erkl": "Es ist verboten, aber man macht es."
+      },
+      {
+       "de": "bremsen",
+       "im_text": "bremsen",
+       "erkl": "langsam werden"
+      },
+      {
+       "de": "automatisch",
+       "im_text": "automatisch",
+       "erkl": "von allein, ohne Hilfe"
+      },
+      {
+       "de": "stehen bleiben",
+       "im_text": "bleiben",
+       "erkl": "nicht mehr fahren oder gehen"
+      },
+      {
+       "de": "privat",
+       "im_text": "private",
+       "erkl": "Es gehört mir, nicht der Stadt oder einer Firma."
+      },
+      {
+       "de": "schieben",
+       "im_text": "schieben",
+       "erkl": "zu Fuß gehen und den Scooter mit den Händen bewegen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was machen die Leih-Scooter im Park?",
+       "optionen": [
+        "Sie bremsen automatisch.",
+        "Sie machen Musik.",
+        "Sie fahren sehr schnell."
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Man darf einen E-Scooter im Park schieben.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Private E-Scooter bremsen automatisch.",
+       "richtig": false,
+       "erkl": "Nur die Leih-Scooter bremsen automatisch."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie viele Parks haben die neue Technik?",
+       "loesung": "479"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt mit „sein“",
+       "anweisung": "Schreib: bin, bist, ist, sind.",
+       "items": [
+        {
+         "text": "Gestern ___ ich in den Park gegangen.",
+         "loesung": [
+          "bin"
+         ]
+        },
+        {
+         "text": "Meine Freunde ___ mit dem Bus gekommen.",
+         "loesung": [
+          "sind"
+         ]
+        },
+        {
+         "text": "Wohin ___ du am Samstag gefahren?",
+         "loesung": [
+          "bist"
+         ]
+        },
+        {
+         "text": "Der Scooter ___ stehen geblieben.",
+         "loesung": [
+          "ist"
+         ]
+        }
+       ],
+       "regel": "gehen, kommen, fahren, bleiben → Perfekt mit „sein“"
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wiederholung (05.12.): Uhr oder Stunde?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Ich gehe um 14 … in den Park.",
+         "optionen": [
+          "Uhr",
+          "Stunden"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich bleibe zwei … im Park.",
+         "optionen": [
+          "Uhr",
+          "Stunden"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Mein Unterricht beginnt um 9 …",
+         "optionen": [
+          "Stunden",
+          "Uhr"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Wiederholung (05.12.): die Uhr = Wann? die Stunde = Wie lange?"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "trotzdem",
+         "Es ist verboten, aber man macht es."
+        ],
+        [
+         "bremsen",
+         "langsam werden"
+        ],
+        [
+         "automatisch",
+         "von allein, ohne Hilfe"
+        ],
+        [
+         "stehen bleiben",
+         "nicht mehr fahren oder gehen"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Fährst du mit dem E-Scooter?",
+      "Wie kommst du zum Unterricht?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-28",
    "nachrichten": [
     {
@@ -1728,872 +2513,6 @@ window.NACHRICHTEN = {
      "diskussion": [
       "Welchen Namen möchtest du dem Baby geben?",
       "Welches Tier findest du am schönsten?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-21",
-   "nachrichten": [
-    {
-     "kategorie": "Welt",
-     "titel": "Frankreich: Viele Menschen protestieren",
-     "text": "Viele Menschen in Frankreich finden: Das Leben ist zu teuer. Am Samstag haben sie deshalb wieder protestiert. Etwa 73.000 Menschen waren auf der Straße, 5.500 davon in Paris. 70.000 Polizisten waren im Einsatz. Die meisten Menschen waren friedlich. Die Polizei hat aber 662 Personen festgenommen. Es war das letzte Wochenende vor Weihnachten.",
-     "vokabeln": [
-      {
-       "de": "teuer",
-       "im_text": "teuer",
-       "erkl": "Es kostet viel Geld."
-      },
-      {
-       "de": "protestieren",
-       "im_text": "protestiert",
-       "erkl": "auf der Straße zeigen: Das finden wir nicht gut"
-      },
-      {
-       "de": "der Einsatz",
-       "im_text": "Einsatz",
-       "erkl": "hier: die Arbeit der Polizei an einem Ort"
-      },
-      {
-       "de": "friedlich",
-       "im_text": "friedlich",
-       "erkl": "ruhig, ohne Streit und ohne Gewalt"
-      },
-      {
-       "de": "festnehmen",
-       "im_text": "festgenommen",
-       "erkl": "Die Polizei nimmt eine Person mit."
-      },
-      {
-       "de": "das Wochenende",
-       "im_text": "Wochenende",
-       "erkl": "Samstag und Sonntag"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo waren 5.500 Menschen auf der Straße?",
-       "optionen": [
-        "in Lyon",
-        "in Paris",
-        "in Marseille"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Für viele Menschen in Frankreich ist das Leben zu teuer.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die meisten Menschen waren laut und gefährlich.",
-       "richtig": false,
-       "erkl": "Die meisten Menschen waren friedlich."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wann war der Protest?",
-       "loesung": "am Samstag, am letzten Wochenende vor Weihnachten"
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "teuer",
-         "Es kostet viel Geld."
-        ],
-        [
-         "protestieren",
-         "auf der Straße zeigen: Das finden wir nicht gut"
-        ],
-        [
-         "der Einsatz",
-         "hier: die Arbeit der Polizei an einem Ort"
-        ],
-        [
-         "friedlich",
-         "ruhig, ohne Streit und ohne Gewalt"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Lückentext",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Das Leben ist zu ___.",
-         "loesung": [
-          "teuer"
-         ]
-        },
-        {
-         "text": "Am ___ haben viele Menschen protestiert.",
-         "loesung": [
-          "Samstag"
-         ]
-        },
-        {
-         "text": "Die meisten Menschen waren ___.",
-         "loesung": [
-          "friedlich"
-         ]
-        },
-        {
-         "text": "Es war das letzte ___ vor Weihnachten.",
-         "loesung": [
-          "Wochenende"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle das richtige Hilfsverb.",
-       "items": [
-        {
-         "text": "Viele Menschen … auf die Straße gegangen.",
-         "optionen": [
-          "sind",
-          "haben"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Polizei … 662 Personen festgenommen.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Menschen … protestiert.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Viele … nach Paris gefahren.",
-         "optionen": [
-          "haben",
-          "sind"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Perfekt mit sein: Bewegung (gehen, fahren, kommen). Sonst meistens mit haben."
-      }
-     ],
-     "diskussion": [
-      "Was ist in deinem Land teuer?",
-      "Was kaufst du nicht mehr, weil es zu teuer ist?"
-     ]
-    },
-    {
-     "kategorie": "Weltall",
-     "titel": "Starship: Der Start fällt aus",
-     "text": "Die Firma SpaceX hat eine sehr große Rakete. Sie heißt Starship. Am Sonntag wollte SpaceX in den USA wieder einen Testflug machen. Aber kurz vor dem Start gab es ein Problem: Ein Teil am Boden für das Tanken hatte ein Leck. Der Start ist deshalb ausgefallen. Firmenchef Elon Musk will es bald wieder versuchen.",
-     "vokabeln": [
-      {
-       "de": "die Rakete",
-       "im_text": "Rakete",
-       "erkl": "Damit fliegt man ins Weltall."
-      },
-      {
-       "de": "der Testflug",
-       "im_text": "Testflug",
-       "erkl": "ein Flug zum Probieren"
-      },
-      {
-       "de": "der Start",
-       "im_text": "Start",
-       "erkl": "der Moment, wenn die Rakete losfliegt"
-      },
-      {
-       "de": "der Boden",
-       "im_text": "Boden",
-       "erkl": "unten, die Erde unter unseren Füßen"
-      },
-      {
-       "de": "das Leck",
-       "im_text": "Leck",
-       "erkl": "ein kleines Loch; da kommt etwas heraus"
-      },
-      {
-       "de": "ausfallen",
-       "im_text": "ausgefallen",
-       "erkl": "nicht stattfinden"
-      },
-      {
-       "de": "versuchen",
-       "im_text": "versuchen",
-       "erkl": "probieren"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie heißt die Rakete?",
-       "optionen": [
-        "SpaceX",
-        "Starship",
-        "Musk"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Rakete ist am Sonntag geflogen.",
-       "richtig": false,
-       "erkl": "Der Start ist ausgefallen."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Problem war am Boden.",
-       "richtig": true
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer ist der Firmenchef?",
-         "Elon Musk"
-        ],
-        [
-         "Wann wollte SpaceX fliegen?",
-         "am Sonntag"
-        ],
-        [
-         "Was hatte ein Leck?",
-         "ein Teil für das Tanken"
-        ]
-       ]
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Rakete",
-         "Damit fliegt man ins Weltall."
-        ],
-        [
-         "der Testflug",
-         "ein Flug zum Probieren"
-        ],
-        [
-         "der Start",
-         "der Moment, wenn die Rakete losfliegt"
-        ],
-        [
-         "der Boden",
-         "unten, die Erde unter unseren Füßen"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Gegenteile",
-       "anweisung": "Schreib das Gegenteil.",
-       "items": [
-        {
-         "text": "groß – ___",
-         "loesung": [
-          "klein"
-         ]
-        },
-        {
-         "text": "kurz – ___",
-         "loesung": [
-          "lang"
-         ]
-        },
-        {
-         "text": "vor dem Start – ___ dem Start",
-         "loesung": [
-          "nach"
-         ]
-        },
-        {
-         "text": "oben – ___",
-         "loesung": [
-          "unten"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Verb auf Position 2",
-       "anweisung": "Wähle die richtige Reihenfolge.",
-       "items": [
-        {
-         "text": "Am Sonntag … einen Testflug machen.",
-         "optionen": [
-          "wollte SpaceX",
-          "SpaceX wollte"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Kurz vor dem Start … ein Problem.",
-         "optionen": [
-          "es gab",
-          "gab es"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Als Erstes … ich die Nachrichten.",
-         "optionen": [
-          "lese",
-          "ich lese"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Nach einer Zeitangabe oder einem Adverb am Satzanfang steht das Verb auf Position 2, dann kommt das Subjekt."
-      }
-     ],
-     "diskussion": [
-      "Möchtest du einmal ins Weltall fliegen? Warum (nicht)?",
-      "Was möchtest du im Weltall sehen?"
-     ]
-    },
-    {
-     "kategorie": "Tiere",
-     "titel": "Harry ist wieder da!",
-     "text": "Harry ist eine Schildkröte aus Opfenbach in Bayern. Vor vier Jahren ist Harry plötzlich verschwunden. In diesem Jahr hat ein Radfahrer eine Schildkröte auf einer Straße gesehen. Es war Harry! Die Besitzerin hat ganz in der Nähe gewohnt. Jetzt ist Harry wieder zu Hause. Die Geschichte ist eine von vielen lustigen Meldungen aus dem Jahr 2026.",
-     "vokabeln": [
-      {
-       "de": "die Schildkröte",
-       "im_text": "Schildkröte",
-       "erkl": "ein Tier mit einem harten Panzer auf dem Rücken; es ist sehr langsam"
-      },
-      {
-       "de": "verschwinden",
-       "im_text": "verschwunden",
-       "erkl": "plötzlich weg sein"
-      },
-      {
-       "de": "der Radfahrer",
-       "im_text": "Radfahrer",
-       "erkl": "ein Mann, der mit dem Fahrrad fährt"
-      },
-      {
-       "de": "die Besitzerin",
-       "im_text": "Besitzerin",
-       "erkl": "die Frau, der etwas oder ein Tier gehört"
-      },
-      {
-       "de": "in der Nähe",
-       "im_text": "Nähe",
-       "erkl": "nicht weit weg"
-      },
-      {
-       "de": "zu Hause",
-       "im_text": "zu Hause",
-       "erkl": "in der eigenen Wohnung oder im eigenen Haus"
-      },
-      {
-       "de": "lustig",
-       "im_text": "lustigen",
-       "erkl": "so, dass man lachen muss"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie lange war Harry weg?",
-       "optionen": [
-        "ein Jahr",
-        "vier Jahre",
-        "zehn Jahre"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Ein Radfahrer hat Harry gesehen.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Besitzerin hat sehr weit weg gewohnt.",
-       "richtig": false,
-       "erkl": "Sie hat ganz in der Nähe gewohnt."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wo ist Harry jetzt?",
-       "loesung": "wieder zu Hause"
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Schildkröte",
-         "ein Tier mit einem harten Panzer auf dem Rücken; es ist sehr langsam"
-        ],
-        [
-         "verschwinden",
-         "plötzlich weg sein"
-        ],
-        [
-         "der Radfahrer",
-         "ein Mann, der mit dem Fahrrad fährt"
-        ],
-        [
-         "die Besitzerin",
-         "die Frau, der etwas oder ein Tier gehört"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Lückentext",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Harry ist eine ___.",
-         "loesung": [
-          "Schildkröte"
-         ]
-        },
-        {
-         "text": "Vor vier Jahren ist Harry ___.",
-         "loesung": [
-          "verschwunden"
-         ]
-        },
-        {
-         "text": "Ein ___ hat Harry gesehen.",
-         "loesung": [
-          "Radfahrer"
-         ]
-        },
-        {
-         "text": "Jetzt ist Harry wieder zu ___.",
-         "loesung": [
-          "Hause"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle das richtige Hilfsverb.",
-       "items": [
-        {
-         "text": "Harry … verschwunden.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ein Radfahrer … Harry gesehen.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Harry … nach Hause gekommen.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Besitzerin … in der Nähe gewohnt.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Perfekt mit sein: Bewegung oder Veränderung (kommen, verschwinden). Sonst meistens mit haben."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung (12.12.)",
-       "anweisung": "Schreib die Mehrzahl.",
-       "items": [
-        {
-         "text": "das Land → die ___",
-         "loesung": [
-          "Länder"
-         ]
-        },
-        {
-         "text": "das Geschäft → die ___",
-         "loesung": [
-          "Geschäfte"
-         ]
-        },
-        {
-         "text": "die Regel → die ___",
-         "loesung": [
-          "Regeln"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (12.12.): das Land – die Länder, das Geschäft – die Geschäfte, die Regel – die Regeln, der Schein – die Scheine."
-      }
-     ],
-     "diskussion": [
-      "Hast du ein Haustier? Erzähl!",
-      "Was machst du, wenn du ein Tier auf der Straße siehst?"
-     ]
-    },
-    {
-     "kategorie": "Fußball",
-     "titel": "Freiburg gewinnt in letzter Minute",
-     "text": "Am Sonntag hat der SC Freiburg in der Bundesliga gegen den VfB Stuttgart gespielt. Das Spiel war sehr spannend. Ganz am Ende hat Freiburg noch ein Tor geschossen und 2:1 gewonnen. Jetzt hat die Bundesliga Winterpause. Freiburg ist in der Tabelle auf Platz zwei. Das ist ein sehr gutes Ergebnis für Freiburg.",
-     "vokabeln": [
-      {
-       "de": "spannend",
-       "im_text": "spannend",
-       "erkl": "so interessant, dass man immer weiter zuschauen will"
-      },
-      {
-       "de": "das Tor",
-       "im_text": "Tor",
-       "erkl": "hier: Der Ball geht ins Netz. Das ist ein Punkt im Fußball."
-      },
-      {
-       "de": "schießen",
-       "im_text": "geschossen",
-       "erkl": "den Ball fest mit dem Fuß treten"
-      },
-      {
-       "de": "gewinnen",
-       "im_text": "gewonnen",
-       "erkl": "am Ende besser sein als die anderen"
-      },
-      {
-       "de": "die Winterpause",
-       "im_text": "Winterpause",
-       "erkl": "eine Zeit im Winter ohne Spiele"
-      },
-      {
-       "de": "die Tabelle",
-       "im_text": "Tabelle",
-       "erkl": "eine Liste: Wer ist Erster, wer ist Zweiter …?"
-      },
-      {
-       "de": "das Ergebnis",
-       "im_text": "Ergebnis",
-       "erkl": "wie ein Spiel am Ende steht, zum Beispiel 2:1"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie ist das Spiel ausgegangen?",
-       "optionen": [
-        "1:1",
-        "2:1 für Freiburg",
-        "2:1 für Stuttgart"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Freiburg hat das Tor ganz am Anfang geschossen.",
-       "richtig": false,
-       "erkl": "Das Tor war ganz am Ende."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Freiburg ist jetzt auf Platz zwei.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was hat die Bundesliga jetzt?",
-       "loesung": "Winterpause"
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "spannend",
-         "so interessant, dass man immer weiter zuschauen will"
-        ],
-        [
-         "das Tor",
-         "hier: Der Ball geht ins Netz. Das ist ein Punkt im Fußball."
-        ],
-        [
-         "schießen",
-         "den Ball fest mit dem Fuß treten"
-        ],
-        [
-         "gewinnen",
-         "am Ende besser sein als die anderen"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Lückentext",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Das Spiel war sehr ___.",
-         "loesung": [
-          "spannend"
-         ]
-        },
-        {
-         "text": "Ganz am Ende hat Freiburg ein ___ geschossen.",
-         "loesung": [
-          "Tor"
-         ]
-        },
-        {
-         "text": "Freiburg ist in der ___ auf Platz zwei.",
-         "loesung": [
-          "Tabelle"
-         ]
-        },
-        {
-         "text": "Jetzt hat die Bundesliga ___.",
-         "loesung": [
-          "Winterpause"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Die Uhrzeit",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "15:30 Uhr = halb ___",
-         "loesung": [
-          "vier"
-         ]
-        },
-        {
-         "text": "17:30 Uhr = halb ___",
-         "loesung": [
-          "sechs"
-         ]
-        },
-        {
-         "text": "19:15 Uhr = Viertel nach ___",
-         "loesung": [
-          "sieben"
-         ]
-        },
-        {
-         "text": "8:15 Uhr = Viertel nach ___",
-         "loesung": [
-          "acht"
-         ]
-        }
-       ],
-       "regel": "„um“ + Uhrzeit: Das Spiel beginnt um halb vier (15:30 Uhr). Halb vier = 30 Minuten vor vier."
-      }
-     ],
-     "diskussion": [
-      "Spielst du gern Fußball oder schaust du lieber zu?",
-      "Welche Mannschaft magst du? Warum?"
-     ]
-    },
-    {
-     "kategorie": "Wetter",
-     "titel": "Weihnachten: Schnee nur in den Bergen",
-     "text": "Viele Menschen wünschen sich weiße Weihnachten. Das heißt: Am 24. Dezember liegt Schnee. Dieses Jahr gibt es in den großen Städten in Österreich wahrscheinlich keinen Schnee. In Wien regnet es vielleicht, und es hat etwa sieben Grad. In den Bergen ist es anders: Auf der Nordseite der Alpen gibt es ab etwa 800 Metern sehr wahrscheinlich Schnee.",
-     "vokabeln": [
-      {
-       "de": "sich etwas wünschen",
-       "im_text": "wünschen sich",
-       "erkl": "etwas sehr gern haben wollen"
-      },
-      {
-       "de": "weiß",
-       "im_text": "weiße",
-       "erkl": "die Farbe von Schnee"
-      },
-      {
-       "de": "der Schnee",
-       "im_text": "Schnee",
-       "erkl": "kleine weiße Flocken aus Eis; sie fallen im Winter vom Himmel"
-      },
-      {
-       "de": "wahrscheinlich",
-       "im_text": "wahrscheinlich",
-       "erkl": "fast sicher, aber nicht ganz sicher"
-      },
-      {
-       "de": "regnen",
-       "im_text": "regnet",
-       "erkl": "Wasser fällt vom Himmel."
-      },
-      {
-       "de": "der Berg",
-       "im_text": "Bergen",
-       "erkl": "Er ist sehr hoch. Oben ist es oft kalt."
-      },
-      {
-       "de": "anders",
-       "im_text": "anders",
-       "erkl": "nicht gleich"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie warm ist es an Weihnachten vielleicht in Wien?",
-       "optionen": [
-        "minus 10 Grad",
-        "etwa 7 Grad",
-        "etwa 20 Grad"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "In Wien gibt es wahrscheinlich viel Schnee.",
-       "richtig": false,
-       "erkl": "In Wien regnet es vielleicht."
-      },
-      {
-       "typ": "rf",
-       "aussage": "In den Bergen gibt es sehr wahrscheinlich Schnee.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was heißt „weiße Weihnachten“?",
-       "loesung": "Am 24. Dezember liegt Schnee."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "sich etwas wünschen",
-         "etwas sehr gern haben wollen"
-        ],
-        [
-         "weiß",
-         "die Farbe von Schnee"
-        ],
-        [
-         "der Schnee",
-         "kleine weiße Flocken aus Eis; sie fallen im Winter vom Himmel"
-        ],
-        [
-         "wahrscheinlich",
-         "fast sicher, aber nicht ganz sicher"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Gegenteile",
-       "anweisung": "Schreib das Gegenteil.",
-       "items": [
-        {
-         "text": "warm – ___",
-         "loesung": [
-          "kalt"
-         ]
-        },
-        {
-         "text": "viel – ___",
-         "loesung": [
-          "wenig"
-         ]
-        },
-        {
-         "text": "weiß – ___",
-         "loesung": [
-          "schwarz"
-         ]
-        },
-        {
-         "text": "hoch – ___",
-         "loesung": [
-          "tief",
-          "niedrig"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Verb auf Position 2",
-       "anweisung": "Wähle die richtige Reihenfolge.",
-       "items": [
-        {
-         "text": "Am 24. Dezember … in Wien vielleicht.",
-         "optionen": [
-          "regnet es",
-          "es regnet"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "In den Bergen … sehr wahrscheinlich Schnee.",
-         "optionen": [
-          "es gibt",
-          "gibt es"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Als Erstes … ich aus dem Fenster.",
-         "optionen": [
-          "schaue",
-          "ich schaue"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "Nach einer Zeitangabe oder einem Adverb am Satzanfang steht das Verb auf Position 2, dann kommt das Subjekt."
-      }
-     ],
-     "diskussion": [
-      "Wie ist das Wetter bei dir zu Weihnachten?",
-      "Magst du Schnee? Warum (nicht)?"
      ]
     }
    ]
