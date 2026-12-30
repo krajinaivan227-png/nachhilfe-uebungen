@@ -429,6 +429,146 @@ window.HEFT = {
           muster: "Ich gebe viel Geld für Essen und Fußballtickets aus. Für Kleidung gebe ich kaum Geld aus. Jeden Monat spare ich ein bisschen, weil ich im Sommer reisen möchte. Wenn ich genug Geld habe, kaufe ich mir einen neuen Laptop. Ich möchte finanziell unabhängig sein und nicht von anderen Leuten abhängig sein."
         }
       ]
+    },
+    {
+      id: "2026-12-17",
+      titel: "Müde oder ermüdend? · war/waren · Skifahren und Körper",
+      vokabeln: [
+        { de: "ermüdend", en: "tiring", fr: "fatigant", beispiel: "Die lange Wanderung war sehr ermüdend." },
+        { de: "müde", en: "tired", fr: "fatigué", beispiel: "Nach dem Training bin ich immer müde." },
+        { de: "die Müdigkeit", en: "the tiredness", fr: "la fatigue", beispiel: "Gegen die Müdigkeit hilft ein kurzer Spaziergang." },
+        { de: "der Skistock (Schistock)", en: "the ski pole", fr: "le bâton de ski", beispiel: "Meine Skistöcke sind schwarz und orange." },
+        { de: "gesegnet", en: "blessed", fr: "béni", beispiel: "Du bist gesegnet, dass du in den Bergen lebst." },
+        { de: "der Segen", en: "the blessing", fr: "la bénédiction", beispiel: "Der Regen ist ein Segen für die Natur." },
+        { de: "das Gesicht", en: "the face", fr: "le visage", beispiel: "Ich wasche mir das Gesicht mit kaltem Wasser." },
+        { de: "zeigen", en: "to show", fr: "montrer", beispiel: "Ich kann es dir zeigen." },
+        { de: "der Bauch", en: "the belly, the stomach", fr: "le ventre", beispiel: "Ich habe zu viel gegessen, mein Bauch tut weh." },
+        { de: "Alle guten Dinge sind drei.", en: "Good things come in threes. / Third time's the charm.", fr: "Jamais deux sans trois.", beispiel: "Ich versuche es noch einmal. Alle guten Dinge sind drei!" }
+      ],
+      aufgaben: [
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ich habe schlecht geschlafen. Heute bin ich sehr ___.",
+          optionen: ["ermüdend", "müde", "die Müdigkeit"], richtig: 1,
+          regel: "müde = tired (so fühlt sich eine Person). ermüdend = tiring (so ist eine Sache)."
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Gestern ___ wir den ganzen Tag auf der Piste. (sein, Präteritum)",
+          antworten: ["waren"],
+          regel: "sein im Präteritum: ich war, du warst, er/sie/es war, wir waren, ihr wart, sie waren."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Die Sonne ist ___.",
+          optionen: ["orangen", "gelbe", "gelb"], richtig: 2,
+          regel: "Nach „sein“ hat das Adjektiv keine Endung: Die Sonne ist gelb. Aber: die gelbe Sonne."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Augen, Nase und Mund sind im ___.",
+          optionen: ["Gesicht", "Bauch", "Segen"], richtig: 0,
+          regel: "das Gesicht = the face, der Bauch = the belly."
+        },
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["ich", "war"], ["du", "warst"], ["wir", "waren"], ["ihr", "wart"]],
+          regel: "Achtung bei du und ihr: du warst (mit -st), ihr wart (nur mit -t)."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Der Weg auf den Berg war steil und sehr ___.",
+          optionen: ["müde", "gesegnet", "ermüdend"], richtig: 2,
+          regel: "Eine Sache (der Weg, die Arbeit) ist ermüdend. Danach ist die Person müde."
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Ich", "kann", "es", "dir", "zeigen"],
+          loesung: "Ich kann es dir zeigen",
+          regel: "Zwei Pronomen: zuerst Akkusativ (es), dann Dativ (dir). Der Infinitiv steht am Ende."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Kannst du ___ deine neuen Ski zeigen?",
+          optionen: ["mich", "mir", "ich"], richtig: 1,
+          regel: "zeigen + Dativ (Person) + Akkusativ (Sache): Ich zeige dir die Ski."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ein Skistock, zwei ___.",
+          antworten: ["Skistöcke", "Schistöcke"],
+          regel: "der Stock – die Stöcke (Umlaut + -e). In Österreich schreibt man oft auch „Schi“ statt „Ski“."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Das Nomen zu „müde“ heißt: die ___.",
+          antworten: ["Müdigkeit"],
+          regel: "müde → die Müdigkeit. Nomen auf -keit sind immer feminin."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "gesicht + massage: Welches Wort ist richtig?",
+          optionen: ["das Gesichtmassage", "die Gesichtsmassage", "das Gesichtsmassage"], richtig: 1,
+          regel: "das Gesicht + s + die Massage = die Gesichtsmassage. Das letzte Wort bestimmt den Artikel."
+        },
+        {
+          typ: "luecke", stufe: 3,
+          text: "Du bist gesegnet, ___ du so nah an den Bergen wohnst.",
+          antworten: ["dass", "weil"],
+          regel: "dass und weil leiten einen Nebensatz ein. Das Verb steht am Ende: …, dass du … wohnst."
+        },
+        {
+          typ: "mc", stufe: 3,
+          frage: "Du hast es schon zweimal versucht und versuchst es noch einmal. Was sagst du?",
+          optionen: ["Alle guten Dinge sind drei!", "Alle gute Dinge sind drei!", "Alles guten Dinge ist drei!"], richtig: 0,
+          regel: "Nach „alle“ endet das Adjektiv auf -en: alle guten Dinge."
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Skifahren ist teuer. Ich gebe im Winter viel Geld dafür ___.",
+          antworten: ["aus"],
+          regel: "Wiederholung (26.11.): ausgeben ist trennbar: Ich gebe Geld aus."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ich war so müde, ich konnte ___ die Augen offen halten.",
+          optionen: ["ähnlich", "abhängig", "kaum"], richtig: 2,
+          regel: "Wiederholung (26.11.): kaum = fast gar nicht (hardly)."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Beim Skifahren ist man abhängig ___ Wetter.",
+          antworten: ["vom", "von dem"],
+          regel: "Wiederholung (26.11.): abhängig von + Dativ. von + dem = vom."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Wenn das Wetter schön ist, ___ in die Berge.",
+          optionen: ["fahren wir", "wir fahren"], richtig: 0,
+          regel: "Wiederholung (18.11.): Nach dem wenn-Satz kommt sofort das Verb: …, fahren wir …"
+        },
+        {
+          typ: "zuordnen", stufe: 2,
+          paare: [["vorbereitet", "Man hat alles geplant und dabei."], ["besorgt", "Man macht sich Sorgen."], ["unabhängig", "Man braucht keine Hilfe von anderen."], ["ähnlich", "Es ist fast gleich."]],
+          regel: "Wiederholung (18.11. und 26.11.): Adjektive auf Deutsch erklären."
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Erzähle von einem ermüdenden Tag, zum Beispiel beim Skifahren, beim Wandern oder bei der Arbeit. Wo warst du? Wie war das Wetter? Warum warst du müde? Sprich 5–6 Sätze. Nimm dich auf und höre dich an.",
+          hinweis: "Zum Beispiel: Letzten Winter war ich in den Bergen. Das Wetter war ... Der Tag war ermüdend, weil ... Am Abend waren wir alle ..."
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Schreibe 5–6 Sätze über einen Tag im Schnee oder in der Natur. Benutze „war/waren“ und mindestens drei neue Wörter aus dieser Stunde.",
+          checkliste: [
+            "Ich habe „war“ und „waren“ richtig benutzt.",
+            "Ich habe „müde“ für Personen und „ermüdend“ für Sachen benutzt.",
+            "Ich habe mindestens drei neue Wörter benutzt (Skistöcke, Gesicht, zeigen, gesegnet ...).",
+            "Nomen schreibe ich groß, jeder Satz endet mit einem Punkt."
+          ],
+          muster: "Letzten Samstag war ich mit Freunden Ski fahren. Das Wetter war perfekt und die Sonne war warm im Gesicht. Ein Freund hat mir eine neue Piste gezeigt. Sie war sehr steil und ermüdend. Am Abend waren wir alle müde, aber glücklich. Wir sind gesegnet, dass wir so schöne Berge haben."
+        }
+      ]
     }
   ]
 };
