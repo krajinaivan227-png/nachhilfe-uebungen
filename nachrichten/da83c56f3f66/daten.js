@@ -4,6 +4,796 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-30",
+   "nachrichten": [
+    {
+     "kategorie": "Geld",
+     "titel": "25 Jahre Euro: Bargeld bleibt beliebt",
+     "text": "Am 1. Jänner haben die Euro-Münzen und Euro-Scheine Geburtstag. Es gibt sie seit genau 25 Jahren. Am Anfang haben zwölf Länder mitgemacht, heute sind es 21. Rund 358 Millionen Menschen bezahlen mit dem Euro.\n\nDas ist praktisch: In Italien oder Spanien muss man kein Geld wechseln. Viele Leute zahlen heute mit Karte oder Handy. Trotzdem ist Bargeld in Österreich sehr beliebt. In einer Umfrage haben 94 Prozent gesagt, dass sie das Bargeld behalten möchten.",
+     "vokabeln": [
+      {
+       "de": "das Bargeld",
+       "im_text": "Bargeld",
+       "erkl": "Münzen und Scheine"
+      },
+      {
+       "de": "mitmachen",
+       "im_text": "mitgemacht",
+       "erkl": "bei etwas dabei sein"
+      },
+      {
+       "de": "praktisch",
+       "im_text": "praktisch",
+       "erkl": "Es macht das Leben einfacher."
+      },
+      {
+       "de": "wechseln",
+       "im_text": "wechseln",
+       "erkl": "Dollar geben und Euro bekommen"
+      },
+      {
+       "de": "beliebt",
+       "im_text": "beliebt",
+       "erkl": "Viele Leute mögen es."
+      },
+      {
+       "de": "die Umfrage",
+       "im_text": "Umfrage",
+       "erkl": "Man fragt viele Leute nach ihrer Meinung."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele Länder haben heute den Euro?",
+       "optionen": [
+        "12",
+        "21",
+        "25"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "In Spanien muss man Euro wechseln.",
+       "richtig": false,
+       "erkl": "In Spanien bezahlt man auch mit dem Euro."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Am Anfang waren es zwölf Länder.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was möchten 94 Prozent behalten?",
+       "loesung": "das Bargeld"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "dass-Sätze",
+       "anweisung": "Mach einen dass-Satz. Schreib die letzten zwei Wörter.",
+       "items": [
+        {
+         "text": "Bargeld ist praktisch. → Ich glaube, dass Bargeld ___.",
+         "loesung": [
+          "praktisch ist"
+         ]
+        },
+        {
+         "text": "Der Euro hat Geburtstag. → Ich weiß, dass der Euro ___.",
+         "loesung": [
+          "Geburtstag hat"
+         ]
+        },
+        {
+         "text": "Viele Kunden zahlen bar. → Er sagt, dass viele Kunden ___.",
+         "loesung": [
+          "bar zahlen"
+         ]
+        }
+       ],
+       "regel": "Im dass-Satz steht das Verb am Ende."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (10.12.): deshalb",
+       "anweisung": "Schreib das Verb in der richtigen Form.",
+       "items": [
+        {
+         "text": "Ich habe kein Bargeld. Deshalb ___ ich mit Karte. (bezahlen)",
+         "loesung": [
+          "bezahle"
+         ]
+        },
+        {
+         "text": "Der Laden nimmt keine Karten. Deshalb ___ wir Bargeld. (brauchen)",
+         "loesung": [
+          "brauchen"
+         ]
+        },
+        {
+         "text": "Sie fährt in die USA. Deshalb ___ sie Geld. (wechseln)",
+         "loesung": [
+          "wechselt"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (10.12.): Nach „deshalb“ kommt sofort das Verb."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Bargeld",
+         "Münzen und Scheine"
+        ],
+        [
+         "mitmachen",
+         "bei etwas dabei sein"
+        ],
+        [
+         "praktisch",
+         "Es macht das Leben einfacher."
+        ],
+        [
+         "wechseln",
+         "Dollar geben und Euro bekommen"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Bezahlst du lieber bar oder mit Karte? Warum?",
+      "Wie bezahlen die Leute in den USA?",
+      "Wie bezahlen deine Kunden bei der Arbeit?"
+     ]
+    },
+    {
+     "kategorie": "Sport",
+     "titel": "Skispringen: Sieg für Norwegen",
+     "text": "Am Dienstag hat in Oberstdorf in Deutschland die Vierschanzentournee der Männer begonnen. Das sind vier große Skispringen in Deutschland und Österreich. Marius Lindvik aus Norwegen hat das erste Springen gewonnen. Er ist 137 Meter weit gesprungen.\n\nDomen Prevc aus Slowenien ist Zweiter geworden. Auch Österreich hat gefeiert, weil Stephan Embacher auf Platz drei ist. Für das deutsche Team war es ein schlechter Tag. Der beste Deutsche ist nur auf Platz 16 gekommen.",
+     "vokabeln": [
+      {
+       "de": "beginnen",
+       "im_text": "begonnen",
+       "erkl": "anfangen, starten"
+      },
+      {
+       "de": "gewinnen",
+       "im_text": "gewonnen",
+       "erkl": "Erster werden"
+      },
+      {
+       "de": "springen",
+       "im_text": "gesprungen",
+       "erkl": "mit den Beinen in die Luft gehen"
+      },
+      {
+       "de": "weit",
+       "im_text": "weit",
+       "erkl": "nicht nah"
+      },
+      {
+       "de": "feiern",
+       "im_text": "gefeiert",
+       "erkl": "eine Party machen, weil etwas Schönes passiert ist"
+      },
+      {
+       "de": "schlecht",
+       "im_text": "schlechter",
+       "erkl": "nicht gut"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer ist Zweiter geworden?",
+       "optionen": [
+        "Stephan Embacher",
+        "Marius Lindvik",
+        "Domen Prevc"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Lindvik ist 137 Meter weit gesprungen.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das deutsche Team war sehr gut.",
+       "richtig": false,
+       "erkl": "Der beste Deutsche ist nur auf Platz 16 gekommen."
+      },
+      {
+       "typ": "offen",
+       "frage": "Warum hat Österreich gefeiert?",
+       "loesung": "Stephan Embacher ist auf Platz drei."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Dann",
+          "Lindvik",
+          "ist",
+          "sehr",
+          "weit",
+          "gesprungen."
+         ],
+         "fehler": 2,
+         "korrektur": "Dann ist Lindvik sehr weit gesprungen.",
+         "erkl": "Nach „dann“ kommt sofort das Verb."
+        },
+        {
+         "woerter": [
+          "Hoffentlich",
+          "Österreich",
+          "gewinnt",
+          "das",
+          "nächste",
+          "Springen."
+         ],
+         "fehler": 2,
+         "korrektur": "Hoffentlich gewinnt Österreich das nächste Springen.",
+         "erkl": "Nach „hoffentlich“ kommt sofort das Verb."
+        },
+        {
+         "woerter": [
+          "Ab",
+          "sofort",
+          "ich",
+          "trainiere",
+          "jeden",
+          "Tag."
+         ],
+         "fehler": 3,
+         "korrektur": "Ab sofort trainiere ich jeden Tag.",
+         "erkl": "Nach „ab sofort“ kommt sofort das Verb."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "um … zu",
+       "anweisung": "Schreib das Verb mit „zu“.",
+       "items": [
+        {
+         "text": "Er trainiert viel, um ___. (gewinnen)",
+         "loesung": [
+          "zu gewinnen"
+         ]
+        },
+        {
+         "text": "Die Fans fahren nach Oberstdorf, um das Springen ___. (sehen)",
+         "loesung": [
+          "zu sehen"
+         ]
+        },
+        {
+         "text": "Er isst wenig, um leicht ___. (bleiben)",
+         "loesung": [
+          "zu bleiben"
+         ]
+        }
+       ],
+       "regel": "um … zu + Infinitiv: Das ist das Ziel."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "beginnen",
+         "anfangen, starten"
+        ],
+        [
+         "gewinnen",
+         "Erster werden"
+        ],
+        [
+         "springen",
+         "mit den Beinen in die Luft gehen"
+        ],
+        [
+         "weit",
+         "nicht nah"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welchen Wintersport findest du spannend?",
+      "Hast du Angst, wenn du hoch oben stehst?"
+     ]
+    },
+    {
+     "kategorie": "Fußball",
+     "titel": "Leeds gewinnt 5:0 in Hull",
+     "text": "Leeds United hat am Dienstag in Hull sehr gut gespielt und 5:0 gewonnen. Schon am Anfang hat Leeds einen Elfmeter bekommen. Calvert-Lewin hat das Tor getroffen. In der Pause war es 3:0.\n\nSpäter ist Anton Stach aus Deutschland ins Spiel gekommen. Er hat noch zwei schöne Tore gemacht. Bei Hull haben mehr als zehn Spieler gefehlt. In dieser Saison hat Hull in der Liga zum ersten Mal zu Hause verloren.",
+     "vokabeln": [
+      {
+       "de": "der Elfmeter",
+       "im_text": "Elfmeter",
+       "erkl": "ein Schuss aus elf Metern nach einem Foul oder Handspiel"
+      },
+      {
+       "de": "treffen",
+       "im_text": "getroffen",
+       "erkl": "den Ball ins Tor schießen"
+      },
+      {
+       "de": "fehlen",
+       "im_text": "gefehlt",
+       "erkl": "nicht da sein"
+      },
+      {
+       "de": "die Saison",
+       "im_text": "Saison",
+       "erkl": "das Fußballjahr"
+      },
+      {
+       "de": "verlieren",
+       "im_text": "verloren",
+       "erkl": "nicht gewinnen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie war es in der Pause?",
+       "optionen": [
+        "3:0 für Leeds",
+        "0:0",
+        "5:0 für Leeds"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Anton Stach hat zwei Tore gemacht.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Bei Hull waren alle Spieler da.",
+       "richtig": false,
+       "erkl": "Mehr als zehn Spieler haben gefehlt."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was hat Leeds schon am Anfang bekommen?",
+       "loesung": "einen Elfmeter"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (10.12.): Fußball",
+       "anweisung": "Schreib das passende Wort: Mannschaft, Halbfinale, Tor, spannend.",
+       "items": [
+        {
+         "text": "Stach hat das ___ getroffen.",
+         "loesung": [
+          "Tor"
+         ]
+        },
+        {
+         "text": "Leeds ist eine gute ___.",
+         "loesung": [
+          "Mannschaft"
+         ]
+        },
+        {
+         "text": "Vor dem Finale kommt das ___.",
+         "loesung": [
+          "Halbfinale"
+         ]
+        },
+        {
+         "text": "Ein 5:0 ist am Ende nicht mehr ___.",
+         "loesung": [
+          "spannend"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (10.12.): die Mannschaft, das Tor treffen, das Halbfinale, spannend"
+      },
+      {
+       "typ": "eingabe",
+       "titel": "dass-Sätze",
+       "anweisung": "Mach einen dass-Satz. Schreib die letzten zwei Wörter.",
+       "items": [
+        {
+         "text": "Leeds hat gewonnen. → Ich habe gehört, dass Leeds ___.",
+         "loesung": [
+          "gewonnen hat"
+         ]
+        },
+        {
+         "text": "Stach ist gut. → Ich finde, dass Stach ___.",
+         "loesung": [
+          "gut ist"
+         ]
+        },
+        {
+         "text": "Arsenal kann gewinnen. → Ich hoffe, dass Arsenal ___.",
+         "loesung": [
+          "gewinnen kann"
+         ]
+        }
+       ],
+       "regel": "Im dass-Satz steht das konjugierte Verb am Ende."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Elfmeter",
+         "ein Schuss aus elf Metern nach einem Foul oder Handspiel"
+        ],
+        [
+         "treffen",
+         "den Ball ins Tor schießen"
+        ],
+        [
+         "fehlen",
+         "nicht da sein"
+        ],
+        [
+         "die Saison",
+         "das Fußballjahr"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welche Mannschaft ist im Moment die beste in England?",
+      "Hast du schon einmal ein Spiel im Stadion gesehen?"
+     ]
+    },
+    {
+     "kategorie": "USA",
+     "titel": "Boston: Hausboot landet am Flughafen",
+     "text": "Am Montag hat es in Boston einen starken Sturm gegeben. In einem Hafen hat der Wind ein Hausboot losgerissen. Ein Hausboot ist ein Haus auf dem Wasser. Dieses Boot hat sogar zwei Stockwerke.\n\nEs ist mehr als einen Kilometer durch das Wasser getrieben. Dann ist es am Flughafen direkt neben einer Startbahn liegen geblieben. Zum Glück war niemand im Boot. Der Flughafen sagt, dass das Boot die Flugzeuge nicht gestört hat.",
+     "vokabeln": [
+      {
+       "de": "der Sturm",
+       "im_text": "Sturm",
+       "erkl": "sehr starker Wind"
+      },
+      {
+       "de": "der Hafen",
+       "im_text": "Hafen",
+       "erkl": "Dort liegen Schiffe und Boote."
+      },
+      {
+       "de": "das Stockwerk",
+       "im_text": "Stockwerke",
+       "erkl": "eine Etage in einem Haus"
+      },
+      {
+       "de": "die Startbahn",
+       "im_text": "Startbahn",
+       "erkl": "die lange Straße für Flugzeuge"
+      },
+      {
+       "de": "zum Glück",
+       "im_text": "Zum Glück",
+       "erkl": "Es ist gut, dass es so ist."
+      },
+      {
+       "de": "niemand",
+       "im_text": "niemand",
+       "erkl": "keine Person"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo ist das Boot liegen geblieben?",
+       "optionen": [
+        "am Strand",
+        "am Flughafen",
+        "auf einer Straße"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Hausboot hat zwei Stockwerke.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Im Boot waren zwei Personen.",
+       "richtig": false,
+       "erkl": "Niemand war im Boot."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was hat das Boot losgerissen?",
+       "loesung": "der Wind"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Am",
+          "Montag",
+          "der",
+          "Sturm",
+          "war",
+          "sehr",
+          "stark."
+         ],
+         "fehler": 4,
+         "korrektur": "Am Montag war der Sturm sehr stark.",
+         "erkl": "Nach „am Montag“ kommt sofort das Verb."
+        },
+        {
+         "woerter": [
+          "Zum",
+          "Glück",
+          "das",
+          "Boot",
+          "war",
+          "leer."
+         ],
+         "fehler": 4,
+         "korrektur": "Zum Glück war das Boot leer.",
+         "erkl": "Nach „zum Glück“ kommt sofort das Verb."
+        },
+        {
+         "woerter": [
+          "Danach",
+          "die",
+          "Polizei",
+          "hat",
+          "das",
+          "Boot",
+          "gesehen."
+         ],
+         "fehler": 3,
+         "korrektur": "Danach hat die Polizei das Boot gesehen.",
+         "erkl": "Nach „danach“ kommt sofort das Verb."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (24.12.): kaputt und laut",
+       "anweisung": "Schreib das passende Wort: kaputt, Geräusch, gespeichert.",
+       "items": [
+        {
+         "text": "Der Sturm macht ein lautes ___.",
+         "loesung": [
+          "Geräusch"
+         ]
+        },
+        {
+         "text": "Nach dem Sturm sind viele Dinge ___.",
+         "loesung": [
+          "kaputt"
+         ]
+        },
+        {
+         "text": "Ich habe das Foto vom Boot auf dem Handy ___.",
+         "loesung": [
+          "gespeichert"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (24.12.): das Geräusch, kaputt, speichern → gespeichert"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Sturm",
+         "sehr starker Wind"
+        ],
+        [
+         "der Hafen",
+         "Dort liegen Schiffe und Boote."
+        ],
+        [
+         "das Stockwerk",
+         "eine Etage in einem Haus"
+        ],
+        [
+         "die Startbahn",
+         "die lange Straße für Flugzeuge"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Möchtest du in einem Hausboot wohnen? Warum (nicht)?",
+      "Warst du schon einmal in einem starken Sturm?",
+      "Welche Stadt in den USA magst du am liebsten?"
+     ]
+    },
+    {
+     "kategorie": "Mode",
+     "titel": "Gucci: Chef nennt Kunden „Verrückte“",
+     "text": "Luca de Meo ist der Chef der Firma Kering. Zu dieser Firma gehört auch die Marke Gucci. Jetzt hat er großen Ärger. In einem Video spricht er mit den Mitarbeitern über sehr reiche Kunden. Er nennt sie „Verrückte“, weil sie bis zu 100.000 Euro im Jahr ausgeben.\n\nDie Firma sagt, dass diese Sätze allein ein falsches Bild zeigen. Aber viele finden die Worte nicht nett. Auch an der Börse gab es Probleme: Die Aktie von Kering ist gefallen.",
+     "vokabeln": [
+      {
+       "de": "die Marke",
+       "im_text": "Marke",
+       "erkl": "der Name von einem Produkt, zum Beispiel Nike"
+      },
+      {
+       "de": "der Ärger",
+       "im_text": "Ärger",
+       "erkl": "Probleme, weil jemand böse ist"
+      },
+      {
+       "de": "der Mitarbeiter",
+       "im_text": "Mitarbeitern",
+       "erkl": "Er arbeitet in einer Firma."
+      },
+      {
+       "de": "verrückt",
+       "im_text": "Verrückte",
+       "erkl": "gar nicht normal"
+      },
+      {
+       "de": "ausgeben",
+       "im_text": "ausgeben",
+       "erkl": "mit Geld bezahlen"
+      },
+      {
+       "de": "die Aktie",
+       "im_text": "Aktie",
+       "erkl": "ein kleiner Teil von einer Firma"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wen nennt der Chef „Verrückte“?",
+       "optionen": [
+        "die Mitarbeiter",
+        "die Verkäufer",
+        "sehr reiche Kunden"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Gucci gehört zu Kering.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Aktie ist gestiegen.",
+       "richtig": false,
+       "erkl": "Die Aktie ist gefallen."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie viel geben manche Kunden im Jahr aus?",
+       "loesung": "bis zu 100.000 Euro"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "um … zu",
+       "anweisung": "Schreib das Verb mit „zu“.",
+       "items": [
+        {
+         "text": "Sie geht ins Geschäft, um eine Tasche ___. (kaufen)",
+         "loesung": [
+          "zu kaufen"
+         ]
+        },
+        {
+         "text": "Er arbeitet viel, um mehr Geld ___. (verdienen)",
+         "loesung": [
+          "zu verdienen"
+         ]
+        },
+        {
+         "text": "Ich rufe den Kunden an, um ihm ___. (helfen)",
+         "loesung": [
+          "zu helfen"
+         ]
+        }
+       ],
+       "regel": "um … zu + Infinitiv: Das ist das Ziel."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wiederholung (17.12.): welcher, welches, welche",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "… Marke magst du?",
+         "optionen": [
+          "Welcher",
+          "Welche",
+          "Welches"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "In … Geschäft hast du das gekauft?",
+         "optionen": [
+          "welchem",
+          "welche",
+          "welcher"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "… Pullover ist neu?",
+         "optionen": [
+          "Welches",
+          "Welche",
+          "Welcher"
+         ],
+         "richtig": 2
+        }
+       ],
+       "regel": "Wiederholung (17.12.): der → welcher, die → welche, das → welches. In welchem Geschäft?"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Marke",
+         "der Name von einem Produkt, zum Beispiel Nike"
+        ],
+        [
+         "der Ärger",
+         "Probleme, weil jemand böse ist"
+        ],
+        [
+         "der Mitarbeiter",
+         "Er arbeitet in einer Firma."
+        ],
+        [
+         "verrückt",
+         "gar nicht normal"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welche Marken magst du? Warum?",
+      "Was machst du, wenn ein Kunde nicht nett ist?",
+      "Wie viel Geld ist zu viel für eine Tasche?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-29",
    "nachrichten": [
     {

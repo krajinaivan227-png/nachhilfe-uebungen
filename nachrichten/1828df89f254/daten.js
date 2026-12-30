@@ -4,6 +4,828 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-30",
+   "nachrichten": [
+    {
+     "kategorie": "Geld",
+     "titel": "Der Euro hat Geburtstag",
+     "text": "Am 1. Jänner hat der Euro Geburtstag. Seit 25 Jahren gibt es die Münzen und Scheine! Am Anfang waren es zwölf Länder. Heute sind es 21 Länder.\n\nViele Leute bezahlen jetzt mit Karte oder Handy. Aber in Österreich ist Bargeld sehr beliebt. In einer Umfrage sagen 94 Prozent: Wir möchten das Bargeld behalten!",
+     "vokabeln": [
+      {
+       "de": "die Münze",
+       "im_text": "Münzen",
+       "erkl": "rundes Geld aus Metall"
+      },
+      {
+       "de": "der Schein",
+       "im_text": "Scheine",
+       "erkl": "Geld aus Papier"
+      },
+      {
+       "de": "das Bargeld",
+       "im_text": "Bargeld",
+       "erkl": "Münzen und Scheine zusammen"
+      },
+      {
+       "de": "beliebt",
+       "im_text": "beliebt",
+       "erkl": "Viele Leute mögen es."
+      },
+      {
+       "de": "die Umfrage",
+       "im_text": "Umfrage",
+       "erkl": "Man fragt viele Leute nach ihrer Meinung."
+      },
+      {
+       "de": "behalten",
+       "im_text": "behalten",
+       "erkl": "etwas nicht weggeben"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie viele Länder haben heute den Euro?",
+       "optionen": [
+        "12",
+        "25",
+        "21"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "In Österreich mögen viele Leute Bargeld.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Münzen und Scheine gibt es seit zehn Jahren.",
+       "richtig": false,
+       "erkl": "Es gibt sie seit 25 Jahren."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wann hat der Euro Geburtstag?",
+       "loesung": "am 1. Jänner"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Wiederholung (12.12.): Geld",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Eine … ist rund.",
+         "optionen": [
+          "Regel",
+          "Münze",
+          "Karte"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ich bezahle mit einem … .",
+         "optionen": [
+          "Schein",
+          "Land",
+          "Geschäft"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich kaufe Lego im … .",
+         "optionen": [
+          "Schein",
+          "Geld",
+          "Geschäft"
+         ],
+         "richtig": 2
+        }
+       ],
+       "regel": "Wiederholung (12.12.): die Münze, der Schein, das Geschäft"
+      },
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Heute",
+          "ich",
+          "bezahle",
+          "mit",
+          "Karte."
+         ],
+         "fehler": 2,
+         "korrektur": "Heute bezahle ich mit Karte.",
+         "erkl": "Nach „heute“ kommt sofort das Verb."
+        },
+        {
+         "woerter": [
+          "Am",
+          "Samstag",
+          "wir",
+          "gehen",
+          "ins",
+          "Geschäft."
+         ],
+         "fehler": 3,
+         "korrektur": "Am Samstag gehen wir ins Geschäft.",
+         "erkl": "Nach „am Samstag“ kommt sofort das Verb."
+        },
+        {
+         "woerter": [
+          "Als",
+          "Erstes",
+          "ich",
+          "kaufe",
+          "Brot."
+         ],
+         "fehler": 3,
+         "korrektur": "Als Erstes kaufe ich Brot.",
+         "erkl": "Nach „als Erstes“ kommt sofort das Verb."
+        }
+       ]
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Münze",
+         "rundes Geld aus Metall"
+        ],
+        [
+         "der Schein",
+         "Geld aus Papier"
+        ],
+        [
+         "das Bargeld",
+         "Münzen und Scheine zusammen"
+        ],
+        [
+         "beliebt",
+         "Viele Leute mögen es."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Bezahlst du mit Bargeld, mit Karte oder mit dem Handy?",
+      "Was hast du zuletzt gekauft?"
+     ]
+    },
+    {
+     "kategorie": "Sport",
+     "titel": "Skispringen: 137 Meter weit!",
+     "text": "Am Dienstag war in Oberstdorf in Deutschland ein großes Skispringen. Marius Lindvik aus Norwegen hat gewonnen. Er ist 137 Meter weit gesprungen! Domen Prevc aus Slowenien ist Zweiter.\n\nAuch Österreich freut sich: Stephan Embacher ist auf Platz drei. Für Deutschland war der Tag nicht gut. Der beste Deutsche ist nur auf Platz 16.",
+     "vokabeln": [
+      {
+       "de": "gewinnen",
+       "im_text": "gewonnen",
+       "erkl": "Erster sein"
+      },
+      {
+       "de": "weit",
+       "im_text": "weit",
+       "erkl": "nicht nah"
+      },
+      {
+       "de": "springen",
+       "im_text": "gesprungen",
+       "erkl": "Man macht das mit den Beinen und ist kurz in der Luft."
+      },
+      {
+       "de": "sich freuen",
+       "im_text": "freut sich",
+       "erkl": "glücklich sein"
+      },
+      {
+       "de": "der Platz",
+       "im_text": "Platz",
+       "erkl": "Nummer eins, zwei oder drei im Sport"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Woher kommt Marius Lindvik?",
+       "optionen": [
+        "aus Norwegen",
+        "aus Österreich",
+        "aus Slowenien"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Stephan Embacher ist auf Platz drei.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Ein Deutscher hat gewonnen.",
+       "richtig": false,
+       "erkl": "Der beste Deutsche ist auf Platz 16."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie weit ist Lindvik gesprungen?",
+       "loesung": "137 Meter"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt: hat oder ist?",
+       "anweisung": "Schreib: hat oder ist.",
+       "items": [
+        {
+         "text": "Lindvik ___ gewonnen.",
+         "loesung": [
+          "hat"
+         ]
+        },
+        {
+         "text": "Er ___ sehr weit gesprungen.",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Mein Freund ___ das Springen gesehen.",
+         "loesung": [
+          "hat"
+         ]
+        },
+        {
+         "text": "Er ___ nach Oberstdorf gefahren.",
+         "loesung": [
+          "ist"
+         ]
+        }
+       ],
+       "regel": "springen, fahren, gehen → sein. gewinnen, sehen → haben."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Uhrzeit",
+       "anweisung": "Schreib die Uhrzeit mit Zahlen, zum Beispiel 8:15.",
+       "items": [
+        {
+         "text": "Das Springen beginnt um halb fünf am Nachmittag: ___ Uhr",
+         "loesung": [
+          "16:30",
+          "16.30",
+          "4:30",
+          "4.30"
+         ]
+        },
+        {
+         "text": "Ich mache den Fernseher um Viertel nach vier am Nachmittag an: ___ Uhr",
+         "loesung": [
+          "16:15",
+          "16.15",
+          "4:15",
+          "4.15"
+         ]
+        },
+        {
+         "text": "Wir essen um Viertel vor sieben am Abend: ___ Uhr",
+         "loesung": [
+          "18:45",
+          "18.45",
+          "6:45",
+          "6.45"
+         ]
+        }
+       ],
+       "regel": "halb fünf = 16:30. Viertel nach vier = 16:15. Viertel vor sieben = 18:45."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "gewinnen",
+         "Erster sein"
+        ],
+        [
+         "weit",
+         "nicht nah"
+        ],
+        [
+         "springen",
+         "Man macht das mit den Beinen und ist kurz in der Luft."
+        ],
+        [
+         "sich freuen",
+         "glücklich sein"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welchen Sport siehst du gern im Fernsehen?",
+      "Möchtest du einmal Skispringen probieren?"
+     ]
+    },
+    {
+     "kategorie": "Fußball",
+     "titel": "Fünf Tore für Leeds",
+     "text": "Leeds United hat am Dienstag in Hull gespielt und 5:0 gewonnen. Schon nach fünf Minuten hat Leeds ein Tor gemacht. In der Pause war es 3:0.\n\nIn der zweiten Halbzeit ist Anton Stach auf das Feld gekommen. Er kommt aus Deutschland. Er hat noch zwei Tore gemacht! Bei Hull waren viele Spieler nicht dabei.",
+     "vokabeln": [
+      {
+       "de": "das Tor",
+       "im_text": "Tor",
+       "erkl": "Der Ball ist im Netz."
+      },
+      {
+       "de": "die Pause",
+       "im_text": "Pause",
+       "erkl": "Man spielt kurz nicht und ruht sich aus."
+      },
+      {
+       "de": "die Halbzeit",
+       "im_text": "Halbzeit",
+       "erkl": "45 Minuten im Fußball"
+      },
+      {
+       "de": "das Feld",
+       "im_text": "Feld",
+       "erkl": "Dort spielt man Fußball."
+      },
+      {
+       "de": "dabei sein",
+       "im_text": "dabei",
+       "erkl": "auch da sein und mitmachen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie war das Ergebnis?",
+       "optionen": [
+        "3:0",
+        "5:0",
+        "2:5"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Anton Stach kommt aus Deutschland.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "In der Pause war es 0:0.",
+       "richtig": false,
+       "erkl": "In der Pause war es 3:0."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie viele Tore hat Anton Stach gemacht?",
+       "loesung": "zwei Tore"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Schreib das Verb im Perfekt.",
+       "items": [
+        {
+         "text": "Leeds hat gut ___. (spielen)",
+         "loesung": [
+          "gespielt"
+         ]
+        },
+        {
+         "text": "Stach hat zwei Tore ___. (machen)",
+         "loesung": [
+          "gemacht"
+         ]
+        },
+        {
+         "text": "Er ist auf das Feld ___. (kommen)",
+         "loesung": [
+          "gekommen"
+         ]
+        },
+        {
+         "text": "Leeds hat ___. (gewinnen)",
+         "loesung": [
+          "gewonnen"
+         ]
+        }
+       ],
+       "regel": "spielen → gespielt, machen → gemacht, kommen → gekommen, gewinnen → gewonnen"
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wiederholung (05.12.): Uhr oder Stunde?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Das Spiel beginnt um 20 … .",
+         "optionen": [
+          "Stunden",
+          "Uhr"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Das Spiel dauert fast zwei … .",
+         "optionen": [
+          "Stunden",
+          "Uhr"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ich spiele eine … FIFA.",
+         "optionen": [
+          "Uhr",
+          "Stunde"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Um 22 … gehe ich ins Bett.",
+         "optionen": [
+          "Uhr",
+          "Stunden"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Wiederholung (05.12.): um 20 Uhr = Zeitpunkt. zwei Stunden = wie lange?"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Tor",
+         "Der Ball ist im Netz."
+        ],
+        [
+         "die Pause",
+         "Man spielt kurz nicht und ruht sich aus."
+        ],
+        [
+         "die Halbzeit",
+         "45 Minuten im Fußball"
+        ],
+        [
+         "das Feld",
+         "Dort spielt man Fußball."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Wie heißt deine Lieblingsmannschaft?",
+      "Wer ist jetzt dein bester Spieler in FIFA?"
+     ]
+    },
+    {
+     "kategorie": "Flughafen",
+     "titel": "Ein Haus schwimmt zum Flughafen",
+     "text": "In Boston in den USA war am Montag ein starker Sturm. Im Hafen war ein Hausboot. Das ist ein Haus auf dem Wasser. Der Wind hat das Boot mehr als einen Kilometer weit getrieben!\n\nDann war es am Flughafen, direkt neben den Flugzeugen. Zum Glück war niemand im Boot. Die Flugzeuge sind normal geflogen.",
+     "vokabeln": [
+      {
+       "de": "der Sturm",
+       "im_text": "Sturm",
+       "erkl": "sehr viel Wind"
+      },
+      {
+       "de": "der Hafen",
+       "im_text": "Hafen",
+       "erkl": "Dort sind viele Schiffe."
+      },
+      {
+       "de": "das Boot",
+       "im_text": "Boot",
+       "erkl": "ein kleines Schiff"
+      },
+      {
+       "de": "der Flughafen",
+       "im_text": "Flughafen",
+       "erkl": "Dort starten und landen Flugzeuge."
+      },
+      {
+       "de": "niemand",
+       "im_text": "niemand",
+       "erkl": "keine Person"
+      },
+      {
+       "de": "fliegen",
+       "im_text": "geflogen",
+       "erkl": "in der Luft reisen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was war im Hafen?",
+       "optionen": [
+        "ein Hausboot",
+        "ein Flugzeug",
+        "ein Auto"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Im Boot waren viele Menschen.",
+       "richtig": false,
+       "erkl": "Niemand war im Boot."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Flugzeuge sind normal geflogen.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "In welcher Stadt war der Sturm?",
+       "loesung": "in Boston"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Schreib: hat, ist, habe oder bin.",
+       "items": [
+        {
+         "text": "Das Flugzeug ___ um 9 Uhr geflogen.",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Der Pilot ___ das Boot gesehen.",
+         "loesung": [
+          "hat"
+         ]
+        },
+        {
+         "text": "Ich ___ zum Flughafen gefahren.",
+         "loesung": [
+          "bin"
+         ]
+        },
+        {
+         "text": "Ich ___ ein Foto gemacht.",
+         "loesung": [
+          "habe"
+         ]
+        }
+       ],
+       "regel": "fliegen, fahren → sein. sehen, machen → haben."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Am",
+          "Montag",
+          "der",
+          "Wind",
+          "war",
+          "sehr",
+          "stark."
+         ],
+         "fehler": 4,
+         "korrektur": "Am Montag war der Wind sehr stark.",
+         "erkl": "Nach „am Montag“ kommt sofort das Verb."
+        },
+        {
+         "woerter": [
+          "Nach",
+          "dem",
+          "Unterricht",
+          "ich",
+          "gehe",
+          "nach",
+          "Hause."
+         ],
+         "fehler": 4,
+         "korrektur": "Nach dem Unterricht gehe ich nach Hause.",
+         "erkl": "Nach „nach dem Unterricht“ kommt sofort das Verb."
+        },
+        {
+         "woerter": [
+          "Jetzt",
+          "das",
+          "Boot",
+          "ist",
+          "am",
+          "Flughafen."
+         ],
+         "fehler": 3,
+         "korrektur": "Jetzt ist das Boot am Flughafen.",
+         "erkl": "Nach „jetzt“ kommt sofort das Verb."
+        }
+       ]
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Sturm",
+         "sehr viel Wind"
+        ],
+        [
+         "der Hafen",
+         "Dort sind viele Schiffe."
+        ],
+        [
+         "das Boot",
+         "ein kleines Schiff"
+        ],
+        [
+         "der Flughafen",
+         "Dort starten und landen Flugzeuge."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Möchtest du in einem Hausboot wohnen?",
+      "Was macht ein Pilot bei Sturm?"
+     ]
+    },
+    {
+     "kategorie": "Wissenschaft",
+     "titel": "Ein riesiges Auge für den Himmel",
+     "text": "In Chile baut man ein riesiges Teleskop. Es steht auf einem Berg in der Wüste. Der Spiegel ist 39 Meter groß! Ab 2030 kann man damit sehr weit in den Himmel sehen.\n\nEine Kamera für das Teleskop ist jetzt in Deutschland. Sie hat im Labor zum ersten Mal Licht gesehen. Auch Österreich hat geholfen.",
+     "vokabeln": [
+      {
+       "de": "riesig",
+       "im_text": "riesiges",
+       "erkl": "sehr, sehr groß"
+      },
+      {
+       "de": "die Wüste",
+       "im_text": "Wüste",
+       "erkl": "Dort gibt es fast kein Wasser."
+      },
+      {
+       "de": "der Spiegel",
+       "im_text": "Spiegel",
+       "erkl": "Darin sieht man sein Gesicht."
+      },
+      {
+       "de": "der Himmel",
+       "im_text": "Himmel",
+       "erkl": "Dort sieht man die Sonne und die Sterne."
+      },
+      {
+       "de": "das Labor",
+       "im_text": "Labor",
+       "erkl": "ein Raum für Experimente"
+      },
+      {
+       "de": "helfen",
+       "im_text": "geholfen",
+       "erkl": "etwas für andere tun"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wo steht das Teleskop?",
+       "optionen": [
+        "in Deutschland",
+        "in Österreich",
+        "in Chile"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Spiegel ist 39 Meter groß.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Das Teleskop ist schon fertig.",
+       "richtig": false,
+       "erkl": "Man baut es noch. Es startet 2030."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was hat zum ersten Mal Licht gesehen?",
+       "loesung": "eine Kamera"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Gegenteile",
+       "anweisung": "Schreib das Gegenteil.",
+       "items": [
+        {
+         "text": "groß ↔ ___",
+         "loesung": [
+          "klein"
+         ]
+        },
+        {
+         "text": "hell ↔ ___",
+         "loesung": [
+          "dunkel"
+         ]
+        },
+        {
+         "text": "der Tag ↔ die ___",
+         "loesung": [
+          "Nacht"
+         ]
+        },
+        {
+         "text": "alt ↔ ___",
+         "loesung": [
+          "neu",
+          "jung"
+         ]
+        }
+       ],
+       "regel": "Lern immer zwei Wörter zusammen: groß und klein."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (05.12.): Sonne und Tag",
+       "anweisung": "Schreib das passende Wort: scheint, stehe, dauert.",
+       "items": [
+        {
+         "text": "Die Sonne ___ heute.",
+         "loesung": [
+          "scheint"
+         ]
+        },
+        {
+         "text": "Ich ___ um 8 Uhr auf.",
+         "loesung": [
+          "stehe"
+         ]
+        },
+        {
+         "text": "Der Unterricht ___ zwei Stunden.",
+         "loesung": [
+          "dauert"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (05.12.): Die Sonne scheint. Ich stehe auf. Es dauert zwei Stunden."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "riesig",
+         "sehr, sehr groß"
+        ],
+        [
+         "die Wüste",
+         "Dort gibt es fast kein Wasser."
+        ],
+        [
+         "der Spiegel",
+         "Darin sieht man sein Gesicht."
+        ],
+        [
+         "der Himmel",
+         "Dort sieht man die Sonne und die Sterne."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Siehst du gern die Sterne an?",
+      "Welches Fach in der Schule magst du?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-29",
    "nachrichten": [
     {

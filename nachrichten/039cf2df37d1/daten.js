@@ -4,6 +4,1005 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2026-12-30",
+   "nachrichten": [
+    {
+     "kategorie": "Geschichte",
+     "titel": "25 Jahre Euro: Eine Währung feiert Geburtstag",
+     "text": "Am 1. Jänner 2027 wird das Euro-Bargeld 25 Jahre alt. Im Jahr 2002 bekamen die Menschen in zwölf EU-Ländern, darunter Österreich und Frankreich, neue Scheine und Münzen. Die Umstellung ging schnell: Nach nur zwei Wochen wurden in Österreich schon rund 90 Prozent der Zahlungen in Euro gemacht.\n\nHeute ist der Euro in 21 Ländern die gemeinsame Währung. Wer in Italien oder Spanien Urlaub macht, muss kein Geld mehr wechseln und kann die Preise leicht vergleichen.\n\nObwohl viele Leute inzwischen mit Karte oder Handy zahlen, bleibt Bargeld in Österreich beliebt. In einer Studie der Nationalbank wollten 94 Prozent der Befragten nicht darauf verzichten.",
+     "vokabeln": [
+      {
+       "de": "die Währung",
+       "im_text": "Währung",
+       "erkl": "das offizielle Geld eines Landes"
+      },
+      {
+       "de": "die Umstellung",
+       "im_text": "Umstellung",
+       "erkl": "der Wechsel von etwas Altem zu etwas Neuem"
+      },
+      {
+       "de": "gemeinsam",
+       "im_text": "gemeinsame",
+       "erkl": "für alle zusammen"
+      },
+      {
+       "de": "vergleichen",
+       "im_text": "vergleichen",
+       "erkl": "schauen, was gleich und was anders ist"
+      },
+      {
+       "de": "beliebt",
+       "im_text": "beliebt",
+       "erkl": "Viele Menschen mögen es."
+      },
+      {
+       "de": "verzichten auf",
+       "im_text": "verzichten",
+       "erkl": "etwas freiwillig nicht haben oder nicht benutzen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was ist für Urlauber einfacher geworden?",
+       "optionen": [
+        "Sie bekommen billigere Hotels.",
+        "Sie müssen kein Geld mehr wechseln.",
+        "Sie brauchen kein Bargeld."
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Im Jahr 2002 bekamen 21 Länder den Euro als Bargeld.",
+       "richtig": false,
+       "erkl": "Es waren zwölf Länder. Heute sind es 21."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Umstellung dauerte in Österreich mehrere Jahre.",
+       "richtig": false,
+       "erkl": "Nach zwei Wochen wurden schon rund 90 Prozent der Zahlungen in Euro gemacht."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie viele Befragte wollen nicht auf Bargeld verzichten?",
+       "loesung": "94 Prozent"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung auf -ung, -heit, -keit",
+       "anweisung": "Schreib das Nomen.",
+       "items": [
+        {
+         "text": "umstellen → die ___",
+         "loesung": [
+          "Umstellung"
+         ]
+        },
+        {
+         "text": "zahlen → die ___",
+         "loesung": [
+          "Zahlung"
+         ]
+        },
+        {
+         "text": "sicher → die ___",
+         "loesung": [
+          "Sicherheit"
+         ]
+        },
+        {
+         "text": "möglich → die ___",
+         "loesung": [
+          "Möglichkeit"
+         ]
+        }
+       ],
+       "regel": "Verb → oft -ung. Adjektiv → -heit oder -keit. Der Artikel ist immer „die“."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Fälle nach Präpositionen",
+       "anweisung": "Welcher Artikel passt?",
+       "items": [
+        {
+         "text": "Er bezahlt mit … Karte.",
+         "optionen": [
+          "die",
+          "der",
+          "den"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Seit … Umstellung reist man leichter.",
+         "optionen": [
+          "der",
+          "die",
+          "den"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Sie spart für … Urlaub.",
+         "optionen": [
+          "dem",
+          "der",
+          "den"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "Das Geld liegt auf … Tisch.",
+         "optionen": [
+          "den",
+          "dem",
+          "der"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "mit, seit + Dativ. für + Akkusativ. auf + Dativ bei „Wo?“."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (27.12.): im Jahr …",
+       "anweisung": "Schreib das fehlende Wort.",
+       "items": [
+        {
+         "text": "Der Euro kam ___ Jahr 2002 als Bargeld.",
+         "loesung": [
+          "im"
+         ]
+        },
+        {
+         "text": "Mir ist ___, dass viele mit dem Handy zahlen. (auffallen, Partizip)",
+         "loesung": [
+          "aufgefallen"
+         ]
+        },
+        {
+         "text": "Um dir die ___ zu sagen, zahle ich nie bar.",
+         "loesung": [
+          "Wahrheit"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (27.12.): im Jahr 2002; etwas fällt mir auf; um dir die Wahrheit zu sagen"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Währung",
+         "das offizielle Geld eines Landes"
+        ],
+        [
+         "die Umstellung",
+         "der Wechsel von etwas Altem zu etwas Neuem"
+        ],
+        [
+         "gemeinsam",
+         "für alle zusammen"
+        ],
+        [
+         "vergleichen",
+         "schauen, was gleich und was anders ist"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Zahlst du lieber bar oder mit Karte? Warum?",
+      "Was weißt du über die Zeit vor dem Euro in Frankreich?",
+      "Wird es in 25 Jahren noch Bargeld geben?"
+     ]
+    },
+    {
+     "kategorie": "Skispringen",
+     "titel": "Vierschanzentournee: Lindvik siegt, Deutschland enttäuscht",
+     "text": "Mit einem Sieg für Norwegen hat am Dienstag in Oberstdorf die 75. Vierschanzentournee begonnen. Marius Lindvik sprang 137 Meter weit und gewann mit großem Vorsprung. Es war schon sein dritter Weltcupsieg in Folge. Der Slowene Domen Prevc, der den Titel verteidigt, wurde Zweiter.\n\nAuch die österreichischen Fans konnten sich freuen, weil Stephan Embacher den dritten Platz erreichte.\n\nFür das deutsche Team lief es dagegen schlecht. Karl Geiger war auf Platz 16 der beste Deutsche. Zum ersten Mal in der Geschichte der Tournee schaffte es beim Auftakt kein Deutscher unter die besten 15. Geiger gibt trotz der schwierigen Saison nicht auf: Er will sich zurückkämpfen.",
+     "vokabeln": [
+      {
+       "de": "der Sieg",
+       "im_text": "Sieg",
+       "erkl": "Man hat gewonnen."
+      },
+      {
+       "de": "der Vorsprung",
+       "im_text": "Vorsprung",
+       "erkl": "der Abstand zwischen dem Ersten und den anderen"
+      },
+      {
+       "de": "in Folge",
+       "im_text": "in Folge",
+       "erkl": "direkt hintereinander, ohne Pause"
+      },
+      {
+       "de": "verteidigen",
+       "im_text": "verteidigt",
+       "erkl": "etwas behalten wollen, das andere auch haben wollen"
+      },
+      {
+       "de": "der Auftakt",
+       "im_text": "Auftakt",
+       "erkl": "der Beginn einer Veranstaltung"
+      },
+      {
+       "de": "aufgeben",
+       "im_text": "gibt",
+       "erkl": "nicht mehr weitermachen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Welchen Platz erreichte Stephan Embacher?",
+       "optionen": [
+        "den ersten",
+        "den 16.",
+        "den dritten"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Lindvik hat zum dritten Mal hintereinander im Weltcup gewonnen.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Karl Geiger will mit dem Skispringen aufhören.",
+       "richtig": false,
+       "erkl": "Er gibt nicht auf und will sich zurückkämpfen."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was war für das deutsche Team neu in der Geschichte der Tournee?",
+       "loesung": "Beim Auftakt kam kein Deutscher unter die besten 15."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Lindvik … 137 Meter weit gesprungen.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Er … das erste Springen gewonnen.",
+         "optionen": [
+          "ist",
+          "hat"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Prevc … Zweiter geworden.",
+         "optionen": [
+          "hat",
+          "ist"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Fans … laut gejubelt.",
+         "optionen": [
+          "haben",
+          "sind"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "Bewegung und Veränderung (springen, werden) → sein. gewinnen, jubeln → haben."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung im Nebensatz",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Die",
+          "Fans",
+          "jubeln,",
+          "weil",
+          "Embacher",
+          "hat",
+          "den",
+          "dritten",
+          "Platz",
+          "erreicht."
+         ],
+         "fehler": 5,
+         "korrektur": "Die Fans jubeln, weil Embacher den dritten Platz erreicht hat.",
+         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Geiger",
+          "sagt,",
+          "dass",
+          "er",
+          "will",
+          "weiterkämpfen."
+         ],
+         "fehler": 4,
+         "korrektur": "Geiger sagt, dass er weiterkämpfen will.",
+         "erkl": "Im dass-Satz steht das konjugierte Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Obwohl",
+          "der",
+          "Wind",
+          "war",
+          "stark,",
+          "sprang",
+          "er",
+          "sehr",
+          "weit."
+         ],
+         "fehler": 3,
+         "korrektur": "Obwohl der Wind stark war, sprang er sehr weit.",
+         "erkl": "Im obwohl-Satz steht das konjugierte Verb am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (22.12. und 25.12.): trotz + Genitiv",
+       "anweisung": "Schreib den Artikel im Genitiv: des oder der.",
+       "items": [
+        {
+         "text": "Trotz ___ Windes springt er weit.",
+         "loesung": [
+          "des"
+         ]
+        },
+        {
+         "text": "Trotz ___ Kälte kommen viele Fans.",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "Trotz ___ schlechten Ergebnisses bleibt er ruhig.",
+         "loesung": [
+          "des"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (22.12. und 25.12.): trotz + Genitiv: des (maskulin, neutral), der (feminin, Plural)"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Sieg",
+         "Man hat gewonnen."
+        ],
+        [
+         "der Vorsprung",
+         "der Abstand zwischen dem Ersten und den anderen"
+        ],
+        [
+         "in Folge",
+         "direkt hintereinander, ohne Pause"
+        ],
+        [
+         "verteidigen",
+         "etwas behalten wollen, das andere auch haben wollen"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welche Wintersportarten sind in Frankreich beliebt?",
+      "Was machst du, wenn etwas lange nicht klappt?",
+      "Würdest du von einer Skisprungschanze springen?"
+     ]
+    },
+    {
+     "kategorie": "Medizin",
+     "titel": "Vorsicht, Sektkorken! Ärzte warnen vor Augenverletzungen",
+     "text": "Zu Silvester wird gern Sekt getrunken. Ärzte aus den USA erinnern jetzt daran, dass schon das Öffnen der Flasche gefährlich sein kann. Ein Korken fliegt nämlich manchmal mit mehr als 50 km/h heraus.\n\nIn einer Fachzeitschrift berichten sie über einen Mann, der über 80 Jahre alt ist. Er hatte den Draht schon entfernt, als ihn der Korken plötzlich am linken Auge traf. Die Netzhaut war verletzt, und er musste operiert werden. Danach konnte er wieder besser sehen, aber nicht mehr so gut wie früher.\n\nDie Ärzte geben einfache Tipps: Man soll die Flasche vorher kühlen, sie von sich und anderen weghalten und ein Tuch über den Korken legen.",
+     "vokabeln": [
+      {
+       "de": "der Korken",
+       "im_text": "Korken",
+       "erkl": "Damit ist eine Wein- oder Sektflasche geschlossen."
+      },
+      {
+       "de": "entfernen",
+       "im_text": "entfernt",
+       "erkl": "etwas wegmachen"
+      },
+      {
+       "de": "die Netzhaut",
+       "im_text": "Netzhaut",
+       "erkl": "der Teil hinten im Auge, der das Licht aufnimmt"
+      },
+      {
+       "de": "verletzt",
+       "im_text": "verletzt",
+       "erkl": "Ein Teil des Körpers ist nicht mehr gesund, zum Beispiel nach einem Unfall."
+      },
+      {
+       "de": "kühlen",
+       "im_text": "kühlen",
+       "erkl": "kalt machen"
+      },
+      {
+       "de": "das Tuch",
+       "im_text": "Tuch",
+       "erkl": "ein Stück Stoff"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was soll man über den Korken legen?",
+       "optionen": [
+        "ein Tuch",
+        "einen Draht",
+        "Eis"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Korken traf den Mann am rechten Auge.",
+       "richtig": false,
+       "erkl": "Er traf ihn am linken Auge."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Mann sieht nach der Operation so gut wie früher.",
+       "richtig": false,
+       "erkl": "Er sieht wieder besser, aber nicht so gut wie früher."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie schnell kann ein Korken fliegen?",
+       "loesung": "mit mehr als 50 km/h"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Trennbare Verben",
+       "anweisung": "Schreib den fehlenden Teil des Verbs.",
+       "items": [
+        {
+         "text": "Ich halte die Flasche von dir ___. (weghalten)",
+         "loesung": [
+          "weg"
+         ]
+        },
+        {
+         "text": "Er macht den Sekt draußen ___. (aufmachen)",
+         "loesung": [
+          "auf"
+         ]
+        },
+        {
+         "text": "Der Korken fliegt schnell ___. (herausfliegen)",
+         "loesung": [
+          "heraus"
+         ]
+        }
+       ],
+       "regel": "Das Präfix steht im Hauptsatz am Ende."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung",
+       "anweisung": "Schreib das Nomen auf -ung, -heit oder -keit.",
+       "items": [
+        {
+         "text": "verletzen → die ___",
+         "loesung": [
+          "Verletzung"
+         ]
+        },
+        {
+         "text": "behandeln → die ___",
+         "loesung": [
+          "Behandlung"
+         ]
+        },
+        {
+         "text": "gesund → die ___",
+         "loesung": [
+          "Gesundheit"
+         ]
+        }
+       ],
+       "regel": "Verb → oft -ung. Adjektiv → -heit oder -keit."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (25.12.): rund um die Pflege",
+       "anweisung": "Schreib das passende Wort: gepflegt, Tierarzt, Krankenschwester, sofort.",
+       "items": [
+        {
+         "text": "Nach dem Unfall ging er ___ ins Krankenhaus.",
+         "loesung": [
+          "sofort"
+         ]
+        },
+        {
+         "text": "Eine ___ half ihm dort.",
+         "loesung": [
+          "Krankenschwester"
+         ]
+        },
+        {
+         "text": "Seine Frau hat ihn zu Hause ___.",
+         "loesung": [
+          "gepflegt"
+         ]
+        },
+        {
+         "text": "Mit einem kranken Kater geht man zum ___.",
+         "loesung": [
+          "Tierarzt"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (25.12.): pflegen, die Krankenschwester, der Tierarzt, sofort"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Korken",
+         "Damit ist eine Wein- oder Sektflasche geschlossen."
+        ],
+        [
+         "entfernen",
+         "etwas wegmachen"
+        ],
+        [
+         "die Netzhaut",
+         "der Teil hinten im Auge, der das Licht aufnimmt"
+        ],
+        [
+         "verletzt",
+         "Ein Teil des Körpers ist nicht mehr gesund, zum Beispiel nach einem Unfall."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Wie öffnet man eine Sektflasche sicher? Erkläre es Schritt für Schritt.",
+      "Welche Unfälle passieren oft zu Hause?",
+      "Was trinkt man bei euch zu Silvester?"
+     ]
+    },
+    {
+     "kategorie": "Natur",
+     "titel": "Ameisen leisten Erste Hilfe",
+     "text": "Nicht nur Menschen helfen ihren Verletzten. Forscher der Universität Würzburg haben eine Ameisenart aus Lateinamerika beobachtet, die auf große Raubzüge geht. Dabei werden viele Tiere verletzt.\n\nFür die Studie haben die Forscher einzelne Ameisen verletzt und wieder zurückgelegt. Die verletzten Tiere krümmten sich, und das wirkte wie ein Hilferuf. Andere Ameisen kamen und leckten die Wunden minutenlang sauber. Dadurch überlebten deutlich mehr Tiere. Neu ist, dass die Hilfe direkt am Ort des Kampfes beginnt und nicht erst im Nest.\n\nMit Mitgefühl hat das laut dem Biologen Erik Frank nichts zu tun. Die Pflege hat einfach einen Nutzen für die Kolonie: Ohne sie würde diese viel langsamer wachsen.",
+     "vokabeln": [
+      {
+       "de": "die Ameise",
+       "im_text": "Ameisen",
+       "erkl": "ein kleines Insekt, das in einer großen Gruppe lebt"
+      },
+      {
+       "de": "beobachten",
+       "im_text": "beobachtet",
+       "erkl": "lange und genau hinsehen"
+      },
+      {
+       "de": "die Wunde",
+       "im_text": "Wunden",
+       "erkl": "eine offene, verletzte Stelle am Körper"
+      },
+      {
+       "de": "überleben",
+       "im_text": "überlebten",
+       "erkl": "nicht sterben"
+      },
+      {
+       "de": "das Mitgefühl",
+       "im_text": "Mitgefühl",
+       "erkl": "Man fühlt mit, wenn es anderen schlecht geht."
+      },
+      {
+       "de": "der Nutzen",
+       "im_text": "Nutzen",
+       "erkl": "ein Vorteil, etwas Gutes für jemanden"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was machen die Ameisen mit den Wunden?",
+       "optionen": [
+        "Sie decken sie mit Blättern zu.",
+        "Sie lecken sie sauber.",
+        "Sie kühlen sie."
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Hilfe beginnt erst im Nest.",
+       "richtig": false,
+       "erkl": "Sie beginnt direkt am Ort des Kampfes."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Laut Erik Frank hat das Verhalten nichts mit Mitgefühl zu tun.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie rufen verletzte Ameisen um Hilfe?",
+       "loesung": "Sie krümmen sich."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung im Nebensatz",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Die",
+          "Forscher",
+          "sagen,",
+          "dass",
+          "die",
+          "Ameisen",
+          "helfen",
+          "einander."
+         ],
+         "fehler": 6,
+         "korrektur": "Die Forscher sagen, dass die Ameisen einander helfen.",
+         "erkl": "Im dass-Satz steht das Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Viele",
+          "Tiere",
+          "überleben,",
+          "weil",
+          "andere",
+          "pflegen",
+          "ihre",
+          "Wunden."
+         ],
+         "fehler": 5,
+         "korrektur": "Viele Tiere überleben, weil andere ihre Wunden pflegen.",
+         "erkl": "Im weil-Satz steht das Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Wenn",
+          "eine",
+          "Ameise",
+          "ist",
+          "verletzt,",
+          "kommen",
+          "andere",
+          "Tiere."
+         ],
+         "fehler": 3,
+         "korrektur": "Wenn eine Ameise verletzt ist, kommen andere Tiere.",
+         "erkl": "Im wenn-Satz steht das Verb am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Schreib das Partizip II.",
+       "items": [
+        {
+         "text": "Die Forscher haben die Tiere ___. (beobachten)",
+         "loesung": [
+          "beobachtet"
+         ]
+        },
+        {
+         "text": "Viele Ameisen haben ___. (überleben)",
+         "loesung": [
+          "überlebt"
+         ]
+        },
+        {
+         "text": "Andere Tiere sind ___. (kommen)",
+         "loesung": [
+          "gekommen"
+         ]
+        },
+        {
+         "text": "Sie haben den Verletzten ___. (helfen)",
+         "loesung": [
+          "geholfen"
+         ]
+        }
+       ],
+       "regel": "Verben mit be- und über- (untrennbar) haben kein ge-."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wiederholung (27.12.): wecken oder aufwachen?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Der Lärm … mich jeden Morgen.",
+         "optionen": [
+          "wacht",
+          "weckt"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Ich … um 7 Uhr auf.",
+         "optionen": [
+          "wache",
+          "wecke"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Der Kater hat mich … .",
+         "optionen": [
+          "aufgewacht",
+          "geweckt"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Wiederholung (27.12.): Der Kater weckt mich. Ich wache auf."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Ameise",
+         "ein kleines Insekt, das in einer großen Gruppe lebt"
+        ],
+        [
+         "beobachten",
+         "lange und genau hinsehen"
+        ],
+        [
+         "die Wunde",
+         "eine offene, verletzte Stelle am Körper"
+        ],
+        [
+         "überleben",
+         "nicht sterben"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welche Tiere helfen einander noch? Was weißt du darüber?",
+      "Glaubst du, dass Tiere Mitgefühl haben?",
+      "Kannst du Erste Hilfe leisten? Wo hast du das gelernt?"
+     ]
+    },
+    {
+     "kategorie": "Fußball",
+     "titel": "Yorkshire-Derby: Leeds siegt 5:0 in Hull",
+     "text": "In dieser Saison hatte Hull City in der Premier League zu Hause noch kein Spiel verloren. Am Dienstag ging diese Serie im Derby gegen Leeds United zu Ende, und zwar sehr deutlich: Leeds gewann 5:0.\n\nSchon nach drei Minuten pfiff der Schiedsrichter Elfmeter, weil ein Spieler von Hull den Ball mit der Hand gestoppt hatte. Dominic Calvert-Lewin traf vom Punkt. Bis zur Pause fielen noch zwei Tore. In der zweiten Halbzeit wurde der Deutsche Anton Stach eingewechselt und schoss zwei weitere Tore.\n\nHull hatte allerdings Pech: Mehr als zehn Spieler fehlten. Der Trainer von Leeds, Daniel Farke, lobte sein Team, sagte aber auch, dass das Spiel nicht so leicht war, wie es aussah.",
+     "vokabeln": [
+      {
+       "de": "die Serie",
+       "im_text": "Serie",
+       "erkl": "Etwas passiert mehrmals hintereinander."
+      },
+      {
+       "de": "deutlich",
+       "im_text": "deutlich",
+       "erkl": "klar, mit großem Unterschied"
+      },
+      {
+       "de": "der Elfmeter",
+       "im_text": "Elfmeter",
+       "erkl": "ein Schuss aus elf Metern, nur der Torwart darf ihn halten"
+      },
+      {
+       "de": "einwechseln",
+       "im_text": "eingewechselt",
+       "erkl": "einen neuen Spieler ins Spiel bringen"
+      },
+      {
+       "de": "fehlen",
+       "im_text": "fehlten",
+       "erkl": "nicht da sein"
+      },
+      {
+       "de": "loben",
+       "im_text": "lobte",
+       "erkl": "sagen, dass jemand etwas gut gemacht hat"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Warum gab es Elfmeter?",
+       "optionen": [
+        "wegen eines Handspiels",
+        "wegen eines Fouls am Torwart",
+        "wegen einer Roten Karte"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Anton Stach spielte von Anfang an.",
+       "richtig": false,
+       "erkl": "Er wurde in der zweiten Halbzeit eingewechselt."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Bei Hull fehlten viele Spieler.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie stand es in der Pause?",
+       "loesung": "3:0 für Leeds"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Trennbare Verben im Perfekt",
+       "anweisung": "Schreib das Partizip II.",
+       "items": [
+        {
+         "text": "Der Trainer hat Stach ___. (einwechseln)",
+         "loesung": [
+          "eingewechselt"
+         ]
+        },
+        {
+         "text": "Das Spiel hat leicht ___. (aussehen)",
+         "loesung": [
+          "ausgesehen"
+         ]
+        },
+        {
+         "text": "Der Schiedsrichter hat das Spiel ___. (anpfeifen)",
+         "loesung": [
+          "angepfiffen"
+         ]
+        }
+       ],
+       "regel": "Bei trennbaren Verben steht „ge“ in der Mitte: ein-ge-wechselt."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Fälle nach Präpositionen",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Nach … Pause schoss Stach zwei Tore.",
+         "optionen": [
+          "die",
+          "der",
+          "den"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Leeds spielte gegen … Nachbarn aus Hull.",
+         "optionen": [
+          "dem",
+          "der",
+          "den"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "Er stoppte den Ball mit … Hand.",
+         "optionen": [
+          "der",
+          "die",
+          "den"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ohne … Kapitän ist es schwer.",
+         "optionen": [
+          "dem",
+          "den",
+          "der"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "nach, mit + Dativ. gegen, ohne + Akkusativ."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (22.12.): gefallen und unterbrechen",
+       "anweisung": "Schreib das Partizip II.",
+       "items": [
+        {
+         "text": "Das Spiel hat mir gut ___. (gefallen)",
+         "loesung": [
+          "gefallen"
+         ]
+        },
+        {
+         "text": "Der Schiedsrichter hat das Spiel ___. (unterbrechen)",
+         "loesung": [
+          "unterbrochen"
+         ]
+        },
+        {
+         "text": "Der Trainer hat eine Rede ___. (halten)",
+         "loesung": [
+          "gehalten"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (22.12.): gefallen, unterbrechen und eine Rede halten bilden das Perfekt mit „haben“."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Serie",
+         "Etwas passiert mehrmals hintereinander."
+        ],
+        [
+         "deutlich",
+         "klar, mit großem Unterschied"
+        ],
+        [
+         "der Elfmeter",
+         "ein Schuss aus elf Metern, nur der Torwart darf ihn halten"
+        ],
+        [
+         "einwechseln",
+         "einen neuen Spieler ins Spiel bringen"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Ist ein Elfmeter bei Handspiel immer fair? Was denkst du?",
+      "Welches Derby ist in Frankreich besonders wichtig?",
+      "Was sagst du als Schiedsrichter, wenn ein Spieler protestiert?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-29",
    "nachrichten": [
     {
