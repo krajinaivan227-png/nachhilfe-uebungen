@@ -3620,6 +3620,135 @@ window.HEFT = {
           muster: "Am Sonntag hat es um sechs Uhr an der Tür geklingelt. Das Geräusch hat mich geweckt. Üblicherweise wache ich erst um neun Uhr auf. Vor der Tür stand mein Nachbar. Mir ist sofort seine Kleidung aufgefallen: Er trug einen Pyjama und einen Hut. Er hatte seinen Schlüssel verloren. Um dir die Wahrheit zu sagen, war ich ein bisschen böse, aber ich habe ihm geholfen."
         }
       ]
+    },
+    {
+      id: "2026-12-31",
+      titel: "Filme, Kleidung und Wohnen – zweieinhalb, gehören + Dativ, sich anziehen / sich umziehen, fragen oder antworten?",
+      vokabeln: [
+        { de: "zweieinhalb", en: "two and a half", fr: "deux et demi", beispiel: "Der Film hat zweieinhalb Stunden gedauert." },
+        { de: "gehören (+ Dativ)", en: "to belong (to)", fr: "appartenir (à)", beispiel: "Der Schlüssel gehört meiner Nachbarin." },
+        { de: "die Geldtasche, das Portemonnaie", en: "the wallet, the purse", fr: "le porte-monnaie", beispiel: "Sie hat eine Geldtasche gefunden." },
+        { de: "sich anziehen", en: "to get dressed", fr: "s'habiller", beispiel: "Ich ziehe mich schnell an." },
+        { de: "sich umziehen", en: "to change (clothes)", fr: "se changer", beispiel: "Nach dem Sport ziehe ich mich um." },
+        { de: "das Erdgeschoss (in Österreich: das Erdgeschoß)", en: "the ground floor", fr: "le rez-de-chaussée", beispiel: "Das Geschäft ist im Erdgeschoss." },
+        { de: "der Stock, das Stockwerk, die Etage", en: "the floor, the storey", fr: "l'étage", beispiel: "Wir wohnen im dritten Stock." },
+        { de: "die Niederlage", en: "the defeat", fr: "la défaite", beispiel: "Nach der Niederlage waren die Spieler traurig." },
+        { de: "der Rabatt, der Nachlass", en: "the discount", fr: "la réduction, la remise", beispiel: "Auf diese Jacke gibt es 20 Prozent Rabatt." },
+        { de: "der Morgenmuffel", en: "somebody who is grumpy in the morning", fr: "une personne de mauvaise humeur le matin", beispiel: "Mein Bruder ist ein Morgenmuffel. Vor neun Uhr spricht er nicht." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["der Sieg", "la victoire"], ["die Niederlage", "la défaite"], ["der Rabatt", "la réduction"], ["der Postbote", "le facteur"], ["die Geldtasche", "le porte-monnaie"]],
+          regel: "Fünf Nomen aus der Stunde."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Zwei Stunden und eine halbe Stunde sind zusammen ___ Stunden.",
+          optionen: ["zweihalb", "halb zwei", "zweieinhalb"], richtig: 2,
+          regel: "2,5 = zweieinhalb (ein Wort). „Halb zwei“ ist eine Uhrzeit: 1:30 Uhr."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Die Geldtasche gehört ___ Sohn der Frau.",
+          optionen: ["dem", "den", "der"], richtig: 0,
+          regel: "gehören + Dativ: der Sohn → Sie gehört dem Sohn."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Dieses Fahrrad ist mein Fahrrad. Es gehört ___. (à moi)",
+          antworten: ["mir"],
+          regel: "gehören + Dativ: ich → mir."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ich stehe auf, dusche und ziehe ___ an. (sich anziehen)",
+          antworten: ["mich"],
+          regel: "sich anziehen = s'habiller: ich ziehe mich an, du ziehst dich an."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Meine Hose ist nass geworden. Ich habe eine andere Hose genommen: Ich habe mich ___.",
+          optionen: ["umgezogen", "umgeziehen", "geumzogen"], richtig: 0,
+          regel: "sich umziehen = se changer. Partizip: um-ge-zogen."
+        },
+        {
+          typ: "luecke", stufe: 3,
+          text: "Es war kalt, deshalb habe ich mich warm ___. (anziehen, Partizip)",
+          antworten: ["angezogen"],
+          regel: "anziehen ist trennbar: an-ge-zogen. Ich habe mich angezogen."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Unsere Wohnung ist ganz unten, ohne Treppe. Wir wohnen im ___.",
+          optionen: ["dritten Stock", "Erdgeschoss", "letzten Stockwerk"], richtig: 1,
+          regel: "das Erdgeschoss (Österreich: Erdgeschoß) = le rez-de-chaussée. Man sagt auch: das Parterre."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Ich frage ___, und du antwortest mir.",
+          optionen: ["dir", "dich", "du"], richtig: 1,
+          regel: "fragen + Akkusativ: Ich frage dich. (Anders als im Französischen: demander à qn.)"
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Du hast mich gefragt, und jetzt antworte ich ___. (à toi)",
+          antworten: ["dir"],
+          regel: "antworten + Dativ: Ich antworte dir."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Wie geht es ___ Kater? (dein)",
+          antworten: ["deinem"],
+          regel: "Wie geht es + Dativ: dein Kater → Wie geht es deinem Kater?"
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Der", "Film", "hat", "zweieinhalb", "Stunden", "gedauert", "."],
+          loesung: "Der Film hat zweieinhalb Stunden gedauert .",
+          regel: "Perfekt: hat steht auf Platz 2, das Partizip gedauert am Ende."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Mir ___ seine neue Kleidung sofort aufgefallen.",
+          optionen: ["hat", "ist", "wird"], richtig: 1,
+          regel: "Wiederholung (27.12.): auffallen bildet das Perfekt mit sein: Sie ist mir aufgefallen."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Der Hund ist krank. Wir fahren mit ihm ___ Tierarzt. (zu + Artikel)",
+          antworten: ["zum"],
+          regel: "Wiederholung (25.12.): zu + dem = zum: der Tierarzt → zum Tierarzt."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Wenn ich eine Rede halte, ___ du mich nicht!",
+          optionen: ["unterbrichst", "unterbrechst", "brichst"], richtig: 0,
+          regel: "Wiederholung (22.12.): unterbrechen: ich unterbreche, du unterbrichst, er unterbricht."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Im Restaurant habe ich eine ___ bekommen. (le reçu)",
+          antworten: ["Quittung"],
+          regel: "Wiederholung (20.12.): die Quittung = le reçu."
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Erzähl von einem Film, den du gesehen hast: Wie heißt er? Wie lange hat er gedauert? Worum geht es? Wie hat er dir gefallen? Nimm dich auf und höre dich an.",
+          hinweis: "Der Film heißt … / Er hat … Stunden gedauert. / Es geht um … / Der Film hat mir … gefallen, weil …"
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Jemand findet auf der Straße eine Geldtasche. Was passiert? Schreibe 5–7 Sätze. Die Geschichte darf erfunden sein.",
+          checkliste: [
+            "Ich habe gehören + Dativ benutzt.",
+            "Ich habe fragen + Akkusativ oder antworten + Dativ benutzt.",
+            "Ich habe Erdgeschoss oder Stock benutzt.",
+            "Ich habe mindestens drei Sätze im Perfekt geschrieben."
+          ],
+          muster: "Am Montag hat eine Frau vor unserem Haus eine Geldtasche gefunden. Sie hat bei mir geklingelt und mich gefragt: „Gehört die Geldtasche dir?“ Ich habe ihr geantwortet: „Nein, sie gehört mir nicht.“ Dann sind wir zusammen in den zweiten Stock gegangen. Dort wohnt der Postbote. Die Geldtasche hat ihm gehört, und er hat sich sehr gefreut."
+        }
+      ]
     }
   ]
 };

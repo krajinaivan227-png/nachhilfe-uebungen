@@ -482,6 +482,146 @@ window.HEFT = {
           uebers: { fr: "Écris 4–5 phrases sur tes achats." }
         }
       ]
+    },
+    {
+      id: "2026-12-31",
+      titel: "Neujahr und gute Vorsätze",
+      vokabeln: [
+        { de: "das Neujahr", en: "New Year's Day", fr: "le Nouvel An, le jour de l'An", beispiel: "An Neujahr schlafe ich lange." },
+        { de: "der Vorsatz, die Vorsätze", en: "the resolution", fr: "la résolution", beispiel: "Hast du Vorsätze für das neue Jahr?" },
+        { de: "organisiert", en: "organised", fr: "organisé", beispiel: "Ich möchte organisiert sein." },
+        { de: "die Note, die Noten", en: "the grade, the mark", fr: "la note", beispiel: "Ich möchte bessere Noten haben." },
+        { de: "zeichnen", en: "to draw", fr: "dessiner", beispiel: "Ich möchte zeichnen lernen." },
+        { de: "die Karte, die Karten", en: "the card", fr: "la carte", beispiel: "Ich bezahle mit der Karte." },
+        { de: "das Bargeld", en: "cash", fr: "l'argent liquide", beispiel: "Ich habe kein Bargeld." },
+        { de: "Frohe Weihnachten!", en: "Merry Christmas!", fr: "Joyeux Noël !", beispiel: "Frohe Weihnachten, liebe Oma!" },
+        { de: "Frohes neues Jahr!", en: "Happy New Year!", fr: "Bonne année !", beispiel: "Frohes neues Jahr! Alles Gute!" },
+        { de: "Guten Rutsch ins neue Jahr!", en: "Have a good start to the new year! (said before midnight)", fr: "Bon réveillon ! (se dit avant minuit)", beispiel: "Tschüss und guten Rutsch ins neue Jahr!" }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["der Vorsatz", "la résolution"], ["das Bargeld", "l'argent liquide"], ["die Karte", "la carte"], ["zeichnen", "dessiner"], ["die Note", "la note"]],
+          regel: "Neue Wörter vom 31.12.",
+          uebers: { fr: "Associe les mots." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Es ist der 25. Dezember. Was sagst du?",
+          optionen: ["Frohe Weihnachten!", "Gute Nacht!", "Guten Appetit!"], richtig: 0,
+          regel: "Frohe Weihnachten! = Joyeux Noël !",
+          uebers: { fr: "C'est le 25 décembre. Que dis-tu ?" }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Es ist der 1. Januar. Was sagst du?",
+          optionen: ["Frohe Weihnachten!", "Gute Besserung!", "Frohes neues Jahr!"], richtig: 2,
+          regel: "Frohes neues Jahr! = Bonne année ! (das Jahr → frohes neues Jahr)",
+          uebers: { fr: "C'est le 1er janvier. Que dis-tu ?" }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Guten ___ ins neue Jahr!",
+          antworten: ["Rutsch"],
+          regel: "Guten Rutsch! sagt man vor Mitternacht am 31. Dezember.",
+          uebers: { fr: "Complète le souhait du 31 décembre." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "der Vorsatz, viele ___",
+          optionen: ["Vorsatzen", "Vorsätze", "Vorsatz"], richtig: 1,
+          regel: "der Vorsatz → die Vorsätze (a wird ä, dazu -e).",
+          uebers: { fr: "Choisis le pluriel : beaucoup de résolutions." }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Ich ___ organisiert sein. (je voudrais)",
+          antworten: ["möchte"],
+          regel: "ich möchte = je voudrais. Der Infinitiv steht am Ende: Ich möchte organisiert sein.",
+          uebers: { fr: "Complète : je voudrais." }
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ich möchte ___ Noten in der Schule haben. (meilleures)",
+          antworten: ["bessere"],
+          regel: "gut → besser: bessere Noten = de meilleures notes.",
+          uebers: { fr: "Complète : meilleures." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Was ist richtig?",
+          optionen: ["Ich möchte lernen zeichnen.", "Ich zeichnen möchte lernen.", "Ich möchte zeichnen lernen."], richtig: 2,
+          regel: "möchte steht auf Platz 2, lernen steht ganz am Ende: Ich möchte zeichnen lernen.",
+          uebers: { fr: "Quelle phrase est correcte ? (Je voudrais apprendre à dessiner.)" }
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Ich", "möchte", "die", "Vokabeln", "gut", "wiederholen", "."],
+          loesung: "Ich möchte die Vokabeln gut wiederholen .",
+          regel: "möchte + Infinitiv am Ende: Ich möchte … wiederholen.",
+          uebers: { fr: "Forme la phrase : Je voudrais bien réviser le vocabulaire." }
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Hast", "du", "Vorsätze", "für", "das", "neue", "Jahr", "?"],
+          loesung: "Hast du Vorsätze für das neue Jahr ?",
+          regel: "Ja/Nein-Frage: Das Verb steht auf Platz 1.",
+          uebers: { fr: "Forme la question : As-tu des résolutions pour la nouvelle année ?" }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Münzen und Scheine sind ___.",
+          optionen: ["Karten", "Bargeld", "Noten"], richtig: 1,
+          regel: "das Bargeld = l'argent liquide. Achtung: die Note = la note (à l'école).",
+          uebers: { fr: "Complète : Les pièces et les billets, c'est…" }
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Wiederholung (12.12.): In der Stadt gibt es viele ___. (magasins)",
+          antworten: ["Geschäfte"],
+          regel: "Wiederholung (12.12.): das Geschäft → die Geschäfte.",
+          uebers: { fr: "Complète : magasins." }
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Wiederholung (12.12.): Ich bezahle mit zwei ___.",
+          optionen: ["Scheinen", "Schein", "Scheins"], richtig: 0,
+          regel: "Wiederholung (12.12.): mit + Dativ Plural: die Scheine → mit zwei Scheinen.",
+          uebers: { fr: "Complète : Je paie avec deux billets." }
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wiederholung (05.12.): Der Film dauert zwei ___.",
+          optionen: ["Uhr", "Uhren", "Stunden"], richtig: 2,
+          regel: "Wiederholung (05.12.): die Stunde = la durée. die Uhr = l'heure précise.",
+          uebers: { fr: "Complète : Le film dure deux heures." }
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Nach", "dem", "Unterricht", "spiele", "ich", "FIFA", "."],
+          loesung: "Nach dem Unterricht spiele ich FIFA .",
+          regel: "Wiederholung (05.12.): Nach dem Unterricht steht am Anfang → das Verb kommt auf Platz 2.",
+          uebers: { fr: "Forme la phrase : Après le cours, je joue à FIFA. (Commence par « Nach ».)" }
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Was sind deine Vorsätze für das neue Jahr? Sag 3–5 Sätze. Nimm dich auf und höre dich an.",
+          hinweis: "Ich möchte … lernen. / Ich möchte … haben. / Ich möchte … sein. – Der Infinitiv steht am Ende!",
+          uebers: { fr: "Quelles sont tes résolutions ? Dis 3–5 phrases et enregistre-toi." }
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Schreibe eine kurze Neujahrskarte an einen Freund oder eine Freundin (4–5 Sätze): Wünsche ein gutes neues Jahr, erzähle deine Vorsätze und stelle eine Frage.",
+          checkliste: [
+            "Ich habe Frohes neues Jahr! geschrieben.",
+            "Ich habe zwei Sätze mit Ich möchte … geschrieben.",
+            "Der Infinitiv steht am Ende.",
+            "Ich habe eine Frage gestellt."
+          ],
+          muster: "Lieber Tom, frohes neues Jahr! Ich habe zwei Vorsätze. Ich möchte zeichnen lernen. Ich möchte auch bessere Noten in der Schule haben. Hast du auch Vorsätze? Viele Grüße, dein Paul",
+          uebers: { fr: "Écris une petite carte de Nouvel An (4–5 phrases)." }
+        }
+      ]
     }
   ]
 };
