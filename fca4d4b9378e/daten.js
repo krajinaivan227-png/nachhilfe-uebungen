@@ -3749,6 +3749,135 @@ window.HEFT = {
           muster: "Am Montag hat eine Frau vor unserem Haus eine Geldtasche gefunden. Sie hat bei mir geklingelt und mich gefragt: „Gehört die Geldtasche dir?“ Ich habe ihr geantwortet: „Nein, sie gehört mir nicht.“ Dann sind wir zusammen in den zweiten Stock gegangen. Dort wohnt der Postbote. Die Geldtasche hat ihm gehört, und er hat sich sehr gefreut."
         }
       ]
+    },
+    {
+      id: "2027-01-01",
+      titel: "Neujahr und Vorsätze – erleiden, kaufen/verkaufen, auffallen im Perfekt",
+      vokabeln: [
+        { de: "das Neujahr", en: "New Year's Day", fr: "le jour de l'an, le Nouvel An", beispiel: "An Neujahr schlafen viele Leute lange." },
+        { de: "der Vorsatz (die Vorsätze)", en: "the resolution", fr: "la (bonne) résolution", beispiel: "Mein Vorsatz für dieses Jahr: Ich lese jeden Tag." },
+        { de: "selbstständig", en: "independent", fr: "autonome, indépendant", beispiel: "Meine Tochter ist schon sehr selbstständig." },
+        { de: "die Witwe / der Witwer", en: "the widow / the widower", fr: "la veuve / le veuf", beispiel: "Die Witwe wohnt allein in dem großen Haus." },
+        { de: "die Waise (auch: das Waisenkind)", en: "the orphan", fr: "l'orphelin, l'orpheline", beispiel: "Der Junge im Roman ist eine Waise." },
+        { de: "erleiden (hat erlitten)", en: "to suffer", fr: "subir", beispiel: "Die Mannschaft hat eine Niederlage erlitten." },
+        { de: "die Bohne (die Kaffeebohne)", en: "the bean (the coffee bean)", fr: "le haricot (le grain de café)", beispiel: "Diese Kaffeebohnen riechen sehr gut." },
+        { de: "verkaufen (hat verkauft)", en: "to sell", fr: "vendre", beispiel: "Er hat sein altes Fahrrad verkauft." },
+        { de: "die Umgangssprache", en: "colloquial language", fr: "le langage familier, la langue parlée", beispiel: "In der Umgangssprache sagt man oft „Wie geht's?“." },
+        { de: "auffallen (ist aufgefallen, + Dativ)", en: "to catch somebody's eye, to be noticeable", fr: "se faire remarquer, attirer l'attention", beispiel: "Mir ist dein neuer Pullover aufgefallen." }
+      ],
+      aufgaben: [
+        {
+          typ: "zuordnen", stufe: 1,
+          paare: [["der Vorsatz", "la résolution"], ["die Witwe", "la veuve"], ["der Witwer", "le veuf"], ["die Waise", "l'orphelin"], ["die Bohne", "le haricot"]],
+          regel: "Fünf Nomen aus der Stunde."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Am 1. Januar feiern wir ___.",
+          optionen: ["Ostern", "Weihnachten", "Neujahr"], richtig: 2,
+          regel: "das Neujahr = le jour de l'an. Ohne Artikel: Wir feiern Neujahr."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Ich möchte mehr Sport machen und früher aufstehen. Das sind meine ___ für das neue Jahr. (der Vorsatz, Plural)",
+          antworten: ["Vorsätze", "Neujahrsvorsätze"],
+          regel: "der Vorsatz → die Vorsätze. Zusammengesetzt: die Neujahrsvorsätze."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Der Junge hat keine Eltern mehr. Er ist ___.",
+          optionen: ["ein Waise", "eine Waise", "einen Waisen"], richtig: 1,
+          regel: "die Waise ist immer feminin, auch bei einem Jungen: Er ist eine Waise. Man kann auch sagen: das Waisenkind."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Ihr Mann ist vor zwei Jahren gestorben. Sie ist ___.",
+          optionen: ["Witwe", "Waise", "Witwer"], richtig: 0,
+          regel: "die Witwe = la veuve, der Witwer = le veuf."
+        },
+        {
+          typ: "luecke", stufe: 3,
+          text: "Unsere Mannschaft hat gestern eine Niederlage ___. (erleiden, Partizip)",
+          antworten: ["erlitten"],
+          regel: "erleiden → hat erlitten. Verben mit er- bilden das Partizip ohne ge-."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Gestern habe ich mein altes Handy ___.",
+          optionen: ["geverkauft", "verkauft", "vergekauft"], richtig: 1,
+          regel: "verkaufen → verkauft: Verben mit ver- haben im Partizip kein ge-."
+        },
+        {
+          typ: "luecke", stufe: 1,
+          text: "Im Supermarkt habe ich Kaffeebohnen ___. (kaufen, Partizip)",
+          antworten: ["gekauft"],
+          regel: "kaufen → hat gekauft (regelmäßig: ge- + kauf + -t)."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Mir ___ deine neue Brille sofort aufgefallen. (Hilfsverb)",
+          antworten: ["ist"],
+          regel: "auffallen bildet das Perfekt mit sein: Deine Brille ist mir aufgefallen."
+        },
+        {
+          typ: "satz", stufe: 2,
+          woerter: ["Mir", "ist", "dein", "Pullover", "aufgefallen", "."],
+          loesung: "Mir ist dein Pullover aufgefallen .",
+          regel: "Mir steht am Anfang, ist auf Platz 2, das Partizip am Ende. Das Subjekt ist dein Pullover."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Kinder können noch nicht alles allein machen, weil sie noch nicht selbstständig ___.",
+          optionen: ["sind", "haben", "ist"], richtig: 0,
+          regel: "Nach weil steht das konjugierte Verb am Ende: …, weil sie noch nicht selbstständig sind."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Mit Freunden spricht man nicht wie in einem offiziellen Brief. Man benutzt oft die ___.",
+          optionen: ["Fremdsprache", "Umgangssprache", "Muttersprache"], richtig: 1,
+          regel: "die Umgangssprache = le langage familier: So spricht man im Alltag."
+        },
+        {
+          typ: "mc", stufe: 1,
+          frage: "Wir haben das Spiel gewonnen. Das war ein großer ___!",
+          optionen: ["Nachlass", "Rabatt", "Sieg"], richtig: 2,
+          regel: "Wiederholung (31.12.): der Sieg = la victoire, das Gegenteil ist die Niederlage = la défaite."
+        },
+        {
+          typ: "luecke", stufe: 2,
+          text: "Das ist nicht meine Tasche. Sie gehört ___ Frau dort. (die)",
+          antworten: ["der"],
+          regel: "Wiederholung (31.12.): gehören + Dativ: die Frau → Sie gehört der Frau."
+        },
+        {
+          typ: "mc", stufe: 2,
+          frage: "Mein Wecker ___ mich jeden Morgen um sieben Uhr.",
+          optionen: ["wacht", "wacht auf", "weckt"], richtig: 2,
+          regel: "Wiederholung (27.12.): wecken + Akkusativ = réveiller qn. aufwachen = se réveiller (ohne Objekt)."
+        },
+        {
+          typ: "luecke", stufe: 3,
+          text: "Trotz ___ schlechten Wetters gehen wir spazieren. (das)",
+          antworten: ["des"],
+          regel: "Wiederholung (25.12.): trotz + Genitiv: das schlechte Wetter → trotz des schlechten Wetters."
+        },
+        {
+          typ: "sprechen", stufe: 2,
+          auftrag: "Welche Vorsätze hast du für das neue Jahr? Nenne zwei oder drei und erkläre, warum sie dir wichtig sind. Nimm dich auf und höre dich an.",
+          hinweis: "Mein erster Vorsatz ist, … zu … / Ich möchte dieses Jahr … / Das ist mir wichtig, weil …"
+        },
+        {
+          typ: "schreiben", stufe: 3,
+          auftrag: "Ab welchem Alter sollen junge Menschen wählen dürfen? Schreibe deine Meinung in 5–7 Sätzen.",
+          checkliste: [
+            "Ich habe meine Meinung klar gesagt (Ich finde, dass …).",
+            "Ich habe mindestens einen Satz mit weil geschrieben (Verb am Ende).",
+            "Ich habe das Wort selbstständig benutzt.",
+            "Ich habe ein Argument dafür und ein Argument dagegen genannt."
+          ],
+          muster: "Ich finde, dass man ab 18 Jahren wählen soll. Viele Jugendliche sind mit 16 noch nicht ganz selbstständig, weil sie noch bei ihren Eltern wohnen. Vielleicht wählen sie dann einfach so wie ihre Eltern. Andere Leute sagen, dass junge Menschen früher wählen sollen, weil es um ihre Zukunft geht. Dieses Argument verstehe ich gut. Trotzdem finde ich 18 Jahre besser. In der Schule soll man aber mehr über Politik sprechen."
+        }
+      ]
     }
   ]
 };
