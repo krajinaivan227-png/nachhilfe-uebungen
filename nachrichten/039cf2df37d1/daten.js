@@ -4,6 +4,1037 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2027-01-01",
+   "nachrichten": [
+    {
+     "kategorie": "Welt",
+     "titel": "So hat die Welt 2027 begrüßt",
+     "text": "Das neue Jahr hat nicht überall zur gleichen Zeit begonnen. Zuerst feierte man auf der Insel Kiritimati im Pazifik. Auckland in Neuseeland war die erste Großstadt, in der es Mitternacht wurde.\n\nZwei Stunden später war Sydney an der Reihe. Dort gab es nach Angaben der Veranstalter das größte Silvesterfeuerwerk in der Geschichte der Stadt: Mehr als neun Tonnen Feuerwerk wurden in den Himmel geschossen. In Tokio wurde dagegen eine Feier mit Drohnen abgesagt, weil es regnete und sehr windig war.\n\nIn London schauten etwa 100.000 Menschen zu, als um Mitternacht die Glocke Big Ben läutete und das Feuerwerk begann. Nach New York kam das neue Jahr erst 16 Stunden nach Sydney. Auf dem Times Square sank wie jedes Jahr eine leuchtende Kugel herab.",
+     "vokabeln": [
+      {
+       "de": "die Großstadt",
+       "im_text": "Großstadt",
+       "erkl": "eine Stadt mit sehr vielen Einwohnern"
+      },
+      {
+       "de": "an der Reihe sein",
+       "im_text": "an der Reihe",
+       "erkl": "Jetzt ist man dran."
+      },
+      {
+       "de": "der Veranstalter",
+       "im_text": "Veranstalter",
+       "erkl": "Er organisiert ein Fest oder ein Konzert."
+      },
+      {
+       "de": "absagen",
+       "im_text": "abgesagt",
+       "erkl": "sagen, dass etwas nicht stattfindet"
+      },
+      {
+       "de": "läuten",
+       "im_text": "läutete",
+       "erkl": "So klingt eine Glocke."
+      },
+      {
+       "de": "herabsinken",
+       "im_text": "herab",
+       "erkl": "langsam nach unten kommen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Warum wurde die Feier in Tokio abgesagt?",
+       "optionen": [
+        "wegen des Wetters",
+        "wegen der Kosten",
+        "wegen eines Unfalls"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "In Sydney beginnt das neue Jahr früher als in Auckland.",
+       "richtig": false,
+       "erkl": "In Auckland beginnt es zwei Stunden früher."
+      },
+      {
+       "typ": "rf",
+       "aussage": "In London schauten etwa 100.000 Menschen zu.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wo feierte man zuerst?",
+       "loesung": "auf der Insel Kiritimati im Pazifik"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "auswahl",
+       "titel": "Fälle nach Präpositionen",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Die Menschen feiern auf … Insel.",
+         "optionen": [
+          "die",
+          "der",
+          "den"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Die Raketen fliegen in … Himmel.",
+         "optionen": [
+          "den",
+          "dem",
+          "der"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Nach … Feuerwerk gehen alle nach Hause.",
+         "optionen": [
+          "das",
+          "den",
+          "dem"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "Wegen … Wetters gab es keine Feier.",
+         "optionen": [
+          "dem",
+          "des",
+          "das"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Wo? → Dativ. Wohin? → Akkusativ. nach + Dativ. wegen + Genitiv."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Trennbare Verben",
+       "anweisung": "Schreib den fehlenden Teil des Verbs.",
+       "items": [
+        {
+         "text": "Die Stadt sagt die Feier ___. (absagen)",
+         "loesung": [
+          "ab"
+         ]
+        },
+        {
+         "text": "Viele Menschen schauen von der Brücke ___. (zuschauen)",
+         "loesung": [
+          "zu"
+         ]
+        },
+        {
+         "text": "Die Feier fängt um 22 Uhr ___. (anfangen)",
+         "loesung": [
+          "an"
+         ]
+        }
+       ],
+       "regel": "Im Hauptsatz steht das Präfix am Ende."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (31.12.)",
+       "anweisung": "Schreib das passende Wort: zweieinhalb, umgezogen, Stock.",
+       "items": [
+        {
+         "text": "Vor der Party habe ich mich noch schnell ___.",
+         "loesung": [
+          "umgezogen"
+         ]
+        },
+        {
+         "text": "Das Abendessen hat ___ Stunden gedauert.",
+         "loesung": [
+          "zweieinhalb"
+         ]
+        },
+        {
+         "text": "Wir wohnen im fünften ___ und sehen das Feuerwerk gut.",
+         "loesung": [
+          "Stock"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (31.12.): sich umziehen, zweieinhalb Stunden, der Stock"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "die Großstadt",
+         "eine Stadt mit sehr vielen Einwohnern"
+        ],
+        [
+         "an der Reihe sein",
+         "Jetzt ist man dran."
+        ],
+        [
+         "der Veranstalter",
+         "Er organisiert ein Fest oder ein Konzert."
+        ],
+        [
+         "absagen",
+         "sagen, dass etwas nicht stattfindet"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Wie hast du Silvester gefeiert?",
+      "In welcher Stadt würdest du gern einmal Silvester feiern? Warum?",
+      "Was wünschst du dir für das Jahr 2027?"
+     ]
+    },
+    {
+     "kategorie": "Musik",
+     "titel": "Neujahrskonzert: Ein neuer Dirigent in Wien",
+     "text": "Am 1. Jänner spielen die Wiener Philharmoniker ihr berühmtes Neujahrskonzert. Es beginnt um 11.15 Uhr im Wiener Musikverein. Mehr als 80 Fernsehsender auf der ganzen Welt übertragen es.\n\nZum ersten Mal steht dabei Tugan Sochijew am Pult. Der Dirigent wurde 1977 in Russland geboren. Deshalb gab es vor dem Konzert Kritik, und einige Sender, zum Beispiel in der Ukraine, zeigen es nicht. Sochijew hat aber schon kurz nach Beginn des Krieges seine Stelle am Moskauer Bolschoi-Theater aufgegeben. Er sagt, dass Musik die Menschen verbindet.\n\nIn diesem Jahr feiert man außerdem den 200. Geburtstag von Josef Strauss. Er war nicht nur Musiker, sondern auch Ingenieur und Erfinder. Am Ende hört man wie immer den „Donauwalzer“ und den „Radetzkymarsch“.",
+     "vokabeln": [
+      {
+       "de": "der Dirigent",
+       "im_text": "Dirigent",
+       "erkl": "Er leitet ein Orchester."
+      },
+      {
+       "de": "übertragen",
+       "im_text": "übertragen",
+       "erkl": "etwas live im Fernsehen oder Radio zeigen"
+      },
+      {
+       "de": "das Pult",
+       "im_text": "Pult",
+       "erkl": "Dort steht der Dirigent mit seinen Noten."
+      },
+      {
+       "de": "die Kritik",
+       "im_text": "Kritik",
+       "erkl": "Man sagt, was man nicht gut findet."
+      },
+      {
+       "de": "aufgeben",
+       "im_text": "aufgegeben",
+       "erkl": "mit etwas aufhören"
+      },
+      {
+       "de": "der Erfinder",
+       "im_text": "Erfinder",
+       "erkl": "Er hat als Erster eine Idee für etwas Neues, zum Beispiel für eine Maschine."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was war Josef Strauss außerdem?",
+       "optionen": [
+        "Arzt",
+        "Ingenieur",
+        "Lehrer"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Sochijew leitet das Neujahrskonzert zum ersten Mal.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Alle Fernsehsender in Europa zeigen das Konzert.",
+       "richtig": false,
+       "erkl": "Einige Sender, zum Beispiel in der Ukraine, zeigen es nicht."
+      },
+      {
+       "typ": "offen",
+       "frage": "Welche zwei Stücke hört man am Ende?",
+       "loesung": "den „Donauwalzer“ und den „Radetzkymarsch“"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung",
+       "anweisung": "Schreib das Nomen auf -ung, -heit oder -keit.",
+       "items": [
+        {
+         "text": "übertragen → die ___",
+         "loesung": [
+          "Übertragung"
+         ]
+        },
+        {
+         "text": "verbinden → die ___",
+         "loesung": [
+          "Verbindung"
+         ]
+        },
+        {
+         "text": "erfinden → die ___",
+         "loesung": [
+          "Erfindung"
+         ]
+        },
+        {
+         "text": "schön → die ___",
+         "loesung": [
+          "Schönheit"
+         ]
+        },
+        {
+         "text": "pünktlich → die ___",
+         "loesung": [
+          "Pünktlichkeit"
+         ]
+        }
+       ],
+       "regel": "Verb → oft -ung. Adjektiv → -heit oder -keit (nach -lich immer -keit)."
+      },
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung im Nebensatz",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Sochijew",
+          "sagt,",
+          "dass",
+          "Musik",
+          "verbindet",
+          "die",
+          "Menschen."
+         ],
+         "fehler": 4,
+         "korrektur": "Sochijew sagt, dass Musik die Menschen verbindet.",
+         "erkl": "Im dass-Satz steht das Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Viele",
+          "schalten",
+          "ein,",
+          "weil",
+          "sie",
+          "lieben",
+          "den",
+          "Donauwalzer."
+         ],
+         "fehler": 5,
+         "korrektur": "Viele schalten ein, weil sie den Donauwalzer lieben.",
+         "erkl": "Im weil-Satz steht das Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Wenn",
+          "das",
+          "Konzert",
+          "beginnt",
+          "um",
+          "11.15",
+          "Uhr,",
+          "sitzen",
+          "viele",
+          "noch",
+          "beim",
+          "Frühstück."
+         ],
+         "fehler": 3,
+         "korrektur": "Wenn das Konzert um 11.15 Uhr beginnt, sitzen viele noch beim Frühstück.",
+         "erkl": "Im wenn-Satz steht das Verb am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (25.12.): trotz + Genitiv",
+       "anweisung": "Schreib den Artikel im Genitiv.",
+       "items": [
+        {
+         "text": "Trotz ___ Kritik findet das Konzert statt. (die Kritik)",
+         "loesung": [
+          "der"
+         ]
+        },
+        {
+         "text": "Trotz ___ Krieges spielt man Musik. (der Krieg)",
+         "loesung": [
+          "des"
+         ]
+        },
+        {
+         "text": "Trotz ___ schlechten Wetters kommen viele Besucher. (das Wetter)",
+         "loesung": [
+          "des"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (25.12.): trotz + Genitiv: des, der, des"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Dirigent",
+         "Er leitet ein Orchester."
+        ],
+        [
+         "übertragen",
+         "etwas live im Fernsehen oder Radio zeigen"
+        ],
+        [
+         "das Pult",
+         "Dort steht der Dirigent mit seinen Noten."
+        ],
+        [
+         "die Kritik",
+         "Man sagt, was man nicht gut findet."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Hast du das Neujahrskonzert schon einmal gesehen? Wie gefällt dir diese Musik?",
+      "Soll ein Künstler auch über Politik sprechen? Was denkst du?",
+      "Welche Traditionen gibt es am 1. Jänner in Frankreich?"
+     ]
+    },
+    {
+     "kategorie": "Fußball",
+     "titel": "Rote Karte für Villa, fünf Tore für Liverpool",
+     "text": "Aston Villa führte am Mittwoch gegen Liverpool schon mit 2:0 und spielte sehr stark. Doch in der 40. Minute änderte sich alles. Der Verteidiger Tyrone Mings foulte Alexis Mac Allister. Zuerst zeigte der Schiedsrichter nur die Gelbe Karte. Dann sah er sich die Szene am Bildschirm an und gab Rot.\n\nNoch vor der Pause schoss Liverpool das erste Tor. In der zweiten Halbzeit folgten vier weitere, das letzte erzielte Florian Wirtz. Am Ende stand es 2:5. Für Villa war es die erste Niederlage nach 13 Ligaspielen.\n\nDer Trainer Unai Emery war mit der Entscheidung nicht einverstanden. Er findet, dass Gelb genug war. Der Verein hat gegen die Rote Karte Einspruch eingelegt, denn Mings droht eine Sperre von drei Spielen.",
+     "vokabeln": [
+      {
+       "de": "führen",
+       "im_text": "führte",
+       "erkl": "mehr Tore haben als der Gegner"
+      },
+      {
+       "de": "der Verteidiger",
+       "im_text": "Verteidiger",
+       "erkl": "Er soll Tore des Gegners verhindern."
+      },
+      {
+       "de": "die Halbzeit",
+       "im_text": "Halbzeit",
+       "erkl": "eine Hälfte eines Spiels (45 Minuten)"
+      },
+      {
+       "de": "die Niederlage",
+       "im_text": "Niederlage",
+       "erkl": "Man hat verloren."
+      },
+      {
+       "de": "einverstanden sein",
+       "im_text": "einverstanden",
+       "erkl": "derselben Meinung sein, Ja sagen"
+      },
+      {
+       "de": "der Einspruch",
+       "im_text": "Einspruch",
+       "erkl": "Man sagt offiziell: Diese Entscheidung ist falsch."
+      },
+      {
+       "de": "die Sperre",
+       "im_text": "Sperre",
+       "erkl": "Man darf eine Zeit lang nicht spielen."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie stand es vor der Roten Karte?",
+       "optionen": [
+        "0:2 für Liverpool",
+        "2:0 für Villa",
+        "1:1"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Schiedsrichter zeigte sofort die Rote Karte.",
+       "richtig": false,
+       "erkl": "Zuerst zeigte er Gelb. Erst nach dem Video gab er Rot."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Liverpool schoss schon vor der Pause ein Tor.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was denkt Emery über die Entscheidung?",
+       "loesung": "Er findet, dass die Gelbe Karte genug war."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt: haben oder sein?",
+       "anweisung": "Schreib die richtige Form von „haben“ oder „sein“.",
+       "items": [
+        {
+         "text": "Villa ___ gut gespielt.",
+         "loesung": [
+          "hat"
+         ]
+        },
+        {
+         "text": "Mings ___ vom Platz gegangen.",
+         "loesung": [
+          "ist"
+         ]
+        },
+        {
+         "text": "Die Spieler von Liverpool ___ viel gelaufen.",
+         "loesung": [
+          "sind"
+         ]
+        },
+        {
+         "text": "Sie ___ fünf Tore geschossen.",
+         "loesung": [
+          "haben"
+         ]
+        }
+       ],
+       "regel": "Bewegung von A nach B: sein. Sonst meistens: haben."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Fälle nach Präpositionen",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Liverpool gewinnt gegen … Gegner aus Birmingham.",
+         "optionen": [
+          "der",
+          "dem",
+          "den"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "Nach … Roten Karte war alles anders.",
+         "optionen": [
+          "die",
+          "der",
+          "den"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Der Trainer ist mit … Schiedsrichter nicht zufrieden.",
+         "optionen": [
+          "dem",
+          "den",
+          "der"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Ohne … Verteidiger war es schwer.",
+         "optionen": [
+          "den",
+          "dem",
+          "der"
+         ],
+         "richtig": 0
+        }
+       ],
+       "regel": "nach, mit + Dativ. gegen, ohne + Akkusativ."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (31.12.)",
+       "anweisung": "Schreib das passende Wort: Sieg, Niederlage, gehört, antwortet.",
+       "items": [
+        {
+         "text": "Liverpool feiert einen großen ___.",
+         "loesung": [
+          "Sieg"
+         ]
+        },
+        {
+         "text": "Für Villa war es eine bittere ___.",
+         "loesung": [
+          "Niederlage"
+         ]
+        },
+        {
+         "text": "Der Ball ___ dem Verein.",
+         "loesung": [
+          "gehört"
+         ]
+        },
+        {
+         "text": "Der Trainer ___ den Journalisten.",
+         "loesung": [
+          "antwortet"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (31.12.): der Sieg, die Niederlage, gehören + Dativ, antworten + Dativ"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "führen",
+         "mehr Tore haben als der Gegner"
+        ],
+        [
+         "der Verteidiger",
+         "Er soll Tore des Gegners verhindern."
+        ],
+        [
+         "die Halbzeit",
+         "eine Hälfte eines Spiels (45 Minuten)"
+        ],
+        [
+         "die Niederlage",
+         "Man hat verloren."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "War die Rote Karte richtig? Was ist für dich ein Foul für Rot?",
+      "Ist der Videobeweis gut für den Fußball? Nenne Vorteile und Nachteile.",
+      "Was macht ein guter Schiedsrichter, wenn die Spieler protestieren?"
+     ]
+    },
+    {
+     "kategorie": "Geschichte",
+     "titel": "Warum der Kater „Kater“ heißt",
+     "text": "Ein Kater ist eine männliche Katze. Das Wort hat aber noch eine zweite Bedeutung: Wer am Abend zu viel Alkohol getrunken hat, hat am nächsten Morgen oft einen Kater. Dann tut der Kopf weh, und man fühlt sich schlecht. Der Ausdruck kommt vermutlich von Studenten aus Leipzig, die im 19. Jahrhundert so sprachen.\n\nDer Forscher Gunther Hirschfelder von der Universität Regensburg kennt die Geschichte des Katers. In der Antike konnten sich nur reiche Leute einen Rausch leisten. In den 1960er-Jahren war Alkohol dann ganz normal, sogar am Steuer. Seit etwa 1990 achten die Menschen mehr auf ihre Gesundheit, und ein Kater gilt heute als peinlich.\n\nIn Moldau isst man am Morgen danach zum Beispiel Sauerkrautsuppe.",
+     "vokabeln": [
+      {
+       "de": "der Kater",
+       "im_text": "Kater",
+       "erkl": "1. eine männliche Katze, 2. Man fühlt sich schlecht, weil man zu viel getrunken hat."
+      },
+      {
+       "de": "vermutlich",
+       "im_text": "vermutlich",
+       "erkl": "wahrscheinlich, aber nicht ganz sicher"
+      },
+      {
+       "de": "der Rausch",
+       "im_text": "Rausch",
+       "erkl": "der Zustand, wenn man zu viel Alkohol getrunken hat"
+      },
+      {
+       "de": "sich etwas leisten",
+       "im_text": "leisten",
+       "erkl": "genug Geld für etwas haben"
+      },
+      {
+       "de": "am Steuer",
+       "im_text": "am Steuer",
+       "erkl": "beim Autofahren"
+      },
+      {
+       "de": "peinlich",
+       "im_text": "peinlich",
+       "erkl": "Man schämt sich dafür."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Woher kommt der Ausdruck vermutlich?",
+       "optionen": [
+        "von Ärzten aus Regensburg",
+        "von Bauern aus Moldau",
+        "von Studenten aus Leipzig"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "In der Antike hatten vor allem arme Leute einen Kater.",
+       "richtig": false,
+       "erkl": "Nur reiche Leute konnten sich einen Rausch leisten."
+      },
+      {
+       "typ": "rf",
+       "aussage": "In den 1960er-Jahren war Alkohol sogar am Steuer normal.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was isst man in Moldau am Morgen danach?",
+       "loesung": "zum Beispiel Sauerkrautsuppe"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Schreib das Partizip II.",
+       "items": [
+        {
+         "text": "Er hat zu viel Wein ___. (trinken)",
+         "loesung": [
+          "getrunken"
+         ]
+        },
+        {
+         "text": "Sie ist erst um zehn Uhr ___. (aufstehen)",
+         "loesung": [
+          "aufgestanden"
+         ]
+        },
+        {
+         "text": "Wir haben eine Suppe ___. (essen)",
+         "loesung": [
+          "gegessen"
+         ]
+        },
+        {
+         "text": "Ich bin zu Hause ___. (bleiben)",
+         "loesung": [
+          "geblieben"
+         ]
+        }
+       ],
+       "regel": "Starke Verben: oft ge- … -en. Trennbare Verben: auf-ge-standen."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wortbildung",
+       "anweisung": "Schreib das Nomen auf -ung, -heit oder -keit.",
+       "items": [
+        {
+         "text": "gesund → die ___",
+         "loesung": [
+          "Gesundheit"
+         ]
+        },
+        {
+         "text": "bedeuten → die ___",
+         "loesung": [
+          "Bedeutung"
+         ]
+        },
+        {
+         "text": "müde → die ___",
+         "loesung": [
+          "Müdigkeit"
+         ]
+        },
+        {
+         "text": "krank → die ___",
+         "loesung": [
+          "Krankheit"
+         ]
+        }
+       ],
+       "regel": "Achtung: müde → die Müdigkeit"
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wiederholung (27.12.): wecken oder aufwachen?",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Mein Kater … mich jeden Morgen.",
+         "optionen": [
+          "weckt",
+          "wacht"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Nach der Party bin ich spät … .",
+         "optionen": [
+          "geweckt",
+          "aufgewacht"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Der Wecker hat ihn nicht … .",
+         "optionen": [
+          "aufgewacht",
+          "geweckt"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "Wiederholung (27.12.): Der Kater weckt mich. Ich wache auf."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Kater",
+         "1. eine männliche Katze, 2. Man fühlt sich schlecht, weil man zu viel getrunken hat."
+        ],
+        [
+         "vermutlich",
+         "wahrscheinlich, aber nicht ganz sicher"
+        ],
+        [
+         "der Rausch",
+         "der Zustand, wenn man zu viel Alkohol getrunken hat"
+        ],
+        [
+         "sich etwas leisten",
+         "genug Geld für etwas haben"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Wie sagt man „Kater“ auf Französisch? Welches Bild steckt in diesem Ausdruck?",
+      "Was hilft deiner Meinung nach gegen einen Kater?",
+      "Trinken junge Leute heute weniger Alkohol als früher? Was glaubst du?"
+     ]
+    },
+    {
+     "kategorie": "Gesundheit & Natur",
+     "titel": "Mitten im Winter: Die ersten Pollen fliegen",
+     "text": "Es ist Winter, aber für manche Allergiker beginnt schon jetzt eine schwierige Zeit. Das berichtet der Pollenservice der Medizinischen Universität Wien. Weil es rund um Weihnachten so mild war, blühen in Wien bereits die ersten Bäume und Sträucher.\n\nBesonders früh dran ist die Hasel. An einigen Orten sind ihre Pollen schon in der Luft. Die Fachleute erwarten zwar bald eine Pause, denn es soll wieder kälter werden. Trotzdem sollen Menschen mit einer Allergie die ersten Symptome ernst nehmen und sich vorbereiten.\n\nWer immer wieder mit Pollen in Kontakt kommt, kann nämlich empfindlicher werden. Dann reichen schon wenige Pollen, und die Beschwerden sind stärker. Typisch für eine solche Allergie sind eine laufende Nase und juckende Augen.",
+     "vokabeln": [
+      {
+       "de": "der Allergiker",
+       "im_text": "Allergiker",
+       "erkl": "Sein Körper reagiert stark auf bestimmte Stoffe, zum Beispiel auf Pollen."
+      },
+      {
+       "de": "mild",
+       "im_text": "mild",
+       "erkl": "nicht sehr kalt"
+      },
+      {
+       "de": "blühen",
+       "im_text": "blühen",
+       "erkl": "Blüten haben"
+      },
+      {
+       "de": "der Strauch",
+       "im_text": "Sträucher",
+       "erkl": "eine Pflanze, kleiner als ein Baum, mit vielen Ästen"
+      },
+      {
+       "de": "ernst nehmen",
+       "im_text": "ernst nehmen",
+       "erkl": "denken, dass etwas wichtig ist"
+      },
+      {
+       "de": "empfindlich",
+       "im_text": "empfindlicher",
+       "erkl": "Man reagiert schnell und stark auf etwas."
+      },
+      {
+       "de": "die Beschwerden",
+       "im_text": "Beschwerden",
+       "erkl": "Probleme mit der Gesundheit, zum Beispiel Schmerzen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Warum blühen die Pflanzen so früh?",
+       "optionen": [
+        "Es hat viel geschneit.",
+        "Es war mild.",
+        "Es war sehr windig."
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Fachleute erwarten bald eine Pause.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "Die Hasel blüht dieses Jahr besonders spät.",
+       "richtig": false,
+       "erkl": "Sie ist besonders früh dran."
+      },
+      {
+       "typ": "offen",
+       "frage": "Was sollen Allergiker jetzt tun?",
+       "loesung": "die ersten Symptome ernst nehmen und sich vorbereiten"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung im Nebensatz",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Viele",
+          "niesen,",
+          "weil",
+          "die",
+          "Hasel",
+          "blüht",
+          "schon",
+          "jetzt."
+         ],
+         "fehler": 5,
+         "korrektur": "Viele niesen, weil die Hasel schon jetzt blüht.",
+         "erkl": "Im weil-Satz steht das Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Die",
+          "Fachleute",
+          "glauben,",
+          "dass",
+          "es",
+          "wird",
+          "wieder",
+          "kälter."
+         ],
+         "fehler": 5,
+         "korrektur": "Die Fachleute glauben, dass es wieder kälter wird.",
+         "erkl": "Im dass-Satz steht das Verb am Ende."
+        },
+        {
+         "woerter": [
+          "Wer",
+          "hat",
+          "eine",
+          "Allergie,",
+          "soll",
+          "zum",
+          "Arzt",
+          "gehen."
+         ],
+         "fehler": 1,
+         "korrektur": "Wer eine Allergie hat, soll zum Arzt gehen.",
+         "erkl": "Auch im Nebensatz mit „wer“ steht das Verb am Ende."
+        }
+       ]
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Fälle nach Präpositionen",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "Die Pollen fliegen durch … Luft.",
+         "optionen": [
+          "der",
+          "die",
+          "den"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "Er geht mit … Allergie zum Arzt.",
+         "optionen": [
+          "seiner",
+          "seine",
+          "seinen"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "Die Tabletten sind gegen … Schnupfen.",
+         "optionen": [
+          "dem",
+          "der",
+          "den"
+         ],
+         "richtig": 2
+        },
+        {
+         "text": "Seit … Woche juckt meine Nase.",
+         "optionen": [
+          "eine",
+          "einer",
+          "einen"
+         ],
+         "richtig": 1
+        }
+       ],
+       "regel": "durch, gegen + Akkusativ. mit, seit + Dativ."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (27.12. und 25.12.)",
+       "anweisung": "Schreib das passende Wort: aufgefallen, sofort, tröpfelt.",
+       "items": [
+        {
+         "text": "Ist dir ___, dass die Sträucher schon blühen?",
+         "loesung": [
+          "aufgefallen"
+         ]
+        },
+        {
+         "text": "Bei starken Beschwerden soll man ___ zum Arzt gehen.",
+         "loesung": [
+          "sofort"
+         ]
+        },
+        {
+         "text": "Es regnet nur ein wenig, es ___.",
+         "loesung": [
+          "tröpfelt"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (27.12. und 25.12.): auffallen + Dativ, sofort, tröpfeln"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Allergiker",
+         "Sein Körper reagiert stark auf bestimmte Stoffe, zum Beispiel auf Pollen."
+        ],
+        [
+         "mild",
+         "nicht sehr kalt"
+        ],
+        [
+         "blühen",
+         "Blüten haben"
+        ],
+        [
+         "der Strauch",
+         "eine Pflanze, kleiner als ein Baum, mit vielen Ästen"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Hast du eine Allergie? Oder kennst du jemanden, der eine hat?",
+      "Was kann man gegen eine Pollenallergie tun?",
+      "Wie ist der Winter dieses Jahr in Frankreich? War er früher anders?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-30",
    "nachrichten": [
     {
@@ -3824,2034 +4855,6 @@ window.NACHRICHTEN = {
       "Welche Pflanzen gehören für dich zu Weihnachten?",
       "Was macht man in Frankreich mit Mistelzweigen?",
       "Verwendest du manchmal Heilpflanzen?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-24",
-   "nachrichten": [
-    {
-     "kategorie": "Österreich",
-     "titel": "Ö3-Weihnachtswunder endet mit Spendenrekord",
-     "text": "Das „Ö3-Weihnachtswunder“ ist mit einem Rekord zu Ende gegangen. Seit dem 19. Dezember hatten Tina Ritschl, Philipp Hansa und Andi Knoll auf dem Stadtplatz in Steyr 120 Stunden lang live gesendet. Am Heiligen Abend um 10 Uhr wurde das Ergebnis bekannt gegeben: 7.086.873 Euro. So viel Geld ist bei dieser Aktion noch nie zusammengekommen.\n\nDie Spenden gehen an den Soforthilfefonds von „Licht ins Dunkel“. Damit werden Familien in Österreich unterstützt, die plötzlich in Not geraten sind.\n\nTrotz des langen Programms war die Stimmung gut: Am zweiten Tag sang ein Chor mit mehr als 1.000 Menschen. Das beliebteste Wunschlied war „Driving Home for Christmas“ von Chris Rea. Im nächsten Jahr findet die Aktion in Leoben statt.",
-     "vokabeln": [
-      {
-       "de": "die Spende",
-       "im_text": "Spenden",
-       "erkl": "Geld, das man freiwillig für einen guten Zweck gibt"
-      },
-      {
-       "de": "bekannt geben",
-       "im_text": "bekannt gegeben",
-       "erkl": "etwas öffentlich mitteilen"
-      },
-      {
-       "de": "zusammenkommen",
-       "im_text": "zusammengekommen",
-       "erkl": "hier: nach und nach gesammelt werden"
-      },
-      {
-       "de": "jemanden unterstützen",
-       "im_text": "unterstützt",
-       "erkl": "jemandem helfen"
-      },
-      {
-       "de": "in Not geraten",
-       "im_text": "in Not geraten",
-       "erkl": "in eine sehr schwierige Lage kommen"
-      },
-      {
-       "de": "die Stimmung",
-       "im_text": "Stimmung",
-       "erkl": "das Gefühl, das in einer Gruppe herrscht"
-      },
-      {
-       "de": "stattfinden",
-       "im_text": "findet",
-       "erkl": "passieren, veranstaltet werden"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wofür wird das Geld verwendet?",
-       "optionen": [
-        "für den Stadtplatz in Steyr",
-        "für Familien in Not",
-        "für junge Musiker"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Aktion dauerte 120 Stunden.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Im nächsten Jahr sendet Ö3 wieder aus Steyr.",
-       "richtig": false,
-       "erkl": "Die Aktion findet dann in Leoben statt."
-      },
-      {
-       "typ": "offen",
-       "frage": "Welches Lied wurde am häufigsten gewünscht?",
-       "loesung": "„Driving Home for Christmas“ von Chris Rea."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben",
-       "anweisung": "Schreib das Präfix.",
-       "items": [
-        {
-         "text": "Die Aktion findet nächstes Jahr in Leoben ___.",
-         "loesung": [
-          "statt"
-         ]
-        },
-        {
-         "text": "Es kommt sehr viel Geld ___.",
-         "loesung": [
-          "zusammen"
-         ]
-        },
-        {
-         "text": "Viele Menschen rufen im Studio ___.",
-         "loesung": [
-          "an"
-         ]
-        }
-       ],
-       "regel": "Im Hauptsatz steht das Präfix am Satzende."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung (22.12.): trotz + Genitiv",
-       "anweisung": "Schreib den richtigen Artikel.",
-       "items": [
-        {
-         "text": "Trotz ___ Kälte kamen viele Besucher. (die Kälte)",
-         "loesung": [
-          "der"
-         ]
-        },
-        {
-         "text": "Trotz ___ Regens sang der Chor weiter. (der Regen)",
-         "loesung": [
-          "des"
-         ]
-        },
-        {
-         "text": "Trotz ___ langen Programms war die Stimmung gut. (das Programm)",
-         "loesung": [
-          "des"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (22.12.): trotz + Genitiv: der/das → des, die → der."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wiederholung (17.12.): damit oder deshalb?",
-       "anweisung": "Was passt?",
-       "items": [
-        {
-         "text": "Viele Leute spenden, … Familien schnell Hilfe bekommen.",
-         "optionen": [
-          "damit",
-          "deshalb"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Familien brauchen Hilfe, … spenden viele Leute.",
-         "optionen": [
-          "damit",
-          "deshalb"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ich rufe an, … mein Lied gespielt wird.",
-         "optionen": [
-          "deshalb",
-          "damit"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Wiederholung (17.12.): damit = Ziel, Verb am Ende; deshalb = Folge, Verb auf Position 2."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Spende",
-         "Geld, das man freiwillig für einen guten Zweck gibt"
-        ],
-        [
-         "jemanden unterstützen",
-         "jemandem helfen"
-        ],
-        [
-         "in Not geraten",
-         "in eine sehr schwierige Lage kommen"
-        ],
-        [
-         "die Stimmung",
-         "das Gefühl, das in einer Gruppe herrscht"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Für welchen Zweck würdest du Geld spenden?",
-      "Gibt es in Frankreich ähnliche Spendenaktionen?",
-      "Welches Weihnachtslied gefällt dir am besten?"
-     ]
-    },
-    {
-     "kategorie": "Film",
-     "titel": "Clint Eastwood mit 96 Jahren gestorben",
-     "text": "Hollywood trauert: Clint Eastwood ist tot. Der Schauspieler und Regisseur starb im Alter von 96 Jahren friedlich in Carmel in Kalifornien, wie seine Sprecherin mitteilte.\n\nEastwood wurde 1930 in San Francisco geboren. Nachdem er in einer Fernsehserie als Cowboy aufgetreten war, gelang ihm in den 60er-Jahren der Durchbruch: Der italienische Regisseur Sergio Leone machte ihn mit seinen Western weltberühmt. In den 70er-Jahren folgte die Rolle des Polizisten „Dirty Harry“.\n\nSpäter wurde Eastwood auch als Regisseur gefeiert. „Erbarmungslos“ und „Million Dollar Baby“ gewannen jeweils den Oscar für den besten Film und die beste Regie. In den 80er-Jahren war er außerdem Bürgermeister von Carmel. Selbst mit über 90 Jahren drehte er noch Filme, zuletzt den Justizthriller „Juror No. 2“.",
-     "vokabeln": [
-      {
-       "de": "trauern",
-       "im_text": "trauert",
-       "erkl": "sehr traurig sein, weil jemand gestorben ist"
-      },
-      {
-       "de": "mitteilen",
-       "im_text": "mitteilte",
-       "erkl": "eine Information weitergeben"
-      },
-      {
-       "de": "auftreten",
-       "im_text": "aufgetreten",
-       "erkl": "auf der Bühne oder im Film zu sehen sein"
-      },
-      {
-       "de": "der Durchbruch",
-       "im_text": "Durchbruch",
-       "erkl": "der erste große Erfolg"
-      },
-      {
-       "de": "die Rolle",
-       "im_text": "Rolle",
-       "erkl": "die Figur, die ein Schauspieler spielt"
-      },
-      {
-       "de": "jeweils",
-       "im_text": "jeweils",
-       "erkl": "jeder oder jedes für sich"
-      },
-      {
-       "de": "einen Film drehen",
-       "im_text": "drehte",
-       "erkl": "einen Film machen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer machte Eastwood mit Western weltberühmt?",
-       "optionen": [
-        "ein amerikanischer Bürgermeister",
-        "Sergio Leone",
-        "seine Sprecherin"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Eastwood hatte auch ein politisches Amt.",
-       "richtig": true,
-       "erkl": "Er war Bürgermeister von Carmel."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wann wurde er geboren?",
-         "1930"
-        ],
-        [
-         "Wo starb er?",
-         "in Carmel"
-        ],
-        [
-         "Wie heißt sein Justizthriller?",
-         "„Juror No. 2“"
-        ]
-       ]
-      },
-      {
-       "typ": "offen",
-       "frage": "Welche Oscars gewannen die beiden genannten Filme?",
-       "loesung": "Den Oscar für den besten Film und den für die beste Regie."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle das richtige Hilfsverb.",
-       "items": [
-        {
-         "text": "Eastwood … mit 96 Jahren gestorben.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Er … viele Filme gedreht.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Er … in einer Serie aufgetreten.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Ihm … der Durchbruch gelungen.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Perfekt mit sein: sterben, auftreten, gelingen. Mit haben: drehen, spielen."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Nachdem + Plusquamperfekt",
-       "anweisung": "Schreib „hatte“ oder „war“.",
-       "items": [
-        {
-         "text": "Nachdem er in einer Serie aufgetreten ___, wurde er berühmt.",
-         "loesung": [
-          "war"
-         ]
-        },
-        {
-         "text": "Nachdem er viele Western gedreht ___, spielte er einen Polizisten.",
-         "loesung": [
-          "hatte"
-         ]
-        },
-        {
-         "text": "Nachdem er Bürgermeister geworden ___, machte er weiter Filme.",
-         "loesung": [
-          "war"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (20.12.): Nachdem ich zum Institut gegangen war, habe ich gebummelt."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Viele",
-          "sind",
-          "traurig,",
-          "weil",
-          "Eastwood",
-          "ist",
-          "gestorben."
-         ],
-         "fehler": 5,
-         "korrektur": "Viele sind traurig, weil Eastwood gestorben ist.",
-         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Ich",
-          "wusste",
-          "nicht,",
-          "dass",
-          "er",
-          "war",
-          "Bürgermeister."
-         ],
-         "fehler": 5,
-         "korrektur": "Ich wusste nicht, dass er Bürgermeister war.",
-         "erkl": "Im dass-Satz steht das konjugierte Verb am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "mitteilen",
-         "eine Information weitergeben"
-        ],
-        [
-         "der Durchbruch",
-         "der erste große Erfolg"
-        ],
-        [
-         "die Rolle",
-         "die Figur, die ein Schauspieler spielt"
-        ],
-        [
-         "einen Film drehen",
-         "einen Film machen"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welcher Film hat dir in letzter Zeit gut gefallen?",
-      "Schaust du gern Western? Warum (nicht)?",
-      "Sollten Schauspieler in die Politik gehen?"
-     ]
-    },
-    {
-     "kategorie": "Medizin",
-     "titel": "Forscher untersuchen rätselhaften „Winterschlaf“ einer Frau",
-     "text": "Eine Frau aus den Niederlanden fiel mehr als 30 Jahre lang jeden Winter in einen seltsamen Zustand. Ihre Körpertemperatur sank bis auf 31 Grad, normal sind etwa 37 Grad. Sie bewegte sich langsamer, dachte langsamer und reagierte manchmal kaum noch. Im Sommer ging es ihr wieder besser.\n\nNach ihrem Tod mit 57 Jahren untersuchte ein Team aus Amsterdam ihr Gehirn. Auffällig war der Hypothalamus, der unter anderem die Temperatur des Körpers steuert: Einige Hormone waren dort kaum nachweisbar.\n\nEin echter Winterschlaf wie bei Tieren war es aber wahrscheinlich nicht, meint die Forscherin Chun-Xia Yi. Offen bleibt auch, ob die Veränderungen im Gehirn die Ursache oder eine Folge der Krankheit waren. Nur wenige ähnliche Fälle sind bekannt.",
-     "vokabeln": [
-      {
-       "de": "seltsam",
-       "im_text": "seltsamen",
-       "erkl": "schwer zu erklären"
-      },
-      {
-       "de": "der Winterschlaf",
-       "im_text": "Winterschlaf",
-       "erkl": "der lange Schlaf mancher Tiere in der kalten Jahreszeit"
-      },
-      {
-       "de": "der Zustand",
-       "im_text": "Zustand",
-       "erkl": "wie es jemandem oder einer Sache gerade geht"
-      },
-      {
-       "de": "sinken",
-       "im_text": "sank",
-       "erkl": "niedriger werden"
-      },
-      {
-       "de": "steuern",
-       "im_text": "steuert",
-       "erkl": "kontrollieren, lenken"
-      },
-      {
-       "de": "nachweisbar",
-       "im_text": "nachweisbar",
-       "erkl": "Man kann zeigen, dass es da ist."
-      },
-      {
-       "de": "die Ursache",
-       "im_text": "Ursache",
-       "erkl": "der Grund, warum etwas passiert"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie tief sank die Körpertemperatur der Frau?",
-       "optionen": [
-        "bis auf 35 Grad",
-        "bis auf 31 Grad",
-        "bis auf 27 Grad"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Beschwerden traten vor allem im Sommer auf.",
-       "richtig": false,
-       "erkl": "Sie traten im Winter auf. Im Sommer ging es ihr besser."
-      },
-      {
-       "typ": "offen",
-       "frage": "Welche Aufgabe hat der Hypothalamus laut Text?",
-       "loesung": "Er steuert unter anderem die Temperatur des Körpers."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Ursache der Krankheit ist noch nicht geklärt.",
-       "richtig": true
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: -ung, -heit, -keit",
-       "anweisung": "Schreib das Nomen.",
-       "items": [
-        {
-         "text": "untersuchen → die ___",
-         "loesung": [
-          "Untersuchung"
-         ]
-        },
-        {
-         "text": "krank → die ___",
-         "loesung": [
-          "Krankheit"
-         ]
-        },
-        {
-         "text": "verändern → die ___",
-         "loesung": [
-          "Veränderung"
-         ]
-        },
-        {
-         "text": "müde → die ___",
-         "loesung": [
-          "Müdigkeit"
-         ]
-        }
-       ],
-       "regel": "Nomen auf -heit, -keit und -ung sind immer feminin."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Fälle nach Präpositionen",
-       "anweisung": "Was passt?",
-       "items": [
-        {
-         "text": "Nach … Tod wurde das Gehirn untersucht.",
-         "optionen": [
-          "ihren",
-          "ihrem",
-          "ihrer"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Frau kam aus … Niederlanden.",
-         "optionen": [
-          "den",
-          "die",
-          "der"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Bei … Tieren ist Winterschlaf normal.",
-         "optionen": [
-          "viele",
-          "vieler",
-          "vielen"
-         ],
-         "richtig": 2
-        },
-        {
-         "text": "Ohne … Untersuchung wüsste man nichts.",
-         "optionen": [
-          "diese",
-          "dieser",
-          "diesem"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "nach, aus, bei + Dativ; ohne + Akkusativ."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Niemand",
-          "weiß,",
-          "warum",
-          "die",
-          "Temperatur",
-          "ist",
-          "gesunken."
-         ],
-         "fehler": 5,
-         "korrektur": "Niemand weiß, warum die Temperatur gesunken ist.",
-         "erkl": "Im Nebensatz steht das konjugierte Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Die",
-          "Forscherin",
-          "glaubt,",
-          "dass",
-          "es",
-          "war",
-          "kein",
-          "Winterschlaf."
-         ],
-         "fehler": 5,
-         "korrektur": "Die Forscherin glaubt, dass es kein Winterschlaf war.",
-         "erkl": "Im dass-Satz steht das konjugierte Verb am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Winterschlaf",
-         "der lange Schlaf mancher Tiere in der kalten Jahreszeit"
-        ],
-        [
-         "sinken",
-         "niedriger werden"
-        ],
-        [
-         "steuern",
-         "kontrollieren, lenken"
-        ],
-        [
-         "die Ursache",
-         "der Grund, warum etwas passiert"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Fühlst du dich im Winter anders als im Sommer?",
-      "Würdest du dein Gehirn der Forschung spenden?",
-      "Welches Organ findest du am interessantesten?"
-     ]
-    },
-    {
-     "kategorie": "Fußball",
-     "titel": "Arsenal feiert Weihnachten an der Tabellenspitze",
-     "text": "Der FC Arsenal geht als Tabellenführer der Premier League in die Weihnachtstage. Nach 16 Spielen haben die Londoner sechs Punkte Vorsprung auf Manchester City. Am Sonntag besiegten sie Manchester United mit 3:2. United steht nun auf dem letzten Platz.\n\nTrotzdem gibt es Kritik. Der frühere Arsenal-Stürmer Theo Walcott findet, dass die Mannschaft schlechter dasteht als in der letzten Saison. Unter anderem vermisst er die Angreifer Leandro Trossard und Gabriel Martinelli, die den Verein verlassen haben.\n\nAuch die Abwehr macht Sorgen: Seit acht Spielen hat Arsenal immer mindestens ein Gegentor kassiert. Immerhin soll Bukayo Saka bald wieder trainieren. Am 27. Dezember tritt Arsenal bei Crystal Palace an, denn in England wird auch rund um die Feiertage gespielt.",
-     "vokabeln": [
-      {
-       "de": "der Tabellenführer",
-       "im_text": "Tabellenführer",
-       "erkl": "die Mannschaft auf Platz eins"
-      },
-      {
-       "de": "der Vorsprung",
-       "im_text": "Vorsprung",
-       "erkl": "der Abstand zu denen, die hinter einem sind"
-      },
-      {
-       "de": "besiegen",
-       "im_text": "besiegten",
-       "erkl": "gegen jemanden gewinnen"
-      },
-      {
-       "de": "vermissen",
-       "im_text": "vermisst",
-       "erkl": "traurig sein, dass jemand nicht mehr da ist"
-      },
-      {
-       "de": "das Gegentor",
-       "im_text": "Gegentor",
-       "erkl": "ein Tor, das der Gegner schießt"
-      },
-      {
-       "de": "kassieren",
-       "im_text": "kassiert",
-       "erkl": "hier: ein Tor bekommen"
-      },
-      {
-       "de": "antreten",
-       "im_text": "tritt",
-       "erkl": "zu einem Wettkampf kommen und spielen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer ist der erste Verfolger von Arsenal?",
-       "optionen": [
-        "Crystal Palace",
-        "Manchester United",
-        "Manchester City"
-       ],
-       "richtig": 2
-      },
-      {
-       "typ": "rf",
-       "aussage": "Theo Walcott ist mit der Mannschaft sehr zufrieden.",
-       "richtig": false,
-       "erkl": "Er findet, dass sie schlechter dasteht als in der letzten Saison."
-      },
-      {
-       "typ": "offen",
-       "frage": "Welches Problem hat Arsenal in der Abwehr?",
-       "loesung": "Die Mannschaft hat seit acht Spielen immer mindestens ein Gegentor kassiert."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Arsenal spielt noch im Dezember wieder.",
-       "richtig": true
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben",
-       "anweisung": "Schreib das Präfix.",
-       "items": [
-        {
-         "text": "Arsenal tritt am 27. Dezember bei Crystal Palace ___.",
-         "loesung": [
-          "an"
-         ]
-        },
-        {
-         "text": "Der Schiedsrichter pfeift das Spiel um 16 Uhr ___. (= Er beginnt es.)",
-         "loesung": [
-          "an"
-         ]
-        },
-        {
-         "text": "Der Schiedsrichter pfeift das Spiel nach 90 Minuten ___. (= Er beendet es.)",
-         "loesung": [
-          "ab"
-         ]
-        }
-       ],
-       "regel": "Im Hauptsatz steht das Präfix am Satzende."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle das richtige Hilfsverb.",
-       "items": [
-        {
-         "text": "Arsenal … gegen Manchester United gewonnen.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Zwei Angreifer … den Verein verlassen.",
-         "optionen": [
-          "sind",
-          "haben"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Viele Fans … nach London gefahren.",
-         "optionen": [
-          "sind",
-          "haben"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Das Team … auf Platz eins geblieben.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Perfekt mit sein: Bewegung von A nach B (fahren) und bleiben. Achtung: verlassen → haben."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Walcott",
-          "findet,",
-          "dass",
-          "die",
-          "Mannschaft",
-          "ist",
-          "schlechter."
-         ],
-         "fehler": 5,
-         "korrektur": "Walcott findet, dass die Mannschaft schlechter ist.",
-         "erkl": "Im dass-Satz steht das konjugierte Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Der",
-          "Trainer",
-          "freut",
-          "sich,",
-          "weil",
-          "Saka",
-          "kann",
-          "bald",
-          "trainieren."
-         ],
-         "fehler": 6,
-         "korrektur": "Der Trainer freut sich, weil Saka bald trainieren kann.",
-         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Tabellenführer",
-         "die Mannschaft auf Platz eins"
-        ],
-        [
-         "der Vorsprung",
-         "der Abstand zu denen, die hinter einem sind"
-        ],
-        [
-         "das Gegentor",
-         "ein Tor, das der Gegner schießt"
-        ],
-        [
-         "kassieren",
-         "hier: ein Tor bekommen"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Sollte man an den Feiertagen Fußball spielen?",
-      "Was ist für einen Schiedsrichter in einem engen Spiel besonders schwierig?",
-      "Welche Mannschaft hat dich in dieser Saison überrascht?"
-     ]
-    },
-    {
-     "kategorie": "Natur",
-     "titel": "Schnee und Wind: Lawinengefahr in den Alpen steigt",
-     "text": "Wer über Weihnachten in den österreichischen Alpen Schi fahren möchte, sollte vorsichtig sein. Am Heiligen Abend regnet es in vielen Tälern, oberhalb von etwa 1.000 bis 1.400 Metern schneit es. Dazu weht ein kräftiger Wind aus Westen und Nordwesten.\n\nDeshalb steigt laut einem Bericht vom Mittwoch die Lawinengefahr abseits der Pisten in fast allen Bergregionen. Wie viel Schnee genau fällt, war lange unsicher, weil die Wettermodelle verschiedene Ergebnisse zeigten.\n\nGefährlich wird es vor allem, wenn frischer Schnee auf einer schwachen alten Schneedecke liegt. Dann kann schon ein einzelner Schifahrer eine Lawine auslösen. Fachleute empfehlen, auf den geöffneten Pisten zu bleiben und jeden Morgen den Lawinenbericht zu lesen.",
-     "vokabeln": [
-      {
-       "de": "die Lawine",
-       "im_text": "Lawine",
-       "erkl": "viel Schnee, der schnell einen Berg hinunterrutscht"
-      },
-      {
-       "de": "das Tal",
-       "im_text": "Tälern",
-       "erkl": "das tiefe Gebiet zwischen zwei Bergen"
-      },
-      {
-       "de": "wehen",
-       "im_text": "weht",
-       "erkl": "Das macht der Wind."
-      },
-      {
-       "de": "abseits",
-       "im_text": "abseits",
-       "erkl": "nicht auf dem normalen Weg, daneben"
-      },
-      {
-       "de": "die Piste",
-       "im_text": "Pisten",
-       "erkl": "der präparierte Hang, auf dem man Schi fährt"
-      },
-      {
-       "de": "die Schneedecke",
-       "im_text": "Schneedecke",
-       "erkl": "der Schnee, der auf dem Boden liegt"
-      },
-      {
-       "de": "auslösen",
-       "im_text": "auslösen",
-       "erkl": "machen, dass etwas beginnt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo steigt die Lawinengefahr besonders?",
-       "optionen": [
-        "in den Tälern",
-        "abseits der Pisten",
-        "auf den Straßen"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "In vielen Tälern regnet es am Heiligen Abend.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum war die Schneemenge lange unsicher?",
-       "loesung": "Weil die Wettermodelle verschiedene Ergebnisse zeigten."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Eine Lawine kann nur von großen Gruppen ausgelöst werden.",
-       "richtig": false,
-       "erkl": "Schon ein einzelner Schifahrer kann sie auslösen."
-      },
-      {
-       "typ": "offen",
-       "frage": "Was empfehlen Fachleute?",
-       "loesung": "Man soll auf den geöffneten Pisten bleiben und jeden Morgen den Lawinenbericht lesen."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung (22.12.): wenn ich … wäre / hätte",
-       "anweisung": "Schreib „wäre“, „hätte“ oder „würde“.",
-       "items": [
-        {
-         "text": "Wenn ich mehr Zeit ___, würde ich jede Woche Schi fahren.",
-         "loesung": [
-          "hätte"
-         ]
-        },
-        {
-         "text": "Wenn das Wetter besser ___, könnten wir in die Berge fahren.",
-         "loesung": [
-          "wäre"
-         ]
-        },
-        {
-         "text": "Wenn die Gefahr groß wäre, ___ ich zu Hause bleiben.",
-         "loesung": [
-          "würde"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (22.12.): Wenn ich adelig wäre, … (nicht real → Konjunktiv II)."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: -heit, -keit, -ung",
-       "anweisung": "Schreib das Nomen.",
-       "items": [
-        {
-         "text": "unsicher → die ___",
-         "loesung": [
-          "Unsicherheit"
-         ]
-        },
-        {
-         "text": "warnen → die ___",
-         "loesung": [
-          "Warnung"
-         ]
-        },
-        {
-         "text": "schnell → die ___",
-         "loesung": [
-          "Schnelligkeit"
-         ]
-        },
-        {
-         "text": "empfehlen → die ___",
-         "loesung": [
-          "Empfehlung"
-         ]
-        }
-       ],
-       "regel": "Nomen auf -heit, -keit und -ung sind immer feminin."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Fälle nach Präpositionen",
-       "anweisung": "Was passt?",
-       "items": [
-        {
-         "text": "Wir bleiben auf … Piste. (Wo?)",
-         "optionen": [
-          "die",
-          "der",
-          "den"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Der Schnee fällt auf … Boden. (Wohin?)",
-         "optionen": [
-          "den",
-          "dem",
-          "der"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Wir fahren in … Berge. (Wohin?)",
-         "optionen": [
-          "den",
-          "der",
-          "die"
-         ],
-         "richtig": 2
-        },
-        {
-         "text": "In … Alpen schneit es. (Wo?)",
-         "optionen": [
-          "die",
-          "den",
-          "der"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Wechselpräpositionen: Wohin? + Akkusativ; Wo? + Dativ."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Lawine",
-         "viel Schnee, der schnell einen Berg hinunterrutscht"
-        ],
-        [
-         "das Tal",
-         "das tiefe Gebiet zwischen zwei Bergen"
-        ],
-        [
-         "die Piste",
-         "der präparierte Hang, auf dem man Schi fährt"
-        ],
-        [
-         "auslösen",
-         "machen, dass etwas beginnt"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Fährst du lieber auf der Piste oder abseits davon?",
-      "Was nimmst du mit, wenn du in die Berge gehst?",
-      "Weiße Weihnachten: Ist dir das wichtig?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-23",
-   "nachrichten": [
-    {
-     "kategorie": "Österreich",
-     "titel": "Klimabilanz: 2026 war eines der wärmsten Jahre",
-     "text": "In Österreich geht ein extremes Jahr zu Ende. Laut der vorläufigen Bilanz des Wetterdienstes GeoSphere Austria teilt sich 2026 mit 2018 und 2023 den zweiten Platz der wärmsten Jahre. Gemessen wird seit 260 Jahren.\n\nAnfang August wurde in Bad Deutsch-Altenburg östlich von Wien ein neuer Hitzerekord aufgestellt: 41,2 Grad. In Orten unter 500 Metern gab es durchschnittlich 47 Hitzetage, so viele wie noch nie.\n\nGleichzeitig gehört 2026 zu den drei trockensten Jahren der Messgeschichte. Weil es monatelang zu wenig regnete, trockneten die Böden aus, und der Wasserstand vieler Flüsse sank stark. Der Regen im Dezember hat die Lage nur kurzfristig verbessert. Auch die Natur reagierte: Der erste Kuckuck war schon am 9. April zu hören, zwei Wochen früher als üblich.",
-     "vokabeln": [
-      {
-       "de": "vorläufig",
-       "im_text": "vorläufigen",
-       "erkl": "noch nicht endgültig, es kann sich noch ändern"
-      },
-      {
-       "de": "einen Rekord aufstellen",
-       "im_text": "aufgestellt",
-       "erkl": "einen neuen besten oder höchsten Wert erreichen"
-      },
-      {
-       "de": "durchschnittlich",
-       "im_text": "durchschnittlich",
-       "erkl": "im Mittel, normalerweise gerechnet"
-      },
-      {
-       "de": "austrocknen",
-       "im_text": "trockneten",
-       "erkl": "das ganze Wasser verlieren"
-      },
-      {
-       "de": "der Wasserstand",
-       "im_text": "Wasserstand",
-       "erkl": "wie hoch das Wasser in einem Fluss oder See ist"
-      },
-      {
-       "de": "kurzfristig",
-       "im_text": "kurzfristig",
-       "erkl": "nur für kurze Zeit"
-      },
-      {
-       "de": "üblich",
-       "im_text": "üblich",
-       "erkl": "normal, wie meistens"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Hitzetage gab es im Durchschnitt unter 500 Metern?",
-       "optionen": [
-        "41",
-        "47",
-        "260"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "2026 war allein das wärmste Jahr der Messgeschichte.",
-       "richtig": false,
-       "erkl": "Es teilt sich den zweiten Platz mit 2018 und 2023."
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum trockneten die Böden aus?",
-       "loesung": "Weil es monatelang zu wenig regnete."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Kuckuck war früher als üblich zu hören.",
-       "richtig": true
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: -heit, -keit, -ung",
-       "anweisung": "Schreib das Nomen.",
-       "items": [
-        {
-         "text": "trocken → die ___",
-         "loesung": [
-          "Trockenheit"
-         ]
-        },
-        {
-         "text": "messen → die ___",
-         "loesung": [
-          "Messung"
-         ]
-        },
-        {
-         "text": "feucht → die ___",
-         "loesung": [
-          "Feuchtigkeit"
-         ]
-        },
-        {
-         "text": "verbessern → die ___",
-         "loesung": [
-          "Verbesserung"
-         ]
-        }
-       ],
-       "regel": "Nomen auf -heit, -keit und -ung sind immer feminin."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung (22.12.): trotz + Genitiv",
-       "anweisung": "Schreib die richtige Form.",
-       "items": [
-        {
-         "text": "Trotz ___ Regens im Dezember bleibt es zu trocken. (der Regen)",
-         "loesung": [
-          "des"
-         ]
-        },
-        {
-         "text": "Trotz ___ Hitze arbeiteten viele Menschen draußen. (die Hitze)",
-         "loesung": [
-          "der"
-         ]
-        },
-        {
-         "text": "Trotz des ___ gingen wir spazieren. (das Wetter)",
-         "loesung": [
-          "Wetters"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (22.12.): trotz + Genitiv: trotz des Problems, trotz der Hitze."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Die",
-          "Böden",
-          "sind",
-          "trocken,",
-          "weil",
-          "es",
-          "hat",
-          "wenig",
-          "geregnet."
-         ],
-         "fehler": 6,
-         "korrektur": "Die Böden sind trocken, weil es wenig geregnet hat.",
-         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Forscher",
-          "sagen,",
-          "dass",
-          "der",
-          "Sommer",
-          "war",
-          "extrem",
-          "heiß."
-         ],
-         "fehler": 5,
-         "korrektur": "Forscher sagen, dass der Sommer extrem heiß war.",
-         "erkl": "Im dass-Satz steht das konjugierte Verb am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "vorläufig",
-         "noch nicht endgültig, es kann sich noch ändern"
-        ],
-        [
-         "der Wasserstand",
-         "wie hoch das Wasser in einem Fluss oder See ist"
-        ],
-        [
-         "kurzfristig",
-         "nur für kurze Zeit"
-        ],
-        [
-         "üblich",
-         "normal, wie meistens"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Wie hast du den Sommer 2026 erlebt?",
-      "Was können Städte gegen große Hitze tun?",
-      "Merkst du in der Natur, dass sich das Klima verändert?"
-     ]
-    },
-    {
-     "kategorie": "Weltall",
-     "titel": "Starship: Erstmals beide Raketenstufen aufgefangen",
-     "text": "Nach der Absage am Sonntag hat es einen Tag später geklappt: Die Riesenrakete Starship ist am Montag in Texas zu ihrem 16. Testflug gestartet. Rund sechseinhalb Minuten nach dem Start kehrte die untere Stufe zum Startturm zurück, wo sie von zwei riesigen Greifarmen aufgefangen wurde.\n\nDie obere Stufe flog weiter und blieb fast einen Tag im All. Dort setzte sie 24 Starlink-Satelliten aus. Am Dienstag kam auch sie zurück und wurde ebenfalls vom Turm gefangen. Damit hat SpaceX zum ersten Mal beide Stufen bei demselben Flug zurückgeholt.\n\nFirmenchef Elon Musk sprach von einem Meilenstein. Beide Teile seien in gutem Zustand und sollten noch einmal fliegen. Wenn man Raketen wiederverwenden kann, werden Flüge ins All deutlich billiger.",
-     "vokabeln": [
-      {
-       "de": "klappen",
-       "im_text": "geklappt",
-       "erkl": "funktionieren, gelingen"
-      },
-      {
-       "de": "die Stufe",
-       "im_text": "Stufe",
-       "erkl": "hier: ein Teil einer Rakete"
-      },
-      {
-       "de": "der Greifarm",
-       "im_text": "Greifarmen",
-       "erkl": "ein Arm einer Maschine, der etwas festhalten kann"
-      },
-      {
-       "de": "aussetzen",
-       "im_text": "setzte",
-       "erkl": "hier: Satelliten im All loslassen"
-      },
-      {
-       "de": "ebenfalls",
-       "im_text": "ebenfalls",
-       "erkl": "auch"
-      },
-      {
-       "de": "der Meilenstein",
-       "im_text": "Meilenstein",
-       "erkl": "ein sehr wichtiger Schritt in einer Entwicklung"
-      },
-      {
-       "de": "wiederverwenden",
-       "im_text": "wiederverwenden",
-       "erkl": "etwas noch einmal benutzen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was ist bei diesem Flug zum ersten Mal gelungen?",
-       "optionen": [
-        "der Start einer so großen Rakete",
-        "das Auffangen beider Stufen bei einem Flug",
-        "das Aussetzen von Satelliten"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die obere Stufe kam nach sechseinhalb Minuten zurück.",
-       "richtig": false,
-       "erkl": "Das war die untere Stufe. Die obere blieb fast einen Tag im All."
-      },
-      {
-       "typ": "offen",
-       "frage": "Was hat Starship im All gemacht?",
-       "loesung": "Es hat 24 Starlink-Satelliten ausgesetzt."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Beide Stufen sollen noch einmal fliegen.",
-       "richtig": true
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: haben oder sein?",
-       "anweisung": "Wähle das richtige Hilfsverb.",
-       "items": [
-        {
-         "text": "Die Rakete … am Montag gestartet.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Der Turm … die Stufe aufgefangen.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die obere Stufe … lange im All geblieben.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "SpaceX … 24 Satelliten ausgesetzt.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Perfekt mit sein: Bewegung oder Veränderung (starten, fliegen) – und immer bei bleiben, sein, passieren."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben",
-       "anweisung": "Schreib das Präfix.",
-       "items": [
-        {
-         "text": "Die Greifarme fangen die Stufe ___.",
-         "loesung": [
-          "auf"
-         ]
-        },
-        {
-         "text": "Die obere Stufe setzt Satelliten ___.",
-         "loesung": [
-          "aus"
-         ]
-        },
-        {
-         "text": "Am Dienstag kam auch die obere Stufe ___.",
-         "loesung": [
-          "zurück"
-         ]
-        }
-       ],
-       "regel": "Im Hauptsatz steht das Präfix am Satzende."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Fälle nach Präpositionen",
-       "anweisung": "Was passt?",
-       "items": [
-        {
-         "text": "Die Stufe kehrt zu … Turm zurück.",
-         "optionen": [
-          "den",
-          "dem",
-          "der"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Nach … Start blieb alles ruhig.",
-         "optionen": [
-          "dem",
-          "den",
-          "des"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Die Satelliten fliegen um … Erde.",
-         "optionen": [
-          "der",
-          "dem",
-          "die"
-         ],
-         "richtig": 2
-        },
-        {
-         "text": "Die Stufe wurde von … Greifarmen gefangen.",
-         "optionen": [
-          "die",
-          "den",
-          "der"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "zu, nach, von + Dativ; um + Akkusativ."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "klappen",
-         "funktionieren, gelingen"
-        ],
-        [
-         "ebenfalls",
-         "auch"
-        ],
-        [
-         "der Meilenstein",
-         "ein sehr wichtiger Schritt in einer Entwicklung"
-        ],
-        [
-         "wiederverwenden",
-         "etwas noch einmal benutzen"
-        ]
-       ]
-      }
-     ],
-     "diskussion": [
-      "Findest du diesen Erfolg wichtig für die Menschheit?",
-      "Welche Dinge könnte man im Alltag öfter wiederverwenden?"
-     ]
-    },
-    {
-     "kategorie": "Frankreich",
-     "titel": "Macron feiert mit Soldaten im Libanon",
-     "text": "Der französische Präsident Emmanuel Macron ist für zwei Tage in den Libanon gereist. Am Montag besuchte er französische Soldaten im Süden des Landes und nahm an ihrem Weihnachtsessen teil. Die Soldaten gehören zur Friedenstruppe der Vereinten Nationen, die dort seit 1978 im Einsatz ist. Ihr Mandat endet am 31. Dezember, danach sollen die Truppen schrittweise abziehen.\n\nMacron warnte, dass dadurch eine Sicherheitslücke entstehen könnte. Deshalb schlug er eine neue internationale Mission vor, die die libanesische Armee unterstützen soll. Außerdem forderte er Israel auf, sich aus dem Süden des Landes zurückzuziehen. Am Dienstag traf er in der Nähe von Beirut Präsident Joseph Aoun.\n\nFür Macron war es das letzte Weihnachtsessen mit Soldaten als Präsident, denn seine Amtszeit endet im Mai.",
-     "vokabeln": [
-      {
-       "de": "teilnehmen an",
-       "im_text": "nahm",
-       "erkl": "bei etwas dabei sein und mitmachen"
-      },
-      {
-       "de": "die Friedenstruppe",
-       "im_text": "Friedenstruppe",
-       "erkl": "Soldaten, die den Frieden in einem Land schützen sollen"
-      },
-      {
-       "de": "das Mandat",
-       "im_text": "Mandat",
-       "erkl": "der offizielle Auftrag"
-      },
-      {
-       "de": "abziehen",
-       "im_text": "abziehen",
-       "erkl": "hier: ein Gebiet mit den Soldaten verlassen"
-      },
-      {
-       "de": "vorschlagen",
-       "im_text": "schlug",
-       "erkl": "eine Idee nennen"
-      },
-      {
-       "de": "auffordern",
-       "im_text": "forderte",
-       "erkl": "jemandem deutlich sagen, dass er etwas tun soll"
-      },
-      {
-       "de": "die Amtszeit",
-       "im_text": "Amtszeit",
-       "erkl": "die Zeit, in der jemand Präsident oder Minister ist"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann endet das Mandat der Friedenstruppe?",
-       "optionen": [
-        "am 31. Dezember",
-        "im Mai",
-        "am Dienstag"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Macron möchte eine neue internationale Mission.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Wen soll die neue Mission unterstützen?",
-       "loesung": "die libanesische Armee"
-      },
-      {
-       "typ": "rf",
-       "aussage": "Macron bleibt noch mehrere Jahre Präsident.",
-       "richtig": false,
-       "erkl": "Seine Amtszeit endet im Mai."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Trennbare Verben",
-       "anweisung": "Schreib das Präfix.",
-       "items": [
-        {
-         "text": "Macron nahm am Weihnachtsessen ___.",
-         "loesung": [
-          "teil"
-         ]
-        },
-        {
-         "text": "Er schlug eine neue Mission ___.",
-         "loesung": [
-          "vor"
-         ]
-        },
-        {
-         "text": "Er forderte Israel zum Rückzug ___.",
-         "loesung": [
-          "auf"
-         ]
-        }
-       ],
-       "regel": "Im Hauptsatz steht das Präfix am Satzende."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: -ung, -heit, -keit",
-       "anweisung": "Schreib das Nomen.",
-       "items": [
-        {
-         "text": "sicher → die ___",
-         "loesung": [
-          "Sicherheit"
-         ]
-        },
-        {
-         "text": "unterstützen → die ___",
-         "loesung": [
-          "Unterstützung"
-         ]
-        },
-        {
-         "text": "frei → die ___",
-         "loesung": [
-          "Freiheit"
-         ]
-        },
-        {
-         "text": "möglich → die ___",
-         "loesung": [
-          "Möglichkeit"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung (22.12.)",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Der Präsident hält vor den Soldaten eine ___.",
-         "loesung": [
-          "Rede"
-         ]
-        },
-        {
-         "text": "Bitte ___ mich nicht, wenn ich spreche! (unterbrechen, du)",
-         "loesung": [
-          "unterbrich"
-         ]
-        },
-        {
-         "text": "Der Besuch hat den Soldaten gut ___. (gefallen)",
-         "loesung": [
-          "gefallen"
-         ]
-        },
-        {
-         "text": "Wenn ich Präsident ___, würde ich viel reisen. (sein)",
-         "loesung": [
-          "wäre"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (22.12.): eine Rede halten; Unterbrich mich nicht!; gefallen – hat gefallen; Wenn ich … wäre."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Macron",
-          "warnt,",
-          "dass",
-          "eine",
-          "Lücke",
-          "könnte",
-          "entstehen."
-         ],
-         "fehler": 5,
-         "korrektur": "Macron warnt, dass eine Lücke entstehen könnte.",
-         "erkl": "Im dass-Satz steht das konjugierte Verb ganz am Ende."
-        }
-       ]
-      }
-     ],
-     "diskussion": [
-      "Wie findest du es, dass ein Präsident mit Soldaten feiert?",
-      "Wie wichtig sind internationale Friedenstruppen?",
-      "Welchen Eindruck hast du von Macrons Amtszeit?"
-     ]
-    },
-    {
-     "kategorie": "Fußball",
-     "titel": "Nach Roter Karte: Drei Spiele Sperre für Anton",
-     "text": "Borussia Dortmund muss nach der Winterpause auf Waldemar Anton verzichten. Das Sportgericht des Deutschen Fußball-Bundes hat den Verteidiger am Dienstag für drei Bundesligaspiele gesperrt.\n\nBeim 0:2 in Leipzig hatte Anton seinen Gegenspieler Christopher Nkunku mit dem Ellbogen getroffen. Schiedsrichter Robert Schröder zeigte ihm in der 36. Minute die Rote Karte. Das Gericht bewertete die Aktion als Tätlichkeit. Es berücksichtigte aber, dass Nkunku sich vorher ebenfalls unsportlich verhalten hatte.\n\nAnton fehlt nun gegen Mainz, Köln und Freiburg. Sein Mitspieler Julian Ryerson, der im selben Spiel Gelb-Rot gesehen hatte, muss dagegen nur einmal zuschauen. Für Dortmund beginnt das neue Jahr also mit Problemen in der Abwehr.",
-     "vokabeln": [
-      {
-       "de": "verzichten auf",
-       "im_text": "verzichten",
-       "erkl": "ohne jemanden oder etwas auskommen"
-      },
-      {
-       "de": "sperren",
-       "im_text": "gesperrt",
-       "erkl": "hier: verbieten, dass jemand spielt"
-      },
-      {
-       "de": "der Gegenspieler",
-       "im_text": "Gegenspieler",
-       "erkl": "ein Spieler der anderen Mannschaft"
-      },
-      {
-       "de": "die Tätlichkeit",
-       "im_text": "Tätlichkeit",
-       "erkl": "ein absichtlicher körperlicher Angriff im Sport"
-      },
-      {
-       "de": "berücksichtigen",
-       "im_text": "berücksichtigte",
-       "erkl": "bei einer Entscheidung an etwas denken"
-      },
-      {
-       "de": "sich verhalten",
-       "im_text": "verhalten",
-       "erkl": "etwas auf eine bestimmte Art tun"
-      },
-      {
-       "de": "die Abwehr",
-       "im_text": "Abwehr",
-       "erkl": "die Spieler, die Tore verhindern sollen"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wer hat die Rote Karte gezeigt?",
-       "optionen": [
-        "Julian Ryerson",
-        "Robert Schröder",
-        "Christopher Nkunku"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Dortmund hat in Leipzig verloren.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Was hat das Gericht bei seiner Entscheidung berücksichtigt?",
-       "loesung": "dass Nkunku sich vorher ebenfalls unsportlich verhalten hatte"
-      },
-      {
-       "typ": "rf",
-       "aussage": "Ryerson fehlt genauso lange wie Anton.",
-       "richtig": false,
-       "erkl": "Ryerson fehlt nur ein Spiel."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "auswahl",
-       "titel": "Fälle nach Präpositionen",
-       "anweisung": "Was passt?",
-       "items": [
-        {
-         "text": "Dortmund verzichtet auf … Verteidiger.",
-         "optionen": [
-          "dem",
-          "den",
-          "der"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Er traf ihn mit … Ellbogen.",
-         "optionen": [
-          "dem",
-          "den",
-          "der"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Nach … Winterpause geht es weiter.",
-         "optionen": [
-          "die",
-          "den",
-          "der"
-         ],
-         "richtig": 2
-        },
-        {
-         "text": "Ohne … Abwehrspieler wird es schwer.",
-         "optionen": [
-          "dem",
-          "den",
-          "der"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "auf (verzichten auf) + Akkusativ; ohne + Akkusativ; mit, nach + Dativ."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung",
-       "anweisung": "Schreib das passende Nomen.",
-       "items": [
-        {
-         "text": "entscheiden → die ___",
-         "loesung": [
-          "Entscheidung"
-         ]
-        },
-        {
-         "text": "sperren → die ___",
-         "loesung": [
-          "Sperre",
-          "Sperrung"
-         ]
-        },
-        {
-         "text": "angreifen → der ___",
-         "loesung": [
-          "Angriff"
-         ]
-        },
-        {
-         "text": "verteidigen → der ___ (Person)",
-         "loesung": [
-          "Verteidiger"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Perfekt",
-       "anweisung": "Schreib das Partizip.",
-       "items": [
-        {
-         "text": "Der Schiedsrichter hat die Rote Karte ___. (zeigen)",
-         "loesung": [
-          "gezeigt"
-         ]
-        },
-        {
-         "text": "Anton hat seinen Gegenspieler ___. (treffen)",
-         "loesung": [
-          "getroffen"
-         ]
-        },
-        {
-         "text": "Der Spieler ist vom Platz ___. (gehen)",
-         "loesung": [
-          "gegangen"
-         ]
-        },
-        {
-         "text": "Dortmund hat das Spiel ___. (verlieren)",
-         "loesung": [
-          "verloren"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "Wortstellung im Nebensatz",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Anton",
-          "fehlt,",
-          "weil",
-          "er",
-          "hat",
-          "Rot",
-          "gesehen."
-         ],
-         "fehler": 4,
-         "korrektur": "Anton fehlt, weil er Rot gesehen hat.",
-         "erkl": "Im weil-Satz steht das konjugierte Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Ich",
-          "finde,",
-          "dass",
-          "drei",
-          "Spiele",
-          "sind",
-          "zu",
-          "viel."
-         ],
-         "fehler": 5,
-         "korrektur": "Ich finde, dass drei Spiele zu viel sind.",
-         "erkl": "Im dass-Satz steht das konjugierte Verb am Ende."
-        }
-       ]
-      }
-     ],
-     "diskussion": [
-      "Hättest du als Schiedsrichter auch Rot gezeigt?",
-      "Sollte ein Spieler weniger lange gesperrt werden, wenn er provoziert wurde?",
-      "Was ist für einen Schiedsrichter am schwierigsten?"
-     ]
-    },
-    {
-     "kategorie": "Medizin",
-     "titel": "Studie: Weniger Herzprobleme nach Corona-Impfung",
-     "text": "Wer mehrmals gegen Corona geimpft ist, hat nach einer schweren Erkrankung offenbar seltener Probleme mit dem Herzen. Das zeigt eine internationale Studie, über die deutsche Medien am Montag berichteten.\n\nUntersucht wurden gut 2.500 Erwachsene aus 16 Ländern, die mit Covid-19 im Krankenhaus lagen. Die Forscher befragten sie bis zu einem Jahr nach der Entlassung. Patienten mit mindestens drei Impfungen erlitten seltener einen Herzinfarkt, einen Schlaganfall oder ähnliche Krankheiten als Ungeimpfte. Bei nur einer oder zwei Impfungen war der Unterschied nicht eindeutig.\n\nDie Studie hat aber Grenzen: Sie kann nicht sicher beweisen, dass die Impfung die Ursache ist. Außerdem gelten die Ergebnisse nicht für Menschen, die nur leicht krank waren und zu Hause blieben.",
-     "vokabeln": [
-      {
-       "de": "impfen",
-       "im_text": "geimpft",
-       "erkl": "ein Mittel geben, das vor einer Krankheit schützt"
-      },
-      {
-       "de": "offenbar",
-       "im_text": "offenbar",
-       "erkl": "so sieht es aus, wahrscheinlich"
-      },
-      {
-       "de": "die Entlassung",
-       "im_text": "Entlassung",
-       "erkl": "hier: der Moment, wenn man das Krankenhaus verlassen darf"
-      },
-      {
-       "de": "erleiden",
-       "im_text": "erlitten",
-       "erkl": "etwas Schlimmes bekommen oder erleben"
-      },
-      {
-       "de": "der Herzinfarkt",
-       "im_text": "Herzinfarkt",
-       "erkl": "eine gefährliche Krankheit: Ein Teil des Herzens bekommt kein Blut mehr."
-      },
-      {
-       "de": "eindeutig",
-       "im_text": "eindeutig",
-       "erkl": "ganz klar"
-      },
-      {
-       "de": "die Ursache",
-       "im_text": "Ursache",
-       "erkl": "der Grund, warum etwas passiert"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Bei welchen Patienten war der Unterschied klar?",
-       "optionen": [
-        "bei Patienten mit einer Impfung",
-        "bei Patienten mit zwei Impfungen",
-        "bei Patienten mit mindestens drei Impfungen"
-       ],
-       "richtig": 2
-      },
-      {
-       "typ": "rf",
-       "aussage": "Alle Teilnehmer waren im Krankenhaus.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Die Studie beweist sicher, dass die Impfung die Ursache ist.",
-       "richtig": false,
-       "erkl": "Das kann sie nicht sicher beweisen."
-      },
-      {
-       "typ": "offen",
-       "frage": "Für wen gelten die Ergebnisse nicht?",
-       "loesung": "für Menschen, die nur leicht krank waren und zu Hause blieben"
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wortbildung: -ung, -heit, -keit",
-       "anweisung": "Schreib das Nomen.",
-       "items": [
-        {
-         "text": "impfen → die ___",
-         "loesung": [
-          "Impfung"
-         ]
-        },
-        {
-         "text": "krank → die ___",
-         "loesung": [
-          "Krankheit"
-         ]
-        },
-        {
-         "text": "untersuchen → die ___",
-         "loesung": [
-          "Untersuchung"
-         ]
-        },
-        {
-         "text": "müde → die ___",
-         "loesung": [
-          "Müdigkeit"
-         ]
-        }
-       ],
-       "regel": "Nomen auf -ung, -heit und -keit sind immer feminin."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Organe",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "das Herz",
-         "pumpt das Blut durch den Körper"
-        ],
-        [
-         "die Lunge",
-         "brauchen wir zum Atmen"
-        ],
-        [
-         "der Magen",
-         "verdaut das Essen"
-        ],
-        [
-         "das Gehirn",
-         "brauchen wir zum Denken"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Fälle nach Präpositionen",
-       "anweisung": "Was passt?",
-       "items": [
-        {
-         "text": "Er ist gegen … Grippe geimpft.",
-         "optionen": [
-          "der",
-          "die",
-          "dem"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Sie hat Probleme mit … Herzen.",
-         "optionen": [
-          "das",
-          "den",
-          "dem"
-         ],
-         "richtig": 2
-        },
-        {
-         "text": "Nach … Entlassung ging es ihm besser.",
-         "optionen": [
-          "der",
-          "die",
-          "den"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "gegen + Akkusativ; mit, nach + Dativ."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung (22.12.)",
-       "anweisung": "Schreib das Partizip.",
-       "items": [
-        {
-         "text": "Dem Patienten war schlecht. Er hat sich ___. (sich übergeben)",
-         "loesung": [
-          "übergeben"
-         ]
-        },
-        {
-         "text": "Das Kind hat in der Nacht ___. (erbrechen)",
-         "loesung": [
-          "erbrochen"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (22.12.): sich übergeben – hat sich übergeben; erbrechen – hat erbrochen. Beide Partizipien haben kein ge-."
-      }
-     ],
-     "diskussion": [
-      "Was tust du für deine Gesundheit?",
-      "Wie entscheidest du, ob du einer Studie glaubst?"
      ]
     }
    ]

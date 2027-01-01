@@ -4,6 +4,799 @@ window.NACHRICHTEN = {
  "spiel": false,
  "tage": [
   {
+   "datum": "2027-01-01",
+   "nachrichten": [
+    {
+     "kategorie": "Welt",
+     "titel": "2027 ist da: Feuerwerk auf der ganzen Welt",
+     "text": "Die Welt hat das neue Jahr gefeiert. Auckland in Neuseeland war die erste Großstadt im Jahr 2027. Zwei Stunden später hat Sydney in Australien gefeiert. Das Feuerwerk dort war so groß wie noch nie.\n\nIn London haben etwa 100.000 Menschen zugeschaut. In Tokio war das Wetter leider schlecht. Deshalb hat eine große Feier nicht stattgefunden. In New York hat das neue Jahr erst 16 Stunden nach Sydney begonnen. Auf dem Times Square haben wieder sehr viele Menschen gefeiert.",
+     "vokabeln": [
+      {
+       "de": "das Feuerwerk",
+       "im_text": "Feuerwerk",
+       "erkl": "bunte Lichter am Himmel, oft zu Silvester"
+      },
+      {
+       "de": "die Großstadt",
+       "im_text": "Großstadt",
+       "erkl": "eine sehr große Stadt"
+      },
+      {
+       "de": "zuschauen",
+       "im_text": "zugeschaut",
+       "erkl": "etwas sehen, aber nicht mitmachen"
+      },
+      {
+       "de": "die Feier",
+       "im_text": "Feier",
+       "erkl": "eine Party, ein Fest"
+      },
+      {
+       "de": "stattfinden",
+       "im_text": "stattgefunden",
+       "erkl": "passieren (ein Konzert, ein Fest, ein Spiel)"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Welche Stadt hat zuerst gefeiert?",
+       "optionen": [
+        "Sydney",
+        "London",
+        "Auckland"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "In Tokio war das Wetter gut.",
+       "richtig": false,
+       "erkl": "Das Wetter war schlecht."
+      },
+      {
+       "typ": "rf",
+       "aussage": "In London haben etwa 100.000 Menschen zugeschaut.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wann hat das neue Jahr in New York begonnen?",
+       "loesung": "16 Stunden nach Sydney"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Dann",
+          "Sydney",
+          "hat",
+          "gefeiert."
+         ],
+         "fehler": 2,
+         "korrektur": "Dann hat Sydney gefeiert.",
+         "erkl": "Nach „dann“ kommt sofort das Verb."
+        },
+        {
+         "woerter": [
+          "Hoffentlich",
+          "das",
+          "Jahr",
+          "wird",
+          "gut."
+         ],
+         "fehler": 3,
+         "korrektur": "Hoffentlich wird das Jahr gut.",
+         "erkl": "Nach „hoffentlich“ kommt sofort das Verb."
+        },
+        {
+         "woerter": [
+          "Ab",
+          "sofort",
+          "ich",
+          "lerne",
+          "jeden",
+          "Tag",
+          "Deutsch."
+         ],
+         "fehler": 3,
+         "korrektur": "Ab sofort lerne ich jeden Tag Deutsch.",
+         "erkl": "Nach „ab sofort“ kommt sofort das Verb."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Perfekt",
+       "anweisung": "Schreib das Partizip.",
+       "items": [
+        {
+         "text": "Wir haben bis drei Uhr ___. (feiern)",
+         "loesung": [
+          "gefeiert"
+         ]
+        },
+        {
+         "text": "Ich habe Sekt ___. (trinken)",
+         "loesung": [
+          "getrunken"
+         ]
+        },
+        {
+         "text": "Wir sind spät nach Hause ___. (fahren)",
+         "loesung": [
+          "gefahren"
+         ]
+        }
+       ],
+       "regel": "Perfekt: haben oder sein + Partizip"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Feuerwerk",
+         "bunte Lichter am Himmel, oft zu Silvester"
+        ],
+        [
+         "die Großstadt",
+         "eine sehr große Stadt"
+        ],
+        [
+         "zuschauen",
+         "etwas sehen, aber nicht mitmachen"
+        ],
+        [
+         "die Feier",
+         "eine Party, ein Fest"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was hast du an Silvester gemacht?",
+      "Was möchtest du im Jahr 2027 machen?",
+      "Wie feiert man Silvester in deiner Stadt?"
+     ]
+    },
+    {
+     "kategorie": "Musik",
+     "titel": "Wien: Das berühmte Konzert am 1. Jänner",
+     "text": "Am 1. Jänner gibt es in Wien immer ein berühmtes Konzert. Die Wiener Philharmoniker spielen dann viele Walzer. Das Konzert beginnt um 11.15 Uhr. Mehr als 80 Fernsehsender auf der ganzen Welt zeigen es, auch in den USA.\n\nDieses Jahr ist Tugan Sochijew der Chef auf der Bühne. Er macht das zum ersten Mal. Einige Stücke sind von Josef Strauss. Er ist vor 200 Jahren geboren. Am Ende klatschen immer alle Leute im Saal zur Musik.",
+     "vokabeln": [
+      {
+       "de": "berühmt",
+       "im_text": "berühmt",
+       "erkl": "Sehr viele Leute kennen es."
+      },
+      {
+       "de": "der Walzer",
+       "im_text": "Walzer",
+       "erkl": "ein Tanz und eine Musik aus Wien"
+      },
+      {
+       "de": "der Fernsehsender",
+       "im_text": "Fernsehsender",
+       "erkl": "Er macht Programm für das Fernsehen."
+      },
+      {
+       "de": "die Bühne",
+       "im_text": "Bühne",
+       "erkl": "Dort stehen die Musiker."
+      },
+      {
+       "de": "klatschen",
+       "im_text": "klatschen",
+       "erkl": "die Hände zusammenschlagen"
+      },
+      {
+       "de": "der Saal",
+       "im_text": "Saal",
+       "erkl": "ein sehr großes Zimmer, zum Beispiel für Konzerte"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wann beginnt das Konzert?",
+       "optionen": [
+        "um 11.15 Uhr",
+        "um 20.15 Uhr",
+        "um Mitternacht"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Man kann das Konzert nur in Österreich sehen.",
+       "richtig": false,
+       "erkl": "Mehr als 80 Sender auf der ganzen Welt zeigen es."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Tugan Sochijew macht das zum ersten Mal.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Was machen die Leute am Ende?",
+       "loesung": "Sie klatschen zur Musik."
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "um … zu",
+       "anweisung": "Schreib das Verb mit „zu“.",
+       "items": [
+        {
+         "text": "Viele Leute fahren nach Wien, um das Konzert ___. (hören)",
+         "loesung": [
+          "zu hören"
+         ]
+        },
+        {
+         "text": "Ich stehe früh auf, um das Konzert ___. (sehen)",
+         "loesung": [
+          "zu sehen"
+         ]
+        },
+        {
+         "text": "Sie macht einen Kurs, um Walzer ___. (tanzen)",
+         "loesung": [
+          "zu tanzen"
+         ]
+        }
+       ],
+       "regel": "um … zu + Infinitiv: Das ist das Ziel."
+      },
+      {
+       "typ": "auswahl",
+       "titel": "Wiederholung (17.12.): welcher, welche, welches",
+       "anweisung": "Was passt?",
+       "items": [
+        {
+         "text": "… Konzert hast du gesehen?",
+         "optionen": [
+          "Welcher",
+          "Welches",
+          "Welche"
+         ],
+         "richtig": 1
+        },
+        {
+         "text": "… Musik magst du?",
+         "optionen": [
+          "Welche",
+          "Welches",
+          "Welcher"
+         ],
+         "richtig": 0
+        },
+        {
+         "text": "… Tanz ist schwer?",
+         "optionen": [
+          "Welches",
+          "Welche",
+          "Welcher"
+         ],
+         "richtig": 2
+        }
+       ],
+       "regel": "Wiederholung (17.12.): der → welcher, die → welche, das → welches"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "berühmt",
+         "Sehr viele Leute kennen es."
+        ],
+        [
+         "der Walzer",
+         "ein Tanz und eine Musik aus Wien"
+        ],
+        [
+         "der Fernsehsender",
+         "Er macht Programm für das Fernsehen."
+        ],
+        [
+         "die Bühne",
+         "Dort stehen die Musiker."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Welche Musik hörst du gern?",
+      "Warst du schon einmal auf einem Konzert? Erzähl!",
+      "Kannst du tanzen?"
+     ]
+    },
+    {
+     "kategorie": "Videospiele",
+     "titel": "GTA 6: Ein Schauspieler will Geld",
+     "text": "Der Schauspieler George Anthony Richardson hat bei GTA 6 mitgearbeitet. Jetzt ist er böse auf die Firma Rockstar. Er sagt, dass die Figur Boobie Ike wie er aussieht. Das hat er nie erlaubt, sagt er. Deshalb geht er vor Gericht und möchte Geld.\n\nDie Firma sieht das anders: Im Spiel ist nur seine Stimme. Ein anderer Schauspieler sagt, dass er der echte Boobie Ike ist. GTA 6 ist im November gekommen und hat schon am ersten Tag Milliarden verdient.",
+     "vokabeln": [
+      {
+       "de": "der Schauspieler",
+       "im_text": "Schauspieler",
+       "erkl": "Er spielt in Filmen oder Spielen eine Person."
+      },
+      {
+       "de": "die Figur",
+       "im_text": "Figur",
+       "erkl": "eine Person in einem Spiel oder Film"
+      },
+      {
+       "de": "aussehen",
+       "im_text": "aussieht",
+       "erkl": "So ist das Gesicht, der Körper oder die Kleidung."
+      },
+      {
+       "de": "erlauben",
+       "im_text": "erlaubt",
+       "erkl": "sagen: Ja, das darfst du."
+      },
+      {
+       "de": "das Gericht",
+       "im_text": "Gericht",
+       "erkl": "Dort arbeiten Richter und lösen Streit."
+      },
+      {
+       "de": "die Stimme",
+       "im_text": "Stimme",
+       "erkl": "Man hört sie, wenn jemand spricht."
+      },
+      {
+       "de": "verdienen",
+       "im_text": "verdient",
+       "erkl": "Geld bekommen"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Was ist laut der Firma im Spiel?",
+       "optionen": [
+        "sein Gesicht",
+        "seine Stimme",
+        "sein Haus"
+       ],
+       "richtig": 1
+      },
+      {
+       "typ": "rf",
+       "aussage": "Der Schauspieler möchte Geld.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "GTA 6 ist im Sommer gekommen.",
+       "richtig": false,
+       "erkl": "Das Spiel ist im November gekommen."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie heißt die Figur?",
+       "loesung": "Boobie Ike"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "dass-Sätze",
+       "anweisung": "Mach einen dass-Satz. Schreib die letzten zwei Wörter.",
+       "items": [
+        {
+         "text": "Das Spiel ist gut. → Ich finde, dass das Spiel ___.",
+         "loesung": [
+          "gut ist"
+         ]
+        },
+        {
+         "text": "Er möchte Geld. → Ich glaube, dass er ___.",
+         "loesung": [
+          "Geld möchte"
+         ]
+        },
+        {
+         "text": "Die Firma hat recht. → Sie sagt, dass die Firma ___.",
+         "loesung": [
+          "recht hat",
+          "Recht hat"
+         ]
+        }
+       ],
+       "regel": "Im dass-Satz steht das Verb am Ende."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (24.12.)",
+       "anweisung": "Schreib das passende Wort: Geräusche, gespeichert, kaputt, Reifen.",
+       "items": [
+        {
+         "text": "Ich habe das Spiel ___. Morgen spiele ich weiter.",
+         "loesung": [
+          "gespeichert"
+         ]
+        },
+        {
+         "text": "Die Autos im Spiel haben realistische ___.",
+         "loesung": [
+          "Geräusche"
+         ]
+        },
+        {
+         "text": "Mein Auto braucht vier neue ___.",
+         "loesung": [
+          "Reifen"
+         ]
+        },
+        {
+         "text": "Nach dem Unfall ist das Auto ___.",
+         "loesung": [
+          "kaputt"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (24.12.): speichern, das Geräusch, der Reifen, kaputt"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "der Schauspieler",
+         "Er spielt in Filmen oder Spielen eine Person."
+        ],
+        [
+         "die Figur",
+         "eine Person in einem Spiel oder Film"
+        ],
+        [
+         "aussehen",
+         "So ist das Gesicht, der Körper oder die Kleidung."
+        ],
+        [
+         "erlauben",
+         "sagen: Ja, das darfst du."
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Wer hat recht: der Schauspieler oder die Firma?",
+      "Möchtest du eine Figur in einem Videospiel sein? Warum?",
+      "Was gefällt dir an GTA 6, was nicht?"
+     ]
+    },
+    {
+     "kategorie": "Fußball",
+     "titel": "Arsenal gewinnt und bleibt Erster",
+     "text": "Arsenal hat am Mittwoch bei Fulham 2:1 gewonnen. Der Start war aber schlecht: Schon nach zwölf Minuten hat Calvin Bassey für Fulham getroffen. Acht Minuten später hat Hincapié das 1:1 gemacht.\n\nVor der Pause hat Torwart Raya den Ball sehr weit geworfen. Havertz hat ihn bekommen, und dann hat Tzolis das 2:1 geschossen. Nach der Pause hat es kein Tor mehr gegeben. Arsenal ist jetzt Erster und hat sechs Punkte mehr als Manchester City.",
+     "vokabeln": [
+      {
+       "de": "treffen",
+       "im_text": "getroffen",
+       "erkl": "ein Tor schießen"
+      },
+      {
+       "de": "die Pause",
+       "im_text": "Pause",
+       "erkl": "Die Spieler ruhen sich 15 Minuten aus."
+      },
+      {
+       "de": "der Torwart",
+       "im_text": "Torwart",
+       "erkl": "Er steht im Tor und darf den Ball mit den Händen nehmen."
+      },
+      {
+       "de": "werfen",
+       "im_text": "geworfen",
+       "erkl": "etwas mit der Hand durch die Luft schicken"
+      },
+      {
+       "de": "der Punkt",
+       "im_text": "Punkte",
+       "erkl": "Für einen Sieg bekommt man drei davon."
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wer hat das erste Tor gemacht?",
+       "optionen": [
+        "Tzolis",
+        "Havertz",
+        "Bassey"
+       ],
+       "richtig": 2
+      },
+      {
+       "typ": "rf",
+       "aussage": "Arsenal hat nach der Pause noch ein Tor geschossen.",
+       "richtig": false,
+       "erkl": "Nach der Pause hat es kein Tor mehr gegeben."
+      },
+      {
+       "typ": "rf",
+       "aussage": "Arsenal ist Erster.",
+       "richtig": true
+      },
+      {
+       "typ": "offen",
+       "frage": "Wie viele Punkte hat Arsenal mehr als Manchester City?",
+       "loesung": "sechs Punkte"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "fehler",
+       "titel": "Wortstellung",
+       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
+       "items": [
+        {
+         "woerter": [
+          "Deshalb",
+          "Arsenal",
+          "ist",
+          "Erster."
+         ],
+         "fehler": 2,
+         "korrektur": "Deshalb ist Arsenal Erster.",
+         "erkl": "Nach „deshalb“ kommt sofort das Verb."
+        },
+        {
+         "woerter": [
+          "Dann",
+          "Tzolis",
+          "hat",
+          "ein",
+          "Tor",
+          "geschossen."
+         ],
+         "fehler": 2,
+         "korrektur": "Dann hat Tzolis ein Tor geschossen.",
+         "erkl": "Nach „dann“ kommt sofort das Verb."
+        },
+        {
+         "woerter": [
+          "Hoffentlich",
+          "Arsenal",
+          "gewinnt",
+          "das",
+          "nächste",
+          "Spiel."
+         ],
+         "fehler": 2,
+         "korrektur": "Hoffentlich gewinnt Arsenal das nächste Spiel.",
+         "erkl": "Nach „hoffentlich“ kommt sofort das Verb."
+        }
+       ]
+      },
+      {
+       "typ": "eingabe",
+       "titel": "Wiederholung (10.12.): Fußball",
+       "anweisung": "Schreib das passende Wort: Mannschaft, spannend, Viertelfinale, sicher.",
+       "items": [
+        {
+         "text": "Das Spiel war bis zum Ende ___.",
+         "loesung": [
+          "spannend"
+         ]
+        },
+        {
+         "text": "Arsenal ist im Moment die beste ___ in England.",
+         "loesung": [
+          "Mannschaft"
+         ]
+        },
+        {
+         "text": "Nach dem Achtelfinale kommt das ___.",
+         "loesung": [
+          "Viertelfinale"
+         ]
+        },
+        {
+         "text": "Bist du ___, dass das ein Tor war?",
+         "loesung": [
+          "sicher"
+         ]
+        }
+       ],
+       "regel": "Wiederholung (10.12.): die Mannschaft, spannend, das Viertelfinale, sicher"
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "treffen",
+         "ein Tor schießen"
+        ],
+        [
+         "die Pause",
+         "Die Spieler ruhen sich 15 Minuten aus."
+        ],
+        [
+         "der Torwart",
+         "Er steht im Tor und darf den Ball mit den Händen nehmen."
+        ],
+        [
+         "werfen",
+         "etwas mit der Hand durch die Luft schicken"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Wird Arsenal am Ende Meister? Was glaubst du?",
+      "Welcher Spieler ist im Moment der beste?",
+      "Siehst du Fußball lieber zu Hause oder im Stadion?"
+     ]
+    },
+    {
+     "kategorie": "USA",
+     "titel": "USA verbieten Autos aus China",
+     "text": "Präsident Trump hat am Mittwoch ein neues Gesetz unterschrieben. Man darf in den USA keine Autos aus China mehr verkaufen. Das Verbot gilt mindestens bis 2042. Politiker haben Angst um die Sicherheit und um die Arbeitsplätze im Land.\n\nFür die Kunden ändert sich nicht viel. Chinesische Autos sind in den USA schon lange sehr teuer, weil es hohe Zölle gibt. Deshalb hat man sie dort fast nicht gekauft. China findet das Gesetz unfair und will seine Firmen schützen.",
+     "vokabeln": [
+      {
+       "de": "das Gesetz",
+       "im_text": "Gesetz",
+       "erkl": "eine Regel vom Staat"
+      },
+      {
+       "de": "unterschreiben",
+       "im_text": "unterschrieben",
+       "erkl": "seinen Namen auf ein Papier schreiben"
+      },
+      {
+       "de": "das Verbot",
+       "im_text": "Verbot",
+       "erkl": "Man darf etwas nicht machen."
+      },
+      {
+       "de": "der Arbeitsplatz",
+       "im_text": "Arbeitsplätze",
+       "erkl": "ein Job, eine Stelle"
+      },
+      {
+       "de": "der Zoll",
+       "im_text": "Zölle",
+       "erkl": "Geld für Waren aus einem anderen Land"
+      },
+      {
+       "de": "schützen",
+       "im_text": "schützen",
+       "erkl": "machen, dass nichts Schlechtes passiert"
+      }
+     ],
+     "fragen": [
+      {
+       "typ": "mc",
+       "frage": "Wie lange gilt das Verbot?",
+       "optionen": [
+        "mindestens bis 2042",
+        "bis 2030",
+        "nur ein Jahr"
+       ],
+       "richtig": 0
+      },
+      {
+       "typ": "rf",
+       "aussage": "Chinesische Autos waren in den USA schon vorher teuer.",
+       "richtig": true
+      },
+      {
+       "typ": "rf",
+       "aussage": "China findet das Gesetz gut.",
+       "richtig": false,
+       "erkl": "China findet das Gesetz unfair."
+      },
+      {
+       "typ": "offen",
+       "frage": "Wer hat das Gesetz unterschrieben?",
+       "loesung": "Präsident Trump"
+      }
+     ],
+     "uebungen": [
+      {
+       "typ": "eingabe",
+       "titel": "um … zu",
+       "anweisung": "Schreib das Verb mit „zu“.",
+       "items": [
+        {
+         "text": "Trump macht das Gesetz, um die Firmen in den USA ___. (schützen)",
+         "loesung": [
+          "zu schützen"
+         ]
+        },
+        {
+         "text": "Ich spare Geld, um ein Auto ___. (kaufen)",
+         "loesung": [
+          "zu kaufen"
+         ]
+        },
+        {
+         "text": "Er nimmt das Auto, um zur Arbeit ___. (fahren)",
+         "loesung": [
+          "zu fahren"
+         ]
+        }
+       ],
+       "regel": "um … zu + Infinitiv: Das ist das Ziel."
+      },
+      {
+       "typ": "eingabe",
+       "titel": "dass-Sätze",
+       "anweisung": "Mach einen dass-Satz. Schreib die letzten zwei Wörter.",
+       "items": [
+        {
+         "text": "Das Auto ist teuer. → Der Kunde sagt, dass das Auto ___.",
+         "loesung": [
+          "teuer ist"
+         ]
+        },
+        {
+         "text": "China baut gute Autos. → Ich denke, dass China gute ___.",
+         "loesung": [
+          "Autos baut"
+         ]
+        },
+        {
+         "text": "Viele Leute brauchen ein Auto. → Ich weiß, dass viele Leute ein ___.",
+         "loesung": [
+          "Auto brauchen"
+         ]
+        }
+       ],
+       "regel": "Im dass-Satz steht das Verb am Ende."
+      },
+      {
+       "typ": "zuordnen",
+       "titel": "Wortschatz",
+       "anweisung": "Was passt zusammen?",
+       "paare": [
+        [
+         "das Gesetz",
+         "eine Regel vom Staat"
+        ],
+        [
+         "unterschreiben",
+         "seinen Namen auf ein Papier schreiben"
+        ],
+        [
+         "das Verbot",
+         "Man darf etwas nicht machen."
+        ],
+        [
+         "der Arbeitsplatz",
+         "ein Job, eine Stelle"
+        ]
+       ]
+      }
+     ],
+     "diskussion": [
+      "Was für ein Auto möchtest du haben?",
+      "Findest du das Gesetz gut oder schlecht? Warum?",
+      "Kaufst du oft Sachen aus China?"
+     ]
+    }
+   ]
+  },
+  {
    "datum": "2026-12-30",
    "nachrichten": [
     {
@@ -2370,1953 +3163,6 @@ window.NACHRICHTEN = {
      "diskussion": [
       "Kaufst du lieber online oder im Geschäft?",
       "Wie sparst du Geld?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-24",
-   "nachrichten": [
-    {
-     "kategorie": "Österreich",
-     "titel": "Radio-Aktion: Mehr als 7 Millionen Euro für Familien",
-     "text": "Der Radiosender Ö3 hat wieder Geld für Familien in Not gesammelt. Die Aktion heißt „Weihnachtswunder“. Drei Moderatoren haben 120 Stunden lang live aus der Stadt Steyr gesendet, also fünf Tage und fünf Nächte. Heute um 10 Uhr war Schluss.\n\nDas Ergebnis ist ein neuer Rekord: 7.086.873 Euro! Das Geld bekommen Familien in Österreich, die schnell Hilfe brauchen. Viele Hörer haben sich auch ein Lied gewünscht. Am beliebtesten war „Driving Home for Christmas“. Nächstes Jahr kommt die Aktion nach Leoben.",
-     "vokabeln": [
-      {
-       "de": "der Radiosender",
-       "im_text": "Radiosender",
-       "erkl": "Er macht Programme mit Musik und Nachrichten zum Hören."
-      },
-      {
-       "de": "die Not",
-       "im_text": "Not",
-       "erkl": "eine sehr schwierige Situation, zum Beispiel ohne Geld"
-      },
-      {
-       "de": "sammeln",
-       "im_text": "gesammelt",
-       "erkl": "viele Dinge oder viel Geld zusammenbringen"
-      },
-      {
-       "de": "das Ergebnis",
-       "im_text": "Ergebnis",
-       "erkl": "das, was am Ende herauskommt"
-      },
-      {
-       "de": "der Hörer",
-       "im_text": "Hörer",
-       "erkl": "eine Person, die Radio hört"
-      },
-      {
-       "de": "sich etwas wünschen",
-       "im_text": "gewünscht",
-       "erkl": "etwas gern haben wollen"
-      },
-      {
-       "de": "beliebt",
-       "im_text": "beliebtesten",
-       "erkl": "Viele Leute mögen es."
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie lange hat die Aktion gedauert?",
-       "optionen": [
-        "24 Stunden",
-        "72 Stunden",
-        "120 Stunden"
-       ],
-       "richtig": 2
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Ergebnis ist ein neuer Rekord.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Nächstes Jahr ist die Aktion wieder in Steyr.",
-       "richtig": false,
-       "erkl": "Nächstes Jahr ist sie in Leoben."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wer bekommt das Geld?",
-       "loesung": "Familien in Österreich, die schnell Hilfe brauchen."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Radiosender",
-         "Er macht Programme mit Musik und Nachrichten zum Hören."
-        ],
-        [
-         "die Not",
-         "eine sehr schwierige Situation, zum Beispiel ohne Geld"
-        ],
-        [
-         "das Ergebnis",
-         "das, was am Ende herauskommt"
-        ],
-        [
-         "beliebt",
-         "Viele Leute mögen es."
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Partizip",
-       "anweisung": "Schreib das Partizip.",
-       "items": [
-        {
-         "text": "sammeln → hat ___",
-         "loesung": [
-          "gesammelt"
-         ]
-        },
-        {
-         "text": "senden → hat live ___",
-         "loesung": [
-          "gesendet"
-         ]
-        },
-        {
-         "text": "wünschen → hat ___",
-         "loesung": [
-          "gewünscht"
-         ]
-        },
-        {
-         "text": "bekommen → hat ___",
-         "loesung": [
-          "bekommen"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "um … zu",
-       "anweisung": "Was passt?",
-       "items": [
-        {
-         "text": "Ö3 sammelt Geld, um Familien …",
-         "optionen": [
-          "helfen",
-          "zu helfen",
-          "geholfen"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Viele Leute rufen an, um ein Lied …",
-         "optionen": [
-          "zu wünschen",
-          "wünschen",
-          "gewünscht"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Sie fahren nach Steyr, um die Moderatoren …",
-         "optionen": [
-          "sehen",
-          "gesehen",
-          "zu sehen"
-         ],
-         "richtig": 2
-        }
-       ],
-       "regel": "um … zu + Infinitiv: Es sagt, warum man etwas macht (das Ziel)."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Inversion",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Nächstes",
-          "Jahr",
-          "die",
-          "Aktion",
-          "kommt",
-          "nach",
-          "Leoben."
-         ],
-         "fehler": 4,
-         "korrektur": "Nächstes Jahr kommt die Aktion nach Leoben.",
-         "erkl": "„Nächstes Jahr“ ist Position 1. Dann kommt das Verb."
-        },
-        {
-         "woerter": [
-          "Hoffentlich",
-          "die",
-          "Familien",
-          "bekommen",
-          "schnell",
-          "Hilfe."
-         ],
-         "fehler": 3,
-         "korrektur": "Hoffentlich bekommen die Familien schnell Hilfe.",
-         "erkl": "Nach „hoffentlich“ steht das Verb auf Position 2."
-        }
-       ]
-      }
-     ],
-     "diskussion": [
-      "Welches Weihnachtslied magst du? Welches nervt dich?",
-      "Hast du schon einmal Geld gespendet? Wofür?",
-      "Hörst du Radio, oder hörst du Musik nur am Handy?"
-     ]
-    },
-    {
-     "kategorie": "Film",
-     "titel": "Clint Eastwood ist mit 96 Jahren gestorben",
-     "text": "Der amerikanische Filmstar Clint Eastwood ist tot. Er ist mit 96 Jahren zu Hause in Kalifornien gestorben. Das hat seine Sprecherin gesagt.\n\nEastwood ist 1930 in San Francisco geboren. Zuerst hat er im Fernsehen einen Cowboy gespielt. Dann ist er mit Western-Filmen auf der ganzen Welt bekannt geworden. Später hat er auch Regie geführt. Für „Erbarmungslos“ und „Million Dollar Baby“ hat er den Oscar als bester Regisseur bekommen. Außerdem war er in den 80er-Jahren Bürgermeister von Carmel. Noch mit über 90 Jahren hat er Filme gemacht.",
-     "vokabeln": [
-      {
-       "de": "sterben",
-       "im_text": "gestorben",
-       "erkl": "nicht mehr leben"
-      },
-      {
-       "de": "die Sprecherin",
-       "im_text": "Sprecherin",
-       "erkl": "Sie spricht für eine andere Person mit der Presse."
-      },
-      {
-       "de": "der Western",
-       "im_text": "Western-Filmen",
-       "erkl": "ein Film mit Cowboys im alten Amerika"
-      },
-      {
-       "de": "bekannt",
-       "im_text": "bekannt",
-       "erkl": "Viele Leute kennen die Person."
-      },
-      {
-       "de": "Regie führen",
-       "im_text": "Regie geführt",
-       "erkl": "einen Film leiten und den Schauspielern sagen, was sie machen sollen"
-      },
-      {
-       "de": "der Regisseur",
-       "im_text": "Regisseur",
-       "erkl": "der Mann, der einen Film leitet"
-      },
-      {
-       "de": "der Bürgermeister",
-       "im_text": "Bürgermeister",
-       "erkl": "der politische Chef einer Stadt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Was hat Eastwood zuerst im Fernsehen gespielt?",
-       "optionen": [
-        "einen Polizisten",
-        "einen Cowboy",
-        "einen Bürgermeister"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Eastwood war nur Schauspieler.",
-       "richtig": false,
-       "erkl": "Er war auch Regisseur und Bürgermeister."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Er ist in San Francisco geboren.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Für welche zwei Filme hat er den Oscar als bester Regisseur bekommen?",
-       "loesung": "Für „Erbarmungslos“ und „Million Dollar Baby“."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Sprecherin",
-         "Sie spricht für eine andere Person mit der Presse."
-        ],
-        [
-         "der Western",
-         "ein Film mit Cowboys im alten Amerika"
-        ],
-        [
-         "bekannt",
-         "Viele Leute kennen die Person."
-        ],
-        [
-         "der Bürgermeister",
-         "der politische Chef einer Stadt"
-        ]
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Perfekt: hat oder ist?",
-       "anweisung": "Was passt?",
-       "items": [
-        {
-         "text": "Eastwood … viele Filme gemacht.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Er … mit 96 Jahren gestorben.",
-         "optionen": [
-          "hat",
-          "ist"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Er … sehr bekannt geworden.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Er … den Oscar bekommen.",
-         "optionen": [
-          "ist",
-          "hat"
-         ],
-         "richtig": 1
-        }
-       ],
-       "regel": "Perfekt mit sein: sterben und werden (eine Veränderung). Die meisten anderen Verben bilden das Perfekt mit „haben“."
-      },
-      {
-       "typ": "eingabe",
-       "titel": "dass-Sätze",
-       "anweisung": "Schreib das Verb an das Ende.",
-       "items": [
-        {
-         "text": "Er war Bürgermeister. → Ich wusste nicht, dass er Bürgermeister ___.",
-         "loesung": [
-          "war"
-         ]
-        },
-        {
-         "text": "Er hat einen Oscar. → Ich glaube, dass er einen Oscar ___.",
-         "loesung": [
-          "hat"
-         ]
-        },
-        {
-         "text": "Seine Filme sind gut. → Viele Leute sagen, dass seine Filme gut ___.",
-         "loesung": [
-          "sind"
-         ]
-        }
-       ],
-       "regel": "Im dass-Satz steht das Verb am Ende."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Inversion",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Zuerst",
-          "er",
-          "hat",
-          "einen",
-          "Cowboy",
-          "gespielt."
-         ],
-         "fehler": 2,
-         "korrektur": "Zuerst hat er einen Cowboy gespielt.",
-         "erkl": "Nach „zuerst“ steht das Verb auf Position 2."
-        },
-        {
-         "woerter": [
-          "Dann",
-          "er",
-          "ist",
-          "bekannt",
-          "geworden."
-         ],
-         "fehler": 2,
-         "korrektur": "Dann ist er bekannt geworden.",
-         "erkl": "Nach „dann“ steht das Verb auf Position 2."
-        }
-       ]
-      }
-     ],
-     "diskussion": [
-      "Kennst du einen Film mit Clint Eastwood?",
-      "Welchen Schauspieler oder welche Schauspielerin magst du sehr?",
-      "Möchtest du mit 90 Jahren noch arbeiten? Warum (nicht)?"
-     ]
-    },
-    {
-     "kategorie": "Fußball",
-     "titel": "Arsenal ist zu Weihnachten Erster",
-     "text": "Gute Nachrichten für Fans von Arsenal: Die Mannschaft ist zu Weihnachten auf Platz eins der Premier League. Sie hat sechs Punkte mehr als Manchester City. Am Sonntag hat Arsenal 3:2 gegen Manchester United gewonnen.\n\nAber nicht alle sind zufrieden. Der frühere Spieler Theo Walcott sagt, dass das Team schwächer ist als letztes Jahr. Es gibt auch ein Problem in der Abwehr: In den letzten acht Spielen hat Arsenal immer mindestens ein Tor bekommen. Am 27. Dezember spielt die Mannschaft gegen Crystal Palace.",
-     "vokabeln": [
-      {
-       "de": "die Mannschaft",
-       "im_text": "Mannschaft",
-       "erkl": "das Team"
-      },
-      {
-       "de": "der Punkt",
-       "im_text": "Punkte",
-       "erkl": "Für einen Sieg bekommt man im Fußball drei davon."
-      },
-      {
-       "de": "gewinnen",
-       "im_text": "gewonnen",
-       "erkl": "besser sein als der Gegner, nicht verlieren"
-      },
-      {
-       "de": "zufrieden",
-       "im_text": "zufrieden",
-       "erkl": "Man findet etwas gut, wie es ist."
-      },
-      {
-       "de": "schwach",
-       "im_text": "schwächer",
-       "erkl": "nicht stark"
-      },
-      {
-       "de": "die Abwehr",
-       "im_text": "Abwehr",
-       "erkl": "die Spieler, die hinten stehen und Tore verhindern"
-      },
-      {
-       "de": "mindestens",
-       "im_text": "mindestens",
-       "erkl": "nicht weniger als"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Punkte hat Arsenal mehr als Manchester City?",
-       "optionen": [
-        "drei",
-        "sechs",
-        "acht"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Arsenal hat gegen Manchester United verloren.",
-       "richtig": false,
-       "erkl": "Arsenal hat 3:2 gewonnen."
-      },
-      {
-       "typ": "offen",
-       "frage": "Was sagt Theo Walcott?",
-       "loesung": "Er sagt, dass das Team schwächer ist als letztes Jahr."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das nächste Spiel ist am 27. Dezember.",
-       "richtig": true
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "die Mannschaft",
-         "das Team"
-        ],
-        [
-         "zufrieden",
-         "Man findet etwas gut, wie es ist."
-        ],
-        [
-         "schwach",
-         "nicht stark"
-        ],
-        [
-         "mindestens",
-         "nicht weniger als"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung (10.12.)",
-       "anweisung": "Schreib das passende Wort: Mannschaft, Tor, Deshalb, Außerdem.",
-       "items": [
-        {
-         "text": "Arsenal hat viele Punkte. ___ ist das Team auf Platz eins. (= aus diesem Grund)",
-         "loesung": [
-          "Deshalb"
-         ]
-        },
-        {
-         "text": "Der Spieler schießt den Ball in das ___.",
-         "loesung": [
-          "Tor"
-         ]
-        },
-        {
-         "text": "Eine ___ hat elf Spieler auf dem Platz.",
-         "loesung": [
-          "Mannschaft"
-         ]
-        },
-        {
-         "text": "Arsenal hat gewonnen. ___ ist das Team Erster. (= und auch)",
-         "loesung": [
-          "Außerdem"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (10.12.): die Mannschaft = das Team; deshalb = aus diesem Grund; außerdem = und auch."
-      },
-      {
-       "typ": "fehler",
-       "titel": "dass-Sätze",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Walcott",
-          "sagt,",
-          "dass",
-          "das",
-          "Team",
-          "ist",
-          "schwächer."
-         ],
-         "fehler": 5,
-         "korrektur": "Walcott sagt, dass das Team schwächer ist.",
-         "erkl": "Im dass-Satz steht das Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Ich",
-          "hoffe,",
-          "dass",
-          "Arsenal",
-          "gewinnt",
-          "das",
-          "Spiel."
-         ],
-         "fehler": 4,
-         "korrektur": "Ich hoffe, dass Arsenal das Spiel gewinnt.",
-         "erkl": "Im dass-Satz steht das Verb am Ende."
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Gegenteile",
-       "anweisung": "Schreib das Gegenteil.",
-       "items": [
-        {
-         "text": "gewinnen ↔ ___",
-         "loesung": [
-          "verlieren"
-         ]
-        },
-        {
-         "text": "stark ↔ ___",
-         "loesung": [
-          "schwach"
-         ]
-        },
-        {
-         "text": "der Erste ↔ der ___",
-         "loesung": [
-          "Letzte"
-         ]
-        },
-        {
-         "text": "mehr ↔ ___",
-         "loesung": [
-          "weniger"
-         ]
-        }
-       ]
-      }
-     ],
-     "diskussion": [
-      "Glaubst du, dass Arsenal Meister wird? Warum (nicht)?",
-      "Welche Mannschaft magst du überhaupt nicht?",
-      "Schaust du Fußball lieber allein oder mit Freunden?"
-     ]
-    },
-    {
-     "kategorie": "USA",
-     "titel": "Wo ist der Weihnachtsmann? Das Militär weiß es",
-     "text": "Heute suchen viele Kinder den Weihnachtsmann im Internet. Das Militär der USA und Kanadas hilft ihnen dabei: Die Organisation NORAD zeigt auf einer Karte, wo er gerade fliegt.\n\nDie Geschichte hat 1955 begonnen. Ein Kind wollte den Weihnachtsmann anrufen, aber es hat eine falsche Nummer gewählt. Am Telefon war ein Offizier vom Militär. Er war freundlich und hat mitgemacht. Seitdem gibt es die Aktion jedes Jahr. Freiwillige sitzen am Telefon und antworten den Kindern. Es gibt auch eine App.",
-     "vokabeln": [
-      {
-       "de": "der Weihnachtsmann",
-       "im_text": "Weihnachtsmann",
-       "erkl": "ein Mann mit weißem Bart, der Geschenke bringt"
-      },
-      {
-       "de": "das Militär",
-       "im_text": "Militär",
-       "erkl": "die Soldaten eines Landes"
-      },
-      {
-       "de": "die Karte",
-       "im_text": "Karte",
-       "erkl": "ein Bild von einem Land oder von der Welt"
-      },
-      {
-       "de": "eine Nummer wählen",
-       "im_text": "Nummer gewählt",
-       "erkl": "am Telefon Zahlen drücken"
-      },
-      {
-       "de": "der Offizier",
-       "im_text": "Offizier",
-       "erkl": "ein Chef beim Militär"
-      },
-      {
-       "de": "seitdem",
-       "im_text": "Seitdem",
-       "erkl": "von diesem Moment bis heute"
-      },
-      {
-       "de": "der Freiwillige",
-       "im_text": "Freiwillige",
-       "erkl": "Er arbeitet ohne Geld, weil er helfen will."
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wann hat die Geschichte begonnen?",
-       "optionen": [
-        "1945",
-        "1955",
-        "1995"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Kind hat die richtige Nummer gewählt.",
-       "richtig": false,
-       "erkl": "Die Nummer war falsch."
-      },
-      {
-       "typ": "wfragen",
-       "frage": "Ordne die Fragen den Antworten zu.",
-       "paare": [
-        [
-         "Wer war am Telefon?",
-         "ein Offizier"
-        ],
-        [
-         "Wer antwortet heute den Kindern?",
-         "Freiwillige"
-        ],
-        [
-         "Was zeigt NORAD?",
-         "eine Karte"
-        ]
-       ]
-      },
-      {
-       "typ": "rf",
-       "aussage": "Es gibt auch eine App.",
-       "richtig": true
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "das Militär",
-         "die Soldaten eines Landes"
-        ],
-        [
-         "die Karte",
-         "ein Bild von einem Land oder von der Welt"
-        ],
-        [
-         "seitdem",
-         "von diesem Moment bis heute"
-        ],
-        [
-         "der Freiwillige",
-         "Er arbeitet ohne Geld, weil er helfen will."
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung (17.12.): Weihnachts-Wörter",
-       "anweisung": "Schreib das ganze Wort mit „Weihnachts-“.",
-       "items": [
-        {
-         "text": "Er bringt Geschenke: der ___",
-         "loesung": [
-          "Weihnachtsmann"
-         ]
-        },
-        {
-         "text": "Man bekommt es am 24. oder 25. Dezember: das ___",
-         "loesung": [
-          "Weihnachtsgeschenk"
-         ]
-        },
-        {
-         "text": "Dort kann man essen, trinken und einkaufen: der ___",
-         "loesung": [
-          "Weihnachtsmarkt"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (17.12.): Weihnachten + s + Nomen: der Weihnachtsmarkt."
-      },
-      {
-       "typ": "auswahl",
-       "titel": "um … zu",
-       "anweisung": "Was passt?",
-       "items": [
-        {
-         "text": "Das Kind ruft an, um mit dem Weihnachtsmann …",
-         "optionen": [
-          "sprechen",
-          "zu sprechen",
-          "gesprochen"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Viele Kinder öffnen die App, um die Karte …",
-         "optionen": [
-          "zu sehen",
-          "gesehen",
-          "sehen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Freiwillige kommen, um den Kindern …",
-         "optionen": [
-          "geholfen",
-          "helfen",
-          "zu helfen"
-         ],
-         "richtig": 2
-        }
-       ],
-       "regel": "um … zu + Infinitiv: Es sagt, warum man etwas macht (das Ziel)."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Inversion",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Heute",
-          "viele",
-          "Kinder",
-          "suchen",
-          "den",
-          "Weihnachtsmann."
-         ],
-         "fehler": 3,
-         "korrektur": "Heute suchen viele Kinder den Weihnachtsmann.",
-         "erkl": "„Heute“ ist Position 1. Dann kommt das Verb."
-        },
-        {
-         "woerter": [
-          "Seitdem",
-          "es",
-          "gibt",
-          "die",
-          "Aktion",
-          "jedes",
-          "Jahr."
-         ],
-         "fehler": 2,
-         "korrektur": "Seitdem gibt es die Aktion jedes Jahr.",
-         "erkl": "Nach „seitdem“ steht hier das Verb auf Position 2."
-        }
-       ]
-      }
-     ],
-     "diskussion": [
-      "Wie feierst du Weihnachten?",
-      "Hast du als Kind an den Weihnachtsmann geglaubt?",
-      "Was ist dein bestes Geschenk gewesen?"
-     ]
-    },
-    {
-     "kategorie": "Wirtschaft",
-     "titel": "USA und China: Noch sechs Monate Pause im Zollstreit",
-     "text": "Die USA und China streiten seit Langem über Zölle. Ein Zoll ist Geld, das man für Waren aus einem anderen Land bezahlen muss. 2025 waren die neuen Zölle zeitweise höher als 100 Prozent. Dann haben beide Länder eine Pause gemacht.\n\nJetzt dauert diese Pause länger: bis zum 10. Juli 2027. Das hat Präsident Trump in Florida gesagt, und China hat es bestätigt. Für viele Geschäfte ist das wichtig, denn hohe Zölle können Produkte teurer machen. Es gibt aber schon einen neuen Streit über Computerchips.",
-     "vokabeln": [
-      {
-       "de": "streiten",
-       "im_text": "streiten",
-       "erkl": "nicht einer Meinung sein und laut diskutieren"
-      },
-      {
-       "de": "der Zoll",
-       "im_text": "Zölle",
-       "erkl": "Geld, das man für Waren aus dem Ausland bezahlt"
-      },
-      {
-       "de": "die Ware",
-       "im_text": "Waren",
-       "erkl": "ein Produkt, das man kauft oder verkauft"
-      },
-      {
-       "de": "dauern",
-       "im_text": "dauert",
-       "erkl": "eine bestimmte Zeit brauchen"
-      },
-      {
-       "de": "bestätigen",
-       "im_text": "bestätigt",
-       "erkl": "sagen: Ja, das stimmt."
-      },
-      {
-       "de": "das Geschäft",
-       "im_text": "Geschäfte",
-       "erkl": "Dort kann man etwas kaufen."
-      },
-      {
-       "de": "teuer",
-       "im_text": "teurer",
-       "erkl": "Es kostet viel Geld."
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Bis wann dauert die Pause jetzt?",
-       "optionen": [
-        "bis zum 10. Januar 2027",
-        "bis zum 10. Juli 2027",
-        "bis Ende 2027"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "offen",
-       "frage": "Was ist ein Zoll?",
-       "loesung": "Geld, das man für Waren aus einem anderen Land bezahlen muss."
-      },
-      {
-       "typ": "rf",
-       "aussage": "China sagt, dass die Information falsch ist.",
-       "richtig": false,
-       "erkl": "China hat die Pause bestätigt."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Es gibt einen neuen Streit über Computerchips.",
-       "richtig": true
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "streiten",
-         "nicht einer Meinung sein und laut diskutieren"
-        ],
-        [
-         "die Ware",
-         "ein Produkt, das man kauft oder verkauft"
-        ],
-        [
-         "bestätigen",
-         "sagen: Ja, das stimmt."
-        ],
-        [
-         "das Geschäft",
-         "Dort kann man etwas kaufen."
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Komparativ",
-       "anweisung": "Schreib die richtige Form.",
-       "items": [
-        {
-         "text": "teuer → Die Jacke ist ___ als früher.",
-         "loesung": [
-          "teurer"
-         ]
-        },
-        {
-         "text": "hoch → Die Zölle waren 2025 ___ als heute.",
-         "loesung": [
-          "höher"
-         ]
-        },
-        {
-         "text": "lang → Die Pause dauert ___ als geplant.",
-         "loesung": [
-          "länger"
-         ]
-        },
-        {
-         "text": "billig → Online ist der Pullover oft ___.",
-         "loesung": [
-          "billiger"
-         ]
-        }
-       ],
-       "regel": "Komparativ: Adjektiv + -er (+ als). Achtung: hoch → höher."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Inversion",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Ab",
-          "sofort",
-          "die",
-          "Pause",
-          "dauert",
-          "länger."
-         ],
-         "fehler": 4,
-         "korrektur": "Ab sofort dauert die Pause länger.",
-         "erkl": "„Ab sofort“ ist Position 1. Dann kommt das Verb."
-        },
-        {
-         "woerter": [
-          "Hoffentlich",
-          "die",
-          "Preise",
-          "bleiben",
-          "niedrig."
-         ],
-         "fehler": 3,
-         "korrektur": "Hoffentlich bleiben die Preise niedrig.",
-         "erkl": "Nach „hoffentlich“ steht das Verb auf Position 2."
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "Wiederholung (17.12.): Welcher, welches, welche?",
-       "anweisung": "Was passt?",
-       "items": [
-        {
-         "text": "… Produkt kommt aus China? (das Produkt)",
-         "optionen": [
-          "Welcher",
-          "Welches",
-          "Welche"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "… Jacke ist teurer? (die Jacke)",
-         "optionen": [
-          "Welche",
-          "Welches",
-          "Welcher"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "In … Geschäft hast du das gekauft? (das Geschäft)",
-         "optionen": [
-          "welches",
-          "welche",
-          "welchem"
-         ],
-         "richtig": 2
-        }
-       ],
-       "regel": "Wiederholung (17.12.): der → welcher, das → welches, die → welche; in + Dativ: in welchem Geschäft."
-      }
-     ],
-     "diskussion": [
-      "Was ist in letzter Zeit teurer geworden?",
-      "Kaufst du Kleidung lieber online oder im Geschäft? Warum?",
-      "Schaust du, aus welchem Land ein Produkt kommt?"
-     ]
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-23",
-   "nachrichten": [
-    {
-     "kategorie": "Österreich",
-     "titel": "2026: Ein sehr heißes und trockenes Jahr",
-     "text": "Das Jahr 2026 war in Österreich sehr warm. Der Wetterdienst GeoSphere Austria hat am Dienstag seine Bilanz gezeigt. Zusammen mit 2018 und 2023 liegt das Jahr auf Platz zwei der wärmsten Jahre. Die Messungen gibt es schon seit 260 Jahren.\n\nAnfang August hat es einen neuen Rekord gegeben: In Bad Deutsch-Altenburg in Niederösterreich waren es 41,2 Grad. Außerdem hat es sehr wenig geregnet. Deshalb waren die Böden trocken, und viele Flüsse hatten wenig Wasser. Nur der Januar war kühler als normal.",
-     "vokabeln": [
-      {
-       "de": "der Wetterdienst",
-       "im_text": "Wetterdienst",
-       "erkl": "eine Organisation, die das Wetter beobachtet"
-      },
-      {
-       "de": "die Bilanz",
-       "im_text": "Bilanz",
-       "erkl": "ein Bericht am Ende: Was ist passiert?"
-      },
-      {
-       "de": "die Messung",
-       "im_text": "Messungen",
-       "erkl": "Man misst etwas, zum Beispiel die Temperatur."
-      },
-      {
-       "de": "der Rekord",
-       "im_text": "Rekord",
-       "erkl": "der höchste oder beste Wert"
-      },
-      {
-       "de": "der Boden",
-       "im_text": "Böden",
-       "erkl": "hier: die Erde, auf der Pflanzen wachsen"
-      },
-      {
-       "de": "trocken",
-       "im_text": "trocken",
-       "erkl": "ohne Wasser, nicht nass"
-      },
-      {
-       "de": "kühl",
-       "im_text": "kühler",
-       "erkl": "ein bisschen kalt"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie heiß war es Anfang August in Bad Deutsch-Altenburg?",
-       "optionen": [
-        "26,0 Grad",
-        "41,2 Grad",
-        "47,0 Grad"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "2026 hat es in Österreich sehr viel geregnet.",
-       "richtig": false,
-       "erkl": "Es hat sehr wenig geregnet."
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Januar war kühler als normal.",
-       "richtig": true
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum hatten viele Flüsse wenig Wasser?",
-       "loesung": "Weil es sehr wenig geregnet hat."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Wetterdienst",
-         "eine Organisation, die das Wetter beobachtet"
-        ],
-        [
-         "der Rekord",
-         "der höchste oder beste Wert"
-        ],
-        [
-         "trocken",
-         "ohne Wasser, nicht nass"
-        ],
-        [
-         "kühl",
-         "ein bisschen kalt"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Gegenteile",
-       "anweisung": "Schreib das Gegenteil.",
-       "items": [
-        {
-         "text": "heiß ↔ ___",
-         "loesung": [
-          "kalt"
-         ]
-        },
-        {
-         "text": "trocken ↔ ___",
-         "loesung": [
-          "nass",
-          "feucht"
-         ]
-        },
-        {
-         "text": "viel ↔ ___",
-         "loesung": [
-          "wenig"
-         ]
-        },
-        {
-         "text": "der Sommer ↔ der ___",
-         "loesung": [
-          "Winter"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung (10.12.)",
-       "anweisung": "Schreib „deshalb“ oder „außerdem“.",
-       "items": [
-        {
-         "text": "Es regnet nicht. ___ ist der Boden trocken.",
-         "loesung": [
-          "Deshalb"
-         ]
-        },
-        {
-         "text": "Der Sommer war heiß. ___ war er sehr trocken. (= und auch)",
-         "loesung": [
-          "Außerdem"
-         ]
-        },
-        {
-         "text": "Es ist sehr heiß. ___ trinke ich viel Wasser. (= aus diesem Grund)",
-         "loesung": [
-          "Deshalb"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (10.12.): deshalb = aus diesem Grund; außerdem = und auch. Danach kommt sofort das Verb."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Inversion",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Deshalb",
-          "die",
-          "Flüsse",
-          "hatten",
-          "wenig",
-          "Wasser."
-         ],
-         "fehler": 3,
-         "korrektur": "Deshalb hatten die Flüsse wenig Wasser.",
-         "erkl": "Nach „deshalb“ steht das Verb auf Position 2."
-        },
-        {
-         "woerter": [
-          "Im",
-          "August",
-          "es",
-          "war",
-          "sehr",
-          "heiß."
-         ],
-         "fehler": 3,
-         "korrektur": "Im August war es sehr heiß.",
-         "erkl": "„Im August“ ist Position 1. Dann kommt das Verb."
-        }
-       ]
-      }
-     ],
-     "diskussion": [
-      "Magst du heißes Wetter? Warum (nicht)?",
-      "Was machst du, wenn es über 35 Grad hat?",
-      "Wie war das Wetter 2026 bei dir?"
-     ]
-    },
-    {
-     "kategorie": "Weltall",
-     "titel": "Starship: Beide Teile sind zurück",
-     "text": "Am Sonntag hat es noch ein Problem gegeben, aber am Montag hat es funktioniert: Die Riesenrakete Starship ist in Texas gestartet. Die Rakete hat zwei Teile. Der untere Teil ist nach wenigen Minuten zurückgekommen. Zwei große Arme am Startturm haben ihn gefangen. Der obere Teil ist fast einen Tag lang um die Erde geflogen und hat 24 Satelliten ins All gebracht.\n\nAm Dienstag haben die Arme auch diesen Teil gefangen. Beide Teile bei einem Flug: Das hat SpaceX zum ersten Mal geschafft. Jetzt will die Firma beide Teile wieder benutzen.",
-     "vokabeln": [
-      {
-       "de": "starten",
-       "im_text": "gestartet",
-       "erkl": "losfliegen"
-      },
-      {
-       "de": "der untere Teil",
-       "im_text": "untere Teil",
-       "erkl": "das Stück unten"
-      },
-      {
-       "de": "der Startturm",
-       "im_text": "Startturm",
-       "erkl": "das hohe Gebäude neben der Rakete"
-      },
-      {
-       "de": "fangen",
-       "im_text": "gefangen",
-       "erkl": "etwas mit den Händen oder Armen nehmen, wenn es kommt"
-      },
-      {
-       "de": "der Satellit",
-       "im_text": "Satelliten",
-       "erkl": "ein Gerät, das um die Erde fliegt"
-      },
-      {
-       "de": "schaffen",
-       "im_text": "geschafft",
-       "erkl": "Erfolg haben, etwas Schweres machen können"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo ist die Rakete gestartet?",
-       "optionen": [
-        "in Florida",
-        "in Kalifornien",
-        "in Texas"
-       ],
-       "richtig": 2
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der obere Teil ist nach wenigen Minuten zurückgekommen.",
-       "richtig": false,
-       "erkl": "Er ist fast einen Tag lang um die Erde geflogen."
-      },
-      {
-       "typ": "offen",
-       "frage": "Was hat die Rakete ins All gebracht?",
-       "loesung": "24 Satelliten"
-      },
-      {
-       "typ": "rf",
-       "aussage": "SpaceX will beide Teile noch einmal benutzen.",
-       "richtig": true
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "starten",
-         "losfliegen"
-        ],
-        [
-         "der Startturm",
-         "das hohe Gebäude neben der Rakete"
-        ],
-        [
-         "der Satellit",
-         "ein Gerät, das um die Erde fliegt"
-        ],
-        [
-         "schaffen",
-         "Erfolg haben, etwas Schweres machen können"
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Partizip",
-       "anweisung": "Schreib das Partizip.",
-       "items": [
-        {
-         "text": "fangen → hat ___",
-         "loesung": [
-          "gefangen"
-         ]
-        },
-        {
-         "text": "fliegen → ist ___",
-         "loesung": [
-          "geflogen"
-         ]
-        },
-        {
-         "text": "bringen → hat ___",
-         "loesung": [
-          "gebracht"
-         ]
-        },
-        {
-         "text": "zurückkommen → ist ___",
-         "loesung": [
-          "zurückgekommen"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "auswahl",
-       "titel": "um … zu",
-       "anweisung": "Was passt?",
-       "items": [
-        {
-         "text": "SpaceX baut Raketen, um Satelliten ins All …",
-         "optionen": [
-          "bringen",
-          "zu bringen",
-          "gebracht"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Die Firma fängt die Teile, um sie wieder …",
-         "optionen": [
-          "zu benutzen",
-          "benutzt",
-          "benutzen"
-         ],
-         "richtig": 0
-        },
-        {
-         "text": "Viele Leute fahren nach Texas, um den Start …",
-         "optionen": [
-          "sehen",
-          "gesehen",
-          "zu sehen"
-         ],
-         "richtig": 2
-        }
-       ],
-       "regel": "um … zu + Infinitiv: Es sagt, warum man etwas macht (das Ziel)."
-      },
-      {
-       "typ": "fehler",
-       "titel": "dass-Sätze",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Ich",
-          "glaube,",
-          "dass",
-          "die",
-          "Rakete",
-          "ist",
-          "sehr",
-          "groß."
-         ],
-         "fehler": 5,
-         "korrektur": "Ich glaube, dass die Rakete sehr groß ist.",
-         "erkl": "Im dass-Satz steht das Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Musk",
-          "sagt,",
-          "dass",
-          "die",
-          "Teile",
-          "sind",
-          "in",
-          "Ordnung."
-         ],
-         "fehler": 5,
-         "korrektur": "Musk sagt, dass die Teile in Ordnung sind.",
-         "erkl": "Im dass-Satz steht das Verb am Ende."
-        }
-       ]
-      }
-     ],
-     "diskussion": [
-      "Möchtest du einmal ins All fliegen? Warum (nicht)?",
-      "Warum ist es gut, wenn man eine Rakete wieder benutzen kann?"
-     ]
-    },
-    {
-     "kategorie": "Videospiele",
-     "titel": "GTA 6: Rekord und Probleme auf der Xbox",
-     "text": "„GTA 6“ ist in den USA ein riesiger Erfolg. Im November war es dort das Videospiel mit den besten Verkäufen. Die Firma Circana sagt: So einen großen Start hat es in den USA noch nie gegeben.\n\nAm Dienstag waren aber viele Fans sauer. Einige Stunden lang hat die Anmeldung bei Xbox nicht funktioniert. Deshalb haben manche Spieler „GTA 6“ nicht starten können. Der Fehler war bei den Servern von Xbox und nicht im Spiel. Am selben Tag hat Xbox das Problem gelöst.",
-     "vokabeln": [
-      {
-       "de": "der Erfolg",
-       "im_text": "Erfolg",
-       "erkl": "Etwas ist sehr gut gelaufen."
-      },
-      {
-       "de": "der Verkauf",
-       "im_text": "Verkäufen",
-       "erkl": "Man gibt etwas und bekommt Geld."
-      },
-      {
-       "de": "sauer",
-       "im_text": "sauer",
-       "erkl": "hier: böse, nicht zufrieden"
-      },
-      {
-       "de": "die Anmeldung",
-       "im_text": "Anmeldung",
-       "erkl": "Man schreibt Namen und Passwort und kommt ins Programm."
-      },
-      {
-       "de": "der Fehler",
-       "im_text": "Fehler",
-       "erkl": "Etwas ist falsch oder kaputt."
-      },
-      {
-       "de": "lösen",
-       "im_text": "gelöst",
-       "erkl": "ein Problem beenden"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wo war der Fehler?",
-       "optionen": [
-        "im Spiel",
-        "bei den Servern von Xbox",
-        "im Internet von den Spielern"
-       ],
-       "richtig": 1
-      },
-      {
-       "typ": "rf",
-       "aussage": "„GTA 6“ war im November in den USA auf Platz eins.",
-       "richtig": true
-      },
-      {
-       "typ": "rf",
-       "aussage": "Das Problem hat eine Woche gedauert.",
-       "richtig": false,
-       "erkl": "Es hat nur einige Stunden gedauert."
-      },
-      {
-       "typ": "offen",
-       "frage": "Warum waren viele Fans sauer?",
-       "loesung": "Die Anmeldung bei Xbox hat nicht funktioniert. / Sie haben das Spiel nicht starten können."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Lückentext",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "„GTA 6“ ist in den USA ein großer ___.",
-         "loesung": [
-          "Erfolg"
-         ]
-        },
-        {
-         "text": "Die ___ bei Xbox hat nicht funktioniert.",
-         "loesung": [
-          "Anmeldung"
-         ]
-        },
-        {
-         "text": "Xbox hat das Problem ___.",
-         "loesung": [
-          "gelöst"
-         ]
-        },
-        {
-         "text": "Der ___ war nicht im Spiel.",
-         "loesung": [
-          "Fehler"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Vom Verb zum Nomen",
-       "anweisung": "Schreib das Nomen.",
-       "items": [
-        {
-         "text": "verkaufen → der ___",
-         "loesung": [
-          "Verkauf"
-         ]
-        },
-        {
-         "text": "starten → der ___",
-         "loesung": [
-          "Start"
-         ]
-        },
-        {
-         "text": "spielen → das ___",
-         "loesung": [
-          "Spiel"
-         ]
-        },
-        {
-         "text": "sich anmelden → die ___",
-         "loesung": [
-          "Anmeldung"
-         ]
-        }
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung (17.12.)",
-       "anweisung": "Schreib „ihn“, „sie“ oder „es“.",
-       "items": [
-        {
-         "text": "Hast du das Spiel gekauft? – Ja, ich habe ___ online gekauft.",
-         "loesung": [
-          "es"
-         ]
-        },
-        {
-         "text": "Hast du den Controller gefunden? – Nein, ich habe ___ noch nicht gefunden.",
-         "loesung": [
-          "ihn"
-         ]
-        },
-        {
-         "text": "Hast du die Konsole gestartet? – Ja, ich habe ___ gestartet.",
-         "loesung": [
-          "sie"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (17.12.): „Ich habe ihn online bestellt.“ der → ihn, die → sie, das → es."
-      },
-      {
-       "typ": "fehler",
-       "titel": "Inversion",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Hoffentlich",
-          "das",
-          "Spiel",
-          "funktioniert",
-          "heute."
-         ],
-         "fehler": 3,
-         "korrektur": "Hoffentlich funktioniert das Spiel heute.",
-         "erkl": "Nach „hoffentlich“ steht das Verb auf Position 2."
-        },
-        {
-         "woerter": [
-          "Dann",
-          "ich",
-          "habe",
-          "das",
-          "Spiel",
-          "gestartet."
-         ],
-         "fehler": 2,
-         "korrektur": "Dann habe ich das Spiel gestartet.",
-         "erkl": "Nach „dann“ steht das Verb auf Position 2."
-        }
-       ]
-      }
-     ],
-     "diskussion": [
-      "Hast du „GTA 6“ schon gespielt? Wie findest du es?",
-      "Was machst du, wenn das Internet nicht funktioniert?",
-      "Kaufst du Spiele lieber online oder im Geschäft?"
-     ]
-    },
-    {
-     "kategorie": "USA",
-     "titel": "Weihnachten: Millionen Amerikaner sind unterwegs",
-     "text": "In den USA beginnt heute die große Weihnachtsreise. Der Autoclub AAA glaubt, dass bis zum 3. Januar rund 121 Millionen Menschen verreisen. Das sind fast so viele wie im letzten Jahr. Damals hat es einen Rekord gegeben.\n\nDie meisten fahren mit dem Auto, denn Fliegen ist teuer: Ein Flug hin und zurück kostet im Land etwa 1.000 Dollar. Das ist mehr als im letzten Jahr. Heute gibt es wahrscheinlich besonders viele Staus. Außerdem kann das Wetter auf den Straßen Probleme machen.",
-     "vokabeln": [
-      {
-       "de": "verreisen",
-       "im_text": "verreisen",
-       "erkl": "eine Reise machen"
-      },
-      {
-       "de": "damals",
-       "im_text": "Damals",
-       "erkl": "zu dieser Zeit in der Vergangenheit"
-      },
-      {
-       "de": "hin und zurück",
-       "im_text": "hin und zurück",
-       "erkl": "an einen Ort und wieder nach Hause"
-      },
-      {
-       "de": "wahrscheinlich",
-       "im_text": "wahrscheinlich",
-       "erkl": "Man glaubt es, aber es ist nicht sicher."
-      },
-      {
-       "de": "der Stau",
-       "im_text": "Staus",
-       "erkl": "Viele Autos stehen auf der Straße und kommen nicht weiter."
-      },
-      {
-       "de": "besonders",
-       "im_text": "besonders",
-       "erkl": "hier: sehr, mehr als normal"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie reisen die meisten Menschen?",
-       "optionen": [
-        "mit dem Auto",
-        "mit dem Zug",
-        "mit dem Flugzeug"
-       ],
-       "richtig": 0
-      },
-      {
-       "typ": "rf",
-       "aussage": "Fliegen ist billiger als im letzten Jahr.",
-       "richtig": false,
-       "erkl": "Es ist teurer."
-      },
-      {
-       "typ": "offen",
-       "frage": "Wie viel kostet ein Flug im Land hin und zurück?",
-       "loesung": "etwa 1.000 Dollar"
-      },
-      {
-       "typ": "rf",
-       "aussage": "Der Autoclub erwartet heute viele Staus.",
-       "richtig": true
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "verreisen",
-         "eine Reise machen"
-        ],
-        [
-         "der Stau",
-         "Viele Autos stehen auf der Straße und kommen nicht weiter."
-        ],
-        [
-         "damals",
-         "zu dieser Zeit in der Vergangenheit"
-        ],
-        [
-         "wahrscheinlich",
-         "Man glaubt es, aber es ist nicht sicher."
-        ]
-       ]
-      },
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung (17.12.)",
-       "anweisung": "Schreib das ganze Wort mit „Weihnachts-“.",
-       "items": [
-        {
-         "text": "Ein Geschenk zu Weihnachten ist ein ___.",
-         "loesung": [
-          "Weihnachtsgeschenk"
-         ]
-        },
-        {
-         "text": "Ein Markt im Advent ist ein ___.",
-         "loesung": [
-          "Weihnachtsmarkt"
-         ]
-        },
-        {
-         "text": "Der Mann mit dem roten Mantel ist der ___.",
-         "loesung": [
-          "Weihnachtsmann"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (17.12.): Weihnachten + Nomen → Weihnachts…"
-      },
-      {
-       "typ": "auswahl",
-       "titel": "um … zu",
-       "anweisung": "Was passt?",
-       "items": [
-        {
-         "text": "Viele Leute fahren nach Hause, um die Familie …",
-         "optionen": [
-          "besuchen",
-          "zu besuchen",
-          "besucht"
-         ],
-         "richtig": 1
-        },
-        {
-         "text": "Ich fahre früh los, um keinen Stau …",
-         "optionen": [
-          "haben",
-          "gehabt",
-          "zu haben"
-         ],
-         "richtig": 2
-        },
-        {
-         "text": "Sie nehmen das Auto, um Geld …",
-         "optionen": [
-          "zu sparen",
-          "sparen",
-          "gespart"
-         ],
-         "richtig": 0
-        }
-       ],
-       "regel": "um … zu + Infinitiv: das Ziel."
-      },
-      {
-       "typ": "fehler",
-       "titel": "dass-Sätze",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Ich",
-          "denke,",
-          "dass",
-          "ein",
-          "Flug",
-          "ist",
-          "zu",
-          "teuer."
-         ],
-         "fehler": 5,
-         "korrektur": "Ich denke, dass ein Flug zu teuer ist.",
-         "erkl": "Im dass-Satz steht das Verb am Ende."
-        },
-        {
-         "woerter": [
-          "Ich",
-          "hoffe,",
-          "dass",
-          "wir",
-          "haben",
-          "keinen",
-          "Stau."
-         ],
-         "fehler": 4,
-         "korrektur": "Ich hoffe, dass wir keinen Stau haben.",
-         "erkl": "Im dass-Satz steht das Verb am Ende."
-        }
-       ]
-      }
-     ],
-     "diskussion": [
-      "Was machst du an Weihnachten?",
-      "Fährst du lieber mit dem Auto oder fliegst du lieber?",
-      "Welches Geschenk möchtest du bekommen?"
-     ]
-    },
-    {
-     "kategorie": "Fußball",
-     "titel": "Dortmund: Drei Spiele Pause für Anton",
-     "text": "Borussia Dortmund muss im Januar ohne Waldemar Anton spielen. Der Verteidiger hat im Spiel gegen Leipzig die Rote Karte bekommen. Er hat Christopher Nkunku mit dem Ellbogen getroffen. Vorher war aber auch Nkunku unfair zu ihm.\n\nDas Spiel war für Dortmund nicht gut: Die Mannschaft hat 0:2 verloren. Am Dienstag hat der Deutsche Fußball-Bund gesagt, dass Anton drei Spiele nicht spielen darf. Er fehlt gegen Mainz, Köln und Freiburg. Auch sein Kollege Julian Ryerson hat in Leipzig Gelb-Rot gesehen. Er fehlt nur ein Spiel.",
-     "vokabeln": [
-      {
-       "de": "der Verteidiger",
-       "im_text": "Verteidiger",
-       "erkl": "ein Spieler, der Tore vom Gegner stoppen will"
-      },
-      {
-       "de": "die Rote Karte",
-       "im_text": "Rote Karte",
-       "erkl": "Der Spieler muss sofort vom Platz gehen."
-      },
-      {
-       "de": "der Ellbogen",
-       "im_text": "Ellbogen",
-       "erkl": "ein Teil vom Arm, in der Mitte"
-      },
-      {
-       "de": "treffen",
-       "im_text": "getroffen",
-       "erkl": "hier: mit dem Körper berühren, sodass es wehtut"
-      },
-      {
-       "de": "die Mannschaft",
-       "im_text": "Mannschaft",
-       "erkl": "das Team"
-      },
-      {
-       "de": "fehlen",
-       "im_text": "fehlt",
-       "erkl": "nicht da sein"
-      }
-     ],
-     "fragen": [
-      {
-       "typ": "mc",
-       "frage": "Wie viele Spiele darf Anton nicht spielen?",
-       "optionen": [
-        "ein Spiel",
-        "zwei Spiele",
-        "drei Spiele"
-       ],
-       "richtig": 2
-      },
-      {
-       "typ": "rf",
-       "aussage": "Dortmund hat gegen Leipzig gewonnen.",
-       "richtig": false,
-       "erkl": "Dortmund hat 0:2 verloren."
-      },
-      {
-       "typ": "offen",
-       "frage": "Gegen welche Mannschaften fehlt Anton?",
-       "loesung": "gegen Mainz, Köln und Freiburg"
-      },
-      {
-       "typ": "rf",
-       "aussage": "Ryerson fehlt länger als Anton.",
-       "richtig": false,
-       "erkl": "Ryerson fehlt nur ein Spiel."
-      }
-     ],
-     "uebungen": [
-      {
-       "typ": "eingabe",
-       "titel": "Wiederholung (10.12.)",
-       "anweisung": "Schreib das fehlende Wort.",
-       "items": [
-        {
-         "text": "Borussia Dortmund ist eine deutsche ___. (= das Team)",
-         "loesung": [
-          "Mannschaft"
-         ]
-        },
-        {
-         "text": "Mbappé hat zwei ___ geschossen.",
-         "loesung": [
-          "Tore"
-         ]
-        },
-        {
-         "text": "Nach dem Viertelfinale kommt das ___.",
-         "loesung": [
-          "Halbfinale"
-         ]
-        },
-        {
-         "text": "Anton hat Rot bekommen. ___ darf er nicht spielen. (= aus diesem Grund)",
-         "loesung": [
-          "Deshalb"
-         ]
-        }
-       ],
-       "regel": "Wiederholung (10.12.): die Mannschaft, das Tor, das Halbfinale, deshalb."
-      },
-      {
-       "typ": "zuordnen",
-       "titel": "Wortschatz",
-       "anweisung": "Was passt zusammen?",
-       "paare": [
-        [
-         "der Verteidiger",
-         "ein Spieler, der Tore vom Gegner stoppen will"
-        ],
-        [
-         "die Rote Karte",
-         "Der Spieler muss sofort vom Platz gehen."
-        ],
-        [
-         "der Ellbogen",
-         "ein Teil vom Arm, in der Mitte"
-        ],
-        [
-         "fehlen",
-         "nicht da sein"
-        ]
-       ]
-      },
-      {
-       "typ": "fehler",
-       "titel": "dass und Inversion",
-       "anweisung": "In jedem Satz steht ein Wort an der falschen Stelle. Klicke es an.",
-       "items": [
-        {
-         "woerter": [
-          "Ich",
-          "glaube,",
-          "dass",
-          "Dortmund",
-          "kann",
-          "ohne",
-          "Anton",
-          "gewinnen."
-         ],
-         "fehler": 4,
-         "korrektur": "Ich glaube, dass Dortmund ohne Anton gewinnen kann.",
-         "erkl": "Im dass-Satz steht „kann“ ganz am Ende."
-        },
-        {
-         "woerter": [
-          "Im",
-          "Januar",
-          "Dortmund",
-          "spielt",
-          "gegen",
-          "Mainz."
-         ],
-         "fehler": 3,
-         "korrektur": "Im Januar spielt Dortmund gegen Mainz.",
-         "erkl": "„Im Januar“ ist Position 1. Dann kommt das Verb."
-        }
-       ]
-      }
-     ],
-     "diskussion": [
-      "Findest du drei Spiele Pause fair? Warum (nicht)?",
-      "Welche Mannschaft magst du? Wie spielt sie im Moment?"
      ]
     }
    ]
